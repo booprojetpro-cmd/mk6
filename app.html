@@ -2634,6 +2634,185 @@
       .checkout-main .checkout-summary{margin-top:16px}
       .checkout-pay-head{margin:16px 0 8px}
     }
+    /* v3.2 — Boutique complète */
+    .store{display:grid;gap:64px;padding-bottom:40px}
+    .store-kicker{color:var(--muted);font-size:9.5px;font-weight:820;letter-spacing:.16em;text-transform:uppercase}
+    .store-hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(260px,.75fr);gap:28px;align-items:stretch;padding:34px;border:1px solid var(--line);background:linear-gradient(135deg,var(--surface),var(--input-bg))}
+    .store-hero h1{margin:10px 0 0;font-size:clamp(44px,6vw,82px);line-height:.92;letter-spacing:-.06em}
+    .store-hero p{max-width:560px;margin:16px 0 0;color:var(--muted);font-size:14px;line-height:1.6}
+    .store-chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:24px}
+    .store-chips button{min-height:36px;padding:0 14px;border:1px solid var(--line);border-radius:20px;background:var(--surface);color:var(--text);font-size:12px;font-weight:700;cursor:pointer;transition:border-color var(--fast),background var(--fast),color var(--fast)}
+    .store-chips button:hover{background:var(--text);color:var(--bg);border-color:var(--text)}
+    .store-hero-reader{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:24px;border:0;background:#0b0b0a;color:#f4f1e9;cursor:pointer;overflow:hidden}
+    .store-hero-reader::before{content:"";position:absolute;inset:-30%;background:radial-gradient(circle at 50% 30%,rgba(227,211,165,.18),transparent 55%)}
+    .store-hero-reader>*{position:relative}
+    .store-hero-reader-copy{display:flex;flex-direction:column;align-items:center;gap:3px}
+    .store-hero-reader-copy small{color:#c9a54f;font-size:9px;font-weight:850;letter-spacing:.2em}
+    .store-hero-reader-copy strong{font-size:18px;letter-spacing:-.02em}
+    .store-hero-reader-copy em{font-style:normal;color:#bdb9ae;font-size:13px}
+    .store-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:22px}
+    .store-head h2{margin:8px 0 0;font-size:clamp(28px,3.4vw,44px);line-height:1;letter-spacing:-.045em}
+    .store-head-copy{max-width:460px;margin:0;color:var(--muted);font-size:13px;line-height:1.6}
+    .store-countdown{display:inline-flex;align-items:center;gap:8px;padding:8px 13px;border:1px solid var(--line);border-radius:20px;font-size:12px;font-weight:700}
+    .store-countdown i{width:7px;height:7px;border-radius:50%;background:#d0402f;animation:storePulse 1.6s ease-in-out infinite}
+    @keyframes storePulse{50%{opacity:.35}}
+    .store-badge{position:absolute;top:8px;left:8px;padding:4px 7px;background:#d0402f;color:#fff;font-size:10.5px;font-weight:850;border-radius:3px;z-index:2}
+    .store-price{display:flex;align-items:baseline;gap:8px;margin-top:8px}
+    .store-price b{font-size:17px;letter-spacing:-.02em}
+    .store-price s{color:var(--muted-2);font-size:12px}
+    .store-btn{min-height:38px;padding:0 16px;border:1px solid var(--text);background:var(--text);color:var(--bg);font-size:12px;font-weight:760;cursor:pointer;transition:opacity var(--fast),transform var(--fast)}
+    .store-btn:hover{opacity:.86;transform:translateY(-1px)}
+    .store-btn.dark{background:var(--text);color:var(--bg)}
+    .store-btn.light{background:transparent;color:inherit;border-color:currentColor}
+    .store-btn.gold{background:linear-gradient(135deg,#e0cf9c,#b79d61);border-color:transparent;color:#090806}
+    .store-btn.big{min-height:50px;padding:0 28px;font-size:13.5px}
+    .store-owned{margin-top:10px;color:#2b8a4b;font-size:11.5px;font-weight:700}
+    .store-note{margin:8px 0;color:var(--muted);font-size:11px}
+    .store-books{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 18px}
+    .store-book{display:flex;flex-direction:column;min-width:0}
+    .store-book-cover{position:relative;display:block;padding:0;border:0;background:var(--input-bg);aspect-ratio:2/3;overflow:hidden;cursor:pointer;box-shadow:0 14px 34px rgba(0,0,0,.14)}
+    .store-book-cover img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--ease)}
+    .store-book-cover:hover img{transform:scale(1.04)}
+    .store-book-info{display:flex;flex-direction:column;flex:1;padding-top:12px;min-width:0}
+    .store-book-info strong{font-size:13.5px;line-height:1.25;letter-spacing:-.01em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+    .store-book-info>span{margin-top:3px;color:var(--muted);font-size:11.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .store-book-info .store-btn{margin-top:auto;align-self:flex-start;margin-top:10px}
+    .store-bundles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+    .store-bundle{display:grid;grid-template-columns:200px minmax(0,1fr);gap:22px;padding:22px;border:1px solid var(--line);background:var(--surface);transition:border-color var(--fast)}
+    .store-bundle:hover{border-color:var(--text)}
+    .store-fan{position:relative;height:190px;padding:0;border:0;background:none;cursor:pointer}
+    .store-fan img{position:absolute;bottom:0;left:calc(var(--i)*26px);width:96px;aspect-ratio:2/3;object-fit:cover;background:var(--input-bg);box-shadow:0 12px 26px rgba(0,0,0,.25);transform:rotate(calc((var(--i) - 1.5)*4deg));transform-origin:bottom center;z-index:calc(10 - var(--i));transition:transform .4s var(--ease)}
+    .store-fan:hover img{transform:rotate(calc((var(--i) - 1.5)*7deg)) translateY(-4px)}
+    .store-more{position:absolute;right:0;bottom:6px;padding:4px 8px;background:var(--text);color:var(--bg);font-size:11px;font-weight:800;z-index:20}
+    .store-bundle-info{display:flex;flex-direction:column;min-width:0}
+    .store-bundle-info h3{margin:7px 0 0;font-size:20px;line-height:1.1;letter-spacing:-.03em}
+    .store-bundle-info p{margin:8px 0 0;color:var(--muted);font-size:11.5px;line-height:1.5;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+    .store-bundle-info .store-btn{align-self:flex-start;margin-top:12px}
+    .store-rent-band{padding:38px;background:#0b0b0a;color:#f4f1e9}
+    .store-rent-band .store-kicker,.store-rent-band .store-head-copy{color:#a9a59b}
+    .store-rent-band .store-head-copy strong{color:#e3d3a5}
+    .store-rents{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+    .store-rent{position:relative;display:flex;flex-direction:column;align-items:flex-start;padding:24px 20px 20px;border:1px solid rgba(255,255,255,.12);background:rgba(255,255,255,.03)}
+    .store-rent.best{border-color:rgba(227,211,165,.6);background:linear-gradient(160deg,rgba(227,211,165,.12),rgba(255,255,255,.02))}
+    .store-rent-best{position:absolute;top:-10px;left:18px;padding:3px 8px;background:#c9a54f;color:#0a0a0a;font-size:9px;font-weight:850;letter-spacing:.08em;text-transform:uppercase}
+    .store-rent-count{font-size:52px;line-height:.9;font-weight:820;letter-spacing:-.06em}
+    .store-rent-unit{font-size:13px;font-weight:700}
+    .store-rent-duration{margin-top:4px;color:#a9a59b;font-size:12px}
+    .store-rent-price{margin-top:18px;font-size:24px;font-weight:800;letter-spacing:-.03em}
+    .store-rent-per{color:#a9a59b;font-size:11px;margin-bottom:16px}
+    .store-rent .store-btn{margin-top:auto;width:100%}
+    .store-reader{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center;padding:48px;border:1px solid var(--line);background:radial-gradient(circle at 25% 40%,var(--input-bg),var(--surface) 60%)}
+    .store-reader-visual{display:grid;place-items:center;min-height:420px}
+    .store-reader-copy h2{margin:8px 0 0;font-size:clamp(34px,4vw,56px);line-height:.95;letter-spacing:-.05em}
+    .store-reader-copy>p{margin:14px 0 0;color:var(--muted);font-size:15px;line-height:1.55}
+    .store-reader-copy ul{margin:20px 0 0;padding:0;list-style:none;display:grid;gap:9px}
+    .store-reader-copy li{display:flex;gap:10px;font-size:13px;line-height:1.45}
+    .store-reader-copy li::before{content:"";flex:0 0 7px;height:7px;margin-top:6px;border-radius:50%;background:#c9a54f}
+    .store-reader-buy{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin-top:26px}
+    .store-reader-price{font-size:36px;font-weight:820;letter-spacing:-.04em}
+    .store-reassure{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;color:var(--muted);font-size:11.5px}
+    .store-reassure span::before{content:"✓ ";color:#2b8a4b;font-weight:800}
+    .reader-device{position:relative;width:min(290px,64vw);aspect-ratio:.7;border-radius:26px;background:linear-gradient(155deg,#2c2c2b,#0d0d0d 60%);padding:20px 18px 52px;box-shadow:0 50px 90px rgba(0,0,0,.42),0 0 0 1px rgba(255,255,255,.06) inset,0 1px 0 rgba(255,255,255,.16) inset;transform:perspective(1300px) rotateY(-16deg) rotateX(5deg) rotateZ(1deg);transition:transform .8s var(--ease)}
+    .store-reader:hover .reader-device{transform:perspective(1300px) rotateY(-6deg) rotateX(2deg)}
+    .reader-device.small{width:150px;border-radius:15px;padding:11px 10px 30px;transform:perspective(900px) rotateY(-14deg) rotateX(4deg)}
+    .reader-screen{height:100%;border-radius:3px;background:linear-gradient(180deg,#eeece6,#e2e0d9);padding:18% 12% 10%;display:flex;flex-direction:column;gap:6px;overflow:hidden}
+    .reader-device.small .reader-screen{gap:3px}
+    .rs-kicker{text-align:center;color:#8a877f;font:700 7px/1 Inter,sans-serif;letter-spacing:.25em}
+    .rs-title{text-align:center;margin:4px 0 10px;color:#262522;font:600 14px/1.15 Georgia,serif}
+    .reader-device.small .rs-title{font-size:8px;margin:2px 0 5px}.reader-device.small .rs-kicker{font-size:4px}
+    .reader-screen i{display:block;height:4px;border-radius:2px;background:#a9a69e;opacity:.75}
+    .reader-device.small .reader-screen i{height:2px}
+    .rs-page{margin-top:auto;text-align:center;color:#8a877f;font:600 7px/1 Inter,sans-serif}
+    .reader-device.small .rs-page{font-size:4px}
+    .reader-logo{position:absolute;left:50%;bottom:20px;transform:translateX(-50%);color:#77746c;font:800 9px/1 Inter,sans-serif;letter-spacing:.34em}
+    .reader-device.small .reader-logo{bottom:11px;font-size:5px}
+    .store-passes,.store-gifts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    .store-pass{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:28px;border:1px solid var(--line);background:var(--surface);color:var(--text);text-align:left;cursor:pointer;transition:transform var(--fast),border-color var(--fast)}
+    .store-pass:hover{transform:translateY(-2px);border-color:var(--text)}
+    .store-pass.max{background:#0b0b0a;color:#f4f1e9;border-color:rgba(227,211,165,.45)}
+    .store-pass-name{font-size:34px;font-weight:880;letter-spacing:.04em}
+    .store-pass.max .store-pass-name{color:#e3d3a5}
+    .store-pass-line{color:var(--muted);font-size:13px}.store-pass.max .store-pass-line{color:#a9a59b}
+    .store-pass-price{margin-top:10px;font-size:20px;font-weight:800;letter-spacing:-.02em}
+    .store-pass-cta{margin-top:6px;font-size:12px;font-weight:760;text-decoration:underline;text-underline-offset:3px}
+    .store-gift{display:flex;align-items:center;gap:20px;padding:20px;border:1px solid var(--line);background:var(--surface);color:var(--text);text-align:left;cursor:pointer;transition:border-color var(--fast)}
+    .store-gift:hover{border-color:var(--text)}
+    .store-gift-card{flex:0 0 170px;aspect-ratio:1.6;border-radius:10px;padding:14px;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(135deg,#1a1a19,#060606);color:#f4f1e9;box-shadow:0 16px 30px rgba(0,0,0,.25)}
+    .store-gift-card.max{background:linear-gradient(135deg,#e0cf9c,#a88c4f);color:#0a0906}
+    .store-gift-card b{font-size:10px;letter-spacing:.3em}.store-gift-card em{font-style:normal;font-size:30px;font-weight:880;letter-spacing:.04em}.store-gift-card small{font-size:9px;opacity:.7}
+    .store-gift-info strong{display:block;font-size:15px}.store-gift-info span{display:block;margin-top:5px;font-size:20px;font-weight:800}
+    @media(max-width:1100px){.store-books{grid-template-columns:repeat(3,minmax(0,1fr))}.store-bundles{grid-template-columns:1fr}.store-rents{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:760px){
+      .store{gap:46px}
+      .store-hero{grid-template-columns:1fr;padding:24px}
+      .store-hero-reader{flex-direction:row;justify-content:flex-start;padding:18px}
+      .store-hero-reader-copy{align-items:flex-start}
+      .store-books{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}
+      .store-bundle{grid-template-columns:1fr;padding:18px}
+      .store-fan{height:170px}
+      .store-rent-band{padding:26px 18px;margin:0 -16px}
+      .store-rents{grid-template-columns:1fr 1fr;gap:10px}
+      .store-rent{padding:20px 14px 14px}
+      .store-rent-count{font-size:40px}
+      .store-reader{grid-template-columns:1fr;padding:28px 20px;gap:10px}
+      .store-reader-visual{min-height:330px}
+      .store-passes,.store-gifts{grid-template-columns:1fr}
+      .store-gift-card{flex-basis:120px}
+    }
+    /* Paiement : liseuse (adresse de livraison), packs et location */
+    .checkout-card.reader .checkout-cover-frame{display:grid;place-items:center;aspect-ratio:.7;border-radius:12px;clip-path:none;background:linear-gradient(155deg,#2c2c2b,#0d0d0d);border:1px solid rgba(255,255,255,.12);padding:9px 8px 22px}
+    .checkout-card.reader .checkout-plan-mark{display:block;width:100%;height:100%;border-radius:2px;background:#e9e7e0;color:#77746c;font-size:7px;font-weight:800;letter-spacing:.3em;display:grid;place-items:end center;padding-bottom:6px}
+    .checkout-card.bundle .checkout-cover-frame{box-shadow:10px -8px 0 -2px rgba(255,255,255,.12),20px -16px 0 -4px rgba(255,255,255,.06)}
+    .checkout-shipping{margin-top:18px}
+    .checkout-ship-head{font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px}
+    .ship-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .ship-field{display:flex;flex-direction:column;gap:5px;min-width:0}
+    .ship-field.full{grid-column:1/-1}
+    .ship-field span{color:var(--muted);font-size:10.5px;font-weight:700}
+    .ship-field em{font-style:normal;font-weight:500;opacity:.7}
+    .ship-field input{height:42px;padding:0 12px;border:1px solid var(--line);background:var(--input-bg);color:var(--text);font-size:14px;outline:0;min-width:0}
+    .ship-field input:focus{border-color:var(--text)}
+    .ship-note{margin:10px 0 0;color:var(--muted);font-size:11px}
+    .ship-next{width:100%;margin-top:14px;justify-content:center}
+    .checkout-ship-summary{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:16px;padding:11px 13px;border:1px solid var(--line);background:var(--input-bg)}
+    .checkout-ship-summary span{display:block;color:var(--muted);font-size:9.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+    .checkout-ship-summary strong{display:block;margin-top:3px;font-size:12px;font-weight:650;line-height:1.4}
+    .checkout-ship-summary button{border:0;background:none;color:var(--text);font-size:11.5px;font-weight:700;text-decoration:underline;cursor:pointer}
+    #shipError.show{display:block;margin-top:10px}
+    /* Choix des livres à louer */
+    .rentpick-overlay{position:fixed;inset:0;z-index:425;display:grid;place-items:center;padding:20px;background:var(--overlay);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);opacity:0;visibility:hidden;pointer-events:none;transition:opacity var(--fast) var(--ease),visibility 0s linear var(--fast)}
+    .rentpick-overlay.open{opacity:1;visibility:visible;pointer-events:auto;transition-delay:0s}
+    .rentpick-card{width:min(940px,100%);height:min(780px,calc(100dvh - 40px));display:grid;grid-template-rows:auto auto minmax(0,1fr) auto;background:var(--surface);color:var(--text);border:1px solid var(--line);box-shadow:0 30px 90px var(--shadow)}
+    .rentpick-top{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;padding:22px 24px 12px}
+    .rentpick-top h2{margin:6px 0 0;font-size:24px;letter-spacing:-.03em}
+    .rentpick-top p{margin:4px 0 0;color:var(--muted);font-size:12.5px}
+    .rentpick-search{margin:0 24px 12px;height:42px;padding:0 13px;border:1px solid var(--line);background:var(--input-bg);color:var(--text);font-size:14px;outline:0}
+    .rentpick-grid{overflow-y:auto;padding:4px 24px 20px;display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:16px 12px;align-content:start}
+    .rent-pick{display:flex;flex-direction:column;gap:3px;padding:0;border:0;background:none;color:var(--text);text-align:left;cursor:pointer;min-width:0}
+    .rent-pick-cover{position:relative;display:block;aspect-ratio:2/3;background:var(--input-bg);overflow:hidden;outline:2px solid transparent;outline-offset:2px;transition:outline-color var(--fast)}
+    .rent-pick-cover img{width:100%;height:100%;object-fit:cover}
+    .rent-pick-cover i{position:absolute;top:7px;right:7px;width:24px;height:24px;border-radius:50%;border:2px solid #fff;background:rgba(0,0,0,.35);box-shadow:0 2px 8px rgba(0,0,0,.3)}
+    .rent-pick.on .rent-pick-cover{outline-color:var(--text)}
+    .rent-pick.on .rent-pick-cover i{background:#c9a54f;border-color:#c9a54f}
+    .rent-pick.on .rent-pick-cover i::after{content:"✓";position:absolute;inset:0;display:grid;place-items:center;color:#0a0a0a;font-size:13px;font-weight:900}
+    .rent-pick strong{margin-top:5px;font-size:11.5px;line-height:1.25;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+    .rent-pick small{color:var(--muted);font-size:10.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .rentpick-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 24px;border-top:1px solid var(--line)}
+    .rentpick-foot span{font-size:13px;font-weight:700}
+    .rentpick-foot .store-btn:disabled{opacity:.35;cursor:default;transform:none}
+    @media(max-width:760px){.rentpick-overlay{padding:0}.rentpick-card{height:100dvh;border:0}.rentpick-top,.rentpick-foot{padding-left:16px;padding-right:16px}.rentpick-search{margin:0 16px 10px}.rentpick-grid{padding:4px 16px 16px;grid-template-columns:repeat(3,minmax(0,1fr))}}
+    /* Profil : locations et commandes */
+    .shop-activity{margin-top:14px;padding:14px;border:1px solid var(--line);border-radius:14px}
+    .shop-activity-title{margin:2px 0 8px;color:var(--muted);font-size:9.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase}
+    .shop-activity-title:not(:first-child){margin-top:14px}
+    .shop-activity-row{display:flex;align-items:center;gap:11px;width:100%;padding:6px 0;border:0;background:none;color:var(--text);text-align:left;cursor:pointer}
+    .shop-activity-row img{width:30px;aspect-ratio:2/3;object-fit:cover;background:var(--input-bg)}
+    .shop-activity-row strong{display:block;font-size:12.5px}
+    .shop-activity-row small{display:block;margin-top:2px;color:var(--muted);font-size:11px}
+    .mini-reader{flex:0 0 26px;height:36px;border-radius:5px;background:linear-gradient(155deg,#2c2c2b,#0d0d0d);box-shadow:inset 0 0 0 3px #1a1a1a,inset 0 -7px 0 3px #1a1a1a;position:relative}
+    .mini-reader::after{content:"";position:absolute;inset:4px 4px 9px;background:#e6e4dd;border-radius:1px}
+    .unlock-option.rent .unlock-option-icon{opacity:.8}
+    .adm-ship{color:var(--text)!important;white-space:normal!important}
     .checkout-overlay{z-index:430!important}
     .toast{z-index:1000!important}
   </style>
@@ -2880,7 +3059,7 @@
     <main class="admin-shell">
       <nav class="admin-tabs" aria-label="Sections de l’administration">
         <button class="admin-tab active" type="button" data-admin-tab="clients">Clients</button>
-        <button class="admin-tab" type="button" data-admin-tab="sales">Ventes</button>
+        <button class="admin-tab" type="button" data-admin-tab="sales">Ventes <span class="admin-tab-badge" id="adminShipBadge" hidden></span></button>
         <button class="admin-tab" type="button" data-admin-tab="promos">Codes promo</button>
         <button class="admin-tab" type="button" data-admin-tab="eligibility">Dossiers <span class="admin-tab-badge" id="adminEligibilityBadge" hidden></span></button>
         <button class="admin-tab" type="button" data-admin-tab="finance">Finance</button>
@@ -2960,6 +3139,22 @@
             <div class="checkout-summary-line muted"><span>Compte</span><span id="checkoutEmail"></span></div>
             <div class="checkout-summary-line total"><span>Total</span><strong id="checkoutTotalPrice">2,99 €</strong></div>
           </div>
+          <div class="checkout-shipping" id="checkoutShipping" hidden>
+            <div class="checkout-ship-head">Adresse de livraison</div>
+            <div class="ship-grid">
+              <label class="ship-field full"><span>Nom et prénom</span><input id="shipName" autocomplete="name" maxlength="80"></label>
+              <label class="ship-field full"><span>Adresse</span><input id="shipLine1" autocomplete="address-line1" maxlength="120" placeholder="Numéro et rue"></label>
+              <label class="ship-field full"><span>Complément <em>facultatif</em></span><input id="shipLine2" autocomplete="address-line2" maxlength="120" placeholder="Bâtiment, étage, digicode…"></label>
+              <label class="ship-field"><span>Code postal</span><input id="shipPostal" autocomplete="postal-code" inputmode="numeric" maxlength="5"></label>
+              <label class="ship-field"><span>Ville</span><input id="shipCity" autocomplete="address-level2" maxlength="80"></label>
+              <label class="ship-field full"><span>Téléphone <em>pour le transporteur</em></span><input id="shipPhone" type="tel" autocomplete="tel" maxlength="20"></label>
+            </div>
+            <p class="ship-note">Livraison en France.</p>
+            <div class="checkout-error" id="shipError"></div>
+            <button class="primary-btn ship-next" id="shipNextBtn" type="button">Continuer vers le paiement</button>
+          </div>
+          <div class="checkout-ship-summary" id="shipSummary" hidden><div><span>Livraison</span><strong id="shipSummaryText"></strong></div><button type="button" id="shipEditBtn">Modifier</button></div>
+          <div id="checkoutPayBlock">
           <div class="checkout-pay-head">
             <span><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2"></rect><path d="M8 10V7a4 4 0 0 1 8 0v3"></path></svg>Carte bancaire</span>
           </div>
@@ -2967,6 +3162,7 @@
             <div id="sumupCard"></div>
             <div class="sumup-state" id="sumupLoading"><i class="sumup-spinner"></i><span>Préparation du paiement sécurisé…</span></div>
             <div class="sumup-state overlay" id="sumupProcessing" hidden><i class="sumup-spinner"></i><span id="sumupProcessingText">Paiement en cours…</span></div>
+          </div>
           </div>
           <div class="checkout-error" id="checkoutError"></div>
           <button class="ghost-btn checkout-retry" id="checkoutRetryBtn" type="button" hidden>Réessayer le paiement</button>
@@ -2993,6 +3189,15 @@
     </div>
   </div>
 
+  <div id="rentPickerOverlay" class="rentpick-overlay" aria-hidden="true">
+    <div class="rentpick-card" role="dialog" aria-modal="true" aria-labelledby="rentPickerTitle">
+      <div class="rentpick-top"><div><div class="store-kicker">LOCATION</div><h2 id="rentPickerTitle">Choisissez vos livres</h2><p id="rentPickerSub"></p></div><button class="unlock-close" id="rentPickerClose" type="button" aria-label="Fermer" style="position:static"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"></path></svg></button></div>
+      <input class="rentpick-search" id="rentPickerSearch" type="search" placeholder="Rechercher un titre, un auteur, une catégorie" aria-label="Rechercher un livre">
+      <div class="rentpick-grid" id="rentPickerGrid"></div>
+      <div class="rentpick-foot"><span id="rentPickerCount">0 sélectionné</span><button class="store-btn gold big" id="rentPickerNext" type="button" disabled>Continuer</button></div>
+    </div>
+  </div>
+
   <div id="unlockOverlay" class="unlock-overlay" aria-hidden="true">
     <div class="unlock-card" role="dialog" aria-modal="true" aria-labelledby="unlockTitle">
       <button class="unlock-close" id="unlockClose" type="button" aria-label="Fermer"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"></path></svg></button>
@@ -3008,8 +3213,13 @@
         </button>
         <button class="unlock-option buy" id="unlockBuyBtn" type="button">
           <span class="unlock-option-icon"><svg viewBox="0 0 24 24"><rect x="3.5" y="6" width="17" height="12" rx="2"></rect><path d="M3.5 10h17M7 14.5h4"></path></svg></span>
-          <span class="unlock-option-text"><strong>Acheter le livre</strong><small>Paiement par carte · accès immédiat</small></span>
-          <span class="unlock-option-price">2,99 €</span>
+          <span class="unlock-option-text"><strong>Acheter le livre</strong><small id="unlockBuySub">Paiement par carte · accès immédiat</small></span>
+          <span class="unlock-option-price" id="unlockBuyPrice">2,99 €</span>
+        </button>
+        <button class="unlock-option rent" id="unlockRentBtn" type="button">
+          <span class="unlock-option-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"></circle><path d="M12 7.5V12l3 2"></path></svg></span>
+          <span class="unlock-option-text"><strong>Louer 48 h</strong><small>Lecture et audio pendant 48 heures</small></span>
+          <span class="unlock-option-price">0,99 €</span>
         </button>
       </div>
       <button class="unlock-plans" id="unlockPlansBtn" type="button">Découvrir PLUS · 5 tickets par mois, dès 3,99 € par mois</button>
@@ -3343,6 +3553,38 @@
   function packEnd(base,offer){return offer.days?base+offer.days*86400000:addMonthsExact(base,offer.months||1)}
   function packMonthlyCents(plan,packId){const pack=packById(packId);return pack.days?null:Math.round(PACK_PRICES[plan][packId]/pack.months)}
   function packSaving(plan,packId){const pack=packById(packId);if(pack.days||pack.months<=1)return 0;return Math.round((1-PACK_PRICES[plan][packId]/(PACK_PRICES[plan].month*pack.months))*100)}
+  // ---------- Boutique : promos, packs de livres, location, liseuse ----------
+  const BOOK_PRICE_CENTS=299;
+  const SHOP_BUNDLES=[
+    {id:"leblanc",title:"Arsène Lupin & Maurice Leblanc",tag:"Policier",bookIds:[112,61,63,121,122],cents:999},
+    {id:"polars",title:"Le coffret des 10 polars",tag:"Policier",bookIds:[42,114,115,116,117,118,119,120,65,67],cents:1799},
+    {id:"verne",title:"Voyages extraordinaires",tag:"Jules Verne",bookIds:[145,146,85,147,148],cents:999},
+    {id:"amour",title:"Les grandes histoires d’amour",tag:"Romance",bookIds:[95,96,97,102,103],cents:999},
+    {id:"frissons",title:"Frissons",tag:"Horreur",bookIds:[124,125,70,73,129],cents:999},
+    {id:"sagesse",title:"Sagesse antique",tag:"Philosophie",bookIds:[5,10,31,28,16],cents:999},
+    {id:"futur",title:"Le futur d’hier",tag:"Dystopie",bookIds:[160,156,158,159,161],cents:999},
+    {id:"legendes",title:"Légendes & merveilles",tag:"Fantasy",bookIds:[134,136,137,142,139],cents:999},
+    {id:"reussir",title:"L’art de réussir",tag:"Développement",bookIds:[41,89,38,13,20],cents:999},
+    {id:"economistes",title:"Les grands économistes",tag:"Économie",bookIds:[36,34,45,25,43],cents:999}
+  ];
+  const SHOP_RENTALS=[
+    {id:"rent_1",count:1,hours:48,cents:99,title:"1 livre",duration:"48 heures"},
+    {id:"rent_3",count:3,days:7,cents:199,title:"3 livres",duration:"7 jours"},
+    {id:"rent_5",count:5,days:14,cents:299,title:"5 livres",duration:"14 jours",best:true},
+    {id:"rent_10",count:10,days:30,cents:499,title:"10 livres",duration:"30 jours"}
+  ];
+  // Liseuse : textes modifiables ici.
+  const SHOP_READER={
+    name:"Liseuse PROMET",cents:14999,
+    tagline:"Votre bibliothèque dans la main. Un écran qui se lit comme du papier.",
+    specs:["Écran 6 pouces à encre électronique, sans reflets","Éclairage intégré réglable pour lire le soir","Des semaines d’autonomie","Lit les PDF de votre bibliothèque PROMET","Câble USB-C fourni"],
+    reassurance:["Paiement sécurisé par carte","Expédition à l’adresse de votre choix","14 jours pour changer d’avis"]
+  };
+  OFFERS.book_149={sku:"book_149",kind:"book",promo:true,label:"Livre numérique · promo",amount:formatEuro(149),cents:149};
+  OFFERS.book_199={sku:"book_199",kind:"book",promo:true,label:"Livre numérique · promo",amount:formatEuro(199),cents:199};
+  SHOP_BUNDLES.forEach(b=>{OFFERS[`bundle_${b.id}`]={sku:`bundle_${b.id}`,kind:"bundle",bundleId:b.id,bookIds:b.bookIds,label:`Pack · ${b.title}`,amount:formatEuro(b.cents),cents:b.cents}});
+  SHOP_RENTALS.forEach(r=>{OFFERS[r.id]={sku:r.id,kind:"rental",count:r.count,hours:r.hours||0,days:r.days||0,label:`Location · ${r.title} · ${r.duration}`,duration:r.duration,amount:formatEuro(r.cents),cents:r.cents}});
+  OFFERS.reader={sku:"reader",kind:"reader",label:SHOP_READER.name,amount:formatEuro(SHOP_READER.cents),cents:SHOP_READER.cents};
   function packTicketsText(plan,packId){const t=PLAN_META[plan].tickets;return packById(packId).days?`${Math.max(1,Math.ceil(t*7/30))} tickets pour la semaine`:`${t} tickets chaque mois`}
   // Paiement par carte : SumUp Card Widget, intégré dans la fenêtre de commande.
   const SUMUP_API = "https://api.sumup.com/v0.1";
@@ -3510,7 +3752,6 @@
   let membershipExpirySyncing=false;
   let membershipExpiryTimer=0;
   let pendingDailyReward=null;
-  let forbiddenPageIndex=0;
   let leaderboardProfiles=[];
   let leaderboardLoading=false;
   let leaderboardLoaded=false;
@@ -3751,7 +3992,7 @@
   // ---------- Droits sur un livre ----------
   function isFreeBook(book){ return !!book && FREE_BOOK_IDS.has(Number(book.id)); }
   function ownsBook(book){return !!book&&(isFounder()||passUnlockedBook(book)||hasDeliveredBook(book))}
-  function canReadBook(book){return !!book&&(isFounder()||isFreeBook(book)||ownsBook(book)||membership.plan==="max")}
+  function canReadBook(book){return !!book&&(isFounder()||isFreeBook(book)||ownsBook(book)||membership.plan==="max"||isRented(book))}
   function canDownloadBook(book){return !!book&&(isFounder()||isFreeBook(book)||ownsBook(book))}
 
   // Lecture et audio : FREE et PLUS lisent leurs livres possédés, MAX lit tout le catalogue.
@@ -4412,24 +4653,158 @@
     }catch(err){console.error(err);toast("Impossible de se déconnecter")}
   }
 
-  const SHOP_AUTHORS=[
-    {id:"sun",name:"Sun Tzu",video:"sun.mp4",tag:"Stratégie",bookIds:[2]},
-    {id:"napoleon",name:"Napoléon",video:"capo.mp4",tag:"Empire · Histoire · Stratégie",bookIds:[7,93,92]},
-    {id:"marc",name:"Marc Aurèle",video:"marc.mp4",tag:"Stoïcisme",bookIds:[31]},
-    {id:"dale",name:"Dale Carnegie",video:"dale.mp4",tag:"Communication · Psychologie",bookIds:[41,89,90,91]}
-  ];
   function passUnlockedBook(book){return !!book && (state.forbiddenPass?.unlockedBooks||[]).map(Number).includes(Number(book.id))}
-  function shopBookMarkup(book){
-    const price=isFreeBook(book)?"0,00 €":"2,99 €";
-    return `<button class="shop-book" type="button" data-shop-book="${book.id}" aria-label="Ouvrir ${esc(book.title)}"><span class="shop-book-cover"><img src="couverture/${encodeURIComponent(book.cover)}" alt="${esc(book.title)}">${isEnglishBook(book)?englishBadgeMarkup():""}${isFreeBook(book)?'<span class="free-book-badge">FREE</span>':""}</span><span class="shop-book-copy"><strong>${esc(book.title)}</strong><small>${esc(book.author)}</small><b>${price}</b></span></button>`;
+
+  // Locations en cours (users/{uid}.rentals : [{bookId, until, checkoutId}]).
+  function rentalUntil(book){if(!book)return 0;let m=0;(Array.isArray(userDocData?.rentals)?userDocData.rentals:[]).forEach(r=>{if(Number(r.bookId)===Number(book.id))m=Math.max(m,timestampToMs(r.until))});return m}
+  function isRented(book){return !!firebaseUser&&rentalUntil(book)>Date.now()}
+  function activeRentals(){return BOOKS.map(book=>({book,until:rentalUntil(book)})).filter(x=>x.until>Date.now()).sort((a,b)=>a.until-b.until)}
+  function formatDateTime(ms){return ms?new Intl.DateTimeFormat("fr-FR",{day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"}).format(new Date(ms)):""}
+
+  // Promos de la semaine : 8 livres tirés au sort chaque lundi, identiques pour tout le monde.
+  let weeklyPromoCache=null;
+  function shopWeekEnd(){const d=new Date();return new Date(d.getFullYear(),d.getMonth(),d.getDate()-((d.getDay()+6)%7)+7).getTime()}
+  function seededShuffle(list,seed){const a=[...list];let x=Math.abs(Math.floor(seed))%233280;for(let i=a.length-1;i>0;i--){x=(x*9301+49297)%233280;const j=Math.floor(x/233280*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+  function weeklyPromos(){
+    const key=Math.round(shopWeekEnd()/86400000);
+    if(weeklyPromoCache?.key===key)return weeklyPromoCache.items;
+    const seen=new Set(),pool=BOOKS.filter(b=>!isFreeBook(b)&&b.cover&&!seen.has(b.title)&&seen.add(b.title));
+    const items=seededShuffle(pool,key).slice(0,8).map((book,i)=>({book,sku:i<2?"book_149":"book_199"}));
+    weeklyPromoCache={key,items};return items;
   }
-  function forbiddenPassMarkup(){
-    const page=Math.max(0,Math.min(SHOP_AUTHORS.length-1,Number(forbiddenPageIndex)||0)),author=SHOP_AUTHORS[page],books=author.bookIds.map(bookById).filter(Boolean);
-    return `<section class="shop-view"><video class="shop-bg-video" src="${esc(author.video)}" autoplay muted loop playsinline preload="metadata"></video><div class="shop-shell"><header class="shop-top"><div class="shop-kicker">PROMET · BOUTIQUE</div><div class="shop-author">${esc(author.name)}</div><div class="shop-tag">${esc(author.tag)}</div></header><div class="shop-bottom"><button class="shop-arrow" type="button" data-shop-page="${page-1}" ${page===0?"disabled":""} aria-label="Auteur précédent"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"></path></svg></button><div class="shop-books">${books.map(shopBookMarkup).join("")}</div><button class="shop-arrow" type="button" data-shop-page="${page+1}" ${page===SHOP_AUTHORS.length-1?"disabled":""} aria-label="Auteur suivant"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"></path></svg></button></div><div class="shop-pages">${SHOP_AUTHORS.map((a,i)=>`<button type="button" data-shop-jump="${i}" class="${i===page?"active":""}" aria-label="${esc(a.name)}"></button>`).join("")}</div></div></section>`;
+  function promoOfferFor(book){const p=weeklyPromos().find(x=>Number(x.book.id)===Number(book?.id));return p?OFFERS[p.sku]:OFFERS.book}
+  function shopCountdown(){const ms=Math.max(0,shopWeekEnd()-Date.now()),d=Math.floor(ms/86400000),h=Math.floor(ms%86400000/3600000);return d?`Encore ${d} j ${h} h`:`Encore ${h} h ${Math.floor(ms%3600000/60000)} min`}
+  function coverSrc(book){return `couverture/${encodeURIComponent(book.cover)}`}
+
+  function readerDeviceMarkup(size=""){
+    return `<div class="reader-device ${size}" aria-hidden="true"><div class="reader-screen"><div class="rs-kicker">CHAPITRE I</div><div class="rs-title">Le Comte de Monte-Cristo</div>${Array.from({length:12},(_,i)=>`<i style="width:${[100,96,99,92,100,88,97,100,94,99,90,60][i]}%"></i>`).join("")}<div class="rs-page">12 / 482</div></div><div class="reader-logo">PROMET</div></div>`;
   }
-  function bindForbiddenPass(){
-    $$('[data-shop-page],[data-shop-jump]').forEach(btn=>btn.addEventListener("click",()=>{if(btn.disabled)return;const next=Number(btn.dataset.shopPage??btn.dataset.shopJump);if(!Number.isFinite(next))return;forbiddenPageIndex=Math.max(0,Math.min(SHOP_AUTHORS.length-1,next));renderLibrary(true)}));
-    $$('[data-shop-book]').forEach(btn=>btn.addEventListener("click",()=>openDetail(Number(btn.dataset.shopBook),true)));
+  function storeBookCard(item){
+    const b=item.book,o=OFFERS[item.sku],owned=!!firebaseUser&&ownsBook(b),pct=Math.round((1-o.cents/BOOK_PRICE_CENTS)*100);
+    return `<article class="store-book"><button class="store-book-cover" type="button" data-store-detail="${b.id}" aria-label="Voir ${esc(b.title)}"><img src="${coverSrc(b)}" alt="${esc(b.title)}" loading="lazy"><span class="store-badge">−${pct} %</span></button>
+      <div class="store-book-info"><strong>${esc(b.title)}</strong><span>${esc(b.author)}</span><div class="store-price"><b>${o.amount}</b><s>${formatEuro(BOOK_PRICE_CENTS)}</s></div>
+      ${owned?`<div class="store-owned">Dans votre bibliothèque</div>`:`<button class="store-btn" type="button" data-store-buy-book="${b.id}" data-sku="${item.sku}">Acheter</button>`}</div></article>`;
+  }
+  function storeBundleCard(bu){
+    const books=bu.bookIds.map(bookById).filter(Boolean),o=OFFERS[`bundle_${bu.id}`],full=books.length*BOOK_PRICE_CENTS,pct=Math.round((1-bu.cents/full)*100);
+    const ownedN=firebaseUser?books.filter(ownsBook).length:0,all=books.length&&ownedN===books.length;
+    return `<article class="store-bundle"><button class="store-fan" type="button" data-store-buy="bundle_${bu.id}" aria-label="${esc(bu.title)}">${books.slice(0,4).map((b,i)=>`<img style="--i:${i}" src="${coverSrc(b)}" alt="" loading="lazy">`).join("")}<span class="store-badge">−${pct} %</span>${books.length>4?`<span class="store-more">+${books.length-4}</span>`:""}</button>
+      <div class="store-bundle-info"><div class="store-kicker">${esc(bu.tag)} · ${books.length} livres</div><h3>${esc(bu.title)}</h3><p>${books.map(b=>esc(b.title)).join(" · ")}</p>
+      <div class="store-price"><b>${o.amount}</b><s>${formatEuro(full)}</s></div>
+      ${all?`<div class="store-owned">Déjà complet dans votre bibliothèque</div>`:`${ownedN?`<div class="store-note">Vous avez déjà ${ownedN} de ces livres</div>`:""}<button class="store-btn dark" type="button" data-store-buy="bundle_${bu.id}">Acheter le pack</button>`}</div></article>`;
+  }
+  function storeRentalCard(r){
+    const o=OFFERS[r.id];
+    return `<article class="store-rent${r.best?" best":""}">${r.best?`<span class="store-rent-best">Le plus choisi</span>`:""}<div class="store-rent-count">${r.count}</div><div class="store-rent-unit">${r.count>1?"livres":"livre"}</div><div class="store-rent-duration">pendant ${esc(r.duration)}</div><div class="store-rent-price">${o.amount}</div><div class="store-rent-per">${r.count>1?`soit ${formatEuro(Math.round(r.cents/r.count))} le livre`:"lecture et audio"}</div><button class="store-btn ${r.best?"gold":"light"}" type="button" data-store-rent="${r.id}">Choisir ${r.count>1?"mes livres":"mon livre"}</button></article>`;
+  }
+  function shopMarkup(){
+    const promos=weeklyPromos(),plan=membership.plan;
+    return `<div class="store">
+      <section class="store-hero">
+        <div class="store-hero-copy"><div class="store-kicker">LA BOUTIQUE PROMET</div><h1>Tout pour lire.</h1><p>Promos de la semaine, packs de livres à prix réduit, location à petit prix et la liseuse PROMET. Paiement par carte, livres disponibles tout de suite.</p>
+          <nav class="store-chips" aria-label="Rayons">${[["promos","Promos"],["packs","Packs de livres"],["rent","Location"],["reader","Liseuse"],["passes","PLUS & MAX"],["gifts","Cartes cadeaux"]].map(([k,l])=>`<button type="button" data-store-jump="${k}">${l}</button>`).join("")}</nav></div>
+        <button class="store-hero-reader" type="button" data-store-jump="reader">${readerDeviceMarkup("small")}<span class="store-hero-reader-copy"><small>NOUVEAU</small><strong>Liseuse PROMET</strong><em>${formatEuro(SHOP_READER.cents)}</em></span></button>
+      </section>
+
+      <section class="store-section" id="store-promos">
+        <div class="store-head"><div><div class="store-kicker">PROMOS DE LA SEMAINE</div><h2>Jusqu’à −50 %.</h2></div><div class="store-countdown"><i></i>${esc(shopCountdown())}</div></div>
+        <div class="store-books">${promos.map(storeBookCard).join("")}</div>
+      </section>
+
+      <section class="store-section" id="store-packs">
+        <div class="store-head"><div><div class="store-kicker">PACKS DE LIVRES</div><h2>Plusieurs livres, un seul prix.</h2></div><p class="store-head-copy">Chaque livre du pack rejoint votre bibliothèque pour toujours : lecture, audio et PDF.</p></div>
+        <div class="store-bundles">${SHOP_BUNDLES.map(storeBundleCard).join("")}</div>
+      </section>
+
+      <section class="store-section store-rent-band" id="store-rent">
+        <div class="store-head"><div><div class="store-kicker">LOCATION</div><h2>Lisez plus, payez moins.</h2></div><p class="store-head-copy">Choisissez vos livres et lisez-les, en texte et en audio, pendant toute la durée de la location. Idéal pour découvrir avant d’acheter.${plan==="max"?" <strong>Avec MAX, vous lisez déjà tout en illimité.</strong>":""}</p></div>
+        <div class="store-rents">${SHOP_RENTALS.map(storeRentalCard).join("")}</div>
+      </section>
+
+      <section class="store-section store-reader" id="store-reader">
+        <div class="store-reader-visual">${readerDeviceMarkup()}</div>
+        <div class="store-reader-copy"><div class="store-kicker">LISEUSE PROMET</div><h2>${esc(SHOP_READER.name)}</h2><p>${esc(SHOP_READER.tagline)}</p>
+          <ul>${SHOP_READER.specs.map(s=>`<li>${esc(s)}</li>`).join("")}</ul>
+          <div class="store-reader-buy"><div class="store-reader-price">${formatEuro(SHOP_READER.cents)}</div><button class="store-btn gold big" type="button" data-store-buy="reader">Commander la liseuse</button></div>
+          <div class="store-reassure">${SHOP_READER.reassurance.map(s=>`<span>${esc(s)}</span>`).join("")}</div></div>
+      </section>
+
+      <section class="store-section" id="store-passes">
+        <div class="store-head"><div><div class="store-kicker">FORMULES</div><h2>PLUS & MAX.</h2></div><p class="store-head-copy">Des tickets chaque mois pour garder les livres de votre choix. Packs d’une semaine à dix ans, payés une seule fois.</p></div>
+        <div class="store-passes">
+          <button class="store-pass" type="button" data-store-pricing><span class="store-pass-name">PLUS</span><span class="store-pass-line">5 tickets par mois · sans publicité</span><span class="store-pass-price">dès ${formatEuro(packMonthlyCents("plus","10y"))} / mois</span><span class="store-pass-cta">Voir les packs →</span></button>
+          <button class="store-pass max" type="button" data-store-pricing><span class="store-pass-name">MAX</span><span class="store-pass-line">Lecture et audio illimités · 10 tickets par mois</span><span class="store-pass-price">dès ${formatEuro(packMonthlyCents("max","10y"))} / mois</span><span class="store-pass-cta">Voir les packs →</span></button>
+        </div>
+      </section>
+
+      <section class="store-section" id="store-gifts">
+        <div class="store-head"><div><div class="store-kicker">CARTES CADEAUX</div><h2>Offrez une année de lecture.</h2></div><p class="store-head-copy">Payez par carte, recevez aussitôt un code unique à envoyer.</p></div>
+        <div class="store-gifts">
+          <button class="store-gift" type="button" data-store-buy="gift_plus"><span class="store-gift-card"><b>PROMET</b><em>PLUS</em><small>12 mois</small></span><span class="store-gift-info"><strong>Carte cadeau PLUS · 1 an</strong><span>${OFFERS.gift_plus.amount}</span></span></button>
+          <button class="store-gift" type="button" data-store-buy="gift_max"><span class="store-gift-card max"><b>PROMET</b><em>MAX</em><small>12 mois</small></span><span class="store-gift-info"><strong>Carte cadeau MAX · 1 an</strong><span>${OFFERS.gift_max.amount}</span></span></button>
+        </div>
+      </section>
+    </div>`;
+  }
+  function bindShop(){
+    const root=$("#content .store");if(!root)return;
+    root.addEventListener("click",e=>{
+      const t=e.target.closest("button");if(!t)return;
+      if(t.dataset.storeJump){$(`#store-${t.dataset.storeJump}`)?.scrollIntoView({behavior:state.settings.motion?"smooth":"auto",block:"start"});return}
+      if(t.dataset.storeDetail){openDetail(Number(t.dataset.storeDetail),true);return}
+      if(t.dataset.storeBuyBook){const book=bookById(t.dataset.storeBuyBook);if(book)openCheckout(OFFERS[t.dataset.sku]||OFFERS.book,book);return}
+      if(t.dataset.storeBuy){const o=OFFERS[t.dataset.storeBuy];if(o)openCheckout(o);return}
+      if(t.dataset.storeRent){openRentPicker(t.dataset.storeRent);return}
+      if(t.hasAttribute("data-store-pricing")){openPricingView(null);return}
+    });
+  }
+
+  // Sélection des livres d'un pack location.
+  let rentPicker=null;
+  function rentCandidates(){return BOOKS.filter(b=>!isFreeBook(b)&&!ownsBook(b)&&!isRented(b))}
+  function openRentPicker(sku,preselect=null){
+    const offer=OFFERS[sku];if(!offer)return;
+    if(!firebaseUser){openAuthView("login");return}
+    if(isFounder()||membership.plan==="max"){toast("Avec MAX, vous lisez déjà tout le catalogue en illimité");return}
+    rentPicker={sku,selected:new Set(preselect?[preselect]:[]),q:""};
+    $("#rentPickerTitle").textContent=`Choisissez ${offer.count>1?`jusqu’à ${offer.count} livres`:"votre livre"}`;
+    $("#rentPickerSub").textContent=`Location ${offer.duration} · ${offer.amount} · lecture et audio`;
+    $("#rentPickerSearch").value="";
+    renderRentPickerGrid();updateRentPickerFooter();
+    $("#rentPickerOverlay").classList.add("open");$("#rentPickerOverlay").setAttribute("aria-hidden","false");
+    setTimeout(()=>$("#rentPickerSearch")?.focus(),state.settings.motion?200:0);
+  }
+  function closeRentPicker(){$("#rentPickerOverlay").classList.remove("open");$("#rentPickerOverlay").setAttribute("aria-hidden","true")}
+  function renderRentPickerGrid(){
+    if(!rentPicker)return;const q=normalizeSearch(rentPicker.q);
+    const list=rentCandidates().filter(b=>!q||normalizeSearch(`${b.title} ${b.author} ${b.category}`).includes(q));
+    $("#rentPickerGrid").innerHTML=list.length?list.map(b=>`<button type="button" class="rent-pick${rentPicker.selected.has(b.id)?" on":""}" data-rent-pick="${b.id}"><span class="rent-pick-cover"><img src="${coverSrc(b)}" alt="" loading="lazy"><i aria-hidden="true"></i></span><strong>${esc(b.title)}</strong><small>${esc(b.author)}</small></button>`).join(""):`<div class="admin-empty">Aucun livre ne correspond.</div>`;
+  }
+  function updateRentPickerFooter(){
+    if(!rentPicker)return;const o=OFFERS[rentPicker.sku],n=rentPicker.selected.size;
+    $("#rentPickerCount").textContent=`${n} / ${o.count} sélectionné${n>1?"s":""}`;
+    const btn=$("#rentPickerNext");btn.disabled=n<1;btn.textContent=`Continuer · ${o.amount}`;
+  }
+  function toggleRentPick(id){
+    if(!rentPicker)return;const o=OFFERS[rentPicker.sku],sel=rentPicker.selected;
+    if(sel.has(id))sel.delete(id);
+    else if(o.count===1){sel.clear();sel.add(id)}
+    else if(sel.size>=o.count){toast(`${o.count} livres maximum pour ce pack`);return}
+    else sel.add(id);
+    $$("#rentPickerGrid [data-rent-pick]").forEach(el=>el.classList.toggle("on",sel.has(Number(el.dataset.rentPick))));
+    updateRentPickerFooter();
+  }
+  function confirmRentPicker(){
+    if(!rentPicker||!rentPicker.selected.size)return;
+    const ids=[...rentPicker.selected],sku=rentPicker.sku;closeRentPicker();
+    openCheckout(OFFERS[sku],ids.length===1?bookById(ids[0]):null,{bookIds:ids});
+  }
+
+  // Profil : locations en cours et commandes.
+  function shopActivityMarkup(){
+    const rentals=firebaseUser?activeRentals():[],orders=Array.isArray(userDocData?.shopOrders)?userDocData.shopOrders:[];
+    if(!rentals.length&&!orders.length)return "";
+    return `<section class="shop-activity">${rentals.length?`<div class="shop-activity-title">Locations en cours</div>${rentals.map(r=>`<button class="shop-activity-row" type="button" data-rental-open="${r.book.id}"><img src="${coverSrc(r.book)}" alt=""><span><strong>${esc(r.book.title)}</strong><small>jusqu’au ${esc(formatDateTime(r.until))}</small></span></button>`).join("")}`:""}${orders.length?`<div class="shop-activity-title">Mes commandes</div>${orders.map(o=>`<div class="shop-activity-row"><span class="mini-reader" aria-hidden="true"></span><span><strong>${esc(o.label||"Commande")}</strong><small>${o.status==="shipped"?`Expédiée le ${esc(formatLongDate(timestampToMs(o.shippedAt)))}`:`Payée le ${esc(formatLongDate(timestampToMs(o.paidAt)))} · en préparation`}</small></span></div>`).join("")}`:""}</section>`;
   }
   function syncPublicProfile(){return Promise.resolve()}
 
@@ -4779,7 +5154,7 @@
 
   function renderLibrary(immediate=false){
     renderNav();
-    document.body.classList.toggle("shop-page-active",!searchTerm&&currentLibraryView==="forbidden");
+    document.body.classList.remove("shop-page-active");
     const specialTitle=SPECIAL_CATEGORY_VIEWS.find(v=>v.id===currentLibraryView)?.label;
     const title = searchTerm ? "Recherche" : currentLibraryView==="discover" ? "Découvrir" : currentLibraryView==="all" ? "Tous" : currentLibraryView==="forbidden" ? "Boutique" : specialTitle||currentLibraryView;
     $("#viewTitle").textContent=title;
@@ -4811,7 +5186,7 @@
       }else if(currentLibraryView==="timeline"){
         content.innerHTML=timelineMarkup();
       }else if(currentLibraryView==="forbidden"){
-        content.innerHTML=forbiddenPassMarkup();
+        content.innerHTML=shopMarkup();
       }else{
         const list=libraryData();
         if(currentLibraryView==="all"){
@@ -4826,7 +5201,7 @@
       bindBookCards();
       bindFeatureBanners();
       if(currentLibraryView==="all"&&!searchTerm)bindAllFilters();
-      if(currentLibraryView==="forbidden"&&!searchTerm)bindForbiddenPass();
+      if(currentLibraryView==="forbidden"&&!searchTerm)bindShop();
       requestAnimationFrame(()=>content.classList.remove("refreshing"));
     };
     if(immediate){doRender();return}
@@ -4884,7 +5259,7 @@
     const normalReadLabel=completed(book)?"Relire":p?`Reprendre · ${Math.round(pctFor(book))}%`:"Lire";
     $("#readBtnLabel").textContent=readable||!firebaseUser?normalReadLabel:"Débloquer";
     $("#readBtn").classList.toggle("locked-read",!!firebaseUser&&!readable);
-    const ownedNote=$("#detailOwnedNote");if(ownedNote)ownedNote.hidden=!(firebaseUser&&!isFounder()&&ownsBook(book));
+    const ownedNote=$("#detailOwnedNote");if(ownedNote){const owned=!!firebaseUser&&!isFounder()&&ownsBook(book),rent=!owned&&!isFounder()&&isRented(book);ownedNote.hidden=!(owned||rent);ownedNote.textContent=owned?"Dans votre bibliothèque · lecture, audio et PDF":rent?`En location jusqu’au ${formatDateTime(rentalUntil(book))} · lecture et audio`:""}
     $("#detailFreeBadge").style.display=freeAccess?"inline-flex":"none";
     const englishDetail=$("#detailEnglishBadge");
     if(englishDetail){
@@ -5294,6 +5669,8 @@
     $("#unlockTicketTitle").textContent=left>0?"Utiliser 1 ticket":"Plus de ticket disponible";
     $("#unlockTicketSub").textContent=left>0?`Il vous reste ${ticketWord(left)} · ${ticketRenewalText()}`:ticketRenewalText();
     $("#unlockTicketBadge").textContent=left>0?String(left):"0";
+    const buyOffer=promoOfferFor(book);$("#unlockBuyPrice").textContent=buyOffer.amount;$("#unlockBuySub").textContent=buyOffer.promo?"Promo de la semaine · accès immédiat":"Paiement par carte · accès immédiat";
+    $("#unlockRentBtn").hidden=plan==="max"||action==="download";
     $("#unlockPlansBtn").textContent=plan==="max"?"Prolonger MAX":plan==="plus"?"Passer à MAX · 10 tickets par mois et lecture illimitée":"Découvrir PLUS · 5 tickets par mois, dès 3,99 € par mois";
   }
   async function confirmUnlockWithTicket(){
@@ -5379,9 +5756,16 @@
   }
 
   function notifyTelegramSale(record){
-    const lines=["💳 PROMET — Vente encaissée","",`👤 ${record.name||"Lecteur"}`,`📧 ${record.email||"—"}`,"",`🛒 ${record.kind==="book"?`Livre · ${record.bookTitle||record.label}`:record.label}`,`💶 ${record.amount}`,record.giftCode?`🎁 Code cadeau : ${record.giftCode}`:"",record.transactionCode?`🧾 Transaction SumUp : ${record.transactionCode}`:"","","✅ Accès activé automatiquement."].filter(Boolean);
+    const lines=["💳 PROMET — Vente encaissée","",`👤 ${record.name||"Lecteur"}`,`📧 ${record.email||"—"}`,"",`🛒 ${record.kind==="book"?`Livre · ${record.bookTitle||record.label}`:record.label}`,record.bookTitles?.length&&record.kind!=="book"?`📚 ${record.bookTitles.join(", ")}`:null,`💶 ${record.amount}`,record.giftCode?`🎁 Code cadeau : ${record.giftCode}`:null,record.transactionCode?`🧾 Transaction SumUp : ${record.transactionCode}`:null,"","✅ Accès activé automatiquement."].filter(l=>l!==null);
     try{return telegramTextRequest(lines.join("\n")).catch(()=>{})}catch{return Promise.resolve()}
   }
+  // Liseuse : la commande payée arrive sur Telegram avec l'adresse d'expédition.
+  function notifyTelegramOrder(record){
+    const s=record.shipping||{};
+    const lines=["📦📦 PROMET — COMMANDE LISEUSE 📦📦","","✅ PAIEMENT VALIDÉ — commande à envoyer à cette adresse :","",`👤 ${s.name||"—"}`,`🏠 ${s.line1||"—"}`,s.line2?`      ${s.line2}`:null,`📮 ${s.postal||""} ${s.city||""}`,`🌍 ${s.country||"France"}`,`📞 ${s.phone||"—"}`,`📧 ${record.email||"—"}`,"",`🛒 ${record.label}`,`💶 ${record.amount}`,record.transactionCode?`🧾 Transaction SumUp : ${record.transactionCode}`:null,`🆔 Commande : ${record.id}`,"","➡️ À expédier, puis « Marquer expédiée » dans PROMET ADMIN › Ventes."].filter(l=>l!==null);
+    try{return telegramTextRequest(lines.join("\n")).catch(()=>{})}catch{return Promise.resolve()}
+  }
+  function shippingText(s){return s?[s.name,s.line1,s.line2,`${s.postal||""} ${s.city||""}`.trim(),s.country].filter(Boolean).join(", "):""}
 
   // Enregistre un paiement confirmé par SumUp et donne l'accès. Sans effet si ce paiement est déjà enregistré.
   async function finalizeSumupPayment(p,checkout){
@@ -5390,43 +5774,59 @@
     if(checkout?.status!=="PAID")throw new Error("NON_PAYE");
     if(Math.round(Number(checkout.amount)*100)!==offer.cents||String(checkout.currency||"EUR").toUpperCase()!=="EUR")throw new Error("MONTANT");
     const book=p.bookId?bookById(p.bookId):null;if(offer.kind==="book"&&!book)throw new Error("LIVRE");
+    const bookIds=offer.kind==="bundle"?offer.bookIds:offer.kind==="rental"?(Array.isArray(p.bookIds)?p.bookIds:[]).slice(0,offer.count):[];
+    const books=bookIds.map(bookById).filter(Boolean);
+    if(offer.kind==="rental"&&!books.length)throw new Error("LIVRES");
+    if(offer.kind==="reader"&&!p.shipping?.line1)throw new Error("ADRESSE");
     const transactions=Array.isArray(checkout.transactions)?checkout.transactions:[];
     const tr=transactions.find(t=>String(t.status||"").toUpperCase()==="SUCCESSFUL")||transactions[0]||{};
-    const now=Date.now(),paidAt=timestampToMs(tr.timestamp)||now;
-    const record={id:String(checkout.id),ref:String(checkout.checkout_reference||""),transactionCode:String(tr.transaction_code||""),sku:offer.sku,kind:offer.kind,label:offer.kind==="book"?(book?.title||offer.label):offer.label,amount:offer.amount,amountCents:offer.cents,tier:offer.tier||null,plan:offer.plan||null,billing:offer.billing||null,bookId:book?.id||null,bookTitle:book?.title||null,giftCode:p.giftCode||null,status:"PAID",provider:"sumup",paidAt,email:firebaseUser.email||"",name:state.profile.name||firebaseUser.displayName||""};
-    const outcome={offer,book,record,already:false,expiresAt:null,giftCode:p.giftCode||null};
-    const delivery=book?{intentId:`sumup:${checkout.id}`,bookId:book.id,bookTitle:book.title,bookCover:book.cover,pdf:book.pdfs?.[0]||"",deliveredAt:now,amount:offer.amount,source:"sumup"}:null;
+    const now=Date.now(),paidAt=timestampToMs(tr.timestamp)||now,cid=String(checkout.id);
+    const record={id:cid,ref:String(checkout.checkout_reference||""),transactionCode:String(tr.transaction_code||""),sku:offer.sku,kind:offer.kind,label:offer.kind==="book"?(book?.title||offer.label):offer.label,amount:offer.amount,amountCents:offer.cents,tier:offer.tier||null,plan:offer.plan||null,billing:offer.billing||null,bookId:book?.id||null,bookTitle:book?.title||null,bookIds:books.map(b=>b.id),bookTitles:books.map(b=>b.title),giftCode:p.giftCode||null,shipping:offer.kind==="reader"?p.shipping:null,status:"PAID",provider:"sumup",paidAt,email:firebaseUser.email||"",name:state.profile.name||firebaseUser.displayName||""};
+    const outcome={offer,book,books,record,already:false,expiresAt:null,rentUntil:null,giftCode:p.giftCode||null};
+    const owning=offer.kind==="book"?[book]:offer.kind==="bundle"?books:[];
+    const deliveries=owning.map(b=>({intentId:`sumup:${cid}:${b.id}`,bookId:b.id,bookTitle:b.title,bookCover:b.cover,pdf:b.pdfs?.[0]||"",deliveredAt:now,amount:offer.kind==="book"?offer.amount:"pack",source:"sumup"}));
     const userRef=firebaseServices.doc(firebaseServices.db,"users",firebaseUser.uid);
-    let nextPaidAccess=null;
+    let nextPaidAccess=null,nextRentals=null,nextOrders=null;
     await firebaseServices.runTransaction(firebaseServices.db,async tx=>{
       const snap=await tx.get(userRef),data=snap.exists()?snap.data()||{}:{};
       const payments=Array.isArray(data.sumupPayments)?data.sumupPayments.map(x=>({...x})):[];
-      if(payments.some(x=>String(x.id)===String(checkout.id))){outcome.already=true;outcome.expiresAt=timestampToMs(data.paidAccess?.expiresAt)||null;return}
+      if(payments.some(x=>String(x.id)===cid)){outcome.already=true;outcome.expiresAt=timestampToMs(data.paidAccess?.expiresAt)||null;return}
       payments.unshift(record);
       const update={sumupPayments:payments.slice(0,250),updatedAt:now};
-      if(delivery){
+      if(deliveries.length){
         const list=Array.isArray(data.deliveredBooks)?data.deliveredBooks.map(x=>({...x})):[];
-        if(!list.some(x=>Number(x.bookId)===Number(book.id)))list.unshift(delivery);
+        deliveries.forEach(d=>{if(!list.some(x=>Number(x.bookId)===Number(d.bookId)))list.unshift(d)});
         update.deliveredBooks=list;
       }
       if(offer.kind==="pass"){
         const current=paidAccessOf(data),extend=!!current&&!current.expired&&current.tier===offer.tier;
         const startedAt=extend?(current.startedAt||now):now,expiresAt=packEnd(extend?current.expiresAt:now,offer);
-        nextPaidAccess={tier:offer.tier,plan:offer.plan,sku:offer.sku,billing:offer.billing,startedAt,expiresAt,checkoutId:String(checkout.id),updatedAt:now};
+        nextPaidAccess={tier:offer.tier,plan:offer.plan,sku:offer.sku,billing:offer.billing,startedAt,expiresAt,checkoutId:cid,updatedAt:now};
         update.paidAccess=nextPaidAccess;outcome.expiresAt=expiresAt;
+      }
+      if(offer.kind==="rental"){
+        const until=now+(offer.hours?offer.hours*3600000:offer.days*86400000);
+        const kept=(Array.isArray(data.rentals)?data.rentals:[]).filter(r=>timestampToMs(r.until)>now&&!books.some(b=>Number(b.id)===Number(r.bookId)));
+        nextRentals=[...books.map(b=>({bookId:b.id,until,checkoutId:cid})),...kept].slice(0,300);
+        update.rentals=nextRentals;outcome.rentUntil=until;
+      }
+      if(offer.kind==="reader"){
+        nextOrders=[{id:cid,product:"reader",label:offer.label,amount:offer.amount,shipping:p.shipping,status:"to_ship",paidAt},...(Array.isArray(data.shopOrders)?data.shopOrders:[])].slice(0,50);
+        update.shopOrders=nextOrders;
       }
       tx.set(userRef,update,{merge:true});
     });
-    if(offer.kind==="gift"&&p.giftCode)await activateGiftCode(p.giftCode,String(checkout.id));
-    clearPendingPayment(String(checkout.id));
+    if(offer.kind==="gift"&&p.giftCode)await activateGiftCode(p.giftCode,cid);
+    clearPendingPayment(cid);
     if(!outcome.already){
-      if(delivery){
-        state.deliveredSeenIds=[...new Set([...(state.deliveredSeenIds||[]),deliveryKey(delivery)])];
-        if(!userDeliveredBooks.some(x=>Number(x.bookId)===Number(book.id)))userDeliveredBooks.unshift(delivery);
+      if(deliveries.length){
+        state.deliveredSeenIds=[...new Set([...(state.deliveredSeenIds||[]),...deliveries.map(deliveryKey)])];
+        deliveries.forEach(d=>{if(!userDeliveredBooks.some(x=>Number(x.bookId)===Number(d.bookId)))userDeliveredBooks.unshift(d)});
       }
-      if(nextPaidAccess)userDocData={...(userDocData||{}),paidAccess:nextPaidAccess};
+      const patch={};if(nextPaidAccess)patch.paidAccess=nextPaidAccess;if(nextRentals)patch.rentals=nextRentals;if(nextOrders)patch.shopOrders=nextOrders;
+      userDocData={...(userDocData||{}),...patch};
       saveState();recomputeMembership();refreshMembershipUI();updateDeliveryBadges();
-      void notifyTelegramSale(record);
+      void(offer.kind==="reader"?notifyTelegramOrder(record):notifyTelegramSale(record));
     }
     return outcome;
   }
@@ -5434,6 +5834,10 @@
   function setCheckoutStage(stage,message=""){
     checkoutStage=stage;
     const card=$(".checkout-card");if(card)card.dataset.stage=stage;
+    $("#checkoutPayBlock").hidden=stage==="shipping";
+    $("#checkoutShipping").hidden=stage!=="shipping";
+    $("#shipSummary").hidden=!(checkoutOffer?.kind==="reader"&&stage!=="shipping"&&checkoutOffer?.shipping);
+    $("#shipEditBtn").hidden=!["ready","error","loading"].includes(stage);
     $("#sumupLoading").hidden=stage!=="loading";
     $("#sumupProcessing").hidden=!(stage==="processing"||stage==="verifying");
     $("#sumupProcessingText").textContent=stage==="verifying"?"Confirmation du paiement auprès de votre banque…":"Paiement en cours…";
@@ -5441,45 +5845,73 @@
     $("#checkoutRetryBtn").hidden=stage!=="error";
   }
 
+  function readSavedShipping(){try{return JSON.parse(localStorage.getItem("promet.shipping.v1")||"null")||{}}catch{return {}}}
+  function fillShippingForm(){
+    const s=readSavedShipping();
+    $("#shipName").value=s.name||"";$("#shipLine1").value=s.line1||"";$("#shipLine2").value=s.line2||"";
+    $("#shipPostal").value=s.postal||"";$("#shipCity").value=s.city||"";$("#shipPhone").value=s.phone||"";$("#shipError").textContent="";$("#shipError").classList.remove("show");
+  }
+  function submitShipping(){
+    const s={name:$("#shipName").value.trim(),line1:$("#shipLine1").value.trim(),line2:$("#shipLine2").value.trim(),postal:$("#shipPostal").value.trim(),city:$("#shipCity").value.trim(),country:"France",phone:$("#shipPhone").value.trim()};
+    const err=m=>{const el=$("#shipError");el.textContent=m;el.classList.add("show")};
+    if(s.name.length<3)return err("Indiquez le nom et le prénom du destinataire.");
+    if(s.line1.length<5)return err("Indiquez l’adresse de livraison (numéro et rue).");
+    if(!/^\d{5}$/.test(s.postal))return err("Le code postal doit contenir 5 chiffres.");
+    if(s.city.length<2)return err("Indiquez la ville.");
+    if(s.phone.replace(/\D/g,"").length<9)return err("Indiquez un numéro de téléphone pour le transporteur.");
+    try{localStorage.setItem("promet.shipping.v1",JSON.stringify(s))}catch{}
+    checkoutOffer.shipping=s;$("#shipSummaryText").textContent=shippingText(s);
+    void prepareCheckoutPayment();
+  }
+  function editShipping(){if(!checkoutOffer||["processing","verifying"].includes(checkoutStage))return;checkoutToken++;unmountSumupCard();setCheckoutStage("shipping")}
+
   function fillCheckout(offer,book){
-    const kind=offer.kind,isBook=kind==="book",isGift=kind==="gift";
-    const card=$(".checkout-card");card.classList.toggle("gift",isGift);card.classList.toggle("pass",kind==="pass");
-    $("#checkoutProductOverline").textContent=isBook?"ÉDITION NUMÉRIQUE":isGift?"CARTE CADEAU · 12 MOIS":"FORMULE PROMET";
-    $("#checkoutBookTitle").textContent=isBook?(book?.title||"Livre"):isGift?`${planName(offer.tier)} offert`:offer.label;
-    $("#checkoutBookAuthor").textContent=isBook?(book?.author||""):isGift?(offer.tier===3?"Lecture illimitée · 10 tickets par mois":"5 tickets par mois · sans publicité"):`${offer.tier===3?"Lecture illimitée · ":""}${packTicketsText(offer.plan,offer.billing)}`;
+    const kind=offer.kind,isBook=kind==="book",isGift=kind==="gift",isPass=kind==="pass";
+    const books=(offer.bookIds||[]).map(bookById).filter(Boolean),first=book||books[0]||null;
+    const card=$(".checkout-card");
+    ["gift","pass","bundle","rental","reader"].forEach(k=>card.classList.toggle(k,kind===k));
+    $("#checkoutProductOverline").textContent=isBook?(offer.promo?"ÉDITION NUMÉRIQUE · PROMO":"ÉDITION NUMÉRIQUE"):isGift?"CARTE CADEAU · 12 MOIS":kind==="bundle"?`PACK · ${books.length} LIVRES`:kind==="rental"?`LOCATION · ${String(offer.duration).toUpperCase()}`:kind==="reader"?"LISEUSE":"FORMULE PROMET";
+    $("#checkoutBookTitle").textContent=isBook?(book?.title||"Livre"):isGift?`${planName(offer.tier)} offert`:kind==="bundle"?SHOP_BUNDLES.find(b=>b.id===offer.bundleId)?.title||offer.label:kind==="rental"?(books.length===1?books[0].title:`${books.length} livres`):kind==="reader"?SHOP_READER.name:offer.label;
+    $("#checkoutBookAuthor").textContent=isBook?(book?.author||""):isGift?(offer.tier===3?"Lecture illimitée · 10 tickets par mois":"5 tickets par mois · sans publicité"):kind==="bundle"?"À vous pour toujours · lecture, audio et PDF":kind==="rental"?(books.length===1?books[0].author:books.map(b=>b.title).join(" · ")):kind==="reader"?"Livraison à domicile":`${offer.tier===3?"Lecture illimitée · ":""}${packTicketsText(offer.plan,offer.billing)}`;
     const cover=$("#checkoutBookCover");
-    if(isBook&&book?.cover){cover.src=`couverture/${encodeURIComponent(book.cover)}`;cover.alt=book.title||"Livre";cover.style.display="block"}
+    if(first?.cover&&["book","bundle","rental"].includes(kind)){cover.src=coverSrc(first);cover.alt=first.title||"Livre";cover.style.display="block"}
     else{cover.removeAttribute("src");cover.alt="";cover.style.display="none"}
-    $("#checkoutPlanMark").textContent=isBook?"":planName(offer.tier);
+    $("#checkoutPlanMark").textContent=isPass||isGift?planName(offer.tier):kind==="reader"?"PROMET":"";
     $("#checkoutPanelTotal").textContent=offer.amount;
-    const current=paidAccessOf(userDocData||{}),extend=kind==="pass"&&current&&!current.expired&&current.tier===offer.tier;
-    $("#checkoutTitle").textContent=isBook?"Acheter ce livre":isGift?"Offrir PROMET":extend?`Prolonger ${planName(offer.tier)}`:`Activer ${planName(offer.tier)}`;
+    const current=paidAccessOf(userDocData||{}),extend=isPass&&current&&!current.expired&&current.tier===offer.tier;
+    $("#checkoutTitle").textContent=isBook?"Acheter ce livre":isGift?"Offrir PROMET":kind==="bundle"?"Acheter ce pack":kind==="rental"?"Louer":kind==="reader"?"Commander la liseuse":extend?`Prolonger ${planName(offer.tier)}`:`Activer ${planName(offer.tier)}`;
     $("#checkoutSubtitle").textContent=isBook
       ?"Il rejoint votre bibliothèque pour toujours : lecture, audio quand il existe et téléchargement du PDF."
       :isGift?`Après le paiement, vous recevez aussitôt un code unique à offrir. Il donne 12 mois de ${planName(offer.tier)} à la personne de votre choix.`
+      :kind==="bundle"?`Les ${books.length} livres rejoignent votre bibliothèque pour toujours : lecture, audio et PDF.`
+      :kind==="rental"?`Lecture et audio de ${books.length>1?`vos ${books.length} livres`:"ce livre"} pendant ${offer.duration}, dès le paiement.`
+      :kind==="reader"?"Indiquez l’adresse de livraison, puis réglez par carte. Nous préparons votre colis dès la confirmation du paiement."
       :extend?`Votre accès ${planName(offer.tier)} est prolongé de ${packById(offer.billing).label}, sans interruption.`
       :"Paiement unique, accès immédiat. Aucun abonnement, aucun prélèvement automatique.";
     $("#checkoutEmail").textContent=firebaseUser?.email||"";
-    $("#checkoutSummaryLabel").textContent=isBook?(book?.title||"Livre numérique"):offer.label;
+    $("#checkoutSummaryLabel").textContent=isBook?`${book?.title||"Livre numérique"}${offer.promo?" · promo":""}`:offer.label;
     $("#checkoutSummaryPrice").textContent=offer.amount;
     $("#checkoutTotalPrice").textContent=offer.amount;
-    $("#checkoutPromoEntry").hidden=isGift;
+    $("#checkoutPromoEntry").hidden=!(isBook||isPass);
     if($("#checkoutPromoInput"))$("#checkoutPromoInput").value="";setPromoMessage("checkout","");
-    $("#checkoutNote").textContent=isGift?"Paiement unique. Le code reste valable tant qu’il n’a pas été utilisé.":"Paiement unique · aucun abonnement · aucun prélèvement automatique.";
+    $("#checkoutNote").textContent=isGift?"Paiement unique. Le code reste valable tant qu’il n’a pas été utilisé.":kind==="reader"?"Paiement unique · 14 jours pour changer d’avis après réception.":"Paiement unique · aucun abonnement · aucun prélèvement automatique.";
     $("#checkoutFormStep").hidden=false;$("#checkoutSuccessStep").hidden=true;
   }
 
-  function openCheckout(offer,book=null){
+  function openCheckout(offer,book=null,extra={}){
     if(!offer)return;
     const base=OFFERS[offer.sku]||offer;
     if(!firebaseUser){pendingProtectedAction={type:"checkout",bookId:book?.id||null,sku:base.sku};openAuthView("login");return}
-    if(isFounder()&&base.kind!=="gift"){toast("Compte administrateur · accès total déjà actif");return}
+    if(isFounder()&&base.kind==="pass"){toast("Compte administrateur · accès total déjà actif");return}
     if(base.kind==="book"&&book&&ownsBook(book)){toast("Ce livre est déjà dans votre bibliothèque");return}
+    if(base.kind==="bundle"&&base.bookIds.every(id=>ownsBook(bookById(id)))){toast("Tous les livres de ce pack sont déjà à vous");return}
+    if(base.kind==="rental"&&!(extra.bookIds||[]).length){openRentPicker(base.sku,book?.id||null);return}
     closeUnlockSheet(false);
-    checkoutOffer={...base,book:book||null};
+    checkoutOffer={...base,book:book||null,bookIds:extra.bookIds||base.bookIds||null};
     fillCheckout(checkoutOffer,book);
     $("#checkoutOverlay").classList.add("open");
     $("#checkoutOverlay").setAttribute("aria-hidden","false");
+    if(base.kind==="reader"){unmountSumupCard();fillShippingForm();setCheckoutStage("shipping");return}
     void prepareCheckoutPayment();
   }
 
@@ -5493,7 +5925,7 @@
       const [SumUpCard,checkout]=await Promise.all([loadSumupSdk(),createSumupCheckout(offer,offer.book)]);
       if(token!==checkoutToken||checkoutOffer!==offer)return;
       offer.checkoutId=String(checkout.id);
-      savePendingPayment({checkoutId:offer.checkoutId,uid:firebaseUser.uid,sku:offer.sku,bookId:offer.book?.id||null,giftCode:offer.giftCode||null,createdAt:Date.now()});
+      savePendingPayment({checkoutId:offer.checkoutId,uid:firebaseUser.uid,sku:offer.sku,bookId:offer.book?.id||null,bookIds:offer.bookIds||null,shipping:offer.shipping||null,giftCode:offer.giftCode||null,createdAt:Date.now()});
       let shown=false;
       const ready=()=>{if(shown||token!==checkoutToken)return;shown=true;if(checkoutStage==="loading")setCheckoutStage("ready")};
       sumupCard=SumUpCard.mount({
@@ -5530,7 +5962,7 @@
     if(checkout?.status==="PAID"){
       let outcome=null,lastError=null;
       for(let attempt=0;attempt<3&&!outcome;attempt++){
-        try{outcome=await finalizeSumupPayment({checkoutId:offer.checkoutId,sku:offer.sku,bookId:offer.book?.id||null,giftCode:offer.giftCode||null},checkout)}
+        try{outcome=await finalizeSumupPayment({checkoutId:offer.checkoutId,sku:offer.sku,bookId:offer.book?.id||null,bookIds:offer.bookIds||null,shipping:offer.shipping||null,giftCode:offer.giftCode||null},checkout)}
         catch(err){lastError=err;console.error("Activation après paiement:",err);await sleep(1200)}
       }
       if(outcome){completePrometAdPurchase();if(visible())showCheckoutSuccess(offer,outcome);else toast(successToastText(outcome));return}
@@ -5545,6 +5977,9 @@
   function successToastText(outcome){
     const o=outcome.offer;
     if(o.kind==="book")return `« ${outcome.book?.title||"Votre livre"} » est dans votre bibliothèque`;
+    if(o.kind==="bundle")return "Le pack est dans votre bibliothèque";
+    if(o.kind==="rental")return "Location activée · bonne lecture";
+    if(o.kind==="reader")return "Commande confirmée · liseuse en préparation";
     if(o.kind==="gift")return `Carte cadeau prête · ${outcome.giftCode||""}`;
     return `${planName(o.tier)} activé`;
   }
@@ -5553,12 +5988,24 @@
     unmountSumupCard();checkoutToken++;
     setCheckoutStage("done");
     $("#checkoutFormStep").hidden=true;$("#checkoutSuccessStep").hidden=false;
-    const o=outcome.offer,book=outcome.book,actions=[];
+    const o=outcome.offer,book=outcome.book,books=outcome.books||[],actions=[];
     let title="",copy="";
     if(o.kind==="book"){
       title="C’est à vous.";
       copy=`« ${book?.title||"Votre livre"} » est dans votre bibliothèque pour toujours. Vous pouvez le lire, l’écouter quand l’audio existe et télécharger son PDF.`;
       actions.push(`<button class="primary-btn" type="button" data-success-action="read">Lire maintenant</button>`,`<button class="ghost-btn" type="button" data-success-action="download">Télécharger le PDF</button>`);
+    }else if(o.kind==="bundle"){
+      title="Le pack est à vous.";
+      copy=`${books.length} livres viennent de rejoindre votre bibliothèque pour toujours : ${books.map(b=>b.title).join(", ")}.`;
+      actions.push(`<button class="primary-btn" type="button" data-success-action="library">Voir ma bibliothèque</button>`);
+    }else if(o.kind==="rental"){
+      title="Bonne lecture.";
+      copy=`${books.length>1?`Vos ${books.length} livres sont disponibles`:`« ${books[0]?.title||"Votre livre"} » est disponible`} en lecture et en audio jusqu’au ${formatDateTime(outcome.rentUntil)}.`;
+      actions.push(`<button class="primary-btn" type="button" data-success-action="rentread">Commencer à lire</button>`);
+    }else if(o.kind==="reader"){
+      title="Commande confirmée.";
+      copy=`Merci ! Votre liseuse PROMET est en préparation. Elle sera expédiée à : ${shippingText(outcome.record?.shipping)}. Suivez votre commande dans votre profil.`;
+      actions.push(`<button class="primary-btn" type="button" data-success-action="close">Continuer</button>`);
     }else if(o.kind==="gift"){
       title="Votre carte cadeau est prête.";
       copy=`Ce code donne 12 mois de ${planName(o.tier)}. La personne qui le reçoit le saisit dans PROMET, rubrique Offres, champ « Code promo ou carte cadeau ».`;
@@ -5576,15 +6023,16 @@
     $("#checkoutSuccessRef").textContent=outcome.record?.transactionCode?`Référence de paiement · ${outcome.record.transactionCode}`:"";
     $("#checkoutSuccessActions").innerHTML=actions.join("");
     $("#checkoutSuccessStep").dataset.giftCode=outcome.giftCode||"";
-    $("#checkoutSuccessStep").dataset.bookId=book?.id||"";
+    $("#checkoutSuccessStep").dataset.bookId=(book||books[0])?.id||"";
   }
 
   function handleCheckoutSuccessAction(action){
     const step=$("#checkoutSuccessStep"),book=bookById(step.dataset.bookId);
     if(action==="copy")return copyPromoCode(step.dataset.giftCode||"");
     closeCheckout();closePricingView();
-    if(action==="read"&&book){if(!$("#detailView").classList.contains("visible"))openDetail(book.id,true);setTimeout(()=>requestRead(book),state.settings.motion?480:0);return}
+    if((action==="read"||action==="rentread")&&book){if(!$("#detailView").classList.contains("visible")||currentBook?.id!==book.id)openDetail(book.id,true);setTimeout(()=>requestRead(book),state.settings.motion?480:0);return}
     if(action==="download"&&book){downloadBookFile(book);return}
+    if(action==="library"){openCollectionPage();return}
     if(action==="browse"){closeDetail?.(true);setLibraryView("all")}
   }
 
@@ -5610,7 +6058,7 @@
       if(checkout?.status==="PAID"){
         const outcome=await finalizeSumupPayment(p,checkout);
         if(!outcome.already||fromReturn){
-          const offer=OFFERS[p.sku];checkoutOffer={...offer,book:outcome.book||null};
+          const offer=OFFERS[p.sku];checkoutOffer={...offer,book:outcome.book||null,bookIds:p.bookIds||offer.bookIds||null,shipping:p.shipping||null};
           fillCheckout(checkoutOffer,outcome.book);
           $("#checkoutOverlay").classList.add("open");$("#checkoutOverlay").setAttribute("aria-hidden","false");
           showCheckoutSuccess(checkoutOffer,outcome);
@@ -6343,7 +6791,7 @@
   function adminOwnedCount(u){return new Set((Array.isArray(u?.deliveredBooks)?u.deliveredBooks:[]).map(x=>Number(x.bookId))).size}
   // Ventes : chaque paiement SumUp est enregistré dans le compte du lecteur (sumupPayments).
   function rebuildAdminSales(){
-    adminPayments=adminUsers.flatMap(u=>(Array.isArray(u.sumupPayments)?u.sumupPayments:[]).map(p=>({...p,uid:u.uid,email:p.email||u.email||"",name:p.name||u.state?.profile?.name||"",createdAt:p.paidAt,processedAt:p.paidAt,status:p.status||"PAID",archived:false})))
+    adminPayments=adminUsers.flatMap(u=>(Array.isArray(u.sumupPayments)?u.sumupPayments:[]).map(p=>({...p,uid:u.uid,email:p.email||u.email||"",name:p.name||u.state?.profile?.name||"",createdAt:p.paidAt,processedAt:p.paidAt,status:p.status||"PAID",archived:false,order:(Array.isArray(u.shopOrders)?u.shopOrders:[]).find(o=>String(o.id)===String(p.id))||null})))
       .sort((a,b)=>timestampToMs(b.paidAt)-timestampToMs(a.paidAt));
   }
   function adminPaymentStatus(payment){
@@ -6455,7 +6903,7 @@
     return [...map.entries()].sort((a,b)=>b[0].localeCompare(a[0]));
   }
   function financeStatusClass(p){const s=adminPaymentStatus(p);return (s.cls==="done"||s.cls==="delivered")?"ok":s.cls==="pending"?"wait":"no"}
-  function financeTransactionType(p){if(p.kind==="book")return `Livre · ${p.bookTitle||p.label||"Livre numérique"}`;if(p.kind==="pass")return p.label||`${planName(p.tier||p.plan)} · ${packById(p.billing).label}`;if(p.kind==="gift")return `Carte cadeau ${planName(p.tier||p.plan)} · 1 an`;return p.label||p.sku||"Paiement"}
+  function financeTransactionType(p){if(p.kind==="book")return `Livre · ${p.bookTitle||p.label||"Livre numérique"}`;if(["bundle","rental","reader"].includes(p.kind))return p.label||p.sku;if(p.kind==="pass")return p.label||`${planName(p.tier||p.plan)} · ${packById(p.billing).label}`;if(p.kind==="gift")return `Carte cadeau ${planName(p.tier||p.plan)} · 1 an`;return p.label||p.sku||"Paiement"}
   function renderFinanceDashboard(){
     const periodPayments=financePeriodPayments(),charges=financeCharges(periodPayments),pending=periodPayments.filter(financePending).reduce((sum,p)=>sum+parseMoney(p.amount),0);
     const recent=adminPayments.filter(p=>!p.archived).slice(0,14);
@@ -6780,6 +7228,7 @@
       :adminStat(activeUsers.length,"Comptes")+adminStat(activeUsers.filter(u=>!adminIsFounderDoc(u)&&adminEffectiveTier(u)===2).length,"PLUS actifs")+adminStat(activeUsers.filter(u=>!adminIsFounderDoc(u)&&adminEffectiveTier(u)===3).length,"MAX actifs")+adminStat(money(monthCa),"Ventes ce mois");
     $$('[data-admin-tab]').forEach(btn=>btn.classList.toggle("active",btn.dataset.adminTab===adminTab));
     const pendingDossiers=adminEligibilityApps.filter(a=>eligibilityStatusMeta(a).cls==="pending").length;
+    const toShip=adminPayments.filter(p=>p.kind==="reader"&&p.order?.status!=="shipped").length,shipBadge=$("#adminShipBadge");if(shipBadge){shipBadge.textContent=toShip?String(toShip):"";shipBadge.hidden=!toShip}
     const badge=$("#adminEligibilityBadge");if(badge){badge.textContent=pendingDossiers?String(pendingDossiers):"";badge.hidden=!pendingDossiers}
     $("#adminSearchInput").style.display=["clients","sales"].includes(adminTab)?"block":"none";
     $("#adminSearchInput").placeholder=adminTab==="sales"?"Rechercher une vente (client, livre, référence)":"Rechercher un compte (nom, e-mail, formule)";
@@ -6795,7 +7244,7 @@
     }
     if(adminTab==="sales"){
       const rows=adminPayments.filter(p=>!q||normalizeSearch(`${p.email||""} ${p.name||""} ${p.label||""} ${p.bookTitle||""} ${p.amount||""} ${p.transactionCode||""} ${p.giftCode||""}`).includes(q));
-      content.innerHTML=rows.length?`<div class="adm-list admin-content-enter">${rows.map(p=>{const st=adminPaymentStatus(p);return `<article class="adm-row adm-sale"><div class="adm-sale-date"><strong>${esc(formatAdminDate(p.paidAt,false))}</strong><span>${esc(new Intl.DateTimeFormat("fr-FR",{hour:"2-digit",minute:"2-digit"}).format(new Date(timestampToMs(p.paidAt)||Date.now())))}</span></div><div class="adm-cell"><strong>${esc(financeTransactionType(p))}</strong><span>${esc(p.name||"Lecteur")} · ${esc(p.email||"—")}</span>${p.giftCode?`<span>Code offert · <b class="mono">${esc(p.giftCode)}</b></span>`:""}</div><div class="adm-cell right"><strong class="adm-amount">${esc(p.amount||"—")}</strong><span class="mono">${esc(p.transactionCode||p.ref||"")}</span></div><span class="adm-pill ${st.cls}">${esc(st.label)}</span></article>`}).join("")}</div>`:`<div class="admin-empty">${q?"Aucune vente ne correspond à cette recherche.":"Aucune vente pour l’instant. Chaque paiement par carte apparaît ici automatiquement."}</div>`;
+      content.innerHTML=rows.length?`<div class="adm-list admin-content-enter">${rows.map(p=>{const st=adminPaymentStatus(p);return `<article class="adm-row adm-sale"><div class="adm-sale-date"><strong>${esc(formatAdminDate(p.paidAt,false))}</strong><span>${esc(new Intl.DateTimeFormat("fr-FR",{hour:"2-digit",minute:"2-digit"}).format(new Date(timestampToMs(p.paidAt)||Date.now())))}</span></div><div class="adm-cell"><strong>${esc(financeTransactionType(p))}</strong><span>${esc(p.name||"Lecteur")} · ${esc(p.email||"—")}</span>${p.giftCode?`<span>Code offert · <b class="mono">${esc(p.giftCode)}</b></span>`:""}${p.bookTitles?.length&&p.kind!=="book"&&p.kind!=="reader"?`<span>${esc(p.bookTitles.join(" · "))}</span>`:""}${p.kind==="reader"?`<span class="adm-ship">📦 ${esc(shippingText(p.shipping||p.order?.shipping))}${(p.shipping||p.order?.shipping)?.phone?` · ${esc((p.shipping||p.order?.shipping).phone)}`:""}</span>`:""}</div><div class="adm-cell right"><strong class="adm-amount">${esc(p.amount||"—")}</strong><span class="mono">${esc(p.transactionCode||p.ref||"")}</span></div>${p.kind==="reader"?(p.order?.status==="shipped"?`<span class="adm-pill done">Expédiée</span>`:`<button class="adm-btn primary" type="button" data-admin-ship="${esc(p.uid)}" data-order-id="${esc(p.id)}">Marquer expédiée</button>`):`<span class="adm-pill ${st.cls}">${esc(st.label)}</span>`}</article>`}).join("")}</div>`:`<div class="admin-empty">${q?"Aucune vente ne correspond à cette recherche.":"Aucune vente pour l’instant. Chaque paiement par carte apparaît ici automatiquement."}</div>`;
       return;
     }
     const rows=activeUsers.filter(u=>!q||normalizeSearch(`${u.state?.profile?.name||u.name||""} ${u.email||""} ${adminPlanLabel(u)}`).includes(q));
@@ -6866,6 +7315,13 @@
     try{await firebaseServices.updateDoc(firebaseServices.doc(firebaseServices.db,"users",uid),update);toast(delta>0?"Ticket offert":"Ticket retiré")}
     catch(err){console.error(err);toast("Modification refusée par Firestore")}
   }
+  async function adminMarkShipped(uid,orderId){
+    if(!isFounder())return;const user=adminUsers.find(u=>u.uid===uid);if(!user)return;
+    if(!confirm("Confirmer que la liseuse a bien été expédiée ?"))return;
+    const now=Date.now(),orders=(Array.isArray(user.shopOrders)?user.shopOrders:[]).map(o=>String(o.id)===String(orderId)?{...o,status:"shipped",shippedAt:now}:o);
+    try{await firebaseServices.updateDoc(firebaseServices.doc(firebaseServices.db,"users",uid),{shopOrders:orders,updatedAt:now});user.shopOrders=orders;rebuildAdminSales();adminScheduleRender();toast("Commande marquée expédiée")}
+    catch(err){console.error(err);toast("Modification refusée par Firestore")}
+  }
   async function adminArchive(kind,id,archived){
     if(!isFounder()||kind!=="user")return;const item=adminUsers.find(x=>x.uid===id);if(!item)return;if(adminIsFounderDoc(item))return toast("Le compte administrateur ne peut pas être archivé");const prev=!!item.archived;item.archived=archived;adminScheduleRender();
     try{await firebaseServices.updateDoc(firebaseServices.doc(firebaseServices.db,"users",id),{archived,archivedAt:archived?Date.now():null,archivedBy:FOUNDER_EMAIL,updatedAt:Date.now()});toast(archived?"Compte archivé":"Compte restauré")}catch(err){item.archived=prev;console.error(err);toast("Archivage refusé par Firestore");adminScheduleRender()}
@@ -6880,6 +7336,7 @@
   async function handleAdminContentClick(e){
     const t=e.target.closest("button");if(!t)return;
     if(t.dataset.adminAccess)return openAdminAccessModal(t.dataset.adminAccess);
+    if(t.dataset.adminShip)return adminMarkShipped(t.dataset.adminShip,t.dataset.orderId);
     if(t.dataset.adminTicket)return adminAdjustTickets(t.dataset.adminUid,Number(t.dataset.adminTicket));
     if(t.dataset.eligibilityAction&&t.dataset.eligibilityId)return adminProcessEligibility(t.dataset.eligibilityId,t.dataset.eligibilityAction);
     if(t.dataset.adminArchiveUser)return adminArchive("user",t.dataset.adminArchiveUser,true);
@@ -6966,6 +7423,7 @@
       ${pendingPurchaseMarkup()}
       ${deliveredBooksMarkup()}
       ${membershipMarkup()}
+      ${shopActivityMarkup()}
       <div class="profile-view-actions">
         <button class="edit-profile-btn" id="editProfileBtn"><svg viewBox="0 0 24 24"><path d="m4 20 4.2-1 10-10-3.2-3.2-10 10L4 20Z"></path><path d="m13.8 7 3.2 3.2"></path></svg>Modifier le profil</button>
         <button class="member-card-btn" id="memberCardBtn" aria-label="Créer la carte de membre" title="Carte de membre">
@@ -7044,6 +7502,7 @@
       $("#profileSigninBtn")?.addEventListener("click",()=>{closeDrawer();openAuthView("login")});
       $("#profileSignoutBtn")?.addEventListener("click",performSignOut);
       $("#membershipUpgradeBtn")?.addEventListener("click",()=>{closeDrawer();openPricingView(null)});
+      $$("[data-rental-open]").forEach(b=>b.addEventListener("click",()=>{closeDrawer();openDetail(Number(b.dataset.rentalOpen),true)}));
       $("#renewalContinueBtn")?.addEventListener("click",()=>{state.renewalNotice={show:false,expiredAt:null,previousTier:1};saveState();closeDrawer();openPricingView(null,"renewal")});
       $("#memberCardBtn")?.addEventListener("click",()=>{closeDrawer();openMemberCardPopup()});
       $("#adminPanelBtn")?.addEventListener("click",()=>{closeDrawer();openAdminView()});
@@ -7239,7 +7698,16 @@
   $("#unlockClose").addEventListener("click",()=>closeUnlockSheet());
   $("#unlockOverlay").addEventListener("click",e=>{if(e.target===$("#unlockOverlay"))closeUnlockSheet()});
   $("#unlockTicketBtn").addEventListener("click",confirmUnlockWithTicket);
-  $("#unlockBuyBtn").addEventListener("click",()=>{const book=unlockContext?.book;if(book)openCheckout(OFFERS.book,book)});
+  $("#unlockBuyBtn").addEventListener("click",()=>{const book=unlockContext?.book;if(book)openCheckout(promoOfferFor(book),book)});
+  $("#unlockRentBtn").addEventListener("click",()=>{const book=unlockContext?.book;if(book)openCheckout(OFFERS.rent_1,book,{bookIds:[book.id]})});
+  $("#shipNextBtn").addEventListener("click",submitShipping);
+  $("#shipEditBtn").addEventListener("click",editShipping);
+  $("#checkoutShipping").addEventListener("keydown",e=>{if(e.key==="Enter"&&e.target.tagName==="INPUT"){e.preventDefault();submitShipping()}});
+  $("#rentPickerClose").addEventListener("click",closeRentPicker);
+  $("#rentPickerOverlay").addEventListener("click",e=>{if(e.target===$("#rentPickerOverlay"))closeRentPicker()});
+  $("#rentPickerGrid").addEventListener("click",e=>{const b=e.target.closest("[data-rent-pick]");if(b)toggleRentPick(Number(b.dataset.rentPick))});
+  $("#rentPickerSearch").addEventListener("input",e=>{if(rentPicker){rentPicker.q=e.target.value;renderRentPickerGrid()}});
+  $("#rentPickerNext").addEventListener("click",confirmRentPicker);
   $("#unlockPlansBtn").addEventListener("click",()=>{const book=unlockContext?.book||null;closeUnlockSheet();closeCollectionPage();openPricingView(book)});
   window.addEventListener("keydown",e=>{if(e.key==="Escape"&&document.getElementById("collectionOverlay"))closeCollectionPage()});
   $("#checkoutPromoApply").addEventListener("click",()=>redeemPromoCode($("#checkoutPromoInput").value,checkoutOffer?.book||null,"checkout"));
@@ -7266,6 +7734,7 @@
       if($("#adminView").classList.contains("open"))return closeAdminView();
       if($("#checkoutOverlay").classList.contains("open"))return closeCheckout();
       if($("#unlockOverlay").classList.contains("open"))return closeUnlockSheet();
+      if($("#rentPickerOverlay").classList.contains("open"))return closeRentPicker();
       if($("#pricingView").classList.contains("open"))return closePricingView();
       if($("#memberOverlay").classList.contains("open"))return closeMemberCardPopup();
       if($("#audioView").classList.contains("visible"))return closeAudioReader(true);
