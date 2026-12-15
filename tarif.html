@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#050505">
   <title>PROMET — Tarif</title>
-  <meta name="description" content="Découvrez les quatre formules PROMET : Essentiel mensuel ou annuel, Cercle mensuel ou annuel.">
+  <meta name="description" content="Les formules PROMET : FREE gratuit, PLUS à 4,00 € (1 mois) ou 36,57 € (1 an), MAX à 9,99 € (1 mois) ou 99,99 € (1 an). Paiement unique, sans abonnement, avec des tickets pour posséder vos livres.">
   <style>
     :root{
       --black:#050505;--ink:#111;--paper:#f5f2ec;--gold:#b18a52;--gold2:#d7b77c;
@@ -79,12 +79,21 @@
     .section-head h2{margin:0;font-family:Georgia,"Times New Roman",serif;font-size:clamp(40px,4.6vw,64px);line-height:.98;letter-spacing:-.043em;font-weight:500}
     .section-head p{margin:0;color:#6b655e;font-size:16px;line-height:1.6;max-width:520px}
     .compare-table{border-top:1px solid rgba(17,17,17,.14)}
-    .compare-row{display:grid;grid-template-columns:minmax(220px,1.35fr) 1fr 1fr;border-bottom:1px solid rgba(17,17,17,.10);min-height:68px;align-items:stretch}
+    .compare-row{display:grid;grid-template-columns:minmax(200px,1.25fr) 1fr 1fr 1fr;border-bottom:1px solid rgba(17,17,17,.10);min-height:68px;align-items:stretch}
     .compare-row>div{padding:19px 20px;display:flex;align-items:center}
     .compare-row>div+div{border-left:1px solid rgba(17,17,17,.08);justify-content:center;text-align:center}
     .compare-row.head{min-height:58px;font-size:12px;font-weight:840;letter-spacing:.1em;text-transform:uppercase;color:#746d65;background:#faf9f7}
     .compare-label{font-size:14px;font-weight:700}.compare-value{font-size:14px;color:#3f3b36}
     .yes{font-weight:850;color:#111}.muted-value{color:#9b958d}
+
+    .tickets{padding:92px 0 96px;background:#fff;color:#111;border-bottom:1px solid rgba(17,17,17,.09)}
+    .tickets .section-head p strong{color:#111}
+    .tickets-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(17,17,17,.14)}
+    .ticket-step{padding:30px 30px 6px 0;min-width:0}
+    .ticket-step+.ticket-step{padding-left:30px;border-left:1px solid rgba(17,17,17,.10)}
+    .ticket-num{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8b693b;font-weight:840;margin-bottom:14px}
+    .ticket-step h3{margin:0 0 12px;font-family:Georgia,"Times New Roman",serif;font-size:27px;line-height:1.06;letter-spacing:-.03em;font-weight:500}
+    .ticket-step p{margin:0;color:#6b655e;font-size:15px;line-height:1.6}
 
     .free-strip{background:#0a0a0a;color:#fff;padding:82px 0}
     .free-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:80px;align-items:center}
@@ -113,6 +122,7 @@
       .price-index-inner{grid-template-columns:repeat(2,1fr)}
       .price-index-item:nth-child(3){border-left:1px solid rgba(17,17,17,.09);border-top:1px solid rgba(17,17,17,.09)}
       .price-index-item:nth-child(4){border-top:1px solid rgba(17,17,17,.09)}
+      .tickets-grid{grid-template-columns:1fr}.ticket-step,.ticket-step+.ticket-step{padding:26px 0 24px;border-left:0}.ticket-step+.ticket-step{border-top:1px solid rgba(17,17,17,.10)}
       .plan-section{grid-template-columns:1fr;min-height:0}
       .plan-section.reverse .plan-media,.plan-section.reverse .plan-copy{order:initial}
       .plan-media{min-height:54vw;max-height:620px}
@@ -128,13 +138,13 @@
       .plan-title{font-size:46px}.plan-intro{font-size:16px;margin-bottom:28px}
       .choices{grid-template-columns:1fr}.choice+ .choice{border-left:0;border-top:1px solid rgba(17,17,17,.12)}
       .choice-meta{min-height:0}.compare{padding:70px 0}.section-head{margin-bottom:30px}
-      .compare-row{grid-template-columns:1.25fr .8fr .8fr}.compare-row>div{padding:16px 9px;font-size:12px}
+      .compare-row{grid-template-columns:1.1fr .8fr .8fr .8fr}.compare-row>div{padding:16px 9px;font-size:12px}
       .free-strip{padding:64px 0}.free-point{font-size:13px;align-items:flex-start}.footer-grid{grid-template-columns:1fr}
-      .bottom-note{padding:54px 0 58px}
+      .bottom-note{padding:54px 0 58px}.tickets{padding:66px 0 60px}.ticket-step h3{font-size:24px}
     }
     @media(max-width:430px){
       .price-index-inner{grid-template-columns:1fr}.price-index-item{border-left:1px solid rgba(17,17,17,.09);border-top:1px solid rgba(17,17,17,.09)}.price-index-item:first-child{border-top:0}
-      .compare{overflow-x:auto}.compare-table{min-width:520px}
+      .compare{overflow-x:auto}.compare-table{min-width:560px}
     }
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.choice-btn{transition:none}}
   </style>
@@ -149,84 +159,98 @@
         <h1>Un prix simple.<br><em>Votre rythme.</em></h1>
       </div>
       <div>
-        <p class="hero-copy">Deux niveaux d’accès, chacun disponible au mois ou à l’année. Choisissez Essentiel pour lire régulièrement, ou Cercle pour ouvrir tout le catalogue sans limite.</p>
+        <p class="hero-copy">Trois formules. FREE pour commencer, PLUS pour construire votre bibliothèque, MAX pour ouvrir tout le catalogue sans limite. Les pass PLUS et MAX existent pour 1 mois ou pour 1 an.</p>
         <div class="hero-note">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 8l7-5 7 5M5 16l7 5 7-5"/></svg>
-          <span><strong>Aucun renouvellement automatique.</strong><br>À l’échéance, PROMET vous rappelle simplement que votre accès arrive à son terme. Vous décidez si vous continuez.</span>
+          <span><strong>Pas d’abonnement, aucun prélèvement automatique.</strong><br>Vous payez une seule fois par carte, directement dans l’application, et votre accès est immédiat. À l’échéance, le pass s’arrête de lui-même : vous décidez si vous continuez.</span>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="price-index" aria-label="Résumé des quatre formules">
+  <section class="price-index" aria-label="Résumé des pass PLUS et MAX">
     <div class="wrap price-index-inner">
-      <div class="price-index-item"><div class="price-index-name">Essentiel · mensuel</div><div class="price-index-price">4,00 €</div><div class="price-index-sub">par mois</div></div>
-      <div class="price-index-item"><div class="price-index-name">Essentiel · annuel</div><div class="price-index-price">36,57 €</div><div class="price-index-sub">soit 3,05 € / mois</div></div>
-      <div class="price-index-item"><div class="price-index-name">Cercle · mensuel</div><div class="price-index-price">9,99 €</div><div class="price-index-sub">par mois</div></div>
-      <div class="price-index-item"><div class="price-index-name">Cercle · annuel</div><div class="price-index-price">99,99 €</div><div class="price-index-sub">soit 8,33 € / mois</div></div>
+      <div class="price-index-item"><div class="price-index-name">PLUS · 1 mois</div><div class="price-index-price">4,00 €</div><div class="price-index-sub">paiement unique</div></div>
+      <div class="price-index-item"><div class="price-index-name">PLUS · 1 an</div><div class="price-index-price">36,57 €</div><div class="price-index-sub">soit 3,05 € / mois</div></div>
+      <div class="price-index-item"><div class="price-index-name">MAX · 1 mois</div><div class="price-index-price">9,99 €</div><div class="price-index-sub">paiement unique</div></div>
+      <div class="price-index-item"><div class="price-index-name">MAX · 1 an</div><div class="price-index-price">99,99 €</div><div class="price-index-sub">soit 8,33 € / mois</div></div>
     </div>
   </section>
 
-  <section class="plan-section" id="essentiel">
-    <div class="plan-media" aria-label="Présentation vidéo Essentiel">
+  <section class="tickets" id="tickets" aria-labelledby="ticketsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="ticketsTitle">Un ticket.<br>Un livre à vous.</h2>
+        <p>Chaque formule vous donne des tickets tous les mois : 1 en FREE, 5 en PLUS, 10 en MAX. Un ticket ne s’use pas en lisant : il vous fait <strong>posséder</strong> un livre.</p>
+      </div>
+      <div class="tickets-grid">
+        <article class="ticket-step"><div class="ticket-num">01 · Choisir</div><h3>Le livre de votre choix.</h3><p>Sur la fiche d’un livre, utilisez un ticket pour le débloquer. N’importe quel titre du catalogue, sans restriction.</p></article>
+        <article class="ticket-step"><div class="ticket-num">02 · Posséder</div><h3>Dans votre Bibliothèque, pour toujours.</h3><p>Le livre vous appartient : vous le lisez, l’écoutez lorsque l’audio existe et téléchargez son PDF, même après la fin de votre pass.</p></article>
+        <article class="ticket-step"><div class="ticket-num">03 · Renouveler</div><h3>De nouveaux tickets chaque mois.</h3><p>Vos tickets se renouvellent tous les mois pendant votre pass. Les tickets non utilisés ne sont pas reportés : choisissez vos livres avant la fin du mois.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="plan-section" id="plus">
+    <div class="plan-media" aria-label="Présentation vidéo PLUS">
       <video src="essentiel.mp4" autoplay muted loop playsinline preload="metadata"></video>
     </div>
     <div class="plan-copy">
       <div class="plan-copy-inner">
-        <div class="plan-label">PROMET ESSENTIEL</div>
-        <h2 class="plan-title">Cinq livres.<br>Chaque mois.</h2>
-        <p class="plan-intro">La formule pensée pour celles et ceux qui veulent une vraie bibliothèque de lecture sans payer pour de l’illimité dont ils n’ont pas besoin.</p>
+        <div class="plan-label">PROMET PLUS</div>
+        <h2 class="plan-title">Cinq livres.<br>À vous, chaque mois.</h2>
+        <p class="plan-intro">La formule pensée pour celles et ceux qui veulent construire une vraie bibliothèque, livre après livre, sans payer pour de l’illimité dont ils n’ont pas besoin.</p>
         <ul class="plan-features">
-          <li><span class="check"><svg viewBox="0 0 16 16"><path d="m3 8 3 3 7-7"/></svg></span><span><strong>5 crédits de lecture chaque mois</strong> pour choisir vos cinq livres.</span></li>
-          <li><span class="check"><svg viewBox="0 0 16 16"><path d="m3 8 3 3 7-7"/></svg></span><span>Lecture et livre audio inclus pour les ouvrages choisis lorsqu’un audio est disponible.</span></li>
+          <li><span class="check"><svg viewBox="0 0 16 16"><path d="m3 8 3 3 7-7"/></svg></span><span><strong>5 tickets chaque mois</strong> : cinq livres de votre choix, à vous pour toujours.</span></li>
+          <li><span class="check"><svg viewBox="0 0 16 16"><path d="m3 8 3 3 7-7"/></svg></span><span>Lecture et livre audio de tous les livres que vous possédez, lorsqu’un audio est disponible.</span></li>
           <li><span class="check"><svg viewBox="0 0 16 16"><path d="m3 8 3 3 7-7"/></svg></span><span>Sans publicité, avec progression de lecture et profil synchronisés.</span></li>
         </ul>
         <div class="choices">
           <article class="choice">
-            <div class="choice-period">Mensuel</div>
-            <div class="choice-price"><strong>4,00 €</strong><span>/ mois</span></div>
-            <div class="choice-meta">5 livres chaque mois.<br>Pas de PDF offert.</div>
-            <a class="choice-btn" href="app.html">Choisir Essentiel mensuel <svg viewBox="0 0 24 24"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
+            <div class="choice-period">1 mois</div>
+            <div class="choice-price"><strong>4,00 €</strong><span>paiement unique</span></div>
+            <div class="choice-meta">5 tickets pour le mois.<br>Sans renouvellement automatique.</div>
+            <a class="choice-btn" href="app.html#offres">Choisir PLUS 1 mois <svg viewBox="0 0 24 24"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
           </article>
           <article class="choice annual">
-            <div class="choice-period">Annuel</div>
-            <div class="choice-price"><strong>36,57 €</strong><span>/ an</span></div>
-            <div class="choice-meta">Soit 3,05 € / mois.<br>1 édition PDF au choix offerte.</div>
+            <div class="choice-period">1 an</div>
+            <div class="choice-price"><strong>36,57 €</strong><span>paiement unique</span></div>
+            <div class="choice-meta">Soit 3,05 € / mois.<br>5 tickets chaque mois, pendant 12 mois.</div>
             <div class="choice-save">ÉCONOMISEZ 24 %</div>
-            <a class="choice-btn" href="app.html">Choisir Essentiel annuel <svg viewBox="0 0 24 24"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
+            <a class="choice-btn" href="app.html#offres">Choisir PLUS 1 an <svg viewBox="0 0 24 24"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
           </article>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="plan-section reverse" id="cercle">
-    <div class="plan-media" aria-label="Présentation vidéo Cercle">
+  <section class="plan-section reverse" id="max">
+    <div class="plan-media" aria-label="Présentation vidéo MAX">
       <video src="cercle.mp4" autoplay muted loop playsinline preload="metadata"></video>
     </div>
     <div class="plan-copy">
       <div class="plan-copy-inner">
-        <div class="plan-label">PROMET CERCLE</div>
-        <h2 class="plan-title">Tout ouvrir.<br>Sans compter.</h2>
-        <p class="plan-intro">Pour les lecteurs qui veulent parcourir PROMET librement : aucun crédit, aucune limite mensuelle, aucune hésitation avant d’ouvrir un livre.</p>
+        <div class="plan-label">PROMET MAX</div>
+        <h2 class="plan-title">Tout ouvrir.<br>Et garder.</h2>
+        <p class="plan-intro">Pour les lecteurs qui veulent parcourir PROMET librement : tout le catalogue en lecture et en audio, sans limite, et dix livres à garder pour toujours chaque mois.</p>
         <ul class="plan-features">
-          <li><span class="check"><svg viewBox="0 0 16 16"><path d="m3 8 3 3 7-7"/></svg></span><span><strong>Lecture illimitée de tout le catalogue</strong>, sans système de crédits.</span></li>
-          <li><span class="check"><svg viewBox="0 0 16 16"><path d="m3 8 3 3 7-7"/></svg></span><span>Livres audio illimités lorsqu’ils sont disponibles.</span></li>
-          <li><span class="check"><svg viewBox="0 0 16 16"><path d="m3 8 3 3 7-7"/></svg></span><span>Sans publicité. Les téléchargements PDF supplémentaires restent disponibles à l’achat séparément.</span></li>
+          <li><span class="check"><svg viewBox="0 0 16 16"><path d="m3 8 3 3 7-7"/></svg></span><span><strong>Lecture et audio illimités de tout le catalogue</strong> pendant toute la durée de votre pass.</span></li>
+          <li><span class="check"><svg viewBox="0 0 16 16"><path d="m3 8 3 3 7-7"/></svg></span><span><strong>10 tickets chaque mois</strong> pour garder vos livres préférés pour toujours, PDF compris.</span></li>
+          <li><span class="check"><svg viewBox="0 0 16 16"><path d="m3 8 3 3 7-7"/></svg></span><span>Sans publicité. Le téléchargement PDF reste réservé aux livres que vous possédez.</span></li>
         </ul>
         <div class="choices">
           <article class="choice">
-            <div class="choice-period">Mensuel</div>
-            <div class="choice-price"><strong>9,99 €</strong><span>/ mois</span></div>
-            <div class="choice-meta">Lecture et audio illimités.<br>Pas de PDF offert.</div>
-            <a class="choice-btn" href="app.html">Choisir Cercle mensuel <svg viewBox="0 0 24 24"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
+            <div class="choice-period">1 mois</div>
+            <div class="choice-price"><strong>9,99 €</strong><span>paiement unique</span></div>
+            <div class="choice-meta">Illimité + 10 tickets pour le mois.<br>Sans renouvellement automatique.</div>
+            <a class="choice-btn" href="app.html#offres">Choisir MAX 1 mois <svg viewBox="0 0 24 24"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
           </article>
           <article class="choice annual">
-            <div class="choice-period">Annuel</div>
-            <div class="choice-price"><strong>99,99 €</strong><span>/ an</span></div>
-            <div class="choice-meta">Soit 8,33 € / mois.<br>1 édition PDF au choix offerte.</div>
+            <div class="choice-period">1 an</div>
+            <div class="choice-price"><strong>99,99 €</strong><span>paiement unique</span></div>
+            <div class="choice-meta">Soit 8,33 € / mois.<br>10 tickets chaque mois, pendant 12 mois.</div>
             <div class="choice-save">ÉCONOMISEZ 17 %</div>
-            <a class="choice-btn" href="app.html">Choisir Cercle annuel <svg viewBox="0 0 24 24"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
+            <a class="choice-btn" href="app.html#offres">Choisir MAX 1 an <svg viewBox="0 0 24 24"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
           </article>
         </div>
       </div>
@@ -236,16 +260,18 @@
   <section class="compare">
     <div class="wrap">
       <div class="section-head">
-        <h2>Essentiel ou Cercle&nbsp;?</h2>
-        <p>Le choix tient surtout à votre rythme de lecture. Essentiel fixe un cadre de cinq livres par mois. Cercle enlève cette limite et ouvre tout le catalogue.</p>
+        <h2>FREE, PLUS ou MAX&nbsp;?</h2>
+        <p>Le choix tient surtout à votre rythme de lecture. PLUS vous fait posséder cinq livres par mois. MAX ouvre tout le catalogue et vous en fait garder dix.</p>
       </div>
-      <div class="compare-table" role="table" aria-label="Comparaison Essentiel et Cercle">
-        <div class="compare-row head" role="row"><div role="columnheader">Fonction</div><div role="columnheader">Essentiel</div><div role="columnheader">Cercle</div></div>
-        <div class="compare-row" role="row"><div class="compare-label" role="cell">Lecture</div><div class="compare-value" role="cell">5 livres / mois</div><div class="compare-value yes" role="cell">Illimitée</div></div>
-        <div class="compare-row" role="row"><div class="compare-label" role="cell">Livres audio</div><div class="compare-value" role="cell">Pour vos livres du mois</div><div class="compare-value yes" role="cell">Illimités</div></div>
-        <div class="compare-row" role="row"><div class="compare-label" role="cell">Publicité</div><div class="compare-value yes" role="cell">Aucune</div><div class="compare-value yes" role="cell">Aucune</div></div>
-        <div class="compare-row" role="row"><div class="compare-label" role="cell">PDF offert avec l’annuel</div><div class="compare-value yes" role="cell">1 édition</div><div class="compare-value yes" role="cell">1 édition</div></div>
-        <div class="compare-row" role="row"><div class="compare-label" role="cell">Renouvellement automatique</div><div class="compare-value muted-value" role="cell">Non</div><div class="compare-value muted-value" role="cell">Non</div></div>
+      <div class="compare-table" role="table" aria-label="Comparaison FREE, PLUS et MAX">
+        <div class="compare-row head" role="row"><div role="columnheader">Fonction</div><div role="columnheader">FREE</div><div role="columnheader">PLUS</div><div role="columnheader">MAX</div></div>
+        <div class="compare-row" role="row"><div class="compare-label" role="cell">Prix</div><div class="compare-value" role="cell">0 €</div><div class="compare-value" role="cell">4,00 € · 1 mois<br>36,57 € · 1 an</div><div class="compare-value" role="cell">9,99 € · 1 mois<br>99,99 € · 1 an</div></div>
+        <div class="compare-row" role="row"><div class="compare-label" role="cell">Lecture et audio</div><div class="compare-value" role="cell">Livres FREE + livres possédés</div><div class="compare-value" role="cell">Livres FREE + livres possédés</div><div class="compare-value yes" role="cell">Tout le catalogue, illimité</div></div>
+        <div class="compare-row" role="row"><div class="compare-label" role="cell">Tickets chaque mois</div><div class="compare-value" role="cell">1</div><div class="compare-value yes" role="cell">5</div><div class="compare-value yes" role="cell">10</div></div>
+        <div class="compare-row" role="row"><div class="compare-label" role="cell">Livres débloqués avec un ticket</div><div class="compare-value yes" role="cell">À vous pour toujours</div><div class="compare-value yes" role="cell">À vous pour toujours</div><div class="compare-value yes" role="cell">À vous pour toujours</div></div>
+        <div class="compare-row" role="row"><div class="compare-label" role="cell">Téléchargement PDF</div><div class="compare-value" role="cell">Livres FREE + livres possédés</div><div class="compare-value" role="cell">Livres FREE + livres possédés</div><div class="compare-value" role="cell">Livres FREE + livres possédés</div></div>
+        <div class="compare-row" role="row"><div class="compare-label" role="cell">Publicité</div><div class="compare-value muted-value" role="cell">Oui</div><div class="compare-value yes" role="cell">Aucune</div><div class="compare-value yes" role="cell">Aucune</div></div>
+        <div class="compare-row" role="row"><div class="compare-label" role="cell">Renouvellement automatique</div><div class="compare-value muted-value" role="cell">—</div><div class="compare-value muted-value" role="cell">Non</div><div class="compare-value muted-value" role="cell">Non</div></div>
       </div>
     </div>
   </section>
@@ -254,17 +280,18 @@
     <div class="wrap free-grid">
       <div>
         <h2 class="free-title">Vous pouvez aussi commencer gratuitement.</h2>
-        <p class="free-copy">Le compte Free reste à 0,00 €. Il donne accès aux livres marqués FREE, à leur lecture et à leur audio lorsqu’il est disponible. Les étudiants et demandeurs d’emploi peuvent également demander 6 mois d’Essentiel offerts sur justificatifs.</p>
+        <p class="free-copy">Le compte FREE reste à 0,00 €. Il donne accès aux livres marqués FREE, à leur lecture et à leur audio lorsqu’il est disponible, et vous offre 1 ticket par mois pour débloquer pour toujours le livre de votre choix. Les étudiants et demandeurs d’emploi peuvent également demander 6 mois de PLUS offerts sur justificatifs.</p>
         <div class="free-actions">
-          <a class="btn" href="app.html">Ouvrir PROMET</a>
+          <a class="btn" href="app.html#offres">Ouvrir PROMET</a>
           <a class="btn ghost" href="obtenir-gratuitement.html">Voir l’accès gratuit 6 mois</a>
         </div>
       </div>
       <div class="free-points">
-        <div class="free-point"><strong>Free</strong><span>0,00 €</span></div>
+        <div class="free-point"><strong>FREE</strong><span>0,00 €</span></div>
         <div class="free-point"><strong>Livres FREE</strong><span>lecture + audio disponible</span></div>
+        <div class="free-point"><strong>Tickets</strong><span>1 par mois, livre à vous pour toujours</span></div>
         <div class="free-point"><strong>Publicité</strong><span>oui</span></div>
-        <div class="free-point"><strong>Étudiant / demandeur d’emploi</strong><span>6 mois Essentiel offerts sur justificatifs</span></div>
+        <div class="free-point"><strong>Étudiant / demandeur d’emploi</strong><span>6 mois de PLUS offerts sur justificatifs</span></div>
       </div>
     </div>
   </section>
@@ -272,7 +299,7 @@
   <section class="bottom-note">
     <div class="wrap">
       <strong>Vous préférez acheter à l’unité&nbsp;?</strong>
-      <p>Un livre peut aussi être acheté séparément dans PROMET pour 2,99 €, avec son livre audio lorsqu’il est disponible. Vous n’êtes donc jamais obligé de prendre un abonnement pour commencer.</p>
+      <p>Chaque livre s’achète aussi séparément dans PROMET pour <b>2,99 €</b>. Il est à vous pour toujours : lecture, livre audio lorsqu’il est disponible et téléchargement du PDF. Paiement par carte bancaire dans l’application, accès immédiat. Vous n’êtes donc jamais obligé de prendre un pass pour commencer.</p>
     </div>
   </section>
 </main>

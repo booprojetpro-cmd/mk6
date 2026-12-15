@@ -32,6 +32,9 @@ service cloud.firestore {
     }
 
     // ---------- Comptes lecteurs ----------
+    // Formules : tier 1 = FREE, tier 2 = PLUS, tier 3 = MAX.
+    // Un accès payé par carte est enregistré dans paidAccess, chaque paiement dans sumupPayments,
+    // les livres possédés dans deliveredBooks (champs du lecteur, non listés dans adminKeys).
     // Champs d'abonnement et d'administration : jamais modifiables librement par le lecteur.
     function adminKeys() {
       return ['tier', 'adminManaged', 'membershipStartedAt', 'membershipExpiresAt',
@@ -71,7 +74,7 @@ service cloud.firestore {
     }
     function promoGrantMatches(p) {
       return p.get('reward', 'subscription') != 'book'
-        && request.resource.data.tier == (p.get('plan', '') == 'circle' ? 3 : 2)
+        && request.resource.data.tier == (p.get('plan', '') in ['circle', 'max'] ? 3 : 2)
         && request.resource.data.membershipExpiresAt is number
         && request.resource.data.membershipExpiresAt <= now() + promoMaxMs(p);
     }
@@ -108,10 +111,35 @@ service cloud.firestore {
         && (!(p.get('validUntil', null) is number) || now() < p.get('validUntil', 0));
     }
 
+    // Carte cadeau achetée dans l'app : le code est réservé inactif avant le paiement…
+    function giftReservation(code) {
+      let d = request.resource.data;
+      return signedIn()
+        && code.matches('^CADEAU-(PLUS|MAX)-[A-Z0-9]+$')
+        && d.code == code
+        && d.gift == true && d.active == false && d.pendingPayment == true
+        && d.createdBy == request.auth.uid
+        && d.reward == 'subscription' && d.plan in ['essential', 'circle']
+        && d.durationUnit == 'years' && d.durationValue == 1
+        && d.maxUses == 1 && d.usedCount == 0 && d.get('archived', false) == false;
+    }
+    // … puis activé par son acheteur une fois le paiement confirmé.
+    function giftActivation() {
+      return signedIn()
+        && resource.data.get('gift', false) == true
+        && resource.data.get('createdBy', '') == request.auth.uid
+        && resource.data.active == false
+        && request.resource.data.active == true
+        && request.resource.data.pendingPayment == false
+        && changed().hasOnly(['active', 'pendingPayment', 'paymentId', 'paidAt']);
+    }
+
     match /promoCodes/{code} {
       allow get: if signedIn();
-      allow list, create, delete: if isFounder();
+      allow list, delete: if isFounder();
+      allow create: if isFounder() || giftReservation(code);
       allow update: if isFounder()
+        || giftActivation()
         || (signedIn()
             && changed().hasOnly(['usedCount', 'lastUsedAt', 'lastUsedBy', 'lastUsedEmail'])
             && request.resource.data.usedCount == resource.data.get('usedCount', 0) + 1
@@ -150,16 +178,6 @@ service cloud.firestore {
     // ---------- Admin uniquement ----------
     match /financeStatements/{id} {
       allow read, write: if isFounder();
-    }
-
-    // ---------- Statistiques de visite (écriture anonyme possible, lecture admin) ----------
-    match /analyticsVisits/{id} {
-      allow create: if (request.resource.data.uid == null
-                        || (signedIn() && request.resource.data.uid == request.auth.uid))
-        && request.resource.data.keys().hasOnly(['createdAt', 'sessionId', 'uid', 'email', 'lat', 'lng',
-             'city', 'region', 'country', 'countryCode', 'path', 'referrerHost', 'device'])
-        && request.resource.data.path is string && request.resource.data.path.size() < 300;
-      allow read, update, delete: if isFounder();
     }
 
     // Tout le reste est fermé.
