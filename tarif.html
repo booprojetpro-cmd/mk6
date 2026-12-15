@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#050505">
   <title>PROMET — Tarif</title>
-  <meta name="description" content="Les formules PROMET : FREE gratuit, PLUS à 4,00 € (1 mois) ou 36,57 € (1 an), MAX à 9,99 € (1 mois) ou 99,99 € (1 an). Paiement unique, sans abonnement, avec des tickets pour posséder vos livres.">
+  <meta name="description" content="Les formules PROMET : FREE gratuit, PLUS dès 3,99 € par mois et MAX dès 7,49 € par mois avec le pack 10 ans. Packs de 1 semaine, 1 mois, 1 an, 5 ans ou 10 ans, paiement unique, sans abonnement, avec des tickets pour posséder vos livres.">
   <style>
     :root{
       --black:#050505;--ink:#111;--paper:#f5f2ec;--gold:#b18a52;--gold2:#d7b77c;
@@ -43,6 +43,7 @@
     .price-index-item:first-child{border-left:1px solid rgba(17,17,17,.09)}
     .price-index-name{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#77716a;font-weight:820;margin-bottom:8px}
     .price-index-price{font-size:27px;letter-spacing:-.035em;font-weight:820}
+    .price-index-price small{font-size:.52em;letter-spacing:0;font-weight:700;color:#5f5952}
     .price-index-sub{font-size:12px;color:#8c867e;margin-top:3px}
 
     .plan-section{position:relative;display:grid;grid-template-columns:1fr 1fr;min-height:660px;background:#f6f3ee;border-bottom:1px solid rgba(17,17,17,.10)}
@@ -60,15 +61,22 @@
     .check{width:20px;height:20px;border:1px solid rgba(17,17,17,.19);border-radius:50%;display:grid;place-items:center;margin-top:1px}
     .check svg{width:11px;height:11px;stroke:#111;fill:none;stroke-width:2.1}
 
-    .choices{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid rgba(17,17,17,.12);border-bottom:1px solid rgba(17,17,17,.12)}
-    .choice{padding:25px 24px 26px;min-width:0}
-    .choice+ .choice{border-left:1px solid rgba(17,17,17,.12)}
-    .choice-period{font-size:11px;text-transform:uppercase;letter-spacing:.13em;font-weight:820;color:#7f786f;margin-bottom:12px}
-    .choice-price{display:flex;align-items:flex-end;gap:7px;flex-wrap:wrap}
-    .choice-price strong{font-size:35px;line-height:.95;letter-spacing:-.045em}
-    .choice-price span{font-size:13px;color:#756f67;padding-bottom:3px}
-    .choice-meta{font-size:12px;color:#8a837a;line-height:1.45;min-height:34px;margin-top:10px}
-    .choice-save{display:inline-block;margin-top:12px;color:#76572d;font-size:11px;font-weight:840;letter-spacing:.04em}
+    .packs{border-top:1px solid rgba(17,17,17,.12)}
+    .pack-row{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.9fr) minmax(0,1fr) minmax(0,.7fr);align-items:center;border-bottom:1px solid rgba(17,17,17,.10);min-height:58px}
+    .pack-row>div{padding:12px 12px;min-width:0}
+    .pack-row>div:first-child{padding-left:0}
+    .pack-row>div+div{text-align:right}
+    .pack-row.head{min-height:40px;font-size:10px;text-transform:uppercase;letter-spacing:.13em;font-weight:820;color:#7f786f}
+    .pack-period{font-size:15px;font-weight:780;color:#1b1916}
+    .pack-period small{display:block;font-size:12px;font-weight:500;color:#8a837a;margin-top:3px}
+    .pack-tag{display:inline-block;margin-left:7px;padding:2px 6px;border-radius:4px;background:#111;color:#fff;font-size:9px;letter-spacing:.1em;text-transform:uppercase;vertical-align:2px}
+    .pack-price{font-size:21px;font-weight:820;letter-spacing:-.035em;color:#111}
+    .pack-month{font-size:13px;color:#5f5952}
+    .pack-save{font-size:12px;font-weight:840;color:#76572d;letter-spacing:.03em}
+    .pack-row.best{background:rgba(177,138,82,.075)}
+    .pack-row.best>div:first-child{padding-left:12px}
+    .pack-row.best .pack-month{color:#111;font-weight:780}
+    .packs-note{font-size:12px;color:#8a837a;line-height:1.5;margin:16px 0 0}
     .choice-btn{width:100%;min-height:48px;margin-top:19px;border:0;border-radius:6px;background:#111;color:#fff;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:9px;font-size:13px;font-weight:820;transition:transform .18s ease,background .18s ease}
     .choice-btn:hover{transform:translateY(-1px);background:#292929}
     .choice-btn svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.8}
@@ -136,8 +144,8 @@
       .price-index-inner{grid-template-columns:1fr 1fr}.price-index-item{padding:19px 16px}.price-index-price{font-size:22px}
       .plan-media{min-height:72vw}.plan-copy-inner{width:min(100% - 30px,620px);padding:48px 0}
       .plan-title{font-size:46px}.plan-intro{font-size:16px;margin-bottom:28px}
-      .choices{grid-template-columns:1fr}.choice+ .choice{border-left:0;border-top:1px solid rgba(17,17,17,.12)}
-      .choice-meta{min-height:0}.compare{padding:70px 0}.section-head{margin-bottom:30px}
+      .pack-row>div{padding:11px 6px}.pack-row.head{font-size:9px;letter-spacing:.05em}.pack-row>div:last-child{padding-right:0}.pack-row.best>div:first-child{padding-left:8px}.pack-price{font-size:18px}.pack-period{font-size:14px}.pack-month{font-size:12px}.pack-tag{display:block;width:max-content;margin:4px 0 0}
+      .compare{padding:70px 0}.section-head{margin-bottom:30px}
       .compare-row{grid-template-columns:1.1fr .8fr .8fr .8fr}.compare-row>div{padding:16px 9px;font-size:12px}
       .free-strip{padding:64px 0}.free-point{font-size:13px;align-items:flex-start}.footer-grid{grid-template-columns:1fr}
       .bottom-note{padding:54px 0 58px}.tickets{padding:66px 0 60px}.ticket-step h3{font-size:24px}
@@ -159,7 +167,7 @@
         <h1>Un prix simple.<br><em>Votre rythme.</em></h1>
       </div>
       <div>
-        <p class="hero-copy">Trois formules. FREE pour commencer, PLUS pour construire votre bibliothèque, MAX pour ouvrir tout le catalogue sans limite. Les pass PLUS et MAX existent pour 1 mois ou pour 1 an.</p>
+        <p class="hero-copy">Trois formules. FREE pour commencer, PLUS pour construire votre bibliothèque, MAX pour ouvrir tout le catalogue sans limite. Les pass PLUS et MAX se prennent en packs de 1 semaine, 1 mois, 1 an, 5 ans ou 10 ans : plus le pack est long, moins le mois coûte cher. PLUS dès 3,99 € par mois avec le pack 10 ans.</p>
         <div class="hero-note">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 8l7-5 7 5M5 16l7 5 7-5"/></svg>
           <span><strong>Pas d’abonnement, aucun prélèvement automatique.</strong><br>Vous payez une seule fois par carte, directement dans l’application, et votre accès est immédiat. À l’échéance, le pass s’arrête de lui-même : vous décidez si vous continuez.</span>
@@ -170,10 +178,10 @@
 
   <section class="price-index" aria-label="Résumé des pass PLUS et MAX">
     <div class="wrap price-index-inner">
-      <div class="price-index-item"><div class="price-index-name">PLUS · 1 mois</div><div class="price-index-price">4,00 €</div><div class="price-index-sub">paiement unique</div></div>
-      <div class="price-index-item"><div class="price-index-name">PLUS · 1 an</div><div class="price-index-price">36,57 €</div><div class="price-index-sub">soit 3,05 € / mois</div></div>
-      <div class="price-index-item"><div class="price-index-name">MAX · 1 mois</div><div class="price-index-price">9,99 €</div><div class="price-index-sub">paiement unique</div></div>
-      <div class="price-index-item"><div class="price-index-name">MAX · 1 an</div><div class="price-index-price">99,99 €</div><div class="price-index-sub">soit 8,33 € / mois</div></div>
+      <div class="price-index-item"><div class="price-index-name">PLUS · pack 1 mois</div><div class="price-index-price">7,99 €</div><div class="price-index-sub">paiement unique</div></div>
+      <div class="price-index-item"><div class="price-index-name">PLUS · pack 10 ans</div><div class="price-index-price">3,99 €<small> / mois</small></div><div class="price-index-sub">479 € en une fois · −50 %</div></div>
+      <div class="price-index-item"><div class="price-index-name">MAX · pack 1 mois</div><div class="price-index-price">14,99 €</div><div class="price-index-sub">paiement unique</div></div>
+      <div class="price-index-item"><div class="price-index-name">MAX · pack 10 ans</div><div class="price-index-price">7,49 €<small> / mois</small></div><div class="price-index-sub">899 € en une fois · −50 %</div></div>
     </div>
   </section>
 
@@ -186,7 +194,7 @@
       <div class="tickets-grid">
         <article class="ticket-step"><div class="ticket-num">01 · Choisir</div><h3>Le livre de votre choix.</h3><p>Sur la fiche d’un livre, utilisez un ticket pour le débloquer. N’importe quel titre du catalogue, sans restriction.</p></article>
         <article class="ticket-step"><div class="ticket-num">02 · Posséder</div><h3>Dans votre Bibliothèque, pour toujours.</h3><p>Le livre vous appartient : vous le lisez, l’écoutez lorsque l’audio existe et téléchargez son PDF, même après la fin de votre pass.</p></article>
-        <article class="ticket-step"><div class="ticket-num">03 · Renouveler</div><h3>De nouveaux tickets chaque mois.</h3><p>Vos tickets se renouvellent tous les mois pendant votre pass. Les tickets non utilisés ne sont pas reportés : choisissez vos livres avant la fin du mois.</p></article>
+        <article class="ticket-step"><div class="ticket-num">03 · Renouveler</div><h3>De nouveaux tickets chaque mois.</h3><p>Vos tickets se renouvellent tous les mois pendant toute la durée de votre pack : 120 mois de tickets avec un pack 10 ans. Les tickets non utilisés ne sont pas reportés : choisissez vos livres avant la fin du mois.</p></article>
       </div>
     </div>
   </section>
@@ -205,21 +213,16 @@
           <li><span class="check"><svg viewBox="0 0 16 16"><path d="m3 8 3 3 7-7"/></svg></span><span>Lecture et livre audio de tous les livres que vous possédez, lorsqu’un audio est disponible.</span></li>
           <li><span class="check"><svg viewBox="0 0 16 16"><path d="m3 8 3 3 7-7"/></svg></span><span>Sans publicité, avec progression de lecture et profil synchronisés.</span></li>
         </ul>
-        <div class="choices">
-          <article class="choice">
-            <div class="choice-period">1 mois</div>
-            <div class="choice-price"><strong>4,00 €</strong><span>paiement unique</span></div>
-            <div class="choice-meta">5 tickets pour le mois.<br>Sans renouvellement automatique.</div>
-            <a class="choice-btn" href="app.html#offres">Choisir PLUS 1 mois <svg viewBox="0 0 24 24"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
-          </article>
-          <article class="choice annual">
-            <div class="choice-period">1 an</div>
-            <div class="choice-price"><strong>36,57 €</strong><span>paiement unique</span></div>
-            <div class="choice-meta">Soit 3,05 € / mois.<br>5 tickets chaque mois, pendant 12 mois.</div>
-            <div class="choice-save">ÉCONOMISEZ 24 %</div>
-            <a class="choice-btn" href="app.html#offres">Choisir PLUS 1 an <svg viewBox="0 0 24 24"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
-          </article>
+        <div class="packs" role="table" aria-label="Packs PLUS">
+          <div class="pack-row head" role="row"><div role="columnheader">Pack</div><div role="columnheader">Prix</div><div role="columnheader">Soit par mois</div><div role="columnheader">Économie</div></div>
+          <div class="pack-row" role="row"><div class="pack-period" role="cell">1 semaine<small>2 tickets</small></div><div class="pack-price" role="cell">3,99 €</div><div class="pack-month" role="cell">—</div><div class="pack-save" role="cell">—</div></div>
+          <div class="pack-row" role="row"><div class="pack-period" role="cell">1 mois<small>5 tickets</small></div><div class="pack-price" role="cell">7,99 €</div><div class="pack-month" role="cell">7,99 €</div><div class="pack-save" role="cell">—</div></div>
+          <div class="pack-row" role="row"><div class="pack-period" role="cell">1 an<small>5 tickets par mois · 12 mois</small></div><div class="pack-price" role="cell">69,99 €</div><div class="pack-month" role="cell">5,83 €</div><div class="pack-save" role="cell">−27 %</div></div>
+          <div class="pack-row" role="row"><div class="pack-period" role="cell">5 ans<small>5 tickets par mois · 60 mois</small></div><div class="pack-price" role="cell">299 €</div><div class="pack-month" role="cell">4,98 €</div><div class="pack-save" role="cell">−38 %</div></div>
+          <div class="pack-row best" role="row"><div class="pack-period" role="cell">10 ans <span class="pack-tag">Meilleur prix</span><small>5 tickets par mois · 120 mois</small></div><div class="pack-price" role="cell">479 €</div><div class="pack-month" role="cell">3,99 €</div><div class="pack-save" role="cell">−50 %</div></div>
         </div>
+        <p class="packs-note">Paiement unique par carte dans l’application, sans renouvellement automatique. Les 5 tickets sont crédités chaque mois pendant toute la durée du pack ; le pack 1 semaine en donne 2. Un nouveau pack PLUS prolonge votre accès. Économie calculée par rapport au pack 1 mois.</p>
+        <a class="choice-btn" href="app.html#offres">Choisir mon pack PLUS <svg viewBox="0 0 24 24"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
       </div>
     </div>
   </section>
@@ -238,21 +241,16 @@
           <li><span class="check"><svg viewBox="0 0 16 16"><path d="m3 8 3 3 7-7"/></svg></span><span><strong>10 tickets chaque mois</strong> pour garder vos livres préférés pour toujours, PDF compris.</span></li>
           <li><span class="check"><svg viewBox="0 0 16 16"><path d="m3 8 3 3 7-7"/></svg></span><span>Sans publicité. Le téléchargement PDF reste réservé aux livres que vous possédez.</span></li>
         </ul>
-        <div class="choices">
-          <article class="choice">
-            <div class="choice-period">1 mois</div>
-            <div class="choice-price"><strong>9,99 €</strong><span>paiement unique</span></div>
-            <div class="choice-meta">Illimité + 10 tickets pour le mois.<br>Sans renouvellement automatique.</div>
-            <a class="choice-btn" href="app.html#offres">Choisir MAX 1 mois <svg viewBox="0 0 24 24"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
-          </article>
-          <article class="choice annual">
-            <div class="choice-period">1 an</div>
-            <div class="choice-price"><strong>99,99 €</strong><span>paiement unique</span></div>
-            <div class="choice-meta">Soit 8,33 € / mois.<br>10 tickets chaque mois, pendant 12 mois.</div>
-            <div class="choice-save">ÉCONOMISEZ 17 %</div>
-            <a class="choice-btn" href="app.html#offres">Choisir MAX 1 an <svg viewBox="0 0 24 24"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
-          </article>
+        <div class="packs" role="table" aria-label="Packs MAX">
+          <div class="pack-row head" role="row"><div role="columnheader">Pack</div><div role="columnheader">Prix</div><div role="columnheader">Soit par mois</div><div role="columnheader">Économie</div></div>
+          <div class="pack-row" role="row"><div class="pack-period" role="cell">1 semaine<small>Illimité + 3 tickets</small></div><div class="pack-price" role="cell">5,99 €</div><div class="pack-month" role="cell">—</div><div class="pack-save" role="cell">—</div></div>
+          <div class="pack-row" role="row"><div class="pack-period" role="cell">1 mois<small>Illimité + 10 tickets</small></div><div class="pack-price" role="cell">14,99 €</div><div class="pack-month" role="cell">14,99 €</div><div class="pack-save" role="cell">—</div></div>
+          <div class="pack-row" role="row"><div class="pack-period" role="cell">1 an<small>10 tickets par mois · 12 mois</small></div><div class="pack-price" role="cell">129 €</div><div class="pack-month" role="cell">10,75 €</div><div class="pack-save" role="cell">−28 %</div></div>
+          <div class="pack-row" role="row"><div class="pack-period" role="cell">5 ans<small>10 tickets par mois · 60 mois</small></div><div class="pack-price" role="cell">549 €</div><div class="pack-month" role="cell">9,15 €</div><div class="pack-save" role="cell">−39 %</div></div>
+          <div class="pack-row best" role="row"><div class="pack-period" role="cell">10 ans <span class="pack-tag">Meilleur prix</span><small>10 tickets par mois · 120 mois</small></div><div class="pack-price" role="cell">899 €</div><div class="pack-month" role="cell">7,49 €</div><div class="pack-save" role="cell">−50 %</div></div>
         </div>
+        <p class="packs-note">Paiement unique par carte dans l’application, sans renouvellement automatique. Les 10 tickets sont crédités chaque mois pendant toute la durée du pack ; le pack 1 semaine en donne 3. Un nouveau pack MAX prolonge votre accès. Économie calculée par rapport au pack 1 mois.</p>
+        <a class="choice-btn" href="app.html#offres">Choisir mon pack MAX <svg viewBox="0 0 24 24"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
       </div>
     </div>
   </section>
@@ -265,12 +263,13 @@
       </div>
       <div class="compare-table" role="table" aria-label="Comparaison FREE, PLUS et MAX">
         <div class="compare-row head" role="row"><div role="columnheader">Fonction</div><div role="columnheader">FREE</div><div role="columnheader">PLUS</div><div role="columnheader">MAX</div></div>
-        <div class="compare-row" role="row"><div class="compare-label" role="cell">Prix</div><div class="compare-value" role="cell">0 €</div><div class="compare-value" role="cell">4,00 € · 1 mois<br>36,57 € · 1 an</div><div class="compare-value" role="cell">9,99 € · 1 mois<br>99,99 € · 1 an</div></div>
+        <div class="compare-row" role="row"><div class="compare-label" role="cell">Prix</div><div class="compare-value" role="cell">0 €</div><div class="compare-value" role="cell">7,99 € · 1 mois<br>dès 3,99 € / mois (pack 10 ans)</div><div class="compare-value" role="cell">14,99 € · 1 mois<br>dès 7,49 € / mois (pack 10 ans)</div></div>
         <div class="compare-row" role="row"><div class="compare-label" role="cell">Lecture et audio</div><div class="compare-value" role="cell">Livres FREE + livres possédés</div><div class="compare-value" role="cell">Livres FREE + livres possédés</div><div class="compare-value yes" role="cell">Tout le catalogue, illimité</div></div>
         <div class="compare-row" role="row"><div class="compare-label" role="cell">Tickets chaque mois</div><div class="compare-value" role="cell">1</div><div class="compare-value yes" role="cell">5</div><div class="compare-value yes" role="cell">10</div></div>
         <div class="compare-row" role="row"><div class="compare-label" role="cell">Livres débloqués avec un ticket</div><div class="compare-value yes" role="cell">À vous pour toujours</div><div class="compare-value yes" role="cell">À vous pour toujours</div><div class="compare-value yes" role="cell">À vous pour toujours</div></div>
         <div class="compare-row" role="row"><div class="compare-label" role="cell">Téléchargement PDF</div><div class="compare-value" role="cell">Livres FREE + livres possédés</div><div class="compare-value" role="cell">Livres FREE + livres possédés</div><div class="compare-value" role="cell">Livres FREE + livres possédés</div></div>
         <div class="compare-row" role="row"><div class="compare-label" role="cell">Publicité</div><div class="compare-value muted-value" role="cell">Oui</div><div class="compare-value yes" role="cell">Aucune</div><div class="compare-value yes" role="cell">Aucune</div></div>
+        <div class="compare-row" role="row"><div class="compare-label" role="cell">Packs disponibles</div><div class="compare-value muted-value" role="cell">—</div><div class="compare-value" role="cell">1 semaine à 10 ans</div><div class="compare-value" role="cell">1 semaine à 10 ans</div></div>
         <div class="compare-row" role="row"><div class="compare-label" role="cell">Renouvellement automatique</div><div class="compare-value muted-value" role="cell">—</div><div class="compare-value muted-value" role="cell">Non</div><div class="compare-value muted-value" role="cell">Non</div></div>
       </div>
     </div>

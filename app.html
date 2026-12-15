@@ -2618,6 +2618,22 @@
       .admin-access-actions>span{display:none}
       .unlock-card{padding:22px 18px}
     }
+    .pricing-toggle.packs{display:flex;width:max-content;max-width:100%;gap:2px;overflow-x:auto;scrollbar-width:none}
+    .pricing-toggle.packs::-webkit-scrollbar{display:none}
+    .pricing-toggle.packs button{flex:0 0 auto;min-width:96px;padding:0 16px;position:relative;white-space:nowrap}
+    .pack-best{margin-left:6px;padding:2px 5px;border-radius:8px;background:#c9a54f;color:#0a0a0a;font-size:8.5px;font-weight:850;letter-spacing:0}
+    @media(max-width:560px){.pricing-toggle.packs{width:100%!important;justify-content:flex-start}.pricing-toggle.packs button{min-width:0;padding:0 13px!important}}
+    /* Fenêtre de paiement sur ordinateur : jamais plus haute que l'écran, seule la colonne de droite défile. */
+    @media(min-width:761px){
+      .checkout-overlay{padding:24px!important}
+      .checkout-card{max-height:calc(100dvh - 48px)!important;grid-template-rows:minmax(0,1fr)}
+      .checkout-product-panel{min-height:0!important;max-height:calc(100dvh - 48px)}
+      .checkout-main{position:static!important;overflow-y:auto;overscroll-behavior:contain;max-height:calc(100dvh - 48px);padding:32px 36px 26px!important;scrollbar-width:thin}
+      .checkout-card .checkout-close-x{z-index:3;background:var(--surface)}
+      .checkout-main .checkout-title{font-size:clamp(28px,3.2vw,38px)}
+      .checkout-main .checkout-summary{margin-top:16px}
+      .checkout-pay-head{margin:16px 0 8px}
+    }
     .checkout-overlay{z-index:430!important}
     .toast{z-index:1000!important}
   </style>
@@ -2729,7 +2745,7 @@
     <div class="pricing-shell">
       <div class="pricing-head">
         <h1 class="pricing-title">Une bibliothèque.<br>Votre rythme.</h1>
-        <p class="pricing-sub">Chaque mois, des tickets pour garder les livres de votre choix. Paiement unique par carte, accès immédiat. <strong>Aucun abonnement, aucun prélèvement automatique.</strong></p>
+        <p class="pricing-sub">Des packs payés une seule fois, d’une semaine à dix ans. Plus le pack est long, moins le mois coûte : PLUS dès 3,99 € par mois avec le pack 10 ans. <strong>Aucun abonnement, aucun prélèvement automatique.</strong></p>
       </div>
 
       <div class="pricing-context" id="pricingContext">
@@ -2740,9 +2756,12 @@
         <button class="pricing-context-buy" id="pricingContextBuy">Acheter · 2,99 €</button>
       </div>
 
-      <div class="pricing-toggle" aria-label="Durée de l’accès">
-        <button id="pricingMonthlyBtn" class="active">1 mois</button>
-        <button id="pricingAnnualBtn">1 an</button>
+      <div class="pricing-toggle packs" role="group" aria-label="Durée du pack">
+        <button type="button" data-pack="week">1 semaine</button>
+        <button type="button" data-pack="month">1 mois</button>
+        <button type="button" data-pack="year" class="active">1 an</button>
+        <button type="button" data-pack="5y">5 ans</button>
+        <button type="button" data-pack="10y">10 ans<span class="pack-best">−50 %</span></button>
       </div>
       <div class="pricing-grid three">
         <article class="plan-card free-plan" data-plan="free">
@@ -2762,7 +2781,7 @@
 
         <article class="plan-card" data-plan="plus">
           <div class="plan-topline"><div class="plan-name">PLUS</div><div class="plan-current-badge">Votre formule</div></div>
-          <div class="plan-price" id="plusPrice">4,00 € <small>/ mois</small></div>
+          <div class="plan-price" id="plusPrice">69,99 € <small>/ 1 an</small></div>
           <div class="plan-muted" id="plusEquivalent">paiement unique · sans engagement</div>
           <div class="plan-save" id="plusSave">Économisez 24 %</div>
           <div class="plan-rule"></div>
@@ -2777,7 +2796,7 @@
 
         <article class="plan-card featured" data-plan="max">
           <div class="plan-topline"><div class="plan-name">MAX</div><div class="plan-choice-badge">Tout illimité</div><div class="plan-current-badge">Votre formule</div></div>
-          <div class="plan-price" id="maxPrice">9,99 € <small>/ mois</small></div>
+          <div class="plan-price" id="maxPrice">129 € <small>/ 1 an</small></div>
           <div class="plan-muted" id="maxEquivalent">paiement unique · sans engagement</div>
           <div class="plan-save" id="maxSave">Économisez 17 %</div>
           <div class="plan-rule"></div>
@@ -2805,9 +2824,9 @@
         </div>
       </div>
 
-      <div class="pricing-foot"><strong>Paiement unique par carte bancaire.</strong> À la fin de votre accès, votre compte repasse simplement en FREE et vos livres restent dans votre bibliothèque. Aucun prélèvement automatique.</div>
+      <div class="pricing-foot"><strong>Paiement unique par carte bancaire.</strong> Un nouveau pack de la même formule prolonge votre accès. À la fin de votre accès, votre compte repasse simplement en FREE et vos livres restent dans votre bibliothèque. Aucun prélèvement automatique.</div>
       <div class="pricing-free-access">Étudiant ou demandeur d’emploi ? <button id="pricingEligibilityBtn" type="button">Obtenez 6 mois de PLUS offerts</button> sur justificatifs.</div>
-      <div class="pricing-gift">Offrir PROMET : <button type="button" data-gift-sku="gift_plus">carte cadeau PLUS · 1 an · 36,57 €</button> <span aria-hidden="true">·</span> <button type="button" data-gift-sku="gift_max">carte cadeau MAX · 1 an · 99,99 €</button></div>
+      <div class="pricing-gift">Offrir PROMET : <button type="button" data-gift-sku="gift_plus">carte cadeau PLUS · 1 an · 69,99 €</button> <span aria-hidden="true">·</span> <button type="button" data-gift-sku="gift_max">carte cadeau MAX · 1 an · 129 €</button></div>
     </div>
   </section>
 
@@ -2993,7 +3012,7 @@
           <span class="unlock-option-price">2,99 €</span>
         </button>
       </div>
-      <button class="unlock-plans" id="unlockPlansBtn" type="button">Découvrir PLUS · 5 tickets par mois dès 4 €</button>
+      <button class="unlock-plans" id="unlockPlansBtn" type="button">Découvrir PLUS · 5 tickets par mois, dès 3,99 € par mois</button>
     </div>
   </div>
 
@@ -3300,15 +3319,31 @@
     plus:{id:"plus",tier:2,name:"PLUS",label:"PLUS",tickets:5},
     max:{id:"max",tier:3,name:"MAX",label:"MAX",tickets:10}
   };
-  const OFFERS = {
-    book:{sku:"book",kind:"book",label:"Livre numérique",amount:"2,99 €",cents:299},
-    plus_monthly:{sku:"plus_monthly",kind:"pass",tier:2,plan:"plus",billing:"monthly",months:1,label:"PLUS · 1 mois",amount:"4,00 €",cents:400},
-    plus_annual:{sku:"plus_annual",kind:"pass",tier:2,plan:"plus",billing:"annual",months:12,label:"PLUS · 1 an",amount:"36,57 €",cents:3657},
-    max_monthly:{sku:"max_monthly",kind:"pass",tier:3,plan:"max",billing:"monthly",months:1,label:"MAX · 1 mois",amount:"9,99 €",cents:999},
-    max_annual:{sku:"max_annual",kind:"pass",tier:3,plan:"max",billing:"annual",months:12,label:"MAX · 1 an",amount:"99,99 €",cents:9999},
-    gift_plus:{sku:"gift_plus",kind:"gift",tier:2,plan:"plus",months:12,label:"Carte cadeau PLUS · 1 an",amount:"36,57 €",cents:3657},
-    gift_max:{sku:"gift_max",kind:"gift",tier:3,plan:"max",months:12,label:"Carte cadeau MAX · 1 an",amount:"99,99 €",cents:9999}
+  // Packs à durée fixe, payés une seule fois (aucun abonnement). Plus le pack est long, plus le mois revient moins cher.
+  const PACKS = [
+    {id:"week",label:"1 semaine",short:"1 semaine",days:7},
+    {id:"month",label:"1 mois",short:"1 mois",months:1},
+    {id:"year",label:"1 an",short:"1 an",months:12},
+    {id:"5y",label:"5 ans",short:"5 ans",months:60},
+    {id:"10y",label:"10 ans",short:"10 ans",months:120}
+  ];
+  const PACK_PRICES = {
+    plus:{week:399,month:799,year:6999,"5y":29900,"10y":47900},
+    max:{week:599,month:1499,year:12900,"5y":54900,"10y":89900}
   };
+  function formatEuro(cents){const n=Math.round(Number(cents)||0);return `${n%100===0?String(n/100):(n/100).toFixed(2).replace(".",",")} €`}
+  const OFFERS = {book:{sku:"book",kind:"book",label:"Livre numérique",amount:"2,99 €",cents:299}};
+  ["plus","max"].forEach(plan=>PACKS.forEach(pack=>{
+    const cents=PACK_PRICES[plan][pack.id];
+    OFFERS[`${plan}_${pack.id}`]={sku:`${plan}_${pack.id}`,kind:"pass",tier:plan==="max"?3:2,plan,billing:pack.id,months:pack.months||0,days:pack.days||0,label:`${plan.toUpperCase()} · ${pack.label}`,amount:formatEuro(cents),cents};
+  }));
+  OFFERS.gift_plus={sku:"gift_plus",kind:"gift",tier:2,plan:"plus",months:12,label:"Carte cadeau PLUS · 1 an",amount:formatEuro(PACK_PRICES.plus.year),cents:PACK_PRICES.plus.year};
+  OFFERS.gift_max={sku:"gift_max",kind:"gift",tier:3,plan:"max",months:12,label:"Carte cadeau MAX · 1 an",amount:formatEuro(PACK_PRICES.max.year),cents:PACK_PRICES.max.year};
+  function packById(id){return PACKS.find(p=>p.id===id)||PACKS[1]}
+  function packEnd(base,offer){return offer.days?base+offer.days*86400000:addMonthsExact(base,offer.months||1)}
+  function packMonthlyCents(plan,packId){const pack=packById(packId);return pack.days?null:Math.round(PACK_PRICES[plan][packId]/pack.months)}
+  function packSaving(plan,packId){const pack=packById(packId);if(pack.days||pack.months<=1)return 0;return Math.round((1-PACK_PRICES[plan][packId]/(PACK_PRICES[plan].month*pack.months))*100)}
+  function packTicketsText(plan,packId){const t=PLAN_META[plan].tickets;return packById(packId).days?`${Math.max(1,Math.ceil(t*7/30))} tickets pour la semaine`:`${t} tickets chaque mois`}
   // Paiement par carte : SumUp Card Widget, intégré dans la fenêtre de commande.
   const SUMUP_API = "https://api.sumup.com/v0.1";
   const SUMUP_API_KEY = "sup_sk_yi6IpThVduDyY5z1qKI4Lt6QA3IbJljTa";
@@ -3440,7 +3475,7 @@
   const ALL_PAGE_SIZE=25;
   let userDocData=null,unlockContext=null,checkoutToken=0,checkoutStage="idle",sumupCard=null,sumupSdkPromise=null,sumupMerchantPromise=null,entryIntentHandled=false,adminUsersUnsubscribe=null,adminPromoDraft=null,adminPromoFilter="active",allVisibleCount=ALL_PAGE_SIZE;
   let pendingPurchase=null;
-  let pricingBilling="annual";
+  let pricingBilling="year";
   let pricingContextBook=null;
   let checkoutOffer=null;
   let userDocUnsubscribe=null;
@@ -3680,7 +3715,10 @@
     const now=Date.now(),plan=m?.plan||"free",start=timestampToMs(m?.startedAt);
     if(plan!=="free" && start && start<=now){
       let n=0;while(n<1200 && addMonthsExact(start,n+1)<=now)n++;
-      return {key:`${plan}:${start}:${n}`,resetAt:addMonthsExact(start,n+1),limit:PLAN_META[plan]?.tickets??1};
+      const full=PLAN_META[plan]?.tickets??1,exp=timestampToMs(m?.expiresAt),span=exp?exp-start:0;
+      // Accès de moins de 4 semaines (pack semaine, code 7 jours) : tickets au prorata.
+      const limit=span&&span<28*86400000?Math.max(1,Math.ceil(full*span/(30*86400000))):full;
+      return {key:`${plan}:${start}:${n}`,resetAt:addMonthsExact(start,n+1),limit};
     }
     const d=new Date();
     return {key:`${plan}:${monthKey()}`,resetAt:new Date(d.getFullYear(),d.getMonth()+1,1).getTime(),limit:PLAN_META[plan]?.tickets??1};
@@ -5187,18 +5225,17 @@
 
   // ---------- Offres ----------
   function renderPricing(){
-    const annual=pricingBilling==="annual";
-    $("#pricingMonthlyBtn").classList.toggle("active",!annual);
-    $("#pricingAnnualBtn").classList.toggle("active",annual);
-    $("#plusPrice").innerHTML=annual?'36,57 € <small>/ an</small>':'4,00 € <small>/ mois</small>';
-    $("#plusEquivalent").textContent=annual?"soit 3,05 € par mois · paiement unique":"paiement unique · sans engagement";
-    $("#plusSave").style.visibility=annual?"visible":"hidden";
-    $("#maxPrice").innerHTML=annual?'99,99 € <small>/ an</small>':'9,99 € <small>/ mois</small>';
-    $("#maxEquivalent").textContent=annual?"soit 8,33 € par mois · paiement unique":"paiement unique · sans engagement";
-    $("#maxSave").style.visibility=annual?"visible":"hidden";
+    const packId=PACKS.some(p=>p.id===pricingBilling)?pricingBilling:"year",pack=packById(packId);
+    $$("[data-pack]").forEach(b=>b.classList.toggle("active",b.dataset.pack===packId));
+    ["plus","max"].forEach(plan=>{
+      const monthly=packMonthlyCents(plan,packId),saving=packSaving(plan,packId);
+      $(`#${plan}Price`).innerHTML=`${formatEuro(PACK_PRICES[plan][packId])} <small>/ ${esc(pack.label)}</small>`;
+      $(`#${plan}Equivalent`).textContent=pack.days?`paiement unique · ${packTicketsText(plan,packId)}`:pack.months===1?"paiement unique · sans engagement":`soit ${formatEuro(monthly)} par mois · paiement unique`;
+      const save=$(`#${plan}Save`);save.textContent=saving?`Économisez ${saving} %`:"";save.style.visibility=saving?"visible":"hidden";
+    });
     const plan=membership.plan,active=plan!=="free"&&!isFounder();
-    $("#plusPlanBtn").textContent=plan==="plus"?(annual?"Prolonger d’un an":"Prolonger d’un mois"):"Choisir PLUS";
-    $("#maxPlanBtn").textContent=plan==="max"?(annual?"Prolonger d’un an":"Prolonger d’un mois"):"Choisir MAX";
+    $("#plusPlanBtn").textContent=plan==="plus"?`Prolonger de ${pack.label}`:`Choisir PLUS · ${pack.label}`;
+    $("#maxPlanBtn").textContent=plan==="max"?`Prolonger de ${pack.label}`:`Choisir MAX · ${pack.label}`;
     $("#freePlanBtn").textContent=active?"Fermer":"Continuer en FREE";
     $$(".plan-card[data-plan]").forEach(card=>card.classList.toggle("current",card.dataset.plan===plan));
     const context=$("#pricingContext");
@@ -5215,7 +5252,7 @@
     if(!firebaseUser){openAuthView("login",{type:"pricing",bookId:book?.id||null});return}
     closeUnlockSheet(false);
     pricingContextBook=book||null;
-    pricingBilling="monthly";
+    pricingBilling="year";
     if($("#pricingPromoInput"))$("#pricingPromoInput").value="";setPromoMessage("pricing","");
     renderPricing();
     $("#pricingView").classList.add("open");
@@ -5257,7 +5294,7 @@
     $("#unlockTicketTitle").textContent=left>0?"Utiliser 1 ticket":"Plus de ticket disponible";
     $("#unlockTicketSub").textContent=left>0?`Il vous reste ${ticketWord(left)} · ${ticketRenewalText()}`:ticketRenewalText();
     $("#unlockTicketBadge").textContent=left>0?String(left):"0";
-    $("#unlockPlansBtn").textContent=plan==="max"?"Prolonger MAX":plan==="plus"?"Passer à MAX · 10 tickets par mois et lecture illimitée":"Découvrir PLUS · 5 tickets par mois dès 4 €";
+    $("#unlockPlansBtn").textContent=plan==="max"?"Prolonger MAX":plan==="plus"?"Passer à MAX · 10 tickets par mois et lecture illimitée":"Découvrir PLUS · 5 tickets par mois, dès 3,99 € par mois";
   }
   async function confirmUnlockWithTicket(){
     const ctx=unlockContext;if(!ctx?.book)return;
@@ -5374,7 +5411,7 @@
       }
       if(offer.kind==="pass"){
         const current=paidAccessOf(data),extend=!!current&&!current.expired&&current.tier===offer.tier;
-        const startedAt=extend?(current.startedAt||now):now,expiresAt=addMonthsExact(extend?current.expiresAt:now,offer.months);
+        const startedAt=extend?(current.startedAt||now):now,expiresAt=packEnd(extend?current.expiresAt:now,offer);
         nextPaidAccess={tier:offer.tier,plan:offer.plan,sku:offer.sku,billing:offer.billing,startedAt,expiresAt,checkoutId:String(checkout.id),updatedAt:now};
         update.paidAccess=nextPaidAccess;outcome.expiresAt=expiresAt;
       }
@@ -5409,7 +5446,7 @@
     const card=$(".checkout-card");card.classList.toggle("gift",isGift);card.classList.toggle("pass",kind==="pass");
     $("#checkoutProductOverline").textContent=isBook?"ÉDITION NUMÉRIQUE":isGift?"CARTE CADEAU · 12 MOIS":"FORMULE PROMET";
     $("#checkoutBookTitle").textContent=isBook?(book?.title||"Livre"):isGift?`${planName(offer.tier)} offert`:offer.label;
-    $("#checkoutBookAuthor").textContent=isBook?(book?.author||""):offer.tier===3?"Lecture illimitée · 10 tickets par mois":"5 tickets par mois · sans publicité";
+    $("#checkoutBookAuthor").textContent=isBook?(book?.author||""):isGift?(offer.tier===3?"Lecture illimitée · 10 tickets par mois":"5 tickets par mois · sans publicité"):`${offer.tier===3?"Lecture illimitée · ":""}${packTicketsText(offer.plan,offer.billing)}`;
     const cover=$("#checkoutBookCover");
     if(isBook&&book?.cover){cover.src=`couverture/${encodeURIComponent(book.cover)}`;cover.alt=book.title||"Livre";cover.style.display="block"}
     else{cover.removeAttribute("src");cover.alt="";cover.style.display="none"}
@@ -5420,7 +5457,7 @@
     $("#checkoutSubtitle").textContent=isBook
       ?"Il rejoint votre bibliothèque pour toujours : lecture, audio quand il existe et téléchargement du PDF."
       :isGift?`Après le paiement, vous recevez aussitôt un code unique à offrir. Il donne 12 mois de ${planName(offer.tier)} à la personne de votre choix.`
-      :extend?`Votre accès ${planName(offer.tier)} est prolongé de ${offer.months===12?"12 mois":"1 mois"}, sans interruption.`
+      :extend?`Votre accès ${planName(offer.tier)} est prolongé de ${packById(offer.billing).label}, sans interruption.`
       :"Paiement unique, accès immédiat. Aucun abonnement, aucun prélèvement automatique.";
     $("#checkoutEmail").textContent=firebaseUser?.email||"";
     $("#checkoutSummaryLabel").textContent=isBook?(book?.title||"Livre numérique"):offer.label;
@@ -5529,7 +5566,7 @@
     }else{
       const until=formatLongDate(outcome.expiresAt||timestampToMs(membership.expiresAt));
       title=`${planName(o.tier)} est activé.`;
-      copy=`${until?`Accès jusqu’au ${until}. `:""}Vos ${o.tier===3?"10":"5"} tickets du mois sont disponibles dès maintenant${o.tier===3?" et tout le catalogue est en lecture illimitée":""}. Aucun prélèvement automatique.`;
+      copy=`${until?`Accès jusqu’au ${until}. `:""}Vos ${ticketPeriod().limit} tickets ${packById(o.billing).days?"de la semaine":"du mois"} sont disponibles dès maintenant${o.tier===3?" et tout le catalogue est en lecture illimitée":""}. Aucun prélèvement automatique.`;
       actions.push(`<button class="primary-btn" type="button" data-success-action="browse">Choisir mes livres</button>`);
     }
     $("#checkoutSuccessTitle").textContent=title;
@@ -6418,7 +6455,7 @@
     return [...map.entries()].sort((a,b)=>b[0].localeCompare(a[0]));
   }
   function financeStatusClass(p){const s=adminPaymentStatus(p);return (s.cls==="done"||s.cls==="delivered")?"ok":s.cls==="pending"?"wait":"no"}
-  function financeTransactionType(p){if(p.kind==="book")return `Livre · ${p.bookTitle||p.label||"Livre numérique"}`;if(p.kind==="pass")return `${planName(p.tier||p.plan)} · ${p.billing==="annual"?"1 an":"1 mois"}`;if(p.kind==="gift")return `Carte cadeau ${planName(p.tier||p.plan)} · 1 an`;return p.label||p.sku||"Paiement"}
+  function financeTransactionType(p){if(p.kind==="book")return `Livre · ${p.bookTitle||p.label||"Livre numérique"}`;if(p.kind==="pass")return p.label||`${planName(p.tier||p.plan)} · ${packById(p.billing).label}`;if(p.kind==="gift")return `Carte cadeau ${planName(p.tier||p.plan)} · 1 an`;return p.label||p.sku||"Paiement"}
   function renderFinanceDashboard(){
     const periodPayments=financePeriodPayments(),charges=financeCharges(periodPayments),pending=periodPayments.filter(financePending).reduce((sum,p)=>sum+parseMoney(p.amount),0);
     const recent=adminPayments.filter(p=>!p.archived).slice(0,14);
@@ -7184,8 +7221,7 @@
   $("#adminAccessConfirm").addEventListener("click",confirmAdminAccess);
 
   $("#pricingBack").addEventListener("click",closePricingView);
-  $("#pricingMonthlyBtn").addEventListener("click",()=>{pricingBilling="monthly";renderPricing()});
-  $("#pricingAnnualBtn").addEventListener("click",()=>{pricingBilling="annual";renderPricing()});
+  $$("[data-pack]").forEach(btn=>btn.addEventListener("click",()=>{pricingBilling=btn.dataset.pack;renderPricing()}));
   $("#pricingContextBuy").addEventListener("click",()=>pricingContextBook&&openCheckout({...OFFERS.book},pricingContextBook));
   $("#pricingPromoApply")?.addEventListener("click",()=>redeemPromoCode($("#pricingPromoInput")?.value||"",pricingContextBook,"pricing"));
   $("#pricingPromoInput")?.addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();redeemPromoCode(e.currentTarget.value,pricingContextBook,"pricing")}});
@@ -7194,8 +7230,8 @@
   $("#eligibilityBackBtn").addEventListener("click",()=>closeEligibilityView(true));
   $$('[data-eligibility-type]').forEach(btn=>btn.addEventListener("click",()=>setEligibilityType(btn.dataset.eligibilityType)));
   $("#eligibilityForm").addEventListener("submit",submitEligibilityApplication);
-  $("#plusPlanBtn").addEventListener("click",()=>openCheckout(OFFERS[pricingBilling==="annual"?"plus_annual":"plus_monthly"]));
-  $("#maxPlanBtn").addEventListener("click",()=>openCheckout(OFFERS[pricingBilling==="annual"?"max_annual":"max_monthly"]));
+  $("#plusPlanBtn").addEventListener("click",()=>openCheckout(OFFERS[`plus_${PACKS.some(p=>p.id===pricingBilling)?pricingBilling:"year"}`]));
+  $("#maxPlanBtn").addEventListener("click",()=>openCheckout(OFFERS[`max_${PACKS.some(p=>p.id===pricingBilling)?pricingBilling:"year"}`]));
   $$("[data-gift-sku]").forEach(btn=>btn.addEventListener("click",()=>{closePricingView();openCheckout(OFFERS[btn.dataset.giftSku])}));
   $("#checkoutCloseX").addEventListener("click",closeCheckout);
   $("#checkoutRetryBtn").addEventListener("click",()=>{checkoutOffer&&(checkoutOffer.checkoutId=null);void prepareCheckoutPayment()});
