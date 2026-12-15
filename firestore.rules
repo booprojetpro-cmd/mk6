@@ -1,0 +1,167 @@
+rules_version = '2';
+
+// Règles Firestore — Éditions Promet (projet editions-promet)
+// À coller dans Firebase Console > Firestore Database > Règles, puis « Publier ».
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ---------- Outils ----------
+    function signedIn() {
+      return request.auth != null;
+    }
+    // Le fondateur = l'adresse FOUNDER_EMAIL d'app.html, vérifiée (connexion Google).
+    function isFounder() {
+      return signedIn()
+        && request.auth.token.email == "oscaradressepro@gmail.com"
+        && request.auth.token.email_verified == true;
+    }
+    function isSelf(uid) {
+      return signedIn() && request.auth.uid == uid;
+    }
+    function now() {
+      return request.time.toMillis();
+    }
+    function changed() {
+      return request.resource.data.diff(resource.data).affectedKeys();
+    }
+    function promoPath(code) {
+      return /databases/$(database)/documents/promoCodes/$(code);
+    }
+    function redemptionPath(code, uid) {
+      return /databases/$(database)/documents/promoRedemptions/$(code + '__' + uid);
+    }
+
+    // ---------- Comptes lecteurs ----------
+    // Champs d'abonnement et d'administration : jamais modifiables librement par le lecteur.
+    function adminKeys() {
+      return ['tier', 'adminManaged', 'membershipStartedAt', 'membershipExpiresAt',
+              'membershipCycle', 'membershipReason', 'membershipPromoCode',
+              'adminFinanceConfig', 'archived', 'archivedAt', 'archivedBy'];
+    }
+
+    // Abonnement expiré : le lecteur repasse lui-même en offre gratuite.
+    function downgradeToFree() {
+      return request.resource.data.tier == 1
+        && request.resource.data.get('membershipExpiresAt', null) == null
+        && changed().hasOnly(['tier', 'adminManaged', 'membershipCycle', 'membershipStartedAt',
+                              'membershipExpiresAt', 'pendingPurchase', 'state', 'updatedAt']);
+    }
+
+    // Durée maximale accordée par un code promo (même calcul que promoExpiryFrom, + 2 jours de marge).
+    function promoMaxMs(p) {
+      let v = p.get('durationValue', 1) is number && p.get('durationValue', 1) >= 1 ? p.get('durationValue', 1) : 1;
+      let unit = p.get('durationUnit', 'months');
+      let day = 86400000;
+      return (unit == 'days' ? v * day
+            : unit == 'weeks' ? v * 7 * day
+            : unit == 'years' ? v * 366 * day
+            : v * 31 * day) + 2 * day;
+    }
+
+    // Abonnement activé par un code promo, dans la même transaction que l'utilisation du code.
+    function promoGrant(uid) {
+      let code = request.resource.data.get('membershipPromoCode', null);
+      return code is string
+        && existsAfter(redemptionPath(code, uid))
+        && !exists(redemptionPath(code, uid))
+        && promoGrantMatches(get(promoPath(code)).data)
+        && changed().hasOnly(['tier', 'adminManaged', 'membershipStartedAt', 'membershipExpiresAt',
+                              'membershipCycle', 'membershipReason', 'membershipPromoCode',
+                              'pendingPurchase', 'state', 'updatedAt']);
+    }
+    function promoGrantMatches(p) {
+      return p.get('reward', 'subscription') != 'book'
+        && request.resource.data.tier == (p.get('plan', '') == 'circle' ? 3 : 2)
+        && request.resource.data.membershipExpiresAt is number
+        && request.resource.data.membershipExpiresAt <= now() + promoMaxMs(p);
+    }
+
+    match /users/{uid} {
+      allow read: if isSelf(uid) || isFounder();
+      allow create: if isFounder()
+        || (isSelf(uid)
+            && request.resource.data.get('tier', 1) == 1
+            && !request.resource.data.keys().hasAny(['adminManaged', 'membershipStartedAt',
+                 'membershipExpiresAt', 'membershipCycle', 'membershipReason', 'membershipPromoCode',
+                 'adminFinanceConfig', 'archived', 'archivedAt', 'archivedBy']));
+      allow update: if isFounder()
+        || (isSelf(uid) && (!changed().hasAny(adminKeys()) || downgradeToFree() || promoGrant(uid)));
+      allow delete: if isFounder();
+    }
+
+    // ---------- Paiements ----------
+    match /purchaseIntents/{intentId} {
+      allow read: if isFounder() || (signedIn() && resource.data.uid == request.auth.uid);
+      allow create: if signedIn()
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.status in [1, 'pending']
+        && !request.resource.data.keys().hasAny(['processedAt', 'processedBy', 'accessStartedAt',
+             'accessExpiresAt', 'accessCycle', 'accessReason', 'deliveredAt', 'archived']);
+      allow update, delete: if isFounder();
+    }
+
+    // ---------- Codes promo ----------
+    function promoUsable(p) {
+      return p.get('archived', false) != true
+        && p.get('active', true) != false
+        && (p.get('maxUses', 0) == 0 || p.get('usedCount', 0) < p.get('maxUses', 0))
+        && (!(p.get('validUntil', null) is number) || now() < p.get('validUntil', 0));
+    }
+
+    match /promoCodes/{code} {
+      allow get: if signedIn();
+      allow list, create, delete: if isFounder();
+      allow update: if isFounder()
+        || (signedIn()
+            && changed().hasOnly(['usedCount', 'lastUsedAt', 'lastUsedBy', 'lastUsedEmail'])
+            && request.resource.data.usedCount == resource.data.get('usedCount', 0) + 1
+            && request.resource.data.lastUsedBy == request.auth.uid
+            && existsAfter(redemptionPath(code, request.auth.uid))
+            && !exists(redemptionPath(code, request.auth.uid)));
+    }
+
+    match /promoRedemptions/{rid} {
+      // get autorisé même si le document n'existe pas encore (vérification « déjà utilisé »).
+      allow get: if isFounder() || (signedIn() && rid.matches('^[A-Z0-9-]+__' + request.auth.uid + '$'));
+      allow list: if isFounder();
+      allow create: if signedIn()
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.code is string
+        && rid == request.resource.data.code + '__' + request.auth.uid
+        && promoUsable(get(promoPath(request.resource.data.code)).data)
+        && getAfter(promoPath(request.resource.data.code)).data.usedCount
+           == get(promoPath(request.resource.data.code)).data.get('usedCount', 0) + 1;
+      allow update, delete: if isFounder();
+    }
+
+    // ---------- Dossiers étudiant / demandeur d'emploi ----------
+    match /eligibilityApplications/{appId} {
+      allow read: if isFounder() || (signedIn() && resource.data.uid == request.auth.uid);
+      allow create: if signedIn()
+        && request.resource.data.uid == request.auth.uid
+        && request.resource.data.status == 'pending'
+        && appId.matches('^elig_' + request.auth.uid + '_[0-9]+$');
+      allow update: if isFounder()
+        || (signedIn() && resource.data.uid == request.auth.uid
+            && changed().hasOnly(['telegramSentAt', 'telegramError', 'telegramAttemptAt']));
+      allow delete: if isFounder();
+    }
+
+    // ---------- Admin uniquement ----------
+    match /financeStatements/{id} {
+      allow read, write: if isFounder();
+    }
+
+    // ---------- Statistiques de visite (écriture anonyme possible, lecture admin) ----------
+    match /analyticsVisits/{id} {
+      allow create: if (request.resource.data.uid == null
+                        || (signedIn() && request.resource.data.uid == request.auth.uid))
+        && request.resource.data.keys().hasOnly(['createdAt', 'sessionId', 'uid', 'email', 'lat', 'lng',
+             'city', 'region', 'country', 'countryCode', 'path', 'referrerHost', 'device'])
+        && request.resource.data.path is string && request.resource.data.path.size() < 300;
+      allow read, update, delete: if isFounder();
+    }
+
+    // Tout le reste est fermé.
+  }
+}

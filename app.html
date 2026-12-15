@@ -608,6 +608,7 @@
     }
     .auth-google:hover{background:var(--surface-hover);transform:translateY(-1px);border-color:color-mix(in srgb,var(--text) 20%,transparent)}
     .auth-google svg{width:18px;height:18px;flex:0 0 auto}
+    .auth-github{margin-top:10px}
     .auth-divider{display:flex;align-items:center;gap:13px;margin:23px 0;color:var(--muted-2);font-size:9px;text-transform:uppercase;letter-spacing:.14em}
     .auth-divider::before,.auth-divider::after{content:"";height:1px;background:var(--line);flex:1}
     .auth-form{display:flex;flex-direction:column;gap:11px}
@@ -2453,6 +2454,11 @@
           Continuer avec Google
         </button>
 
+        <button class="auth-google auth-github" id="authGithubBtn">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.5a10.5 10.5 0 0 0-3.32 20.46c.53.1.72-.23.72-.5v-1.86c-2.92.63-3.54-1.24-3.54-1.24-.48-1.22-1.17-1.54-1.17-1.54-.95-.65.07-.64.07-.64 1.06.07 1.61 1.09 1.61 1.09.94 1.6 2.46 1.14 3.06.87.1-.68.37-1.14.66-1.4-2.33-.27-4.78-1.17-4.78-5.18 0-1.15.41-2.08 1.08-2.82-.11-.27-.47-1.34.1-2.78 0 0 .88-.28 2.89 1.08a10 10 0 0 1 5.26 0c2-1.36 2.88-1.08 2.88-1.08.58 1.44.22 2.51.11 2.78.67.74 1.08 1.67 1.08 2.82 0 4.02-2.46 4.9-4.8 5.16.38.33.72.97.72 1.96v2.9c0 .28.19.61.73.5A10.5 10.5 0 0 0 12 1.5Z"/></svg>
+          Continuer avec GitHub
+        </button>
+
         <div class="auth-divider">ou</div>
 
         <form class="auth-form" id="authForm">
@@ -3076,13 +3082,13 @@
   const FINANCE_FIXED_RATE={social:.212,cfp:.001,total:.213,label:"Micro-BIC services · 2026 · sans ACRE"};
   const FIREBASE_VERSION = "12.18.0";
   const FIREBASE_CONFIG = {
-    apiKey:"AIzaSyAW_bIrO8ZLKrjLReh97Cy27ffjp8dkv-A",
-    authDomain:"cookie-c728b.firebaseapp.com",
-    projectId:"cookie-c728b",
-    storageBucket:"cookie-c728b.firebasestorage.app",
-    messagingSenderId:"920152252978",
-    appId:"1:920152252978:web:3f85b75b1bea81f050922b",
-    measurementId:"G-VBJ5DJGGLL"
+    apiKey:"AIzaSyAKXxCP21rCYlYASjREf9_XmNkeRUrht4o",
+    authDomain:"editions-promet.firebaseapp.com",
+    projectId:"editions-promet",
+    storageBucket:"editions-promet.firebasestorage.app",
+    messagingSenderId:"176535243530",
+    appId:"1:176535243530:web:5d95c9ac243cc5e11608f3",
+    measurementId:"G-FHWGBG1GR6"
   };
   const STORE_KEY = "promet.library.v3";
   const $ = s => document.querySelector(s);
@@ -3735,10 +3741,10 @@
       "auth/password-does-not-meet-requirements":"Le mot de passe ne respecte pas la politique de sécurité Firebase de ce projet.",
       "auth/operation-not-allowed":"Cette méthode de connexion n’est pas activée dans Firebase Authentication.",
       "auth/admin-restricted-operation":"La création de comptes est actuellement restreinte dans Firebase Authentication.",
-      "auth/popup-closed-by-user":"La fenêtre Google a été fermée avant la fin de la connexion.",
-      "auth/popup-blocked":"Le navigateur a bloqué la fenêtre Google. Autorisez les fenêtres surgissantes pour ce site.",
-      "auth/cancelled-popup-request":"Une autre tentative de connexion Google était déjà en cours. Réessayez.",
-      "auth/account-exists-with-different-credential":"Un compte existe déjà avec cette adresse e-mail mais avec une autre méthode de connexion.",
+      "auth/popup-closed-by-user":"La fenêtre de connexion a été fermée avant la fin.",
+      "auth/popup-blocked":"Le navigateur a bloqué la fenêtre de connexion. Autorisez les fenêtres surgissantes pour ce site.",
+      "auth/cancelled-popup-request":"Une autre tentative de connexion était déjà en cours. Réessayez.",
+      "auth/account-exists-with-different-credential":"Un compte existe déjà avec cette adresse e-mail. Connectez-vous avec la méthode utilisée la première fois (Google, GitHub ou e-mail).",
       "auth/network-request-failed":"Impossible de contacter Firebase. Vérifiez la connexion réseau ou un éventuel bloqueur de contenu.",
       "auth/too-many-requests":"Trop de tentatives. Firebase a temporairement limité les connexions.",
       "auth/unauthorized-domain":`Le domaine « ${host} » n’est pas autorisé dans Firebase Authentication.`,
@@ -3773,6 +3779,7 @@
   function setAuthBusy(busy){
     $("#authSubmitBtn").disabled=!!busy;
     $("#authGoogleBtn").disabled=!!busy;
+    $("#authGithubBtn").disabled=!!busy;
   }
 
   function renderAuthMode(){
@@ -4202,6 +4209,7 @@
       firebaseServices={
         app,auth,db,
         GoogleAuthProvider:authMod.GoogleAuthProvider,
+        GithubAuthProvider:authMod.GithubAuthProvider,
         browserLocalPersistence:authMod.browserLocalPersistence,
         browserSessionPersistence:authMod.browserSessionPersistence,
         inMemoryPersistence:authMod.inMemoryPersistence,
@@ -4337,7 +4345,10 @@
     }
   }
 
-  async function signInGoogle(){
+  function signInGoogle(){return signInWithProvider("google")}
+  function signInGithub(){return signInWithProvider("github")}
+
+  async function signInWithProvider(kind){
     if(!firebaseServices?.auth){
       setAuthError(firebaseInitError?firebaseErrorMessage(firebaseInitError):"Firebase n’est pas disponible.");
       return;
@@ -4347,8 +4358,15 @@
     setAuthError("");
 
     const runPopup=async()=>{
-      const provider=new firebaseServices.GoogleAuthProvider();
-      provider.setCustomParameters({prompt:"select_account"});
+      let provider;
+      if(kind==="github"){
+        provider=new firebaseServices.GithubAuthProvider();
+        provider.addScope("user:email");
+        provider.setCustomParameters({allow_signup:"true"});
+      }else{
+        provider=new firebaseServices.GoogleAuthProvider();
+        provider.setCustomParameters({prompt:"select_account"});
+      }
       return firebaseServices.signInWithPopup(
         firebaseServices.auth,
         provider,
@@ -4360,7 +4378,7 @@
       await runPopup();
     }catch(err){
       const code=String(err?.code||"");
-      console.error("Firebase Google auth:",code,err);
+      console.error(`Firebase ${kind} auth:`,code,err);
 
       if(["auth/cancelled-popup-request","auth/internal-error","auth/web-storage-unsupported"].includes(code)){
         try{
@@ -4371,7 +4389,7 @@
           await runPopup();
           return;
         }catch(retryErr){
-          console.error("Firebase Google retry:",retryErr);
+          console.error(`Firebase ${kind} retry:`,retryErr);
           setAuthError(firebaseErrorMessage(retryErr));
           return;
         }
@@ -7006,6 +7024,7 @@
   $("#authModeBtn").addEventListener("click",()=>{authMode=authMode==="login"?"signup":"login";renderAuthMode()});
   $("#authForgotBtn").addEventListener("click",requestPasswordReset);
   $("#authGoogleBtn").addEventListener("click",signInGoogle);
+  $("#authGithubBtn").addEventListener("click",signInGithub);
   $("#authForm").addEventListener("submit",submitEmailAuth);
 
   $("#adminBackBtn").addEventListener("click",closeAdminView);
