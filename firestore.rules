@@ -32,7 +32,7 @@ service cloud.firestore {
     }
 
     // ---------- Comptes lecteurs ----------
-    // Formules : tier 1 = FREE, tier 2 = PLUS, tier 3 = MAX.
+    // Formules : tier 1 = FREE, tier 2 = PLUS, tier 3 = PRO.
     // Un accès payé par carte est enregistré dans paidAccess, chaque paiement dans sumupPayments,
     // les livres possédés dans deliveredBooks (champs du lecteur, non listés dans adminKeys).
     // Champs d'abonnement et d'administration : jamais modifiables librement par le lecteur.
@@ -73,8 +73,9 @@ service cloud.firestore {
                               'pendingPurchase', 'state', 'updatedAt']);
     }
     function promoGrantMatches(p) {
-      return p.get('reward', 'subscription') != 'book'
-        && request.resource.data.tier == (p.get('plan', '') in ['circle', 'max'] ? 3 : 2)
+      // Seul un code d'abonnement ouvre une formule : ni les réductions, ni les tickets, ni les livres.
+      return p.get('reward', 'subscription') == 'subscription'
+        && request.resource.data.tier == (p.get('plan', '') in ['circle', 'max', 'pro'] ? 3 : 2)
         && request.resource.data.membershipExpiresAt is number
         && request.resource.data.membershipExpiresAt <= now() + promoMaxMs(p);
     }
@@ -115,7 +116,7 @@ service cloud.firestore {
     function giftReservation(code) {
       let d = request.resource.data;
       return signedIn()
-        && code.matches('^CADEAU-(PLUS|MAX)-[A-Z0-9]+$')
+        && code.matches('^CADEAU-(PLUS|MAX|PRO)-[A-Z0-9]+$')
         && d.code == code
         && d.gift == true && d.active == false && d.pendingPayment == true
         && d.createdBy == request.auth.uid
@@ -134,8 +135,16 @@ service cloud.firestore {
         && changed().hasOnly(['active', 'pendingPayment', 'paymentId', 'paidAt']);
     }
 
+    // Cadeau rattaché à une adresse e-mail : seuls son destinataire et son acheteur peuvent le lire.
+    function promoReadable() {
+      return resource == null
+        || !('recipientEmail' in resource.data)
+        || resource.data.get('createdBy', '') == request.auth.uid
+        || resource.data.recipientEmail == request.auth.token.get('email', '').lower();
+    }
+
     match /promoCodes/{code} {
-      allow get: if signedIn();
+      allow get: if isFounder() || (signedIn() && promoReadable());
       allow list, delete: if isFounder();
       allow create: if isFounder() || giftReservation(code);
       allow update: if isFounder()
