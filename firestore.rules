@@ -184,6 +184,29 @@ service cloud.firestore {
       allow delete: if isFounder();
     }
 
+    // ---------- Liste e-mail ----------
+    // L'identifiant du document est l'empreinte SHA-256 de l'adresse : une adresse = une fiche.
+    function emailCard(id, keys) {
+      let d = request.resource.data;
+      return d.keys().hasOnly(keys) && d.keys().hasAll(keys)
+        && d.email is string && d.email.size() <= 200
+        && d.email == d.email.lower()
+        && d.email.matches('^[^@ ,;<>]+@[^@ ,;<>]+[.][^@ ,;<>.]+$')
+        && d.createdAt is number
+        && id == hashing.sha256(d.email).toHexString().lower();
+    }
+    // Adresses laissées sur la page d'accueil (écriture seule) ou ajoutées par le fondateur.
+    match /contacts/{id} {
+      allow read, update, delete: if isFounder();
+      allow create: if isFounder()
+        || (emailCard(id, ['email', 'source', 'createdAt']) && request.resource.data.source == 'accueil');
+    }
+    // Désinscriptions demandées sur desinscription.html.
+    match /unsubscribes/{id} {
+      allow read, update, delete: if isFounder();
+      allow create: if isFounder() || emailCard(id, ['email', 'createdAt']);
+    }
+
     // ---------- Admin uniquement ----------
     match /financeStatements/{id} {
       allow read, write: if isFounder();

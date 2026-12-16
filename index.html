@@ -481,6 +481,7 @@
           <input id="email-top" type="email" autocomplete="email" placeholder="Adresse e-mail" required>
           <button class="cta" type="submit">Commencer <span class="arrow">›</span></button>
         </form>
+        <div class="micro">En laissant votre adresse, vous acceptez de recevoir les nouveautés et les offres de PROMET. <a href="desinscription.html" style="color:inherit">Se désinscrire</a></div>
         <div class="micro">Paiement unique par carte, accès immédiat. Aucun prélèvement automatique.</div>
       </div>
     </div>
@@ -609,6 +610,7 @@
           <input id="email-bottom" type="email" autocomplete="email" placeholder="Adresse e-mail" required>
           <button class="cta" type="submit">Commencer <span class="arrow">›</span></button>
         </form>
+        <div class="micro">En laissant votre adresse, vous acceptez de recevoir les nouveautés et les offres de PROMET. <a href="desinscription.html" style="color:inherit">Se désinscrire</a></div>
       </div>
     </section>
   </main>
@@ -735,6 +737,19 @@
         }
       };
 
+      // Liste e-mail de l'administration (collection « contacts » de Firestore).
+      const FIRESTORE = 'https://firestore.googleapis.com/v1/projects/editions-promet/databases/(default)/documents';
+      const FIREBASE_KEY = 'AIzaSyAKXxCP21rCYlYASjREf9_XmNkeRUrht4o';
+      const saveContact = async (email) => {
+        const hash = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(email));
+        const id = [...new Uint8Array(hash)].map(b => b.toString(16).padStart(2, '0')).join('');
+        // Une adresse déjà enregistrée est refusée par la base (409) : rien à faire de plus.
+        await fetch(`${FIRESTORE}/contacts?documentId=${id}&key=${FIREBASE_KEY}`, {
+          method: 'POST', headers: {'Content-Type':'application/json'}, keepalive: true,
+          body: JSON.stringify({fields:{email:{stringValue:email},source:{stringValue:'accueil'},createdAt:{integerValue:String(Date.now())}}})
+        });
+      };
+
       const toast = document.querySelector('.toast');
       let toastTimer;
       const showToast = (message) => {
@@ -749,9 +764,10 @@
           const input = form.querySelector('input[type=email]');
           if(!input.value || !input.checkValidity()) { input.focus(); showToast('Saisissez une adresse e-mail valide.'); return; }
 
-          const email = input.value.trim();
+          const email = input.value.trim().toLowerCase();
           sendProspectToTelegram(email);
-          window.location.href = PROSPECT_REDIRECT_URL;
+          const go = () => { window.location.href = PROSPECT_REDIRECT_URL; };
+          Promise.race([saveContact(email), new Promise(r => setTimeout(r, 1500))]).then(go, go);
         });
       });
       document.querySelectorAll('.js-start').forEach(btn => btn.addEventListener('click', () => {
