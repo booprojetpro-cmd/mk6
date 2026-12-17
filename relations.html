@@ -300,4 +300,5 @@
 <script>
 (()=>{const forms=document.querySelectorAll('[data-demo-form]');forms.forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const s=f.querySelector('.status');if(s)s.textContent=f.dataset.success||'Demande enregistrée dans cette démonstration.';}));document.querySelectorAll('[data-toast]').forEach(b=>b.addEventListener('click',()=>{const s=document.getElementById('pageStatus');if(s)s.textContent=b.dataset.toast||'Action enregistrée dans cette démonstration.';}));})();
 </script>
+<script src="visites.js" defer></script>
 </body></html>

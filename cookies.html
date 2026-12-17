@@ -46,7 +46,7 @@
 
           <div class="pref-row">
             <div class="pref-icon"><svg viewBox="0 0 24 24"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg></div>
-            <div class="pref-copy"><strong>Mesure d’audience</strong><p>Permet de comprendre l’utilisation générale du service et d’améliorer les performances, sans être nécessaire à la lecture.</p></div>
+            <div class="pref-copy"><strong>Mesure d’audience</strong><p>Un simple comptage des visites : aucun identifiant, aucun nom, aucun suivi d’un site à l’autre. Vous pouvez le désactiver ici.</p></div>
             <button class="toggle" type="button" data-cookie="analytics" aria-label="Autoriser la mesure d’audience" aria-pressed="false"></button>
           </div>
 
@@ -65,7 +65,7 @@
         </section>
 
         <aside class="side">
-          <div class="side-block"><div class="side-kicker">Principe</div><h3>Le refus est un vrai choix.</h3><p>Les catégories facultatives restent désactivées si vous les refusez ou si vous ne les activez pas.</p></div>
+          <div class="side-block"><div class="side-kicker">Principe</div><h3>Le refus est un vrai choix.</h3><p>La personnalisation reste désactivée tant que vous ne l’activez pas. Le comptage anonyme des visites s’arrête dès que vous le refusez.</p></div>
           <div class="side-block"><div class="side-kicker">Contrôle</div><h3>Changez d’avis quand vous voulez.</h3><p>Un nouveau choix remplace le précédent. Il est conservé localement afin de ne pas vous solliciter à chaque visite.</p></div>
           <div class="side-block"><div class="side-kicker">Données</div><h3>Cookies et stockage local.</h3><p>Le terme « traceurs » couvre ici les cookies ainsi que les mécanismes comparables du navigateur, comme localStorage et sessionStorage.</p></div>
         </aside>
@@ -78,7 +78,7 @@
           <div class="trace-row" role="row"><strong>Consentement</strong><span>Mémoriser votre acceptation ou votre refus afin de respecter votre choix.</span><span>6 mois</span></div>
           <div class="trace-row" role="row"><strong>Session / authentification</strong><span>Maintenir une connexion, sécuriser le compte et permettre les fonctions explicitement demandées.</span><span>Session ou durée nécessaire</span></div>
           <div class="trace-row" role="row"><strong>Préférences locales</strong><span>Conserver des réglages comme l’apparence, certains paramètres de lecture ou l’état local de l’interface.</span><span>Jusqu’à suppression ou remplacement</span></div>
-          <div class="trace-row" role="row"><strong>Mesure d’audience</strong><span>Produire des informations agrégées sur l’usage et les performances lorsque cette catégorie est autorisée.</span><span>Selon l’outil utilisé</span></div>
+          <div class="trace-row" role="row"><strong>Mesure d’audience</strong><span>Compter anonymement les visites et les étapes d’achat. Le navigateur retient seulement qu’il a déjà été compté ce mois-ci. Rien n’est envoyé si vous désactivez cette catégorie.</span><span>1 mois</span></div>
         </div>
         <p class="trace-note">PROMET peut s’appuyer sur des services techniques tiers pour l’authentification, le paiement ou l’hébergement de certains médias. Lorsqu’un service tiers est ouvert ou chargé, ses propres règles peuvent également s’appliquer.</p>
         <div class="legal-note"><strong>Votre consentement ne se confond pas avec les conditions d’utilisation.</strong><p>Les traceurs facultatifs nécessitant un consentement ne sont pas activés du seul fait que vous utilisez PROMET ou acceptez ses conditions. Pour les traitements de données personnelles et l’exercice de vos droits, consultez la page <a href="confidentialite.html">Confidentialité</a>.</p></div>
@@ -96,7 +96,7 @@
   const status=document.getElementById('cookieStatus');
   const now=Date.now();
 
-  function defaults(){return {analytics:false,personalization:false,necessary:true,version:VERSION,savedAt:null,expiresAt:null};}
+  function defaults(){return {analytics:true,personalization:false,necessary:true,version:VERSION,savedAt:null,expiresAt:null};}
   function load(){
     let p=defaults();
     try{
@@ -142,4 +142,5 @@
   render();
 })();
 </script>
+<script src="visites.js" defer></script>
 </body></html>

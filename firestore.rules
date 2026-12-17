@@ -207,7 +207,33 @@ service cloud.firestore {
       allow create: if isFounder() || emailCard(id, ['email', 'createdAt']);
     }
 
+    // ---------- Visites du site ----------
+    // Compteurs anonymes du tunnel de vente : chaque envoi ajoute au plus 1 par case, le jour même.
+    function statKeys() {
+      return ['visites', 'visiteurs', 'app', 'compte', 'paiement'];
+    }
+    function statStep(k) {
+      let after = request.resource.data.get(k, 0);
+      let before = resource == null ? 0 : resource.data.get(k, 0);
+      return after is int && after >= before && after <= before + 1;
+    }
+    function statDay(d) {
+      return d.jour is string && d.jour.matches('^20[0-9]{2}-[01][0-9]-[0-3][0-9]$')
+        && d.mois == d.jour[0:7]
+        && timestamp.date(int(d.jour[0:4]), int(d.jour[5:7]), int(d.jour[8:10])) < request.time + duration.value(1, 'd')
+        && timestamp.date(int(d.jour[0:4]), int(d.jour[5:7]), int(d.jour[8:10])) > request.time - duration.value(2, 'd');
+    }
+    match /siteStats/{id} {
+      allow read, delete: if isFounder();
+      allow create, update: if request.resource.data.keys().hasOnly(['jour', 'mois', 'visites', 'visiteurs', 'app', 'compte', 'paiement'])
+        && statDay(request.resource.data)
+        && id.matches('^' + request.resource.data.jour + '_[0-4]$')
+        && request.resource.data.keys().hasAny(statKeys())
+        && statStep('visites') && statStep('visiteurs') && statStep('app') && statStep('compte') && statStep('paiement');
+    }
+
     // ---------- Admin uniquement ----------
+    // Relevés financiers, et relevés du tunnel de vente (fiches « tunnel-… »).
     match /financeStatements/{id} {
       allow read, write: if isFounder();
     }

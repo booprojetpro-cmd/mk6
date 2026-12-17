@@ -2818,6 +2818,7 @@
         <button class="admin-tab active" type="button" data-admin-tab="clients">Clients</button>
         <button class="admin-tab" type="button" data-admin-tab="sales">Ventes <span class="admin-tab-badge" id="adminShipBadge" hidden></span></button>
         <button class="admin-tab" type="button" data-admin-tab="finance">Finance</button>
+        <button class="admin-tab" type="button" data-admin-tab="tunnel">Tunnel de vente <span class="admin-tab-badge" id="adminTunnelBadge" hidden></span></button>
         <button class="admin-tab" type="button" data-admin-tab="mails">E-mails</button>
         <button class="admin-tab" type="button" data-admin-tab="marketing">Marketing</button>
         <button class="admin-tab" type="button" data-admin-tab="promos">Codes promo</button>
@@ -3458,6 +3459,7 @@
   let adminUsers=[];
   let adminPayments=[];
   let adminStatements=[];
+  let adminTunnelDocs=[];
   let adminPromoCodes=[];
   let adminEligibilityApps=[];
   let adminVisits=[];
@@ -4053,7 +4055,7 @@
 
       if(!snap.exists()){
         // Nouveau compte : créé une seule fois en FREE (tier 1).
-        await setDoc(ref,{state:cloudStatePayload(),email:user.email||"",updatedAt:Date.now(),schemaVersion:24,tier:1});
+        await setDoc(ref,{state:cloudStatePayload(),email:user.email||"",updatedAt:Date.now(),createdAt:Date.now(),schemaVersion:24,tier:1});
         userDocData={tier:1};
       }else if(!userData?.state || legacyGift){
         await setDoc(ref,{state:cloudStatePayload(),email:user.email||"",updatedAt:Date.now(),schemaVersion:24},{merge:true});
@@ -4119,6 +4121,9 @@
     try{adminUsersUnsubscribe=firebaseServices.onSnapshot(firebaseServices.collection(firebaseServices.db,"users"),snap=>{adminUsers=snap.docs.map(d=>({uid:d.id,...(d.data()||{})})).sort(adminUserSort);rebuildAdminSales();if($("#adminView")?.classList.contains("open"))adminScheduleRender()},err=>console.warn("Comptes temps réel:",err))}catch(err){console.warn(err)}
     try{adminEligibilityUnsubscribe=firebaseServices.onSnapshot(firebaseServices.collection(firebaseServices.db,"eligibilityApplications"),snap=>{adminEligibilityApps=snap.docs.map(d=>({id:d.id,...(d.data()||{})})).sort((a,b)=>timestampToMs(b.createdAt)-timestampToMs(a.createdAt));if(adminTab==="eligibility")adminScheduleRender()},err=>console.warn("Dossiers temps réel:",err))}catch(err){console.warn(err)}
   }
+
+  // Étapes du tunnel de vente, comptées par visites.js.
+  function countStep(name){(window.prometEtapes=window.prometEtapes||[]).push(name)}
 
   async function initFirebase(){
     try{
@@ -4198,6 +4203,8 @@
         applySettings();
 
         if(user){
+          // Tunnel de vente : le fondateur ne compte pas dans ses propres visites.
+          if(isFounder(user)){try{localStorage.setItem("promet.visites.admin","true")}catch{}}else countStep("compte");
           await hydrateCloudState(user);
           bindUserDocListener(user);
           closeAuthView(false);
@@ -5911,6 +5918,7 @@
     checkoutOffer={...base,book:book||null,bookIds:extra.bookIds||base.bookIds||null,promoCode:null};
     fillCheckout(checkoutOffer,book);
     setCheckoutStage("review");showCheckoutOverlay();
+    if(!isFounder())countStep("paiement");
     const code=linkCode();if(code){$("#checkoutPromoInput").value=code;void applyCheckoutPromo(true)}
   }
   // Carte cadeau reçue : même fenêtre, sans paiement.
@@ -6945,6 +6953,7 @@
       <section class="drive-grid">
         <article class="drive-file live"><div class="drive-file-month">${esc(financeMonthLabel(currentKey))}</div><div class="drive-file-name">Relevé en cours</div><div class="drive-file-meta">${current.count} paiement(s) validé(s)<br>URSSAF + CFP ${money(current.totals.urssaf)} · Net ${money(current.totals.net)}</div><div class="drive-file-bottom"><div class="drive-file-total">${money(current.totals.ca)}</div><button class="drive-download" type="button" data-drive-current="${currentKey}">PDF provisoire</button></div></article>
         ${files.length?files.map(file=>`<article class="drive-file"><div class="drive-file-month">${esc(file.label||financeMonthLabel(file.monthKey||file.id))}</div><div class="drive-file-name">Relevé mensuel</div><div class="drive-file-meta">${Number(file.count)||0} paiement(s) validé(s)<br>Généré le ${esc(formatAdminDate(file.generatedAt,false))}<br>URSSAF + CFP ${money(file.totals?.urssaf||0)} · Net ${money(file.totals?.net||0)}</div><div class="drive-file-bottom"><div class="drive-file-total">${money(file.totals?.ca||0)}</div><button class="drive-download" type="button" data-drive-month="${esc(file.monthKey||file.id)}">Télécharger</button></div></article>`).join(""):`<div class="drive-empty">Les relevés mensuels apparaîtront ici automatiquement.</div>`}
+        ${adminTunnelDocs.filter(d=>d.validatedAt&&d.releve).sort((a,b)=>b.mois.localeCompare(a.mois)).map(d=>`<article class="drive-file"><div class="drive-file-month">${esc(financeMonthLabel(d.mois))}</div><div class="drive-file-name">Tunnel de vente</div><div class="drive-file-meta">Vues confirmées le ${esc(formatAdminDate(d.validatedAt,false))}<br>${new Intl.NumberFormat("fr-FR").format(d.releve.n.visiteurs)} visiteurs · ${d.releve.n.achat} acheteur(s)</div><div class="drive-file-bottom"><div class="drive-file-total">${new Intl.NumberFormat("fr-FR").format(d.releve.n.vues)} vues</div><button class="drive-download" type="button" data-drive-tunnel="${esc(d.mois)}">Télécharger</button></div></article>`).join("")}
       </section>
     </div>`;
   }
@@ -7057,7 +7066,9 @@
       firebaseServices.getDocs(firebaseServices.collection(firebaseServices.db,"promoCodes")),
       firebaseServices.getDocs(firebaseServices.collection(firebaseServices.db,"eligibilityApplications"))
     ]);
-    adminStatements=statements.status==="fulfilled"?statements.value.docs.map(d=>({id:d.id,...(d.data()||{})})).sort((a,b)=>String(b.monthKey||b.id).localeCompare(String(a.monthKey||a.id))):[];
+    const statementDocs=statements.status==="fulfilled"?statements.value.docs.map(d=>({id:d.id,...(d.data()||{})})):[];
+    adminTunnelDocs=statementDocs.filter(d=>d.id.startsWith("tunnel-"));
+    adminStatements=statements.status==="fulfilled"?statementDocs.filter(d=>!d.id.startsWith("tunnel-")).sort((a,b)=>String(b.monthKey||b.id).localeCompare(String(a.monthKey||a.id))):[];
     adminPromoCodes=promos.status==="fulfilled"?promos.value.docs.map(d=>({id:d.id,...(d.data()||{})})).sort((a,b)=>timestampToMs(b.createdAt)-timestampToMs(a.createdAt)):[];
     adminEligibilityApps=elig.status==="fulfilled"?elig.value.docs.map(d=>({id:d.id,...(d.data()||{})})).sort((a,b)=>timestampToMs(b.createdAt)-timestampToMs(a.createdAt)):[];
     adminLoading=false;adminScheduleRender();
@@ -7178,7 +7189,13 @@
 
   // ---------- Tableau de bord ----------
   // ---------- Finance, e-mails et marketing (dossier admin/, chargé seulement ici) ----------
-  const ADMIN_STUDIO_TABS=new Set(["finance","mails","marketing"]),ADMIN_STUDIO_VERSION="1";
+  const ADMIN_STUDIO_TABS=new Set(["finance","tunnel","mails","marketing"]),ADMIN_STUDIO_VERSION="2";
+  // Tunnel de vente : mois terminés dont les vues ne sont pas encore confirmées.
+  const TUNNEL_START="2026-12";
+  const tunnelDoc=key=>adminTunnelDocs.find(d=>d.id===`tunnel-${key}`)||null;
+  function tunnelMonths(){const out=[],[y,m]=TUNNEL_START.split("-").map(Number),now=new Date();for(let d=new Date(y,m-1,1);d<=now;d=new Date(d.getFullYear(),d.getMonth()+1,1))out.push(financeMonthKey(d.getTime()));return out.length?out:[financeMonthKey(Date.now())]}
+  function tunnelPending(){const now=financeMonthKey(Date.now());return tunnelMonths().filter(k=>k<now&&!tunnelDoc(k)?.validatedAt)}
+  function updateTunnelBadge(){const b=$("#adminTunnelBadge"),n=adminLoading?0:tunnelPending().length;if(b){b.textContent=n?String(n):"";b.hidden=!n}}
   let adminStudio=null,adminStudioLoading=null;
   function loadAdminStudio(){
     return adminStudioLoading||(adminStudioLoading=(async()=>{
@@ -7194,9 +7211,18 @@
         promoActive:p=>adminPromoStatus(p).cls==="active",promoLabel:promoRewardLabel,createPromo:adminCreatePromo,
         esc,money,euro:formatEuro,norm:normalizeSearch,toast,copy:copyText,
         date:ms=>formatAdminDate(ms,false),dateTime:ms=>formatAdminDate(ms,true),
+        tunnelDoc,tunnelMonths,tunnelPending,saveTunnelDoc,
         openTab:tab=>{adminTab=tab;adminScheduleRender();$("#adminView").scrollTo({top:0})}
       });
     })().catch(err=>{adminStudioLoading=null;throw err}));
+  }
+  async function saveTunnelDoc(id,data){
+    const i=adminTunnelDocs.findIndex(d=>d.id===id),doc={...(adminTunnelDocs[i]||{}),...data,id,updatedAt:Date.now()};
+    await firebaseServices.setDoc(firebaseServices.doc(firebaseServices.db,"financeStatements",id),doc);
+    const j=adminTunnelDocs.findIndex(d=>d.id===id);if(j<0)adminTunnelDocs.push(doc);else adminTunnelDocs[j]=doc;updateTunnelBadge();return doc;
+  }
+  async function downloadTunnelStatement(key){
+    try{await loadAdminStudio();adminStudio.tabs.tunnel.pdf(key)}catch(err){console.error(err);toast("Relevé indisponible pour le moment")}
   }
   function showAdminStudio(tab,content){
     if(adminStudio)return adminStudio.show(tab,content);
@@ -7223,6 +7249,7 @@
     $$('[data-admin-tab]').forEach(btn=>btn.classList.toggle("active",btn.dataset.adminTab===adminTab));
     const pendingDossiers=adminEligibilityApps.filter(a=>eligibilityStatusMeta(a).cls==="pending").length;
     const toShip=adminPayments.filter(p=>p.kind==="reader"&&p.order?.status!=="shipped").length,shipBadge=$("#adminShipBadge");if(shipBadge){shipBadge.textContent=toShip?String(toShip):"";shipBadge.hidden=!toShip}
+    updateTunnelBadge();
     const badge=$("#adminEligibilityBadge");if(badge){badge.textContent=pendingDossiers?String(pendingDossiers):"";badge.hidden=!pendingDossiers}
     $("#adminSearchInput").style.display=["clients","sales"].includes(adminTab)?"block":"none";
     $("#adminSearchInput").placeholder=adminTab==="sales"?"Rechercher une vente (client, livre, référence)":"Rechercher un compte (nom, e-mail, formule)";
@@ -7351,6 +7378,7 @@
     if(t.dataset.promoCopy)return copyPromoCode(t.dataset.promoCopy);
     if(t.dataset.promoToggle)return adminTogglePromo(t.dataset.promoToggle,t.dataset.promoActive==="1");
     if(t.dataset.driveMonth)return downloadDriveStatement(t.dataset.driveMonth,false);
+    if(t.dataset.driveTunnel)return void downloadTunnelStatement(t.dataset.driveTunnel);
     if(t.dataset.driveCurrent)return downloadDriveStatement(t.dataset.driveCurrent,true);
   }
   function openAdminView(){if(!isFounder()){toast("Accès administrateur refusé");return}adminTab="clients";adminSearchTerm="";$("#adminSearchInput").value="";$("#adminView").classList.add("open");$("#adminView").setAttribute("aria-hidden","false");document.body.style.overflow="hidden";loadAdminData();bindAdminRealtime()}
@@ -7774,5 +7802,6 @@
   initFirebase();
   if(location.hash) setTimeout(handleRoute,0);
   </script>
+<script src="visites.js" defer></script>
 </body>
 </html>
