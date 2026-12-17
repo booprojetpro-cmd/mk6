@@ -5275,13 +5275,22 @@
   // Une réduction peut être limitée aux formules (pass) ou aux livres et packs (books).
   function promoFits(promo,offer){const s=promo.scope||"all";return s==="all"||(s==="pass"&&["pass","gift"].includes(offer.kind))||(s==="books"&&["book","bundle"].includes(offer.kind))}
 
+  // Code offert par la fenêtre cadeau de la page d'accueil : toujours actif, une utilisation par compte (users.usedCodes).
+  // Un code du même nom créé dans l'admin passe avant celui-ci : c'est le moyen de le modifier ou de le couper.
+  const BUILTIN_PROMOS={PROMET10:{code:"PROMET10",label:"Cadeau de la page d’accueil",reward:"percent",percent:10,scope:"all",active:true}};
+
   // Vérifie un code sans le consommer.
   async function lookupPromoCode(raw){
     if(!firebaseUser)throw new Error("CONNEXION");
     if(!firebaseServices?.db)throw new Error("SERVICE");
     const code=normalizePromoCode(raw);if(!code)throw new Error("VIDE");
-    const {promoRef,redemptionRef}=promoRefs(code);
-    const snap=await firebaseServices.getDoc(promoRef);if(!snap.exists())throw new Error("CODE_INCONNU");
+    const {promoRef,redemptionRef,userRef}=promoRefs(code),builtin=BUILTIN_PROMOS[code]||null;
+    let snap=null;try{snap=await firebaseServices.getDoc(promoRef)}catch(err){if(!builtin)throw err}
+    if(!snap?.exists()){
+      if(!builtin)throw new Error("CODE_INCONNU");
+      if((await firebaseServices.getDoc(userRef)).data()?.usedCodes?.[code])throw new Error("DEJA_UTILISE");
+      return {code,promo:{...builtin}};
+    }
     const promo=snap.data()||{},problem=promoProblem(promo);
     if((await firebaseServices.getDoc(redemptionRef)).exists())throw new Error("DEJA_UTILISE");
     if(problem)throw new Error(problem);
@@ -5296,6 +5305,10 @@
   async function consumeDiscountCode(code,checkoutId){
     try{
       const refs=promoRefs(code);
+      if(BUILTIN_PROMOS[code]){
+        const own=await firebaseServices.getDoc(refs.promoRef).catch(()=>null);
+        if(!own?.exists()){await firebaseServices.setDoc(refs.userRef,{usedCodes:{[code]:{at:Date.now(),paymentId:checkoutId}}},{merge:true});return}
+      }
       await firebaseServices.runTransaction(firebaseServices.db,async tx=>{
         const promoSnap=await tx.get(refs.promoRef),used=await tx.get(refs.redemptionRef);
         if(!promoSnap.exists()||used.exists())return;
@@ -5305,7 +5318,8 @@
   }
   // Codes qui donnent directement quelque chose : formule, tickets, livre, carte cadeau.
   async function redeemCode(rawCode,book=null){
-    const {code}=await lookupPromoCode(rawCode);
+    const {code,promo:found}=await lookupPromoCode(rawCode);
+    if(found.reward==="percent")throw new Error("REDUCTION");
     await flushCloudSave();
     const refs=promoRefs(code);
     const promo=await firebaseServices.runTransaction(firebaseServices.db,async tx=>{

@@ -4,775 +4,674 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#050505" />
-  <meta name="description" content="Promet — lisez, écoutez et possédez de grands livres. Accès FREE gratuit, achat dès 2,99 €, pass PLUS à 55,99 € pour 1 an, sans abonnement ni prélèvement automatique." />
-  <title>Promet — Lisez, écoutez et possédez vos livres</title>
+  <meta name="description" content="PROMET réunit 429 grands livres à lire, et des livres audio à écouter. Accès FREE gratuit, livre à l’unité dès 2,99 €, formules PLUS et PRO sans abonnement." />
+  <title>PROMET : lisez, écoutez et possédez vos livres</title>
 
-  <!-- SEO / indexation -->
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-  <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-  <link rel="canonical" href="https://booprojetpro-cmd.github.io/mk6/" />
-  <link rel="alternate" hreflang="fr-FR" href="https://booprojetpro-cmd.github.io/mk6/" />
-  <link rel="alternate" hreflang="x-default" href="https://booprojetpro-cmd.github.io/mk6/" />
+  <link rel="canonical" href="https://editionspromet.fr/" />
 
-  <!-- Social previews -->
   <meta property="og:locale" content="fr_FR" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="PROMET" />
-  <meta property="og:title" content="Promet — Lisez, écoutez et possédez vos livres" />
-  <meta property="og:description" content="Les grands livres à lire ou écouter : gratuitement avec FREE, à l’unité pour 2,99 €, ou avec un pass PLUS à 55,99 € pour 1 an, sans abonnement." />
-  <meta property="og:url" content="https://booprojetpro-cmd.github.io/mk6/" />
-  <meta property="og:image" content="https://booprojetpro-cmd.github.io/mk6/assets/hero.png" />
-  <meta property="og:image:alt" content="PROMET — bibliothèque numérique de grands livres" />
+  <meta property="og:title" content="PROMET : lisez, écoutez et possédez vos livres" />
+  <meta property="og:description" content="429 grands livres à lire, des livres audio à écouter. Sans abonnement." />
+  <meta property="og:url" content="https://editionspromet.fr/" />
+  <meta property="og:image" content="https://editionspromet.fr/assets/accueil/partage.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Les couvertures noir et blanc des Éditions PROMET" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Promet — Lisez, écoutez et possédez vos livres" />
-  <meta name="twitter:description" content="Les grands livres à lire ou écouter : gratuitement avec FREE, à l’unité pour 2,99 €, ou avec un pass PLUS à 55,99 € pour 1 an, sans abonnement." />
-  <meta name="twitter:image" content="https://booprojetpro-cmd.github.io/mk6/assets/hero.png" />
-  <meta name="twitter:image:alt" content="PROMET — bibliothèque numérique de grands livres" />
+  <meta name="twitter:title" content="PROMET : lisez, écoutez et possédez vos livres" />
+  <meta name="twitter:description" content="429 grands livres à lire, des livres audio à écouter. Sans abonnement." />
+  <meta name="twitter:image" content="https://editionspromet.fr/assets/accueil/partage.jpg" />
 
-  <!-- LCP: le hero est une image de fond CSS, on la découvre donc immédiatement -->
-  <link rel="preload" as="image" href="assets/hero.png" fetchpriority="high" />
+  <link rel="preload" as="image" href="assets/accueil/mur.webp" media="(min-width:721px)" fetchpriority="high" />
+  <link rel="preload" as="image" href="assets/accueil/mur-mobile.webp" media="(max-width:720px)" fetchpriority="high" />
+  <link rel="preload" as="font" type="font/woff2" href="assets/anton.woff2" crossorigin />
   <link rel="icon" type="image/png" href="icon.png" />
   <style>
+    @font-face{font-family:"Anton";src:url("assets/anton.woff2") format("woff2");font-weight:400;font-display:swap}
     :root{
-      --black:#050505;
-      --ink:#111111;
-      --paper:#f4f2ee;
-      --paper-2:#ffffff;
-      --gold:#b18a52;
-      --gold-bright:#d7b77c;
-      --gold-dark:#76572d;
-      --muted:#aaa7a2;
-      --radius:18px;
-      --max:1320px;
-      --shadow:0 22px 70px rgba(0,0,0,.32);
+      --noir:#050505;--blanc:#fff;--gris:#a6a6a6;--gris-papier:#5c5c5c;--rouge:#d6301f;
+      --titre:"Anton","Arial Narrow",Impact,sans-serif;
+      --texte:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Inter,Helvetica,Arial,sans-serif;
+      --taille:polygon(0 4px,32% 0,68% 2px,calc(100% - 3px) 0,100% 38%,calc(100% - 2px) 74%,100% calc(100% - 3px),61% 100%,27% calc(100% - 2px),3px 100%,0 63%,2px 29%);
+      --taille-grande:polygon(0 9px,17% 2px,43% 8px,71% 0,calc(100% - 7px) 6px,100% 23%,calc(100% - 8px) 52%,calc(100% - 1px) 81%,calc(100% - 10px) 100%,78% calc(100% - 7px),49% 100%,22% calc(100% - 8px),5px calc(100% - 1px),0 72%,8px 41%,2px 19%);
     }
     *{box-sizing:border-box}
-    html{scroll-behavior:smooth;background:var(--black)}
-    body{margin:0;background:var(--black);color:#fff;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-    button,input,select{font:inherit}
-    button,a{tap-highlight-color:transparent;-webkit-tap-highlight-color:transparent}
+    html{scroll-behavior:smooth;background:var(--noir);-webkit-text-size-adjust:100%}
+    body{margin:0;background:var(--noir);color:var(--blanc);font-family:var(--texte);font-size:17px;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+    button,input{font:inherit;border-radius:0}
+    button{cursor:pointer}
     a{color:inherit}
+    a,button{-webkit-tap-highlight-color:transparent}
     img{display:block;max-width:100%}
-    .container{width:min(var(--max),calc(100% - 48px));margin-inline:auto}
-    .sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+    h1,h2,h3,p,ul,ol{margin:0;padding:0}
+    ul,ol{list-style:none}
+    :focus-visible{outline:2px solid currentColor;outline-offset:3px}
+    h2[tabindex]{outline:0}
+    .page{width:min(1280px,100% - 64px);margin-inline:auto}
+    .cache{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+    section,footer{position:relative}
+    section{padding:120px 0}
+    [id]{scroll-margin-top:20px}
+    .papier{background:#fff;color:#080808}
+    h2{font-family:var(--titre);font-weight:400;font-size:clamp(42px,5.6vw,80px);line-height:1.12;letter-spacing:-.005em;text-transform:uppercase;text-wrap:balance}
+    .chapo{margin-top:18px;max-width:62ch;color:var(--gris);font-size:18px;line-height:1.55;text-wrap:pretty}
+    .papier .chapo{color:var(--gris-papier)}
 
-    /* HERO */
-    .hero{position:relative;min-height:860px;background:#090909 url('assets/hero.png') center 32% / cover no-repeat;isolation:isolate}
-    .hero::before{content:"";position:absolute;inset:0;z-index:-1;background:
-      radial-gradient(circle at 50% 42%,rgba(0,0,0,.15) 0 18%,rgba(0,0,0,.54) 62%,rgba(0,0,0,.92) 100%),
-      linear-gradient(180deg,rgba(0,0,0,.58) 0%,rgba(0,0,0,.34) 32%,rgba(0,0,0,.62) 72%,#050505 100%)}
-    .nav{height:96px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-    .brand{width:176px;filter:drop-shadow(0 6px 14px rgba(0,0,0,.35))}
-    .nav-actions{display:flex;align-items:center;gap:14px}
-    .signin{height:42px;padding:0 18px;border-radius:7px;border:1px solid rgba(255,255,255,.14);background:#f0eee9;color:#0b0b0b;font-weight:800;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;transition:.22s ease}
-    .signin:hover{background:#fff;transform:translateY(-1px)}
-    .hero-content{min-height:690px;display:grid;place-items:center;text-align:center;padding:62px 0 120px}
-    .hero-inner{max-width:900px}
-    .hero h1{margin:0 auto;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Arial,sans-serif;font-size:clamp(44px,5vw,72px);line-height:1.05;letter-spacing:-.035em;font-weight:950;text-wrap:balance;text-shadow:0 6px 34px rgba(0,0,0,.55)}
-    .hero-tagline{margin:14px auto 0;font-size:clamp(18px,1.7vw,24px);line-height:1.25;font-weight:800;letter-spacing:.01em;color:#f7f5ef;text-shadow:0 4px 20px rgba(0,0,0,.48)}
-    .price-line{font-size:clamp(20px,2vw,28px);font-weight:760;margin:26px 0 0;color:#f7f5ef;text-align:center;line-height:1.45}
-    .hero-copy{font-size:18px;line-height:1.45;font-weight:560;max-width:680px;margin:38px auto 18px;color:#f0eee9}
-    .signup{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;max-width:720px;margin:0 auto}
-    .signup input{height:64px;border-radius:7px;border:1px solid rgba(255,255,255,.46);background:rgba(12,12,12,.67);padding:0 20px;color:#fff;font-size:18px;outline:none;backdrop-filter:blur(10px);transition:border-color .2s,box-shadow .2s}
-    .signup input:focus{border-color:#fff;box-shadow:0 0 0 2px rgba(255,255,255,.16)}
-    .cta{height:64px;padding:0 30px;border:0;border-radius:7px;background:linear-gradient(180deg,#efece5,#d9d2c6);color:#080808;font-size:22px;font-weight:900;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.28);transition:transform .2s ease,filter .2s ease}
-    .cta:hover{transform:translateY(-2px);filter:brightness(1.05)}
-    .cta .arrow{display:inline-block;margin-left:12px;transition:transform .2s ease}
-    .cta:hover .arrow{transform:translateX(3px)}
-    .micro{font-size:12px;color:#c5c1bb;margin-top:12px}
-    .hero-curve{position:absolute;left:0;right:0;bottom:-1px;height:68px;overflow:hidden}
-    .hero-curve::before{content:"";position:absolute;left:-3%;width:106%;height:105px;border-radius:50% 50% 0 0 / 62% 62% 0 0;border-top:4px solid var(--gold);background:#050505;box-shadow:0 -18px 44px rgba(177,138,82,.13)}
+    .bt{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 28px;border:0;clip-path:var(--taille);background:#fff;color:#080808;font-size:16px;font-weight:720;letter-spacing:-.01em;text-decoration:none;white-space:nowrap;transition:opacity .18s}
+    .bt:hover{opacity:.84}
+    .papier .bt{background:#080808;color:#fff}
+    .bt-ligne{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border:1px solid currentColor;background:none;color:inherit;font-size:16px;font-weight:680;text-decoration:none;white-space:nowrap;transition:background .18s,color .18s}
+    .bt-ligne:hover{background:#fff;color:#080808}
+    .papier .bt-ligne:hover{background:#080808;color:#fff}
 
-    /* COMMON */
-    section{position:relative}
-    .section-title{font-size:clamp(30px,3vw,48px);line-height:1.08;letter-spacing:-.035em;margin:0 0 28px;font-weight:860}
-    .section-kicker{font-family:Georgia,"Times New Roman",serif;color:var(--gold-dark);font-size:18px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:12px}
+    /* Accueil */
+    .accueil{position:relative;isolation:isolate;min-height:min(900px,100svh);display:flex;flex-direction:column;overflow:hidden;background:#050505}
+    .accueil picture{position:absolute;inset:0;z-index:-2}
+    .accueil picture img{width:100%;height:100%;object-fit:cover}
+    .accueil::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse 62% 58% at 50% 54%,rgba(5,5,5,.86),rgba(5,5,5,.7) 55%,rgba(5,5,5,.38) 100%),linear-gradient(180deg,rgba(5,5,5,.82),rgba(5,5,5,.1) 24%,rgba(5,5,5,.1) 70%,#050505)}
+    .barre{display:flex;align-items:center;justify-content:space-between;gap:24px;height:96px}
+    .barre .logo img{width:158px;height:auto}
+    .barre nav{display:flex;align-items:center;gap:30px;font-size:15px;font-weight:640}
+    .barre nav a:not(.bt){text-decoration:none}
+    .barre nav a:not(.bt):hover{text-decoration:underline;text-underline-offset:5px}
+    .barre .bt{min-height:44px;padding:0 20px;font-size:15px}
+    .accueil-texte{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 0 110px}
+    h1{font-family:var(--titre);font-weight:400;font-size:clamp(52px,8.1vw,122px);line-height:.98;letter-spacing:-.008em;text-transform:uppercase;text-wrap:balance;max-width:11.5em}
+    .sans{margin-top:22px;font-size:clamp(20px,1.9vw,26px);font-weight:720;letter-spacing:-.015em}
+    .inscription{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;width:min(620px,100%);margin-top:34px}
+    .inscription input,.cadeau input{width:100%;height:60px;padding:0 20px;border:1px solid #fff;background:rgba(5,5,5,.78);color:#fff;font-size:17px;outline:0}
+    .inscription input::placeholder{color:#c4c4c4}
+    .inscription input:focus{background:#050505;box-shadow:inset 0 0 0 1px #fff}
+    .inscription .bt{min-height:60px;font-size:17px}
+    .mention{margin-top:14px;max-width:62ch;color:#bdbdbd;font-size:13px;line-height:1.5}
 
-    /* TOP 10 */
-    .top-section{padding:88px 0 90px;background:#050505 url('assets/marbre2.png') center / cover;color:#fff}
-    .top-section::before{content:"";position:absolute;inset:0;background:rgba(0,0,0,.69)}
-    .top-section>.container{position:relative;z-index:1}
-    .rail-wrap{position:relative}
-    .rail{display:flex;gap:26px;overflow-x:auto;overscroll-behavior-inline:contain;scroll-snap-type:x mandatory;scrollbar-width:none;padding:10px 64px 18px 4px;cursor:grab}
-    .rail:active{cursor:grabbing}
+    /* Top 10 */
+    .dix{padding:96px 0 110px}
+    .dix-tete{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:38px}
+    .fleches{display:flex;gap:8px}
+    .fleches button{width:52px;height:52px;display:grid;place-items:center;border:1px solid #fff;background:none;color:#fff;transition:background .18s,color .18s,opacity .18s}
+    .fleches button:hover{background:#fff;color:#080808}
+    .fleches button:disabled{opacity:.3;background:none;color:#fff;cursor:default}
+    .fleches svg,.lecture svg{width:22px;height:22px}
+    .rail{--bord:max(32px,calc((100vw - 1280px)/2));display:flex;gap:22px;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;scroll-padding-left:var(--bord);padding:0 var(--bord) 4px;scrollbar-width:none}
     .rail::-webkit-scrollbar{display:none}
-    .rank-card{position:relative;flex:0 0 266px;height:392px;scroll-snap-align:start;user-select:none}
-    .rank-footer{position:absolute;left:0;right:0;bottom:0;min-height:102px;display:flex;align-items:flex-end;gap:14px;z-index:4}
-    .rank-number{position:static;flex:0 0 auto;font-family:"Arial Black",Arial,"Helvetica Neue",sans-serif;font-size:118px;line-height:.78;font-weight:900;letter-spacing:-.105em;color:#050505;-webkit-text-stroke:3px #ece8df;text-shadow:0 4px 12px rgba(0,0,0,.55)}
-    .cover{position:absolute;right:0;top:0;width:184px;height:276px;object-fit:cover;border-radius:12px;box-shadow:0 18px 42px rgba(0,0,0,.52);transition:transform .24s ease,box-shadow .24s ease;pointer-events:none}
-    .rank-card:hover .cover{transform:translateY(-8px) scale(1.018);box-shadow:0 24px 55px rgba(0,0,0,.65)}
-    .book-meta{position:static;min-width:0;flex:1;padding:0 0 10px;color:#dedbd5;font-size:13px;line-height:1.25;font-weight:650}
-    .book-meta strong{display:block;color:#fff;font-size:14px;line-height:1.15;margin-bottom:3px;text-wrap:balance}
-    .rail-btn{position:absolute;top:110px;width:48px;height:92px;border:0;border-radius:10px;background:rgba(20,20,20,.72);backdrop-filter:blur(10px);color:#fff;display:grid;place-items:center;cursor:pointer;z-index:4;opacity:.9;transition:.2s}
-    .rail-btn:hover{background:rgba(40,40,40,.9);transform:scale(1.04)}
-    .rail-btn svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2.3}
-    .rail-btn.prev{left:-10px}.rail-btn.next{right:-10px}
+    .rail li{flex:none;scroll-snap-align:start}
+    .rail a{display:flex;align-items:flex-end;text-decoration:none}
+    .rang{font-family:var(--titre);font-size:270px;line-height:.79;letter-spacing:-.05em;color:#050505;-webkit-text-stroke:2px #b0b0b0;margin-right:-26px;padding-left:4px;user-select:none;transition:-webkit-text-stroke-color .2s}
+    .rail a:hover .rang{-webkit-text-stroke-color:#fff}
+    .rail img{position:relative;width:214px;height:321px;object-fit:cover;box-shadow:0 0 0 1px rgba(255,255,255,.13);filter:brightness(1.18)}
 
-    /* BENEFITS */
-    .benefits{padding:102px 0 110px;background:#f4f1ec url('assets/marbre.png') center / cover;color:#121212}
-    .benefits::before{content:"";position:absolute;inset:0;background:rgba(255,255,255,.32)}
-    .benefits>.container{position:relative;z-index:1}
-    .benefit-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-    .benefit-card{min-height:320px;border:1px solid rgba(38,27,15,.14);background:rgba(255,255,255,.76);border-radius:20px;padding:28px 25px;display:flex;flex-direction:column;box-shadow:0 18px 50px rgba(39,28,15,.09);backdrop-filter:blur(14px);transition:transform .25s ease,box-shadow .25s ease}
-    .benefit-card:hover{transform:translateY(-5px);box-shadow:0 26px 60px rgba(39,28,15,.14)}
-    .benefit-card h3{font-family:Georgia,"Times New Roman",serif;font-size:28px;line-height:1.08;margin:0 0 14px;letter-spacing:-.025em}
-    .benefit-card p{margin:0;color:#5b554f;font-size:16px;line-height:1.52;font-weight:520}
-    .benefit-icon{margin-top:auto;width:64px;height:64px;border-radius:18px;background:#131313;color:#f5f2eb;display:grid;place-items:center;box-shadow:inset 0 0 0 1px rgba(255,255,255,.08)}
-    .benefit-icon svg{width:34px;height:34px;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+    /* Livres audio */
+    .audio-grille{display:grid;grid-template-columns:minmax(0,1.22fr) minmax(0,.78fr);gap:72px;align-items:start;margin-top:56px}
+    .lecteur{background:#080808;color:#fff;clip-path:var(--taille-grande);padding:40px;display:grid;grid-template-columns:232px minmax(0,1fr);gap:36px}
+    .lecteur .couv{align-self:start;width:232px;height:auto;aspect-ratio:2/3;object-fit:cover;filter:brightness(1.18);box-shadow:0 0 0 1px rgba(255,255,255,.14)}
+    .lecteur-corps{display:flex;flex-direction:column;min-width:0}
+    .choix{display:flex;border:1px solid #fff;margin-bottom:26px}
+    .choix button{flex:1;min-height:46px;padding:0 10px;border:0;background:none;color:#fff;font-size:15px;font-weight:680}
+    .choix button+button{border-left:1px solid #fff}
+    .choix button[aria-pressed=true]{background:#fff;color:#080808}
+    .lecteur h3{font-family:var(--titre);font-weight:400;font-size:46px;line-height:1.02;text-transform:uppercase}
+    .lecteur .qui{margin-top:8px;color:var(--gris);font-size:16px}
+    .ondes{display:flex;align-items:center;gap:2px;height:72px;margin-top:auto;padding-top:0;cursor:pointer;touch-action:manipulation}
+    .ondes i{flex:1;background:#5a5a5a;height:calc(var(--h)*1%)}
+    .ondes i.lu{background:#fff}
+    .lecture{display:flex;align-items:center;gap:16px;margin-top:20px}
+    .lecture .bt{gap:10px;padding:0 24px 0 18px;background:#fff;color:#080808}
+    .lecture time{font-size:15px;color:var(--gris);font-variant-numeric:tabular-nums}
+    .lecture .ic-pause{display:none}.joue .ic-pause{display:block}.joue .ic-lire{display:none}
+    .titres li{display:flex;align-items:baseline;justify-content:space-between;gap:20px;padding:12.5px 0;border-top:1px solid #080808}
+    .titres li:last-child{border-bottom:1px solid #080808}
+    .titres a{font-weight:700;text-decoration:none;letter-spacing:-.01em}
+    .titres a:hover{text-decoration:underline;text-underline-offset:4px}
+    .titres span{flex:none;color:var(--gris-papier);font-size:15px;font-variant-numeric:tabular-nums}
 
+    /* Catalogue */
+    .genres{margin:52px 0 46px;font-family:var(--titre);font-size:clamp(25px,3.45vw,50px);line-height:1.3;text-transform:uppercase;color:#fff}
+    .genres li{display:inline}
+    .genres li span{white-space:nowrap}
+    .genres li:not(:last-child) span::after{content:"\a0/";color:#6b6b6b}
 
-    /* VSL */
-    .vsl-section{padding:78px 0 92px;background:#050505;color:#fff}
-    .vsl-shell{position:relative;width:min(1080px,100%);margin:0 auto}
-    .vsl-frame{position:relative;overflow:hidden;border-radius:18px;background:#090909;box-shadow:0 28px 80px rgba(0,0,0,.42);border:1px solid rgba(255,255,255,.09);aspect-ratio:16/9}
-    .vsl-frame video{display:block;width:100%;height:100%;object-fit:cover;background:#090909;cursor:pointer}
-    .vsl-controls{display:flex;align-items:center;justify-content:center;gap:14px;margin-top:22px}
-    .vsl-control{width:52px;height:52px;border:1px solid rgba(255,255,255,.14);border-radius:50%;background:rgba(255,255,255,.07);color:#f5f2ec;display:grid;place-items:center;cursor:pointer;transition:transform .2s ease,background .2s ease,border-color .2s ease}
-    .vsl-control:hover{transform:translateY(-2px);background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.25)}
-    .vsl-control:focus-visible{outline:2px solid #fff;outline-offset:3px}
-    .vsl-control svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-    .vsl-control .icon-pause,.vsl-control .icon-sound-on{display:none}
-    .vsl-control.is-active .icon-play,.vsl-control.is-active .icon-sound-off{display:none}
-    .vsl-control.is-active .icon-pause,.vsl-control.is-active .icon-sound-on{display:block}
+    /* Application */
+    .app{padding-top:30px}
+    .app-tete{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:60px;align-items:end;margin-bottom:56px}
+    .ecrans{position:relative;padding-right:11%}
+    .ecrans img{width:100%;height:auto;border:1px solid #4b4b4b}
+    .ecrans .mobile{position:absolute;right:0;bottom:-44px;width:23%;box-shadow:0 0 0 10px #050505}
 
-    /* PRICE */
-    .pricing{padding:110px 0;background:#080808;color:#fff;overflow:hidden}
-    .pricing::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 78% 24%,rgba(177,138,82,.14),transparent 30%),radial-gradient(circle at 15% 70%,rgba(255,255,255,.05),transparent 25%);pointer-events:none}
-    .price-shell{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center}
-    .pricing h2{font-family:Georgia,"Times New Roman",serif;font-size:clamp(44px,5vw,76px);line-height:1;letter-spacing:-.04em;margin:0 0 20px}
-    .pricing p{font-size:19px;color:#c9c5bf;line-height:1.55;max-width:620px;margin:0}
-    .price-card{background:linear-gradient(145deg,rgba(255,255,255,.12),rgba(255,255,255,.045));border:1px solid rgba(255,255,255,.16);border-radius:24px;padding:34px;box-shadow:var(--shadow);backdrop-filter:blur(16px)}
-    .price-card .label{font-size:15px;color:#beb9b2;font-weight:700;text-transform:uppercase;letter-spacing:.1em}
-    .big-price{display:flex;flex-wrap:wrap;align-items:flex-end;gap:9px;margin:12px 0 24px}
-    .big-price strong{font-family:Georgia,"Times New Roman",serif;font-size:72px;line-height:.9;font-weight:700}
-    .big-price span{color:#bbb6ae;font-size:17px;padding-bottom:8px}
-    .checks{list-style:none;padding:0;margin:0 0 28px;display:grid;gap:13px}
-    .checks li{display:flex;gap:11px;align-items:flex-start;color:#ece9e4;line-height:1.42}
-    .checks li span:last-child{display:block}
-    .checks li strong{display:block;color:#fff;font-size:16px;margin-bottom:2px}
-    .checks li small{display:block;color:#bcb7af;font-size:14px;line-height:1.45}
-    .check{width:22px;height:22px;border-radius:50%;background:#ede9e0;color:#111;display:grid;place-items:center;flex:0 0 auto;font-size:13px;font-weight:900}
-    .price-card .cta{width:100%;height:58px;font-size:19px}
+    /* Formules */
+    .formules-tete{display:flex;align-items:flex-end;justify-content:space-between;gap:32px;flex-wrap:wrap;margin-bottom:44px}
+    .duree{display:flex;border:1px solid #080808}
+    .duree button{min-height:50px;padding:0 24px;border:0;background:none;color:#080808;font-size:16px;font-weight:700}
+    .duree button+button{border-left:1px solid #080808}
+    .duree button[aria-pressed=true]{background:#080808;color:#fff}
+    .formules{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.2fr) minmax(0,.9fr)}
+    .formule{display:flex;flex-direction:column;margin:24px 0;padding:34px 30px 30px;border:1px solid #080808}
+    .formule:first-child{border-right:0}.formule:last-child{border-left:0}
+    .formule h3{font-family:var(--titre);font-weight:400;font-size:78px;line-height:.95}
+    .formule.forte{margin:0;padding:42px 40px 40px;border:0;background:#080808;color:#fff;clip-path:var(--taille-grande)}
+    .formule.forte h3{font-size:clamp(96px,10vw,136px)}
+    .prix{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin-top:22px;font-size:38px;font-weight:780;line-height:1;letter-spacing:-.045em;font-variant-numeric:tabular-nums}
+    .forte .prix{font-size:50px}
+    .prix s{font-size:.5em;font-weight:600;letter-spacing:-.02em;color:#b5b5b5}
+    .reduc{display:inline-flex;align-items:center;height:26px;padding:0 8px;background:var(--rouge);color:#fff;font-size:15px;font-weight:780;letter-spacing:-.01em}
+    .prix [hidden]{display:none}
+    .par{margin-top:10px;min-height:24px;font-size:15px;color:var(--gris-papier)}
+    .forte .par{color:var(--gris)}
+    .formule ul{margin:24px 0 30px}
+    .formule li{padding:11px 0;border-top:1px solid rgba(8,8,8,.24);font-size:16px;line-height:1.42}
+    .forte li{border-color:rgba(255,255,255,.26)}
+    .formule .bt,.formule .bt-ligne{margin-top:auto;width:100%}
+    .forte .bt{background:#fff;color:#080808;min-height:60px;font-size:17px}
+    .unite{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px 32px;margin-top:34px;font-size:17px}
+    .unite a{font-weight:700;text-underline-offset:4px}
 
-    /* FAQ */
-    .faq{padding:105px 0 72px;background:#fff url('assets/marbre3.png') center / cover;color:#111}
-    .faq::before{content:"";position:absolute;inset:0;background:rgba(255,255,255,.55)}
-    .faq>.container{position:relative;z-index:1}
-    .faq-list{display:grid;gap:10px}
-    .faq-item{border:1px solid rgba(17,17,17,.12);border-radius:12px;overflow:hidden;background:rgba(255,255,255,.83);box-shadow:0 10px 32px rgba(24,18,11,.06)}
-    .faq-q{width:100%;border:0;background:transparent;color:#111;display:flex;justify-content:space-between;align-items:center;gap:30px;text-align:left;padding:24px 26px;font-size:21px;font-weight:760;cursor:pointer}
-    .faq-q svg{width:27px;height:27px;flex:0 0 auto;transition:transform .25s ease;stroke:currentColor;stroke-width:1.7}
-    .faq-item.open .faq-q svg{transform:rotate(45deg)}
-    .faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;border-top:0 solid rgba(17,17,17,.1)}
-    .faq-item.open .faq-a{max-height:220px;border-top-width:1px}
-    .faq-a p{margin:0;padding:22px 26px 26px;font-size:17px;line-height:1.58;color:#4e4943}
+    /* Offrir */
+    .offrir{min-height:560px;display:flex;align-items:center;background:#050505 url("assets/boutique.jpg") center 70%/cover;isolation:isolate}
+    .offrir::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(5,5,5,.9),rgba(5,5,5,.55) 48%,rgba(5,5,5,.2)),linear-gradient(180deg,#050505,transparent 22%,transparent 80%,rgba(5,5,5,.6))}
+    .offrir .chapo{color:#dedede;max-width:40ch;margin-bottom:32px}
 
-    /* BOTTOM CTA */
-    .bottom-cta{padding:72px 0 88px;background:#050505;text-align:center}
-    .bottom-cta p{font-size:17px;color:#e8e4de;margin:0 auto 18px;max-width:740px;font-weight:650}
-    .bottom-cta .signup{max-width:760px}
+    /* Questions */
+    .questions-grille{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr);gap:72px;align-items:start}
+    details{border-top:1px solid #080808}
+    details:last-child{border-bottom:1px solid #080808}
+    summary{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:22px 0;font-size:20px;font-weight:720;letter-spacing:-.015em;cursor:pointer;list-style:none}
+    summary::-webkit-details-marker{display:none}
+    summary::after{content:"";flex:none;width:18px;height:18px;background:linear-gradient(currentColor,currentColor) center/100% 2px no-repeat,linear-gradient(currentColor,currentColor) center/2px 100% no-repeat}
+    details[open] summary::after{background:linear-gradient(currentColor,currentColor) center/100% 2px no-repeat}
+    details p{padding:0 44px 26px 0;max-width:66ch;color:#3d3d3d;line-height:1.6}
 
-    /* FOOTER */
-    footer{background:#050505;color:#9f9b96;padding:34px 0 70px;border-top:1px solid rgba(255,255,255,.07)}
-    .footer-top{font-size:16px;margin-bottom:32px}.footer-top a{color:#b9b4ad}
-    .footer-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px 44px}
-    .footer-grid a{display:block;color:#aaa6a0;font-size:14px;line-height:1.3;text-decoration:underline;text-underline-offset:2px;margin-bottom:15px;transition:color .2s ease}
-    .footer-grid a:hover{color:#fff}
-    .footer-note{margin-top:26px;font-size:13px;color:#75716c}
+    /* Dernier appel et pied de page */
+    .fin{display:flex;flex-direction:column;align-items:center;text-align:center}
+    footer{padding:56px 0 110px;border-top:1px solid #fff;font-size:15px}
+    .pied{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 40px}
+    .pied a{display:block;padding:6px 0;color:#c2c2c2;text-decoration:none}
+    .pied a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+    .pied-bas{margin-top:38px;color:var(--gris)}
 
-    /* Toast */
-    .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);background:#f1eee7;color:#111;padding:13px 18px;border-radius:10px;font-weight:750;box-shadow:0 16px 46px rgba(0,0,0,.34);opacity:0;pointer-events:none;transition:.25s ease;z-index:50}
-    .toast.show{opacity:1;transform:translate(-50%,0)}
+    /* Cadeau */
+    .languette{position:fixed;right:20px;bottom:20px;z-index:20;display:flex;align-items:center;gap:10px;min-height:50px;padding:0 20px 0 16px;border:0;clip-path:var(--taille);background:var(--rouge);color:#fff;font-size:16px;font-weight:760}
+    .languette[hidden]{display:none}
+    .languette svg{width:20px;height:20px}
+    dialog.cadeau{width:min(920px,100vw - 32px);max-width:none;max-height:calc(100dvh - 24px);padding:0;border:0;background:#fff;color:#080808;clip-path:var(--taille-grande);overflow:auto}
+    dialog.cadeau::backdrop{background:rgba(0,0,0,.78)}
+    dialog.cadeau[open]{animation:entre .38s cubic-bezier(.2,.8,.2,1)}
+    @keyframes entre{from{opacity:0;transform:translateY(22px)}}
+    .cadeau-grille{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.06fr);min-height:500px}
+    .scene{position:relative;overflow:hidden;background:#050505 url("assets/mail/temple.jpg") 47% 100%/auto 118%;perspective:1000px}
+    .scene::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 36%,rgba(255,255,255,.62),rgba(255,255,255,.16) 34%,transparent 58%);transition:opacity .6s}
+    .ouverte.scene::before{opacity:.35}
+    .boite{position:absolute;left:50%;bottom:9%;width:356px;margin-left:-178px}
+    .boite img{width:100%;height:auto}
+    .boite .couvercle{position:absolute;inset:0;transform-origin:50% 35%;transition:transform .9s cubic-bezier(.3,.9,.3,1),opacity .45s .4s}
+    .sort{position:absolute;left:50%;top:40%;translate:-50% 0;font-family:var(--titre);font-size:112px;line-height:1;color:#fff;opacity:0;white-space:nowrap;transition:top .9s .25s cubic-bezier(.2,.9,.2,1),opacity .35s .25s}
+    .ouverte .couvercle{transform:translate(34%,-58%) rotate(34deg);opacity:0}
+    .ouverte .sort{opacity:1;top:11%}
+    .cadeau-corps{position:relative;display:flex;flex-direction:column;justify-content:center;padding:56px 48px 46px}
+    .cadeau-corps [data-etape][hidden]{display:none}
+    .cadeau h2{font-size:clamp(40px,4.6vw,58px)}
+    .cadeau p{margin-top:14px;color:#3d3d3d}
+    .cadeau form{margin-top:24px;display:grid;gap:10px}
+    .cadeau input{border-color:#080808;background:#fff;color:#080808}
+    .cadeau input::placeholder{color:#6b6b6b}
+    .cadeau input:focus{box-shadow:inset 0 0 0 1px #080808}
+    .cadeau .bt{background:#080808;color:#fff;width:100%;min-height:58px;font-size:17px}
+    .cadeau .erreur{margin:0;color:#b3200f;font-size:15px;font-weight:640}
+    .cadeau .erreur:empty{display:none}
+    .cadeau .petit{font-size:12.5px;line-height:1.5;color:var(--gris-papier)}
+    .code{display:flex;margin:24px 0 0;border:1px solid #080808}
+    .code strong{flex:1;padding:15px 18px;font-family:var(--titre);font-weight:400;font-size:34px;line-height:1.1;letter-spacing:.02em;user-select:all}
+    .code button{padding:0 20px;border:0;border-left:1px solid #080808;background:none;color:#080808;font-size:15px;font-weight:700}
+    .code button:hover{background:#080808;color:#fff}
+    .fermer{position:absolute;z-index:2;right:16px;top:16px;width:44px;height:44px;border:0;background:none;color:#080808;display:grid;place-items:center}
+    .fermer svg{width:22px;height:22px}
 
-    @media (max-width:1000px){
-      .hero{min-height:780px}.hero-content{min-height:620px}
-      .benefit-grid{grid-template-columns:repeat(2,1fr)}
-      .price-shell{grid-template-columns:1fr;gap:34px}.price-card{max-width:620px}
-      .footer-grid{grid-template-columns:repeat(3,1fr)}
+    .avis{position:fixed;left:50%;bottom:24px;z-index:30;translate:-50% 14px;padding:14px 20px;background:#fff;color:#080808;font-weight:680;clip-path:var(--taille);opacity:0;pointer-events:none;transition:.22s}
+    .avis.vu{opacity:1;translate:-50% 0}
+
+    @media (max-width:1080px){
+      .audio-grille{grid-template-columns:1fr;gap:56px}
+      .formules{grid-template-columns:1fr;gap:16px}
+      .formule,.formule:first-child,.formule:last-child{margin:0;border:1px solid #080808}
+      .formule.forte{order:-1;border:0}
+      .formule ul{margin-bottom:26px}
+    }
+    @media (max-width:860px){
+      .barre nav a:not(.bt){display:none}
+      .app-tete,.questions-grille{grid-template-columns:1fr;gap:18px}
+      .questions-grille{gap:40px}
     }
     @media (max-width:720px){
-      .container{width:min(100% - 30px,var(--max))}
-      .hero{min-height:740px;background-position:54% 18%}
-      .nav{height:78px}.brand{width:130px}.signin{height:38px;padding:0 13px;font-size:14px}
-      .hero-content{min-height:590px;padding:50px 0 110px}.hero h1{font-size:clamp(38px,10vw,54px)}.hero-tagline{font-size:18px;margin-top:12px}.price-line{font-size:20px}.hero-copy{font-size:16px;margin-top:28px}
-      .signup{grid-template-columns:1fr}.signup input,.cta{height:56px}.cta{font-size:19px}.micro{font-size:11px}
-      .top-section{padding:65px 0}.rail{gap:16px;padding-right:24px}.rank-card{flex-basis:222px;height:340px}.cover{width:150px;height:225px}.rank-footer{min-height:86px;gap:10px}.rank-number{font-size:96px;-webkit-text-stroke-width:2.5px}.book-meta{padding-bottom:7px;font-size:12px}.book-meta strong{font-size:13px}.rail-btn{display:none}
-      .benefits{padding:72px 0}.benefit-grid{grid-template-columns:1fr}.benefit-card{min-height:250px}
-      .vsl-section{padding:56px 0 66px}.vsl-frame{border-radius:13px}.vsl-controls{margin-top:18px}.vsl-control{width:48px;height:48px}
-      .pricing{padding:76px 0}.pricing p{font-size:17px}.price-card{padding:26px}.big-price strong{font-size:62px}
-      .faq{padding:75px 0 58px}.faq-q{font-size:18px;padding:20px}.faq-a p{padding:19px 20px 22px;font-size:16px}
-      .bottom-cta{padding:58px 0 72px}.footer-grid{grid-template-columns:repeat(2,1fr);gap:9px 25px}
+      body{font-size:16px}
+      .page{width:calc(100% - 40px)}
+      section{padding:80px 0}
+      .chapo{font-size:17px}
+      .barre{height:78px}.barre .logo img{width:128px}
+      .accueil::before{background:linear-gradient(180deg,rgba(5,5,5,.78),rgba(5,5,5,.5) 18%,rgba(5,5,5,.78) 46%,rgba(5,5,5,.72) 78%,#050505)}
+      .accueil-texte{padding:30px 0 80px}
+      h1{font-size:clamp(46px,14.6vw,74px)}
+      .inscription{grid-template-columns:1fr}
+      .dix{padding:64px 0 76px}.fleches{display:none}.dix-tete{margin-bottom:28px}
+      .rail{--bord:20px;gap:14px}
+      .rang{font-size:180px;margin-right:-18px}.rail img{width:146px;height:219px}
+      .audio-grille{margin-top:38px}
+      .lecteur{grid-template-columns:1fr;gap:26px;padding:30px 24px 34px}
+      .lecteur .couv{width:min(210px,60%)}
+      .lecteur h3{font-size:42px}.ondes{margin-top:26px}
+      .genres{margin:34px 0 36px}
+      .app{padding-top:10px}.app-tete{margin-bottom:36px}
+      .ecrans{padding:0 0 90px}.ecrans .bureau{height:250px;object-fit:cover;object-position:left top}.ecrans .mobile{width:44%;bottom:0;right:14px}
+      .formule,.formule.forte{padding:30px 24px 26px}.formule.forte h3{font-size:104px}.forte .prix{font-size:42px}
+      .duree{width:100%}.duree button{flex:1}
+      .offrir{min-height:520px;align-items:flex-end;background-position:50% 100%}
+      .offrir::before{background:linear-gradient(180deg,#050505,rgba(5,5,5,.35) 30%,rgba(5,5,5,.9) 72%)}
+      summary{font-size:18px}details p{padding-right:0}
+      .pied{grid-template-columns:repeat(2,minmax(0,1fr))}
+      .cadeau-grille{grid-template-columns:1fr;min-height:0}
+      .scene{height:236px;background-size:cover}
+      .boite{width:216px;margin-left:-108px;bottom:-5%}
+      .sort{font-size:58px}.ouverte .sort{top:9%}
+      .cadeau-corps{padding:30px 24px 30px}.cadeau h2{font-size:40px}
+      .fermer{color:#fff;top:12px;right:12px}
+      .languette{right:14px;bottom:14px;width:54px;min-height:54px;padding:0;justify-content:center}
+      .languette span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.languette svg{width:24px;height:24px}
     }
-    @media (max-width:460px){.footer-grid{grid-template-columns:1fr}.nav-actions{gap:8px}.brand{width:115px}}
-    @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.001ms!important;animation-duration:.001ms!important;animation-iteration-count:1!important}.top-section{background-attachment:scroll}}
+    @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important;transition-delay:0s!important;animation-duration:.01ms!important}}
   </style>
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "@id": "https://booprojetpro-cmd.github.io/mk6/#organization",
-  "name": "PROMET",
-  "url": "https://booprojetpro-cmd.github.io/mk6/",
-  "logo": {
-    "@type": "ImageObject",
-    "url": "https://booprojetpro-cmd.github.io/mk6/assets/promet.png"
-  }
-}
-  </script>
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "@id": "https://booprojetpro-cmd.github.io/mk6/#website",
-  "url": "https://booprojetpro-cmd.github.io/mk6/",
-  "name": "PROMET",
-  "alternateName": "Éditions PROMET",
-  "inLanguage": "fr-FR",
-  "publisher": {
-    "@id": "https://booprojetpro-cmd.github.io/mk6/#organization"
-  }
-}
-  </script>
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "CollectionPage",
-  "@id": "https://booprojetpro-cmd.github.io/mk6/#top-10",
-  "url": "https://booprojetpro-cmd.github.io/mk6/#top-heading",
-  "name": "Tendances actuelles — Top 10 des livres du moment",
-  "inLanguage": "fr-FR",
-  "isPartOf": {
-    "@id": "https://booprojetpro-cmd.github.io/mk6/#website"
-  },
-  "mainEntity": {
-    "@type": "ItemList",
-    "name": "Top 10 des livres du moment",
-    "numberOfItems": 10,
-    "itemListOrder": "https://schema.org/ItemListOrderAscending",
-    "itemListElement": [
-      {
-        "@type": "ListItem",
-        "position": 1,
-        "item": {
-          "@type": "Book",
-          "name": "Le Comte de Monte-Cristo",
-          "author": {
-            "@type": "Person",
-            "name": "Alexandre Dumas"
-          },
-          "image": "https://booprojetpro-cmd.github.io/mk6/assets/montecristo.png"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 2,
-        "item": {
-          "@type": "Book",
-          "name": "Le Prince",
-          "author": {
-            "@type": "Person",
-            "name": "N. Machiavel"
-          },
-          "image": "https://booprojetpro-cmd.github.io/mk6/assets/leprince.png"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 3,
-        "item": {
-          "@type": "Book",
-          "name": "L'Art de la guerre",
-          "author": {
-            "@type": "Person",
-            "name": "Sun Tzu"
-          },
-          "image": "https://booprojetpro-cmd.github.io/mk6/assets/artdelaguerre.png"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 4,
-        "item": {
-          "@type": "Book",
-          "name": "La République",
-          "author": {
-            "@type": "Person",
-            "name": "Platon"
-          },
-          "image": "https://booprojetpro-cmd.github.io/mk6/assets/larepublique.png"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 5,
-        "item": {
-          "@type": "Book",
-          "name": "L'Odyssée",
-          "author": {
-            "@type": "Person",
-            "name": "Homère"
-          },
-          "image": "https://booprojetpro-cmd.github.io/mk6/assets/odyssee.png"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 6,
-        "item": {
-          "@type": "Book",
-          "name": "Orgueil et Préjugés",
-          "author": {
-            "@type": "Person",
-            "name": "Jane Austen"
-          },
-          "image": "https://booprojetpro-cmd.github.io/mk6/assets/orgeuil.png"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 7,
-        "item": {
-          "@type": "Book",
-          "name": "Introduction aux phénomènes",
-          "author": {
-            "@type": "Person",
-            "name": "Géminos"
-          },
-          "image": "https://booprojetpro-cmd.github.io/mk6/assets/robindesbois.png"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 8,
-        "item": {
-          "@type": "Book",
-          "name": "Pensées",
-          "author": {
-            "@type": "Person",
-            "name": "Marc Aurèle"
-          },
-          "image": "https://booprojetpro-cmd.github.io/mk6/assets/penseemoimeme.png"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 9,
-        "item": {
-          "@type": "Book",
-          "name": "La Richesse des nations",
-          "author": {
-            "@type": "Person",
-            "name": "Adam Smith"
-          },
-          "image": "https://booprojetpro-cmd.github.io/mk6/assets/richessnation.png"
-        }
-      },
-      {
-        "@type": "ListItem",
-        "position": 10,
-        "item": {
-          "@type": "Book",
-          "name": "Le Médecin des pauvres",
-          "author": {
-            "@type": "Person",
-            "name": "Dr H. A. Beauvillard"
-          },
-          "image": "https://booprojetpro-cmd.github.io/mk6/assets/medecindesbroke.png"
-        }
-      }
-    ]
-  }
-}
-  </script>
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "@id": "https://booprojetpro-cmd.github.io/mk6/#faq-structured-data",
-  "url": "https://booprojetpro-cmd.github.io/mk6/#faq",
-  "inLanguage": "fr-FR",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Promet, qu'est-ce que c'est ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Promet est une bibliothèque numérique consacrée aux grands livres. Vous pouvez commencer gratuitement avec FREE, acheter un titre avec son livre audio ou choisir un pass PLUS ou PRO selon votre rythme de lecture."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Combien coûte Promet ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "FREE est gratuit. Un livre s’achète 2,99 € et vous appartient pour toujours. Les pass PLUS et PRO se prennent en packs de 1 mois, 1 an, 5 ans ou 10 ans : PLUS coûte 7,99 € pour 1 mois et 55,99 € pour 1 an au lieu de 69,99 € ; PRO coûte 14,99 € pour 1 mois et 129 € pour 1 an. Paiement unique par carte, sans abonnement."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Quelle différence entre PLUS et PRO ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "PLUS donne 5 tickets par mois : chaque ticket débloque pour toujours le livre de votre choix, à lire, écouter et télécharger. PRO ouvre en plus la lecture et l’audio illimités de tout le catalogue, avec 10 tickets par mois."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Y a-t-il un prélèvement automatique ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Non. Promet ne fonctionne pas par abonnement : chaque pass se paie une seule fois, par carte dans l’application, et s’arrête de lui-même à l’échéance. Votre carte n’est jamais débitée automatiquement ; vous choisissez vous-même si vous reprenez un pass."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Où puis-je lire avec Promet ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Sur ordinateur, smartphone et tablette. Votre progression et vos marque-pages restent liés à votre compte."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Existe-t-il un accès gratuit ?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Oui. L’accès FREE est gratuit : lecture et audio des livres marqués FREE, avec publicité, et 1 ticket par mois. Les étudiants et demandeurs d’emploi peuvent aussi obtenir 6 mois de PLUS offerts sur justificatifs, depuis la page « Obtenir gratuitement »."
-      }
-    }
-  ]
-}
-  </script>
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "VideoObject",
-  "@id": "https://booprojetpro-cmd.github.io/mk6/#presentation-video",
-  "name": "Présentation de PROMET",
-  "description": "Découvrez PROMET, une bibliothèque numérique qui réunit lecture et livres audio.",
-  "thumbnailUrl": [
-    "https://booprojetpro-cmd.github.io/mk6/miniature.png"
-  ],
-  "contentUrl": "https://booprojetpro-cmd.github.io/mk6/vsl.mp4",
-  "url": "https://booprojetpro-cmd.github.io/mk6/#presentation-video",
-  "inLanguage": "fr-FR",
-  "publisher": {
-    "@id": "https://booprojetpro-cmd.github.io/mk6/#organization"
-  }
-}
-  </script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://editionspromet.fr/#organization", "name": "PROMET", "url": "https://editionspromet.fr/", "logo": {"@type": "ImageObject", "url": "https://editionspromet.fr/assets/promet.png"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://editionspromet.fr/#website", "url": "https://editionspromet.fr/", "name": "PROMET", "alternateName": "Éditions PROMET", "inLanguage": "fr-FR", "publisher": {"@id": "https://editionspromet.fr/#organization"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "@id": "https://editionspromet.fr/#top10", "name": "Le top 10 PROMET", "numberOfItems": 10, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Book", "name": "Le Comte de Monte-Cristo", "author": {"@type": "Person", "name": "Alexandre Dumas"}, "image": "https://editionspromet.fr/couverture/mail/montecristo.jpg"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Book", "name": "L’Art de la guerre", "author": {"@type": "Person", "name": "Sun Tzu"}, "image": "https://editionspromet.fr/couverture/mail/artdelaguerre.jpg"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "Book", "name": "Pensées pour moi-même", "author": {"@type": "Person", "name": "Marc Aurèle"}, "image": "https://editionspromet.fr/couverture/mail/penseemoimeme.jpg"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "Book", "name": "La Richesse des nations", "author": {"@type": "Person", "name": "Adam Smith"}, "image": "https://editionspromet.fr/couverture/mail/richessedesnations.jpg"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "Book", "name": "Le Prince", "author": {"@type": "Person", "name": "Nicolas Machiavel"}, "image": "https://editionspromet.fr/couverture/mail/leprince.jpg"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "Book", "name": "Le Médecin des pauvres", "author": {"@type": "Person", "name": "Dr Henri Albéric Beauvillard"}, "image": "https://editionspromet.fr/couverture/mail/medecindesbroke.jpg"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "Book", "name": "L’Odyssée", "author": {"@type": "Person", "name": "Homère"}, "image": "https://editionspromet.fr/couverture/mail/odyssee.jpg"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "Book", "name": "La République", "author": {"@type": "Person", "name": "Platon"}, "image": "https://editionspromet.fr/couverture/mail/larepublique.jpg"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "Book", "name": "Comment se faire des amis", "author": {"@type": "Person", "name": "Dale Carnegie"}, "image": "https://editionspromet.fr/couverture/mail/sefairedesamis.jpg"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "Book", "name": "Introduction aux phénomènes", "author": {"@type": "Person", "name": "Géminos"}, "image": "https://editionspromet.fr/couverture/mail/phenomenegeminos.jpg"}}]}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "@id": "https://editionspromet.fr/#questions", "inLanguage": "fr-FR", "mainEntity": [{"@type": "Question", "name": "PROMET, qu’est-ce que c’est ?", "acceptedAnswer": {"@type": "Answer", "text": "Une bibliothèque numérique de grands livres, à lire et à écouter. Vous commencez gratuitement avec FREE, vous achetez un titre à l’unité, ou vous choisissez PLUS ou PRO selon votre rythme."}}, {"@type": "Question", "name": "Combien ça coûte ?", "acceptedAnswer": {"@type": "Answer", "text": "FREE est gratuit. Un livre s’achète 2,99 € et vous appartient pour toujours. PLUS coûte 7,99 € pour 1 mois et 55,99 € pour 1 an au lieu de 69,99 €. PRO coûte 14,99 € pour 1 mois et 129 € pour 1 an. Des durées de 5 et 10 ans existent aussi."}}, {"@type": "Question", "name": "Quelle différence entre PLUS et PRO ?", "acceptedAnswer": {"@type": "Answer", "text": "PLUS donne 5 tickets par mois : chaque ticket débloque pour toujours le livre de votre choix, à lire, écouter et télécharger. PRO ouvre tout le catalogue en lecture et audio illimités, avec 10 tickets par mois."}}, {"@type": "Question", "name": "Y a-t-il un prélèvement automatique ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Vous payez une seule fois, par carte, et la formule s’arrête d’elle-même à l’échéance. Votre carte n’est jamais débitée ensuite."}}, {"@type": "Question", "name": "Où puis-je lire ?", "acceptedAnswer": {"@type": "Answer", "text": "Sur ordinateur, téléphone et tablette. Votre progression et vos marque-pages restent liés à votre compte."}}, {"@type": "Question", "name": "Existe-t-il un accès gratuit ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. FREE donne accès aux livres marqués FREE, en lecture et en audio, avec publicité, et 1 ticket par mois. Les étudiants et demandeurs d’emploi peuvent aussi obtenir 6 mois de PLUS offerts sur justificatif."}}]}</script>
 </head>
 <body>
-  <header class="hero" id="accueil">
-    <nav class="nav container" aria-label="Navigation principale">
-      <a href="#accueil" aria-label="Promet — accueil"><img class="brand" src="assets/promet.png" alt="PROMET"></a>
-      <div class="nav-actions">
-        <a class="signin" href="app.html" id="signinButton">S'identifier</a>
-      </div>
-    </nav>
-
-    <div class="hero-content container">
-      <div class="hero-inner">
-        <h1>Votre prochaine lecture commence ici.</h1>
-        <div class="price-line">PLUS 1 an à 55,99 €, sans abonnement.</div>
-        <p class="hero-copy">Lisez les grands textes, écoutez-les en audio et choisissez simplement la formule qui correspond à votre rythme.</p>
-        <form class="signup js-signup" novalidate>
-          <label class="sr-only" for="email-top">Adresse e-mail</label>
-          <input id="email-top" type="email" autocomplete="email" placeholder="Adresse e-mail" required>
-          <button class="cta" type="submit">Commencer <span class="arrow">›</span></button>
-        </form>
-        <div class="micro">En laissant votre adresse, vous acceptez de recevoir les nouveautés et les offres de PROMET. <a href="desinscription.html" style="color:inherit">Se désinscrire</a></div>
-        <div class="micro">Paiement unique par carte, accès immédiat. Aucun prélèvement automatique.</div>
-      </div>
+  <header class="accueil" id="accueil">
+    <picture>
+      <source media="(max-width:720px)" srcset="assets/accueil/mur-mobile.webp">
+      <img src="assets/accueil/mur.webp" alt="" width="2400" height="1350" fetchpriority="high">
+    </picture>
+    <div class="barre page">
+      <a class="logo" href="#accueil" aria-label="PROMET, accueil"><img src="assets/promet.png" alt="PROMET" width="158" height="53"></a>
+      <nav aria-label="Navigation principale">
+        <a href="#top10">Top 10</a>
+        <a href="#audio">Livres audio</a>
+        <a href="#formules">Formules</a>
+        <a href="#questions">Questions</a>
+        <a class="bt" href="app.html">S’identifier</a>
+      </nav>
     </div>
-    <div class="hero-curve" aria-hidden="true"></div>
+    <div class="accueil-texte page">
+      <h1>Votre prochaine lecture commence ici.</h1>
+      <p class="sans">Sans abonnement.</p>
+      <form class="inscription js-inscription" novalidate>
+        <label class="cache" for="email-haut">Adresse e-mail</label>
+        <input id="email-haut" type="email" autocomplete="email" inputmode="email" placeholder="Adresse e-mail" required>
+        <button class="bt" type="submit">Commencer</button>
+      </form>
+      <p class="mention">En laissant votre adresse, vous acceptez de recevoir les nouveautés et les offres de PROMET. <a href="desinscription.html">Se désinscrire</a></p>
+    </div>
   </header>
 
   <main>
-    <section class="top-section" aria-labelledby="top-heading">
-      <div class="container">
-        <div class="section-kicker" style="color:#d7b77c">Le catalogue du moment</div>
-        <h2 class="section-title" id="top-heading">Tendances actuelles</h2>
-        <div class="rail-wrap">
-          <button class="rail-btn prev" type="button" aria-label="Voir les livres précédents">
-            <svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
-          </button>
-          <div class="rail" id="topRail" tabindex="0" aria-label="Top 10 des livres du moment">
-            <article class="rank-card"><img class="cover" loading="lazy" decoding="async" src="assets/montecristo.png" alt="Le Comte de Monte-Cristo" width="184" height="276"><div class="rank-footer"><div class="rank-number">1</div><div class="book-meta"><strong>Monte-Cristo</strong>Alexandre Dumas</div></div></article>
-            <article class="rank-card"><img class="cover" loading="lazy" decoding="async" src="assets/leprince.png" alt="Le Prince" width="184" height="276"><div class="rank-footer"><div class="rank-number">2</div><div class="book-meta"><strong>Le Prince</strong>N. Machiavel</div></div></article>
-            <article class="rank-card"><img class="cover" loading="lazy" decoding="async" src="assets/artdelaguerre.png" alt="L'Art de la guerre" width="184" height="276"><div class="rank-footer"><div class="rank-number">3</div><div class="book-meta"><strong>L'Art de la guerre</strong>Sun Tzu</div></div></article>
-            <article class="rank-card"><img class="cover" loading="lazy" decoding="async" src="assets/larepublique.png" alt="La République" width="184" height="276"><div class="rank-footer"><div class="rank-number">4</div><div class="book-meta"><strong>La République</strong>Platon</div></div></article>
-            <article class="rank-card"><img class="cover" loading="lazy" decoding="async" src="assets/odyssee.png" alt="L'Odyssée" width="184" height="276"><div class="rank-footer"><div class="rank-number">5</div><div class="book-meta"><strong>L'Odyssée</strong>Homère</div></div></article>
-            <article class="rank-card"><img class="cover" loading="lazy" decoding="async" src="assets/orgeuil.png" alt="Orgueil et Préjugés" width="184" height="276"><div class="rank-footer"><div class="rank-number">6</div><div class="book-meta"><strong>Orgueil et Préjugés</strong>Jane Austen</div></div></article>
-            <article class="rank-card"><img class="cover" loading="lazy" decoding="async" src="assets/robindesbois.png" alt="Introduction aux phénomènes de Géminos" width="184" height="276"><div class="rank-footer"><div class="rank-number">7</div><div class="book-meta"><strong>Introduction aux phénomènes</strong>Géminos</div></div></article>
-            <article class="rank-card"><img class="cover" loading="lazy" decoding="async" src="assets/penseemoimeme.png" alt="Pensées pour moi-même" width="184" height="276"><div class="rank-footer"><div class="rank-number">8</div><div class="book-meta"><strong>Pensées</strong>Marc Aurèle</div></div></article>
-            <article class="rank-card"><img class="cover" loading="lazy" decoding="async" src="assets/richessnation.png" alt="La Richesse des nations" width="184" height="276"><div class="rank-footer"><div class="rank-number">9</div><div class="book-meta"><strong>La Richesse des nations</strong>Adam Smith</div></div></article>
-            <article class="rank-card"><img class="cover" loading="lazy" decoding="async" src="assets/medecindesbroke.png" alt="Le Médecin des pauvres" width="184" height="276"><div class="rank-footer"><div class="rank-number">10</div><div class="book-meta"><strong>Le Médecin des pauvres</strong>Dr H. A. Beauvillard</div></div></article>
-          </div>
-          <button class="rail-btn next" type="button" aria-label="Voir les livres suivants">
-            <svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>
-          </button>
+    <section class="dix" id="top10" aria-labelledby="titre-dix">
+      <div class="dix-tete page">
+        <h2 id="titre-dix">Le top 10</h2>
+        <div class="fleches">
+          <button type="button" id="avant" aria-label="Livres précédents"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 4 7 12l8 8"/></svg></button>
+          <button type="button" id="apres" aria-label="Livres suivants"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 4 8 8-8 8"/></svg></button>
         </div>
       </div>
+      <ol class="rail" id="rail">
+        <li><a href="app.html#livre-27"><span class="rang" aria-hidden="true">1</span><img src="couverture/mail/montecristo.jpg" alt="1. Le Comte de Monte-Cristo, Alexandre Dumas" width="480" height="720" decoding="async"></a></li>
+        <li><a href="app.html#livre-2"><span class="rang" aria-hidden="true">2</span><img src="couverture/mail/artdelaguerre.jpg" alt="2. L’Art de la guerre, Sun Tzu" width="480" height="720" decoding="async"></a></li>
+        <li><a href="app.html#livre-31"><span class="rang" aria-hidden="true">3</span><img src="couverture/mail/penseemoimeme.jpg" alt="3. Pensées pour moi-même, Marc Aurèle" width="480" height="720" decoding="async"></a></li>
+        <li><a href="app.html#livre-36"><span class="rang" aria-hidden="true">4</span><img src="couverture/mail/richessedesnations.jpg" alt="4. La Richesse des nations, Adam Smith" width="480" height="720" decoding="async"></a></li>
+        <li><a href="app.html#livre-20"><span class="rang" aria-hidden="true">5</span><img src="couverture/mail/leprince.jpg" alt="5. Le Prince, Nicolas Machiavel" width="480" height="720" loading=lazy decoding="async"></a></li>
+        <li><a href="app.html#livre-26"><span class="rang" aria-hidden="true">6</span><img src="couverture/mail/medecindesbroke.jpg" alt="6. Le Médecin des pauvres, Dr Henri Albéric Beauvillard" width="480" height="720" loading=lazy decoding="async"></a></li>
+        <li><a href="app.html#livre-29"><span class="rang" aria-hidden="true">7</span><img src="couverture/mail/odyssee.jpg" alt="7. L’Odyssée, Homère" width="480" height="720" loading=lazy decoding="async"></a></li>
+        <li><a href="app.html#livre-16"><span class="rang" aria-hidden="true">8</span><img src="couverture/mail/larepublique.jpg" alt="8. La République, Platon" width="480" height="720" loading=lazy decoding="async"></a></li>
+        <li><a href="app.html#livre-41"><span class="rang" aria-hidden="true">9</span><img src="couverture/mail/sefairedesamis.jpg" alt="9. Comment se faire des amis, Dale Carnegie" width="480" height="720" loading=lazy decoding="async"></a></li>
+        <li><a href="app.html#livre-32"><span class="rang" aria-hidden="true">10</span><img src="couverture/mail/phenomenegeminos.jpg" alt="10. Introduction aux phénomènes, Géminos" width="480" height="720" loading=lazy decoding="async"></a></li>
+      </ol>
     </section>
 
-    <section class="benefits" aria-labelledby="benefits-heading">
-      <div class="container">
-        <div class="section-kicker">Une bibliothèque plus libre</div>
-        <h2 class="section-title" id="benefits-heading">Lisez comme vous voulez.</h2>
-        <div class="benefit-grid">
-          <article class="benefit-card">
-            <h3>Un livre, à vous pour toujours</h3>
-            <p>Achetez un titre 2,99 € ou débloquez-le avec un ticket : lecture, livre audio et PDF, sans limite de temps.</p>
-            <div class="benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="13" rx="2"/><path d="M8 21h8M12 16v5"/></svg></div>
-          </article>
-          <article class="benefit-card">
-            <h3>Votre bibliothèque partout</h3>
-            <p>Retrouvez vos livres, votre progression et vos marque-pages sur ordinateur, téléphone ou tablette.</p>
-            <div class="benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v12m0 0 4-4m-4 4-4-4"/><path d="M5 20h14"/></svg></div>
-          </article>
-          <article class="benefit-card">
-            <h3>Lecture et audio réunis</h3>
-            <p>Promet réunit le texte et le livre audio pour vous laisser choisir comment profiter de chaque œuvre.</p>
-            <div class="benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H11v16H6.5A2.5 2.5 0 0 0 4 21.5z"/><path d="M20 5.5A2.5 2.5 0 0 0 17.5 3H13v16h4.5a2.5 2.5 0 0 1 2.5 2.5z"/></svg></div>
-          </article>
-          <article class="benefit-card">
-            <h3>Vous gardez le contrôle</h3>
-            <p>Pas d’abonnement, pas de prélèvement automatique : chaque pass se paie une fois et s’arrête de lui-même à l’échéance.</p>
-            <div class="benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 7h14M7 7l-3 5h6L7 7zm10 0-3 5h6l-3-5zM8 21h8"/></svg></div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="vsl-section" aria-label="Présentation vidéo Promet">
-      <div class="container">
-        <div class="vsl-shell">
-          <div class="vsl-frame">
-            <video id="vslVideo" preload="metadata" poster="miniature.png" playsinline muted aria-label="Vidéo de présentation Promet">
-              <source src="vsl.mp4" type="video/mp4">
-            </video>
+    <section class="papier" id="audio" aria-labelledby="titre-audio">
+      <div class="page">
+        <h2 id="titre-audio">Fermez les yeux. Écoutez.</h2>
+        <p class="chapo">11 livres audio en français, pour la route, la marche ou le soir. Lancez un extrait.</p>
+        <div class="audio-grille">
+          <div class="lecteur" id="lecteur">
+            <img class="couv" id="lecteurCouv" src="couverture/mail/le-horla.jpg" alt="Couverture : Le Horla" width="480" height="720" loading="lazy">
+            <div class="lecteur-corps">
+              <div class="choix" role="group" aria-label="Choisir un extrait">
+                <button type="button" data-extrait="horla" aria-pressed="true">Le Horla</button>
+                <button type="button" data-extrait="prince" aria-pressed="false">Le Prince</button>
+              </div>
+              <h3 id="lecteurTitre">Le Horla</h3>
+              <p class="qui" id="lecteurQui">Guy de Maupassant, 3 h 35</p>
+              <div class="ondes" id="ondes" aria-hidden="true"></div>
+              <div class="lecture">
+                <button class="bt" type="button" id="lire"><svg class="ic-lire" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg><svg class="ic-pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg><span id="lireTexte">Écouter l’extrait</span></button>
+                <time id="temps">0:34</time>
+              </div>
+              <audio id="son" preload="none" src="assets/accueil/extrait-horla.mp3"></audio>
+            </div>
           </div>
-          <div class="vsl-controls" aria-label="Contrôles vidéo">
-            <button class="vsl-control" id="vslPlay" type="button" aria-label="Lire la vidéo" aria-pressed="false">
-              <svg class="icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l10-6.5z"/></svg>
-              <svg class="icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5v14M15 5v14"/></svg>
-            </button>
-            <button class="vsl-control" id="vslSound" type="button" aria-label="Activer le son" aria-pressed="false">
-              <svg class="icon-sound-off" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 10v4h4l5 4V6l-5 4H5z"/><path d="m17 9 4 6m0-6-4 6"/></svg>
-              <svg class="icon-sound-on" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 10v4h4l5 4V6l-5 4H5z"/><path d="M17 9.5a4 4 0 0 1 0 5M19 7a7 7 0 0 1 0 10"/></svg>
-            </button>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="pricing" id="tarif" aria-labelledby="pricing-heading">
-      <div class="container price-shell">
-        <div>
-          <div class="section-kicker" style="color:#c9a56d">À chacun son rythme</div>
-          <h2 id="pricing-heading">Un livre ponctuellement. Ou Promet au quotidien.</h2>
-          <p>Choisissez simplement ce qui correspond à votre rythme : achetez un livre quand vous en avez envie, ou passez à Promet pour lire plus régulièrement. PLUS vous fait posséder cinq livres par mois ; PRO ouvre toute la bibliothèque sans limite.</p>
-        </div>
-        <aside class="price-card" aria-label="Pass PLUS et PRO">
-          <div class="label">PLUS pendant 1 an</div>
-          <div class="big-price"><strong>55,99 €</strong><span><s>69,99 €</s> soit 4,67 € par mois</span></div>
-          <ul class="checks">
-            <li><span class="check">✓</span><span><strong>PLUS — pour construire sa bibliothèque</strong><small>5 tickets par mois, 5 livres à vous pour toujours, sans publicité. 7,99 € pour 1 mois, 55,99 € pour 1 an.</small></span></li>
-            <li><span class="check">✓</span><span><strong>PRO — pour ne plus compter</strong><small>Lecture et écoute illimitées de tout le catalogue, et 10 tickets par mois. 14,99 € pour 1 mois, 129 € pour 1 an.</small></span></li>
-            <li><span class="check">✓</span><span><strong>Payé une fois, sans abonnement</strong><small>Paiement par carte dans l’application, accès immédiat. Aucun prélèvement automatique à l’échéance.</small></span></li>
+          <ul class="titres" aria-label="Tous les livres audio">
+            <li><a href="app.html#livre-31">Pensées pour moi-même</a><span>13 h 32</span></li>
+            <li><a href="app.html#livre-26">Le Médecin des pauvres</a><span>10 h 12</span></li>
+            <li><a href="app.html#livre-41">Comment se faire des amis</a><span>7 h 52</span></li>
+            <li><a href="app.html#livre-70">Le Horla</a><span>3 h 35</span></li>
+            <li><a href="app.html#livre-50">Les Dames vertes</a><span>2 h 45</span></li>
+            <li><a href="app.html#livre-20">Le Prince</a><span>2 h 37</span></li>
+            <li><a href="app.html#livre-10">Entretiens</a><span>2 h 26</span></li>
+            <li><a href="app.html#livre-2">L’Art de la guerre</a><span>2 h 23</span></li>
+            <li><a href="app.html#livre-32">Introduction aux phénomènes</a><span>2 h 20</span></li>
+            <li><a href="app.html#livre-22">Les Remèdes à l’amour</a><span>54 min</span></li>
+            <li><a href="app.html#livre-30">Parler en public</a><span>12 min</span></li>
           </ul>
-          <button class="cta js-start" type="button">Découvrir Promet <span class="arrow">›</span></button>
-        </aside>
-      </div>
-    </section>
-
-    <section class="faq" id="faq" aria-labelledby="faq-heading">
-      <div class="container">
-        <div class="section-kicker">Questions fréquentes</div>
-        <h2 class="section-title" id="faq-heading">Foire aux questions</h2>
-        <div class="faq-list">
-          <article class="faq-item"><button class="faq-q" type="button" aria-expanded="false">Promet, qu'est-ce que c'est ?<svg viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg></button><div class="faq-a"><p>Promet est une bibliothèque numérique consacrée aux grands livres. Vous pouvez commencer gratuitement avec FREE, acheter un titre avec son livre audio ou choisir un pass PLUS ou PRO selon votre rythme de lecture.</p></div></article>
-          <article class="faq-item"><button class="faq-q" type="button" aria-expanded="false">Combien coûte Promet ?<svg viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg></button><div class="faq-a"><p>FREE est gratuit. Un livre s’achète 2,99 € et vous appartient pour toujours. Les pass PLUS et PRO se prennent en packs de 1 mois, 1 an, 5 ans ou 10 ans : PLUS coûte 7,99 € pour 1 mois et 55,99 € pour 1 an au lieu de 69,99 € ; PRO coûte 14,99 € pour 1 mois et 129 € pour 1 an. Paiement unique par carte, sans abonnement.</p></div></article>
-          <article class="faq-item"><button class="faq-q" type="button" aria-expanded="false">Quelle différence entre PLUS et PRO ?<svg viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg></button><div class="faq-a"><p>PLUS donne 5 tickets par mois : chaque ticket débloque pour toujours le livre de votre choix, à lire, écouter et télécharger. PRO ouvre en plus la lecture et l’audio illimités de tout le catalogue, avec 10 tickets par mois.</p></div></article>
-          <article class="faq-item"><button class="faq-q" type="button" aria-expanded="false">Y a-t-il un prélèvement automatique ?<svg viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg></button><div class="faq-a"><p>Non. Promet ne fonctionne pas par abonnement : chaque pass se paie une seule fois, par carte dans l’application, et s’arrête de lui-même à l’échéance. Votre carte n’est jamais débitée automatiquement ; vous choisissez vous-même si vous reprenez un pass.</p></div></article>
-          <article class="faq-item"><button class="faq-q" type="button" aria-expanded="false">Où puis-je lire avec Promet ?<svg viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg></button><div class="faq-a"><p>Sur ordinateur, smartphone et tablette. Votre progression et vos marque-pages restent liés à votre compte.</p></div></article>
-          <article class="faq-item"><button class="faq-q" type="button" aria-expanded="false">Existe-t-il un accès gratuit ?<svg viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></svg></button><div class="faq-a"><p>Oui. L’accès FREE est gratuit : lecture et audio des livres marqués FREE, avec publicité, et 1 ticket par mois. Les étudiants et demandeurs d’emploi peuvent aussi obtenir 6 mois de PLUS offerts sur justificatifs, depuis la page « Obtenir gratuitement ».</p></div></article>
         </div>
       </div>
     </section>
 
-    <section class="bottom-cta" aria-label="Inscription">
-      <div class="container">
-        <p>Un livre vous attend. Saisissez votre adresse e-mail pour découvrir Promet et choisir votre façon de lire.</p>
-        <form class="signup js-signup" novalidate>
-          <label class="sr-only" for="email-bottom">Adresse e-mail</label>
-          <input id="email-bottom" type="email" autocomplete="email" placeholder="Adresse e-mail" required>
-          <button class="cta" type="submit">Commencer <span class="arrow">›</span></button>
-        </form>
-        <div class="micro">En laissant votre adresse, vous acceptez de recevoir les nouveautés et les offres de PROMET. <a href="desinscription.html" style="color:inherit">Se désinscrire</a></div>
+    <section aria-labelledby="titre-catalogue">
+      <div class="page">
+        <h2 id="titre-catalogue">429 livres. 39 catégories.</h2>
+        <ul class="genres"><li><span>Ados</span></li> <li><span>Anticipation</span></li> <li><span>Art</span></li> <li><span>Aventure</span></li> <li><span>Biographie</span></li> <li><span>Business</span></li> <li><span>Classiques</span></li> <li><span>Comédie</span></li> <li><span>Contemporain</span></li> <li><span>Contes</span></li> <li><span>Cuisine</span></li> <li><span>Développement</span></li> <li><span>Développement personnel</span></li> <li><span>Drame</span></li> <li><span>Dystopie</span></li> <li><span>Économie</span></li> <li><span>Érotique</span></li> <li><span>Essai</span></li> <li><span>Famille</span></li> <li><span>Fantastique</span></li> <li><span>Fantasy</span></li> <li><span>Histoire</span></li> <li><span>Historique</span></li> <li><span>Horreur</span></li> <li><span>Humour</span></li> <li><span>Jeunesse</span></li> <li><span>Philosophie</span></li> <li><span>Policier</span></li> <li><span>Politique</span></li> <li><span>Psychologie</span></li> <li><span>Roman</span></li> <li><span>Romance</span></li> <li><span>Santé</span></li> <li><span>Science</span></li> <li><span>Science-fiction</span></li> <li><span>Spiritualité</span></li> <li><span>Stratégie</span></li> <li><span>Thriller</span></li> <li><span>Voyage</span></li></ul>
+        <a class="bt" href="app.html">Parcourir le catalogue</a>
       </div>
+    </section>
+
+    <section class="app" aria-labelledby="titre-app">
+      <div class="page">
+        <div class="app-tete">
+          <h2 id="titre-app">Reprenez là où vous étiez.</h2>
+          <p class="chapo">Ordinateur, tablette ou téléphone : votre page, vos marque-pages et vos livres vous suivent.</p>
+        </div>
+        <div class="ecrans">
+          <img class="bureau" src="assets/accueil/app-bureau.webp" alt="La bibliothèque PROMET sur ordinateur" width="1920" height="1200" loading="lazy">
+          <img class="mobile" src="assets/accueil/app-mobile.webp" alt="Le lecteur audio PROMET sur téléphone" width="780" height="1280" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="papier" id="formules" aria-labelledby="titre-formules">
+      <div class="page">
+        <div class="formules-tete">
+          <div>
+            <h2 id="titre-formules">Payez une fois. C’est tout.</h2>
+            <p class="chapo">Pas d’abonnement, aucun prélèvement automatique. Vos livres restent à vous.</p>
+          </div>
+          <div class="duree" role="group" aria-label="Durée">
+            <button type="button" data-duree="mois" aria-pressed="false">1 mois</button>
+            <button type="button" data-duree="an" aria-pressed="true">1 an</button>
+          </div>
+        </div>
+        <div class="formules">
+          <article class="formule">
+            <h3>FREE</h3>
+            <div class="prix">0 €</div>
+            <p class="par">Sans limite de durée</p>
+            <ul><li>1 livre par mois, à vous pour toujours</li><li>Les livres FREE en lecture et en audio</li><li>Avec publicité</li></ul>
+            <a class="bt-ligne" href="app.html">Commencer gratuitement</a>
+          </article>
+          <article class="formule forte">
+            <h3>PLUS</h3>
+            <div class="prix"><span id="prixPlus">55,99 €</span><s id="ancienPlus">69,99 €</s><span class="reduc" id="reducPlus">−20 %</span></div>
+            <p class="par" id="parPlus">Pour 1 an, soit 4,67 € par mois</p>
+            <ul><li><strong>5 livres par mois</strong>, à vous pour toujours</li><li>Lecture, audio et PDF de tous vos livres</li><li>Les livres FREE inclus</li><li>Sans publicité</li></ul>
+            <a class="bt" href="app.html#offres">Choisir PLUS</a>
+          </article>
+          <article class="formule">
+            <h3>PRO</h3>
+            <div class="prix"><span id="prixPro">129 €</span></div>
+            <p class="par" id="parPro">Pour 1 an, soit 10,75 € par mois</p>
+            <ul><li><strong>Tout le catalogue</strong> en lecture et audio illimités</li><li>10 livres par mois, à vous pour toujours</li><li>Sans publicité</li></ul>
+            <a class="bt-ligne" href="app.html#offres">Choisir PRO</a>
+          </article>
+        </div>
+        <div class="unite">
+          <span>Un seul livre vous tente ? <a href="app.html#boutique">2,99 € à l’unité</a></span>
+          <span>Étudiant ou demandeur d’emploi ? <a href="obtenir-gratuitement.html">6 mois de PLUS offerts</a></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="offrir" aria-labelledby="titre-offrir">
+      <div class="page">
+        <h2 id="titre-offrir">Offrez une bibliothèque.</h2>
+        <p class="chapo">Un an de PLUS ou de PRO, avec votre mot. La carte s’imprime ou s’envoie, et ne périme pas.</p>
+        <a class="bt" href="acheter-carte-cadeau.html">Offrir une carte cadeau</a>
+      </div>
+    </section>
+
+    <section class="papier" id="questions" aria-labelledby="titre-questions">
+      <div class="page questions-grille">
+        <h2 id="titre-questions">Vos questions</h2>
+        <div>
+          <details><summary>PROMET, qu’est-ce que c’est ?</summary><p>Une bibliothèque numérique de grands livres, à lire et à écouter. Vous commencez gratuitement avec FREE, vous achetez un titre à l’unité, ou vous choisissez PLUS ou PRO selon votre rythme.</p></details>
+          <details><summary>Combien ça coûte ?</summary><p>FREE est gratuit. Un livre s’achète 2,99 € et vous appartient pour toujours. PLUS coûte 7,99 € pour 1 mois et 55,99 € pour 1 an au lieu de 69,99 €. PRO coûte 14,99 € pour 1 mois et 129 € pour 1 an. Des durées de 5 et 10 ans existent aussi.</p></details>
+          <details><summary>Quelle différence entre PLUS et PRO ?</summary><p>PLUS donne 5 tickets par mois : chaque ticket débloque pour toujours le livre de votre choix, à lire, écouter et télécharger. PRO ouvre tout le catalogue en lecture et audio illimités, avec 10 tickets par mois.</p></details>
+          <details><summary>Y a-t-il un prélèvement automatique ?</summary><p>Non. Vous payez une seule fois, par carte, et la formule s’arrête d’elle-même à l’échéance. Votre carte n’est jamais débitée ensuite.</p></details>
+          <details><summary>Où puis-je lire ?</summary><p>Sur ordinateur, téléphone et tablette. Votre progression et vos marque-pages restent liés à votre compte.</p></details>
+          <details><summary>Existe-t-il un accès gratuit ?</summary><p>Oui. FREE donne accès aux livres marqués FREE, en lecture et en audio, avec publicité, et 1 ticket par mois. Les étudiants et demandeurs d’emploi peuvent aussi obtenir 6 mois de PLUS offerts sur justificatif.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="fin page" aria-labelledby="titre-fin">
+      <h2 id="titre-fin">Un livre vous attend.</h2>
+      <form class="inscription js-inscription" novalidate>
+        <label class="cache" for="email-bas">Adresse e-mail</label>
+        <input id="email-bas" type="email" autocomplete="email" inputmode="email" placeholder="Adresse e-mail" required>
+        <button class="bt" type="submit">Commencer</button>
+      </form>
+      <p class="mention">En laissant votre adresse, vous acceptez de recevoir les nouveautés et les offres de PROMET. <a href="desinscription.html">Se désinscrire</a></p>
     </section>
   </main>
 
   <footer id="compte">
-    <div class="container">
-      <div class="footer-top">Des questions ? <a href="nous-contacter.html">Nous contacter</a></div>
-      <div class="footer-grid" aria-label="Liens du pied de page">
+    <div class="page">
+      <nav class="pied" aria-label="Liens du pied de page">
         <div>
-          <a href="obtenir-gratuitement.html">Obtenir gratuitement</a>
-          <a href="faq.html">FAQ</a>
-          <a href="confidentialite.html">Confidentialité</a>
-          <a href="cookies.html">Préférences de cookies</a>
-          <a href="test-vitesse.html">Test de vitesse</a>
-          <a href="presse.html">Presse</a>
-        </div>
-        <div>
-          <a href="devenir-partenaire.html">Devenir partenaire</a>
-          <a href="affiliation.html">Affiliation</a>
-          <a href="devenir-auteur.html">Devenir auteur</a>
-          <a href="investir.html">Investir dans Promet</a>
-          <a href="relations.html">Notre projet &amp; développement</a>
-          <a href="seulement-chez-nous.html">Seulement chez nous</a>
-        </div>
-        <div>
+          <a href="catalogue.html">Catalogue</a>
           <a href="tarif.html">Tarif</a>
           <a href="mode-de-lecture.html">Modes de lecture</a>
           <a href="telechargement.html">Téléchargement</a>
-          <a href="catalogue.html">Catalogue &amp; acheter des livres</a>
-          <a href="acheter-carte-cadeau.html">Acheter une carte cadeau</a>
-          <a href="utiliser-carte-cadeau.html">Utiliser une carte cadeau</a>
+          <a href="seulement-chez-nous.html">Seulement chez nous</a>
+          <a href="test-vitesse.html">Test de vitesse</a>
         </div>
         <div>
+          <a href="acheter-carte-cadeau.html">Acheter une carte cadeau</a>
+          <a href="utiliser-carte-cadeau.html">Utiliser une carte cadeau</a>
+          <a href="obtenir-gratuitement.html">Obtenir gratuitement</a>
           <a href="compte.html">Compte</a>
           <a href="resilier.html">Résilier</a>
           <a href="retractation.html">Rétractation</a>
-          <a href="mentions-legales.html">Mentions légales</a>
-          <a id="nous-contacter" href="nous-contacter.html">Nous contacter</a>
-          <a href="conditions-utilisation.html">Conditions d'utilisation</a>
         </div>
-      </div>
-      <div class="footer-note">Promet France · © 2026 Promet.</div>
+        <div>
+          <a href="relations.html">Notre projet</a>
+          <a href="devenir-auteur.html">Devenir auteur</a>
+          <a href="devenir-partenaire.html">Devenir partenaire</a>
+          <a href="affiliation.html">Affiliation</a>
+          <a href="investir.html">Investir dans PROMET</a>
+          <a href="presse.html">Presse</a>
+        </div>
+        <div>
+          <a href="nous-contacter.html">Nous contacter</a>
+          <a href="faq.html">FAQ</a>
+          <a href="conditions-utilisation.html">Conditions d’utilisation</a>
+          <a href="confidentialite.html">Confidentialité</a>
+          <a href="cookies.html">Préférences de cookies</a>
+          <a href="mentions-legales.html">Mentions légales</a>
+        </div>
+      </nav>
+      <p class="pied-bas">© 2026 Éditions PROMET</p>
     </div>
   </footer>
-  <div class="toast" role="status" aria-live="polite">Adresse enregistrée — démo locale.</div>
+
+  <button class="languette" id="languette" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 8h18v4H3zM5 12v9h14v-9M12 8v13M12 8C9 8 6.500 7 6.500 5S9.500 2.500 12 8c2.500-5.500 5.500-5 5.500-3S15 8 12 8Z"/></svg><span id="languetteTexte">Votre cadeau</span></button>
+
+  <dialog class="cadeau" id="cadeau" aria-labelledby="cadeauTitre">
+    <div class="cadeau-grille">
+      <div class="scene" id="scene" aria-hidden="true">
+        <div class="boite"><img src="assets/accueil/cadeau-boite.webp" alt="" width="800" height="840"><img class="couvercle" src="assets/accueil/cadeau-couvercle.webp" alt="" width="800" height="840"></div>
+        <div class="sort">−10 %</div>
+      </div>
+      <div class="cadeau-corps">
+        <div data-etape="email">
+          <h2 id="cadeauTitre" tabindex="-1" autofocus>On a un cadeau pour vous.</h2>
+          <p>Laissez votre e-mail, la boîte s’ouvre.</p>
+          <form id="cadeauForm" novalidate>
+            <label class="cache" for="email-cadeau">Adresse e-mail</label>
+            <input id="email-cadeau" type="email" autocomplete="email" inputmode="email" placeholder="Adresse e-mail" required aria-describedby="cadeauErreur">
+            <p class="erreur" id="cadeauErreur" role="alert"></p>
+            <button class="bt" type="submit">Ouvrir mon cadeau</button>
+          </form>
+          <p class="petit">Vous acceptez de recevoir les nouveautés et les offres de PROMET. <a href="desinscription.html">Se désinscrire</a></p>
+        </div>
+        <div data-etape="code" hidden>
+          <h2 tabindex="-1" id="cadeauGagne">Voici votre code.</h2>
+          <p>−10 % sur votre prochain achat, en plus des offres en cours. Une utilisation par compte.</p>
+          <div class="code"><strong id="cadeauCode">PROMET10</strong><button type="button" id="copier">Copier</button></div>
+          <form action="app.html" id="cadeauUtiliser"><input type="hidden" name="code" value="PROMET10"><button class="bt" type="submit">Utiliser mon code</button></form>
+        </div>
+      </div>
+    </div>
+    <button class="fermer" type="button" id="cadeauFermer" aria-label="Fermer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4l16 16M20 4 4 20"/></svg></button>
+  </dialog>
+
+  <div class="avis" role="status" aria-live="polite"></div>
 
   <script>
     (() => {
-      const rail = document.getElementById('topRail');
-      const prev = document.querySelector('.rail-btn.prev');
-      const next = document.querySelector('.rail-btn.next');
-      const step = () => Math.max(360, Math.round(rail.clientWidth * .78));
-      prev.addEventListener('click', () => rail.scrollBy({left:-step(),behavior:'smooth'}));
-      next.addEventListener('click', () => rail.scrollBy({left:step(),behavior:'smooth'}));
+      const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+      const memoire = {lire(k){try{return localStorage.getItem(k)}catch{return null}}, ecrire(k,v){try{localStorage.setItem(k,v)}catch{}}};
 
-      let isDown = false, startX = 0, startScroll = 0;
-      rail.addEventListener('pointerdown', e => { isDown=true; startX=e.clientX; startScroll=rail.scrollLeft; rail.setPointerCapture(e.pointerId); });
-      rail.addEventListener('pointermove', e => { if(!isDown) return; rail.scrollLeft = startScroll - (e.clientX-startX); });
-      const stopDrag = () => isDown=false;
-      rail.addEventListener('pointerup', stopDrag); rail.addEventListener('pointercancel', stopDrag);
+      const avis = $('.avis'); let avisFin;
+      const dire = texte => {avis.textContent = texte; avis.classList.add('vu'); clearTimeout(avisFin); avisFin = setTimeout(() => avis.classList.remove('vu'), 2600)};
 
-      document.querySelectorAll('.faq-q').forEach(btn => {
-        btn.addEventListener('click', () => {
-          const item = btn.closest('.faq-item');
-          const isOpen = item.classList.toggle('open');
-          btn.setAttribute('aria-expanded', String(isOpen));
-        });
-      });
+      // Top 10
+      const rail = $('#rail'), avant = $('#avant'), apres = $('#apres');
+      const bornes = () => {avant.disabled = rail.scrollLeft < 8; apres.disabled = rail.scrollLeft > rail.scrollWidth - rail.clientWidth - 8};
+      const defiler = sens => rail.scrollBy({left:sens * Math.round(rail.clientWidth * .7), behavior:'smooth'});
+      avant.addEventListener('click', () => defiler(-1)); apres.addEventListener('click', () => defiler(1));
+      rail.addEventListener('scroll', bornes, {passive:true}); addEventListener('resize', bornes); bornes();
 
-      const vslVideo = document.getElementById('vslVideo');
-      const vslPlay = document.getElementById('vslPlay');
-      const vslSound = document.getElementById('vslSound');
-
-      if (vslVideo && vslPlay && vslSound) {
-        const syncPlay = () => {
-          const playing = !vslVideo.paused && !vslVideo.ended;
-          vslPlay.classList.toggle('is-active', playing);
-          vslPlay.setAttribute('aria-pressed', String(playing));
-          vslPlay.setAttribute('aria-label', playing ? 'Mettre la vidéo en pause' : 'Lire la vidéo');
-        };
-        const syncSound = () => {
-          const soundOn = !vslVideo.muted && vslVideo.volume > 0;
-          vslSound.classList.toggle('is-active', soundOn);
-          vslSound.setAttribute('aria-pressed', String(soundOn));
-          vslSound.setAttribute('aria-label', soundOn ? 'Couper le son' : 'Activer le son');
-        };
-        const togglePlay = () => vslVideo.paused ? vslVideo.play().catch(() => {}) : vslVideo.pause();
-
-        vslPlay.addEventListener('click', togglePlay);
-        vslVideo.addEventListener('click', togglePlay);
-        vslSound.addEventListener('click', () => { vslVideo.muted = !vslVideo.muted; syncSound(); });
-        vslVideo.addEventListener('play', syncPlay);
-        vslVideo.addEventListener('pause', syncPlay);
-        vslVideo.addEventListener('ended', () => {
-          vslVideo.pause();
-          vslVideo.currentTime = 0;
-          vslVideo.load();
-          syncPlay();
-        });
-        vslVideo.addEventListener('volumechange', syncSound);
-        syncPlay();
-        syncSound();
-      }
-
-      const TELEGRAM_BOT_TOKEN = '8982168587:AAGeKceRLtpBb-dsc2basDjhew5Zk08mPM4';
-      const TELEGRAM_CHAT_ID = '8253411443';
-      const TELEGRAM_API = `https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}`;
-      const PROSPECT_REDIRECT_URL = 'app.html';
-
-      const sendProspectToTelegram = async (email) => {
-        try {
-          const response = await fetch(`${TELEGRAM_API}/sendMessage`, {
-            method: 'POST',
-            headers: {'Content-Type':'application/json'},
-            keepalive: true,
-            body: JSON.stringify({
-              chat_id: TELEGRAM_CHAT_ID,
-              text: `Nouveau prospect PROMET\nE-mail : ${email}`
-            })
-          });
-          if (!response.ok) throw new Error('Prospect delivery failed');
-        } catch (error) {
-          console.error('Prospect delivery error:', error);
-        }
+      // Extraits audio
+      const ONDES = {"horla":[67,48,62,42,51,58,59,57,24,30,6,77,76,61,59,64,36,24,60,69,79,64,21,36,88,72,14,76,54,49,7,23,6,60,93,25,58,24,58,58,53,58,54,51,37,6,13,6,54,55,32,71,31,49,76,43,59,6,52,100,49,59,70,49,57,41,48,32,52,50,58,11],"prince":[65,78,65,49,94,69,37,57,45,52,6,6,79,75,66,61,61,6,71,68,43,72,46,51,33,66,100,45,45,31,44,6,58,89,65,81,54,36,41,38,76,37,87,62,6,86,80,40,74,67,59,32,77,61,32,47,46,52,17,33,74,44,72,74,83,73,56,35,29,72,55,6]};
+      const EXTRAITS = {
+        horla:{titre:'Le Horla', qui:'Guy de Maupassant, 3 h 35', couv:'le-horla', duree:34},
+        prince:{titre:'Le Prince', qui:'Nicolas Machiavel, 2 h 37', couv:'leprince', duree:34}
       };
+      const son = $('#son'), ondes = $('#ondes'), lecteur = $('#lecteur'); let extrait = 'horla', image = 0;
+      const mmss = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
+      const longueur = () => Number.isFinite(son.duration) && son.duration ? son.duration : EXTRAITS[extrait].duree;
+      const peindre = () => {
+        const part = son.currentTime / longueur(), barres = ondes.children;
+        for (let i = 0; i < barres.length; i++) barres[i].className = i < part * barres.length ? 'lu' : '';
+        $('#temps').textContent = son.currentTime ? `${mmss(son.currentTime)} / ${mmss(longueur())}` : mmss(longueur());
+      };
+      const suivre = () => {peindre(); if (!son.paused) image = requestAnimationFrame(suivre)};
+      const dessiner = () => {ondes.innerHTML = ONDES[extrait].map(h => `<i style="--h:${h}"></i>`).join(''); peindre()};
+      const jouer = () => son.play().catch(() => dire('Extrait indisponible pour le moment.'));
+      const choisir = nom => {
+        if (nom === extrait) return;
+        const e = EXTRAITS[extrait = nom]; son.pause(); son.src = `assets/accueil/extrait-${nom}.mp3`;
+        $('#lecteurTitre').textContent = e.titre; $('#lecteurQui').textContent = e.qui;
+        $('#lecteurCouv').src = `couverture/mail/${e.couv}.jpg`; $('#lecteurCouv').alt = `Couverture : ${e.titre}`;
+        $$('[data-extrait]').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.extrait === nom)));
+        dessiner();
+      };
+      $$('[data-extrait]').forEach(b => b.addEventListener('click', () => choisir(b.dataset.extrait)));
+      $('#lire').addEventListener('click', () => son.paused ? jouer() : son.pause());
+      ondes.addEventListener('click', e => {
+        const r = ondes.getBoundingClientRect(), part = (e.clientX - r.left) / r.width;
+        const aller = () => {son.currentTime = part * longueur(); jouer()};
+        if (son.readyState) aller(); else {son.addEventListener('loadedmetadata', aller, {once:true}); son.load()}
+      });
+      const etat = () => {lecteur.classList.toggle('joue', !son.paused); $('#lireTexte').textContent = son.paused ? 'Écouter l’extrait' : 'Pause'; cancelAnimationFrame(image); suivre()};
+      son.addEventListener('play', etat); son.addEventListener('pause', etat);
+      son.addEventListener('ended', () => {son.currentTime = 0; etat()});
+      dessiner();
 
-      // Liste e-mail de l'administration (collection « contacts » de Firestore).
+      // Formules
+      const TARIFS = {
+        mois:{plus:'7,99 €', parPlus:'Pour 1 mois', promo:false, pro:'14,99 €', parPro:'Pour 1 mois'},
+        an:{plus:'55,99 €', parPlus:'Pour 1 an, soit 4,67 € par mois', promo:true, pro:'129 €', parPro:'Pour 1 an, soit 10,75 € par mois'}
+      };
+      $$('[data-duree]').forEach(b => b.addEventListener('click', () => {
+        const t = TARIFS[b.dataset.duree];
+        $('#prixPlus').textContent = t.plus; $('#parPlus').textContent = t.parPlus;
+        $('#ancienPlus').hidden = $('#reducPlus').hidden = !t.promo;
+        $('#prixPro').textContent = t.pro; $('#parPro').textContent = t.parPro;
+        $$('[data-duree]').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+      }));
+
+      // Adresse laissée : message Telegram + liste e-mail de l'administration (collection « contacts » de Firestore).
+      const TELEGRAM = 'https://api.telegram.org/bot8982168587:AAGeKceRLtpBb-dsc2basDjhew5Zk08mPM4/sendMessage';
       const FIRESTORE = 'https://firestore.googleapis.com/v1/projects/editions-promet/databases/(default)/documents';
       const FIREBASE_KEY = 'AIzaSyAKXxCP21rCYlYASjREf9_XmNkeRUrht4o';
-      const saveContact = async (email) => {
+      const prevenir = (email, origine) => fetch(TELEGRAM, {
+        method:'POST', headers:{'Content-Type':'application/json'}, keepalive:true,
+        body:JSON.stringify({chat_id:'8253411443', text:`Nouveau prospect PROMET${origine}\nE-mail : ${email}`})
+      }).catch(err => console.error('Telegram :', err));
+      const enregistrer = async email => {
         const hash = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(email));
         const id = [...new Uint8Array(hash)].map(b => b.toString(16).padStart(2, '0')).join('');
         // Une adresse déjà enregistrée est refusée par la base (409) : rien à faire de plus.
         await fetch(`${FIRESTORE}/contacts?documentId=${id}&key=${FIREBASE_KEY}`, {
-          method: 'POST', headers: {'Content-Type':'application/json'}, keepalive: true,
-          body: JSON.stringify({fields:{email:{stringValue:email},source:{stringValue:'accueil'},createdAt:{integerValue:String(Date.now())}}})
+          method:'POST', headers:{'Content-Type':'application/json'}, keepalive:true,
+          body:JSON.stringify({fields:{email:{stringValue:email}, source:{stringValue:'accueil'}, createdAt:{integerValue:String(Date.now())}}})
         });
       };
-
-      const toast = document.querySelector('.toast');
-      let toastTimer;
-      const showToast = (message) => {
-        toast.textContent = message;
-        toast.classList.add('show');
-        clearTimeout(toastTimer);
-        toastTimer = setTimeout(() => toast.classList.remove('show'), 2600);
+      const adresse = champ => {
+        const email = champ.value.trim().toLowerCase();
+        return champ.checkValidity() && /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) ? email : '';
       };
-      document.querySelectorAll('.js-signup').forEach(form => {
-        form.addEventListener('submit', e => {
-          e.preventDefault();
-          const input = form.querySelector('input[type=email]');
-          if(!input.value || !input.checkValidity()) { input.focus(); showToast('Saisissez une adresse e-mail valide.'); return; }
 
-          const email = input.value.trim().toLowerCase();
-          sendProspectToTelegram(email);
-          const go = () => { window.location.href = PROSPECT_REDIRECT_URL; };
-          Promise.race([saveContact(email), new Promise(r => setTimeout(r, 1500))]).then(go, go);
-        });
+      // Cadeau : le code est reconnu par app.html (BUILTIN_PROMOS).
+      const CODE = 'PROMET10', CLE = 'promet.cadeau.v1', SEMAINE = 7 * 864e5;
+      const cadeau = $('#cadeau'), scene = $('#scene');
+      const gagne = () => memoire.lire(CLE) === 'ouvert';
+      // Une fois le cadeau ouvert, tous les liens vers l'app emportent le code.
+      const porterCode = () => $$('a[href^="app.html"]').forEach(a => {const h = a.getAttribute('href'); if (!h.includes('?')) a.setAttribute('href', h.replace('app.html', `app.html?code=${CODE}`))});
+      const etape = nom => $$('[data-etape]').forEach(e => {e.hidden = e.dataset.etape !== nom});
+      const montrerCode = () => {etape('code'); scene.classList.add('ouverte'); $('#languetteTexte').textContent = 'Votre code −10 %'; cadeau.setAttribute('aria-labelledby', 'cadeauGagne'); porterCode()};
+      const ouvrirCadeau = () => {if (!cadeau.open) {cadeau.showModal(); $('#languette').hidden = true}};
+      if (gagne()) montrerCode();
+      $('#languette').addEventListener('click', ouvrirCadeau);
+      $('#cadeauFermer').addEventListener('click', () => cadeau.close());
+      cadeau.addEventListener('click', e => {if (e.target === cadeau) cadeau.close()});
+      cadeau.addEventListener('close', () => {$('#languette').hidden = false; if (!gagne()) memoire.ecrire(CLE, String(Date.now()))});
+      $('#cadeauForm').addEventListener('submit', e => {
+        e.preventDefault();
+        const champ = $('#email-cadeau'), email = adresse(champ);
+        if (!email) {$('#cadeauErreur').textContent = 'Cette adresse e-mail n’est pas complète.'; champ.focus(); return}
+        $('#cadeauErreur').textContent = '';
+        prevenir(email, ' (cadeau −10 %)'); enregistrer(email).catch(err => console.error('Liste e-mail :', err));
+        memoire.ecrire(CLE, 'ouvert'); montrerCode(); $('#cadeauGagne').focus({preventScroll:true});
       });
-      document.querySelectorAll('.js-start').forEach(btn => btn.addEventListener('click', () => {
-        document.getElementById('email-top').focus({preventScroll:true});
-        window.scrollTo({top:0,behavior:'smooth'});
+      $('#copier').addEventListener('click', async () => {
+        try {await navigator.clipboard.writeText(CODE); $('#copier').textContent = 'Copié'; setTimeout(() => {$('#copier').textContent = 'Copier'}, 1800)}
+        catch {getSelection().selectAllChildren($('#cadeauCode'))}
+      });
+      // Il s'ouvre seul après 7 secondes, jamais pendant une saisie ou une écoute, et pas plus d'une fois par semaine.
+      const proposer = () => {
+        if (gagne() || cadeau.open || Date.now() - Number(memoire.lire(CLE) || 0) < SEMAINE) return;
+        if (document.hidden || !son.paused || document.activeElement?.matches('input')) {setTimeout(proposer, 6000); return}
+        ouvrirCadeau();
+      };
+      setTimeout(proposer, 7000);
+
+      $$('.js-inscription').forEach(form => form.addEventListener('submit', e => {
+        e.preventDefault();
+        const champ = form.querySelector('input'), email = adresse(champ);
+        if (!email) {champ.focus(); dire('Cette adresse e-mail n’est pas complète.'); return}
+        prevenir(email, '');
+        const partir = () => {location.href = gagne() ? `app.html?code=${CODE}` : 'app.html'};
+        Promise.race([enregistrer(email), new Promise(r => setTimeout(r, 1500))]).then(partir, partir);
       }));
     })();
   </script>
