@@ -7189,7 +7189,7 @@
 
   // ---------- Tableau de bord ----------
   // ---------- Finance, e-mails et marketing (dossier admin/, chargé seulement ici) ----------
-  const ADMIN_STUDIO_TABS=new Set(["finance","tunnel","mails","marketing"]),ADMIN_STUDIO_VERSION="2";
+  const ADMIN_STUDIO_TABS=new Set(["finance","tunnel","mails","marketing"]),ADMIN_STUDIO_VERSION="3";
   // Tunnel de vente : mois terminés dont les vues ne sont pas encore confirmées.
   const TUNNEL_START="2026-12";
   const tunnelDoc=key=>adminTunnelDocs.find(d=>d.id===`tunnel-${key}`)||null;
@@ -7211,6 +7211,7 @@
         promoActive:p=>adminPromoStatus(p).cls==="active",promoLabel:promoRewardLabel,createPromo:adminCreatePromo,
         esc,money,euro:formatEuro,norm:normalizeSearch,toast,copy:copyText,
         date:ms=>formatAdminDate(ms,false),dateTime:ms=>formatAdminDate(ms,true),
+        telegram:{token:TELEGRAM_BOT_TOKEN,chat:TELEGRAM_CHAT_ID},
         tunnelDoc,tunnelMonths,tunnelPending,saveTunnelDoc,
         openTab:tab=>{adminTab=tab;adminScheduleRender();$("#adminView").scrollTo({top:0})}
       });
