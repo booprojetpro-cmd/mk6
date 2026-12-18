@@ -1,11 +1,12 @@
-// Finance, tunnel de vente, e-mails et marketing de l'administration. Chargé seulement pour le compte fondateur.
+// Finance, tunnel de vente, e-mails, lecteurs et marketing de l'administration. Chargé seulement pour le compte fondateur.
 import {FinanceTab} from "./finance.js";
 import {TunnelTab} from "./tunnel.js";
 import {Contacts,ContactsTab} from "./contacts.js";
 import {MarketingTab} from "./marketing.js";
+import {LecteursTab} from "./lecteurs.js";
 export function createStudio(ctx){
   const s={ctx,contacts:new Contacts(ctx),current:"",root:null,tabs:{}};
-  s.tabs={finance:new FinanceTab(s),tunnel:new TunnelTab(s),mails:new ContactsTab(s),marketing:new MarketingTab(s)};
+  s.tabs={finance:new FinanceTab(s),tunnel:new TunnelTab(s),mails:new ContactsTab(s),marketing:new MarketingTab(s),lecteurs:new LecteursTab(s)};
   s.load=()=>s.contacts.load().then(()=>s.refresh());
   s.refresh=()=>{if(s.current&&s.root?.isConnected)s.tabs[s.current].update()};
   // Une page déjà ouverte garde ses champs : seules les données sont rafraîchies.

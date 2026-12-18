@@ -2592,6 +2592,29 @@
     .reader-device.small .reader-logo{bottom:11px;font-size:6px}
     .shop-activity-row .gift-again{margin-left:auto;padding:6px 0;border:0;background:none;color:var(--text);font-size:12.5px;font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
     .mini-gift{flex:0 0 26px;height:36px;background:linear-gradient(90deg,transparent 62%,#fff 62% 76%,transparent 76%),#080808}
+    /* Bandeau cookies (app) */
+    .ck-bar{position:fixed;left:0;right:0;bottom:0;z-index:2147483000;background:#0a0a0a;color:#f5f5f3;border-top:1px solid #2a2a2a;padding:16px max(18px,env(safe-area-inset-right)) max(16px,env(safe-area-inset-bottom)) max(18px,env(safe-area-inset-left));display:flex;align-items:center;gap:18px 26px;flex-wrap:wrap;transform:translateY(105%);transition:transform .38s cubic-bezier(.2,.8,.2,1)}
+    .ck-bar.open{transform:none}
+    .ck-bar p{margin:0;flex:1 1 320px;font-size:14px;line-height:1.45;color:#cfcfcb}
+    .ck-bar p strong{display:block;font-family:var(--disp);font-weight:400;font-size:22px;letter-spacing:.01em;text-transform:uppercase;color:#fff;margin-bottom:2px}
+    .ck-bar a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+    .ck-bar .ck-btns{display:flex;gap:10px;flex:0 0 auto}
+    .ck-bar button{font:inherit;font-family:var(--disp);font-size:17px;letter-spacing:.04em;text-transform:uppercase;padding:12px 26px;border:1px solid #fff;background:transparent;color:#fff;cursor:pointer;border-radius:0}
+    .ck-bar button.ck-ok{background:#fff;color:#0a0a0a}
+    @media(max-width:560px){.ck-bar .ck-btns{width:100%}.ck-bar button{flex:1}}
+    /* Sondage après la première connexion */
+    .rs-ov{position:fixed;inset:0;z-index:2147482000;background:rgba(0,0,0,.72);display:flex;align-items:center;justify-content:center;padding:20px;opacity:0;transition:opacity .25s}
+    .rs-ov.open{opacity:1}
+    .rs-box{width:min(460px,100%);background:#0a0a0a;color:#f5f5f3;border:1px solid #2a2a2a;padding:30px 28px 24px;clip-path:polygon(0 0,calc(100% - 18px) 0,100% 18px,100% 100%,18px 100%,0 calc(100% - 18px));transform:translateY(14px);transition:transform .3s cubic-bezier(.2,.8,.2,1)}
+    .rs-ov.open .rs-box{transform:none}
+    .rs-top{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#8d8d88;letter-spacing:.08em;text-transform:uppercase}
+    .rs-top button{font:inherit;background:none;border:0;color:#8d8d88;cursor:pointer;padding:6px 0;text-decoration:underline;text-underline-offset:3px;letter-spacing:.04em}
+    .rs-q{margin:14px 0 20px;font-family:var(--disp);font-weight:400;font-size:clamp(34px,8vw,46px);line-height:.98;text-transform:uppercase}
+    .rs-opts{display:grid;gap:8px}
+    .rs-opts button{font:inherit;font-size:16px;text-align:left;padding:14px 16px;background:transparent;color:#f5f5f3;border:1px solid #3a3a3a;border-radius:0;cursor:pointer;transition:background .15s,color .15s,border-color .15s}
+    .rs-opts button:hover,.rs-opts button:focus-visible{background:#fff;color:#0a0a0a;border-color:#fff;outline:none}
+    .rs-bar{height:2px;background:#2a2a2a;margin-top:22px}.rs-bar i{display:block;height:100%;background:#fff;transition:width .3s}
+    .rs-merci{font-size:15px;color:#cfcfcb;margin:0}
   </style>
 </head>
 <body>
@@ -2820,6 +2843,7 @@
         <button class="admin-tab" type="button" data-admin-tab="finance">Finance</button>
         <button class="admin-tab" type="button" data-admin-tab="tunnel">Tunnel de vente <span class="admin-tab-badge" id="adminTunnelBadge" hidden></span></button>
         <button class="admin-tab" type="button" data-admin-tab="mails">E-mails</button>
+        <button class="admin-tab" type="button" data-admin-tab="lecteurs">Lecteurs</button>
         <button class="admin-tab" type="button" data-admin-tab="marketing">Marketing</button>
         <button class="admin-tab" type="button" data-admin-tab="promos">Codes promo</button>
         <button class="admin-tab" type="button" data-admin-tab="eligibility">Dossiers <span class="admin-tab-badge" id="adminEligibilityBadge" hidden></span></button>
@@ -4213,6 +4237,7 @@
           void resumePendingPayment();
           handleEntryIntent();
           if(!$("#checkoutOverlay").classList.contains("open"))void claimGiftFromEmail();
+          void maybeAskReaderSurvey(user);
 
         }else{
           closeAdminView();
@@ -5693,6 +5718,49 @@
   function notifyTelegramSale(record){
     const lines=["💳 PROMET — Vente encaissée","",`👤 ${record.name||"Lecteur"}`,`📧 ${record.email||"—"}`,"",`🛒 ${record.kind==="book"?`Livre · ${record.bookTitle||record.label}`:record.label}`,record.bookTitles?.length&&record.kind!=="book"?`📚 ${record.bookTitles.join(", ")}`:null,`💶 ${record.amount}`,record.promoCode?`🏷️ Code promo : ${record.promoCode}${record.promoPercent?` (−${record.promoPercent} %)`:""}`:null,record.giftCode?`🎁 Code cadeau : ${record.giftCode}`:null,record.gift?.to?`🎁 De ${record.gift.from||"—"} pour ${record.gift.to}${record.gift.email?` (${record.gift.email})`:""}`:null,record.transactionCode?`🧾 Transaction SumUp : ${record.transactionCode}`:null,"","✅ Accès activé automatiquement."].filter(l=>l!==null);
     try{return telegramTextRequest(lines.join("\n")).catch(()=>{})}catch{return Promise.resolve()}
+  }
+  // Petit sondage à la première connexion : à quoi sert PROMET, âge, d'où vient la personne.
+  // Réponses enregistrées sur users/{uid}.readerSurvey (lues par l'onglet admin « Lecteurs ») et envoyées sur Telegram.
+  const READER_SURVEY=[
+    {k:"purpose",q:"Tu lis surtout pour…",o:[["ecole","L’école, les études"],["plaisir","Le plaisir"],["travail","Le travail"],["culture","Me cultiver"],["autre","Autre chose"]]},
+    {k:"age",q:"Tu as quel âge ?",o:[["-18","Moins de 18 ans"],["18-24","18 à 24 ans"],["25-34","25 à 34 ans"],["35-49","35 à 49 ans"],["50+","50 ans et plus"]]},
+    {k:"source",q:"Tu nous as connus comment ?",o:[["tiktok","TikTok"],["instagram","Instagram"],["youtube","YouTube"],["google","Google"],["proche","Un proche"],["autre","Autrement"]]}
+  ];
+  let readerSurveyOpen=false;
+  async function maybeAskReaderSurvey(user){
+    try{
+      if(!user||readerSurveyOpen||isFounder(user)||userDocData?.readerSurvey)return;
+      const flag=`promet.sondage.${user.uid}`;if(localStorage.getItem(flag))return;
+      await new Promise(r=>setTimeout(r,1200));
+      if(firebaseUser?.uid!==user.uid||userDocData?.readerSurvey||$("#checkoutOverlay")?.classList.contains("open"))return;
+      readerSurveyOpen=true;const ans={};let step=0;
+      const ov=document.createElement("div");ov.className="rs-ov";ov.setAttribute("role","dialog");ov.setAttribute("aria-modal","true");ov.setAttribute("aria-label","Trois questions rapides");
+      ov.innerHTML=`<div class="rs-box"><div class="rs-top"><span data-n></span><button type="button" data-skip>Passer</button></div><h2 class="rs-q" data-q></h2><div class="rs-opts" data-o></div><div class="rs-bar"><i data-p></i></div></div>`;
+      document.body.appendChild(ov);requestAnimationFrame(()=>ov.classList.add("open"));
+      const close=()=>{ov.classList.remove("open");setTimeout(()=>ov.remove(),260);readerSurveyOpen=false};
+      const finish=async skipped=>{
+        try{localStorage.setItem(flag,"1")}catch{}
+        const data={...ans,skipped:!!skipped,v:1,answeredAt:Date.now()};
+        if(userDocData)userDocData.readerSurvey=data;
+        try{await firebaseServices.setDoc(firebaseServices.doc(firebaseServices.db,"users",user.uid),{readerSurvey:data},{merge:true})}catch(err){console.warn("Sondage :",err)}
+        if(Object.keys(ans).length){
+          const lab=k=>{const q=READER_SURVEY.find(x=>x.k===k),o=q&&q.o.find(x=>x[0]===ans[k]);return o?o[1]:"—"};
+          const lines=["📊 PROMET — PROFIL LECTEUR","",`📚 Pour : ${lab("purpose")}`,`🎂 Âge : ${lab("age")}`,`📣 Connu par : ${lab("source")}`,"",`👤 ${user.displayName||state.profile?.name||"—"} · ${user.email||"—"}`];
+          try{telegramTextRequest(lines.join("\n")).catch(()=>{})}catch{}
+        }
+        if(skipped)return close();
+        ov.querySelector("[data-q]").textContent="Merci !";ov.querySelector("[data-o]").innerHTML=`<p class="rs-merci">Bonne lecture sur PROMET.</p>`;ov.querySelector("[data-skip]").hidden=true;ov.querySelector("[data-n]").textContent="";ov.querySelector("[data-p]").style.width="100%";
+        setTimeout(close,1300);
+      };
+      const show=()=>{
+        const q=READER_SURVEY[step];ov.querySelector("[data-n]").textContent=`Question ${step+1} sur ${READER_SURVEY.length}`;
+        ov.querySelector("[data-q]").textContent=q.q;ov.querySelector("[data-p]").style.width=`${step/READER_SURVEY.length*100}%`;
+        ov.querySelector("[data-o]").innerHTML=q.o.map(([v,l])=>`<button type="button" data-v="${esc(v)}">${esc(l)}</button>`).join("");
+      };
+      ov.querySelector("[data-o]").addEventListener("click",e=>{const b=e.target.closest("[data-v]");if(!b)return;ans[READER_SURVEY[step].k]=b.dataset.v;step++;if(step<READER_SURVEY.length)show();else void finish(false)});
+      ov.querySelector("[data-skip]").addEventListener("click",()=>void finish(true));
+      show();
+    }catch(err){console.warn("Sondage :",err);readerSurveyOpen=false}
   }
   // Liseuse : la commande payée arrive sur Telegram avec l'adresse d'expédition.
   function notifyTelegramOrder(record){
@@ -7190,7 +7258,7 @@
 
   // ---------- Tableau de bord ----------
   // ---------- Finance, e-mails et marketing (dossier admin/, chargé seulement ici) ----------
-  const ADMIN_STUDIO_TABS=new Set(["finance","tunnel","mails","marketing"]),ADMIN_STUDIO_VERSION="3";
+  const ADMIN_STUDIO_TABS=new Set(["finance","tunnel","mails","marketing","lecteurs"]),ADMIN_STUDIO_VERSION="4";
   // Tunnel de vente : mois terminés dont les vues ne sont pas encore confirmées.
   const TUNNEL_START="2026-12";
   const tunnelDoc=key=>adminTunnelDocs.find(d=>d.id===`tunnel-${key}`)||null;
@@ -7805,5 +7873,25 @@
   if(location.hash) setTimeout(handleRoute,0);
   </script>
 <script src="visites.js" defer></script>
+<div class="ck-bar" id="cookieBar" role="region" aria-label="Cookies" hidden>
+  <p><strong>Cookies</strong>On compte les visites de façon anonyme pour améliorer PROMET. Rien n’est revendu. <a href="cookies.html">Personnaliser</a></p>
+  <div class="ck-btns"><button type="button" data-ck="no">Refuser</button><button type="button" class="ck-ok" data-ck="yes">Accepter</button></div>
+</div>
+<script>
+// Bandeau cookies de l'app : même stockage que cookies.html (promet-cookie-prefs, 6 mois). Un refus coupe aussi le comptage de visites.js.
+(()=>{
+  const KEY='promet-cookie-prefs',VERSION=2,SIX_MONTHS=180*24*60*60*1000,bar=document.getElementById('cookieBar');
+  let p=null;try{p=JSON.parse(localStorage.getItem(KEY)||'null')}catch{}
+  if(p&&p.savedAt&&(!p.expiresAt||p.expiresAt>Date.now()))return;
+  bar.hidden=false;requestAnimationFrame(()=>requestAnimationFrame(()=>bar.classList.add('open')));
+  bar.addEventListener('click',e=>{
+    const b=e.target.closest('[data-ck]');if(!b)return;const ok=b.dataset.ck==='yes',now=Date.now();
+    const prefs={necessary:true,analytics:ok,personalization:ok,version:VERSION,savedAt:now,expiresAt:now+SIX_MONTHS};
+    try{localStorage.setItem(KEY,JSON.stringify(prefs))}catch{}
+    window.PROMET_CONSENT={...prefs};window.dispatchEvent(new CustomEvent('promet:consentchange',{detail:{...prefs}}));
+    bar.classList.remove('open');setTimeout(()=>bar.remove(),420);
+  });
+})();
+</script>
 </body>
 </html>
