@@ -3122,7 +3122,7 @@
         </div>
         <h1 class="detail-title" id="detailTitle"></h1>
         <div class="detail-rule"></div>
-        <p class="detail-synopsis" id="detailSynopsis"></p>
+        <p class="detail-synopsis" id="detailSynopsis" data-no-i18n></p>
         <div class="detail-actions">
           <button class="primary-btn" id="readBtn">
             <svg viewBox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg>
@@ -4727,7 +4727,22 @@
   function navButton(label,value){
     return `<button class="nav-btn${currentLibraryView===value?" active":""}" data-view="${esc(value)}">${esc(label)}</button>`;
   }
+  // Résumés en anglais : fichier séparé, téléchargé seulement en mode anglais.
+  let SYNOPSIS_EN=null,synopsisEnLoading=null;
+  function loadSynopsisEn(){
+    if(SYNOPSIS_EN||synopsisEnLoading||uiLang()!=="en")return;
+    synopsisEnLoading=fetch("synopsis-en.json?v=71f8ba6e").then(r=>r.ok?r.json():Promise.reject(new Error("HTTP "+r.status))).then(d=>{
+      SYNOPSIS_EN=d||{};
+      if(currentBook&&uiLang()==="en"&&$("#detailView")?.classList.contains("visible"))$("#detailSynopsis").textContent=synopsisFor(currentBook);
+    }).catch(err=>{console.error("Résumés anglais:",err);synopsisEnLoading=null});
+  }
+  function synopsisFor(book){
+    if(uiLang()==="en"){const en=SYNOPSIS_EN?.[book.id];if(en)return en;loadSynopsisEn()}
+    return book.synopsis;
+  }
+  loadSynopsisEn();
   window.addEventListener("promet:langchange",()=>{
+    loadSynopsisEn();
     try{renderNav();renderLibrary(true);if(currentBook&&$("#detailView")?.classList.contains("visible"))showDetail(currentBook)}catch(err){console.error(err)}
   });
   function renderNav(){
@@ -5178,7 +5193,7 @@
     $("#detailAuthor").textContent=book.author;
     $("#detailDate").textContent=publicationFor(book).label;
     $("#detailTitle").textContent=book.title;
-    $("#detailSynopsis").textContent=book.synopsis;
+    $("#detailSynopsis").textContent=synopsisFor(book);
     const p=hasProgress(book);
     const freeAccess=isFreeBook(book);
     const readable=canReadBook(book);
