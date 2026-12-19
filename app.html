@@ -17,6 +17,125 @@
       document.documentElement.dataset.theme=s?.settings?.theme==="dark"?"dark":"light";
     }catch{document.documentElement.dataset.theme="light"}
   </script>
+  <script>
+  // ---------- Langue de l'interface (FR / EN) ----------
+  // Le français reste la langue source : en anglais, chaque texte affiché est traduit à la volée
+  // (textes, aria-label, title, placeholder, canvas, confirm). L'admin n'est jamais traduit.
+  (()=>{
+    const KEY="promet.lang";
+    let lang="fr";try{lang=localStorage.getItem(KEY)==="en"?"en":"fr"}catch{}
+    const DICT={"Promet — Découvrir":"Promet — Discover","Rechercher":"Search","Titre ou auteur":"Title or author","Ouvrir le menu":"Open menu","Votre bibliothèque.":"Your library.","Partout.":"Everywhere.","Lecture, bibliothèque et progression synchronisées avec votre compte.":"Reading, library and progress synced with your account.","Retour":"Back","Continuer avec Google":"Continue with Google","Continuer avec GitHub":"Continue with GitHub","Votre nom":"Your name","Adresse e-mail":"Email address","Mot de passe":"Password","Mot de passe oublié":"Forgot password","Connexion sécurisée par Firebase":"Secure sign-in with Firebase","Choisissez votre formule":"Choose your plan","Vous payez une seule fois. Aucun abonnement, aucun prélèvement automatique.":"You pay once. No subscription, no automatic charges.","Durée":"Duration","Juste ce livre :":"Just this book:","Acheter · 2,99 €":"Buy · €2.99","Votre formule":"Your plan","Gratuit, sans limite de durée":"Free, no time limit","1 livre par mois, à vous pour toujours":"1 book a month, yours forever","Les livres FREE en lecture et audio":"FREE books to read and listen to","Avec publicité":"With ads","Recommandé":"Recommended","5 livres par mois":"5 books a month",", à vous pour toujours":", yours forever","Lecture, audio et PDF de tous vos livres":"Reading, audio and PDF for all your books","Les livres FREE inclus":"FREE books included","Sans publicité":"No ads","Tout le catalogue":"The whole catalogue","en lecture et audio illimités":"unlimited reading and audio","10 livres par mois, à vous pour toujours":"10 books a month, yours forever","Étudiant ou demandeur d’emploi ?":"Student or job seeker?","6 mois de PLUS offerts":"6 months of PLUS free","Offrir PROMET à quelqu’un":"Give PROMET to someone","Tarifs":"Pricing","PROMET · accès sur justificatifs":"PROMET · access with supporting documents","6 mois de PLUS offerts.":"6 months of PLUS free.","Choisissez votre situation, remplissez le formulaire et joignez les trois justificatifs demandés. Le dossier est transmis à l’administration PROMET pour validation. Une fois accepté, votre compte reçoit 6 mois de PLUS : 5 tickets par mois, sans publicité.":"Choose your situation, fill in the form and attach the three documents requested. Your application is sent to the PROMET team for approval. Once accepted, your account gets 6 months of PLUS: 5 tickets a month, no ads.","Votre situation":"Your situation","Étudiant":"Student","Carte d’identité + certificat de scolarité de l’année en cours + carte d’étudiant.":"ID card + certificate of enrolment for the current year + student card.","Demandeur d’emploi":"Job seeker","Carte d’identité + attestation d’inscription France Travail + avis de situation France Travail.":"ID card + France Travail registration certificate + France Travail status notice.","Les documents doivent être lisibles et correspondre au titulaire du compte PROMET.":"Documents must be legible and match the holder of the PROMET account.","Nom et prénom":"First and last name","E-mail du compte":"Account email","Téléphone":"Phone","Facultatif":"Optional","Adresse":"Address","Code postal":"Postcode","Ville":"City","Recto/verso dans un PDF ou une image lisible.":"Front/back in a PDF or a legible image.","Les informations et justificatifs sont transmis à l’administration PROMET uniquement pour vérifier l’éligibilité à l’offre PLUS gratuite de 6 mois.":"Your information and documents are sent to the PROMET team only to check eligibility for the free 6-month PLUS offer.","Acheter ce livre":"Buy this book","Pour":"For","Son prénom":"Their first name","De la part de":"From","Votre prénom":"Your first name","Son e-mail":"Their email","Son accès s’activera tout seul à la première connexion avec cette adresse.":"Their access will activate automatically the first time they sign in with this address.","Un mot":"A message","Bonne lecture !":"Happy reading!","Payer":"Pay","Numéro et rue":"Street and number","Complément":"Additional info","Bâtiment, étage, digicode…":"Building, floor, door code…","pour le transporteur":"for the courier","Passer au paiement":"Go to payment","Livraison en France.":"Delivery in France.","Ouverture du paiement sécurisé…":"Opening secure payment…","Réessayer":"Try again","Acheter le livre":"Buy the book","Découvrir PLUS · 5 livres par mois":"Discover PLUS · 5 books a month","Réduire":"Shrink","Agrandir":"Enlarge","Page précédente":"Previous page","Navigation des pages":"Page navigation","Page suivante":"Next page","Livre pas disponible":"Book not available","Livre audio":"Audiobook","Progression audio":"Audio progress","Reculer de 15 secondes":"Back 15 seconds","Avancer de 15 secondes":"Forward 15 seconds","0 % écouté":"0% listened","Vitesse":"Speed","Vitesse de lecture":"Playback speed","0,75×":"0.75×","1,5×":"1.5×","1,25×":"1.25×","1,75×":"1.75×","Audio indisponible.":"Audio unavailable.","Livre terminé":"Book finished","Terminer":"Finish","Tu as déjà terminé ce livre. Veux-tu reprendre la lecture depuis la première page ?":"You’ve already finished this book. Do you want to start reading again from the first page?","Reprendre du début":"Start from the beginning","Carte de membre Promet":"Promet membership card","Votre identité de lecteur.":"Your reader identity.","Une carte au format carte d’identité, adaptée à votre abonnement et générée à partir de votre profil et de votre progression de lecture.":"An ID-card-sized card, matched to your plan and generated from your profile and your reading progress.","Générer ma carte":"Generate my card","Pas maintenant":"Not now","Création de votre carte":"Creating your card","Composition du profil et des statistiques…":"Putting together your profile and stats…","Carte générée":"Card generated","Votre carte":"Your card","Format carte d’identité. La couleur et le design correspondent automatiquement à votre abonnement actuel.":"ID card format. The colour and design automatically match your current plan.","Télécharger en mode story":"Download for stories","Temps restant":"Time left","Acheter le livre · 2,99 €":"Buy the book · €2.99","On compte les visites de façon anonyme pour améliorer PROMET. Rien n’est revendu.":"We count visits anonymously to improve PROMET. Nothing is sold on.","Personnaliser":"Customise","Refuser":"Decline","Accepter":"Accept","Roman":"Novel","Policier":"Crime","Horreur":"Horror","Anticipation":"Speculative fiction","Dystopie":"Dystopia","Aventure":"Adventure","Historique":"Historical","Drame":"Drama","Comédie":"Comedy","Jeunesse":"Children","Ados":"Teens","Classiques":"Classics","Contes":"Tales","Erotique":"Erotica","Fantastique":"Supernatural","Contemporain":"Contemporary","Développement":"Self-improvement","Psychologie":"Psychology","Santé":"Health","Famille":"Family","Économie":"Economics","Politique":"Politics","Histoire":"History","Essai":"Essays","Philosophie":"Philosophy","Spiritualité":"Spirituality","Biographie":"Biography","Cuisine":"Cooking","Voyage":"Travel","Développement personnel":"Personal development","Stratégie":"Strategy","Best seller":"Best sellers","Gratuit":"Free","La technologie n’avance pas. Elle disparaît, puis revient.":"Technology doesn’t move forward. It disappears, then comes back.","BAM, BÂTISSEURS DE L’ANCIEN MONDE":"BAM, BUILDERS OF THE ANCIENT WORLD","776 av. J.-C.":"776 BC","Premiers Jeux olympiques":"First Olympic Games","An 1":"AD 1","Jésus-Christ":"Jesus Christ","Chute de Rome":"Fall of Rome","vers 1450":"c. 1450","Imprimerie de Gutenberg":"Gutenberg’s printing press","Christophe Colomb atteint l’Amérique":"Christopher Columbus reaches America","Révolution française":"French Revolution","Première Guerre mondiale":"First World War","Livre en anglais":"Book in English","1 mois":"1 month","1 an":"1 year","5 ans":"5 years","10 ans":"10 years","Livre numérique":"Ebook","Carte cadeau {0} · 1 an":"Gift card {0} · 1 year","{0} · 1 semaine":"{0} · 1 week","1 semaine":"1 week","Le coffret des 10 polars":"The 10 crime novels box set","Voyages extraordinaires":"Extraordinary Voyages","Les grandes histoires d’amour":"The great love stories","Frissons":"Chills","Sagesse antique":"Ancient wisdom","Le futur d’hier":"Yesterday’s future","Légendes & merveilles":"Legends & wonders","Les grands économistes":"The great economists","Liseuse PROMET":"PROMET e-reader","Votre bibliothèque dans la main. Un écran qui se lit comme du papier.":"Your library in your hand. A screen that reads like paper.","Écran 6 pouces à encre électronique, sans reflets":"6-inch e-ink screen, glare-free","Éclairage intégré réglable pour lire le soir":"Adjustable built-in light for reading at night","Des semaines d’autonomie":"Weeks of battery life","Lit les PDF de votre bibliothèque PROMET":"Reads the PDFs in your PROMET library","Câble USB-C fourni":"USB-C cable included","Paiement sécurisé par carte":"Secure card payment","Expédition à l’adresse de votre choix":"Shipped to the address of your choice","14 jours pour changer d’avis":"14 days to change your mind","Livre numérique · promo":"Ebook · on sale","Pack · {0}":"Bundle · {0}","Lecteur":"Reader","Stratège":"Strategist","Gestionnaire":"Manager","Historien":"Historian","Économiste":"Economist","Analyste":"Analyst","Stoïcien":"Stoic","Philosophe":"Philosopher","Séducteur":"Charmer","Scientifique":"Scientist","Orateur":"Orator","Date inconnue":"Unknown date","Accès jusqu’au {0}":"Access until {0}","Nouveaux tickets le {0}":"New tickets on {0}","Tickets disponibles":"Tickets available","· dont {0} offert{1}":"· including {0} free","COMPTE ADMINISTRATEUR":"ADMIN ACCOUNT","Accès total":"Full access","Lecture, audio et téléchargement illimités sur tout le catalogue PROMET.":"Unlimited reading, audio and downloads across the whole PROMET catalogue.","VOTRE FORMULE":"YOUR PLAN","Lecture et audio illimités sur tout le catalogue.{0}":"Unlimited reading and audio across the whole catalogue.{0}","{0} livre{1} dans votre bibliothèque":"{0} book{1} in your library","Prolonger PRO":"Extend PRO","Accès jusqu’au {0}.":"Access until {0}.","5 tickets chaque mois pour garder les livres de votre choix, sans publicité.{0}":"5 tickets every month to keep the books of your choice, no ads.{0}","Passer à PRO":"Upgrade to PRO","Votre accès {0} s’est terminé le {1}. Aucun prélèvement n’a eu lieu.":"Your {0} access ended on {1}. You were not charged.","Les livres FREE en lecture et audio, et 1 ticket chaque mois pour garder le livre de votre choix.":"FREE books to read and listen to, plus 1 ticket every month to keep the book of your choice.","Découvrir PLUS et PRO":"Discover PLUS and PRO","Synchronisation indisponible":"Sync unavailable","Synchronisé":"Synced","Invité":"Guest","ce domaine":"this domain","E-mail ou mot de passe incorrect.":"Incorrect email or password.","Aucun compte ne correspond à cette adresse e-mail.":"No account matches this email address.","Ce compte a été désactivé.":"This account has been disabled.","Adresse e-mail invalide.":"Invalid email address.","Entrez votre mot de passe.":"Enter your password.","Cette adresse e-mail possède déjà un compte.":"This email address already has an account.","Le mot de passe est trop faible.":"The password is too weak.","Le mot de passe ne respecte pas la politique de sécurité Firebase de ce projet.":"The password doesn’t meet this project’s Firebase security policy.","Cette méthode de connexion n’est pas activée dans Firebase Authentication.":"This sign-in method isn’t enabled in Firebase Authentication.","La création de comptes est actuellement restreinte dans Firebase Authentication.":"Account creation is currently restricted in Firebase Authentication.","La fenêtre de connexion a été fermée avant la fin.":"The sign-in window was closed before finishing.","Le navigateur a bloqué la fenêtre de connexion. Autorisez les fenêtres surgissantes pour ce site.":"Your browser blocked the sign-in window. Allow pop-ups for this site.","Une autre tentative de connexion était déjà en cours. Réessayez.":"Another sign-in attempt was already in progress. Try again.","Un compte existe déjà avec cette adresse e-mail. Connectez-vous avec la méthode utilisée la première fois (Google, GitHub ou e-mail).":"An account already exists with this email address. Sign in with the method you used the first time (Google, GitHub or email).","Impossible de contacter Firebase. Vérifiez la connexion réseau ou un éventuel bloqueur de contenu.":"Unable to reach Firebase. Check your network connection or any content blocker.","Trop de tentatives. Firebase a temporairement limité les connexions.":"Too many attempts. Firebase has temporarily limited sign-ins.","Le domaine « {0} » n’est pas autorisé dans Firebase Authentication.":"The domain “{0}” isn’t authorised in Firebase Authentication.","Cette application ou le domaine « {0} » n’est pas autorisé à utiliser cette clé Firebase.":"This app or the domain “{0}” isn’t authorised to use this Firebase key.","La clé API Firebase configurée dans l’application est refusée.":"The Firebase API key configured in the app was rejected.","L’identifiant de l’application Firebase est invalide.":"The Firebase app ID is invalid.","Le domaine Firebase Authentication est manquant.":"The Firebase Authentication domain is missing.","Le navigateur bloque le stockage nécessaire à Firebase Authentication.":"Your browser is blocking the storage Firebase Authentication needs.","Cette méthode de connexion n’est pas prise en charge dans ce navigateur.":"This sign-in method isn’t supported in this browser.","Firebase refuse l’attestation de cette application. Vérifiez App Check si son application est activée pour Authentication.":"Firebase rejected this app’s attestation. Check App Check if it’s enabled for Authentication.","Firebase attend une attestation App Check pour Authentication.":"Firebase expects an App Check attestation for Authentication.","La validation de sécurité Firebase/App Check a échoué.":"The Firebase/App Check security check failed.","La configuration Firebase Authentication de ce projet est introuvable ou incomplète.":"This project’s Firebase Authentication configuration is missing or incomplete.","Le client OAuth Google configuré pour Firebase est invalide.":"The Google OAuth client configured for Firebase is invalid.","Firebase Authentication a renvoyé une erreur interne. Réessayez dans quelques secondes.":"Firebase Authentication returned an internal error. Try again in a few seconds.","Firebase Authentication a mis trop de temps à répondre.":"Firebase Authentication took too long to respond.","Erreur Firebase : {0}{1}":"Firebase error: {0}{1}","Impossible de terminer cette opération Firebase.":"Unable to complete this Firebase operation.","Erreur":"Error","Créer un compte":"Create an account","Connexion":"Sign in","Créez votre profil Promet et synchronisez votre bibliothèque.":"Create your Promet profile and sync your library.","Retrouvez votre bibliothèque et votre progression.":"Get back to your library and your progress.","Créer mon compte":"Create my account","Se connecter":"Sign in","J’ai déjà un compte":"I already have an account","✓ Ma liste":"✓ My list","+ Ma liste":"+ My list","Compte connecté · synchronisation momentanément indisponible":"Signed in · sync temporarily unavailable","Firebase connecté":"Firebase connected","Firebase indisponible":"Firebase unavailable","Firebase n’est pas disponible.":"Firebase isn’t available.","Indiquez votre nom.":"Enter your name.","Entrez d’abord votre adresse e-mail.":"Enter your email address first.","E-mail de réinitialisation envoyé":"Password reset email sent","Déconnecté":"Signed out","Impossible de se déconnecter":"Unable to sign out","Encore {0} j {1} h":"{0} d {1} h left","Encore {0} h {1} min":"{0} h {1} min left","CHAPITRE I":"CHAPTER I","Le Comte de Monte-Cristo":"The Count of Monte Cristo","Pour {0}":"For {0}","1 an de lecture":"1 year of reading","De la part de {0}":"From {0}","Voir {0}":"See {0}","Déjà à vous":"Already yours","Acheter":"Buy","{0} livres.":"{0} books.","Vous avez déjà {0} livre{1} de ce pack":"You already own {0} book{1} from this bundle","Promos":"Deals","Jusqu’à −50 %":"Up to −50%","PLUS et PRO":"PLUS and PRO","1 an dès {0}":"1 year from {0}","Packs de livres":"Book bundles","Dès {0}":"From {0}","Liseuse":"E-reader","Cartes cadeaux":"Gift cards","À vous":"Yours","pour toujours":"forever","Chaque livre acheté ici entre dans votre bibliothèque et n’en sort plus : à lire, à écouter, à télécharger.":"Every book you buy here goes into your library and stays there: to read, listen to and download.","Prendre PLUS pour 1 an":"Get PLUS for 1 year","Rayons de la boutique":"Shop sections","5 livres par mois, à garder pour toujours":"5 books a month, yours to keep forever","Lecture, audio et PDF de tous vos livres, sans publicité.":"Reading, audio and PDF for all your books, no ads.","Pour 1 an, soit {0} par mois.":"For 1 year, that’s {0} a month.","Prendre PLUS":"Get PLUS","Voir les autres durées":"See other durations","Tout le catalogue en illimité":"The whole catalogue, unlimited","Et 10 livres par mois à garder pour toujours.":"Plus 10 books a month to keep forever.","Prendre PRO":"Get PRO","Commander":"Order","Paiement sécurisé":"Secure payment","Par carte bancaire, chiffré de bout en bout.":"By card, encrypted end to end.","Accès immédiat":"Instant access","Vos livres sont là dès le paiement.":"Your books are there as soon as you pay.","Sans abonnement":"No subscription","Vous payez une fois, rien n’est prélevé ensuite.":"You pay once, nothing is charged afterwards.","Promos de la semaine":"Deals of the week","Huit livres en promotion, renouvelés chaque lundi.":"Eight books on sale, refreshed every Monday.","Précédent":"Previous","Suivant":"Next","De nouveaux livres chaque mois, payés une seule fois.":"New books every month, paid for once.","60 livres":"60 books","Tout illimité":"Everything unlimited","Plusieurs livres, un seul prix.":"Several books, one price.","Un an de lecture à offrir, à votre nom, avec un cadeau à imprimer ou à envoyer.":"A year of reading to give, in your name, with a gift to print or send.","J’ai reçu une carte cadeau":"I received a gift card","5 livres par mois pendant 1 an":"5 books a month for 1 year","Tout le catalogue en illimité pendant 1 an":"The whole catalogue, unlimited for 1 year","Offrir {0}":"Give {0}","Préparer le cadeau":"Prepare the gift","pour {0}":"for {0}","{0} pendant 1 an{1}":"{0} for 1 year{1}","Mes cadeaux offerts":"Gifts I’ve given","Commande":"Order","Expédiée le {0}":"Shipped on {0}","Payée le {0} · en préparation":"Paid on {0} · being prepared","Mes commandes":"My orders","Découvrir":"Discover","Tous":"All","Chronologie":"Timeline","Boutique":"Shop","Catégories":"Categories","Relire":"Read again","Reprendre":"Resume","Lire":"Read","Commandes de la bande-annonce":"Trailer controls","Lire la vidéo":"Play video","Couper le son":"Mute","Voir la page produit":"See product page","Page produit":"Product page","Télécharger le livre":"Download the book","Télécharger":"Download","Source YouTube : {0}":"YouTube source: {0}","Voir le livre":"See the book","Les livres dans le temps":"Books through time","Chronologie des livres":"Book timeline","Ajouté à Ma liste":"Added to My list","Retiré de Ma liste":"Removed from My list","Amplification bande-annonce indisponible":"Trailer volume boost unavailable","Mettre en pause":"Pause","Activer le son":"Turn sound on","Impossible de lancer la vidéo":"Unable to play the video","Fiction & récits":"Fiction & stories","Idées & société":"Ideas & society","Économie & travail":"Economics & work","Sciences & culture":"Science & culture","Vie & pratique":"Life & practical","Toutes les catégories":"All categories","Tous les thèmes":"All themes","Ordre du catalogue":"Catalogue order","Plus récents d’abord":"Newest first","Plus anciens d’abord":"Oldest first","Titre · A → Z":"Title · A → Z","Titre · Z → A":"Title · Z → A","Auteur · A → Z":"Author · A → Z","Gratuits d’abord":"Free first","Toutes":"All","Récents":"Recent","Anciens":"Old","Titre A → Z":"Title A → Z","Titre Z → A":"Title Z → A","Auteur A → Z":"Author A → Z","Gratuits":"Free","Filtrer et trier les livres":"Filter and sort books","Réinitialiser":"Reset","Catégorie":"Category","Thème":"Theme","Trier":"Sort","Recherche":"Search","{0} résultat{1}":"{0} result{1}","Aucun livre.":"No books.","Continuer":"Continue","Ma liste":"My list","Anglais":"In English","Aucun livre avec ces filtres.":"No books match these filters.","Tous les livres":"All books","Aucun livre":"No books","Afficher plus":"Show more","{0} sur {1} livres":"{0} of {1} books","Reprendre · {0}%":"Resume · {0}%","Débloquer":"Unlock","Dans votre bibliothèque · lecture, audio et PDF":"In your library · reading, audio and PDF","Écouter le livre audio":"Listen to the audiobook","Profil":"Profile","Tickets disponibles :":"Tickets available:","Télécharger {0}":"Download {0}","Ouvrir {0}":"Open {0}","Page du livre":"Book page","Bibliothèque":"Library","{0} / {1} possédés":"{0} / {1} owned","VOTRE COLLECTION":"YOUR COLLECTION","Tous les livres PROMET sont visibles ici. Les ouvrages possédés restent nets et accessibles ; les autres se débloquent avec un ticket ou à l’achat.":"Every PROMET book is shown here. Books you own stay sharp and accessible; the others unlock with a ticket or when you buy them.","Livres reçus":"Books received","Fermer cette notification":"Close this notification","Fermer":"Close","{0} · livré le {1}":"{0} · delivered on {1}","Téléchargement lancé":"Download started","Ignorer l’annonce":"Skip ad","Ignorer l’annonce · {0} s":"Skip ad · {0} s","le livre":"the book","Acheter {0} · 2,99 €":"Buy {0} · €2.99","Ignorer l’annonce · 15 s":"Skip ad · 15 s","1 livre au choix":"1 book of your choice","{0} jour{1}":"{0} day{1}","{0} semaine{1}":"{0} week{1}","{0} an{1}":"{0} year{1}","{0} mois":"{0} months","Toute la boutique":"The whole shop","Livres et packs":"Books and bundles","1 livre offert":"1 free book","{0} offert{1}":"{0} free","Connectez-vous pour utiliser ce code.":"Sign in to use this code.","Service indisponible, réessayez dans un instant.":"Service unavailable, try again in a moment.","Entrez votre code.":"Enter your code.","Ce code n’existe pas. Vérifiez l’orthographe.":"This code doesn’t exist. Check the spelling.","Ce code n’est plus actif.":"This code is no longer active.","Ce code a expiré.":"This code has expired.","Ce code a déjà été utilisé.":"This code has already been used.","Vous avez déjà utilisé ce code.":"You’ve already used this code.","Ce code offre un livre : choisissez d’abord un livre, puis entrez-le à l’achat.":"This code gives you a book: choose a book first, then enter it at checkout.","Ce code n’est pas valable sur cet achat.":"This code isn’t valid for this purchase.","Ce code est une réduction : entrez-le au moment de payer.":"This code is a discount: enter it when you pay.","Impossible d’utiliser ce code pour le moment.":"Unable to use this code right now.","Cadeau de la page d’accueil":"Gift from the home page","Cadeau envoyé par e-mail":"Gift sent by email","{0} vous offre":"{0} is giving you","Vous avez reçu":"You’ve received","{0} 1 an de {1} · il s’activera à la fin de votre formule":"{0} 1 year of {1} · it will start when your current plan ends","Pour vous,":"For you,","1 AN DE":"1 YEAR OF","Tout le catalogue en illimité, et 10 livres par mois à garder":"The whole catalogue, unlimited, plus 10 books a month to keep","Votre code":"Your code","Scannez le carré, ou ouvrez PROMET, créez votre compte":"Scan the square, or open PROMET, create your account","et entrez ce code. Votre année commence à ce moment-là.":"and enter this code. Your year starts then.","Cadeau introuvable":"Gift not found","Le PDF n’a pas pu être créé. Réessayez.":"The PDF couldn’t be created. Try again.","Dossier étudiant":"Student application","Dossier demandeur d’emploi":"Job seeker application","Certificat de scolarité":"Certificate of enrolment","Attestation d’inscription France Travail":"France Travail registration certificate","Année scolaire en cours.":"Current school year.","Attestation confirmant votre inscription actuelle.":"Certificate confirming your current registration.","Carte d’étudiant":"Student card","Avis de situation France Travail":"France Travail status notice","Carte valide pour l’année en cours.":"Card valid for the current year.","Avis de situation récent.":"Recent status notice.","ÉTUDIANT":"STUDENT","DEMANDEUR D’EMPLOI":"JOB SEEKER","Connexion ou service indisponible.":"Connection or service unavailable.","Complétez les informations et joignez les trois justificatifs demandés.":"Fill in the information and attach the three documents requested.","Carte d’identité":"ID card","Chaque document doit faire moins de 20 Mo.":"Each document must be under 20 MB.","Envoi du dossier…":"Sending application…","Dossier envoyé. Dès qu’il est validé, votre compte reçoit 6 mois de PLUS.":"Application sent. As soon as it’s approved, your account gets 6 months of PLUS.","Impossible d’enregistrer le dossier pour le moment. Réessayez dans quelques minutes.":"Unable to save the application right now. Try again in a few minutes.","Envoyer le dossier":"Send application","Pour 1 mois":"For 1 month","Pour {0}, soit {1} par mois":"For {0}, that’s {1} a month","Prolonger de {0}":"Extend by {0}","Choisir PLUS":"Choose PLUS","Choisir PRO":"Choose PRO","Continuer en FREE":"Continue with FREE","Acheter · {0}":"Buy · {0}","Compte administrateur · accès total déjà actif":"Admin account · full access already active","Télécharger ce livre":"Download this book","Écouter ce livre":"Listen to this book","Lire ce livre":"Read this book","Avec PRO, vous lisez tout le catalogue en illimité. Pour garder ce livre et télécharger son PDF, utilisez un ticket ou achetez-le.":"With PRO, you can read the whole catalogue without limits. To keep this book and download its PDF, use a ticket or buy it.","Une fois débloqué, ce livre est à vous pour toujours : lecture, audio quand il existe et téléchargement du PDF.":"Once unlocked, this book is yours forever: reading, audio where available and PDF download.","Utiliser 1 ticket":"Use 1 ticket","Plus de ticket disponible":"No tickets left","Il vous reste {0} · {1}":"You have {0} left · {1}","Promo de la semaine · accès immédiat":"Deal of the week · instant access","Paiement par carte · accès immédiat":"Card payment · instant access","Passer à PRO · tout le catalogue en illimité":"Upgrade to PRO · the whole catalogue, unlimited","Découvrir PLUS · 5 livres par mois, 1 an à {0}":"Discover PLUS · 5 books a month, 1 year for {0}","Impossible d’utiliser un ticket pour le moment. Réessayez.":"Unable to use a ticket right now. Try again.","« {0} » est dans votre bibliothèque":"“{0}” is in your library","Livre · {0}":"Book · {0}","Tu lis surtout pour…":"You mostly read for…","L’école, les études":"School, studies","Le plaisir":"Pleasure","Le travail":"Work","Me cultiver":"To learn","Autre chose":"Something else","Tu as quel âge ?":"How old are you?","Moins de 18 ans":"Under 18","18 à 24 ans":"18 to 24","25 à 34 ans":"25 to 34","35 à 49 ans":"35 to 49","50 ans et plus":"50 and over","Tu nous as connus comment ?":"How did you hear about us?","Un proche":"Someone close to me","Autrement":"Another way","Trois questions rapides":"Three quick questions","Passer":"Skip","Merci !":"Thank you!","Bonne lecture sur PROMET.":"Happy reading on PROMET.","Question {0} sur {1}":"Question {0} of {1}","Livraison : {0}":"Delivery: {0}","Confirmation du paiement auprès de votre banque…":"Confirming payment with your bank…","Paiement en cours…":"Payment in progress…","Indiquez le nom et le prénom du destinataire.":"Enter the recipient’s first and last name.","Indiquez l’adresse de livraison (numéro et rue).":"Enter the delivery address (street and number).","Le code postal doit contenir 5 chiffres.":"The postcode must have 5 digits.","Indiquez la ville.":"Enter the city.","Indiquez un numéro de téléphone pour le transporteur.":"Enter a phone number for the courier.","{0} · 1 an":"{0} · 1 year","{0} livres numériques":"{0} ebooks","Code {0} : −{1} %":"Code {0}: −{1}%","Offert avec le code {0}":"Free with code {0}","Offre en cours : −{0} %":"Current offer: −{0}%","Soit {0} par mois":"That’s {0} a month","Vérifier":"Check","Retirer":"Remove","Appliquer":"Apply","Rien à payer : le code couvre la totalité.":"Nothing to pay: the code covers the full amount.","Activer mon cadeau":"Activate my gift","Activer gratuitement":"Activate for free","Payer {0}":"Pay {0}","Paiement unique. Le cadeau reste valable tant qu’il n’a pas été utilisé.":"One-off payment. The gift stays valid until it’s used.","Livraison en France. 14 jours pour changer d’avis.":"Delivery in France. 14 days to change your mind.","L’année commence au moment où vous activez la carte.":"The year starts when you activate the card.","Paiement unique par carte. Aucun abonnement, rien n’est prélevé ensuite.":"One-off card payment. No subscription, nothing is charged afterwards.","Paiement unique par carte.":"One-off card payment.","Indiquez le prénom de la personne à qui vous offrez PROMET.":"Enter the first name of the person you’re giving PROMET to.","Indiquez votre prénom : il apparaît sur le cadeau.":"Enter your first name: it appears on the gift.","Cette adresse e-mail n’est pas complète.":"This email address is incomplete.","{0} livres par mois":"{0} books a month","Votre livre":"Your book","Votre carte cadeau":"Your gift card","Prolonger {0}":"Extend {0}","Prendre {0}":"Get {0}","À vous pour toujours : lecture, audio quand il existe et PDF.":"Yours forever: reading, audio where available and PDF.","1 an de lecture. Le cadeau est prêt dès le paiement, à imprimer ou à envoyer.":"1 year of reading. The gift is ready as soon as you pay, to print or send.","{0} livres, à vous pour toujours.":"{0} books, yours forever.","Entrez le code inscrit sur votre cadeau.":"Enter the code on your gift.","{0} de plus, sans interruption.":"{0} more, without interruption.","Tout le catalogue en illimité, et 10 livres par mois à garder.":"The whole catalogue, unlimited, plus 10 books a month to keep.","5 livres par mois à garder pour toujours, sans publicité.":"5 books a month to keep forever, no ads.","Code promo":"Promo code","Code de la carte cadeau":"Gift card code","Ce livre est déjà dans votre bibliothèque":"This book is already in your library","Tous les livres de ce pack sont déjà à vous":"All the books in this bundle are already yours","Carte cadeau":"Gift card","{0} vous offre {1}":"{0} is giving you {1}","Vous recevez {0}":"You’re getting {0}","Il ne reste qu’à l’activer.":"All that’s left is to activate it.","Activation…":"Activating…","{0} activé":"{0} activated","Les cartes cadeaux sont momentanément indisponibles. Réessayez un peu plus tard.":"Gift cards are temporarily unavailable. Try again a little later.","Le paiement sécurisé n’a pas pu se charger. Vérifiez votre connexion puis réessayez.":"Secure payment couldn’t load. Check your connection and try again.","Le paiement n’a pas abouti et aucun montant n’a été prélevé. Vous pouvez réessayer avec la même carte ou une autre.":"The payment didn’t go through and you weren’t charged. You can try again with the same card or another one.","Votre paiement est bien reçu. L’activation n’a pas pu se terminer : elle reprendra automatiquement à votre prochaine ouverture de PROMET.":"Your payment has been received. Activation couldn’t finish: it will resume automatically the next time you open PROMET.","Votre banque n’a pas encore confirmé le paiement. Si le montant est débité, l’accès s’activera automatiquement dès la confirmation.":"Your bank hasn’t confirmed the payment yet. If the amount is debited, access will activate automatically as soon as it’s confirmed.","Le paiement n’a pas abouti et aucun montant n’a été prélevé. Vous pouvez réessayer.":"The payment didn’t go through and you weren’t charged. You can try again.","Le pack est dans votre bibliothèque":"The bundle is in your library","Commande confirmée · liseuse en préparation":"Order confirmed · e-reader being prepared","Carte cadeau prête · {0}":"Gift card ready · {0}","C’est à vous.":"It’s yours.","{0} vous offre {1}.":"{0} is giving you {1}.","{0} est activé.":"{0} is active.","« {0} » est dans votre bibliothèque pour toujours.":"“{0}” is in your library forever.","Chaque ticket débloque un livre de votre choix, pour toujours.":"Each ticket unlocks a book of your choice, forever.","Tout le catalogue est ouvert.":"The whole catalogue is open.","Vos {0} premiers livres vous attendent.":"Your first {0} books are waiting for you.","{0}Accès jusqu’au {1}.{2}":"{0}Access until {1}.{2}","Lire maintenant":"Read now","Choisir mes livres":"Choose my books","Connecte-toi avec cette adresse ({0}) et ton cadeau s’active tout seul :":"Sign in with this address ({0}) and your gift activates automatically:","Ouvre ton cadeau ici :":"Open your gift here:","{0}{1}Je t’offre 1 an de PROMET {2}. {3} {4} Ton code : {5}{6}":"{0}{1}I’m giving you 1 year of PROMET {2}. {3} {4} Your code: {5}{6}","Un cadeau pour toi : 1 an de PROMET {0}":"A gift for you: 1 year of PROMET {0}","Référence de paiement : {0}":"Payment reference: {0}","Télécharger le PDF":"Download the PDF","Le pack est à vous.":"The bundle is yours.","{0} livres viennent d’entrer dans votre bibliothèque : {1}.":"{0} books have just been added to your library: {1}.","Voir ma bibliothèque":"See my library","Commande confirmée.":"Order confirmed.","Votre liseuse part bientôt pour : {0}. Suivez-la dans votre profil.":"Your e-reader will soon be on its way to: {0}. Track it in your profile.","Le cadeau{0} est prêt.":"The gift{0} is ready.","Dès la première connexion avec {0}, {1} s’activera tout seul. Vous pouvez aussi offrir le PDF, à imprimer ou à envoyer.":"As soon as they first sign in with {0}, {1} will activate automatically. You can also give the PDF, to print or send.","Offrez le PDF : il contient votre mot, le code et le lien pour l’activer.":"Give the PDF: it contains your message, the code and the link to activate it.","Télécharger le cadeau (PDF)":"Download the gift (PDF)","par e-mail":"by email","Prévenir {0} par e-mail":"Let {0} know by email","Envoyer par e-mail":"Send by email","Copier le code":"Copy the code","L’activation automatique pour {0} n’a pas pu être préparée. Offrez le PDF ou envoyez le code : il fonctionne dès maintenant.":"Automatic activation for {0} couldn’t be set up. Give the PDF or send the code: it works right now.","Tout le catalogue est ouvert, et vos 10 tickets du mois vous attendent.":"The whole catalogue is open, and your 10 tickets for the month are waiting for you.","Vos 5 tickets du mois vous attendent : un ticket, un livre à vous.":"Your 5 tickets for the month are waiting: one ticket, one book that’s yours.","Le paiement n’a pas abouti. Aucun montant n’a été prélevé.":"The payment didn’t go through. You weren’t charged.","Code {0} prêt · il sera appliqué au moment de payer":"Code {0} ready · it will be applied when you pay","{0} % écouté":"{0}% listened","Lecture":"Play","PDF.js indisponible":"PDF.js unavailable","Fichier PDF manquant":"PDF file missing","Niv. {0}":"Lvl {0}","Lecture terminée. Le livre reste dans votre historique de lecture.":"Reading finished. The book stays in your reading history.","Le lecteur PDF nécessite un serveur HTTP.":"The PDF reader needs an HTTP server.","FONDATEUR":"FOUNDER","CARTE DE MEMBRE":"MEMBERSHIP CARD","LIVRES COMMENCÉS":"BOOKS STARTED","LIVRES TERMINÉS":"BOOKS FINISHED","TEMPS DE LECTURE":"READING TIME","ÉDITIONS PROMET":"PROMET EDITIONS","Lire. Apprendre. Transmettre.":"Read. Learn. Pass it on.","Impossible de créer l’image":"Unable to create the image","Connectez-vous pour lire et synchroniser votre bibliothèque.":"Sign in to read and sync your library.","Se connecter ou s’inscrire":"Sign in or sign up","Modifier le profil":"Edit profile","Modifier la photo":"Change photo","Nom":"Name","Votre bio":"Your bio","Annuler":"Cancel","Enregistrer":"Save","Supprimer la photo":"Remove photo","Profil fondateur":"Founder profile","Commencés":"Started","Terminés":"Finished","Ouvrir l’administration":"Open admin","Créer la carte de membre":"Create membership card","Carte de membre":"Membership card","Se déconnecter":"Sign out","Compte Promet":"Promet account","Paramètres":"Settings","Transitions lentes et fluides.":"Slow, smooth transitions.","Blanc ou noir profond.":"White or deep black.","Changer de thème":"Change theme","Taille des couvertures":"Cover size","Ajuste la densité de la bibliothèque.":"Adjusts the library density.","Taille de lecture":"Reading size","Ajuste le zoom du lecteur.":"Adjusts the reader zoom.","Réinitialiser la progression":"Reset progress","Image trop lourde":"Image too large","Impossible d’utiliser cette image":"Unable to use this image","Profil enregistré":"Profile saved","Réinitialiser toute la progression de lecture ?":"Reset all reading progress?","Progression réinitialisée":"Progress reset","La date doit être dans le futur":"The date must be in the future","Débloquer {0}":"Unlock {0}","Livre en français":"Book in French","vous@exemple.com":"you@example.com","ou":"or","facultatif":"optional","Paiement sécurisé par carte. Expédition à l’adresse de votre choix. 14 jours pour changer d’avis.":"Secure card payment. Shipped to the address of your choice. 14 days to change your mind."};
+    const norm=s=>s.replace(/\s+/g," ").trim();
+    const exact=new Map(),pats=[];
+    for(const [fr,en] of Object.entries(DICT)){
+      if(!/\{\d+\}/.test(fr)){exact.set(norm(fr),en);continue}
+      const parts=fr.split(/\{(\d+)\}/),order=[];let re="^",lit="";
+      for(let i=0;i<parts.length;i++){
+        if(i%2){order.push(+parts[i]);re+=/[A-Za-zÀ-ÿ]$/.test(parts[i-1])?"([sx]?)":(i===1&&parts[0]===""&&/^ (?!(vous|est|activé|pendant|·)\b)[a-zà-ÿ%\/]/.test(parts[2]||""))?"(\\d[\\s\\S]*?)":"([\\s\\S]*?)"}
+        else{const p=norm(parts[i]);re+=parts[i].replace(/\s+/g," ").replace(/[.*+?^${}()|[\]\\]/g,"\\$&");if(p.length>lit.length)lit=p}
+      }
+      pats.push({re:new RegExp(re.replace(/^\^ /,"^")+"$"),order,en,lit});
+    }
+    const ROMAN={I:1,V:5,X:10,L:50,C:100};
+    const roman=r=>{let n=0;for(let i=0;i<r.length;i++){const v=ROMAN[r[i]],w=ROMAN[r[i+1]]||0;n+=v<w?-v:v}return n};
+    const ord=n=>n+((n%100>=11&&n%100<=13)?"th":({1:"st",2:"nd",3:"rd"}[n%10]||"th"));
+    function dateLabel(s){
+      if(s.length>40||!/(siècle|av\. J\.-C\.|^vers \d|^An \d)/.test(s))return null;
+      return s.replace(/^vers /,"c. ").replace(/^An (\d+)/,"AD $1")
+        .replace(/\b([IVXLC]+)(?:e|er)(?:–([IVXLC]+)e)? siècle/g,(m,a,b)=>ord(roman(a))+(b?"–"+ord(roman(b)):"")+" century")
+        .replace(/ av\. J\.-C\./g," BC");
+    }
+    let BOOKTXT=null;
+    function bookText(k){
+      if(!BOOKTXT){let L=null;try{L=BOOKS}catch{}if(!L)return false;BOOKTXT=new Set();for(const b of L)for(const v of [b.title,b.author,b.synopsis])if(v)BOOKTXT.add(norm(v))}
+      return BOOKTXT.has(k)||(k.includes(" — ")&&BOOKTXT.has(k.split(" — ")[0]));
+    }
+    function tr(s,depth=0,guard=true){
+      const k=norm(s);if(!k)return null;
+      if(depth===0&&guard&&bookText(k))return null;
+      const e=exact.get(k);if(e!==undefined)return e;
+      const d=dateLabel(k);if(d)return d;
+      if(depth>2||k.length>600)return null;
+      for(const p of pats){
+        if(p.lit&&!k.includes(p.lit))continue;
+        const m=p.re.exec(k);if(!m)continue;
+        return p.en.replace(/\{(\d+)\}/g,(_,n)=>{const i=p.order.indexOf(+n);const v=i<0?"":m[i+1];const t=v?tr(v,depth+1):null;return t??v});
+      }
+      return null;
+    }
+    const SKIP="#adminView,#adminAccessOverlay,script,style,textarea,[contenteditable],.textLayer,[data-no-i18n]";
+    // Menus et titres de rubriques : une catégorie qui porte le nom d'un livre ("Jeunesse") reste traduite.
+    const LABELS=".nav,.nav-btn,.nav-label,.section-head,.section-title,.mobile-menu-item,[data-view],[data-filter-option],[data-filter-trigger],#viewTitle,#detailProgress";
+    const ATTRS=["aria-label","title","placeholder","alt"];
+    const texts=new Map(),attrs=new Map(),doneT=new WeakMap(),doneA=new WeakMap();
+    const ENS=new Set(Object.values(DICT).map(norm));
+    function doText(n){
+      if(lang!=="en")return;const p=n.parentElement;if(!p||p.closest(SKIP))return;
+      const v=n.data;if(doneT.get(n)===v||!/[A-Za-zÀ-ÿ]/.test(v)||ENS.has(norm(v)))return;
+      const t=tr(v,0,!p.closest(LABELS));if(t==null||t===norm(v))return;
+      texts.set(n,v);const lead=v.match(/^\s*/)[0],trail=v.match(/\s*$/)[0];n.data=lead+t+trail;doneT.set(n,n.data);
+    }
+    function doAttrs(el){
+      if(lang!=="en"||el.closest(SKIP))return;
+      for(const a of ATTRS){
+        const v=el.getAttribute(a);if(!v)continue;let d=doneA.get(el);if(d?.[a]===v||ENS.has(norm(v)))continue;
+        const t=tr(v);if(t==null||t===norm(v))continue;
+        let o=attrs.get(el);if(!o)attrs.set(el,o={});o[a]=v;el.setAttribute(a,t);if(!d)doneA.set(el,d={});d[a]=t;
+      }
+    }
+    function walk(root){
+      if(lang!=="en"||!root)return;
+      if(root.nodeType===3){doText(root);return}
+      if(root.nodeType!==1&&root.nodeType!==11)return;
+      if(root.nodeType===1){if(root.closest(SKIP))return;doAttrs(root)}
+      const tw=document.createTreeWalker(root,NodeFilter.SHOW_ELEMENT|NodeFilter.SHOW_TEXT,{acceptNode:n=>n.nodeType===1&&n.matches(SKIP)?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+      let n;while((n=tw.nextNode())){if(n.nodeType===3)doText(n);else doAttrs(n)}
+    }
+    const mo=new MutationObserver(recs=>{
+      if(lang!=="en")return;
+      for(const r of recs){
+        if(r.type==="childList")r.addedNodes.forEach(walk);
+        else if(r.type==="characterData")doText(r.target);
+        else if(r.type==="attributes")doAttrs(r.target);
+      }
+      if(texts.size>20000)for(const n of texts.keys())if(!n.isConnected)texts.delete(n);
+    });
+    mo.observe(document.documentElement,{childList:true,subtree:true,characterData:true,attributes:true,attributeFilter:ATTRS});
+    // Textes dessinés (carte de membre, cadeau PDF) et confirmations.
+    const C=CanvasRenderingContext2D.prototype;
+    for(const f of ["fillText","strokeText","measureText"]){const o=C[f];C[f]=function(t,...r){if(lang==="en"&&typeof t==="string"){const x=tr(t);if(x!=null)t=x}return o.call(this,t,...r)}}
+    const conf=window.confirm.bind(window);window.confirm=m=>conf(lang==="en"&&typeof m==="string"?(tr(m)??m):m);
+    const FLAGS={
+      fr:'<svg viewBox="0 0 36 24" aria-hidden="true"><rect width="12" height="24" fill="#002654"/><rect x="12" width="12" height="24" fill="#fff"/><rect x="24" width="12" height="24" fill="#ce1126"/></svg>',
+      en:'<svg viewBox="0 0 36 24" aria-hidden="true"><rect width="36" height="24" fill="#153b73"/><path d="M0 0 36 24M36 0 0 24" stroke="#fff" stroke-width="5"/><path d="M0 0 36 24M36 0 0 24" stroke="#c8102e" stroke-width="2.2"/><path d="M18 0v24M0 12h36" stroke="#fff" stroke-width="7"/><path d="M18 0v24M0 12h36" stroke="#c8102e" stroke-width="3.6"/></svg>'
+    };
+    function paintButton(){
+      const b=document.getElementById("langBtn");if(!b)return;
+      b.innerHTML=FLAGS[lang];
+      const label=lang==="en"?"Language: English · switch to French":"Langue : français · passer en anglais";
+      attrs.delete(b);b.setAttribute("aria-label",label);b.setAttribute("title",label);b.dataset.noI18n="";
+    }
+    function apply(next){
+      lang=next;try{localStorage.setItem(KEY,lang)}catch{}
+      document.documentElement.lang=lang==="en"?"en":"fr-FR";
+      if(lang==="en")walk(document.body);
+      else{
+        for(const [n,v] of texts)if(n.isConnected&&doneT.get(n)===n.data)n.data=v;
+        for(const [el,o] of attrs)if(el.isConnected)for(const a in o)if(doneA.get(el)?.[a]===el.getAttribute(a))el.setAttribute(a,o[a]);
+        texts.clear();attrs.clear();
+      }
+      paintButton();
+      window.dispatchEvent(new CustomEvent("promet:langchange",{detail:{lang}}));
+    }
+    window.PROMET_I18N={get lang(){return lang},locale:()=>lang==="en"?"en-GB":"fr-FR",t:s=>lang==="en"?(tr(s)??s):s,set:apply,flag:l=>FLAGS[l]};
+    document.documentElement.lang=lang==="en"?"en":"fr-FR";
+    document.addEventListener("DOMContentLoaded",()=>{
+      paintButton();
+      document.getElementById("langBtn")?.addEventListener("click",()=>apply(lang==="en"?"fr":"en"));
+      if(lang==="en")walk(document.body);
+    });
+  })();
+  </script>
   <style>
     :root{
       --bg:#030303;
@@ -1293,6 +1412,12 @@
       .member-card-frame{width:min(620px,100%)}
     }
 
+    /* Langue de l'app : bouton drapeau dans la barre du haut */
+    .lang-btn{width:40px;height:40px;padding:0;border-radius:50%;border:1px solid transparent;background:var(--input-bg);display:grid;place-items:center;cursor:pointer;transition:background var(--fast),border-color var(--fast),transform var(--fast)}
+    .lang-btn:hover{background:var(--surface-hover);border-color:var(--line);transform:translateY(-1px)}
+    .lang-btn svg{display:block;width:24px;height:16px;border-radius:2px;box-shadow:0 0 0 1px rgba(0,0,0,.14)}
+    @media (max-width:520px){.lang-btn{width:36px;height:36px}.top-actions:has(.search-wrap.open) .lang-btn{display:none}}
+
     /* v2.4 — English markers + premium book checkout */
     .english-book-badge{
       position:absolute;z-index:4;right:8px;left:auto;top:8px;width:32px;height:23px;padding:0;border:1px solid rgba(255,255,255,.78);
@@ -1300,6 +1425,7 @@
       clip-path:polygon(2% 5%,97% 0,100% 92%,95% 100%,3% 96%,0 12%);
     }
     .english-book-badge svg{display:block;width:100%;height:100%}
+    .english-book-badge.french-book-badge{background:#fff}
     .cover-wrap:has(> .free-book-badge) > .english-book-badge{top:38px}
     .timeline-cover .english-book-badge{right:6px;left:auto;top:6px;width:26px;height:18px}
     .timeline-cover:has(> .free-book-badge) > .english-book-badge{top:30px}
@@ -2634,6 +2760,7 @@
       <header class="topbar">
         <div class="view-title" id="viewTitle">Découvrir</div>
         <div class="top-actions">
+          <button class="lang-btn" id="langBtn" type="button" aria-label="Langue : français · passer en anglais" title="Langue : français · passer en anglais"></button>
           <div class="search-wrap" id="searchWrap">
             <button class="icon-btn" id="searchBtn" aria-label="Rechercher">
               <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.7"></circle><path d="m16 16 4.2 4.2"></path></svg>
@@ -2986,7 +3113,7 @@
       Retour
     </button>
     <div class="detail-inner">
-      <div class="detail-cover"><img id="detailCover" alt=""><span class="english-book-badge detail-language-badge" id="detailEnglishBadge" aria-label="Livre en anglais"></span><span class="free-book-badge" id="detailFreeBadge" style="display:none">FREE</span></div>
+      <div class="detail-cover"><img id="detailCover" alt=""><span class="english-book-badge detail-language-badge" id="detailEnglishBadge" aria-label=""></span><span class="free-book-badge" id="detailFreeBadge" style="display:none">FREE</span></div>
       <div class="detail-copy">
         <div class="detail-meta">
           <span id="detailAuthor"></span>
@@ -3267,18 +3394,20 @@
     318:"audio/les-droits-de-la-femme.mp3"
   };
   const FREE_BOOK_IDS = new Set([1,2,8,15,33]); // Les cinq éditions gratuites, dont L’Art de la guerre.
-  const ENGLISH_BOOK_IDS = new Set([13,19,23,24,33,39,40,44,46,90,91,278,296,311,427,428]);
+  const ENGLISH_BOOK_IDS = new Set([1,13,19,23,24,33,39,40,44,46,90,91,278,296,311,427,428]);
   function isEnglishBook(book){return !!book && ENGLISH_BOOK_IDS.has(Number(book.id))}
-  function englishBadgeMarkup(){
-    return `<span class="english-book-badge" aria-label="Livre en anglais" title="Livre en anglais">
-      <svg viewBox="0 0 36 24" role="img" aria-hidden="true">
-        <rect width="36" height="24" fill="#153b73"></rect>
-        <path d="M0 0 36 24M36 0 0 24" stroke="#fff" stroke-width="5"></path>
-        <path d="M0 0 36 24M36 0 0 24" stroke="#c8102e" stroke-width="2.2"></path>
-        <path d="M18 0v24M0 12h36" stroke="#fff" stroke-width="7"></path>
-        <path d="M18 0v24M0 12h36" stroke="#c8102e" stroke-width="3.6"></path>
-      </svg>
-    </span>`;
+  function uiLang(){return window.PROMET_I18N?.lang==="en"?"en":"fr"}
+  // Le drapeau signale les livres dans l'autre langue que celle de l'app.
+  function languageBadgeFor(book){
+    if(!book)return null;
+    const en=isEnglishBook(book),ui=uiLang();
+    if(ui==="fr"&&en)return {flag:"en",label:"Livre en anglais"};
+    if(ui==="en"&&!en)return {flag:"fr",label:"Book in French"};
+    return null;
+  }
+  function languageBadgeMarkup(book){
+    const b=languageBadgeFor(book);if(!b)return "";
+    return `<span class="english-book-badge${b.flag==="fr"?" french-book-badge":""}" aria-label="${b.label}" title="${b.label}" data-no-i18n>${window.PROMET_I18N?.flag(b.flag)||""}</span>`;
   }
   // Formules PROMET : tier 1 = FREE, tier 2 = PLUS, tier 3 = PRO.
   // Un ticket = un livre au choix ajouté pour toujours à la bibliothèque du lecteur (lecture, audio, téléchargement).
@@ -3692,11 +3821,11 @@
 
   function formatLongDate(ms){
     if(!ms)return "";
-    return new Intl.DateTimeFormat("fr-FR",{day:"numeric",month:"long",year:"numeric"}).format(new Date(ms));
+    return new Intl.DateTimeFormat(window.PROMET_I18N?.locale()||"fr-FR",{day:"numeric",month:"long",year:"numeric"}).format(new Date(ms));
   }
   function formatShortDate(ms){
     if(!ms)return "";
-    return new Intl.DateTimeFormat("fr-FR",{day:"numeric",month:"long"}).format(new Date(ms));
+    return new Intl.DateTimeFormat(window.PROMET_I18N?.locale()||"fr-FR",{day:"numeric",month:"long"}).format(new Date(ms));
   }
   function membershipExpiryText(){
     return formatLongDate(timestampToMs(membership.expiresAt));
@@ -4421,7 +4550,7 @@
 
   function passUnlockedBook(book){return !!book && (state.forbiddenPass?.unlockedBooks||[]).map(Number).includes(Number(book.id))}
 
-  function formatDateTime(ms){return ms?new Intl.DateTimeFormat("fr-FR",{day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"}).format(new Date(ms)):""}
+  function formatDateTime(ms){return ms?new Intl.DateTimeFormat(window.PROMET_I18N?.locale()||"fr-FR",{day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"}).format(new Date(ms)):""}
 
   // Promos de la semaine : 8 livres tirés au sort chaque lundi, identiques pour tout le monde.
   let weeklyPromoCache=null;
@@ -4598,6 +4727,9 @@
   function navButton(label,value){
     return `<button class="nav-btn${currentLibraryView===value?" active":""}" data-view="${esc(value)}">${esc(label)}</button>`;
   }
+  window.addEventListener("promet:langchange",()=>{
+    try{renderNav();renderLibrary(true);if(currentBook&&$("#detailView")?.classList.contains("visible"))showDetail(currentBook)}catch(err){console.error(err)}
+  });
   function renderNav(){
     $("#mainNav").innerHTML =
       navButton("Découvrir","discover")+
@@ -4612,7 +4744,7 @@
   function coverCard(book,rail=false){
     const p=pctFor(book);
     const freeBadge=isFreeBook(book)?'<span class="free-book-badge">FREE</span>':"";
-    const englishBadge=isEnglishBook(book)?englishBadgeMarkup():"";
+    const englishBadge=languageBadgeMarkup(book);
     return `<article class="book-card" tabindex="0" data-book="${book.id}" aria-label="${esc(book.title)} — ${esc(book.author)}" title="${esc(book.title)}">
       <div class="cover-wrap">
         <div class="cover-fallback">${esc(book.title)}</div>
@@ -4685,7 +4817,7 @@
               <div class="timeline-stem"></div>
               <div class="timeline-cover">
                 <img src="${thumbSrc(book)}" alt="${esc(book.title)}" loading="lazy" decoding="async" onerror="this.style.opacity='.15'">
-                ${isEnglishBook(book)?englishBadgeMarkup():""}
+                ${languageBadgeMarkup(book)}
                 ${isFreeBook(book)?'<span class="free-book-badge">FREE</span>':""}
               </div>
             </article>`;
@@ -5057,9 +5189,12 @@
     $("#detailFreeBadge").style.display=freeAccess?"inline-flex":"none";
     const englishDetail=$("#detailEnglishBadge");
     if(englishDetail){
-      englishDetail.innerHTML=isEnglishBook(book)?englishBadgeMarkup().replace(/^<span[^>]*>|<\/span>$/g,""):"";
-      englishDetail.classList.toggle("show",isEnglishBook(book));
-      englishDetail.classList.toggle("stacked",isEnglishBook(book)&&freeAccess);
+      const lb=languageBadgeFor(book);
+      englishDetail.innerHTML=lb?window.PROMET_I18N.flag(lb.flag):"";
+      englishDetail.setAttribute("aria-label",lb?.label||"");englishDetail.dataset.noI18n="";
+      englishDetail.classList.toggle("french-book-badge",lb?.flag==="fr");
+      englishDetail.classList.toggle("show",!!lb);
+      englishDetail.classList.toggle("stacked",!!lb&&freeAccess);
     }
     $("#detailProgress").textContent=p?progressText(book):book.category;
     const audioPath=AUDIO_BOOKS[book.id];
@@ -6045,7 +6180,7 @@
       let shown=false;
       const ready=()=>{if(shown||token!==checkoutToken)return;shown=true;if(checkoutStage==="loading")setCheckoutStage("ready")};
       sumupCard=SumUpCard.mount({
-        id:"sumupCard",checkoutId:offer.checkoutId,locale:"fr-FR",country:"FR",
+        id:"sumupCard",checkoutId:offer.checkoutId,locale:window.PROMET_I18N?.locale()||"fr-FR",country:"FR",
         onLoad:ready,
         onResponse:(type,body)=>handleSumupResponse(type,body,offer,token)
       });
