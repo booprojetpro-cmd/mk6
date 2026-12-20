@@ -82,7 +82,7 @@ def head(title, desc, canon, image=None, extra="", og_type="website"):
 
 FOOT = '''</main>
 <footer class="pied"><div class="cadre">
-<nav aria-label="Pied de page"><a href="../index.html">Accueil</a><a href="../catalogue.html">Catalogue</a><a href="index.html">Tous les livres</a><a href="livres-audio.html">Livres audio</a><a href="../tarif.html">Tarif</a><a href="../faq.html">FAQ</a><a href="../mentions-legales.html">Mentions légales</a><a href="../confidentialite.html">Confidentialité</a></nav>
+<nav aria-label="Pied de page"><a href="../index.html">Accueil</a><a href="../catalogue.html">Catalogue</a><a href="index.html">Tous les livres</a><a href="livres-audio.html">Livres audio</a><a href="../defi-lecture-2027.html">Défi lecture 2027</a><a href="../tarif.html">Tarif</a><a href="../faq.html">FAQ</a><a href="../mentions-legales.html">Mentions légales</a><a href="../confidentialite.html">Confidentialité</a></nav>
 <p>Promet France · © 2026 Promet.</p></div></footer>
 </body>
 </html>
@@ -209,7 +209,7 @@ def main():
 
     # sitemap
     today = date.today().isoformat()
-    urls = [("/", "1.0"), ("/catalogue.html", "0.8"), ("/app.html", "0.8"), ("/livres/index.html", "0.8"), ("/livres/livres-audio.html", "0.8")]
+    urls = [("/", "1.0"), ("/catalogue.html", "0.8"), ("/app.html", "0.8"), ("/livres/index.html", "0.8"), ("/livres/livres-audio.html", "0.8"), ("/defi-lecture-2027.html", "0.9")]
     for p in ("tarif", "faq", "mode-de-lecture", "obtenir-gratuitement", "seulement-chez-nous", "relations", "presse", "telechargement",
               "devenir-auteur", "devenir-partenaire", "affiliation", "mentions-legales", "conditions-utilisation", "confidentialite", "nous-contacter"):
         if os.path.exists(os.path.join(ROOT, p + ".html")): urls.append((f"/{p}.html", "0.4"))
