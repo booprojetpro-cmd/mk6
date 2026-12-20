@@ -1,0 +1,1031 @@
+{
+  "id": 338,
+  "titre_court": "Le Dernier Jour d’un condamné",
+  "genre": "roman à la première personne, sous forme de journal (récit d’idées contre la peine de mort)",
+  "date": "1829",
+  "reponse_directe": "Le Dernier Jour d’un condamné est un roman de Victor Hugo publié en 1829. Un homme sans nom, condamné à mort pour un crime qu’on ne détaille pas, note ses pensées dans sa prison de Bicêtre, puis le jour de son exécution à Paris. Hugo en fait un plaidoyer contre la peine de mort.",
+  "resume_court": "Le livre suit un prisonnier de Bicêtre, de l’arrêt de mort rendu en août jusqu’à la place de Grève. Il y écrit ses souffrances heure par heure : cachot, forçats ferrés, prêtre qui l’exhorte, adieux à sa fille Marie qui ne le reconnaît plus. Le dernier chapitre le montre suppliant le juge de lui accorder une grâce, pendant que l’horloge sonne quatre heures.",
+  "resume": [
+    "Le Dernier Jour d’un condamné est le journal d’un homme dont on ne connaît ni le nom, ni l’âge exact, ni le détail du crime : il dit seulement avoir « versé du sang ». Le texte compte 49 chapitres, certains longs de plusieurs pages, d’autres de trois lignes. Il s’ouvre à Bicêtre, cinq semaines après le verdict : le condamné vit seul avec une pensée fixe, « Condamné à mort ! ». Il revient ensuite sur son procès, qui s’est terminé par une belle matinée d’août. Il a refusé les travaux forcés que proposait son avocat, préférant la mort ; le jury a prononcé la peine capitale, la foule a applaudi, et une petite fille a lancé que l’exécution aurait lieu dans six semaines.",
+    "Enfermé à Bicêtre, il obtient de l’encre et du papier et décide de tenir un journal, pour que son témoignage éclaire un jour ceux qui condamnent. Les chapitres suivants décrivent sa vie de prisonnier : la procédure du pourvoi en cassation, qu’il décompte en semaines, le testament qu’il rédige, son cachot de huit pieds carrés, les inscriptions laissées sur les murs par d’autres condamnés (Papavoine, Castaing, Bories), puis une hallucination où ces morts l’entourent. Il dit aussi ce qu’il laisse : une mère de soixante-quatre ans, une femme fragile et une petite fille de trois ans, Marie.",
+    "Au chapitre XIII, un geôlier lui offre un spectacle : le ferrage des forçats qui partent pour Toulon. Il assiste à la cérémonie depuis une fenêtre, voit les carcans rivés sous la pluie, puis la ronde dansée par les forçats. Reconnu par eux (« Le condamné ! »), il s’évanouit de terreur. À l’infirmerie, il voit les charrettes quitter Bicêtre, entend une jeune fille chanter une complainte d’argot et rêve d’évasion. Mais au chapitre XVIII, le guichetier lui demande poliment ce qu’il veut pour déjeuner : le condamné comprend que le jour de l’exécution est venu.",
+    "Un prêtre entre, puis un huissier lit le rejet du pourvoi. Le condamné est transféré en voiture grillée de Bicêtre à la Conciergerie, à travers un Paris indifférent. Dans une cellule d’attente, il rencontre le « friauche », un vieux forçat récidiviste condamné à mort lui aussi, qui lui raconte sa vie, lui prend sa redingote et lui laisse sa veste. Resté seul, le condamné pense à sa fille, au mot « guillotine », à la Grève qu’il a entrevue un jour. Il supplie qu’on lui accorde la grâce, rejette la consolation vide de l’aumônier, voit un architecte mesurer sa cellule et tente en vain de convaincre un gendarme de changer d’habits avec lui.",
+    "Le temps se resserre : les chapitres se réduisent à quelques lignes à mesure que l’heure approche. Le condamné revit son premier amour, la petite Espagnole Pepa, au jardin du Val-de-Grâce ; il songe au roi, qui pourrait le sauver d’une signature ; il rêve d’une vieille femme qui le mord. On lui amène Marie : elle ne le reconnaît pas, l’appelle « monsieur », affirme que son papa est mort et lit sur le papier qu’elle tient le mot « ARRÊT », sa propre sentence. Il veut écrire son histoire pour elle, mais la note de l’éditeur indique que ces feuillets n’ont pas été retrouvés.",
+    "À l’Hôtel de Ville, les valets du bourreau, M. Samson, lui coupent les cheveux et lui lient les mains. Il monte dans la charrette, traverse la foule et les quais, passe le Pont-au-Change. En vue de l’échafaud, il demande à faire une dernière déclaration pour gagner du temps. Dans le dernier chapitre, le juge ne lui répond que par un sourire, le bourreau rappelle qu’il pleut et que le couteau risque de se rouiller. Seul avec deux gendarmes, le condamné espère encore la grâce. Il entend qu’on monte l’escalier. Le livre s’arrête sur ces mots : « QUATRE HEURES. » Le lecteur n’assiste pas à l’exécution."
+  ],
+  "chapitres": [
+    {
+      "titre": "Chapitre 1 (I) — Bicêtre : une pensée fixe",
+      "resume": "Cinq semaines après sa condamnation, le narrateur écrit depuis son cachot de Bicêtre. Il oppose sa vie d’avant, où son imagination libre s’amusait de jeunes filles, de batailles et de théâtres, à sa captivité actuelle. Une seule idée l’occupe : « Condamné à mort ! ». Elle le suit comme un spectre, revient dans ses rêves sous la forme d’un couteau et l’accueille à chaque réveil dans la réalité de la cellule.",
+      "citation": "Mon corps est aux fers dans un cachot, mon esprit est en prison dans une idée."
+    },
+    {
+      "titre": "Chapitre 2 (II) — Le procès et le verdict",
+      "resume": "Revenu sur la matinée d’août où il a été condamné, le narrateur raconte son réveil, la salle des assises ensoleillée, le président calme, la fleur jaune à la fenêtre. Son avocat espère les travaux forcés ; il répond qu’il préfère mille fois la mort. Le verdict tombe et la foule crie « Condamné à mort ! ». Le monde lui paraît soudain pâle comme un linceul. Une jeune fille remarque que l’exécution aura lieu dans six semaines.",
+      "citation": "Bon, dit la plus jeune en battant des mains, ce sera dans six semaines !"
+    },
+    {
+      "titre": "Chapitre 3 (III) — Condamné comme tous les hommes",
+      "resume": "Le narrateur tente de relativiser sa situation : tous les hommes sont condamnés à mort avec des sursis indéfinis, et beaucoup de gens bien portants mourront avant lui. Il se demande ce que la vie lui offrait de si précieux : le pain noir, la brutalité des guichetiers, la solitude. Mais cette consolation ne tient pas, et le chapitre se termine par un cri bref : tout cela reste horrible.",
+      "citation": "les hommes sont tous condamnés à mort avec des sursis indéfinis"
+    },
+    {
+      "titre": "Chapitre 4 (IV) — Le château devenu masure",
+      "resume": "La voiture noire a conduit le condamné à Bicêtre. Ce bref chapitre décrit l’édifice : de loin, il garde l’allure d’un château de roi sur sa colline ; de près, les pignons sont dégradés, les murs rongés comme par une lèpre, les fenêtres munies de barreaux où se collent des figures de galériens ou de fous. Le narrateur en tire une formule sur ce que montre l’approche : la vie telle qu’elle est.",
+      "citation": "C’est la vie vue de près."
+    },
+    {
+      "titre": "Chapitre 5 (V) — La vie du prisonnier et l’argot",
+      "resume": "À son arrivée, on le met en camisole de force pour préserver sa vie jusqu’à la Grève. Peu à peu, on lui laisse promener, puis écrire. Le dimanche, au préau, il parle avec les détenus, qui lui apprennent l’argot. Il en cite des expressions imagées (épouser la veuve, c’est être pendu) et décrit cette langue comme une verrue sur le français. Les détenus sont les seuls à le plaindre ; les geôliers parlent de lui comme d’une chose.",
+      "citation": "causent et rient, et parlent de moi, devant moi, comme d’une chose"
+    },
+    {
+      "titre": "Chapitre 6 (VI) — Pourquoi écrire",
+      "resume": "Puisqu’il a de quoi écrire, le condamné se demande ce qu’il pourrait dire. Il décide de noter ses sensations heure par heure : peindre ses angoisses l’aidera à les supporter, et ce journal pourrait instruire ceux qui condamnent. Il oppose la douleur physique, que les juges croient seule en jeu, à la douleur morale. Il imagine enfin que ses feuillets seront peut-être perdus dans la boue du préau.",
+      "citation": "cette espèce d’autopsie intellectuelle d’un condamné"
+    },
+    {
+      "titre": "Chapitre 7 (VII) — Le doute et la nostalgie",
+      "resume": "Le narrateur doute de l’utilité de son projet : que lui importe que d’autres têtes soient coupées après la sienne ? Il énumère aussitôt ce qu’il perd, le soleil, le printemps, les champs, les oiseaux, la liberté. Le chapitre se ferme sur une phrase égoïste et sincère : c’est lui qu’il faudrait sauver, et l’idée de mourir est si horrible qu’il voudrait se briser la tête contre le mur.",
+      "citation": "Ah ! c’est moi qu’il faudrait sauver !"
+    },
+    {
+      "titre": "Chapitre 8 (VIII) — Le calendrier du pourvoi",
+      "resume": "Le condamné compte les jours qui lui restent. Il détaille la procédure du pourvoi : trois jours de délai, huit jours d’oubli au parquet, quinze jours chez le ministre, quinze jours de classement, puis le rejet en masse par la cour de cassation, un jeudi, et trois jours pour l’ordre d’exécution. Le total est de six semaines : « La petite fille avait raison. » Il estime qu’il en a déjà passé cinq."
+    },
+    {
+      "titre": "Chapitre 9 (IX) — Le testament",
+      "resume": "Il rédige son testament, qui servira à peine à payer les frais de justice. Il laisse une mère de soixante-quatre ans, une femme à la santé fragile et une fille de trois ans, Marie. Il imagine que sa mère mourra du coup, que sa femme mourra ou deviendra folle. Mais c’est surtout pour Marie, qui rit et chante sans rien savoir, qu’il souffre : trois « veuves du fait de la loi ».",
+      "citation": "Mais ma fille, mon enfant, ma pauvre petite Marie"
+    },
+    {
+      "titre": "Chapitre 10 (X) — Le cachot",
+      "resume": "Le narrateur décrit son cachot : huit pieds carrés, une alcôve dérisoire avec de la paille, une voûte noire aux toiles d’araignée, une porte percée d’une ouverture de neuf pouces carrés. Les trois premiers cabanons du couloir sont réservés aux condamnés à mort. Les murs datent du château bâti au quinzième siècle par le cardinal de Winchester. Des curieux sont venus le regarder comme une bête de ménagerie ; un factionnaire le surveille nuit et jour."
+    },
+    {
+      "titre": "Chapitre 11 (XI) — Les inscriptions des murs",
+      "resume": "Pendant la nuit, le condamné promène sa lampe sur les murs de la cellule, couverts de dessins et de noms laissés par les anciens occupants : cœurs enflammés, « Vive l’empereur ! », le nom de Papavoine, un bonnet phrygien et le nom de Bories, l’un des sous-officiers de La Rochelle. Il se reproche de s’être plaint, lui qui a versé du sang. En fin de chapitre, il découvre le dessin d’un échafaud et manque de lâcher sa lampe."
+    },
+    {
+      "titre": "Chapitre 12 (XII) — Les spectres de la cellule",
+      "resume": "Sous une toile d’araignée, il lit d’autres noms : Dautun (1815), Poulain (1818), Jean Martin (1821), Castaing (1823). Il se rappelle leurs crimes et songe qu’il rejoindra ces hommes au cimetière de Clamart. Pris de fièvre, il imagine le cachot rempli de condamnés portant leur tête dans la main gauche. Une araignée qui court sur son pied le réveille. Il conclut que la porte du tombeau ne s’ouvre pas de l’intérieur.",
+      "citation": "La porte du tombeau ne s’ouvre pas en dedans."
+    },
+    {
+      "titre": "Chapitre 13 (XIII) — Le ferrage des forçats",
+      "resume": "Un geôlier propose au condamné de regarder, depuis une cellule vide, le ferrage des forçats qui partent le lendemain pour Toulon. Il voit la cour, la charrette de chaînes, les visites, la pluie glaciale tombant sur les corps nus, les carcans rivés à froid, puis la ronde dansée. Les forçats l’aperçoivent et crient « Le condamné ! ». Épouvanté de se sentir leur camarade, il se jette contre la porte et s’évanouit.",
+      "citation": "La Grève est soeur de Toulon."
+    },
+    {
+      "titre": "Chapitre 14 (XIV) — Le départ de la chaîne",
+      "resume": "Revenu à lui à l’infirmerie, le narrateur savoure un vrai lit, puis voit par la fenêtre le départ des cinq charrettes de forçats sous une pluie fine. Les hommes, enchaînés par cordons, vont faire vingt-cinq jours de route. Il reproche à son avocat d’avoir parlé des galères : il préfère mille fois la mort au bagne, le néant à l’enfer."
+    },
+    {
+      "titre": "Chapitre 15 (XV) — Plus d’espoir",
+      "resume": "Le condamné doit quitter l’infirmerie, car il n’est pas malade. Il se sait jeune, sain et robuste, mais atteint d’une maladie « faite de la main des hommes ». Il se dit qu’il aurait peut-être pu s’évader si on l’y avait laissé, écarte l’espoir d’un pourvoi réussi et se dit qu’on ne lui fera pas grâce, par souci de l’exemple. Il lui reste trois pas à faire : Bicêtre, la Conciergerie, la Grève.",
+      "citation": "Je n’ai plus que trois pas à faire : Bicêtre, la Conciergerie, la Grève."
+    },
+    {
+      "titre": "Chapitre 16 (XVI) — La chanson de la jeune fille",
+      "resume": "À l’infirmerie, il espère un oiseau et entend la voix d’une jeune fille de quinze ans. Elle chante une complainte d’argot : un voleur arrêté après un meurtre, sa femme qui va supplier le roi à Versailles, le monarque qui menace de lui faire danser la danse où il n’y a pas de plancher. Navré, le narrateur compare cette voix pure et ces mots sales à la bave d’une limace sur une rose.",
+      "citation": "On eût dit la bave d’une limace sur une rose."
+    },
+    {
+      "titre": "Chapitre 17 (XVII) — Le rêve d’évasion",
+      "resume": "Le condamné imagine comment il pourrait s’évader : marcher lentement, vêtu d’un sarrau de maraîcher, se cacher près d’Arcueil, gagner Arpajon puis Longjumeau. Le rêve se brise au passage d’un gendarme qui demande son passeport. Il se rappelle alors le mur épais de trois pieds qui l’enferme et crie : « La mort ! la mort ! ». Enfant, il était venu à Bicêtre pour voir le grand puits et les fous."
+    },
+    {
+      "titre": "Chapitre 18 (XVIII) — Le déjeuner",
+      "resume": "Au matin, tandis qu’il écrit, la lampe pâlit et l’horloge de la chapelle sonne six heures. Le guichetier de garde entre, ôte sa casquette, le salue, s’excuse de le déranger et lui demande, d’une voix adoucie, ce qu’il désire pour déjeuner. Ce détail inhabituel glace le condamné : il se demande si c’est pour aujourd’hui."
+    },
+    {
+      "titre": "Chapitre 19 (XIX) — « C’est pour aujourd’hui ! »",
+      "resume": "Le directeur de la prison vient lui rendre visite, s’informe de sa santé et de sa nuit, lui demande de quelle manière il pourrait lui être utile et, en partant, l’appelle monsieur. Cette politesse inhabituelle confirme les craintes du condamné. Le chapitre, de neuf lignes, se termine sur la répétition de l’annonce : c’est pour aujourd’hui !"
+    },
+    {
+      "titre": "Chapitre 20 (XX) — La prison incarnée",
+      "resume": "Le narrateur reconnaît que le geôlier et ses subordonnés n’ont rien à se reprocher : ils ont fait leur métier. Mais il voit dans le sourire bénin du geôlier la prison elle-même, devenue homme. Tout lui paraît prison, le mur, la porte, les guichetiers. Il se sent la proie de cet être moitié maison, moitié homme, et se demande ce qu’on va faire de lui.",
+      "citation": "La prison est une espèce d’être horrible, complet, indivisible, moitié maison, moitié homme."
+    },
+    {
+      "titre": "Chapitre 21 (XXI) — Le prêtre et l’huissier",
+      "resume": "Le condamné est calme : il n’espère plus. Un vieux prêtre, qui n’est pas l’aumônier de la prison, lui demande s’il est préparé ; il répond qu’il est prêt. Un huissier entre, lit le rejet du pourvoi et annonce que l’arrêt sera exécuté aujourd’hui en place de Grève ; le départ pour la Conciergerie est fixé à sept heures et demie. Le condamné aperçoit quatre fusiliers dans le corridor et comprend que toute fuite est impossible.",
+      "citation": "Je ne suis pas préparé, mais je suis prêt."
+    },
+    {
+      "titre": "Chapitre 22 (XXII) — De Bicêtre à la Conciergerie",
+      "resume": "Le condamné quitte son cachot, passe devant la foule massée dans la cour et monte dans une voiture grillée, escorté de huit hommes. Il entend une vieille dire qu’elle préfère ce spectacle à la chaîne. Pendant le trajet, l’huissier bavarde de politique et de tabac, tandis que le prêtre l’exhorte. Le condamné voit passer des crieurs de feuilles imprimées. À huit heures et demie, la voiture entre dans la cour de la Conciergerie."
+    },
+    {
+      "titre": "Chapitre 23 (XXIII) — Le friauche",
+      "resume": "Dans un cabinet du Palais de Justice, un vieux forçat surgit en riant : c’est le « friauche », l’autre condamné du jour. Il raconte sa vie : orphelin, voleur à neuf ans, quinze ans de galères, puis le bagne à perpétuité pour un pain volé, l’évasion, la bande qui assassine sur les routes. Il propose son amitié, obtient la redingote du narrateur et lui donne sa veste. On vient les chercher tous les deux.",
+      "citation": "Mon père a épousé la veuve"
+    },
+    {
+      "titre": "Chapitre 24 (XXIV) — La veste du vieux scélérat",
+      "resume": "Resté avec la veste que le friauche lui a laissée, le narrateur ne comprend pas son geste et s’énerve. Il n’a pas cédé par charité, dit-il, mais parce que le vieux était plus fort et l’aurait battu. Il ressent une rage soudaine, un besoin d’étrangler le voleur. Il en conclut que la mort rend méchant."
+    },
+    {
+      "titre": "Chapitre 25 (XXV) — La cellule d’attente",
+      "resume": "On l’installe dans une cellule nue, aux nombreux barreaux et verrous. Il demande une table, une chaise et de quoi écrire, puis un lit, ce qui étonne le guichetier. Un lit de sangle est dressé dans un coin, mais un gendarme s’installe dans sa « chambre » pour le surveiller. Le narrateur se demande avec ironie s’ils craignent qu’il ne s’étrangle avec le matelas."
+    },
+    {
+      "titre": "Chapitre 26 (XXVI) — Adieu à Marie",
+      "resume": "Il est dix heures. Le condamné s’adresse à sa fille et décrit ce qui l’attend : l’amphithéâtre de dissection, puis Clamart. Il se demande comment elle se déshabituera de ses étrennes, de ses baisers, et si elle rougira de son nom. Il s’épouvante de ce que ceux qui vont le tuer ne le haïssent pas. Il ne parvient pas à croire que ce « moi » qui vit et respire sera mort avant la fin du jour.",
+      "citation": "Comprends-tu cela, Marie ?"
+    },
+    {
+      "titre": "Chapitre 27 (XXVII) — Le mot guillotine",
+      "resume": "Le condamné redoute le mot qui désigne l’instrument de sa mort. Il en trouve le nom prédestiné, y entend chaque syllabe comme une pièce de la machine et se la représente sans cesse en pensée. Il n’ose pas demander comment elle fonctionne, car il ne sait pas comment s’y prendre pour mourir. Il imagine seulement qu’on l’y couche sur le ventre et croit que ses cheveux blanchiront avant que sa tête ne tombe."
+    },
+    {
+      "titre": "Chapitre 28 (XXVIII) — Le souvenir de la Grève",
+      "resume": "Il se rappelle avoir croisé un jour la place de Grève en voiture, vers onze heures du matin, au moment où trois hommes montaient la machine. Il avait détourné la tête. Il se souvient d’une femme qui disait à un enfant que le couteau coulait mal et qu’on allait graisser la rainure. Onze heures viennent de sonner : cette fois, il ne détournera pas la tête."
+    },
+    {
+      "titre": "Chapitre 29 (XXIX) — La supplique de grâce",
+      "resume": "Le condamné réclame sa grâce, avec la fébrilité d’un homme qui s’accroche à une dernière chance : il veut qu’on aille chercher son avocat, il accepte les galères, cinq ans, vingt ans, ou la perpétuité avec le fer rouge. Il ne demande qu’une chose : la vie. Même un forçat, dit-il, marche encore, va et vient et voit le soleil."
+    },
+    {
+      "titre": "Chapitre 30 (XXX) — L’aumônier de la prison",
+      "resume": "Le prêtre revient. Il pose des questions de catéchisme et le condamné se montre prêt à croire, mais le discours qu’il entend le laisse froid : une récitation emphatique, sans regard ni accent. Il en conclut que l’aumônier, blasé par l’habitude, ne voit en lui qu’une unité de plus. Il rêve d’un jeune curé tiré de sa paroisse, qui pleurerait avec lui. Il ne peut avaler la nourriture qu’on lui apporte."
+    },
+    {
+      "titre": "Chapitre 31 (XXXI) — L’architecte",
+      "resume": "Un sous-architecte de la prison entre, mesure les murs à voix haute puis lance au condamné que la prison sera beaucoup mieux dans six mois. Son geste ajoute que le prisonnier n’en profitera pas. Le vieux gendarme qui garde le condamné lui répond qu’on ne parle pas si haut dans la chambre d’un mort. Le narrateur reste immobile comme une des pierres qu’on mesurait.",
+      "citation": "on ne parle pas si haut dans la chambre d’un mort"
+    },
+    {
+      "titre": "Chapitre 32 (XXXII) — Le gendarme et la loterie",
+      "resume": "Un nouveau gendarme prend la place du vieux. Il demande au condamné de lui donner, après sa mort, trois numéros pour la loterie, car, dit-il, les morts « voient la loterie d’avance ». Le narrateur y voit un espoir : il propose quatre numéros en échange de l’uniforme. Le gendarme, comprenant qu’il s’agit de fuir, refuse : pour que les numéros soient bons, il faut que le condamné soit mort."
+    },
+    {
+      "titre": "Chapitre 33 (XXXIII) — Pepa",
+      "resume": "Pour oublier le présent, le condamné revoit son enfance au Val-de-Grâce, dans un ancien enclos de religieuses. À quatorze ans, il y rencontre une petite Espagnole, Pepa, avec qui il se promène, lit un livre de Spallanzani et échange un premier baiser sous les marronniers. Il rentre sans parler. Ce soir d’été reste pour lui un souvenir qu’il garde toute sa vie, une vie qui se compte désormais en heures.",
+      "citation": "J’avais le paradis dans le coeur."
+    },
+    {
+      "titre": "Chapitre 34 (XXXIV) — Le remords",
+      "resume": "Une heure vient de sonner. Le condamné cherche à se repentir de son crime, mais il constate que depuis sa condamnation, il n’a plus de place que pour les pensées de mort. Il regrette sa belle enfance et sa belle jeunesse, séparées du présent par une rivière de sang. Il affirme qu’il n’était pas un méchant et songe, avec envie, à sa liberté d’il y a un an."
+    },
+    {
+      "titre": "Chapitre 35 (XXXV) — Le Paris qui continue",
+      "resume": "Ce très court chapitre énumère ce qui se passe à côté de lui, en ce moment même : des hommes qui lisent le journal, des marchands qui vendent, des jeunes filles qui préparent leurs robes de bal pour le soir, des mères qui jouent avec leurs enfants. Le contraste est total : la ville vit, alors qu’il compte ses dernières heures."
+    },
+    {
+      "titre": "Chapitre 36 (XXXVI) — Le bourdon de Notre-Dame",
+      "resume": "Il se souvient d’avoir visité enfant le bourdon de Notre-Dame, d’être monté par l’escalier en colimaçon, d’avoir senti la tour vibrer quand la cloche a sonné. Terrifié, il s’était couché sur les planches. Il compare cette terreur à son état actuel : il lui semble être resté dans la tour, tandis que les autres hommes vivent une vie plane qu’il n’aperçoit plus qu’à travers les crevasses d’un abîme."
+    },
+    {
+      "titre": "Chapitre 37 (XXXVII) — L’Hôtel de Ville",
+      "resume": "Le narrateur décrit l’Hôtel de Ville, bâtiment au toit aigu, au grand cadran blanc, de plain-pied avec la Grève. Il le présente comme un édifice sinistre, noir même au soleil. Les jours d’exécution, il vomit des gendarmes de toutes ses portes et regarde le condamné de toutes ses fenêtres. Le soir, son cadran reste lumineux sur la façade sombre."
+    },
+    {
+      "titre": "Chapitre 38 (XXXVIII) — Le corps du condamné",
+      "resume": "Il est une heure et quart. Le condamné fait la liste de ses sensations physiques : violente douleur de tête, reins froids et front brûlant, tressaillements, yeux qui piquent, douleur aux coudes. Cette énumération froide, presque médicale, se termine par une ironie sinistre : encore deux heures et quarante-cinq minutes, et il sera guéri.",
+      "citation": "Encore deux heures et quarante-cinq minutes, et je serai guéri."
+    },
+    {
+      "titre": "Chapitre 39 (XXXIX) — « On ne souffre pas »",
+      "resume": "Le condamné répond à ceux qui disent que la guillotine épargne la souffrance. Il rappelle que l’agonie dure six semaines et que la journée d’exécution est une échelle de tortures. Il demande qui a pu garantir qu’on ne souffre pas : aucune tête coupée n’est venue remercier l’inventeur. Il imagine le tranchant qui mord la chair et brise les vertèbres, et conclut par un seul mot : « Horreur ! »"
+    },
+    {
+      "titre": "Chapitre 40 (XL) — Le roi",
+      "resume": "Le condamné pense au roi qui, au même moment, vit entouré de soie et d’or, tient conseil, songe à la chasse du lendemain. Une voix intérieure lui rappelle que cet homme est de chair et d’os comme lui et qu’il suffirait qu’il signe les sept lettres de son nom, ou que son carrosse croise la charrette, pour que le condamné soit sauvé. Il en conclut qu’il n’en sera rien."
+    },
+    {
+      "titre": "Chapitre 41 (XLI) — Face à la mort",
+      "resume": "Le narrateur décide de regarder la mort en face. Il imagine successivement une clarté lumineuse, un gouffre de ténèbres, puis un monde où les têtes coupées roulent dans l’obscurité, et enfin un rassemblement des morts de la Grève sur la place, à quatre heures du matin. Il s’interroge sur le sort de l’âme et réclame un prêtre qui sache ces choses. Il soupire : « Mon Dieu, toujours le même ! »"
+    },
+    {
+      "titre": "Chapitre 42 (XLII) — Le rêve de la vieille",
+      "resume": "Il s’endort et rêve que, dans son appartement, il part avec des amis à la recherche d’un bruit. Ils découvrent, dans l’armoire de la salle à manger, une vieille femme immobile, qui ne répond pas et à qui l’on met la bougie sous le menton. Elle ouvre les yeux, souffle la bougie, et le mord à la main. Il se réveille en sueur : l’aumônier lui apprend que sa fille l’attend dans la pièce voisine."
+    },
+    {
+      "titre": "Chapitre 43 (XLIII) — Marie",
+      "resume": "On amène Marie, fraîche et rose, dans une petite robe. Elle ne reconnaît pas son père, qui a changé, et l’appelle « monsieur ». Elle dit que son papa est mort, qu’elle prie pour lui, et refuse que ce monsieur soit son papa : le sien était plus beau. Il lui demande de lire un papier qu’elle tient : c’est son arrêt de mort, qu’elle épelle. Il la renvoie, effondré.",
+      "citation": "Rendez-moi donc mon papier ; tiens ! c’est pour jouer."
+    },
+    {
+      "titre": "Chapitre 44 (XLIV) — Le courage",
+      "resume": "Le prêtre et le geôlier ont versé une larme quand le condamné a demandé qu’on lui reprenne son enfant. Il se dit qu’il doit maintenant se raidir et penser au bourreau, à la charrette, aux gendarmes, aux foules sur le pont, sur le quai et aux fenêtres, puis à la Grève. Il estime qu’il lui reste environ une heure pour s’y habituer."
+    },
+    {
+      "titre": "Chapitre 45 (XLV) — Le peuple de la Grève",
+      "resume": "Il prévoit que tout le peuple rira, battra des mains, applaudira. Dans cette foule, dit-il, il y aura plus d’une tête prédestinée qui suivra la sienne dans le panier rouge. Pour ces êtres fatals, la place de Grève est un centre d’attraction, un piège autour duquel ils tournent jusqu’à y tomber. Plus d’un qui vient là pour lui y viendra pour soi."
+    },
+    {
+      "titre": "Chapitre 46 (XLVI) — Écrire pour Marie",
+      "resume": "Marie a été remmenée jouer : elle regarde la foule par la portière du fiacre et ne pense déjà plus à ce monsieur. Le condamné veut écrire quelques pages pour elle, afin qu’elle les lise un jour et pleure dans quinze ans. Il estime qu’elle doit savoir par lui son histoire et pourquoi le nom qu’il lui laisse est sanglant."
+    },
+    {
+      "titre": "Chapitre 47 (XLVII) — Mon histoire",
+      "resume": "Le chapitre ne contient que son titre et une note de l’éditeur. Celle-ci indique qu’on n’a pas pu retrouver les feuillets qui devaient raconter l’histoire du condamné, et suggère qu’il n’a peut-être pas eu le temps de les écrire, puisque l’idée lui est venue tard. Le lecteur n’apprend donc ni son crime ni son passé."
+    },
+    {
+      "titre": "Chapitre 48 (XLVIII) — De l’Hôtel de Ville à la Grève",
+      "resume": "Écrit depuis une chambre de l’Hôtel de Ville, le chapitre retrace le trajet : la toilette du condamné, ses cheveux coupés, les mains liées, la charrette conduite avec le bourreau Samson et son valet, la foule qui crie « Chapeaux bas ! » Le narrateur répond : « Eux les chapeaux, moi la tête. » Il traverse le Pont-au-Change, voit l’échafaud entre les deux lanternes du quai et demande à faire une dernière déclaration.",
+      "citation": "Eux les chapeaux, moi la tête."
+    },
+    {
+      "titre": "Chapitre 49 (XLIX) — Quatre heures",
+      "resume": "Un juge arrive. Le condamné lui demande sa grâce à genoux ; le magistrat sourit et lui demande si c’est tout. Le bourreau fait remarquer que l’heure approche et que la pluie risque de rouiller le couteau. Resté seul avec deux gendarmes, le condamné croit encore qu’on ne peut pas ne pas lui faire grâce. Il entend monter l’escalier. Le livre s’achève sur l’heure : QUATRE HEURES.",
+      "citation": "Ma grâce ! ma grâce !"
+    }
+  ],
+  "personnages_intro": "Le livre est presque entièrement tenu par un seul personnage, le condamné, dont le nom n’est jamais donné. Autour de lui défilent des silhouettes vues à travers son regard : sa famille absente, les gardiens, le prêtre, le bourreau, et les autres condamnés qui lui servent de miroir.",
+  "personnages": [
+    {
+      "nom": "Le Condamné",
+      "role": "narrateur anonyme, condamné à mort",
+      "description": "Le narrateur n’a ni nom, ni âge précis, ni crime détaillé. On sait seulement qu’il est jeune, éduqué (« raffiné par l’éducation »), père d’une petite fille de trois ans, et qu’il a « versé du sang ». Hugo l’a voulu ainsi : dans la préface de 1832, il explique qu’il a écarté « le nom propre » et l’anecdote pour plaider la cause d’un condamné quelconque. Sa pensée oscille entre l’abattement, la révolte, l’espoir de grâce et la lucidité : il observe, juge ses geôliers, comprend que la société tue sans haine. Il n’est pas un héros : il s’emporte, tente de tromper un gendarme. Sa faiblesse le rend universel.",
+      "citation": "Mon corps est aux fers dans un cachot, mon esprit est en prison dans une idée."
+    },
+    {
+      "nom": "Marie",
+      "role": "fille du condamné, trois ans",
+      "description": "Marie est une petite fille de trois ans, « douce, rose, frêle, avec de grands yeux noirs et de longs cheveux châtains ». Elle ne paraît qu’au chapitre XLIII, où on l’amène voir son père avant l’exécution. Elle ne le reconnaît pas, l’appelle « monsieur » et affirme que son papa est mort. Elle épelle le mot « ARRÊT » sur le papier qu’elle tient, sans savoir qu’il s’agit de la condamnation de son père, puis réclame son papier « pour jouer ». Elle incarne l’innocence frappée par la loi et le vrai crime que Hugo dénonce : la peine de mort punit aussi la famille.",
+      "citation": "Non, mon papa était bien plus beau."
+    },
+    {
+      "nom": "La Mère du condamné",
+      "role": "mère du narrateur, soixante-quatre ans",
+      "description": "La mère du condamné n’apparaît pas dans le récit : elle n’existe que dans les pensées du narrateur. Il sait qu’elle a soixante-quatre ans et pense qu’elle « mourra du coup ». Il imagine qu’elle se contentera d’un peu de cendre chaude dans sa chaufferette pour attendre la fin. Elle est malade au moment de l’exécution, avec sa belle-fille, ce qui explique qu’elles ne viennent pas dire adieu. Elle représente, avec l’épouse, la famille innocente que la guillotine frappe sans l’avoir jugée : trois femmes laissées « sans fils, sans mari, sans père »."
+    },
+    {
+      "nom": "La Femme du condamné",
+      "role": "épouse du narrateur",
+      "description": "L’épouse du condamné reste hors champ. Le narrateur la décrit d’une mauvaise santé et d’un esprit faible. Il pense qu’elle mourra, ou qu’elle deviendra folle, ce qui, ajoute-t-il, permettrait au moins à l’intelligence de dormir. Elle n’est pas auprès de lui pour l’adieu : sa mère et elle sont malades, dit-il à la fin. Dans le rêve du chapitre XLII, il la voit couchée avec son enfant, sans savoir qu’une vieille femme est entrée chez eux. Le livre ne la nomme jamais."
+    },
+    {
+      "nom": "Le Prêtre (l’aumônier)",
+      "role": "prêtre qui assiste le condamné",
+      "description": "Le prêtre est présent dans toute la seconde moitié du livre. Il apparaît d’abord comme un vieillard en redingote brune, qui entre dans le cachot le matin de l’exécution. Plus tard, le texte parle de l’aumônier de la prison, chargé des condamnés et des forçats. L’homme est bon : le condamné l’a vu vider sa bourse dans les mains des prisonniers. Mais son discours est une récitation sans âme. Il appelle le condamné « mon fils », puis, quand celui-ci le congédie, le juge un impie. Il incarne la consolation routinière d’une institution qui ne sait plus parler à un homme.",
+      "citation": "Mon fils, croyez-vous en Dieu ?"
+    },
+    {
+      "nom": "L’Huissier",
+      "role": "huissier près la cour royale de Paris",
+      "description": "L’huissier est l’officiel qui lit au condamné le rejet de son pourvoi (chapitre XXI), puis l’accompagne en voiture jusqu’à la Conciergerie (chapitre XXII). Il est loquace, curieux de nouvelles, fier d’avoir été sergent de la garde nationale. Il bavarde de politique et de tabac devant un homme qui va mourir, laisse tomber sa tabatière et se plaint de son tabac perdu. Il se vante d’avoir conduit Papavoine et évoque Castaing et les jeunes gens de La Rochelle. Hugo en fait un type de l’indifférence administrative : sa gaieté fait de l’exécution une formalité parmi d’autres."
+    },
+    {
+      "nom": "L’Avocat",
+      "role": "défenseur du condamné",
+      "description": "L’avocat apparaît au chapitre II. Il vient de déjeuner copieusement et sourit en disant « J’espère », certain que les jurés écarteront la préméditation et que le client échappera à la mort. Il lui promet les travaux forcés à perpétuité. Le condamné s’indigne : plutôt cent fois la mort. Le clivage est net : pour l’homme de loi, la vie sauve, même au bagne, est une victoire ; pour le condamné, c’est une sorte d’enfer. Au chapitre XXIX, le condamné le réclame et se dit prêt à accepter les galères."
+    },
+    {
+      "nom": "Le Friauche",
+      "role": "forçat récidiviste, autre condamné du jour",
+      "description": "Le « friauche » est le vieux forçat que le condamné rencontre dans un cabinet du Palais (chapitre XXIII). D’environ cinquante-cinq ans, sale, riant, il parle l’argot et raconte sa vie : orphelin dès six ans, voleur à neuf, galérien pour quinze ans, repris pour un pain volé, évadé, puis assassin sur les routes. Il est condamné à mort et ne songe qu’au tabac qu’il achètera avec la redingote du narrateur. Il symbolise le produit d’une société qui fabrique des criminels : sa vie plaide pour la préface de 1832 sur « ce misérable orphelin ». Il offre aussi au narrateur sa veste par gentillesse.",
+      "citation": "Mon père a épousé la veuve"
+    },
+    {
+      "nom": "Le Directeur de la prison",
+      "role": "responsable de Bicêtre",
+      "description": "Le directeur de Bicêtre intervient aux chapitres XIX et XXII. Il rend visite au condamné le matin de l’exécution, s’informe de sa santé et de sa nuit, lui demande en quoi il pourrait lui être agréable, et l’appelle « monsieur ». Cette courtoisie, qui sert de signal, révèle au condamné que le jour est venu. Au départ, il lui prend affectueusement la main et renforce l’escorte de quatre vétérans. Le directeur n’est pas un personnage cruel : sa politesse est une manière d’être cruel sans le savoir."
+    },
+    {
+      "nom": "Les Gendarmes",
+      "role": "gardiens du condamné dans la cellule d’attente",
+      "description": "Plusieurs gendarmes veillent sur le condamné. Le premier, un « vieux soldat à chevrons », répond à l’architecte qui parle trop fort qu’on ne parle pas si haut dans la chambre d’un mort : c’est le seul geste de dignité. Le second, un homme au « front déprimé », demande au condamné trois numéros de loterie pour l’après-mort ; il refuse de changer d’uniforme quand il comprend qu’on veut s’évader. Deux gendarmes restent avec le condamné à l’Hôtel de Ville. Ils illustrent l’indifférence de la routine et la grossièreté de l’intérêt personnel face à l’agonie.",
+      "citation": "on ne parle pas si haut dans la chambre d’un mort"
+    },
+    {
+      "nom": "Samson",
+      "role": "bourreau (M. Samson) et ses valets",
+      "description": "Le bourreau paraît au chapitre XLVIII, à l’Hôtel de Ville : un gros homme à la face rouge, en redingote et chapeau à trois cornes. Les enfants l’appellent « monsieur Samson ». Ses deux valets coupent les cheveux du condamné, lui lient les mains et les pieds ; l’un d’eux se nomme Mardi. Le bourreau est d’une politesse inattendue : il demande pardon d’avoir fait mal et offre du vinaigre. Au chapitre XLIX, il presse pourtant le juge de procéder, car la pluie risque de rouiller l’instrument. Hugo montre l’exécuteur comme un fonctionnaire, plus effrayant par sa douceur."
+    },
+    {
+      "nom": "Pepa",
+      "role": "premier amour du condamné",
+      "description": "Pepa, ou Pépita, est une petite Espagnole, une Andalouse de quatorze ans aux grands yeux, que le narrateur a rencontrée enfant dans le jardin du Val-de-Grâce, ancien enclos de religieuses. Elle apparaît dans le souvenir du chapitre XXXIII : ils se promènent en se parlant bas, elle lui propose de courir, ils lisent ensemble le deuxième tome des Voyages de Spallanzani et échangent un premier baiser. Cette scène pure, située au soir d’un jour d’été, est l’opposé de la cellule : elle montre ce que le condamné a perdu.",
+      "citation": "J’avais le paradis dans le coeur."
+    },
+    {
+      "nom": "Les Forçats",
+      "role": "galériens ferrés pour Toulon",
+      "description": "Les forçats forment un personnage collectif, présent aux chapitres XIII et XIV. Hugo en détaille quelques-uns : un jeune baladin de dix-sept ans, au visage de jeune fille, qui entre dans la cour en faisant la roue ; un vieux qui plaisante sous la pluie ; un très jeune condamné aux galères perpétuelles qui envie le sort du condamné à mort. Ils rient, chantent, hurlent, puis se taisent quand on rive les carcans. Ils reconnaissent le narrateur comme un camarade, ce qui lui fait mesurer que la Grève est sœur de Toulon.",
+      "citation": "Il est heureux ! il sera rogné !"
+    },
+    {
+      "nom": "Papavoine, Castaing et les autres condamnés des murs",
+      "role": "anciens occupants du cachot",
+      "description": "Le narrateur lit sur les murs de sa cellule les noms de condamnés qui l’ont précédé : Papavoine, qui tuait les enfants à coups de couteau, Castaing, médecin qui a empoisonné son ami, Dautun, Poulain, Jean Martin, et Bories, l’un des quatre sous-officiers de La Rochelle. Ces noms réels rappellent que d’autres ont vécu les mêmes heures. L’huissier se vante d’avoir conduit Castaing et Papavoine. Le condamné se compare à eux, honteux de s’être plaint devant ceux dont le crime était pire, et s’inquiète de les rejoindre à Clamart.",
+      "citation": "Sur le mur opposé on lit ce mot : Papavoine."
+    },
+    {
+      "nom": "Le Juge, le président et les jurés",
+      "role": "représentants de la justice",
+      "description": "Le président, les jurés, le procureur général et les juges apparaissent surtout à travers l’impression qu’ils laissent au narrateur. Au chapitre II, le président a un visage calme et bon, un jeune assesseur plaisante avec une dame en chapeau rose, les jurés sont blêmes mais surtout fatigués, et quelques-uns bâillent. Rien dans leur attitude ne montre qu’ils viennent de condamner un homme à mort. Au chapitre XLIX, un juge ou commissaire ne répond à la demande de grâce que par un sourire. Hugo en fait le visage ordinaire d’une justice qui tue sans y penser."
+    }
+  ],
+  "analyse_intro": "Le roman est à la fois un journal intime et un plaidoyer : le condamné parle à la première personne, mais le livre s’adresse, selon la préface de 1832, à « quiconque juge ». L’analyse porte sur la manière dont Hugo transforme une expérience unique en argument universel.",
+  "themes": [
+    {
+      "titre": "Pourquoi Victor Hugo écrit-il contre la peine de mort ?",
+      "texte": [
+        "La préface de 1832, ajoutée trois ans après la première édition anonyme, ne laisse aucun doute : le livre est « un plaidoyer, direct ou indirect, comme on voudra, pour l’abolition de la peine de mort ». Hugo explique qu’en 1829 il a attendu que son idée soit comprise avant de la dire. Il refuse la défense d’un criminel précis : il veut plaider pour tous les accusés présents et à venir.",
+        "Le roman met cette thèse en images. Le condamné n’a pas de nom, son crime n’est pas raconté, ses juges sont des figures vagues : il peut être n’importe quel condamné. Hugo veut qu’on ne regarde pas la faute, mais la mort elle-même, la machine, l’attente. La préface ajoute des arguments classiques : la prison perpétuelle suffit à protéger la société ; la société ne doit ni se venger ni punir à la place de Dieu ; l’exemple ne dissuade pas, car la foule vient voir le spectacle. Le livre, lui, fait ressentir que la sentence s’abat sur des innocents, la femme, la mère, l’enfant. C’est cette combinaison de raison (préface) et de sensation (récit) qui fait la force de l’œuvre."
+      ],
+      "citations": [
+        "un plaidoyer, direct ou indirect, comme on voudra, pour l’abolition de la peine de mort",
+        "Pas de bourreau où le geôlier suffit.",
+        "Se venger est de l’individu, punir est de Dieu."
+      ]
+    },
+    {
+      "titre": "Le condamné est-il coupable, et pourquoi ne connaît-on pas son crime ?",
+      "texte": [
+        "Le narrateur reconnaît avoir tué : au chapitre XI, il se traite de « misérable qui ai commis un véritable crime, qui ai versé du sang ». Au chapitre XXXIV, il évoque « le sang de l’autre et le mien » et parle de « cette année exécrable, qui s’ouvre par un crime et se clôt par un supplice ». Mais le lecteur n’apprend rien de plus : le chapitre XLVII, « Mon histoire », ne contient que la note de l’éditeur qui annonce des feuillets perdus.",
+        "Ce silence est un choix de composition. Dans la préface, Hugo écrit qu’il a dû « élaguer de toutes parts dans son sujet le contingent, l’accident, le particulier » pour plaider la cause d’un condamné quelconque. L’absence d’explication rend impossible la sympathie facile (le crime excusable) ou le rejet facile (le monstre). Elle déplace la question : que la faute soit grave ou non, que vaut un châtiment qui fait de la société un second meurtrier ? Le narrateur le dit : « quel crime je fais commettre à la société ! ». Cette formule retourne l’accusation, sans nier sa responsabilité."
+      ],
+      "citations": [
+        "misérable qui ai commis un véritable crime, qui ai versé du sang",
+        "Misérable ! quel crime j’ai commis, et quel crime je fais commettre à la société !",
+        "la cause d’un condamné quelconque, exécuté un jour quelconque, pour un crime quelconque"
+      ]
+    },
+    {
+      "titre": "Comment Hugo fait-il sentir la souffrance morale du condamné ?",
+      "texte": [
+        "Hugo choisit la forme du journal, où la durée se compte en semaines, puis en heures et en minutes. Le chapitre VIII décompte la procédure du pourvoi pour arriver à six semaines. À partir du chapitre XVIII, les indications d’heure scandent le récit : six heures (le déjeuner), dix heures, onze heures, une heure et quart, jusqu’à « QUATRE HEURES. » Les chapitres se raccourcissent à mesure que la fin approche, comme si le texte lui-même s’épuisait.",
+        "Le narrateur analyse sa souffrance avec la précision d’un clinicien : il parle d’« autopsie intellectuelle » (chapitre VI) et dresse au chapitre XXXVIII l’inventaire de ses sensations physiques. Il s’en prend aux juges qui croient qu’il n’y a rien « avant » ni « après » la chute du couperet : ils ne pensent pas à la torture de l’attente. Ce que la loi appelle une mort douce (chapitre XXXIX) est pour lui une agonie qui dure toute la journée. Hugo transforme ainsi la fixité du condamné en expérience que le lecteur partage, grâce à des sensations précises, des comparaisons concrètes (le spectre de plomb, le bourdon de Notre-Dame) et un rythme de plus en plus haché."
+      ],
+      "citations": [
+        "cette espèce d’autopsie intellectuelle d’un condamné",
+        "Qu’est-ce que la douleur physique près de la douleur morale !",
+        "Encore deux heures et quarante-cinq minutes, et je serai guéri."
+      ]
+    },
+    {
+      "titre": "Que représentent la prison, le bagne et les forçats ?",
+      "texte": [
+        "Hugo ne limite pas son enquête à l’échafaud : il montre l’ensemble de la chaîne pénale. Bicêtre, d’abord, est un ancien château devenu masure (chapitre IV), prison, hospice et asile. Le chapitre XX personnifie la prison : « une espèce d’être horrible, complet, indivisible, moitié maison, moitié homme ». Le ferrage des forçats (chapitre XIII) donne à voir une cérémonie où la société humilie des hommes nus sous la pluie. Le condamné y comprend que « La Grève est soeur de Toulon » : tous les châtiments appartiennent au même système.",
+        "Le friauche du chapitre XXIII complète le tableau. Sa vie, racontée en argot, montre comment la misère de l’orphelin mène au vol, au bagne, à la récidive et à la guillotine. Il a voulu travailler à sa sortie, mais son passeport jaune de forçat libéré lui a fermé toutes les portes. La prison apparaît ainsi comme une machine à fabriquer des criminels, ce que la préface de 1832 dit en parlant des enfants que la société abandonne puis frappe."
+      ],
+      "citations": [
+        "La Grève est soeur de Toulon.",
+        "La prison est une espèce d’être horrible, complet, indivisible, moitié maison, moitié homme.",
+        "Il y a un venin qui y salit tout."
+      ]
+    },
+    {
+      "titre": "Que dit le livre de la foule et du spectacle de l’exécution ?",
+      "texte": [
+        "Le roman est traversé par des foules. Au chapitre II, c’est la nuée de spectateurs « comme des corbeaux autour d’un cadavre » ; au chapitre XXII, une foule si dense qu’elle semble déjà là avant la voiture ; au chapitre XLVIII, la rue entière, les cabarets dont les entresols sont pleins de spectateurs, les marchands de places. La mort devient un divertissement : le jour de l’exécution, les cabaretiers font bonne journée, et les marchandes de fleurs quittent leurs bouquets pour regarder passer le condamné.",
+        "Les petites phrases rapportées sont les plus terribles : la fillette qui bat des mains en annonçant l’exécution dans six semaines (chapitre II), la femme qui montre à son enfant la rainure qu’on graisse (chapitre XXVIII), la vieille qui préfère le condamné à la chaîne des forçats (chapitre XXII). À la fin, le narrateur est pris d’une rage contre ce peuple qui crie « Chapeaux bas ! chapeaux bas ! », comme pour le roi, et il répond : « Eux les chapeaux, moi la tête. » Hugo reprend ici l’argument de sa préface : le spectacle ne moralise pas, il démoralise."
+      ],
+      "citations": [
+        "Bon, dit la plus jeune en battant des mains, ce sera dans six semaines !",
+        "Eux les chapeaux, moi la tête.",
+        "Tout ce peuple rira, battra des mains, applaudira."
+      ]
+    },
+    {
+      "titre": "Quelle place la religion occupe-t-elle dans Le Dernier Jour d’un condamné ?",
+      "texte": [
+        "Le prêtre est présent presque partout, mais il ne console pas. Au chapitre XXX, le condamné est prêt à croire, et ce n’est pas la foi qui lui manque : « Dieu m’est témoin que je crois en lui ». C’est le discours qui le déçoit : il le trouve vague, applicable à tous, plein de citations latines, récité comme un thème. Il explique que l’aumônier de la prison, habitué aux forçats et aux condamnés, a tout d’un fonctionnaire de la consolation.",
+        "Hugo retrouve dans ce passage un argument de la préface : conserver le bourreau après avoir ôté le confesseur est une horrible chose, car la foi s’est affaiblie dans le peuple, et la société envoie à la mort des hommes dont elle ne se soucie pas de l’âme. En même temps, le narrateur garde un besoin intense de présence humaine : « Je veux un prêtre, et un crucifix à baiser ! » (chapitre XLI). Le livre ne s’oppose donc pas à la religion, mais à une religion devenue routine."
+      ],
+      "citations": [
+        "Mais que m’a-t-il dit, ce vieillard ? rien de senti, rien d’attendri, rien de pleuré, rien d’arraché de l’âme",
+        "Ah ! un prêtre ! un prêtre qui sache cela ! Je veux un prêtre, et un crucifix à baiser !"
+      ]
+    },
+    {
+      "titre": "Quelles figures de style et quels procédés trouve-t-on dans le roman ?",
+      "texte": [
+        "Le texte est écrit à la première personne, le plus souvent au présent et au passé composé : l’illusion du journal rend le lecteur contemporain de l’écriture. Les procédés les plus remarquables sont la personnification (la pensée « spectre de plomb » au chapitre I, la prison « être horrible » au chapitre XX, l’Hôtel de Ville qui « vomit des gendarmes » au chapitre XXXVII), les comparaisons concrètes (« la bave d’une limace sur une rose », chapitre XVI) et les métaphores filées (le pourvoi comme une corde qui craque, chapitre XV).",
+        "L’antithèse règne : le beau soleil d’août et le verdict (chapitre II), la voix de la jeune fille et l’argot (chapitre XVI), la tendresse de Pepa et la veste du forçat. Hugo emploie aussi l’énumération (inventaire des sensations, chapitre XXXVIII), la gradation (la supplique du chapitre XXIX, de cinq ans de galères à la perpétuité) et l’ironie sinistre (« je serai guéri »). Le style devient plus court à la fin : phrases nominales, phrases d’une ligne, chapitres de trois lignes. Cette progression de la phrase longue à l’éclat bref reproduit le resserrement du temps."
+      ],
+      "citations": [
+        "comme un spectre de plomb à mes côtés",
+        "Les yeux me cuisent comme si j’étais dans la fumée.",
+        "Les jours d’exécution, il vomit des gendarmes de toutes ses portes, et regarde le condamné avec toutes ses fenêtres."
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "texte": "Condamné à mort !",
+      "chapitre": "Chapitre 1 (I), le condamné",
+      "contexte": "Premiers mots du roman. Le narrateur, enfermé à Bicêtre, nomme l’idée fixe qui le tient depuis cinq semaines. Ces deux mots sont répétés comme un refrain dans tout le chapitre et reparaissent à la fin : le condamné n’est plus défini que par sa sentence."
+    },
+    {
+      "texte": "Mon corps est aux fers dans un cachot, mon esprit est en prison dans une idée.",
+      "chapitre": "Chapitre 1 (I), le condamné",
+      "contexte": "Le narrateur compare sa captivité physique et sa captivité mentale. Le parallélisme de la phrase fait de l’obsession de la mort une seconde prison, encore plus étroite que la première."
+    },
+    {
+      "texte": "Comment une idée sinistre aurait-elle pu poindre parmi tant de gracieuses sensations ?",
+      "chapitre": "Chapitre 2 (II), le condamné",
+      "contexte": "À l’audience, le soleil, les rires de marchandes de fleurs et la petite plante jaune donnent au narrateur l’illusion que la sentence ne peut pas être la mort. Le beau temps rend le verdict plus cruel."
+    },
+    {
+      "texte": "Bon, dit la plus jeune en battant des mains, ce sera dans six semaines !",
+      "chapitre": "Chapitre 2 (II), une jeune fille dans la foule",
+      "contexte": "Au moment où le condamné monte dans la voiture, deux jeunes filles le regardent avec avidité. L’enthousiasme de la plus jeune dit la banalité de l’exécution pour la foule. Le chapitre VIII confirmera son estimation."
+    },
+    {
+      "texte": "les hommes sont tous condamnés à mort avec des sursis indéfinis",
+      "chapitre": "Chapitre 3 (III), le condamné",
+      "contexte": "Le narrateur reprend une formule lue ailleurs pour se consoler : nous sommes tous mortels. L’argument ne dure pas, car la différence reste entre une mort lointaine et une date fixée par la loi."
+    },
+    {
+      "texte": "C’est la vie vue de près.",
+      "chapitre": "Chapitre 4 (IV), le condamné",
+      "contexte": "Après avoir décrit Bicêtre, beau de loin et délabré de près, le narrateur donne sa leçon. La phrase concise vaut pour tout le livre : Hugo veut faire voir de près ce que la société regarde de loin."
+    },
+    {
+      "texte": "cette espèce d’autopsie intellectuelle d’un condamné",
+      "chapitre": "Chapitre 6 (VI), le condamné",
+      "contexte": "Le narrateur explique pourquoi il écrit : son journal sera un examen de sa pensée en train de mourir. La formule résume la méthode du roman, qui dissèque la souffrance morale."
+    },
+    {
+      "texte": "Qu’est-ce que la douleur physique près de la douleur morale !",
+      "chapitre": "Chapitre 6 (VI), le condamné",
+      "contexte": "Le condamné attaque la vanité des juges, fiers de tuer sans presque faire souffrir le corps. Pour lui, la vraie torture est l’attente de six semaines, que l’arrêt n’évoque jamais."
+    },
+    {
+      "texte": "La porte du tombeau ne s’ouvre pas en dedans.",
+      "chapitre": "Chapitre 12 (XII), le condamné",
+      "contexte": "Après l’hallucination où les anciens condamnés l’entourent, le narrateur se calme en pensant que les morts ne reviennent pas. La phrase, d’une logique sèche, rappelle que sa propre mort sera définitive."
+    },
+    {
+      "texte": "La Grève est soeur de Toulon.",
+      "chapitre": "Chapitre 13 (XIII), le condamné",
+      "contexte": "Reconnu par les forçats qui l’appellent camarade, le narrateur comprend que la peine capitale et le bagne sont deux faces d’un même système. La place de Grève, où l’on exécute, et le port de Toulon, où l’on envoie les forçats, sont liés."
+    },
+    {
+      "texte": "On eût dit la bave d’une limace sur une rose.",
+      "chapitre": "Chapitre 16 (XVI), le condamné",
+      "contexte": "Le condamné entend une jeune fille de quinze ans chanter une complainte d’argot, avec une voix pure. Cette comparaison traduit le choc entre la fraîcheur de la voix et la violence des mots : la prison souille tout."
+    },
+    {
+      "texte": "Je n’ai plus que trois pas à faire : Bicêtre, la Conciergerie, la Grève.",
+      "chapitre": "Chapitre 15 (XV), le condamné",
+      "contexte": "Le condamné résume son itinéraire en trois lieux. L’énumération donne à l’avenir l’aspect d’un parcours fixé d’avance, où chaque étape est une station de plus vers la place d’exécution."
+    },
+    {
+      "texte": "La prison est une espèce d’être horrible, complet, indivisible, moitié maison, moitié homme.",
+      "chapitre": "Chapitre 20 (XX), le condamné",
+      "contexte": "Le directeur et le geôlier sont polis, mais le narrateur voit en eux la prison elle-même. Hugo personnifie l’institution : on ne peut séparer le bâtiment de ceux qui le font fonctionner."
+    },
+    {
+      "texte": "Je ne suis pas préparé, mais je suis prêt.",
+      "chapitre": "Chapitre 21 (XXI), le condamné",
+      "contexte": "Réponse du condamné au prêtre qui lui demande s’il est préparé. L’antithèse dit à la fois son absence de préparation spirituelle et son acceptation courageuse de l’épreuve."
+    },
+    {
+      "texte": "on ne parle pas si haut dans la chambre d’un mort",
+      "chapitre": "Chapitre 31 (XXXI), le vieux gendarme",
+      "contexte": "Le gendarme répond à l’architecte qui mesure la cellule et se réjouit des améliorations à venir. La phrase fait du prisonnier un mort avant l’heure et rappelle un minimum de respect dû à un homme qui va mourir."
+    },
+    {
+      "texte": "J’avais le paradis dans le coeur.",
+      "chapitre": "Chapitre 33 (XXXIII), le condamné",
+      "contexte": "À la fin du souvenir de Pepa, le narrateur dit ce qu’il ressentait après leur premier baiser. L’expression contraste avec la cellule : le paradis de l’enfance s’oppose à l’enfer de l’attente."
+    },
+    {
+      "texte": "Encore deux heures et quarante-cinq minutes, et je serai guéri.",
+      "chapitre": "Chapitre 38 (XXXVIII), le condamné",
+      "contexte": "Après l’inventaire de ses douleurs, le narrateur compte le temps qui reste. Le mot « guéri » est ironique : la mort apparaît comme la seule fin de ses maux, et c’est la société qui la lui donne."
+    },
+    {
+      "texte": "Non, mon papa était bien plus beau.",
+      "chapitre": "Chapitre 43 (XLIII), Marie",
+      "contexte": "La fillette refuse que le monsieur barbu et pâle soit son père. Sa phrase innocente est le coup le plus dur du livre : la prison a effacé jusqu’à l’image du père dans la mémoire de l’enfant."
+    },
+    {
+      "texte": "Rendez-moi donc mon papier ; tiens ! c’est pour jouer.",
+      "chapitre": "Chapitre 43 (XLIII), Marie",
+      "contexte": "Marie réclame le papier qu’elle vient d’épeler, sans comprendre qu’il s’agit de l’arrêt de mort de son père. L’ironie dramatique est à son comble : la sentence est un jouet pour elle."
+    },
+    {
+      "texte": "Eux les chapeaux, moi la tête.",
+      "chapitre": "Chapitre 48 (XLVIII), le condamné",
+      "contexte": "Dans la charrette, le condamné entend la foule réclamer « Chapeaux bas ! chapeaux bas ! » comme pour le roi, et répond au prêtre par un trait amer. La réplique, sous forme de jeu de mots, prête au condamné une dignité que la foule lui refuse."
+    },
+    {
+      "texte": "Ma grâce ! ma grâce !",
+      "chapitre": "Chapitre 49 (XLIX), le condamné",
+      "contexte": "Dernière supplique, adressée au juge qui sourit. La répétition, la brièveté et l’exclamation traduisent la panique d’un homme qui s’accroche au seul recours qui lui reste."
+    },
+    {
+      "texte": "un plaidoyer, direct ou indirect, comme on voudra, pour l’abolition de la peine de mort",
+      "chapitre": "Préface de 1832, Victor Hugo",
+      "contexte": "Hugo avoue en 1832 l’intention de son livre, qu’il avait publié trois ans plus tôt sans nom d’auteur. La phrase donne la clé de lecture de tout le roman."
+    }
+  ],
+  "explications": [
+    {
+      "slug": "incipit-chapitre-1",
+      "titre": "L’incipit : chapitre 1 (« Condamné à mort ! »)",
+      "extrait": "Condamné à mort !\nVoilà cinq semaines que j’habite avec cette pensée, toujours seul avec elle, toujours glacé de sa présence, toujours courbé sous son poids !\nAutrefois, car il me semble qu’il y a plutôt des années que des semaines, j’étais un homme comme un autre homme.\nChaque jour, chaque heure, chaque minute avait son idée.\nMon esprit, jeune et riche, était plein de fantaisies.\nIl s’amusait à me les dérouler les unes après les autres, sans ordre et sans fin, brodant d’inépuisables arabesques cette rude et mince étoffe de la vie.\nC’étaient des jeunes filles, de splendides chapes d’évêque, des batailles gagnées, des théâtres pleins de bruit et de lumière, et puis encore des jeunes filles et de sombres promenades la nuit sous les larges bras des marronniers.\nC’était toujours fête dans mon imagination.\nJe pouvais penser à ce que je voulais, j’étais libre.\nMaintenant je suis captif.\nMon corps est aux fers dans un cachot, mon esprit est en prison dans une idée.\nUne horrible, une sanglante, une implacable idée !\nJe n’ai plus qu’une pensée, qu’une conviction, qu’une certitude : condamné à mort !\nQuoi que je fasse, elle est toujours là, cette pensée infernale, comme un spectre de plomb à mes côtés, seule et jalouse, chassant toute distraction, face à face avec moi misérable, et me secouant de ses deux mains de glace quand je veux détourner la tête ou fermer les yeux.\nElle se glisse sous toutes les formes où mon esprit voudrait la fuir, se mêle comme un refrain horrible à toutes les paroles qu’on m’adresse, se colle avec moi aux grilles hideuses de mon cachot ; m’obsède éveillé, épie mon sommeil convulsif, et reparaît dans mes rêves sous la forme d’un couteau.\nJe viens de m’éveiller en sursaut, poursuivi par elle et me disant : — Ah ! ce n’est qu’un rêve !\n— Hé bien ! avant même que mes yeux lourds aient eu le temps de s’entr’ouvrir assez pour voir cette fatale pensée écrite dans l’horrible réalité qui m’entoure, sur la dalle mouillée et suante de ma cellule, dans les rayons pâles de ma lampe de nuit, dans la trame grossière de la toile de mes vêtements, sur la sombre figure du soldat de garde dont la giberne reluit à travers la grille du cachot, il me semble que déjà une voix a murmuré à mon oreille : —\nCondamné à mort !",
+      "situation": "Le roman s’ouvre sur ce premier chapitre, titré « Bicêtre ». Le narrateur, enfermé depuis cinq semaines après sa condamnation, n’a encore ni nom, ni histoire. Le passage est le chapitre entier : une obsession, une comparaison entre l’avant et l’après, puis un réveil qui boucle le texte sur son point de départ.",
+      "problematique": "Comment cet incipit fait-il entrer le lecteur dans l’obsession d’un homme dont l’identité se réduit à sa sentence ?",
+      "mouvements": [
+        {
+          "titre": "Un cri et une durée",
+          "lignes": "l. 1 à 2",
+          "analyse": [
+            "Le roman s’ouvre sans présentation : aucun nom, aucun lieu, aucune date, sinon le titre « Bicêtre ». Les deux premiers mots, « Condamné à mort ! », forment une phrase sans sujet ni verbe conjugué. Ce participe passé employé seul fait de la sentence la seule identité du narrateur. Le point d’exclamation transforme le constat en cri, comme si l’homme se répétait la phrase pour s’en persuader.",
+            "La ligne 2 donne la durée : « Voilà cinq semaines que j’habite avec cette pensée ». Le verbe « habiter » est inattendu : il suggère une cohabitation forcée, presque domestique, avec une présence qui occupe tout l’espace. L’anaphore de « toujours » (« toujours seul avec elle, toujours glacé de sa présence, toujours courbé sous son poids ») ne laisse aucune interruption. Les trois compléments forment une gradation : l’isolement, le froid physique, enfin l’écrasement. La pensée est déjà traitée comme un être qui pèse, avant même d’avoir reçu un nom."
+          ]
+        },
+        {
+          "titre": "L’avant : une imagination libre",
+          "lignes": "l. 3 à 9",
+          "analyse": [
+            "Le passage s’appuie sur l’opposition entre « Autrefois » et le présent. L’imparfait d’habitude (« avait », « était plein », « s’amusait ») installe un temps qui paraît ancien, au point que le narrateur se corrige : « il me semble qu’il y a plutôt des années que des semaines ». L’angoisse dilate le temps.",
+            "L’anaphore « Chaque jour, chaque heure, chaque minute » fait descendre l’échelle du temps jusqu’à l’unité la plus petite : son esprit n’était jamais vide. À la ligne 6, une métaphore filée assimile l’imagination à une broderie : l’esprit déroule ses fantaisies « brodant d’inépuisables arabesques cette rude et mince étoffe de la vie ». Les adjectifs « rude » et « mince » disent que la vie ordinaire était pauvre, mais que l’imagination la décorait.",
+            "La ligne 7 énumère les rêves d’un jeune homme : des « jeunes filles » (deux fois), des « splendides chapes d’évêque », des « batailles gagnées », des « théâtres pleins de bruit et de lumière ». On y lit l’amour, l’ambition, le plaisir. Cette liste presque banale montre un homme ordinaire, riche d’idées et sans noirceur. La phrase simple de la ligne 9, « j’étais libre », donne la définition de la liberté : penser ce qu’on veut."
+          ]
+        },
+        {
+          "titre": "L’après : une idée qui emprisonne",
+          "lignes": "l. 10 à 15",
+          "analyse": [
+            "Le présent revient avec « Maintenant je suis captif ». La ligne 11 repose sur un parallélisme : « Mon corps est aux fers dans un cachot, mon esprit est en prison dans une idée. » La construction identique place l’idée sur le même plan que le cachot : le condamné est enfermé deux fois, et la seconde prison est la plus étroite. La ligne 12 empile trois épithètes en gradation (« horrible », « sanglante », « implacable »), chacune précédée de « une », ce qui produit un martèlement. La ligne 13 emploie la restriction (« Je n’ai plus qu’une pensée, qu’une conviction, qu’une certitude ») : l’esprit autrefois riche est réduit à un seul contenu.",
+            "La pensée devient alors un personnage. Elle est un « spectre de plomb » : le fantôme, immatériel, est associé au métal le plus lourd, ce qui exprime à la fois la hantise et le poids. Elle est « seule et jalouse », elle va jusqu’à « me secouant de ses deux mains de glace ». La ligne 15 enchaîne des verbes de plus en plus invasifs (« se glisse », « se mêle », « se colle », « m’obsède », « épie ») et compare la pensée à « un refrain horrible » : elle se mêle même aux paroles des autres. La dernière image, « la forme d’un couteau », annonce la guillotine sans la nommer."
+          ]
+        },
+        {
+          "titre": "Le réveil : une boucle",
+          "lignes": "l. 16 à 18",
+          "analyse": [
+            "Le dernier mouvement raconte un réveil. Le narrateur espère d’abord que le cauchemar est fini : « Ah ! ce n’est qu’un rêve ! ». La ligne 17 est une très longue phrase qui retarde sa proposition principale. Elle énumère, avec la répétition des prépositions « dans » et « sur », tous les endroits où la pensée est « écrite » : la dalle, les rayons de la lampe, la toile des vêtements, le visage du soldat de garde. L’idée devient un texte gravé sur le réel, ce qui annonce l’acte d’écrire qui fondera le journal.",
+            "Les détails concrets (« la dalle mouillée et suante », « la giberne » qui reluit) ancrent le texte dans la réalité du cachot. La phrase s’achève sur une voix qui « murmure » : « Condamné à mort ! ». Le chapitre se referme sur ses premiers mots. Ce retour circulaire montre qu’il n’y a pas d’issue : la pensée revient toujours au point de départ. Le murmure, après le cri initial, la rend plus intime et plus menaçante."
+          ]
+        }
+      ],
+      "grammaire": [
+        "Dans la phrase « Voilà cinq semaines que j’habite avec cette pensée » (l. 2), quelle est la valeur du présent et quel est le rôle de la tournure voilà … que ? Cette tournure exprime la durée : elle équivaut à il y a cinq semaines que, ou à depuis cinq semaines. Le présent de « j’habite » est un présent d’action prolongée : l’action a commencé dans le passé (la condamnation) et se poursuit au moment où il écrit. Le choix de ce présent plutôt que d’un passé donne au lecteur le sentiment que l’état du narrateur dure encore.",
+        "Dans la phrase de la ligne 17 « avant même que mes yeux lourds aient eu le temps de s’entr’ouvrir assez pour voir cette fatale pensée », comment sont construites les subordonnées ? « avant même que » introduit une subordonnée circonstancielle de temps, qui exige le subjonctif (« aient eu », subjonctif passé). L’infinitif « s’entr’ouvrir » complète « le temps de », et « assez pour voir » est une construction de conséquence : les yeux sont trop lourds pour voir la pensée avant que la voix ne murmure. La phrase, longue, repose sur cette accumulation de subordonnées qui retarde la chute."
+      ],
+      "conclusion": [
+        "L’incipit installe en une page la méthode du livre : une pensée unique, un narrateur sans nom, et un lecteur placé dans la tête du condamné. Les images (spectre de plomb, refrain, couteau) font de la peine de mort une présence avant d’en faire un événement. La boucle finale annonce que le roman ne sortira pas de ce cercle avant la fin du jour d’exécution."
+      ],
+      "ouverture": [
+        "On peut rapprocher cet incipit de celui de L’Étranger de Camus : dans les deux cas, un narrateur parle à la première personne, sans présentation, et le lecteur est installé d’emblée dans une situation limite. Chez Hugo, le ton est tragique et l’idée fixe prend la forme d’un spectre ; chez Camus, le ton est neutre et le récit se tient à distance de l’émotion."
+      ]
+    },
+    {
+      "slug": "chapitre-2-verdict",
+      "titre": "Le chapitre 2 : le verdict (extrait)",
+      "extrait": "Tout à coup le président, qui n’attendait que l’avocat, m’invita à me lever.\nLa troupe porta les armes ; comme par un mouvement électrique, toute l’assemblée fut debout au même instant.\nUne figure insignifiante et nulle, placée à une table au-dessous du tribunal, c’était, je pense, le greffier, prit la parole, et lut le verdict que les jurés avaient prononcé en mon absence.\nUne sueur froide sortit de tous mes membres ; je m’appuyai au mur pour ne pas tomber.\n— Avocat, avez-vous quelque chose à dire sur l’application de la peine ? demanda le président.\nJ’aurais eu, moi, tout à dire, mais rien ne me vint.\nMa langue resta collée à mon palais.\nLe défenseur se leva.\nJe compris qu’il cherchait à atténuer la déclaration du jury, et à mettre dessous, au lieu de la peine qu’elle provoquait, l’autre peine, celle que j’avais été si blessé de lui voir espérer.\nIl fallut que l’indignation fût bien forte, pour se faire jour à travers les mille émotions qui se disputaient ma pensée.\nJe voulus répéter à haute voix ce que je lui avais déjà dit : Plutôt cent fois la mort !\nMais l’haleine me manqua et je ne pus que l’arrêter rudement par le bras, en criant avec une force convulsive : Non !\nLe procureur général combattit l’avocat, et je l’écoutai avec une satisfaction stupide.\nPuis les juges sortirent, puis ils rentrèrent, et le président me lut mon arrêt.\n— Condamné à mort ! dit la foule ; et, tandis qu’on m’emmenait, tout ce peuple se rua sur mes pas avec le fracas d’un édifice qui se démolit.\nMoi je marchais, ivre et stupéfait.\nUne révolution venait de se faire en moi.\nJusqu’à l’arrêt de mort, je m’étais senti respirer, palpiter, vivre dans le même milieu que les autres hommes ; maintenant je distinguais clairement comme une clôture entre le monde et moi.\nRien ne m’apparaissait plus sous le même aspect qu’auparavant.\nCes larges fenêtres lumineuses, ce beau soleil, ce ciel pur, cette jolie fleur, tout cela était blanc et pâle, de la couleur d’un linceul.\nCes hommes, ces femmes, ces enfants qui se pressaient sur mon passage, je leur trouvais des airs de fantômes.\nAu bas de l’escalier, une noire et sale voiture grillée m’attendait.\nAu moment d’y monter, je regardai au hasard dans la place.\n— Un condamné à mort ! criaient les passants en courant vers la voiture.\nÀ travers le nuage qui me semblait s’être interposé entre les choses et moi, je distinguai deux jeunes filles qui me suivaient avec des yeux avides ; — Bon, dit la plus jeune en battant des mains, ce sera dans six semaines !",
+      "situation": "Le chapitre II raconte le procès, dont le narrateur se souvient. Cet extrait est la fin du chapitre : le président l’invite à se lever, on lit le verdict, l’avocat plaide en faveur de la peine inférieure, le condamné proteste, puis il sort de la salle et rejoint la voiture qui le ramène à Bicêtre. Jusque-là, la salle était claire et pleine de soleil.",
+      "problematique": "Comment le récit du verdict fait-il sentir au lecteur le basculement du condamné hors du monde des vivants ?",
+      "mouvements": [
+        {
+          "titre": "Une lecture sans contenu",
+          "lignes": "l. 1 à 7",
+          "analyse": [
+            "Le passage commence par un mouvement collectif : « toute l’assemblée fut debout au même instant ». La comparaison avec « un mouvement électrique » rend la scène mécanique. Le narrateur est assis, tout le monde se lève : il devient le centre.",
+            "Le plus remarquable est ce qui manque. Le greffier « lut le verdict », mais le texte ne le rapporte pas. L’ellipse rend la scène plus angoissante : le lecteur, comme le condamné, entend sans comprendre. Le greffier lui-même est présenté comme « une figure insignifiante et nulle » ; le contraste entre sa nullité et la gravité de ce qu’il lit montre que la mort est annoncée par un employé. Les réactions du corps traduisent ce que les mots taisent : « Une sueur froide sortit de tous mes membres ; je m’appuyai au mur ». Le président pose ensuite la question de procédure, « avez-vous quelque chose à dire sur l’application de la peine ? ». La formule administrative contraste avec l’impuissance du condamné : « Ma langue resta collée à mon palais »."
+          ]
+        },
+        {
+          "titre": "L’avocat, le procureur : une procédure qui échappe",
+          "lignes": "l. 8 à 14",
+          "analyse": [
+            "Le deuxième mouvement concerne la discussion sur la peine. Le narrateur comprend que l’avocat veut « atténuer la déclaration du jury ». Il ne reconnaît plus sa propre cause : la peine que son avocat espère obtenir est celle dont il a été « si blessé » de lui voir parler. L’indignation, plus forte que « les mille émotions » qui l’assaillent, lui fait rappeler son refus : « Plutôt cent fois la mort ! ». Mais le souffle lui manque, et il ne peut qu’arrêter l’avocat « rudement par le bras, en criant avec une force convulsive : Non ! ». Le dernier mot est un cri, mais son geste est inutile.",
+            "Le passage montre un homme qui préfère mourir à finir au bagne. Les phrases suivantes accélèrent, avec une série de verbes au passé simple, courts et sans commentaire : « Le procureur général combattit l’avocat », « les juges sortirent », « ils rentrèrent ». La satisfaction qu’il éprouve à écouter le procureur est « stupide » : l’adjectif dit que le condamné n’est plus maître de ses réactions. L’arrêt, lui, n’est pas cité : « le président me lut mon arrêt ». C’est la foule qui prononce les mots."
+          ]
+        },
+        {
+          "titre": "Une révolution intérieure",
+          "lignes": "l. 15 à 21",
+          "analyse": [
+            "La ligne 15 donne le verdict par la foule : « Condamné à mort ! dit la foule ». Le même cri revient, mais il vient du dehors, et sa violence est rendue par la comparaison « avec le fracas d’un édifice qui se démolit ». Le narrateur marche « ivre et stupéfait ». La phrase « Une révolution venait de se faire en moi » est brève et solennelle ; le plus-que-parfait de « m’étais senti respirer, palpiter, vivre » (l. 18) situe la vie d’avant dans un passé révolu, tandis que « maintenant » ouvre une autre période.",
+            "L’image de la « clôture entre le monde et moi » (l. 18) exprime l’isolement. Puis le texte reprend les éléments heureux du début du chapitre : « ces larges fenêtres lumineuses, ce beau soleil, ce ciel pur, cette jolie fleur ». L’anaphore de « ce » les rappelle un à un, pour dire que tout cela « était blanc et pâle, de la couleur d’un linceul ». Les hommes, les femmes et les enfants prennent « des airs de fantômes ». Les vivants deviennent des spectres : le condamné est déjà de l’autre côté."
+          ]
+        },
+        {
+          "titre": "La sortie : la voiture et la fillette",
+          "lignes": "l. 22 à 25",
+          "analyse": [
+            "Dernier mouvement : le retour. La voiture est « noire et sale », « grillée » : elle prolonge la prison. Le narrateur regarde « au hasard dans la place », mais il est reconnu par les passants qui crient « Un condamné à mort ! ». L’expression revient une dernière fois, désormais lancée comme un spectacle.",
+            "La scène se clôt sur une phrase d’enfant. Le narrateur voit « à travers le nuage » deux jeunes filles « avec des yeux avides ». La plus jeune bat des mains : « ce sera dans six semaines ! ». Le contraste entre le geste joyeux et l’annonce de mort est cruel. La phrase est brève, au futur, et dite avec assurance : la date est déjà prévisible, la mort est un événement attendu par tous. Elle ouvre la série de décomptes du chapitre VIII et prépare la dénonciation du spectacle de la guillotine, thème central de la préface."
+          ]
+        }
+      ],
+      "grammaire": [
+        "Analysez la phrase « Avocat, avez-vous quelque chose à dire sur l’application de la peine ? demanda le président » (l. 5). C’est une interrogation directe totale (réponse oui ou non), construite avec inversion du sujet : « avez-vous » au lieu de « vous avez ». La proposition incise « demanda le président » est elle aussi à l’inversion du sujet, comme toujours après une réplique rapportée. Le mot « Avocat » est une apostrophe sans article. Cette phrase formelle, entièrement conforme au protocole, contraste avec le trouble du narrateur.",
+        "Dans « tandis qu’on m’emmenait, tout ce peuple se rua sur mes pas » (l. 15), quelle est la valeur de la subordonnée et des temps ? « tandis que » introduit une subordonnée circonstancielle de temps exprimant la simultanéité : l’imparfait « emmenait » indique une action en cours, pendant que le passé simple « se rua » marque un événement soudain qui se détache. Le pronom « on » désigne des gendarmes anonymes. Le passage de l’imparfait au passé simple fait ressortir la brutalité de la foule."
+      ],
+      "conclusion": [
+        "Le chapitre II installe un contraste que le roman exploite jusqu’au bout : le beau temps et la mort, la banalité de la procédure et la violence de ses conséquences. Le verdict n’est jamais cité : Hugo montre ses effets sur le corps et sur la perception du monde, ce qui permet à tout lecteur de se mettre à la place du condamné."
+      ],
+      "ouverture": [
+        "On peut comparer cette scène avec le procès de Meursault dans L’Étranger de Camus, où la condamnation est elle aussi entendue comme à distance, ou avec le procès de Julien Sorel dans Le Rouge et le Noir de Stendhal. Chez Hugo, la sentence n’est pas discutée : seul compte le choc de l’annonce."
+      ]
+    },
+    {
+      "slug": "chapitre-13-forcats",
+      "titre": "Le chapitre 13 : la ronde des forçats (extrait)",
+      "extrait": "Un rayon de soleil reparut.\nOn eût dit qu’il mettait le feu à tous ces cerveaux.\nLes forçats se levèrent à la fois, comme par un mouvement convulsif.\nLes cinq cordons se rattachèrent par les mains, et tout à coup se formèrent en ronde immense autour de la branche de la lanterne.\nIls tournaient à fatiguer les yeux.\nIls chantaient une chanson du bagne, une romance d’argot, sur un air tantôt plaintif, tantôt furieux et gai ; on entendait par intervalles des cris grêles, des éclats de rire déchirés et haletants se mêler aux mystérieuses paroles ; puis des acclamations furibondes ; et les chaînes qui s’entre-choquaient en cadence servaient d’orchestre à ce chant plus rauque que leur bruit.\nSi je cherchais une image du sabbat, je ne la voudrais ni meilleure ni pire.\nOn apporta dans le préau un large baquet.\nLes gardes-chiourme rompirent la danse des forçats à coups de bâton, et les conduisirent à ce baquet, dans lequel on voyait nager je ne sais quelles herbes dans je ne sais quel liquide fumant et sale.\nIls mangèrent.\nPuis, ayant mangé, ils jetèrent sur le pavé ce qui restait de leur soupe et de leur pain bis, et se remirent à danser et à chanter.\nIl paraît qu’on leur laisse cette liberté le jour du ferrage et la nuit qui le suit.\nJ’observais ce spectacle étrange avec une curiosité si avide, si palpitante, si attentive, que je m’étais oublié moi-même.\nUn profond sentiment de pitié me remuait jusqu’aux entrailles, et leurs rires me faisaient pleurer.\nTout à coup, à travers la rêverie profonde où j’étais tombé, je vis la ronde hurlante s’arrêter et se taire.\nPuis tous les yeux se tournèrent vers la fenêtre que j’occupais.\n— Le condamné ! le condamné ! crièrent-ils tous en me montrant du doigt ; et les explosions de joie redoublèrent.\nJe restai pétrifié.\nJ’ignore d’où ils me connaissaient et comment ils m’avaient reconnu.\n— Bonjour ! bonsoir ! me crièrent-ils avec leur ricanement atroce.\nUn des plus jeunes, condamné aux galères perpétuelles, face luisante et plombée, me regarda d’un air d’envie en disant : — Il est heureux ! il sera rogné !\nAdieu, camarade !\nJe ne puis dire ce qui se passait en moi.\nJ’étais leur camarade en effet.\nLa Grève est soeur de Toulon.\nJ’étais même placé plus bas qu’eux ; ils me faisaient honneur.\nJe frissonnai.\nOui, leur camarade !\nEt quelques jours plus tard, j’aurais pu aussi, moi, être un spectacle pour eux.",
+      "situation": "Le chapitre XIII raconte le ferrage des forçats qui doivent partir pour Toulon, vu depuis une fenêtre par le condamné. L’extrait en est la dernière partie : le soleil revient après la pluie et les carcans rivés, les forçats dansent et chantent, mangent, puis découvrent à la fenêtre le condamné à mort, qu’ils appellent leur camarade.",
+      "problematique": "Comment cette scène fait-elle passer le narrateur du statut de spectateur à celui de camarade des forçats ?",
+      "mouvements": [
+        {
+          "titre": "Le sabbat des forçats",
+          "lignes": "l. 1 à 12",
+          "analyse": [
+            "Le soleil qui reparaît après la pluie devrait apporter de l’apaisement, mais il produit l’effet inverse : « On eût dit qu’il mettait le feu à tous ces cerveaux ». La métaphore du feu rend la gaieté des forçats frénétique. Ils se lèvent « comme par un mouvement convulsif » et forment une « ronde immense » : le mot « immense » donne à l’image l’allure d’un rituel.",
+            "La ligne 6 est une longue phrase dominée par l’accumulation : « un air tantôt plaintif, tantôt furieux et gai », « des cris grêles, des éclats de rire déchirés et haletants », « des acclamations furibondes ». L’antithèse (plaintif et furieux) et les adjectifs de douleur (« déchirés », « haletants ») montrent que la joie est un cri de souffrance. La métaphore musicale conclut la phrase : « les chaînes qui s’entre-choquaient en cadence servaient d’orchestre » : les fers font la musique de la danse. La comparaison avec le sabbat (l. 7), avec son rythme balancé (« ni meilleure ni pire »), place la scène dans l’imaginaire de l’enfer.",
+            "Les lignes 8 à 12 retombent dans le trivial : le « large baquet » contient « je ne sais quelles herbes dans je ne sais quel liquide fumant et sale ». La répétition de « je ne sais » traduit le dégoût du narrateur. Le verbe « Ils mangèrent » est isolé en une phrase de deux mots, qui rabaisse les hommes au rang d’animaux. Puis ils jettent les restes et se remettent à danser : la liberté qu’on leur laisse est une façon de les faire oublier qu’ils sont enchaînés."
+          ]
+        },
+        {
+          "titre": "Le regard qui se retourne",
+          "lignes": "l. 13 à 22",
+          "analyse": [
+            "Le deuxième mouvement bouleverse la position du narrateur. Jusque-là, il est un spectateur fasciné : « curiosité si avide, si palpitante, si attentive, que je m’étais oublié moi-même ». La gradation des trois adjectifs montre l’intensité de son regard. La pitié le prend : « leurs rires me faisaient pleurer ». L’antithèse rires/pleurs renverse le sens de la scène : ce n’est pas la joie des forçats qui le touche, mais leur détresse.",
+            "Puis le rythme change : « Tout à coup », la ronde « s’arrêter et se taire ». Le verbe de perception (« je vis ») est suivi de deux infinitifs qui disent l’arrêt brusque du bruit. Tous les yeux se tournent vers lui. Les forçats crient : « Le condamné ! le condamné ! ». Le narrateur l’écrit en trois mots, « Je restai pétrifié » : la phrase courte, au passé simple, exprime l’immobilité du choc. Le « ricanement atroce » de leurs salutations (« Bonjour ! bonsoir ! ») est une moquerie. La réplique du jeune forçat, qui l’envie parce qu’il sera « rogné » (guillotiné), est un renversement terrible : pour lui, la guillotine vaut mieux que les galères perpétuelles."
+          ]
+        },
+        {
+          "titre": "La reconnaissance : « La Grève est soeur de Toulon »",
+          "lignes": "l. 23 à 29",
+          "analyse": [
+            "La fin du passage est constituée de phrases brèves, presque haletantes : « Je ne puis dire ce qui se passait en moi. » « J’étais leur camarade en effet. » La réflexion du narrateur est contenue dans la formule « La Grève est soeur de Toulon ». La personnification des lieux fait de la place où l’on exécute et du port où l’on enchaîne deux membres d’une même famille. La phrase résume la thèse implicite du chapitre : tous les châtiments appartiennent au même système.",
+            "L’humilité du narrateur est frappante : « J’étais même placé plus bas qu’eux ; ils me faisaient honneur ». Le condamné à mort est au sommet d’une hiérarchie de la peine, mais ce sommet est une chute. L’apposition « Oui, leur camarade ! » reprend le mot avec un cri qui accepte et refuse à la fois. La dernière phrase (« j’aurais pu aussi, moi, être un spectacle pour eux ») opère un retournement ironique : le spectateur devenu spectacle. Le conditionnel passé « aurais pu » évoque une chute évitée de justesse."
+          ]
+        }
+      ],
+      "grammaire": [
+        "Étudiez la phrase « Si je cherchais une image du sabbat, je ne la voudrais ni meilleure ni pire » (l. 7). C’est une phrase hypothétique : la subordonnée en « si » est à l’imparfait (« cherchais »), la principale au conditionnel présent (« voudrais »). Elle exprime une hypothèse dont la réalisation est peu probable, qui sert surtout à renforcer l’affirmation : la scène est le meilleur sabbat possible. La négation est double (ne … ni … ni) ; « meilleure » et « pire » sont des attributs du COD « la » (= une image du sabbat).",
+        "Que remarque-t-on dans « je vis la ronde hurlante s’arrêter et se taire » (l. 15) ? C’est une proposition infinitive, introduite par un verbe de perception (« voir »). Le groupe « la ronde hurlante » est le sujet des infinitifs « s’arrêter » et « se taire », mais il se trouve avant eux, après le verbe principal « je vis ». Le passé simple « vis » situe l’événement à un moment précis, après l’imparfait descriptif qui précède."
+      ],
+      "conclusion": [
+        "Cet extrait montre le retournement central du chapitre : celui qui regardait avec pitié est reconnu comme l’un des leurs. La chanson, la ronde et les chaînes forment un spectacle infernal ; la phrase sur la Grève et Toulon dit que Hugo ne distingue pas les châtiments. Il prépare l’évanouissement qui termine le chapitre."
+      ],
+      "ouverture": [
+        "On peut relier ce passage au personnage de Jean Valjean dans Les Misérables du même Hugo, ancien forçat de Toulon à qui la société interdit de redevenir un homme libre. On peut aussi le rapprocher du récit du friauche (chapitre XXIII) qui explique comment le bagne fabrique des récidivistes."
+      ]
+    },
+    {
+      "slug": "chapitre-23-friauche",
+      "titre": "Le chapitre 23 : la rencontre avec le friauche (extrait)",
+      "extrait": "Je ne sais à quoi je pensais, ni depuis combien de temps j’étais là, quand un brusque et violent éclat de rire à mon oreille m’a réveillé de ma rêverie.\nJ’ai levé les yeux en tressaillant.\nJe n’étais plus seul dans la cellule.\nUn homme s’y trouvait avec moi, un homme d’environ cinquante-cinq ans, de moyenne taille ; ridé, voûté, grisonnant ; à membres trapus ; avec un regard louche dans des yeux gris, un rire amer sur le visage ; sale, en guenilles, demi-nu, repoussant à voir.\nIl paraît que la porte s’était ouverte, l’avait vomi, puis s’était refermée sans que je m’en fusse aperçu.\nSi la mort pouvait venir ainsi !\nNous nous sommes regardés quelques secondes fixement, l’homme et moi ; lui, prolongeant son rire qui ressemblait à un râle ; moi, demi-étonné, demi-effrayé.\n— Qui êtes-vous ? lui ai-je dit enfin.\n— Drôle de demande ! a-t-il répondu.\nUn friauche.\n— Un friauche !\nQu’est-ce que cela veut dire ?\nCette question a redoublé sa gaieté.\n— Cela veut dire, s’est-il écrié au milieu d’un éclat de rire, que le taule jouera au panier avec ma sorbonne dans six semaines, comme il va faire avec ta tronche dans six heures.\n— Ha ! ha ! il paraît que tu comprends maintenant.\nEn effet, j’étais pâle, et mes cheveux se dressaient.\nC’était l’autre condamné, le condamné du jour, celui qu’on attendait à Bicêtre, mon héritier.",
+      "situation": "Le chapitre XXIII se passe au Palais de Justice, dans un cabinet voisin de celui du directeur de la Conciergerie. L’extrait est le début du chapitre : le condamné, laissé seul sous verrou, est tiré de sa rêverie par l’apparition d’un autre prisonnier, un vieux forçat qui lui apprend, en argot, qu’il est lui aussi condamné à mort.",
+      "problematique": "Comment cette apparition fait-elle surgir un double grotesque qui révèle au narrateur son avenir et celui du condamné de demain ?",
+      "mouvements": [
+        {
+          "titre": "L’intrusion",
+          "lignes": "l. 1 à 7",
+          "analyse": [
+            "L’arrivée du forçat est d’abord un bruit : « un brusque et violent éclat de rire à mon oreille ». Le rire, sonore, rompt le silence de la cellule. Ensuite, la scène devient visuelle. Le narrateur écrit : « J’ai levé les yeux en tressaillant. Je n’étais plus seul dans la cellule ». La phrase négative souligne l’invasion de l’espace.",
+            "Le portrait de la ligne 4 est une longue énumération : l’âge (« cinquante-cinq ans »), la taille, puis une série d’adjectifs en gradation négative (« ridé, voûté, grisonnant »), un regard « louche », un « rire amer », et enfin « sale, en guenilles, demi-nu, repoussant à voir ». Les adjectifs s’accumulent par juxtaposition, sans verbe, comme un inventaire de laideur. Ce vieil homme est le contraire du narrateur, jeune, raffiné par l’éducation. Il est le produit de la misère.",
+            "La ligne 5 emploie un verbe étonnant : la porte « l’avait vomi ». La métaphore fait du forçat un rejet de la prison. Le plus-que-parfait (« s’était ouverte », « s’était refermée ») montre que l’événement a eu lieu sans que le narrateur s’en aperçoive. La ligne 6, « Si la mort pouvait venir ainsi ! », est une exclamation sinistre : la mort pourrait arriver aussi silencieusement.",
+            "Les deux hommes se regardent ensuite « fixement » : le regard précède les mots. Le parallélisme de la ligne 7 (« lui, prolongeant son rire qui ressemblait à un râle ; moi, demi-étonné, demi-effrayé ») met en miroir les deux attitudes, et le « râle », mot qui évoque l’agonie, donne au rire une teinte de mort."
+          ]
+        },
+        {
+          "titre": "Un dialogue en argot",
+          "lignes": "l. 8 à 13",
+          "analyse": [
+            "Le dialogue commence par la question polie du narrateur : « Qui êtes-vous ? ». La réponse du vieux est une raillerie : « Drôle de demande ! ».",
+            "Il donne alors un mot que le narrateur ne comprend pas : « Un friauche. » La répétition de ce mot dans la question « Un friauche ! Qu’est-ce que cela veut dire ? » met en scène le décalage de langage. L’argot du forçat, que le narrateur avait décrit au chapitre V comme « une verrue » sur la langue, devient ici la langue de l’autre. Le rire du vieux redouble, car la question de l’homme bien élevé l’amuse. Le texte montre que deux mondes cohabitent dans la même cellule sans se comprendre, jusqu’à ce que la réponse leur soit commune."
+          ]
+        },
+        {
+          "titre": "La révélation",
+          "lignes": "l. 14 à 17",
+          "analyse": [
+            "La phrase du forçat est une longue tirade où le comique noir et la menace s’entremêlent : « le taule jouera au panier avec ma sorbonne dans six semaines, comme il va faire avec ta tronche dans six heures ». Le parallèle entre « ma sorbonne » et « ta tronche » met côte à côte deux mots d’argot pour la tête. Le bourreau (« le taule ») joue « au panier » : la guillotine est traitée comme un jeu. L’opposition entre six semaines et six heures précise la différence de durée et rapproche leurs deux sorts.",
+            "La suite, « Ha ! ha ! il paraît que tu comprends maintenant », est un passage au tutoiement : le forçat se met d’emblée au niveau du narrateur. La dernière phrase donne la réaction du narrateur : « j’étais pâle, et mes cheveux se dressaient ». Il comprend que l’homme est « l’autre condamné, le condamné du jour, celui qu’on attendait à Bicêtre, mon héritier ». Le mot « héritier » est ironique : le forçat hérite de la place dans le cachot de Bicêtre que le narrateur quitte. Le narrateur trouve dans ce vieillard un reflet, grotesque et fraternel, de sa propre fin."
+          ]
+        }
+      ],
+      "grammaire": [
+        "Dans la phrase « Il paraît que la porte s’était ouverte, l’avait vomi, puis s’était refermée sans que je m’en fusse aperçu » (l. 5), quelle est la nature de « sans que je m’en fusse aperçu » ? « sans que » introduit une subordonnée circonstancielle exprimant la manière ou la circonstance, qui exige le subjonctif. Le verbe est au subjonctif plus-que-parfait (« fusse aperçu »), temps de la langue écrite soutenue. Il marque l’antériorité par rapport au plus-que-parfait de l’indicatif de la principale. Le texte joue sur cette série d’antériorités (« s’était ouverte », « s’était refermée », « fusse aperçu ») pour dire que le forçat est entré avant que le narrateur n’en prenne conscience.",
+        "Quelle est la fonction de la proposition « que le taule jouera au panier avec ma sorbonne dans six semaines » (l. 14) ? C’est une proposition subordonnée complétive, introduite par « que », complément d’objet direct du verbe « veut dire » (Cela veut dire … que). Elle est suivie d’une subordonnée comparative introduite par « comme » (« comme il va faire avec ta tronche ») qui établit un parallèle. Le futur simple (« jouera ») et le futur proche (« va faire ») expriment deux avenirs, l’un plus lointain, l’autre imminent."
+      ],
+      "conclusion": [
+        "Cette rencontre est le point d’orgue de l’argot dans le roman : le narrateur apprend la langue de l’autre au moment où il lui ressemble le plus. Le forçat est un double inversé, fait de rires, de saleté et de vie dure. Hugo le place face à son héros pour montrer que la peine de mort touche aussi bien l’homme instruit que l’orphelin devenu voleur."
+      ],
+      "ouverture": [
+        "On peut rapprocher cette scène de Claude Gueux, récit de Hugo publié en 1834, qui raconte lui aussi un homme du peuple condamné après un parcours de misère. On peut aussi la mettre en regard du chapitre XIII, où les forçats appellent le narrateur « camarade » : ici, c’est un seul homme qui le reconnaît comme tel."
+      ]
+    },
+    {
+      "slug": "chapitre-49-quatre-heures",
+      "titre": "L’excipit : chapitre 49 (« Quatre heures »)",
+      "extrait": "Un juge, un commissaire, un magistrat, je ne sais de quelle espèce, vient de venir.\nJe lui ai demandé ma grâce en joignant les deux mains et en me traînant sur les deux genoux.\nIl m’a répondu, en souriant fatalement, si c’est là tout ce que j’avais à lui dire.\n— Ma grâce ! ma grâce ! ai-je répété, ou, par pitié, cinq minutes encore !\nQui sait ? elle viendra peut-être !\nCela est si horrible, à mon âge, de mourir ainsi !\nDes grâces qui arrivent au dernier moment, on l’a vu souvent.\nEt à qui fera-t-on grâce, monsieur, si ce n’est à moi ?\nCet exécrable bourreau ! il s’est approché du juge pour lui dire que l’exécution devait être faite à une certaine heure, que cette heure approchait, qu’il était responsable, que d’ailleurs il pleut et que cela risque de se rouiller.\n— Eh, par pitié ! une minute pour attendre ma grâce ! ou je me défends, je mords !\nLe juge et le bourreau sont sortis.\nJe suis seul.\nSeul avec deux gendarmes.\nOh ! l’horrible peuple avec ses cris d’hyène ! —\nQui sait si je ne lui échapperai pas ? si je ne serai pas sauvé ? si ma grâce ?…\nIl est impossible qu’on ne me fasse pas grâce !\nAh ! les misérables ! il me semble qu’on monte l’escalier…\nQUATRE HEURES.",
+      "situation": "Le chapitre XLIX est le dernier du roman. Le condamné est monté dans une chambre de l’Hôtel de Ville où il a demandé à faire une dernière déclaration. Le chapitre est entier : un juge entre, le condamné supplie, le bourreau parle de l’heure, puis il reste seul avec deux gendarmes et croit entendre qu’on monte l’escalier.",
+      "problematique": "Comment cette fin sans exécution fait-elle de l’attente de la mort le vrai sujet du livre ?",
+      "mouvements": [
+        {
+          "titre": "La supplique",
+          "lignes": "l. 1 à 8",
+          "analyse": [
+            "Le chapitre s’ouvre sur l’arrivée d’un magistrat dont l’identité reste vague : « Un juge, un commissaire, un magistrat, je ne sais de quelle espèce ». L’énumération en gradation descendante (juge, commissaire, magistrat) montre que le narrateur ne sait plus à qui il parle : les fonctions s’effacent derrière une fonction unique, celle qui peut accorder ou refuser.",
+            "Le condamné se met à genoux : « en joignant les deux mains et en me traînant sur les deux genoux ». Les gestes sont ceux de la prière. La réponse du juge est un sourire : il demande « si c’est là tout ce que j’avais à lui dire ». Le récit rapporte cette réponse en style indirect, avec l’adverbe « fatalement », qui prête au sourire une valeur de verdict. La réplique « Ma grâce ! ma grâce ! » est une répétition sans réponse. Le raisonnement final (« Et à qui fera-t-on grâce, monsieur, si ce n’est à moi ? ») est naïf et pathétique : il repose sur l’idée que la grâce serait l’ordre naturel des choses, alors qu’elle n’arrive pas."
+          ]
+        },
+        {
+          "titre": "Le bourreau et l’horloge",
+          "lignes": "l. 9 à 13",
+          "analyse": [
+            "La ligne 9 est la plus cynique : le bourreau, désigné par l’exclamation « Cet exécrable bourreau ! », vient dire au juge que l’exécution doit avoir lieu à heure fixe, qu’il est responsable, et « que d’ailleurs il pleut et que cela risque de se rouiller ». La subordination en cascade (cinq « que ») reproduit le discours du bourreau : une suite de raisons administratives. Le dernier argument est une trivialité technique : la pluie, le fer qui rouille. La vie d’un homme est suspendue à l’entretien d’un instrument.",
+            "Le narrateur réplique « Eh, par pitié ! une minute pour attendre ma grâce ! ou je me défends, je mords ! ». La menace finale (« je mords ») est dérisoire et animale : il n’a plus de langage de défense. Les phrases suivantes sont réduites au minimum : « Le juge et le bourreau sont sortis. Je suis seul. Seul avec deux gendarmes. » La répétition de « seul » et la progression de la phrase (de trois à quatre mots) exprime la solitude."
+          ]
+        },
+        {
+          "titre": "L’espoir et l’heure",
+          "lignes": "l. 14 à 18",
+          "analyse": [
+            "Le texte se resserre. L’exclamation « Oh ! l’horrible peuple avec ses cris d’hyène ! » rappelle que la foule est présente. La métaphore de l’« hyène » fait du peuple une bête charognarde. Les questions de la ligne 15 se multiplient, toutes introduites par « si » : « si je ne lui échapperai pas ? si je ne serai pas sauvé ? si ma grâce ?… ». La dernière, elliptique, se brise : le point de suspension montre que la phrase ne peut s’achever.",
+            "La ligne 16 est une affirmation d’autant plus faible qu’elle est catégorique : « Il est impossible qu’on ne me fasse pas grâce ! ». Le subjonctif « fasse » après « il est impossible que » traduit moins une certitude qu’un souhait. Puis arrive l’annonce : « il me semble qu’on monte l’escalier… ». L’impersonnel « on » désigne la mort sans la nommer. Le livre s’achève sur un mot qui n’est plus celui du narrateur : « QUATRE HEURES. » Les majuscules et l’absence de verbe donnent à l’heure la force d’un verdict. Le lecteur n’assiste pas à l’exécution : il reste, avec le condamné, suspendu."
+          ]
+        }
+      ],
+      "grammaire": [
+        "Analysez la phrase « il s’est approché du juge pour lui dire que l’exécution devait être faite à une certaine heure, que cette heure approchait, qu’il était responsable, que d’ailleurs il pleut et que cela risque de se rouiller » (l. 9). La proposition « pour lui dire » est un infinitif de but ; les quatre subordonnées « que … » sont des complétives, compléments d’objet direct de « dire », reliées par juxtaposition puis par « et ». Les trois premières sont à l’imparfait (« devait », « approchait », « était »), temps du discours indirect passé. Mais la dernière passe au présent (« il pleut », « risque ») : le narrateur actualise la parole du bourreau, parce que la pluie tombe encore au moment où il écrit.",
+        "Quelle est la construction de « Et à qui fera-t-on grâce, monsieur, si ce n’est à moi ? » (l. 8) ? C’est une interrogation partielle portant sur le complément d’objet indirect (« à qui »), avec inversion du sujet « on » (« fera-t-on », avec t euphonique). « si ce n’est à moi » est une locution qui exprime l’exception, équivalente à sauf à moi. La phrase est une interrogation oratoire : le narrateur n’attend pas de réponse, il affirme qu’on lui doit la grâce."
+      ],
+      "conclusion": [
+        "La fin du roman refuse l’exécution et ne retient que l’attente : un sourire, une phrase du bourreau, un escalier. Le livre se termine sur l’heure, nue. Cette sobriété renforce la thèse de Hugo : ce qu’il faut abolir est le processus entier, depuis le verdict jusqu’à l’horloge."
+      ],
+      "ouverture": [
+        "On peut rapprocher cette fin de Claude Gueux (1834), récit où Hugo suit un homme du peuple jusqu’à la guillotine. On peut aussi la comparer avec les derniers chapitres de L’Étranger de Camus, où le narrateur attend l’exécution dans sa cellule."
+      ]
+    }
+  ],
+  "fiche_bac": {
+    "intro": "Le Dernier Jour d’un condamné est souvent lu au collège et au lycée pour étudier le plaidoyer contre la peine de mort, le journal intime et l’argumentation indirecte. Les sujets portent sur la souffrance du condamné, la narration et le rôle de la préface.",
+    "parcours": "Aucun intitulé officiel : œuvre souvent proposée en lecture intégrale, autour de la question de l’argumentation et du témoignage",
+    "problematiques": [
+      "Comment Hugo fait-il d’un récit intime un plaidoyer contre la peine de mort ?",
+      "En quoi l’anonymat du condamné donne-t-il à son histoire une portée universelle ?",
+      "Comment la structure du journal exprime-t-elle le resserrement du temps ?",
+      "Peut-on convaincre en faisant ressentir plutôt qu’en démontrant ?"
+    ],
+    "axes": [
+      {
+        "titre": "Axe 1 : un journal qui fait vivre l’attente",
+        "arguments": [
+          "Le texte est écrit à la première personne, au présent, comme un journal tenu « heure par heure », selon l’intention du narrateur au chapitre VI. L’illusion de l’instantané place le lecteur dans la cellule.",
+          "Le temps se resserre : les chapitres du début décrivent des semaines (chapitre VIII), ceux de la fin des minutes (chapitre XXXVIII). Les derniers chapitres ne font parfois que quelques lignes (chapitre XXXV, chapitre XLIV).",
+          "Le journal s’arrête sans exécution : le dernier chapitre se clôt sur l’heure, « QUATRE HEURES. », ce qui laisse au lecteur le soin d’imaginer la suite."
+        ]
+      },
+      {
+        "titre": "Axe 2 : un condamné anonyme pour une cause universelle",
+        "arguments": [
+          "Le narrateur n’a pas de nom et son crime n’est pas raconté. La préface de 1832 explique ce choix : Hugo veut plaider « la cause d’un condamné quelconque, exécuté un jour quelconque, pour un crime quelconque ».",
+          "Le chapitre XLVII (« Mon histoire ») ne contient qu’une note de l’éditeur : l’histoire du condamné manque, et c’est ce vide qui permet de ne juger que la peine.",
+          "Le condamné entre en contact avec d’autres figures du châtiment : les forçats (chapitre XIII), le friauche (chapitre XXIII). Ces rencontres élargissent son cas à une critique de la justice pénale."
+        ]
+      },
+      {
+        "titre": "Axe 3 : une dénonciation des institutions et de la foule",
+        "arguments": [
+          "Les représentants de la loi sont banals : l’huissier bavard (chapitre XXII), l’architecte qui parle de travaux (chapitre XXXI), le juge qui sourit (chapitre XLIX). Hugo montre une justice routinière.",
+          "La foule fait de l’exécution un spectacle : la fillette qui bat des mains (chapitre II), les cabarets pleins de spectateurs (chapitre XLVIII).",
+          "La préface ajoute des arguments rationnels : la prison perpétuelle suffit, la société ne doit ni se venger ni punir, l’exemple ne dissuade pas. Le roman en donne l’illustration sensible."
+        ]
+      }
+    ],
+    "sujets": [
+      "Le Dernier Jour d’un condamné est-il d’abord un récit ou un plaidoyer ?",
+      "Commentez cette phrase de la préface de 1832 : le livre est « un plaidoyer, direct ou indirect, comme on voudra, pour l’abolition de la peine de mort ».",
+      "L’anonymat du narrateur renforce-t-il ou affaiblit-il la force du plaidoyer ?",
+      "Peut-on dire que la forme du journal est la meilleure façon de défendre la cause du condamné ?"
+    ],
+    "oeuvres_en_echo": [
+      "Claude Gueux de Victor Hugo (1834) : Hugo y raconte la condamnation d’un homme du peuple et reprend le plaidoyer contre la peine de mort sous la forme d’un récit.",
+      "L’Étranger d’Albert Camus (1942) : la dernière partie met en scène un condamné qui attend l’exécution dans sa cellule, avec un autre regard sur la mort et sur la société.",
+      "Le Rouge et le Noir de Stendhal (1830) : le héros, Julien Sorel, est condamné à mort ; on peut comparer l’attente et les visites reçues en prison."
+    ]
+  },
+  "quiz": [
+    {
+      "q": "Depuis combien de semaines le narrateur est-il condamné au début du livre ?",
+      "choix": [
+        "Trois semaines",
+        "Cinq semaines",
+        "Six semaines",
+        "Huit semaines"
+      ],
+      "bonne": 1,
+      "explication": "Dès le chapitre I : « Voilà cinq semaines que j’habite avec cette pensée »."
+    },
+    {
+      "q": "Dans quelle prison le condamné est-il enfermé pendant l’attente de son pourvoi ?",
+      "choix": [
+        "La Conciergerie",
+        "Toulon",
+        "Fresnes",
+        "Bicêtre"
+      ],
+      "bonne": 3,
+      "explication": "Le chapitre I porte le titre « Bicêtre » et le chapitre IV décrit l’édifice, château devenu masure."
+    },
+    {
+      "q": "En quelle saison a lieu le procès, d’après le chapitre II ?",
+      "choix": [
+        "En août",
+        "En janvier",
+        "En octobre",
+        "En décembre"
+      ],
+      "bonne": 0,
+      "explication": "Le chapitre II commence par « C’était par une belle matinée d’août »."
+    },
+    {
+      "q": "Que dit la plus jeune des deux jeunes filles quand le condamné monte dans la voiture ?",
+      "choix": [
+        "Qu’il est trop jeune pour mourir",
+        "Que ce sera pour demain",
+        "Que ce sera dans six semaines",
+        "Qu’elle ne veut pas regarder"
+      ],
+      "bonne": 2,
+      "explication": "Elle bat des mains et dit : « ce sera dans six semaines ! » (chapitre II). Le chapitre VIII confirme le décompte."
+    },
+    {
+      "q": "Comment s’appelle la fille du condamné ?",
+      "choix": [
+        "Pepa",
+        "Marie",
+        "Louise",
+        "Pépita"
+      ],
+      "bonne": 1,
+      "explication": "Le condamné nomme sa « pauvre petite Marie » dès le chapitre IX. Pepa est son amour d’enfance, évoqué au chapitre XXXIII."
+    },
+    {
+      "q": "Quel âge a la fille du condamné ?",
+      "choix": [
+        "Un an",
+        "Deux ans",
+        "Trois ans",
+        "Cinq ans"
+      ],
+      "bonne": 2,
+      "explication": "Le chapitre IX parle d’une « petite fille de trois ans »."
+    },
+    {
+      "q": "Quel nom lit-on sur le mur de la cellule, écrit avec soin, au chapitre XI ?",
+      "choix": [
+        "Danton",
+        "Papavoine",
+        "Marat",
+        "Napoléon"
+      ],
+      "bonne": 1,
+      "explication": "Le narrateur lit « Papavoine », avec un P majuscule « brodé d’arabesques » ; c’est un condamné qui tuait les enfants à coups de couteau (chapitre XII)."
+    },
+    {
+      "q": "Que voit le condamné au chapitre XIII depuis la fenêtre d’une cellule vide ?",
+      "choix": [
+        "Une évasion",
+        "Un procès de forçats",
+        "Le ferrage des forçats qui partent pour Toulon",
+        "Une exécution"
+      ],
+      "bonne": 2,
+      "explication": "Un geôlier lui propose de voir « qu’on ferre les forçats qui doivent partir demain pour Toulon »."
+    },
+    {
+      "q": "Que prend le « friauche » au narrateur au chapitre XXIII ?",
+      "choix": [
+        "Sa redingote",
+        "Son chapeau",
+        "Sa montre",
+        "Son testament"
+      ],
+      "bonne": 0,
+      "explication": "Le forçat lui demande sa redingote pour la vendre et avoir du tabac, et lui donne sa grosse veste de laine."
+    },
+    {
+      "q": "Que demande le gendarme au condamné au chapitre XXXII ?",
+      "choix": [
+        "De lui laisser sa montre",
+        "De lui pardonner",
+        "De lui donner trois numéros pour la loterie",
+        "De lui écrire une lettre"
+      ],
+      "bonne": 2,
+      "explication": "Il veut que le condamné, une fois mort, lui donne des numéros gagnants, car les morts « voient la loterie d’avance »."
+    },
+    {
+      "q": "Que lit Marie sur le papier qu’elle tient, au chapitre XLIII ?",
+      "choix": [
+        "Une fable",
+        "Le mot ARRÊT",
+        "Le nom de son père",
+        "Une prière"
+      ],
+      "bonne": 1,
+      "explication": "Elle épelle « A, R, ar, R, Ê, T, rêt, ARRÊT » : c’est l’arrêt de mort de son père."
+    },
+    {
+      "q": "Que dit le condamné à propos de la foule qui crie « Chapeaux bas ! chapeaux bas ! » au chapitre XLVIII ?",
+      "choix": [
+        "Il leur répond en riant : « Eux les chapeaux, moi la tête. »",
+        "Il les supplie de se taire",
+        "Il leur lance sa veste",
+        "Il ne répond pas"
+      ],
+      "bonne": 0,
+      "explication": "Il répond au prêtre par ce trait amer."
+    },
+    {
+      "q": "Quel est l’objectif de la préface de 1832, selon Hugo ?",
+      "choix": [
+        "Défendre un criminel précis",
+        "Plaider pour l’abolition de la peine de mort",
+        "Raconter l’histoire du condamné",
+        "Décrire la prison de Bicêtre"
+      ],
+      "bonne": 1,
+      "explication": "Hugo écrit que le livre est « un plaidoyer, direct ou indirect, comme on voudra, pour l’abolition de la peine de mort »."
+    },
+    {
+      "q": "Quels sont les derniers mots du roman ?",
+      "choix": [
+        "Grâce ! grâce !",
+        "Il est trop tard",
+        "QUATRE HEURES.",
+        "Adieu, Marie !"
+      ],
+      "bonne": 2,
+      "explication": "Le chapitre XLIX se termine sur l’heure : « QUATRE HEURES. »"
+    }
+  ],
+  "contexte": {
+    "intro": "Victor Hugo publie Le Dernier Jour d’un condamné en 1829, sans nom d’auteur, puis ajoute une préface en 1832.",
+    "auteur": [
+      "Victor Hugo est né à Besançon en 1802 et mort à Paris en 1885. Il est poète, romancier et dramaturge, chef de file du romantisme français. Le manuscrit du Dernier Jour d’un condamné porte en marge de la première page la date « Mardi 14 octobre 1828 » et, au bas de la dernière page, « Nuit du 25 décembre 1828 au 26 ».",
+      "Hugo publie ensuite Hernani (1830), Notre-Dame de Paris (1831), Claude Gueux (1834) et, bien plus tard, Les Misérables (1862). Il reste toute sa vie opposé à la peine de mort : en 1848, il prononce à l’Assemblée constituante un discours pour son abolition."
+    ],
+    "epoque": [
+      "Le livre paraît sous la Restauration, quand les exécutions se font en public, place de Grève, à Paris. La guillotine, adoptée pendant la Révolution, est le mode d’exécution. Le condamné décrit la procédure : pourvoi en cassation, rejet, ordre d’exécution, départ de Bicêtre pour la Conciergerie, puis l’Hôtel de Ville.",
+      "La préface de 1832 évoque la révolution de juillet 1830, qui avait fait espérer l’abolition, puis la reprise des exécutions. Hugo y cite le juriste italien Beccaria, dont le Traité des délits et des peines date de 1764 et qui a posé les bases de la critique de la peine de mort. En France, la peine de mort n’a été abolie qu’en 1981."
+    ],
+    "reception": [
+      "Le roman est d’abord publié sans nom d’auteur. Dans la préface de 1832, Hugo rappelle que quelques personnes ont voulu contester l’idée à son auteur en y voyant un livre anglais ou américain. Il avoue alors que le livre est un plaidoyer contre la peine de mort.",
+      "Hugo a aussi écrit Une comédie à propos d’une tragédie, petit dialogue qui accompagnait la quatrième édition. Il y fait parler des personnages de salon qui jugent le livre atroce, mauvais pour le goût et le sommeil : c’est une parodie des critiques qu’il avait essuyées."
+    ]
+  },
+  "faq_pages": {
+    "resume": [
+      {
+        "q": "Comment se termine Le Dernier Jour d’un condamné ?",
+        "r": "Le roman s’achève avant l’exécution. À l’Hôtel de Ville, le condamné supplie un juge de lui accorder sa grâce, tandis que le bourreau rappelle qu’il pleut et que le couteau risque de se rouiller. Seul avec deux gendarmes, il entend qu’on monte l’escalier. Le dernier mot est l’heure : « QUATRE HEURES. »"
+      },
+      {
+        "q": "Combien de chapitres et de pages compte Le Dernier Jour d’un condamné ?",
+        "r": "Le roman compte 49 chapitres numérotés en chiffres romains, de quelques lignes à plusieurs pages. Le nombre de pages dépend de l’édition : les éditions de poche ajoutent la préface de 1832 et le texte Une comédie à propos d’une tragédie. Le texte du journal lui-même est court."
+      },
+      {
+        "q": "Que se passe-t-il au chapitre 49 du Dernier Jour d’un condamné ?",
+        "r": "Un juge entre dans la chambre de l’Hôtel de Ville où le condamné attend. Il lui demande sa grâce à genoux et ne reçoit qu’un sourire. Le bourreau prévient que l’heure approche. Resté seul avec deux gendarmes, le condamné espère encore, puis entend qu’on monte l’escalier. Le chapitre finit par l’heure : « QUATRE HEURES. »"
+      },
+      {
+        "q": "Que raconte le chapitre 13 du Dernier Jour d’un condamné ?",
+        "r": "Le condamné regarde depuis une cellule vide le ferrage des forçats qui partent pour Toulon. Il voit les carcans rivés sous la pluie, puis la ronde des forçats, qui le reconnaissent et l’appellent camarade. Il comprend que « La Grève est soeur de Toulon » et s’évanouit de terreur."
+      },
+      {
+        "q": "Que se passe-t-il au chapitre 2 du Dernier Jour d’un condamné ?",
+        "r": "Le narrateur revient sur son procès, par un matin d’août. Son avocat espère les travaux forcés, il répond qu’il préfère la mort. Le verdict est prononcé, la foule crie « Condamné à mort ! » et une jeune fille se réjouit que l’exécution soit dans six semaines."
+      }
+    ],
+    "personnages": [
+      {
+        "q": "Qui sont les personnages principaux du Dernier Jour d’un condamné ?",
+        "r": "Le personnage principal est le condamné, narrateur sans nom. Autour de lui : sa fille Marie, qu’il voit une dernière fois au chapitre XLIII, le prêtre qui l’assiste, l’huissier, le « friauche » (chapitre XXIII), le bourreau Samson et, dans ses souvenirs, Pepa, son premier amour."
+      },
+      {
+        "q": "Le condamné a-t-il un nom dans Le Dernier Jour d’un condamné ?",
+        "r": "Non. Le narrateur n’est jamais nommé et son crime n’est pas raconté : le chapitre « Mon histoire » (XLVII) ne contient qu’une note de l’éditeur. Hugo explique dans la préface de 1832 qu’il a voulu plaider pour un condamné quelconque, sans nom propre ni anecdote."
+      },
+      {
+        "q": "Quels sont les personnages secondaires du Dernier Jour d’un condamné ?",
+        "r": "Les personnages secondaires sont Marie (sa fille), la mère et la femme du condamné, qui ne paraissent pas, l’avocat, l’huissier, l’aumônier, le directeur de la prison, les gendarmes, les forçats du chapitre XIII, le friauche du chapitre XXIII et le bourreau Samson."
+      }
+    ],
+    "themes-et-analyse": [
+      {
+        "q": "Quels sont les thèmes principaux du Dernier Jour d’un condamné ?",
+        "r": "Le thème central est la peine de mort, dénoncée comme une torture morale qui frappe aussi la famille du condamné. Autour de lui se développent la souffrance de l’attente, le temps qui se resserre, la prison et le bagne, le rôle de la foule et de la religion, et l’enfance perdue."
+      },
+      {
+        "q": "Quelle est la morale du Dernier Jour d’un condamné ?",
+        "r": "Hugo veut montrer que la peine de mort est une injustice qui frappe aussi des innocents et ne corrige personne. Dans la préface de 1832, il écrit que la société doit « corriger pour améliorer » plutôt que punir par vengeance. Le livre invite à l’abolition de la peine capitale."
+      },
+      {
+        "q": "Quelles figures de style trouve-t-on dans Le Dernier Jour d’un condamné ?",
+        "r": "On y trouve surtout la personnification (la pensée « spectre de plomb », la prison « être horrible »), la comparaison, l’antithèse (le beau temps et le verdict), l’énumération, la gradation et l’ironie sinistre (« je serai guéri »). Le style devient plus bref à mesure que l’heure approche."
+      },
+      {
+        "q": "Quelles sont les citations les plus connues du Dernier Jour d’un condamné ?",
+        "r": "Les citations les plus connues sont « Condamné à mort ! » (chapitre I), « La Grève est soeur de Toulon » (chapitre XIII), « Eux les chapeaux, moi la tête » (chapitre XLVIII) et, dans la préface de 1832, la définition du livre comme « un plaidoyer, direct ou indirect, comme on voudra, pour l’abolition de la peine de mort »."
+      }
+    ]
+  }
+}

@@ -1,0 +1,811 @@
+{
+ "id": 305,
+ "titre_court": "Pierre et Jean",
+ "genre": "roman réaliste (roman d’analyse psychologique), précédé de la préface Le Roman",
+ "date": "1888",
+ "reponse_directe": "Pierre et Jean est un roman de Guy de Maupassant publié en 1888, situé au Havre. Quand un ami de la famille Roland lègue toute sa fortune au cadet, Jean, son frère aîné Pierre soupçonne que Jean n’est pas le fils de leur père. Ce soupçon détruit la famille et envoie Pierre sur un paquebot.",
+ "resume_court": "Au Havre, deux frères que tout oppose, le médecin Pierre et l’avocat Jean, vivent chez leurs parents. Un héritage tombe sur Jean seul, et le doute s’installe chez l’aîné : d’où vient cette préférence ? Entre jalousie et enquête obsessionnelle, Pierre torture sa mère, jusqu’à l’aveu qu’il arrache à Jean. Le roman s’achève sur un compromis silencieux : le cadet épouse la voisine, l’aîné s’embarque, le père n’apprend rien.",
+ "resume": [
+  "L’histoire se passe au Havre, vers 1885 d’après les dates que donne le texte. La famille Roland vit de ses rentes : le père, Gérôme Roland, ancien bijoutier parisien, ne pense qu’à la pêche sur sa barque, la Perle. Sa femme Louise est une bourgeoise économe et un peu rêveuse. Leurs deux fils viennent de finir leurs études. Pierre, trente ans, brun et nerveux, est reçu docteur. Jean, plus jeune de cinq ans, blond et placide, est licencié en droit. Les deux frères s’aiment, mais ils s’épient, et ils courtisent tous deux leur voisine, la jeune veuve Mme Rosémilly, qui semble préférer Jean.",
+  "Au soir d’une partie de pêche, le notaire Lecanu apprend à la famille que Léon Maréchal, vieil ami des Roland resté à Paris, vient de mourir. Il laisse à Jean seul une vingtaine de mille francs de rentes. Pierre, qui se croit d’abord seulement jaloux, se reproche cette envie. Puis une serveuse de brasserie lance une phrase qui le frappe : il n’est pas étonnant que Jean lui ressemble si peu. Le pharmacien polonais Marowsko avait déjà dit que cet héritage ne ferait pas un bon effet. Pierre reconstitue alors, par déductions, un passé qu’il ne connaît pas : Maréchal apportait des fleurs à sa mère, il était blond comme Jean, il existait un petit portrait de lui, disparu depuis longtemps.",
+  "Pierre n’a plus qu’une idée : savoir. Après une nuit blanche sur la jetée du Havre, dans la brume et les cris des sirènes, il demande le portrait à sa mère. Elle prétend ne plus savoir où il est, alors que son mari révèle qu’elle l’a sorti de son secrétaire quelques jours plus tôt. Pierre comprend qu’elle a menti. Quand la miniature est enfin montrée, il compare la figure peinte à celle de Jean et lit dans l’attitude de sa mère un aveu. Dès lors il la torture à petits coups. Elle a des crises de nerfs, elle pâlit, elle pleure, et Pierre souffre autant qu’elle sans pouvoir s’arrêter.",
+  "Jean, lui, s’installe dans un appartement élégant. Lors d’une excursion à Saint-Jouin, il demande Mme Rosémilly en mariage au milieu des rochers, pendant la pêche aux salicoques. Elle accepte avec un sens pratique tout normand. Le soir même, dans l’appartement de Jean, Pierre insulte la veuve, la dispute éclate, et il lance à son frère que tout le monde le tient pour le fils de Maréchal. Mme Roland, qui était dans la pièce voisine, a tout entendu. Jean la retrouve la tête dans l’oreiller. Il lui répète que c’est faux, et elle répond : « Non, c’est vrai, mon enfant. » Elle lui demande de la sauver de Pierre.",
+  "Le lendemain, Jean cherche une solution. Il garde la fortune de Maréchal, dont il se sent désormais le fils, mais il renonce en pensée à celle des Roland. Il imagine alors de faire engager son frère comme médecin sur le paquebot la Lorraine, qui part pour New-York. Pierre comprend l’allusion, accepte, et il est nommé grâce aux lettres de ses professeurs. Jean fait aussi confirmer ses fiançailles. Le jour du départ, Mme Roland, tout en noir, a les cheveux devenus blancs. La famille salue Pierre à bord puis suit le paquebot en barque. Roland, qui n’a rien compris, admire la vitesse du navire et approuve le mariage qu’on lui annonce après coup. Le roman se ferme sur une petite fumée grise, pareille à de la brume, à l’horizon."
+ ],
+ "chapitres": [
+  {
+   "titre": "Chapitre I — La partie de pêche et la nouvelle du notaire",
+   "resume": "Sur la Perle, le père Roland pêche avec sa femme, ses fils Pierre et Jean et Mme Rosémilly, invitée pour la première fois. Le narrateur présente la famille et la rivalité des frères, qui courtisent la jeune veuve. De retour rue Belle-Normande, la famille reçoit le notaire Lecanu : leur ami Léon Maréchal est mort et il laisse sa fortune, une vingtaine de mille francs de rentes, à Jean. Roland est ravi. Mme Roland, elle, pense aussitôt à Pierre, désavantagé par ce legs.",
+   "citation": "Certes ils s’aimaient, mais ils s’épiaient."
+  },
+  {
+   "titre": "Chapitre II — Pierre sur la jetée et chez Marowsko",
+   "resume": "Pierre sort seul dans le Havre, mal à l’aise sans savoir pourquoi. Sur la jetée, devant les phares et les feux des navires, il comprend qu’il est jaloux de l’héritage de Jean. Il croise son frère, assis au bout du môle, et le félicite avec chaleur tout en pensant qu’il épousera Mme Rosémilly. Il va ensuite chez son ami Marowsko, vieux pharmacien polonais, qui lui fait goûter sa liqueur de groseille. Quand Pierre annonce le legs, Marowsko répète que cela ne fera pas un bon effet.",
+   "citation": "C’est donc de la jalousie gratuite, l’essence même de la jalousie, celle qui est parce qu’elle est !"
+  },
+  {
+   "titre": "Chapitre III — Le doute de la brasserie et le dîner de fête",
+   "resume": "Pierre veut faire fortune et cherche un appartement de médecin boulevard François Ier. Pendant que sa famille va chez le notaire, il erre, ennuyé, et finit dans une brasserie où une serveuse remarque qu’il ne ressemble guère à son frère. Il comprend qu’on pourrait croire Jean fils de Maréchal. Au dîner offert pour fêter l’héritage, avec le capitaine Beausire et Mme Rosémilly, il avertit son père des dangers du champagne et se heurte au regard dur de la veuve. Il boit trop et s’endort lourdement.",
+   "citation": "Vrai, ça n’est pas étonnant qu’il te ressemble si peu !"
+  },
+  {
+   "titre": "Chapitre IV — Le brouillard, les sirènes et l’enquête de Pierre",
+   "resume": "Apaisé au réveil, Pierre sort en mer avec le matelot Papagris, puis la brume le ramène. Il apprend que sa mère a loué pour Jean un entresol boulevard François Ier, l’appartement qu’il visait. Il interroge son père sur Maréchal et revoit en pensée l’ami des Roland, ses bouquets, ses prêts. La nuit, sur la jetée, au milieu des sirènes, il déroule son raisonnement : Maréchal a aimé sa mère, Jean est son fils. Un détail le hante : un petit portrait de Maréchal, blond, disparu depuis longtemps.",
+   "citation": "Il faut savoir. Mon Dieu, il faut savoir."
+  },
+  {
+   "titre": "Chapitre V — Le portrait de Maréchal",
+   "resume": "Sans avoir dormi, Pierre regarde son frère endormi, cherchant une ressemblance. Le matin, il demande à sa mère le portrait de Maréchal, puis passe la journée à Trouville, où la plage lui apparaît comme une halle d’amour. Le soir, Roland révèle que sa femme a sorti le portrait quelques jours plus tôt : elle a donc menti. La miniature circule à table. Pierre la compare à Jean et voit sa mère lui tourner le dos. Quand Mme Rosémilly arrive, il cache la miniature sous la pendule et s’en va.",
+   "citation": "Elle avait compris qu’il savait, ou du moins qu’il soupçonnait !"
+  },
+  {
+   "titre": "Chapitre VI — La pêche aux salicoques à Saint-Jouin",
+   "resume": "Pierre, très sombre, harcèle sa mère de mots cruels et provoque ses crises de nerfs. La famille part en break pour Saint-Jouin, à l’auberge de la belle Alphonsine, puis descend pêcher des salicoques sur les rochers. Jean, enhardi, demande Mme Rosémilly en mariage et elle accepte posément. De loin, Pierre ricane devant sa mère et prononce une phrase crue sur le mariage. Mme Roland court vers Jean, qui lui confie sa joie. Pierre, étendu sur les galets, a l’air d’un cadavre.",
+   "citation": "Je n’en fais qu’une. Je vous aime."
+  },
+  {
+   "titre": "Chapitre VII — La dispute et l’aveu de Mme Roland",
+   "resume": "Au retour, la famille visite l’appartement de Jean, qui joue l’avocat devant sa fiancée. Mme Rosémilly part avec Roland, Mme Roland reste ranger. Pierre insulte la veuve ; Jean lui reproche sa jalousie ; Pierre crie alors qu’on n’accepte pas la fortune d’un homme quand on passe pour le fils d’un autre. Mme Roland a tout entendu. Jean la trouve sur le lit, lui jure qu’il n’y croit pas. Elle répond que c’est vrai, puis lui demande de la protéger de Pierre. Il la reconduit à trois heures du matin.",
+   "citation": "Non, c’est vrai, mon enfant."
+  },
+  {
+   "titre": "Chapitre VIII — La solution de Jean : la Lorraine",
+   "resume": "Resté seul, Jean pèse sa situation en avocat. Il envisage de tout rendre aux pauvres, puis se persuade de garder la fortune de Maréchal, puisque c’est celle de son vrai père. Il comprend qu’il faut éloigner Pierre et pense au paquebot la Lorraine. Au déjeuner, il évoque devant Pierre les places de médecin de bord ; l’aîné saisit l’allusion. Jean mène ensuite sa mère chez Mme Rosémilly, où les fiançailles sont confirmées sans consulter Roland. Mme Roland enferme enfin le portrait chez Jean.",
+   "citation": "Elle avait perdu un fils, un grand fils, et on lui rendait à la place une fille, une grande fille."
+  },
+  {
+   "titre": "Chapitre IX — Le départ de Pierre",
+   "resume": "Grâce aux lettres de ses professeurs, Pierre est nommé médecin de la Lorraine. Il dit adieu à Marowsko, qui se sent trahi, et à la serveuse de la brasserie, indifférente. Sa mère n’ose plus lui parler. Le jour du départ, la famille vient à bord, puis suit le paquebot dans la Perle. Pierre jette des baisers à sa mère, qui a les cheveux blancs. Roland admire le navire, apprend le mariage de Jean et l’approuve. Mme Roland regarde le paquebot disparaître en une fumée grise.",
+   "citation": "Je pleure parce que j’ai mal."
+  }
+ ],
+ "personnages_intro": "Cinq personnages forment le noyau du roman : les quatre Roland et leur voisine Mme Rosémilly. Autour d’eux, un mort, Maréchal, dirige l’intrigue, et des figures secondaires du Havre en éclairent les contrastes.",
+ "personnages": [
+  {
+   "nom": "Pierre Roland",
+   "role": "fils aîné, trente ans, docteur en médecine",
+   "description": "Pierre est brun, nerveux, exalté, et il a essayé une demi-douzaine de professions avant la médecine. Il se veut supérieur : il ne respecte que « le savoir et l’intelligence ». Mais il est jaloux de son frère depuis l’enfance, et l’héritage de Jean réveille cette jalousie. Le texte le montre divisé entre la raison et l’instinct : chez lui, « l’homme sensitif dominait toujours l’homme intelligent ». Il enquête sur le passé de sa mère avec la minutie d’un juge, trouve des indices, et ne supporte pas ce qu’il découvre. Il la tourmente par des mots cruels, éclate devant Jean, puis s’exile comme médecin de bord. Maupassant le montre à la fois odieux et pitoyable.",
+   "citation": "Donc j’ai été jaloux de Jean",
+   "citation_source": "chapitre II"
+  },
+  {
+   "nom": "Jean Roland",
+   "role": "fils cadet, avocat, héritier de Maréchal",
+   "description": "Jean est blond, calme, doux, « aussi calme que son frère était emporté ». Il a passé ses études sans heurt et se laisse porter par les événements. Le legs de Maréchal lui donne de l’aplomb, un appartement et une fiancée. Quand sa mère avoue, il la console avec élan, mais le texte précise qu’il appartient à « la race des temporiseurs » : il craint les conflits et cherche aussitôt une solution pratique. Il garde l’argent de son vrai père, éloigne Pierre sur la Lorraine et épouse Mme Rosémilly. Sa bonté est réelle, mais elle sert d’abord sa tranquillité. Il incarne le bonheur qui s’achète au prix du silence.",
+   "citation": "Cela ne m’apparaissait pas comme indispensable.",
+   "citation_source": "chapitre I"
+  },
+  {
+   "nom": "Mme Roland (Louise)",
+   "role": "mère de Pierre et de Jean, 48 ans",
+   "description": "Mme Roland a quarante-huit ans, « qui ne les portait pas ». Bourgeoise économe, elle a une âme « tendre de caissière » : elle aime les poésies et les romans pour la rêverie qu’ils éveillent. Son mari la rudoie, elle cède toujours. Elle apaise les querelles de ses fils, tout en cachant une faute ancienne : elle a eu Jean de Maréchal. Pierre la soupçonne, la persécute, et elle supplie Jean de la protéger. Son aveu au chapitre VII n’est pas une défense mais une confession douloureuse. Au dénouement, elle a les cheveux blancs, perd la tendresse de son fils aîné et pleure sur la mer sans savoir le dire.",
+   "citation": "Je pleure parce que j’ai mal.",
+   "citation_source": "chapitre IX"
+  },
+  {
+   "nom": "Le père Roland (Gérôme)",
+   "role": "père de famille, ancien bijoutier parisien retiré au Havre",
+   "description": "Roland a quitté son comptoir de bijoutier pour la barque et les poissons. Sa « manie de pose marine » le pousse à se prendre pour un capitaine. Il crie, jure, « nom d’un chien », et se montre autoritaire à la maison, bien qu’il ait peur de tout le monde. Il est gourmand, léger de caractère, avare de pensée. Dans le roman, il joue le rôle de l’aveugle heureux : il se réjouit de l’héritage au point d’oublier la mort de son ami, ne soupçonne rien, et on lui annonce le mariage de Jean une fois la décision prise. Sa bêtise amuse, mais elle le rend aussi victime d’un mensonge qu’il ne comprendra jamais.",
+   "citation": "Quelle chance ! quelle chance ! En voilà une, de chance !",
+   "citation_source": "chapitre I"
+  },
+  {
+   "nom": "Mme Rosémilly",
+   "role": "jeune veuve voisine des Roland, fiancée de Jean",
+   "description": "Mme Rosémilly a vingt-trois ans, elle est veuve d’un capitaine au long cours mort en mer. Blonde, aux yeux bleus, elle a « un petit air crâne, hardi, batailleur » qui contraste avec « la sage méthode de son esprit ». Pratique et droite, elle préfère d’emblée Jean, qui lui ressemble par la douceur. Elle accepte sa demande dans les rochers sans fausse coquetterie, en vérifiant qu’il en a parlé à ses parents. Pierre la juge bête parce qu’elle ne l’a pas choisi. Son regard clair, au dîner, le démasque : « Tu es jaloux, toi. » Elle représente le bon sens bourgeois, rassurant et un peu étroit.",
+   "citation": "Je ne change jamais d’avis, moi.",
+   "citation_source": "chapitre VIII"
+  },
+  {
+   "nom": "Léon Maréchal",
+   "role": "ami disparu de la famille, légataire de sa fortune",
+   "description": "Maréchal n’apparaît jamais vivant dans le roman : il n’existe que par les souvenirs de Pierre et le récit de Mme Roland. Chef de bureau aux finances à Paris, instruit, doux, sentimental, il avait connu les Roland comme client de leur boutique, en 1858. Pierre se rappelle un homme de soixante ans à barbe blanche, mais aussi un portrait de jeunesse, blond comme Jean. Son testament, qui donne tout à Jean, déclenche l’intrigue. Il est l’amant d’autrefois, le père caché, et son legs ressemble à un dernier geste d’affection. Absent, il pèse sur toute la famille, ce que Pierre ressent comme une présence redoutable.",
+   "citation": "C’était un fidèle ami.",
+   "citation_source": "chapitre III"
+  },
+  {
+   "nom": "Marowsko",
+   "role": "pharmacien polonais, ami de Pierre",
+   "description": "Marowsko est un vieux Polonais chauve, au nez d’oiseau, que Pierre a connu dans les hôpitaux de Paris et fait venir au Havre. On le dit ancien conspirateur : la légende séduit Pierre, qui en fait un confident. Il invente des liqueurs, comme la groseillette, et espère faire fortune. Il parle peu et ses gestes sont toujours inachevés. C’est lui qui, en répétant que le legs ne fera pas un bon effet, nourrit les doutes de Pierre sans rien expliquer. Quand Pierre lui annonce son départ, il s’indigne d’être abandonné et lui reproche de ne pas tenir ses promesses. Il incarne la loyauté déçue et la misère d’un petit commerce.",
+   "citation": "Ça ne fera pas un bon effet.",
+   "citation_source": "chapitre II"
+  },
+  {
+   "nom": "Capitaine Beausire",
+   "role": "ancien capitaine au long cours, ami de Roland",
+   "description": "Beausire est un petit homme tout rond, ancien long-courrier retraité, que Roland a rencontré sur le port. Il aime la vie, boit son vermouth quotidien, ses « coups de roulis artificiel », raconte des histoires de pêche exotiques que Pierre trouve invraisemblables. Il porte le toast de la fête de l’héritage et pêche avec une adresse remarquable à Saint-Jouin. Il pilote la Perle le jour du départ de la Lorraine et sait par où passera le paquebot. Comme Roland, il appartient au monde des gens contents d’eux-mêmes, qui ne soupçonnent rien : il sert de contrepoint comique à l’angoisse de Pierre.",
+   "citation": "Qu’est-ce que je vous avais promis, hein ?",
+   "citation_source": "chapitre IX"
+  },
+  {
+   "nom": "Papagris, dit Jean-Bart",
+   "role": "matelot de la Perle",
+   "description": "Papagris est le vieux matelot qui garde la Perle et accompagne les Roland en mer. On l’appelle Jean-Bart, du nom d’un corsaire célèbre. Il parle un patois de marin : « J’avons bonne brise au large. » Au chapitre IV, il prévient Pierre de la brume qui monte. Au chapitre IX, il tient la Perle prête pour suivre la Lorraine. Il n’a pas de rôle dans l’intrigue, mais il donne au Havre sa couleur maritime et rappelle que la mer, ici, est un métier autant qu’une rêverie.",
+   "citation": "V’la d’la brume, m’sieu Pierre, faut rentrer.",
+   "citation_source": "chapitre IV"
+  },
+  {
+   "nom": "Maître Lecanu",
+   "role": "notaire et ami de Roland",
+   "description": "Me Lecanu est le notaire du père Roland. Il vient lui-même annoncer le legs, pour avoir le plaisir de porter une bonne nouvelle, sans songer qu’il s’agit de la mort d’un ami. Il est prudent, correct, et boit son thé après avoir fixé le rendez-vous de l’acceptation à deux heures le lendemain. Son rôle est bref mais décisif : il déclenche l’histoire, et sa visite, annoncée par trois passages de son clerc, donne au roman son premier suspense. Il symbolise l’intrusion de la loi et de l’argent dans l’intimité d’une famille.",
+   "citation": "Il ne nous faut que l’acceptation de M. Jean.",
+   "citation_source": "chapitre I"
+  },
+  {
+   "nom": "Joséphine",
+   "role": "servante des Roland",
+   "description": "Joséphine est la bonne des Roland : une fillette de dix-neuf ans, « servante campagnarde à bon marché », qui a l’air étonné des paysans. Elle ne se trouble pas des cris de Roland, qui hurle et jure en lui parlant. Elle annonce la visite répétée du notaire dans un langage rustique et remet à Pierre la lettre de sa nomination. Le narrateur la décrit avec dureté, comme si le mépris des maîtres passait dans la narration. Elle apparaît comme un contre-point de classe : les secrets de la famille se jouent au-dessus d’elle sans qu’elle les comprenne.",
+   "citation": "Un m’sieu d’chez l’notaire.",
+   "citation_source": "chapitre I"
+  },
+  {
+   "nom": "Fille de brasserie",
+   "role": "serveuse du Havre qui éveille le soupçon de Pierre",
+   "description": "La serveuse de brasserie n’a pas de nom. Pierre la connaît à peine : il la retrouve pour chercher un peu de tendresse. Lorsqu’il lui raconte l’héritage de Jean, elle laisse échapper, avec un sourire drôle, que ce n’est pas étonnant que son frère lui ressemble si peu. Cette remarque, peut-être innocente, déclenche tout le doute. Au chapitre IX, il revient lui dire adieu : elle ne le regarde même pas et répond qu’on dit que l’Amérique est un beau pays. Elle illustre l’indifférence du monde, qui a lancé la phrase sans y penser.",
+   "citation": "Vrai, ça n’est pas étonnant qu’il te ressemble si peu !",
+   "citation_source": "chapitre III"
+  }
+ ],
+ "analyse_intro": "Le roman tient en peu de faits : un héritage, un soupçon, un aveu, un départ. Tout l’intérêt vient de la manière dont Maupassant fait entendre ce qui ne se dit pas, ce qu’annonce la préface Le Roman.",
+ "themes": [
+  {
+   "titre": "Pourquoi Pierre est-il jaloux de Jean ?",
+   "texte": [
+    "La jalousie de Pierre ne naît pas de l’héritage : le texte la fait remonter à l’enfance. Dès le chapitre I, Maupassant parle d’une de ces « jalousies dormantes qui grandissent presque invisibles entre frères ». Pierre avait cinq ans à la naissance de Jean et l’avait regardé « avec une hostilité de petite bête gâtée ». Ses parents louent sans cesse la douceur de son frère, qu’il juge mollesse. La formule du narrateur résume la situation : « Certes ils s’aimaient, mais ils s’épiaient. »",
+    "Plusieurs scènes rendent cette rivalité visible. Pendant la partie de pêche, les deux frères ramènent leurs poissons en mentant de la même façon, puis ils rament pour se mesurer : Pierre s’épuise et Jean l’emporte. Ils courtisent Mme Rosémilly, qui préfère Jean. Quand le notaire annonce le legs, Pierre se découvre une souffrance qu’il ne sait pas nommer, puis il la comprend au chapitre II : « Donc j’ai été jaloux de Jean ». Il en a honte et la qualifie lui-même de « jalousie gratuite ».",
+    "Cette jalousie nourrit ensuite le soupçon. Au chapitre IV, Pierre se demande si son cœur blessé n’a pas inventé le doute pour priver son frère de l’héritage. Jean le lui jette à la figure au chapitre VII : « Mais la jalousie te suinte de la peau. » Elle est à la fois la cause du drame et ce qui le rend ambigu : le lecteur ne sait pas toujours si Pierre découvre la vérité ou la fabrique."
+   ],
+   "citations": [
+    "Certes ils s’aimaient, mais ils s’épiaient.",
+    "C’est donc de la jalousie gratuite, l’essence même de la jalousie, celle qui est parce qu’elle est !",
+    "Mais la jalousie te suinte de la peau."
+   ],
+   "citations_refs": [
+    "chapitre I, narrateur",
+    "chapitre II, Pierre",
+    "chapitre VII, Jean"
+   ]
+  },
+  {
+   "titre": "Comment le soupçon naît-il et grandit-il chez Pierre ?",
+   "texte": [
+    "Le soupçon avance par petites touches. D’abord une remarque de Marowsko, qui répète « Ça ne fera pas un bon effet. » Puis la phrase de la serveuse : « Vrai, ça n’est pas étonnant qu’il te ressemble si peu ! » Pierre comprend alors ce que le monde pourrait penser : qu’un homme qui lègue toute sa fortune à un seul fils est peut-être son père. Il se met à enquêter sur lui-même et sur sa famille.",
+    "Au chapitre IV, Maupassant montre l’enquête comme un procès intérieur. Pierre rassemble des souvenirs : Maréchal prêtait de l’argent, apportait des fleurs, appelait ses « chers enfants » sans préférence. Il aligne les déductions et conclut. Le narrateur précise aussitôt qu’« il avait accumulé les preuves ainsi qu’on dresse un réquisitoire contre un innocent ». La logique de Pierre est séduisante, mais elle repose sur peu de faits. Chez lui, le texte l’avait dit, « l’homme sensitif dominait toujours l’homme intelligent ».",
+    "La preuve décisive vient d’un objet : le petit portrait de Maréchal. Pierre guette l’attitude de sa mère, qui hésite, ment, puis tourne le dos au moment où il compare la miniature à Jean. Il lit dans ce geste un aveu avant qu’elle n’ait rien dit. Le chapitre V transforme la rumeur en certitude intime, et le chapitre VII l’impose à tous. Maupassant dessine ainsi la montée d’une obsession, sans jamais décrire un événement spectaculaire."
+   ],
+   "citations": [
+    "Ça ne fera pas un bon effet.",
+    "Il faut savoir. Mon Dieu, il faut savoir.",
+    "Elle avait compris qu’il savait, ou du moins qu’il soupçonnait !"
+   ],
+   "citations_refs": [
+    "chapitre II, Marowsko",
+    "chapitre IV, Pierre",
+    "chapitre V, narrateur"
+   ]
+  },
+  {
+   "titre": "Quel rôle jouent l’argent et l’héritage dans Pierre et Jean ?",
+   "texte": [
+    "L’héritage sert de déclencheur, mais le roman est aussi un tableau de ce que l’argent fait aux gens. Mme Roland est une « économe bourgeoise » et son mari, un ancien bijoutier. Pierre, dès le lendemain du legs, calcule avec précision les gains d’un médecin élégant, jusqu’à cent vingt mille francs par an, et se lamente de ne pas avoir un sou : « Cristi ! si j’avais de l’argent ! » Jean, au contraire, change de tenue : « on sentait l’aplomb que donne l’argent ».",
+    "Roland incarne la vulgarité du bonheur matériel. Il oublie la mort de son meilleur ami pour se réjouir : « Quelle chance ! quelle chance ! En voilà une, de chance ! » Le dîner de fête, avec son bouquet, sa pyramide de pêches et son gâteau en forme de cathédrale, montre une famille qui célèbre un gain, non un deuil. Le surnom que Pierre donne à son frère, « Jean le Riche », est plein d’ironie.",
+    "Le plus cruel est que l’argent corrompt aussi la conscience de Jean. Au chapitre VIII, il pense d’abord donner la fortune aux pauvres, puis se persuade de la garder. Maupassant écrit : « Et dans son âme où l’égoïsme prenait des masques honnêtes, tous les intérêts déguisés luttaient et se combattaient. » Jean renonce en pensée à l’héritage de Roland mais conserve celui de Maréchal. Le roman ne condamne pas ce calcul, il le montre, comme les autres."
+   ],
+   "citations": [
+    "Cristi ! si j’avais de l’argent !",
+    "Quelle chance ! quelle chance ! En voilà une, de chance !",
+    "Et dans son âme où l’égoïsme prenait des masques honnêtes, tous les intérêts déguisés luttaient et se combattaient."
+   ],
+   "citations_refs": [
+    "chapitre III, Pierre",
+    "chapitre I, Roland",
+    "chapitre VIII, narrateur"
+   ]
+  },
+  {
+   "titre": "Mme Roland est-elle coupable ? Comment Maupassant la montre-t-il ?",
+   "texte": [
+    "Mme Roland est d’abord une femme effacée. Son mari la rudoie et « elle, par horreur du bruit, des scènes, des explications inutiles, cédait toujours ». Elle aime les poèmes et les romans pour la rêverie qu’ils éveillent. Pierre découvre qu’elle a pu aimer, et sa première réaction est un raisonnement : une femme jeune, jolie, enfermée dans une boutique avec un mari qui ne parle que de commerce, pouvait rêver d’un autre.",
+    "L’aveu du chapitre VII renverse les jugements. Elle ne demande pas pardon : « Rien ne fait plus de mal qu’un pardon. » Elle dit avoir aimé un seul homme, pendant plus de dix ans : « j’ai été la maîtresse de ton père, j’ai été encore plus sa femme, sa vraie femme ». Elle attend de Jean qu’il accepte d’être le fils de cet homme sans rougir. C’est une femme qui ne regrette pas l’amour mais souffre de la honte qu’il inflige.",
+    "Maupassant ne prononce aucun verdict. Il oppose deux regards : Pierre, qui la contemple « comme un juge satisfait de sa besogne », et Jean, qui « n’était pas un juge, lui, même un juge miséricordieux ». Au chapitre VIII, elle conclut : « C’est vilain, la vie ! Si on y trouve une fois un peu de douceur, on est coupable de s’y abandonner et on le paye bien cher plus tard. » Elle paie, en effet : elle perd la tendresse de son aîné et voit ses cheveux blanchir."
+   ],
+   "citations": [
+    "Rien ne fait plus de mal qu’un pardon",
+    "si j’ai été la maîtresse de ton père, j’ai été encore plus sa femme, sa vraie femme",
+    "C’est vilain, la vie ! Si on y trouve une fois un peu de douceur, on est coupable de s’y abandonner et on le paye bien cher plus tard."
+   ],
+   "citations_refs": [
+    "chapitre VII, Mme Roland",
+    "chapitre VII, Mme Roland",
+    "chapitre VIII, Mme Roland"
+   ]
+  },
+  {
+   "titre": "Quel est le rôle de la mer et du Havre dans le roman ?",
+   "texte": [
+    "Le roman s’ouvre sur une barque et se ferme sur un paquebot. Entre les deux, la mer est partout : dans la pêche du père, les phares que Pierre contemple, la brume qui ensevelit la ville, les sirènes qui hurlent dans la nuit. Roland ne pense qu’à son poisson et à ses bateaux. Pierre, lui, y voit une échappée : « Si on pouvait vivre là-dessus, comme on serait tranquille, peut-être ! »",
+    "Au chapitre IV, la brume et les sirènes accompagnent l’enquête de Pierre. Le cri des navires aveugles répond à sa souffrance : « C’était le cri d’une sirène, le cri des navires perdus dans la brume. » La nature prête sa voix à ce que le personnage ne peut dire. Dans la même scène, la voix du veilleur interroge les navires qui entrent au port : le nom, le pays, le port d’attache, comme si l’on interrogeait un coupable.",
+    "La mer est aussi un décor social. Le port du Havre attire les riches voyageurs du salon de la Lorraine et les émigrants de l’entrepont, cette « foule de misérables vaincus par la vie ». Pierre y voit une image de lui-même. Son départ fait de la cabine « la petite cabine flottante où serait désormais emprisonnée sa vie ». L’espace qui faisait rêver devient une cellule, et la fumée du paquebot, à la dernière ligne, rend visible la disparition."
+   ],
+   "citations": [
+    "Si on pouvait vivre là-dessus, comme on serait tranquille, peut-être !",
+    "C’était le cri d’une sirène, le cri des navires perdus dans la brume.",
+    "cette foule de misérables vaincus par la vie"
+   ],
+   "citations_refs": [
+    "chapitre II, Pierre",
+    "chapitre IV, narrateur",
+    "chapitre IX, narrateur"
+   ]
+  },
+  {
+   "titre": "Pierre et Jean est-il un roman d’analyse psychologique ?",
+   "texte": [
+    "La réponse est double. Dans la préface, Maupassant écrit que ses idées « entraîneraient plutôt la critique du genre d’étude psychologique que j’ai entrepris dans Pierre et Jean ». Il y défend le roman objectif : les écrivains qui préfèrent l’action et le geste à l’explication « cachent donc la psychologie au lieu de l’étaler ». Selon lui, personne ne peut décrire de l’intérieur une âme différente de la sienne.",
+    "Le roman applique pourtant les deux méthodes. Les chapitres II, IV et V suivent longuement les pensées de Pierre : ses raisonnements, ses souvenirs, ses retours en arrière. Le narrateur analyse même les mécanismes de son esprit, avec « une seconde âme indépendante et violente » qui produit des pensées involontaires. Mais d’autres moments se passent d’explication : le regard de Mme Rosémilly, le dos tourné de la mère, la miniature glissée sous la pendule, la dernière fumée grise.",
+    "C’est cette alliance qui fait le roman. Maupassant analyse là où l’intériorité de Pierre le demande, et il laisse parler les gestes quand il s’agit de Mme Roland, de Jean ou de Roland, dont l’âme reste fermée. Les actes dessinent la psychologie comme « l’ossature invisible est la carcasse du corps humain » : ce que le lecteur voit, c’est la chair ; ce qu’il comprend, c’est l’os."
+   ],
+   "citations": [
+    "plutôt la critique du genre d’étude psychologique que j’ai entrepris dans Pierre et Jean",
+    "Ils cachent donc la psychologie au lieu de l’étaler",
+    "d’une seconde âme indépendante et violente"
+   ],
+   "citations_refs": [
+    "préface, Maupassant",
+    "préface, Maupassant",
+    "chapitre II, narrateur"
+   ]
+  },
+  {
+   "titre": "Quelle est la morale de Pierre et Jean ? Le mensonge triomphe-t-il ?",
+   "texte": [
+    "Le dénouement n’est pas une punition. Jean garde la fortune et épouse Mme Rosémilly. Roland ignore tout et approuve le mariage « absolument ». Mme Roland retrouve une paix précaire dans un deuil silencieux. Seul Pierre est exilé, et il part sans reproche. Le mensonge familial, loin d’être découvert, est consolidé par le départ de celui qui a osé le dire.",
+    "Le roman montre ce que coûte ce silence. Pierre n’est plus qu’un étranger dans sa famille ; il se dit, en voyant son père : « Bienheureux les simples d’esprit. » Sa mère a l’air d’un deuil vivant, avec ses cheveux blancs. Même Jean, si doux, a obtenu la sécurité en sacrifiant son frère. Il garde l’argent de Maréchal, et le texte ne le condamne pas : « Elle avait perdu un fils, un grand fils, et on lui rendait à la place une fille, une grande fille. »",
+    "Maupassant ne tire pas de leçon. Il montre une société où la vérité est un danger pour la tranquillité de tous, et où les plus heureux sont ceux qui ne comprennent pas. La dernière image, Mme Roland qui ne voit plus qu’une fumée grise, laisse le lecteur devant une question : vaut-il mieux savoir, comme Pierre, ou ignorer, comme Roland ?"
+   ],
+   "citations": [
+    "Bienheureux les simples d’esprit.",
+    "Moi je l’approuve absolument.",
+    "Elle avait perdu un fils, un grand fils, et on lui rendait à la place une fille, une grande fille."
+   ],
+   "citations_refs": [
+    "chapitre IX, Pierre",
+    "chapitre IX, Roland",
+    "chapitre VIII, narrateur"
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "texte": "Les grands artistes sont ceux qui imposent à l’humanité leur illusion particulière.",
+   "chapitre": "Préface Le Roman, Maupassant",
+   "contexte": "Maupassant conclut sa réflexion sur le réalisme. Pour lui, chacun voit le monde à sa façon, et l’artiste de génie est celui qui fait partager sa propre vision. La phrase résume la théorie de l’illusion qui ouvre le volume."
+  },
+  {
+   "texte": "Le talent est une longue patience.",
+   "chapitre": "Préface Le Roman, Flaubert cité par Maupassant",
+   "contexte": "Maupassant rapporte une leçon de Flaubert, qui lui conseillait de travailler avant de prétendre au talent. La formule explique la rigueur de style que Maupassant revendique dans la préface."
+  },
+  {
+   "texte": "Ils faisaient, chaque fois, le même mensonge qui ravissait le père Roland.",
+   "chapitre": "Chapitre I, narrateur",
+   "contexte": "Pierre et Jean annoncent le même nombre de poissons pour ne pas humilier leur père. Le mensonge est tendre et complice, mais le mot annonce le grand mensonge familial du roman."
+  },
+  {
+   "texte": "Certes ils s’aimaient, mais ils s’épiaient.",
+   "chapitre": "Chapitre I, narrateur",
+   "contexte": "Le narrateur résume la relation entre les deux frères : un attachement réel, miné par une jalousie ancienne. Les verbes presque identiques montrent que l’affection et la rivalité sont inséparables."
+  },
+  {
+   "texte": "Ne t’emballe pas, maman, il n’y a plus d’oncle d’Amérique !",
+   "chapitre": "Chapitre I, Pierre",
+   "contexte": "Mme Roland cherche déjà de quelle parenté pourrait venir un héritage. Pierre l’en dissuade avec ironie, sans se douter que la vraie cause du legs est à l’opposé d’une parenté officielle."
+  },
+  {
+   "texte": "Elle tombe du ciel pour Jean",
+   "chapitre": "Chapitre I, Mme Roland",
+   "contexte": "Roland dit que la fortune tombe du ciel. Sa femme corrige aussitôt : elle ne tombe que pour Jean, et Pierre est désavantagé. C’est le premier signe de l’inquiétude maternelle qui se révélera fondée."
+  },
+  {
+   "texte": "Donc j’ai été jaloux de Jean",
+   "chapitre": "Chapitre II, Pierre",
+   "contexte": "Assis sur la jetée, Pierre analyse son malaise et le nomme. Le verbe au passé composé, calme et lucide, contraste avec la violence qu’il ne contrôlera pas par la suite."
+  },
+  {
+   "texte": "Vrai, ça n’est pas étonnant qu’il te ressemble si peu !",
+   "chapitre": "Chapitre III, la fille de brasserie",
+   "contexte": "La serveuse réagit à l’annonce de l’héritage de Jean. Pierre y voit une insinuation sur l’honneur de sa mère. Cette remarque banale suffit à lancer le doute, qui ne le quittera plus."
+  },
+  {
+   "texte": "Il faut savoir. Mon Dieu, il faut savoir.",
+   "chapitre": "Chapitre IV, Pierre",
+   "contexte": "Sur la jetée, dans la nuit et les sirènes, Pierre murmure presque en prière son besoin de certitude. La répétition marque l’obsession : il ne cherche plus à fuir son doute mais à le confirmer."
+  },
+  {
+   "texte": "Ce gros homme flasque, content et niais, c’était son père, à lui !",
+   "chapitre": "Chapitre V, narrateur (point de vue de Pierre)",
+   "contexte": "Pierre regarde Roland comme un étranger. Les adjectifs dévalorisants disent son mépris, et le « à lui » marque qu’il refuse d’admettre que Jean puisse être le fils de cet homme."
+  },
+  {
+   "texte": "Elle avait compris qu’il savait, ou du moins qu’il soupçonnait !",
+   "chapitre": "Chapitre V, narrateur (point de vue de Pierre)",
+   "contexte": "Pierre déduit de l’attitude de sa mère, qui lui tourne le dos et range le sucre trop lentement, qu’elle sait ce qu’il pense. Les gestes tiennent lieu d’aveu avant l’aveu."
+  },
+  {
+   "texte": "Non, c’est vrai, mon enfant.",
+   "chapitre": "Chapitre VII, Mme Roland",
+   "contexte": "Jean vient de lui répéter que l’accusation de Pierre est fausse. Mme Roland répond d’une phrase brève, qui renverse la protestation de son fils et fait de l’aveu un acte de courage."
+  },
+  {
+   "texte": "si j’ai été la maîtresse de ton père, j’ai été encore plus sa femme, sa vraie femme",
+   "chapitre": "Chapitre VII, Mme Roland",
+   "contexte": "Dans son long aveu, elle refuse la honte. Elle dit avoir aimé Maréchal comme un mari et lui devoir tout le bonheur de sa vie. La phrase est audacieuse pour l’époque : l’adultère y devient fidélité."
+  },
+  {
+   "texte": "C’est vilain, la vie !",
+   "chapitre": "Chapitre VIII, Mme Roland",
+   "contexte": "En allant chez Mme Rosémilly avec Jean, elle laisse échapper une réflexion amère sur le prix à payer pour avoir connu un peu de douceur. La phrase donne le ton pessimiste du roman."
+  },
+  {
+   "texte": "Bienheureux les simples d’esprit.",
+   "chapitre": "Chapitre IX, Pierre",
+   "contexte": "Pierre voit Roland et Beausire rentrer en barque, heureux. Il retourne la formule des Béatitudes : ceux qui ne comprennent pas sont ceux qui vivent en paix."
+  },
+  {
+   "texte": "Je pleure parce que j’ai mal.",
+   "chapitre": "Chapitre IX, Mme Roland",
+   "contexte": "Roland lui demande pourquoi elle pleure puisque Pierre reviendra avant un mois. Sa réponse est simple, sans explication possible : la douleur ne se justifie pas, elle se contente d’exister."
+  }
+ ],
+ "explications": [
+  {
+   "slug": "preface-le-roman-illusionnistes",
+   "titre": "Préface Le Roman : de la vérité à l’illusion (réalistes ou illusionnistes ?)",
+   "extrait": "La vie encore laisse tout au même plan, précipite les faits ou les traîne indéfiniment.\nL’art, au contraire, consiste à user de précautions et de préparations, à ménager des transitions savantes et dissimulées, à mettre en pleine lumière, par la seule adresse de la composition, les événements essentiels et à donner à tous les autres le degré de relief qui leur convient, suivant leur importance, pour produire la sensation profonde de la vérité spéciale qu’on veut montrer.\nFaire vrai consiste donc à donner l’illusion complète du vrai, suivant la logique ordinaire des faits, et non à les transcrire servilement dans le pêle-mêle de leur succession.\nJ’en conclus que les Réalistes de talent devraient s’appeler plutôt des Illusionnistes.\nQuel enfantillage, d’ailleurs, de croire à la réalité puisque nous portons chacun la nôtre dans notre pensée et dans nos organes.\nNos yeux, nos oreilles, notre odorat, notre goût différents créent autant de vérités qu’il y a d’hommes sur la terre.\nEt nos esprits qui reçoivent les instructions de ces organes, diversement impressionnés, comprennent, analysent et jugent comme si chacun de nous appartenait à une autre race.\nChacun de nous se fait donc simplement une illusion du monde, illusion poétique, sentimentale, joyeuse, mélancolique, sale ou lugubre suivant sa nature.\nEt l’écrivain n’a d’autre mission que de reproduire fidèlement cette illusion avec tous les procédés d’art qu’il a appris et dont il peut disposer.\nIllusion du beau qui est une convention humaine !\nIllusion du laid qui est une opinion changeante !\nIllusion du vrai jamais immuable !\nIllusion de l’ignoble qui attire tant d’êtres !\nLes grands artistes sont ceux qui imposent à l’humanité leur illusion particulière.\nNe nous fâchons donc contre aucune théorie puisque chacune d’elles est simplement l’expression généralisée d’un tempérament qui s’analyse.",
+   "situation": "Ce passage se trouve au milieu de la préface, juste après l’exemple de la tuile qui tombe sur un personnage : Maupassant vient de montrer qu’il est impossible de tout raconter. Il oppose ici la vie, désordonnée, à l’art de la composition, puis en tire une conclusion sur le mot réalisme. Il n’aborde pas encore la discussion sur le roman d’analyse et le roman objectif.",
+   "problematique": "Comment Maupassant transforme-t-il l’idée de réalisme en théorie de l’illusion, et pourquoi cette théorie justifie-t-elle la liberté de chaque artiste ?",
+   "mouvements": [
+    {
+     "titre": "De la vie à l’art : composer pour faire vrai",
+     "lignes": "l. 1 à 4",
+     "analyse": [
+      "Le passage s’ouvre sur une phrase simple et courte, au présent de vérité générale : la vie « laisse tout au même plan, précipite les faits ou les traîne indéfiniment ». Les deux verbes coordonnés s’opposent : précipiter et traîner, la vitesse et la lenteur. La vie n’a pas de rythme, elle n’a pas de hiérarchie, elle met sur le même plan l’essentiel et l’accessoire. Le mot plan renvoie au vocabulaire de la peinture, ce qui annonce l’image de l’artiste en peintre.",
+      "La deuxième phrase, beaucoup plus longue, est introduite par « au contraire » et enchaîne quatre infinitifs, user, ménager, mettre, donner, qui donnent à l’art des actions précises. Le portrait de l’écrivain est celui d’un artisan : il use de « précautions », de « préparations », il ménage des « transitions savantes et dissimulées ». Ces adjectifs disent la double exigence de Maupassant : la technique doit être maîtrisée et invisible. L’effet recherché est la « sensation profonde de la vérité », non la vérité elle-même.",
+      "La troisième phrase définit : « Faire vrai consiste donc à donner l’illusion complète du vrai ». Le « donc » marque la conclusion logique, et le paradoxe est calculé : pour être vrai, il faut fabriquer une illusion. L’adverbe « servilement » ajoute une charge morale : transcrire tout, c’est s’abaisser, alors que choisir est un acte d’artiste. Le « pêle-mêle de leur succession » désigne le contraire de l’art, le désordre sans règle. La quatrième phrase conclut au « je » : « J’en conclus que les Réalistes de talent devraient s’appeler plutôt des Illusionnistes. » Le nom, avec sa majuscule, est un mot de prestidigitateur, ironique et presque provocateur."
+     ]
+    },
+    {
+     "titre": "Chacun sa réalité : le relativisme des sens",
+     "lignes": "l. 5 à 9",
+     "analyse": [
+      "Le deuxième mouvement développe la thèse par un argument physiologique. La phrase exclamative « Quel enfantillage, d’ailleurs » attaque directement la croyance naïve à la réalité. Le déterminant « la nôtre » et le pronom « chacun » individualisent la réalité : elle n’est plus un fait commun, mais une construction personnelle logée dans les « organes ». Maupassant s’inscrit ainsi dans une pensée de la perception, que le positivisme de son temps rendait familière.",
+      "L’énumération « Nos yeux, nos oreilles, notre odorat, notre goût » est coordonnée par simple juxtaposition, ce qui lui donne un rythme régulier, comme une liste de preuves. Elle s’achève sur une comparaison chiffrée sans chiffre : « autant de vérités qu’il y a d’hommes sur la terre ». Le mot vérités, au pluriel, est subversif, puisqu’on parle ordinairement de la vérité au singulier. Remarquons aussi que le toucher manque à la liste : Maupassant privilégie les sens qui donnent l’image du monde.",
+      "À la ligne 7, les « esprits » reçoivent les « instructions » de ces organes : le vocabulaire est celui d’une administration, qui reçoit des ordres. La comparaison hypothétique, « comme si chacun de nous appartenait à une autre race », est une hyperbole : la différence entre les hommes serait presque biologique. Dans la ligne 8, une énumération d’adjectifs sans coordination, « poétique, sentimentale, joyeuse, mélancolique, sale ou lugubre », fait entrer dans la même gamme des visions plaisantes et des visions noires. Le choix de « sale » est notable : il admet que le naturalisme, qui montre la saleté, est une illusion comme les autres. La ligne 9 en tire la mission : « reproduire fidèlement cette illusion ». L’adverbe fidèlement s’associe à illusion, ce qui est un oxymore : la fidélité porte sur la vision, non sur le réel. Les « procédés d’art qu’il a appris » rappellent l’apprentissage patient auprès de Flaubert, que Maupassant évoquera plus loin."
+     ]
+    },
+    {
+     "titre": "Les illusions et la tolérance entre les écoles",
+     "lignes": "l. 10 à 15",
+     "analyse": [
+      "Les lignes 10 à 13 forment une anaphore : « Illusion du beau », « Illusion du laid », « Illusion du vrai » et « Illusion de l’ignoble ». Chaque phrase est exclamative et nominale, sans verbe conjugué, ce qui lui donne la force d’un slogan. Elles suivent un ordre qui part du beau et du laid, couple esthétique, vers le vrai, valeur épistémologique, puis vers l’ignoble, couple moral. Chaque terme est suivi d’une relative qui le relativise : une « convention humaine », une « opinion changeante », un vrai « jamais immuable ». Même la dernière, « l’ignoble qui attire tant d’êtres », est ironique : Maupassant se moque du goût du public pour ce qu’il condamne.",
+      "La ligne 14 donne une définition en forme de verdict : « Les grands artistes sont ceux qui imposent à l’humanité leur illusion particulière. » Le verbe imposer implique une forme de pouvoir : le génie est une victoire sur les visions d’autrui. L’adjectif particulière rappelle que chaque artiste a la sienne et que la grandeur est d’être singulier, ce que Maupassant disait déjà à propos de l’originalité. Les artistes sont comparés à des conquérants.",
+      "La ligne 15 revient à la critique littéraire, que la préface attaque depuis le début. Le « donc » relie la leçon à tout ce qui précède, et l’impératif à la première personne du pluriel, « Ne nous fâchons », inclut le lecteur. La proposition finale, « l’expression généralisée d’un tempérament qui s’analyse », rappelle la formule de Zola sur l’œuvre d’art vue à travers un tempérament. Mais Maupassant va plus loin que le naturalisme : chaque théorie, idéaliste, réaliste ou symboliste, est également légitime, pourvu qu’elle exprime un tempérament."
+     ]
+    }
+   ],
+   "conclusion": [
+    "Maupassant déplace la question du vrai vers celle de l’effet. Le romancier ne copie pas la vie, il compose, il choisit, il cache son art pour donner la sensation du réel. Cette théorie explique la forme de Pierre et Jean : un petit nombre de faits, une psychologie surtout révélée par des gestes, une intrigue sans coup de théâtre. Elle explique aussi le ton de la préface, qui plaide pour la tolérance entre les écoles."
+   ],
+   "grammaire": [
+    "Question : analysez la proposition « qui reçoivent les instructions de ces organes » et la subordonnée « comme si chacun de nous appartenait à une autre race » dans la phrase « Et nos esprits qui reçoivent les instructions de ces organes, diversement impressionnés, comprennent, analysent et jugent comme si chacun de nous appartenait à une autre race » (l. 7).",
+    "Réponse : « qui reçoivent les instructions de ces organes » est une proposition subordonnée relative, introduite par le pronom relatif sujet « qui » ; son antécédent est « nos esprits », et elle complète ce nom. « diversement impressionnés » est un participe passé employé comme épithète détachée. Le verbe principal est « comprennent, analysent et jugent », trois verbes coordonnés. « comme si chacun de nous appartenait à une autre race » est une proposition subordonnée circonstancielle de comparaison hypothétique : après « comme si », le verbe est à l’imparfait de l’indicatif (« appartenait »), ce qui exprime une hypothèse irréelle au présent."
+   ],
+   "ouverture": [
+    "Stendhal, dans Le Rouge et le Noir (1830), compare le roman à un miroir qu’on promène le long d’un chemin. Maupassant, qui cite ce roman dans sa préface, prend le contrepied : le miroir ne reflète pas le monde, il montre la vision de celui qui le tient. Les deux phrases résument deux théories du roman réaliste."
+   ]
+  },
+  {
+   "slug": "incipit",
+   "titre": "L’incipit : la partie de pêche sur la Perle (chapitre I)",
+   "extrait": "— Zut ! s’écria tout à coup le père Roland qui depuis un quart d’heure demeurait immobile, les yeux fixés sur l’eau, et soulevant par moments, d’un mouvement très léger, sa ligne descendue au fond de la mer.\nMme Roland, assoupie à l’arrière du bateau, à côté de Mme Rosémilly invitée à cette partie de pêche, se réveilla, et tournant la tête vers son mari :\n— Eh bien !… eh bien !… Gérôme !\nLe bonhomme furieux répondit :\n— Ça ne mord plus du tout. Depuis midi je n’ai rien pris. On ne devrait jamais pêcher qu’entre hommes ; les femmes vous font embarquer toujours trop tard.\nSes deux fils, Pierre et Jean, qui tenaient, l’un à bâbord, l’autre à tribord, chacun une ligne enroulée à l’index, se mirent à rire en même temps et Jean répondit :\n— Tu n’es pas galant pour notre invitée, papa.\nM. Roland fut confus et s’excusa :\n— Je vous demande pardon, madame Rosémilly, je suis comme ça. J’invite des dames parce que j’aime me trouver avec elles, et puis, dès que je sens de l’eau sous moi, je ne pense plus qu’au poisson.\nMme Roland s’était tout à fait réveillée et regardait d’un air attendri le large horizon de falaises et de mer. Elle murmura :\n— Vous avez cependant fait une belle pêche.\nMais son mari remuait la tête pour dire non, tout en jetant un coup d’œil bienveillant sur le panier où le poisson capturé par les trois hommes palpitait vaguement encore, avec un bruit doux d’écailles gluantes et de nageoires soulevées, d’efforts impuissants et mous, et de bâillements dans l’air mortel.\nLe père Roland saisit la manne entre ses genoux, la pencha, fit couler jusqu’au bord le flot d’argent des bêtes pour voir celles du fond, et leur palpitation d’agonie s’accentua, et l’odeur forte de leur corps, une saine puanteur de marée, monta du ventre plein de la corbeille.\nLe vieux pêcheur la huma vivement, comme on sent des rosés, et déclara :\n— Cristi ! ils sont frais, ceux-là !\nPuis il continua :\n— Combien en as-tu pris, toi, docteur ?\nSon fils aîné, Pierre, un homme de trente ans à favoris noirs coupés comme ceux des magistrats, moustaches et menton rasés, répondit :\n— Oh ! pas grand’chose, trois ou quatre.\nLe père se tourna vers le cadet :\n— Et toi, Jean ?\nJean, un grand garçon blond, très barbu, beaucoup plus jeune que son frère, sourit et murmura :\n— A peu près comme Pierre, quatre ou cinq.\nIls faisaient, chaque fois, le même mensonge qui ravissait le père Roland.",
+   "situation": "Le roman s’ouvre, sans préambule, sur une barque de plaisance au large du Havre : le père Roland pêche avec sa femme, ses deux fils et une invitée, Mme Rosémilly. L’extrait va du juron du père à l’aveu mensonger des deux fils sur leur pêche. Il ne contient encore aucune allusion à l’héritage ni au notaire, qui n’apparaissent que beaucoup plus loin dans le chapitre.",
+   "problematique": "Comment cette scène d’ouverture, en apparence anodine, installe-t-elle les personnages, le décor et les tensions qui feront le roman ?",
+   "mouvements": [
+    {
+     "titre": "Une ouverture in medias res : le père et la pêche",
+     "lignes": "l. 1 à 9",
+     "analyse": [
+      "Le roman commence par un mot de dialogue, « Zut ! », et par un tiret : le lecteur est jeté au milieu d’une scène sans introduction, comme si l’on entrait dans une barque en marche. L’interjection familière donne le ton, celui d’une famille bourgeoise qui parle sans cérémonie. La longue première phrase fait attendre le verbe principal et décrit d’abord l’immobilité du père : « depuis un quart d’heure demeurait immobile, les yeux fixés sur l’eau ». L’image d’une ligne « descendue au fond de la mer » est concrète, mais elle suggère aussi ce que le roman va faire, plonger sous la surface des apparences.",
+      "Les répliques dessinent les personnages par leur manière de parler. Mme Roland est réveillée par les mots d’un mari qu’elle appelle par son prénom, « Gérôme », avec une douceur lasse. Le père répond furieux, mais le narrateur le nomme « le bonhomme », mot où l’on devine à la fois la bonhomie et la naïveté. Sa phrase « les femmes vous font embarquer toujours trop tard » exprime une misogynie bon enfant. Le langage est oral : « Ça ne mord plus du tout », avec l’adverbe de négation ne… plus et l’expression « du tout » qui renforce.",
+      "Jean intervient avec politesse : « Tu n’es pas galant pour notre invitée, papa. » Il tutoie, mais il rappelle les convenances. Roland se confond en excuses mais sa justification est comique : dès qu’il sent de l’eau sous lui, il « ne pense plus qu’au poisson ». Cette obsession est un trait de caractère. Elle prépare la suite : le père sera incapable de comprendre ce qui se joue autour de lui."
+     ]
+    },
+    {
+     "titre": "La mer, le panier de poissons, l’air mortel",
+     "lignes": "l. 10 à 16",
+     "analyse": [
+      "Le deuxième mouvement ouvre le regard de Mme Roland, « attendri », sur « le large horizon de falaises et de mer ». Elle tente de consoler son mari avec une réplique conciliante : « Vous avez cependant fait une belle pêche. » L’adverbe cependant la fait avancer prudemment, mais son mari remue la tête pour dire non. Cette petite scène résume leur couple : elle apaise, il refuse l’apaisement.",
+      "Vient alors une description sensorielle, d’une grande précision. Le panier est vu et entendu avant d’être senti : « bruit doux d’écailles gluantes et de nageoires soulevées ». L’accumulation d’adjectifs, « gluantes », « impuissants », « mous », et le groupe « bâillements dans l’air mortel » personnifient les poissons : leur agonie ressemble à celle d’êtres vivants qui étouffent. L’oxymore « saine puanteur de marée » dit la jouissance du pêcheur, qui humait les poissons « comme on sent des rosés », comparaison grotesque qui rapproche la mort et le parfum.",
+      "On peut y lire plus qu’une scène de pêche. Le père fait couler « le flot d’argent des bêtes » : l’argent désigne la couleur des écailles, mais il évoque aussi ce métal dont Roland, ancien bijoutier, a le goût. Le roman va précisément tourner autour d’une fortune. Les poissons qui palpitent sont pris dans une nasse ; les personnages aussi seront piégés par un secret, sans pouvoir s’en défaire. Cette lecture symbolique reste suggérée, jamais énoncée, ce qui est conforme à la méthode de Maupassant."
+     ]
+    },
+    {
+     "titre": "Les deux frères et le premier mensonge",
+     "lignes": "l. 17 à 24",
+     "analyse": [
+      "Le dernier mouvement présente les deux héros. Roland les interroge comme un chef de bord : « Combien en as-tu pris, toi, docteur ? » Le titre de « docteur » est employé au sens familial, avec une fierté qui ne cache pas l’ironie. Le portrait de Pierre est précis : « un homme de trente ans à favoris noirs coupés comme ceux des magistrats, moustaches et menton rasés ». Les mots favoris et magistrats suggèrent la gravité et le jugement, ce que Pierre fera lui-même plus loin, quand il jugera sa mère.",
+      "Jean est présenté en opposition : « un grand garçon blond, très barbu, beaucoup plus jeune que son frère ». Les adjectifs forment des contrastes avec ceux de son frère : blond contre noir, barbu contre rasé, grand garçon contre homme de trente ans. Ces différences physiques, notées sans commentaire, serviront de base au soupçon : au chapitre III, une serveuse s’étonnera qu’il ressemble si peu à son frère. Le lecteur ne le sait pas encore, mais le portrait contient déjà l’énigme.",
+      "Les réponses, « trois ou quatre » et « quatre ou cinq », sont presque identiques, et la phrase finale en donne le sens : « Ils faisaient, chaque fois, le même mensonge qui ravissait le père Roland. » Le mot mensonge est lâché dès la première page, sans gravité : c’est un mensonge affectueux, jeu familial entre fils et père. L’imparfait d’habitude, « faisaient », « ravissait », en fait un rite. L’ironie est tragique si l’on relit après la fin : toute la famille vivra dans un autre mensonge, que le père, ravi d’être trompé, ne soupçonnera jamais."
+     ]
+    }
+   ],
+   "conclusion": [
+    "En une page, Maupassant installe un lieu, une famille et un ton. Le comique de Roland fait sourire, la sensibilité de sa femme attire la sympathie, et le portrait contrasté des deux frères annonce la rivalité. Le mot mensonge placé à la fin de l’extrait donne au chapitre son premier mouvement. L’incipit est réaliste, sans événement, et pourtant déjà chargé de sens, comme la préface le recommande."
+   ],
+   "grammaire": [
+    "Question : analysez la négation dans « Ça ne mord plus du tout. Depuis midi je n’ai rien pris. » (l. 5).",
+    "Réponse : dans « Ça ne mord plus du tout », la négation est formée de l’adverbe ne… plus, qui marque que l’action cesse d’être vraie après avoir été vraie, et elle est renforcée par la locution adverbiale « du tout ». Le sujet « Ça » est un pronom démonstratif familier. Dans « je n’ai rien pris », la négation ne… rien associe « ne » à un pronom indéfini négatif, « rien », qui est complément d’objet direct de « pris ». Au passé composé, les deux éléments encadrent l’auxiliaire, tandis que « rien » se place entre l’auxiliaire et le participe. Les deux phrases, juxtaposées, expriment une même plainte, sur le ton de la conversation."
+   ],
+   "ouverture": [
+    "L’incipit de Bel-Ami (1885), autre roman de Maupassant, commence aussi par un geste banal : le héros, Georges Duroy, sort d’un restaurant après avoir payé. Dans les deux cas, le romancier évite l’exposition annoncée ; il suit un homme dans un moment ordinaire, et c’est par le détail que se lit le caractère."
+   ]
+  },
+  {
+   "slug": "chapitre-7-aveu",
+   "titre": "Chapitre VII : l’aveu de Mme Roland à son fils Jean",
+   "extrait": "— Maman, ma chère maman, je sais bien que ça n’est pas vrai. Ne pleure pas, je le sais ! Ça n’est pas vrai !\nElle se souleva, s’assit, le regarda, et avec un de ces efforts de courage qu’il faut, en certains cas, pour se tuer, elle lui dit :\n— Non, c’est vrai, mon enfant.\nEt ils restèrent sans paroles, l’un devant l’autre.\nPendant quelques instants encore elle suffoqua, tendant la gorge, en renversant la tête pour respirer, puis elle se vainquit de nouveau et reprit :\n— C’est vrai, mon enfant. Pourquoi mentir ? C’est vrai. Tu ne me croirais pas, si je mentais.\nElle avait l’air d’une folle. Saisi de terreur, il tomba à genoux près du lit en murmurant :\n— Tais-toi, maman, tais-toi.\nElle s’était levée, avec une résolution et une énergie effrayantes.\n— Mais je n’ai plus rien à te dire, mon enfant, adieu.\nEt elle marcha vers la porte.\nIl la saisit à pleins bras, criant :\n— Qu’est-ce que tu fais, maman, où vas-tu ?\n— Je ne sais pas… est-ce que je sais… je n’ai plus rien à faire… puisque je suis toute seule.\nElle se débattait pour s’échapper. La retenant, il ne trouvait qu’un mot à lui répéter :\n— Maman… maman… maman…\nEt elle disait dans ses efforts pour rompre cette étreinte :\n— Mais non, mais non, je ne suis plus la mère maintenant, je ne suis plus rien pour toi, pour personne, plus rien, plus rien ! Tu n’as plus ni père ni mère, mon pauvre enfant… adieu.",
+   "situation": "Dans le nouvel appartement de Jean, Pierre vient d’accuser leur mère devant son frère, puis s’est enfui. Jean a trouvé Mme Roland sur le lit, la tête dans l’oreiller, et l’a découverte en pleurs. L’extrait commence à sa protestation d’amour filial et s’arrête avant le long monologue où elle justifie sa passion pour Maréchal.",
+   "problematique": "Comment Maupassant fait-il de l’aveu d’une faute un moment de pure douleur, en laissant parler les gestes et les mots plutôt que les explications ?",
+   "mouvements": [
+    {
+     "titre": "L’aveu : un acte de courage",
+     "lignes": "l. 1 à 6",
+     "analyse": [
+      "L’extrait s’ouvre sur la protestation de Jean : « je sais bien que ça n’est pas vrai ». Il la répète trois fois en quelques mots, avec des exclamations et la tournure « Ça n’est pas vrai ! » qui revient comme une prière. Jean ne cherche pas à connaître la vérité, il veut défendre sa mère contre l’accusation. L’adjectif « chère » et le possessif « ma » donnent à sa parole l’élan d’un enfant.",
+      "La réponse arrive, introduite par un verbe de mouvement, « Elle se souleva, s’assit, le regarda ». Trois verbes brefs, au passé simple, suivent le corps qui se redresse. La comparaison qui accompagne cet effort est la plus violente du passage : « un de ces efforts de courage qu’il faut, en certains cas, pour se tuer ». Avouer revient à se suicider, ce qui montre la gravité de l’acte. Puis vient la phrase la plus courte : « Non, c’est vrai, mon enfant. » Le « Non » contredit la phrase de Jean, et le « mon enfant » garde la tendresse maternelle au moment où la mère détruit l’image qu’il avait d’elle.",
+      "Le silence qui suit est écrit en une phrase symétrique, « Et ils restèrent sans paroles, l’un devant l’autre ». La suffocation, avec la gorge tendue et la tête renversée, rend visible l’émotion sans la nommer. L’expression « se vainquit de nouveau » en fait un combat intérieur. Sa phrase suivante répète « C’est vrai » trois fois et pose la question « Pourquoi mentir ? », puis donne la raison : « Tu ne me croirais pas, si je mentais. » La mère refuse de mentir parce qu’elle respecte son fils et parce qu’elle sait que le mensonge serait inutile."
+     ]
+    },
+    {
+     "titre": "Jean refuse d’entendre, la mère veut partir",
+     "lignes": "l. 7 à 11",
+     "analyse": [
+      "La focalisation passe à Jean : « Elle avait l’air d’une folle » est son impression, et sa terreur le jette à genoux. Cette posture est celle de la prière, ce qui inverse la situation : le fils supplie sa mère de se taire. L’impératif « Tais-toi, maman, tais-toi » est répété, comme tout à l’heure « Ça n’est pas vrai ». Jean ne veut ni juger ni savoir.",
+      "La mère, au contraire, se redresse : « Elle s’était levée, avec une résolution et une énergie effrayantes. » Le plus-que-parfait marque que son geste a précédé le regard de Jean, et les adjectifs effrayantes et résolution disent une détermination presque inhumaine. La phrase « Mais je n’ai plus rien à te dire, mon enfant, adieu » est d’une grande dureté. Le mot adieu, placé à la fin, annonce un départ définitif. La construction « je n’ai plus rien à te dire » exprime la rupture du dialogue, au moment où le dialogue est le plus nécessaire.",
+      "Elle « marcha vers la porte » : le verbe, sans complément circonstanciel, laisse deviner un abandon total. Maupassant résume en quelques mots ce que la préface annonçait : l’état d’âme ne se décrit pas, il se montre par ce que le personnage fait. L’action, le geste de partir, remplace l’analyse."
+     ]
+    },
+    {
+     "titre": "Le déchirement : « je ne suis plus la mère »",
+     "lignes": "l. 12 à 18",
+     "analyse": [
+      "Le dernier mouvement est un corps-à-corps. Jean « la saisit à pleins bras » et pose deux questions rapides : « Qu’est-ce que tu fais, maman, où vas-tu ? » La réponse est brisée par des points de suspension : « Je ne sais pas… est-ce que je sais… je n’ai plus rien à faire… puisque je suis toute seule. » L’énoncé s’émiette en fragments. La phrase se termine par le mot « seule », le plus fort : pour elle, être mère, c’est être entourée, et son fils vient de la rejeter symboliquement en écoutant la dénonciation de Pierre.",
+      "Face à elle, Jean « ne trouvait qu’un mot à lui répéter », le mot maman, répété trois fois dans « Maman… maman… maman… ». Le détail est important : devant la douleur, le langage se réduit à un nom. La mère, de son côté, utilise la répétition et la négation : « je ne suis plus la mère maintenant, je ne suis plus rien pour toi, pour personne, plus rien, plus rien ! » La négation ne… plus glisse de « la mère » à « rien » ; la gradation va de la fonction à la personne, puis au néant. L’anaphore « plus rien » renforce la chute.",
+      "La dernière phrase contient un double sens : « Tu n’as plus ni père ni mère, mon pauvre enfant… adieu. » Elle renonce à son titre de mère, mais en disant que Jean n’a plus de père, elle confirme aussi que Roland n’est pas son père. Le « mon pauvre enfant » est une dernière caresse, et le mot adieu, repris, ferme l’extrait. Maupassant ne commente pas : il laisse le dialogue faire sentir, dans sa syntaxe brisée, la détresse d’une femme qui avoue sa faute et perd tout ce qu’elle protégeait."
+     ]
+    }
+   ],
+   "conclusion": [
+    "L’aveu est le centre émotionnel du roman, et Maupassant le traite sans lyrisme. Ni explication ni jugement du narrateur : des répliques brèves, des gestes, des silences. La mère n’est ni victime ni coupable. La scène applique la théorie de la préface, selon laquelle la psychologie doit être cachée sous les actes. Elle prépare aussi la solution du chapitre VIII, où Jean, qui a pardonné par amour, cherchera surtout à protéger sa tranquillité."
+   ],
+   "grammaire": [
+    "Question : analysez la phrase « Tu ne me croirais pas, si je mentais. » (l. 6).",
+    "Réponse : c’est une phrase complexe formée d’une proposition principale, « Tu ne me croirais pas », et d’une subordonnée circonstancielle de condition, « si je mentais ». Le verbe de la subordonnée est à l’imparfait de l’indicatif, celui de la principale au conditionnel présent : c’est le système hypothétique si + imparfait dans la subordonnée et conditionnel présent dans la principale, qui exprime ici une hypothèse irréelle ou très improbable au présent, puisque la mère affirme qu’elle ne ment pas. La négation ne… pas encadre le verbe conjugué ; « me » est complément d’objet direct de « croirais ». L’inversion de l’ordre habituel, avec la subordonnée placée après la principale et séparée par une virgule, met en relief la conséquence avant la condition."
+   ],
+   "ouverture": [
+    "Dans Phèdre (1677), acte I, scène 3, l’héroïne avoue à sa nourrice Œnone un amour qu’elle voulait taire. Là aussi, l’aveu est arraché par l’émotion, et les mots manquent. Racine donne à l’aveu une forme tragique et lyrique ; Maupassant, deux siècles plus tard, le fait entendre en prose, par des répliques brèves et des silences."
+   ]
+  },
+  {
+   "slug": "excipit",
+   "titre": "L’excipit : le départ de la Lorraine et le silence du père (chapitre IX)",
+   "extrait": "— Cristi ! ça va vite, déclarait Roland avec une conviction enthousiaste.\nLe paquebot, en effet, diminuait de seconde en seconde comme s’il eût fondu dans l’Océan.\nMme Roland tournée vers lui le regardait s’enfoncer à l’horizon vers une terre inconnue, à l’autre bout du monde.\nSur ce bateau que rien ne pouvait arrêter, sur ce bateau qu’elle n’apercevrait plus tout à l’heure, était son fils, son pauvre fils.\nEt il lui semblait que la moitié de son cœur s’en allait avec lui, il lui semblait aussi que sa vie était finie, il lui semblait encore qu’elle ne reverrait jamais plus son enfant.\n— Pourquoi pleures-tu, demanda son mari, puisqu’il sera de retour avant un mois ?\nElle balbutia :\n— Je ne sais pas. Je pleure parce que j’ai mal.\nLorsqu’ils furent revenus à terre, Beausire les quitta tout de suite pour aller déjeuner chez un ami.\nAlors Jean partit en avant avec Mme Rosémilly, et Roland dit à sa femme :\n— Il a une belle tournure, tout de même, notre Jean.\n— Oui, répondit la mère.\nEt comme elle avait l’âme trop troublée pour songer à ce qu’elle disait, elle ajouta :\n— Je suis bien heureuse qu’il épouse Mme Rosémilly.\nLe bonhomme fut stupéfait :\n— Ah bah ! Comment ? Il va épouser Mme Rosémilly ?\n— Mais oui. Nous comptions te demander ton avis aujourd’hui même.\n— Tiens ! tiens ! Y a-t-il longtemps qu’il est question de cette affaire-là ?\n— Oh ! non. Depuis quelques jours seulement. Jean voulait être sûr d’être agréé par elle avant de te consulter.\nRoland se frottait les mains :\n— Très bien, très bien. C’est parfait. Moi je l’approuve absolument.\nComme ils allaient quitter le quai et prendre le boulevard François Ier, sa femme se retourna encore une fois pour jeter un dernier regard sur la haute mer ; mais elle ne vit plus rien qu’une petite fumée grise, si lointaine, si légère qu’elle avait l’air d’un peu de brume.",
+   "situation": "Pierre vient de s’embarquer comme médecin sur la Lorraine, qui part pour New-York. Sa famille est montée à bord, puis a suivi le paquebot dans la Perle jusqu’en pleine mer. Pierre a jeté des baisers à sa mère. L’extrait commence au moment où le navire s’éloigne et conclut le roman.",
+   "problematique": "Comment la fin du roman, sans coup de théâtre ni réconciliation, laisse-t-elle triompher le mensonge familial ?",
+   "mouvements": [
+    {
+     "titre": "Le paquebot qui s’éloigne : la douleur de la mère",
+     "lignes": "l. 1 à 8",
+     "analyse": [
+      "Le premier mot est celui de Roland, qui regarde le navire avec « une conviction enthousiaste ». Le décalage est cruel : le père admire la vitesse du bateau qui emporte son fils, sans rien comprendre à la douleur de sa femme. Le « Cristi ! » reprend un juron que le lecteur connaît depuis le début, comme si la fin du roman bouclait la boucle de ses tics de langage. L’adverbe « en effet » marque que le narrateur reprend la phrase du père à son compte pour décrire l’éloignement.",
+      "Le point de vue passe ensuite à Mme Roland : « comme s’il eût fondu dans l’Océan » est une comparaison au plus-que-parfait du subjonctif, d’un registre soutenu, qui donne de la noblesse à la perte. La phrase « Sur ce bateau que rien ne pouvait arrêter, sur ce bateau qu’elle n’apercevrait plus tout à l’heure, était son fils, son pauvre fils » est construite sur une anaphore et une inversion du sujet : le groupe « son fils » est rejeté à la fin, comme un aveu retenu. La répétition « son fils, son pauvre fils » donne à la douleur un rythme lent.",
+      "Trois propositions commencent par « il lui semblait » : la moitié du cœur qui s’en va, la vie qui s’achève, le fils qu’on ne reverra jamais. La gradation va de la partie au tout. Puis le père pose une question absurde, « Pourquoi pleures-tu […] puisqu’il sera de retour avant un mois ? » Elle répond : « Je ne sais pas. Je pleure parce que j’ai mal. » Sa réponse, dépouillée, est la plus vraie du roman : sans explication, sans reproche, une douleur que personne ne peut entendre."
+     ]
+    },
+    {
+     "titre": "Le père ignorant et l’avenir de Jean",
+     "lignes": "l. 9 à 21",
+     "analyse": [
+      "La vie reprend vite. Beausire « les quitta tout de suite pour aller déjeuner chez un ami », ce qui souligne la banalité de l’événement pour les autres. Jean part « en avant » avec Mme Rosémilly : le couple d’avenir précède la famille, comme dans un cortège. Roland s’adresse à sa femme : « Il a une belle tournure, tout de même, notre Jean. » Les mots « notre Jean » sont ironiques pour le lecteur : le père affirme sa paternité au moment où l’on sait qu’elle est fausse. La réponse de la mère, « Oui », est une syllabe, comme si le mot lui coûtait.",
+      "La phrase qui suit contient un lapsus. « Et comme elle avait l’âme trop troublée pour songer à ce qu’elle disait, elle ajouta : — Je suis bien heureuse qu’il épouse Mme Rosémilly. » La mère annonce une nouvelle que Jean et elle avaient préféré cacher à Roland. Le comique de la scène vient de la stupeur du père, « Ah bah ! Comment ? », puis des questions successives, « Tiens ! tiens ! », qui montrent qu’il n’a rien su. On lui dit seulement que Jean voulait être sûr d’être « agréé par elle avant de te consulter ». Le verbe consulter est de trop pour lui : au chapitre VIII, on avait décidé de tout faire « sans lui rien dire ».",
+      "La chute de la discussion est savoureuse : « Très bien, très bien. C’est parfait. Moi je l’approuve absolument. » La répétition « très bien, très bien », la brièveté des phrases et le mot « absolument » le montrent flatté qu’on lui demande son avis après coup. Roland croit décider, alors qu’il est la dernière personne informée de la vie de sa famille. Le geste « se frottait les mains » traduit sa satisfaction. L’aveugle bonheur du père est la forme finale du mensonge : il vit tranquille parce qu’on lui cache tout."
+     ]
+    },
+    {
+     "titre": "La dernière image : une fumée grise",
+     "lignes": "l. 22",
+     "analyse": [
+      "La dernière phrase du roman est longue, comme un dernier regard. Elle commence sur un détail concret : « Comme ils allaient quitter le quai et prendre le boulevard François Ier ». Le boulevard était celui de l’appartement, l’entresol que Pierre voulait pour lui et que sa mère a loué pour Jean. Le lecteur y retrouve le point de départ de sa jalousie. Mme Roland, elle, se retourne : le geste dit qu’elle n’arrive pas à quitter la mer des yeux.",
+      "La construction « ne vit plus rien qu’une petite fumée grise » est restrictive : ne… que réduit le paquebot à une trace, et l’adverbe « plus » ajoute la disparition. La série « si lointaine, si légère » est une gradation décroissante, qui prépare la comparaison finale : « qu’elle avait l’air d’un peu de brume ». Le mot brume rappelle la nuit du chapitre IV, où le brouillard et les sirènes accompagnaient le soupçon de Pierre. La brume ensevelit à la fin ce qu’elle avait aidé à faire naître : le fils, le doute, la vérité. Le roman s’achève sur un effacement, non sur une résolution : le secret reste entre ceux qui le savent."
+     ]
+    }
+   ],
+   "conclusion": [
+    "La fin de Pierre et Jean est ouverte et pourtant définitive. Pierre est parti, Jean épousera Mme Rosémilly, Roland ne saura rien, et Mme Roland gardera sa douleur. Aucun personnage n’est puni ni récompensé. Cette sobriété est conforme à la préface : le romancier ne cherche pas l’événement capital qui satisfait la curiosité, il montre la vie qui continue. Le dernier mot, brume, laisse au lecteur le soin de décider ce qu’il faut penser de cette famille."
+   ],
+   "grammaire": [
+    "Question : analysez la construction de la phrase « Sur ce bateau que rien ne pouvait arrêter, sur ce bateau qu’elle n’apercevrait plus tout à l’heure, était son fils, son pauvre fils. » (l. 4).",
+    "Réponse : le sujet du verbe « était » n’est pas en tête de phrase : c’est « son fils, son pauvre fils », rejeté après le verbe, c’est l’inversion du sujet, qui met en relief ce groupe nominal final. Les deux compléments circonstanciels de lieu « Sur ce bateau » sont répétés, ce qui forme une anaphore. Chacun est prolongé par une proposition subordonnée relative : « que rien ne pouvait arrêter » (pronom relatif complément d’objet direct de « arrêter », sujet « rien », verbe à l’imparfait) et « qu’elle n’apercevrait plus tout à l’heure », où le conditionnel présent « apercevrait » exprime un futur dans le passé, puisque le récit est au passé."
+   ],
+   "ouverture": [
+    "Bel-Ami (1885), du même Maupassant, s’achève sur le mariage de Georges Duroy et de Suzanne Walter à l’église de la Madeleine : le héros intrigant réussit et rien ne l’arrête. Pierre et Jean finit sur un mouvement inverse, discret et silencieux, mais, comme dans Bel-Ami, la société continue sans punir personne."
+   ]
+  }
+ ],
+ "fiche_bac": {
+  "intro": "Pierre et Jean se prête à l’étude du roman réaliste et de l’analyse psychologique. La préface Le Roman, souvent étudiée seule, donne la théorie de Maupassant ; le récit en est la mise en pratique.",
+  "parcours": "Le roman et le récit : réalisme et analyse psychologique (œuvre non rattachée ici à un parcours officiel)",
+  "problematiques": [
+   "Comment Maupassant applique-t-il dans Pierre et Jean la théorie du roman exposée dans sa préface ?",
+   "En quoi la jalousie de Pierre est-elle à la fois la cause et le piège de son enquête ?",
+   "Pourquoi le dénouement laisse-t-il triompher le mensonge familial ?",
+   "Quelle place la mer et le Havre occupent-ils dans la construction du roman ?"
+  ],
+  "axes": [
+   {
+    "titre": "Axe 1 : un roman qui applique une théorie de l’illusion",
+    "arguments": [
+     "La préface soutient que « Faire vrai consiste donc à donner l’illusion complète du vrai ». Le roman en est une démonstration : très peu d’événements, un héritage et un départ, mais une composition serrée où chaque détail prépare la suite (le portrait, la brume, le boulevard François Ier).",
+     "Maupassant prône le roman objectif, dont les auteurs « cachent donc la psychologie au lieu de l’étaler » : le regard de Mme Rosémilly, le dos tourné de Mme Roland au chapitre V, la miniature glissée sous la pendule disent plus que des commentaires.",
+     "Le roman fait pourtant entrer dans l’esprit de Pierre aux chapitres II, IV et V. Il combine ainsi les deux méthodes que la préface discute, l’analyse et l’objectivité."
+    ]
+   },
+   {
+    "titre": "Axe 2 : la jalousie et le soupçon, moteurs d’une enquête obsessionnelle",
+    "arguments": [
+     "La jalousie de Pierre est ancienne : « Certes ils s’aimaient, mais ils s’épiaient » (chapitre I). L’héritage n’est qu’un prétexte pour qu’elle s’exprime.",
+     "Les signes qui nourrissent le soupçon sont minces, une phrase de serveuse, une phrase de pharmacien, un portrait. Le narrateur l’indique lui-même au chapitre IV : Pierre « avait accumulé les preuves ainsi qu’on dresse un réquisitoire contre un innocent ».",
+     "L’aveu de Mme Roland au chapitre VII confirme le soupçon, mais il en révèle aussi le coût : Pierre perd sa mère, son frère et sa place dans la famille."
+    ]
+   },
+   {
+    "titre": "Axe 3 : une famille réconciliée par le silence",
+    "arguments": [
+     "Jean, après l’aveu, pense en avocat : il garde la fortune de Maréchal, éloigne Pierre sur la Lorraine et épouse Mme Rosémilly. Le texte note que son égoïsme prend « des masques honnêtes ».",
+     "Roland, qui ne saura jamais la vérité, apprend le mariage après coup et l’approuve « absolument ». Pierre le résume : « Bienheureux les simples d’esprit. »",
+     "La fin, sur une fumée grise, laisse le lecteur devant un bonheur fondé sur l’exil d’un fils et la douleur d’une mère."
+    ]
+   }
+  ],
+  "sujets": [
+   "Dans Pierre et Jean, le silence est-il plus cruel que la vérité ?",
+   "Selon vous, Pierre est-il plus à plaindre qu’à blâmer ?",
+   "La préface Le Roman éclaire-t-elle la composition du roman de Maupassant ?",
+   "Peut-on dire que Mme Roland est le personnage le plus tragique du roman ?",
+   "Le récit de Maupassant donne-t-il une vision pessimiste de la famille bourgeoise ?"
+  ],
+  "oeuvres_en_echo": [
+   "Maupassant, Bel-Ami (1885) : un héros opposé à Pierre, qui réussit grâce à ses mensonges ; la fin à l’église de la Madeleine est un contrepoint à celle de Pierre et Jean.",
+   "Flaubert, Madame Bovary (1857) : roman cité dans la préface, modèle de composition cachée et de vérité par le détail ; Emma, comme Mme Roland, vit un amour illégitime dans un milieu bourgeois étroit.",
+   "Stendhal, Le Rouge et le Noir (1830), cité dans la préface : l’ambition de Julien Sorel permet de comparer deux regards sur la société, l’un de Stendhal, l’autre de Maupassant.",
+   "Racine, Phèdre (1677) : l’aveu d’une passion cachée au cœur d’une famille éclaire le chapitre VII."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Comment s’appelle la barque de la famille Roland ?",
+   "choix": [
+    "La Lorraine",
+    "La Perle",
+    "Le Neptune",
+    "La Picardie"
+   ],
+   "bonne": 1,
+   "explication": "La Perle est la barque du père Roland (chapitre I). La Lorraine est le paquebot sur lequel s’embarque Pierre, le Neptune le remorqueur qui le tire, la Picardie un autre paquebot de la compagnie."
+  },
+  {
+   "q": "Quel métier le père Roland exerçait-il avant de se retirer au Havre ?",
+   "choix": [
+    "Capitaine au long cours",
+    "Bijoutier",
+    "Notaire",
+    "Pharmacien"
+   ],
+   "bonne": 1,
+   "explication": "Au chapitre I, le narrateur précise que Roland est un « ancien bijoutier parisien » que l’amour de la navigation a arraché au comptoir."
+  },
+  {
+   "q": "Qui est le légataire universel de Léon Maréchal ?",
+   "choix": [
+    "Pierre",
+    "Le père Roland",
+    "Jean",
+    "Mme Rosémilly"
+   ],
+   "bonne": 2,
+   "explication": "Le notaire Lecanu annonce au chapitre I que Maréchal institue Jean légataire universel. À défaut d’acceptation, l’héritage irait aux enfants abandonnés."
+  },
+  {
+   "q": "À combien s’élève à peu près l’héritage annoncé par le notaire ?",
+   "choix": [
+    "Une vingtaine de mille francs de rentes",
+    "Huit mille francs de rentes",
+    "Cent mille francs de rentes",
+    "Trois mille francs de rentes"
+   ],
+   "bonne": 0,
+   "explication": "Me Lecanu parle de « une vingtaine de mille francs de rentes en obligations trois pour cent » (chapitre I). La fortune de Roland, elle, atteint à peine huit mille francs de rentes selon le chapitre III."
+  },
+  {
+   "q": "Quel soupçon la remarque de la serveuse de brasserie éveille-t-elle chez Pierre ?",
+   "choix": [
+    "Que Maréchal a été assassiné",
+    "Que Pierre est un enfant adopté",
+    "Que Roland est ruiné",
+    "Que Jean est le fils de Maréchal"
+   ],
+   "bonne": 3,
+   "explication": "La phrase « Vrai, ça n’est pas étonnant qu’il te ressemble si peu ! » (chapitre III) lui fait penser qu’on croira Jean fils de Maréchal."
+  },
+  {
+   "q": "Quel objet convainc Pierre qu’il y a eu une liaison entre sa mère et Maréchal ?",
+   "choix": [
+    "Une lettre",
+    "Un portrait miniature",
+    "Un testament",
+    "Une montre"
+   ],
+   "bonne": 1,
+   "explication": "La miniature de Maréchal, blond comme Jean, disparue depuis longtemps puis retrouvée au chapitre V, devient la preuve de Pierre, surtout après le mensonge de sa mère."
+  },
+  {
+   "q": "Où Pierre passe-t-il la journée qui suit sa nuit sur la jetée ?",
+   "choix": [
+    "À Saint-Jouin",
+    "À Étretat",
+    "À Trouville",
+    "À Honfleur"
+   ],
+   "bonne": 2,
+   "explication": "Au chapitre V, il prend le bateau de neuf heures pour Trouville et observe la plage."
+  },
+  {
+   "q": "Où Jean déclare-t-il son amour à Mme Rosémilly ?",
+   "choix": [
+    "Sur la jetée du Havre",
+    "À Trouville",
+    "Dans l’appartement du boulevard François Ier",
+    "Dans les rochers de Saint-Jouin, pendant la pêche aux salicoques"
+   ],
+   "bonne": 3,
+   "explication": "Au chapitre VI, au milieu d’une flaque, Jean lui dit : « Je n’en fais qu’une. Je vous aime. » Elle accepte aussitôt, assise sur un rocher."
+  },
+  {
+   "q": "Dans quel chapitre Mme Roland avoue-t-elle à Jean qu’il est le fils de Maréchal ?",
+   "choix": [
+    "Chapitre VII",
+    "Chapitre VI",
+    "Chapitre IV",
+    "Chapitre IX"
+   ],
+   "bonne": 0,
+   "explication": "L’aveu a lieu au chapitre VII, dans la chambre de l’appartement de Jean, après la dispute des deux frères."
+  },
+  {
+   "q": "Quelle solution Jean trouve-t-il pour éloigner Pierre de leur mère ?",
+   "choix": [
+    "L’envoyer étudier à Paris",
+    "Le faire engager comme médecin sur la Lorraine",
+    "L’installer à Trouville",
+    "Lui céder la moitié de l’héritage"
+   ],
+   "bonne": 1,
+   "explication": "Au chapitre VIII, Jean évoque devant Pierre les places de médecin sur les paquebots transatlantiques ; Pierre saisit l’allusion."
+  },
+  {
+   "q": "Que devient Pierre à la fin du roman ?",
+   "choix": [
+    "Il s’installe boulevard François Ier",
+    "Il épouse Mme Rosémilly",
+    "Il part comme médecin de bord vers New-York",
+    "Il retourne vivre à Paris"
+   ],
+   "bonne": 2,
+   "explication": "Pierre est nommé médecin de la Lorraine, qui part du Havre le 7 octobre pour New-York (chapitre IX)."
+  },
+  {
+   "q": "Quel mot Maupassant propose-t-il, dans sa préface, pour remplacer le nom réalistes ?",
+   "choix": [
+    "Naturalistes",
+    "Illusionnistes",
+    "Symbolistes",
+    "Idéalistes"
+   ],
+   "bonne": 1,
+   "explication": "Il écrit que les réalistes de talent devraient s’appeler plutôt des Illusionnistes, parce qu’ils donnent l’illusion du vrai."
+  },
+  {
+   "q": "Qui, dans la famille, ne saura jamais la vérité ?",
+   "choix": [
+    "Jean",
+    "Pierre",
+    "Le père Roland",
+    "Mme Roland"
+   ],
+   "bonne": 2,
+   "explication": "Roland est le seul à ne rien soupçonner. À la fin du roman, il apprend le mariage de Jean en dernier et l’approuve absolument."
+  }
+ ],
+ "contexte": {
+  "intro": "Pierre et Jean paraît en 1888, précédé de la préface Le Roman, que Maupassant date d’Étretat, septembre 1887.",
+  "auteur": [
+   "Guy de Maupassant est né en 1850 en Normandie et mort à Paris en 1893. Il est l’élève de Gustave Flaubert, qui lui donne des conseils de style, et il fréquente aussi le poète Louis Bouilhet : tous deux sont évoqués dans la préface.",
+   "Il publie en 1880 sa nouvelle Boule de suif, qui le fait connaître, puis écrit des contes, des nouvelles et plusieurs romans : Une vie (1883), Bel-Ami (1885), Pierre et Jean (1888). Il est un des maîtres de la nouvelle française.",
+   "Maupassant situe son roman dans le monde qu’il connaît, la Normandie et ses ports. La préface, qu’il écrit à Étretat, est datée de la Guillette, sa maison."
+  ],
+  "epoque": [
+   "L’action du roman se déroule dans la France de la Troisième République. Le texte donne des indices : Maréchal est entré dans la vie des Roland en 1858, quand Pierre avait trois ans, et Pierre a trente ans lors du récit, ce qui place l’action vers 1885.",
+   "Le Havre est alors un grand port : les paquebots transatlantiques, comme la Lorraine, les bateaux de Southampton, les émigrants dans l’entrepont rythment la vie de la ville. La préface cite elle-même des romans récents du courant naturaliste, comme Germinal de Zola, et parle des symbolistes, qui apparaissent à l’époque."
+  ],
+  "reception": [
+   "La préface Le Roman est devenue l’un des textes de référence sur le réalisme : on la lit souvent séparément du roman, comme un exposé sur la composition romanesque et sur l’illusion.",
+   "Pierre et Jean est l’un des romans les plus lus de Maupassant, souvent étudié au lycée pour sa construction resserrée, son analyse de la jalousie et la discrétion de son dénouement."
+  ]
+ },
+ "faq_pages": {
+  "resume": [
+   {
+    "q": "Quel est le résumé de Pierre et Jean de Maupassant ?",
+    "r": "Au Havre, Jean hérite seul de la fortune d’un ami de la famille. Son frère aîné Pierre se met à croire que Jean est le fils de cet homme, interroge sa mère, la tourmente et finit par provoquer son aveu. Jean trouve alors un moyen d’éloigner Pierre : l’embarquer comme médecin sur un paquebot pour New-York."
+   },
+   {
+    "q": "Comment se termine Pierre et Jean ?",
+    "r": "Pierre s’embarque sur la Lorraine, qui part pour New-York, et jette des baisers à sa mère depuis le pont. Roland, qui ne sait rien, admire le navire et approuve le mariage de Jean avec Mme Rosémilly. Mme Roland, en larmes, voit s’éloigner une petite fumée grise, qui ressemble à de la brume."
+   },
+   {
+    "q": "Que se passe-t-il au chapitre 1 de Pierre et Jean ?",
+    "r": "La famille Roland et Mme Rosémilly pêchent sur la Perle, puis dînent rue Belle-Normande. Le notaire Lecanu leur apprend que leur ami Maréchal est mort et qu’il laisse sa fortune à Jean. Roland se réjouit, Pierre se renferme, et la mère s’inquiète pour son aîné."
+   },
+   {
+    "q": "Que se passe-t-il au chapitre 6 de Pierre et Jean ?",
+    "r": "La famille part en break à Saint-Jouin, mange chez Alphonsine et pêche des salicoques sur les rochers. Jean y demande Mme Rosémilly en mariage et elle accepte. Pierre, resté sur la plage avec sa mère, la blesse en parlant avec cynisme du mariage, puis reste étendu sur les galets."
+   },
+   {
+    "q": "Que se passe-t-il au chapitre 8 de Pierre et Jean ?",
+    "r": "Jean, seul, décide de garder la fortune de Maréchal et cherche un moyen d’éloigner Pierre. Il propose à son frère de devenir médecin sur le paquebot la Lorraine. Il confirme ensuite ses fiançailles avec Mme Rosémilly et enferme le portrait de Maréchal dans son bureau."
+   }
+  ],
+  "personnages": [
+   {
+    "q": "Quels sont les personnages principaux de Pierre et Jean ?",
+    "r": "Les personnages principaux sont Pierre et Jean Roland, les deux fils, leur mère Louise, leur père Gérôme Roland et la jeune veuve Mme Rosémilly. Léon Maréchal, l’ami mort qui lègue sa fortune à Jean, n’apparaît que par les souvenirs. Marowsko, Beausire et Papagris complètent le tableau."
+   },
+   {
+    "q": "Qui est Maréchal dans Pierre et Jean ?",
+    "r": "Léon Maréchal est un ami parisien des Roland, qui venait à leur boutique dès 1858 avec des fleurs. À sa mort, il laisse à Jean une fortune de vingt mille francs de rentes. Mme Roland avoue ensuite qu’elle a aimé cet homme pendant plus de dix ans et que Jean est son fils."
+   },
+   {
+    "q": "Pierre et Jean sont-ils vraiment frères ?",
+    "r": "Ils ont la même mère, Louise Roland, mais pas le même père : Pierre est le fils de Roland, tandis que Jean est celui de Léon Maréchal, comme Mme Roland l’avoue au chapitre VII. Ils sont donc demi-frères, même si tout le monde les croit frères."
+   }
+  ],
+  "themes-et-analyse": [
+   {
+    "q": "Quelle est la morale de Pierre et Jean ?",
+    "r": "Le roman ne donne pas de leçon explicite. La vérité y est sacrifiée à la paix de la famille : Jean garde l’argent, Roland ne sait rien, Pierre s’exile. Maupassant laisse le lecteur juger si le silence est une lâcheté ou une protection pour Mme Roland."
+   },
+   {
+    "q": "Qu’est-ce que la préface Le Roman de Maupassant ?",
+    "r": "C’est un texte placé en tête de Pierre et Jean, daté d’Étretat, septembre 1887. Maupassant y défend la liberté du romancier face aux critiques, soutient que le réalisme est une illusion et rend hommage à Flaubert. On y trouve la formule selon laquelle les réalistes devraient s’appeler des illusionnistes."
+   },
+   {
+    "q": "Combien de pages et de chapitres compte Pierre et Jean ?",
+    "r": "Le roman est divisé en neuf chapitres, numérotés de I à IX, précédés de la préface Le Roman. Le nombre de pages dépend de l’édition et de la mise en page ; Pierre et Jean est un roman court, qu’on peut lire en quelques heures."
+   },
+   {
+    "q": "Pierre et Jean est-il un roman psychologique ?",
+    "r": "Oui, en partie. Maupassant suit longuement les pensées de Pierre aux chapitres II, IV et V, mais sa préface défend un roman où la psychologie se déduit des gestes. Le livre associe donc l’analyse de la jalousie et une écriture sobre, qui laisse parler les actes."
+   }
+  ]
+ }
+}

@@ -127,7 +127,7 @@ def check(path):
         nom = re.sub(r"\(.*?\)", "", pp.get("nom", ""))
         toks = [t for t in re.findall(r"[A-ZÀ-ÖØ-ÞŒÆ][\w’'-]{2,}", nom) if t not in ("Le", "La", "Les", "Madame", "Monsieur", "Mademoiselle", "Docteur", "Abbé", "Frère")]
         if not toks or not any(norm(t) in src_n for t in toks): err.append(f"NOM ABSENT DU TEXTE : {pp.get('nom')}")
-    all_text = " ".join(s for _, s in prose_fields(c)).lower()
+    all_text = re.sub(r"«[^»]*»", " ", " ".join(s for p, s in prose_fields(c) if p.split(".")[-1].split("[")[0] not in QUOTE_KEYS)).lower()  # les citations exactes ne sont pas de la prose
     for f in CREUX:
         if f in all_text: err.append(f"FORMULE CREUSE : « {f} »")
     # longueurs

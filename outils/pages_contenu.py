@@ -229,7 +229,8 @@ def render_sub(b, c, d, reg, kind, x=None, base="livres"):
     elif kind == "fiche-bac":
         fb = c["fiche_bac"]
         intro = fb.get("intro", "")
-        if fb.get("parcours"): body += f'<p class="encadre"><strong>Parcours associé :</strong> {E(fb["parcours"])}</p>\n'
+        bac = bac_de(b)   # seul l'intitulé officiel du programme (pages_site.BAC_2027) est affiché
+        if bac: body += f'<p class="encadre"><strong>Bac de français 2027 :</strong> {E(bac[0])}, parcours {E(bac[1]) if "«" in bac[1] else "« " + E(bac[1].strip("“”")) + " »"}</p>\n'
         if fb.get("problematiques"): body += '<section><h2>Quelles problématiques pour le bac ?</h2><ul class="puces">' + "".join(f"<li>{inline(q)}</li>" for q in fb["problematiques"]) + '</ul></section>\n'
         for ax in fb.get("axes", []):
             body += f'<section><h2>{E(ax["titre"])}</h2><ul class="puces">' + "".join(f"<li>{inline(q)}</li>" for q in ax["arguments"]) + '</ul></section>\n'
@@ -255,10 +256,14 @@ def render_sub(b, c, d, reg, kind, x=None, base="livres"):
     elif kind.startswith("explication-lineaire-"):
         intro = x.get("situation", "")
         theatre = re.search(r"théâtre|comédie|drame|tragédie|proverbe", c.get("genre", ""), re.I)
-        noms = {slugify(pp["nom"].split(",")[0]) for pp in c.get("personnages", [])} | {slugify(pp["nom"].split()[0]) for pp in c.get("personnages", [])}
+        noms = {slugify(pp["nom"].split(",")[0]) for pp in c.get("personnages", [])} | {slugify(pp["nom"].split()[0]) for pp in c.get("personnages", [])} | {re.sub(r"^(le|la|les|l)-", "", slugify(pp["nom"].split(",")[0])) for pp in c.get("personnages", [])}
         def locuteur(l):
-            l = l.strip().rstrip(".")
-            return theatre and len(l.split()) <= 5 and not re.search(r"[,;:!?…»]$", l) and (l.isupper() or slugify(l) in noms or slugify(l.split()[-1]) in noms or l.startswith(("Le Chœur", "Le Choeur")))
+            brut = l.strip(); l = brut.rstrip(".")
+            if theatre and (re.fullmatch(r"\([^()]*\)\s*:?", l) or re.fullmatch(r"[A-ZÀ-ÖØ-ÞŒÆ][A-ZÀ-ÖØ-ÞŒÆ’' \-]+\s*(\([^()]*\))?\s*:", l)): return True
+            if theatre and re.fullmatch(r"(Les|Le|La|Tous|Toutes) [A-ZÀ-ÖØ-ÞŒÆ]\w+( [A-ZÀ-ÖØ-ÞŒÆ]\w+)?", l): return True
+            m = re.fullmatch(r"([^,]+), ([a-zàâéèêîôûç][^!?…»]*)", l)
+            if theatre and m and slugify(m[1]) in noms and len(m[2].split()) <= 10 and (brut.endswith(".") or re.match(r"(\w+ant|à|seul|seule|bas|haut)\b", m[2])): return True
+            return theatre and len(l.split()) <= 5 and not re.search(r"[,;:!?…»]$", l) and (l.isupper() or slugify(l) in noms or (slugify(l.split()[-1]) in noms and all(w[:1].isupper() or w in ("de","du","des","la","le","d’","l’") for w in l.split())) or l.startswith(("Le Chœur", "Le Choeur")))
         lis, n = [], 0
         for l in x["extrait"].split("\n"):
             if locuteur(l): lis.append(f'<li class="loc">{E(l)}</li>')

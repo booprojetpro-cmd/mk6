@@ -1,0 +1,987 @@
+{
+ "id": 192,
+ "titre_court": "Le Bourgeois gentilhomme",
+ "genre": "comédie-ballet en cinq actes, en prose, avec intermèdes chantés et dansés",
+ "date": "1670",
+ "reponse_directe": "Le Bourgeois gentilhomme est une comédie-ballet de Molière en cinq actes, jouée pour la première fois à Chambord le 14 octobre 1670. Monsieur Jourdain, riche bourgeois, veut passer pour un homme de qualité : il paie des maîtres, s’habille en courtisan et se laisse duper par Dorante, jusqu’à la farce turque qui le fait mamamouchi.",
+ "resume_court": "Monsieur Jourdain prend des leçons de musique, de danse, d’escrime et de philosophie pour ressembler à un noble, et prête sans compter au comte Dorante, qui courtise la marquise Dorimène à ses frais. Sa femme, sa servante Nicole et sa fille Lucile s’opposent à ses lubies, car il refuse de donner Lucile à Cléonte, qui n’est pas gentilhomme. Covielle, valet de Cléonte, monte alors une mascarade où Jourdain est fait mamamouchi et marie sa fille à un faux prince turc.",
+ "resume": [
+  "Le Bourgeois gentilhomme se joue dans la maison de Monsieur Jourdain, à Paris. À l’acte I, un maître de musique et un maître à danser attendent leur élève. Ils savent qu’il est ignorant mais qu’il paie bien, et le maître de musique résume leur position : « ce bourgeois ignorant nous vaut mieux, comme vous voyez, que le grand seigneur éclairé ». Jourdain paraît en robe de chambre, chante sa chanson de Jeanneton, écoute la sérénade qu’il a commandée et regarde un petit ballet. Il a aussi engagé un maître d’armes et un maître de philosophie.",
+  "À l’acte II, les quatre maîtres se disputent pour savoir quel art est le plus noble, et finissent par frapper le philosophe, venu les apaiser. Resté seul avec Jourdain, celui-ci lui demande d’abord l’orthographe, puis un billet galant pour une marquise. Il découvre ainsi, ravi, qu’il dit de la prose depuis plus de quarante ans. Le tailleur arrive ensuite avec un habit neuf dont les fleurs sont à l’envers, puis des garçons qui l’habillent en cadence. Jourdain leur donne de l’argent chaque fois que l’un d’eux l’appelle « Mon gentilhomme », puis Monseigneur, puis « Votre Grandeur ».",
+  "À l’acte III, Nicole éclate de rire en voyant son maître en costume de cour. Madame Jourdain lui reproche ses maîtres et ses fréquentations. Le comte Dorante, que Jourdain tient pour son ami, vient « faire nos comptes ensemble » : il reconnaît lui devoir quinze mille huit cents livres, puis lui demande encore deux cents pistoles, ce qui fait dix-huit mille francs. Il affirme aussi avoir fait accepter à la marquise Dorimène le diamant de Jourdain, offert « de votre part », et se pose en complice de son amour. Cléonte et Lucile se querellent par malentendu, puis se réconcilient. Cléonte demande Lucile en mariage. Jourdain lui demande s’il est gentilhomme. Cléonte répond franchement que non, et Jourdain refuse : il veut faire de sa fille une marquise. Covielle, valet de Cléonte, imagine une mascarade pour le tromper. Dorimène arrive, et le festin s’ouvre par un ballet de cuisiniers.",
+  "À l’acte IV, le repas se déroule aux frais de Jourdain, mais Dorante s’en attribue le mérite. Madame Jourdain surgit, dénonce la manœuvre, et Dorimène quitte la table, indignée. Covielle se présente alors déguisé. Il prétend avoir connu le père de Jourdain, « un fort honnête gentilhomme », puis annonce que le fils du Grand Turc, amoureux de Lucile, veut devenir son gendre et faire de lui un mamamouchi. Cléonte, vêtu en Turc, parle un jargon que Covielle traduit à son gré. Suit la cérémonie turque : un muphti en langue franque interroge Jourdain, lui pose un turban, lui donne un sabre, puis les Turcs le frappent en cadence.",
+  "À l’acte V, Madame Jourdain découvre son mari costumé et le croit fou. Dorimène, qui veut « rompre le cours » des dépenses de Dorante, a décidé de l’épouser. Jourdain présente à ses invités le prétendu prince turc et lui amène Lucile. Elle refuse d’abord, puis reconnaît Cléonte sous le déguisement et consent. Madame Jourdain s’obstine à refuser, jusqu’à ce que Covielle lui souffle la vérité à l’oreille : elle se rend et réclame un notaire. Dorante propose de s’en servir aussi pour son mariage avec Dorimène, ce que Jourdain prend pour une feinte destinée à calmer sa femme. Il donne Nicole au faux interprète. Tandis qu’on attend le notaire, la comédie s’achève sur un ballet des nations, avec Espagnols, Italiens et Poitevins."
+ ],
+ "chapitres": [
+  {
+   "titre": "Acte I, scène 1 — Les maîtres attendent leur élève (maître de musique, maître à danser)",
+   "resume": "Dans une salle de la maison, le maître de musique et le maître à danser préparent une sérénade commandée par Monsieur Jourdain. Ils parlent de lui sans détour : il connaît mal leurs arts, mais il paie bien. Le maître à danser rêve d’applaudissements éclairés, le maître de musique répond que la gloire ne nourrit pas. Ils conviennent d’en profiter, tout en espérant qu’il acquière du goût. Leur client arrive.",
+   "citation": "il a du discernement dans sa bourse"
+  },
+  {
+   "titre": "Acte I, scène 2 — Jourdain en robe de chambre (Jourdain, les deux maîtres, musiciens, danseurs, laquais)",
+   "resume": "Jourdain entre en bonnet de nuit et réclame le spectacle. Il se vante de ses habits et de ses laquais, écoute une sérénade qu’il juge lugubre et chante Jeanneton. Les deux maîtres lui vantent l’utilité de la musique et de la danse, jusqu’à lui faire croire que les guerres viennent de ce qu’on n’apprend pas la musique. Un dialogue chanté de bergers et une entrée de ballet terminent l’acte.",
+   "citation": "Il y a du mouton dedans."
+  },
+  {
+   "titre": "Acte II, scène 1 — Concert et menuet (Jourdain, maître de musique, maître à danser)",
+   "resume": "Jourdain a aimé le ballet. Le maître de musique lui conseille d’avoir chez lui un concert tous les mercredis ou jeudis, comme les gens de qualité ; Jourdain exige en plus une trompette marine. Il danse un menuet sous la direction du maître à danser, avec son chapeau posé sur son bonnet de nuit. Il se fait enfin enseigner la révérence pour saluer une marquise nommée Dorimène.",
+   "citation": "Il y faudra mettre aussi une trompette marine"
+  },
+  {
+   "titre": "Acte II, scène 2 — Le maître d’armes est annoncé (Jourdain, les deux maîtres, un laquais)",
+   "resume": "Un laquais annonce l’arrivée du maître d’armes. Jourdain, qui ne peut pas rester sans public, le fait entrer pour prendre sa leçon devant les deux autres maîtres. La scène est très brève : elle sert de transition et prépare la dispute qui va opposer les trois spécialistes dans la maison de leur client, chacun voulant faire reconnaître la supériorité de son art."
+  },
+  {
+   "titre": "Acte II, scène 3 — La leçon d’escrime et la querelle des maîtres (Jourdain, maître d’armes, maître de musique, maître à danser)",
+   "resume": "Le maître d’armes donne ses ordres techniques, puis déclare que tout l’art de l’escrime tient en deux principes. Jourdain s’émerveille qu’on puisse tuer sans être tué. Quand le maître d’armes dit que la danse et la musique sont des sciences inutiles, ses deux collègues répondent par des insultes. Les maîtres s’échauffent, menacent de se battre, et Jourdain tente en vain de les calmer.",
+   "citation": "tout le secret des armes ne consiste qu’en deux choses, à donner et à ne point recevoir"
+  },
+  {
+   "titre": "Acte II, scène 4 — Le philosophe arbitre et reçoit des coups (maître de philosophie, Jourdain, les trois maîtres)",
+   "resume": "Jourdain appelle le maître de philosophie pour apaiser la querelle. Celui-ci cite Sénèque et prêche la modération, puis insulte les trois autres en traitant leurs professions de « métier misérable ». Provoqué à son tour, il se jette sur eux, et les trois maîtres le frappent. Pendant la bagarre, Jourdain répète seulement « Monsieur le philosophe ! Messieurs ! ». Tous sortent en se battant.",
+   "citation": "Un homme sage est au-dessus de toutes les injures qu’on lui peut dire"
+  },
+  {
+   "titre": "Acte II, scène 5 — Jourdain refuse de s’en mêler (Jourdain, un laquais)",
+   "resume": "Resté seul avec son laquais, Jourdain commente la bataille. Il ne veut ni séparer les combattants ni risquer un coup. Sa première préoccupation est sa robe de chambre : il craint de la gâter, et dit qu’il serait fou de recevoir des coups pour des gens qui se battent. Le bourgeois ne soutient que ses propres intérêts.",
+   "citation": "je n’irai pas gâter ma robe pour vous séparer"
+  },
+  {
+   "titre": "Acte II, scène 6 — La leçon de philosophie : les voyelles et la prose (maître de philosophie, Jourdain)",
+   "resume": "Le philosophe arrange son collet et propose de commencer. Jourdain refuse la logique (« trop rébarbatifs »), la morale et la physique, puis demande l’orthographe. La leçon sur la prononciation des voyelles le ravit. Il demande ensuite une phrase pour une marquise et découvre que parler, c’est faire de la prose. Il refuse toute variante : sa phrase initiale était la meilleure. Cette scène est numérotée 6 dans cette édition ; certaines éditions scolaires la désignent comme la scène 4 de l’acte II.",
+   "citation": "Par ma foi, il y a plus de quarante ans que je dis de la prose, sans que j’en susse rien"
+  },
+  {
+   "titre": "Acte II, scène 7 — L’attente du tailleur (Jourdain, un laquais)",
+   "resume": "Jourdain demande si son habit est arrivé. Le laquais répond que non. Il s’emporte alors contre le tailleur, jour pour lequel il a tant d’affaires : il souhaite la fièvre quartaine à ce « bourreau de tailleur », puis le traite de chien et de traître. La scène, très courte, fait monter l’impatience avant l’entrée des garçons tailleurs.",
+   "citation": "au diable le tailleur !"
+  },
+  {
+   "titre": "Acte II, scène 8 — Le maître tailleur et l’habit neuf (Jourdain, maître tailleur, garçon tailleur, laquais)",
+   "resume": "Le tailleur arrive avec des excuses, puis nie que les souliers blessent Jourdain, qui répond : « parceque je le sens ». L’habit a les fleurs à l’envers ; le tailleur assure que les personnes de qualité les portent ainsi, et Jourdain s’en satisfait. Il remarque ensuite que le tailleur s’est servi dans son étoffe pour faire un habit. Le tailleur appelle ses garçons pour l’habiller en cadence.",
+   "citation": "Les personnes de qualité portent les fleurs en en bas."
+  },
+  {
+   "titre": "Acte II, scène 9 — Jourdain habillé en cadence (Jourdain, maître tailleur, garçons tailleurs dansants)",
+   "resume": "Quatre garçons tailleurs dansent en l’habillant. L’un d’eux le salue d’abord de « Mon gentilhomme », puis de « Monseigneur » et de « Votre Grandeur ». À chaque titre, Jourdain donne davantage d’argent, et il avoue à part : « s’il va jusqu’à l’Altesse, il aura toute la bourse ». L’acte se termine sur une entrée de ballet : les garçons dansent leur joie de cette libéralité.",
+   "citation": "Mon gentilhomme ! Voilà ce que c’est que de se mettre en personne de qualité !"
+  },
+  {
+   "titre": "Acte III, scène 1 — Jourdain veut montrer son habit (Jourdain, deux laquais)",
+   "resume": "Jourdain sort pour exhiber son habit par la ville. Il ordonne à ses deux laquais de marcher exactement derrière lui, pour qu’on voie bien qu’ils sont à lui. Il demande ensuite qu’on appelle Nicole pour lui donner des ordres. La scène est brève, mais elle montre déjà que l’habit et les laquais lui servent à se faire voir."
+  },
+  {
+   "titre": "Acte III, scène 2 — Le fou rire de Nicole (Jourdain, Nicole, deux laquais)",
+   "resume": "Nicole éclate de rire à la vue de son maître et ne peut plus s’arrêter. Jourdain menace de la gifler. Chaque fois qu’il essaie de donner un ordre sur le ménage, elle rit de nouveau, jusqu’à tomber. Quand il parle enfin de la compagnie attendue, elle se redresse et déclare qu’elle n’a plus envie de rire : ces visites font trop de désordre dans la maison.",
+   "citation": "Comme vous voilà bâti !"
+  },
+  {
+   "titre": "Acte III, scène 3 — Madame Jourdain, la prose et les fleurets (Madame Jourdain, Jourdain, Nicole, deux laquais)",
+   "resume": "Madame Jourdain accuse son mari de se rendre ridicule et se plaint des vacarmes, des maîtres et de ce comte qui l’emprunte. Jourdain lui annonce qu’elle parle en prose et fait répéter le U à Nicole. Il lui fait aussi pousser des bottes avec un fleuret et reçoit des coups. Sa femme lui rappelle que Dorante vient pour lui emprunter de l’argent, et le voici.",
+   "citation": "C’est de la prose, ignorante."
+  },
+  {
+   "titre": "Acte III, scène 4 — Les comptes de Dorante (Dorante, Jourdain, Madame Jourdain, Nicole)",
+   "resume": "Dorante flatte Jourdain, puis annonce qu’il vient pour « faire nos comptes ensemble ». Jourdain lit son mémoire : quatre cent soixante louis, puis les sommes dues au plumassier, au tailleur, au marchand et au sellier, soit quinze mille huit cents livres. Dorante demande deux cents pistoles de plus et promet de rendre tout au premier jour. Madame Jourdain protège en vain son mari ; Jourdain va chercher la somme.",
+   "citation": "Cet homme-là fait de vous une vache à lait."
+  },
+  {
+   "titre": "Acte III, scène 5 — Dorante et Madame Jourdain (Dorante, Madame Jourdain, Nicole)",
+   "resume": "Dorante reste seul avec Madame Jourdain et sa servante. Il s’informe de la fille de la maison, propose des places au ballet du roi et sous-entend que Madame Jourdain a eu bien des amants. Elle se vexe ; il s’excuse en disant qu’il rêve le plus souvent. La conversation montre sa fausse politesse et l’hostilité franche de Madame Jourdain.",
+   "citation": "Madame Jourdain se porte comme elle peut."
+  },
+  {
+   "titre": "Acte III, scène 6 — Le diamant et le projet de cadeau (Jourdain, Dorante, Madame Jourdain, Nicole)",
+   "resume": "Jourdain revient avec l’argent. Dorante l’assure que la marquise a enfin accepté le diamant, et que la fête prévue le jour même est de son invention. Jourdain a envoyé sa femme dîner chez sa sœur pour être libre. Pendant ce temps, Madame Jourdain envoie Nicole tendre l’oreille. Jourdain l’aperçoit, la gifle et emmène Dorante à l’écart.",
+   "citation": "Les femmes aiment surtout les dépenses qu’on fait pour elles"
+  },
+  {
+   "titre": "Acte III, scène 7 — Les soupçons de Madame Jourdain (Madame Jourdain, Nicole)",
+   "resume": "Nicole rapporte qu’elle a surpris des bribes : il y a « quelque anguille sous roche ». Madame Jourdain y voit l’amour d’un mari infidèle. Elle décide de protéger sa fille en faisant venir Cléonte, qu’elle estime, pour qu’il demande Lucile à son père. Nicole, qui aime Covielle, souhaite que leurs mariages se fassent ensemble.",
+   "citation": "il y a quelque anguille sous roche"
+  },
+  {
+   "titre": "Acte III, scène 8 — Cléonte et Covielle repoussent Nicole (Cléonte, Covielle, Nicole)",
+   "resume": "Nicole arrive en « ambassadrice de joie » et reçoit un accueil furieux : Cléonte la chasse comme perfide, et Covielle la traite de scélérate. Elle ne comprend pas ce qui leur arrive, se demande quelle mouche les a piqués et part avertir sa maîtresse. Le spectateur comprend vite qu’il s’agit d’un malentendu né de la rencontre du matin.",
+   "citation": "Retire-toi, perfide, et ne me viens point amuser avec tes traîtresses paroles."
+  },
+  {
+   "titre": "Acte III, scène 9 — Le dépit amoureux (Cléonte, Covielle)",
+   "resume": "Seuls, Cléonte et Covielle comparent leurs peines, chacun redoublant l’autre. Cléonte demande à son valet de lui peindre Lucile sous un jour défavorable pour le guérir. À chaque défaut énuméré par Covielle, Cléonte le transforme en qualité. Il avoue qu’il l’aimerait toujours, puis jure de la haïr : l’amour est plus fort que sa rancune.",
+   "citation": "tout sied bien aux belles, on souffre tout des belles"
+  },
+  {
+   "titre": "Acte III, scène 10 — Querelle et réconciliation (Lucile, Cléonte, Covielle, Nicole)",
+   "resume": "Les deux couples jouent un duo de querelle : quand l’un veut parler, l’autre refuse d’écouter, puis les rôles s’inversent. Cléonte annonce qu’il va mourir. Lucile s’alarme et explique enfin que sa froideur du matin venait de la présence d’une vieille tante, qui voit dans l’approche d’un homme un déshonneur. Cléonte se laisse persuader, et Covielle imite son maître.",
+   "citation": "Ah ! Lucile, qu’avec un mot de votre bouche vous savez apaiser de choses dans mon cœur"
+  },
+  {
+   "titre": "Acte III, scène 11 — Madame Jourdain encourage Cléonte (Madame Jourdain, Cléonte, Lucile, Covielle, Nicole)",
+   "resume": "Madame Jourdain surprend les deux amoureux réconciliés. Elle dit à Cléonte que son mari vient et qu’il doit en profiter pour demander la main de Lucile. Cléonte la remercie avec enthousiasme. La scène très brève prépare la demande en mariage et montre que la mère, contrairement au père, juge Cléonte digne de sa fille."
+  },
+  {
+   "titre": "Acte III, scène 12 — Cléonte demande Lucile et se heurte à Jourdain (Cléonte, Jourdain, Madame Jourdain, Lucile, Covielle, Nicole)",
+   "resume": "Cléonte demande Lucile et, interrogé, refuse de mentir : il n’est pas gentilhomme, mais il a servi six ans dans les armes. Jourdain le congédie. Madame Jourdain lui rappelle que leurs pères vendaient du drap ; elle préfère un homme riche et honnête à un gentilhomme gueux. Jourdain réplique qu’il lui faut des honneurs et qu’il veut faire de sa fille une marquise, voire une duchesse.",
+   "citation": "je veux avoir un gendre gentilhomme"
+  },
+  {
+   "titre": "Acte III, scène 13 — Madame Jourdain console Cléonte (Madame Jourdain, Lucile, Cléonte, Nicole, Covielle)",
+   "resume": "Madame Jourdain dit à Cléonte de ne pas perdre courage et emmène Lucile pour lui faire déclarer à son père qu’elle n’épousera personne d’autre. La scène est brève : elle fait de la mère l’alliée du couple et annonce un conflit entre la volonté du père et celle de sa fille."
+  },
+  {
+   "titre": "Acte III, scène 14 — L’idée de Covielle (Cléonte, Covielle)",
+   "resume": "Cléonte reconnaît qu’il ne croyait pas qu’il faille faire ses preuves de noblesse pour devenir gendre de Jourdain. Covielle rit : il a une idée pour le tromper et obtenir Lucile. Il parle d’une mascarade qui se fait depuis peu et d’une « bourle » qu’il veut faire. Il a les acteurs et les habits prêts. Il ne détaille pas son plan, car Jourdain revient.",
+   "citation": "il est homme à y jouer son rôle à merveille"
+  },
+  {
+   "titre": "Acte III, scène 15 — Le désir de noblesse (Jourdain seul)",
+   "resume": "Jourdain, seul, commente les reproches faits par sa famille. Selon lui, on ne lui reproche que de fréquenter les grands seigneurs, alors que rien ne lui paraît plus beau. Il voudrait même que cela lui eût coûté deux doigts de la main pour être né comte ou marquis. Ce monologue court dit le moteur de la pièce : l’ambition d’un rang qu’il n’a pas.",
+   "citation": "je voudrois qu’il m’eût coûté deux doigts de la main, et être né comte ou marquis"
+  },
+  {
+   "titre": "Acte III, scène 16 — Le laquais annonce Dorante (Jourdain, un laquais)",
+   "resume": "Un laquais annonce que Dorante est là avec une dame qu’il tient par la main. Jourdain, qui n’est pas prêt, répond qu’il a des ordres à donner et demande qu’on dise aux visiteurs qu’il viendra tout à l’heure. La scène très courte prépare l’arrivée de Dorimène chez celui qui paie le festin."
+  },
+  {
+   "titre": "Acte III, scène 17 — Le laquais transmet le message (Dorimène, Dorante, un laquais)",
+   "resume": "Le laquais rapporte aux visiteurs que Monsieur va venir tout à l’heure. Dorante répond que c’est bien. Cette scène de quelques répliques laisse les deux invités seuls devant le public et ouvre l’échange le plus important de l’acte entre le comte et la marquise."
+  },
+  {
+   "titre": "Acte III, scène 18 — Dorimène hésite (Dorimène, Dorante)",
+   "resume": "Dorimène dit qu’elle fait « une étrange démarche » en venant dans une maison inconnue. Elle décrit la progression de Dorante, visites, déclarations, sérénades, cadeaux, qui la mène presque au mariage. Elle s’inquiète de ses dépenses, notamment du diamant. Dorante minimise et lui demande pourquoi elle ne ferait pas dès aujourd’hui son bonheur. Il l’interrompt à l’arrivée du maître de la maison.",
+   "citation": "je fais encore ici une étrange démarche"
+  },
+  {
+   "titre": "Acte III, scène 19 — Le compliment manqué de Jourdain (Jourdain, Dorimène, Dorante)",
+   "resume": "Jourdain applique les leçons de révérence, mais se place trop près de Dorimène et doit reculer d’un pas. Son compliment s’embrouille et s’interrompt. Dorante coupe court et glisse à Dorimène que son hôte est un bon bourgeois ridicule. Il interdit à Jourdain de parler du diamant : un galant homme doit faire comme si le présent ne venait pas de lui.",
+   "citation": "si j’avois aussi le mérite, pour mériter un mérite comme le vôtre"
+  },
+  {
+   "titre": "Acte III, scène 20 — Le festin est prêt (Jourdain, Dorimène, Dorante, un laquais)",
+   "resume": "Un laquais annonce à Jourdain que tout est prêt. Dorante invite alors la compagnie à passer à table et demande qu’on fasse venir les musiciens. Cette brève scène, de quelques répliques seulement, marque le passage de la conversation au festin. Elle ne contient aucune péripétie nouvelle, mais elle lance le ballet des cuisiniers, qui occupe la scène suivante et clôt l’acte III."
+  },
+  {
+   "titre": "Acte III, scène 21 — Le ballet des cuisiniers (six cuisiniers)",
+   "resume": "Six cuisiniers dansent ensemble le troisième intermède, puis apportent une table couverte de mets. Cette scène ne comporte aucune réplique : elle appartient au ballet qui clôt l’acte III. Le spectateur voit les préparatifs du banquet, que Jourdain paie et dont Dorante va se faire passer pour l’hôte."
+  },
+  {
+   "titre": "Acte IV, scène 1 — Le banquet (Dorimène, Jourdain, Dorante, trois musiciens, un laquais)",
+   "resume": "Les convives mangent et boivent. Dorante décrit avec ironie un repas de connaisseur, tandis que Jourdain multiplie les galanteries maladroites et manque de parler du diamant. Les musiciens chantent à boire. Dorimène s’amuse de ce bourgeois qui mange tous les morceaux qu’elle touche, et le trouve « galant plus que je ne pensois ».",
+   "citation": "Buvons, chers amis, buvons !"
+  },
+  {
+   "titre": "Acte IV, scène 2 — Madame Jourdain interrompt le repas (Madame Jourdain, Jourdain, Dorimène, Dorante, musiciens, laquais)",
+   "resume": "Madame Jourdain revient et accuse son mari de s’être débarrassé d’elle pour festoyer. Dorante répond que c’est lui qui régale la marquise et que Jourdain prête seulement sa maison. Madame Jourdain refuse de croire cette version. Dorimène, offensée d’être exposée à ces accusations, s’en va. Dorante la suit et Jourdain demande qu’on la ramène.",
+   "citation": "Je viens de voir un théâtre là-bas, et je vois ici un banquet à faire noces."
+  },
+  {
+   "titre": "Acte IV, scène 3 — Jourdain en colère contre sa femme (Madame Jourdain, Jourdain, laquais)",
+   "resume": "Jourdain reproche à sa femme d’avoir chassé des personnes de qualité. Il la menace de lui fendre la tête avec les pièces du repas. Madame Jourdain répond qu’elle défend ses droits et qu’elle aura pour elle toutes les femmes. Les laquais emportent la table, et elle sort. La scène oppose le désir d’honneurs d’un mari à l’amour-propre domestique de sa femme.",
+   "citation": "Ce sont mes droits que je défends, et j’aurai pour moi toutes les femmes."
+  },
+  {
+   "titre": "Acte IV, scène 4 — Le regret de Jourdain (Jourdain seul)",
+   "resume": "Resté seul, Jourdain regrette l’arrivée de sa femme, qui a interrompu sa conversation galante. Il se dit « en humeur de dire de jolies choses » et assure ne s’être jamais senti tant d’esprit. Il s’interroge, en voyant entrer quelqu’un, sur ce qui se passe. Cette courte scène montre la vanité intacte d’un homme qui vient d’être ridiculisé devant tous.",
+   "citation": "jamais je ne m’étois senti tant d’esprit"
+  },
+  {
+   "titre": "Acte IV, scène 5 — Covielle déguisé annonce la bonne nouvelle (Jourdain, Covielle)",
+   "resume": "Covielle prétend avoir connu le père de Jourdain, qu’il présente comme un gentilhomme jamais marchand. Jourdain, ravi, lui demande de témoigner partout. Il annonce ensuite que le fils du Grand Turc aime Lucile, veut devenir son gendre et faire de Jourdain un mamamouchi, c’est-à-dire un paladin. Jourdain croit tout, y compris les traductions inventées.",
+   "citation": "Je dis que c’étoit un fort honnête gentilhomme."
+  },
+  {
+   "titre": "Acte IV, scène 6 — Cléonte déguisé en Turc (Cléonte, trois pages, Jourdain, Covielle)",
+   "resume": "Cléonte entre en habit turc, avec trois pages, et prononce un jargon que Covielle traduit en compliments : que le ciel donne à Jourdain « la force des lions et la prudence des serpents ». Jourdain remercie son Altesse. Covielle lui dit que la langue turque est brève et que le prince veut qu’il se prépare à la cérémonie.",
+   "citation": "Que le ciel vous donne la force des lions et la prudence des serpents."
+  },
+  {
+   "titre": "Acte IV, scène 7 — Covielle se moque (Covielle seul)",
+   "resume": "Covielle, seul, rit de son succès. Il dit que Jourdain est une dupe et qu’il ne pourrait pas mieux jouer son rôle s’il l’avait appris par cœur. La scène très courte sert de commentaire du comploteur : le spectateur sait que la mascarade fonctionne et que Jourdain est trompé de bonne foi.",
+   "citation": "Quelle dupe !"
+  },
+  {
+   "titre": "Acte IV, scène 8 — Dorante rejoint la ruse (Dorante, Covielle)",
+   "resume": "Dorante reconnaît Covielle sous son costume et s’amuse de sa mise. Covielle lui annonce un stratagème pour que Jourdain donne sa fille à son maître. Dorante devine que le plan réussira puisque Covielle le dirige, et accepte de rester pour voir. Covielle l’invite à se tirer plus loin pour regarder passer la cérémonie qu’il prépare.",
+   "citation": "je devine qu’il ne manquera pas de faire son effet"
+  },
+  {
+   "titre": "Acte IV, scène 9 — Entrée de la cérémonie turque (muphti, dervis, Turcs)",
+   "resume": "La cérémonie turque s’ouvre sur une première entrée de ballet. Six Turcs portent trois tapis, les étendent, puis le muphti invoque Mahomet avec grimaces, sans prononcer un mot. Les Turcs se prosternent en chantant Alli et Alla, puis Alla eckber. Deux dervis vont chercher Jourdain. Le spectacle repose sur la musique, la danse et le costume.",
+   "citation": "Alla eckber"
+  },
+  {
+   "titre": "Acte IV, scène 10 — Le muphti interroge Jourdain (muphti, dervis, Turcs, Jourdain)",
+   "resume": "Jourdain paraît vêtu à la turque, la tête rasée, sans turban ni sabre. Le muphti l’interpelle dans un mélange d’italien et d’espagnol : s’il sait, il doit répondre ; s’il ne sait pas, se taire. Il se présente comme muphti et demande qui il est. Deux dervis font aussitôt retirer Jourdain, sans qu’il ait eu le temps de répondre.",
+   "citation": "Se ti sabir"
+  },
+  {
+   "titre": "Acte IV, scène 11 — Le muphti demande la religion de Jourdain (muphti, dervis, Turcs)",
+   "resume": "Les Turcs répondent « Ioc », c’est-à-dire non, à chaque secte proposée par le muphti, de l’anabaptiste au bramine. Quand il demande si l’inconnu est mahométan, ils disent oui et le nomment Giourdina. Le muphti chante qu’il va en faire un paladin, avec turban et galère. Il finit par le refrain « Ha la ba, ba la chou, ba la ba, ba la da ».",
+   "citation": "Ha la ba, ba la chou, ba la ba, ba la da."
+  },
+  {
+   "titre": "Acte IV, scène 12 — Deuxième entrée de ballet (Turcs chantants et dansants)",
+   "resume": "Les Turcs exécutent la deuxième entrée de ballet, sans paroles. Cette scène est un simple interlude dansé. Elle laisse le temps au muphti de changer de coiffure et prépare la scène suivante, où le turban démesuré apparaîtra sur le plateau avec des bougies allumées. Elle fait partie du spectacle sans faire avancer l’intrigue."
+  },
+  {
+   "titre": "Acte IV, scène 13 — L’investiture : turban, sabre, bâton (muphti, dervis, Jourdain, Turcs)",
+   "resume": "Le muphti revient coiffé d’un énorme turban garni de bougies. Jourdain, à genoux, sert de pupitre à l’Alcoran. On lui demande s’il n’est ni fourbe ni forfant, et les Turcs répondent non. Ils lui donnent le turban, puis un sabre, puis le frappent en cadence : plusieurs coups de sabre, puis des coups de bâton. Les Turcs l’emmènent : c’est l’« ultima affronta ».",
+   "citation": "Ti star nobile, non star fabbola."
+  },
+  {
+   "titre": "Acte V, scène 1 — Madame Jourdain découvre son mari mamamouchi (Madame Jourdain, Jourdain)",
+   "resume": "Madame Jourdain voit son mari déguisé et croit à un masque de carnaval. Jourdain lui annonce qu’il est mamamouchi, c’est-à-dire paladin. Elle comprend baladin et lui demande s’il a l’âge de danser des ballets. Il récite des fragments de la cérémonie en jargon, tombe, chante, puis réclame le respect. Madame Jourdain le croit devenu fou.",
+   "citation": "Voyez l’impertinente, de parler de la sorte à un mamamouchi !"
+  },
+  {
+   "titre": "Acte V, scène 2 — Dorimène décide d’épouser Dorante (Dorante, Dorimène)",
+   "resume": "Dorante promet à Dorimène de lui montrer l’homme le plus fou du monde, et lui dit qu’il faut servir l’amour de Cléonte. Dorimène lui répond qu’elle ne peut plus supporter ses dépenses. Pour y mettre fin, elle a décidé de l’épouser rapidement. Dorante la remercie de vouloir conserver son bien. La scène prépare le mariage.",
+   "citation": "j’ai résolu de me marier promptement avec vous"
+  },
+  {
+   "titre": "Acte V, scène 3 — Les félicitations à Jourdain (Jourdain, Dorimène, Dorante)",
+   "resume": "Dorante et Dorimène viennent saluer la nouvelle dignité de Jourdain. Il les accueille en inversant les formules turques qu’on lui a apprises : il souhaite à Dorante « la force des serpents et la prudence des lions ». Il présente des excuses pour les « extravagances » de sa femme. Dorimène les accepte avec indulgence ; Jourdain annonce que sa fille va venir donner la main au prince turc.",
+   "citation": "Monsieur, je vous souhaite la force des serpents et la prudence des lions."
+  },
+  {
+   "titre": "Acte V, scène 4 — Le prétendu prince et l’interprète manquant (Jourdain, Dorimène, Dorante, Cléonte en Turc)",
+   "resume": "Dorante fait la révérence à Cléonte déguisé. Jourdain cherche l’interprète et, ne le voyant pas, tente de parler en jargon : « Strouf, strif, strof, straf ». Il présente les visiteurs comme de grands seigneurs. Comme personne ne le comprend, il finit par présenter Dorante et Dorimène comme mamamouchi et mamamouchie françois, avant de voir revenir le truchement.",
+   "citation": "Strouf, strif, strof, straf."
+  },
+  {
+   "titre": "Acte V, scène 5 — L’interprète traduit (Jourdain, Dorimène, Dorante, Cléonte, Covielle)",
+   "resume": "Covielle revient en interprète. Jourdain lui demande de dire au prince que les visiteurs sont des personnes de grande qualité. Covielle prononce quelques mots d’un jargon pseudo-turc, auxquels Cléonte répond, et traduit que la pluie des prospérités arrose le jardin de la famille. Jourdain triomphe devant ses invités : il avait annoncé que le prince parle turc à merveille.",
+   "citation": "Il dit que la pluie des prospérités arrose en tout temps le jardin de votre famille."
+  },
+  {
+   "titre": "Acte V, scène 6 — Lucile refuse, puis reconnaît Cléonte (Lucile, Cléonte, Jourdain, Dorimène, Dorante, Covielle)",
+   "resume": "Lucile s’étonne de voir son père déguisé et croit à une comédie. Jourdain lui présente le prince comme son mari. Elle refuse avec fermeté et jure de n’épouser que Cléonte. En regardant le prétendu Turc, elle le reconnaît et change d’attitude : elle se dit prête à obéir. Jourdain, ravi, se félicite d’avoir une fille obéissante.",
+   "citation": "je vous dois entière obéissance"
+  },
+  {
+   "titre": "Acte V, scène 7 — Le consentement de Madame Jourdain et le ballet final (tous les personnages)",
+   "resume": "Madame Jourdain refuse d’abord le mariage. Covielle lui explique à l’oreille que le prince est Cléonte : elle consent et réclame un notaire. Dorante propose le même notaire pour son mariage avec Dorimène, que Jourdain prend pour une feinte. Jourdain donne Nicole à Covielle. La comédie s’achève par un ballet des nations, avec le donneur de livres, des Espagnols, des Italiens et des Poitevins.",
+   "citation": "Si l’on en peut voir un plus fou, je l’irai dire à Rome."
+  }
+ ],
+ "personnages_intro": "La pièce réunit une famille bourgeoise, deux amoureux, un couple de nobles et une file de maîtres et de gens de service. Les personnages sont ici classés par importance dans l’intrigue ; les rôles de ballet, qui ne parlent pas, n’apparaissent qu’à la fin.",
+ "personnages": [
+  {
+   "nom": "Monsieur Jourdain",
+   "role": "bourgeois qui veut devenir homme de qualité",
+   "description": "Monsieur Jourdain est un bourgeois riche, père de Lucile et époux de Madame Jourdain. Il se sait sans titre et n’a qu’une idée : se faire passer pour un noble. Il engage des maîtres de musique, de danse, d’armes et de philosophie, commande des habits de cour et prête de l’argent au comte Dorante, qu’il prend pour un ami. Il est ignorant mais pas méchant : sa joie en découvrant qu’il parle en prose ou en apprenant les voyelles est sincère. Ce qui le perd, c’est qu’il prend les signes du rang pour le rang lui-même. Le comique naît du décalage entre ce désir et ses maladresses. À la fin, il est fait mamamouchi, puis marie sa fille au faux prince turc sans rien soupçonner.",
+   "citation": "Par ma foi, il y a plus de quarante ans que je dis de la prose, sans que j’en susse rien"
+  },
+  {
+   "nom": "Madame Jourdain",
+   "role": "épouse de Monsieur Jourdain",
+   "description": "Madame Jourdain est la voix du bon sens. Elle voit que son mari se ruine et qu’on se moque de lui : elle le dit sans ménagement, devant les maîtres, devant Dorante et devant Dorimène. Elle devine très tôt que Dorante vit aux frais de son époux, et lui lance qu’il est « une vache à lait ». Pour sa fille, elle veut un mari honnête et riche, non un gentilhomme gueux, et elle soutient Cléonte. Elle appartient pleinement à la bourgeoisie et n’en a pas honte : ses deux grands-pères vendaient du drap. Mais elle n’est pas une simple moralisatrice : elle se laisse entraîner à la ruse de Covielle à l’acte V.",
+   "citation": "Allez, vous êtes une vraie dupe."
+  },
+  {
+   "nom": "Lucile",
+   "role": "fille de Monsieur Jourdain, amoureuse de Cléonte",
+   "description": "Lucile est la fille de Monsieur Jourdain et aime Cléonte. Elle apparaît peu, mais ses scènes comptent : en III, 10, elle explique à Cléonte que sa froideur du matin venait de la présence d’une vieille tante. Plus tard, quand son père lui présente le prétendu fils du Grand Turc, elle refuse et jure de n’épouser que Cléonte. Elle ne reconnaît le déguisement qu’en le regardant mieux, et se soumet alors avec une docilité qui ravit son père. Elle n’intervient pas dans la ruse, elle en bénéficie : la jeune fille amoureuse de la comédie classique, obéissante et fidèle.",
+   "citation": "il n’est point de pouvoir qui me puisse obliger à prendre un autre mari que Cléonte"
+  },
+  {
+   "nom": "Cléonte",
+   "role": "amoureux de Lucile",
+   "description": "Cléonte est le jeune homme qui aime Lucile. Il a servi six ans dans les armes, issu de parents qui ont tenu des charges honorables, et il dispose d’assez de bien. Mais quand Jourdain lui demande s’il est gentilhomme, il répond sans mentir qu’il ne l’est pas, et ce refus de l’imposture lui coûte la main de Lucile. Il est aussi un amoureux jaloux : à l’acte III, il boude Lucile pour une froideur qu’il juge infidèle, puis se réconcilie. À l’acte IV, il se déguise en fils du Grand Turc pour obtenir par la ruse ce que l’honnêteté lui a refusé.",
+   "citation": "je ne suis point gentilhomme"
+  },
+  {
+   "nom": "Dorante",
+   "role": "comte, ami intéressé de Jourdain et amant de Dorimène",
+   "description": "Dorante est un comte de cour, élégant et flatteur, qui entretient Jourdain dans ses illusions. Il l’appelle son cher ami, prétend parler de lui dans la chambre du roi, et lui emprunte de l’argent à chaque visite : il reconnaît lui devoir quinze mille huit cents livres, puis en demande davantage. Il utilise aussi la maison et les cadeaux de Jourdain pour séduire Dorimène, et affirme devant Madame Jourdain que le festin vient de lui. Dorante est le vrai personnage de la satire sociale : un noble sans scrupule dont le titre cache la dette. Il est puni à sa façon : Dorimène décide de l’épouser pour limiter ses dépenses.",
+   "citation": "Je suis homme qui aime à m’acquitter le plus tôt que je puis."
+  },
+  {
+   "nom": "Dorimène",
+   "role": "marquise, veuve, courtisée par Dorante",
+   "description": "Dorimène est une marquise veuve, que Dorante courtise et que Jourdain voudrait séduire. Elle ne dépend que d’elle-même et se laisse conduire lentement vers le mariage qu’elle avait refusé. Elle s’inquiète des dépenses de Dorante, notamment d’un diamant qu’elle trouve d’un trop grand prix. Quand Madame Jourdain l’accuse, elle quitte le festin, offensée. À l’acte V, elle se décide à épouser Dorante, avec une raison pratique : mettre fin à ses dépenses. Elle est donc plus lucide que Jourdain et plus raisonnable que Dorante.",
+   "citation": "j’ai résolu de me marier promptement avec vous"
+  },
+  {
+   "nom": "Nicole",
+   "role": "servante de Jourdain, amoureuse de Covielle",
+   "description": "Nicole est la servante de la maison. Elle parle franc et rit de son maître sans retenue : à l’acte III, elle éclate de rire en le voyant habillé et ne peut plus se reprendre. Elle soutient Madame Jourdain contre les maîtres, se plaint de la boue qu’ils apportent et du bruit du maître d’armes. Elle espionne aussi pour sa maîtresse. Elle forme avec Covielle un couple parallèle à celui de Cléonte et Lucile, et Jourdain la donne à la fin au truchement, c’est-à-dire à Covielle. Elle représente le peuple de la maison, moqueur et lucide.",
+   "citation": "Comme vous voilà bâti !"
+  },
+  {
+   "nom": "Covielle",
+   "role": "valet de Cléonte, inventeur de la mascarade",
+   "description": "Covielle est le valet de Cléonte et l’auteur de la ruse. À l’acte III, il imite le dépit de son maître, puis lui annonce avoir une idée tout à fait plaisante pour tromper Jourdain. Déguisé, il prétend avoir connu le père de Jourdain, invente une traduction à chaque mot de jargon et se fait passer pour l’interprète du fils du Grand Turc. Il suit la tradition des valets de comédie, qui mènent l’intrigue pendant que les maîtres s’inquiètent. À la fin, il obtient la main de Nicole et se moque de la sottise de Jourdain.",
+   "citation": "Si l’on en peut voir un plus fou, je l’irai dire à Rome."
+  },
+  {
+   "nom": "Le Maître de musique",
+   "role": "maître de musique de Jourdain",
+   "description": "Le maître de musique ouvre la pièce. Il compose pour Jourdain une sérénade, un dialogue de bergers, et lui conseille des concerts chez lui. Il connaît la valeur de son client : il le nomme ce bourgeois ignorant mais constate que son argent « redresse les jugements de son esprit ». Il défend la musique contre ses rivaux, jusqu’à soutenir que toutes les guerres viennent de ce qu’on n’apprend pas la musique. Il incarne l’artiste qui flatte pour vivre.",
+   "citation": "la meilleure façon de louer, c’est de louer avec les mains"
+  },
+  {
+   "nom": "Un Élève",
+   "role": "élève du maître de musique",
+   "description": "L’élève du maître de musique n’a presque pas de répliques : à l’ouverture, il compose sur une table l’air de la sérénade que Jourdain a demandée. Il répond oui quand son maître lui demande si c’est fait. Jourdain regrette d’ailleurs qu’on ait fait faire cela par un écolier. Le maître de musique répond que ces écoliers en savent autant que les plus grands maîtres. Cet élève sert surtout à montrer que le maître se décharge du travail sur lui."
+  },
+  {
+   "nom": "Le Maître à danser",
+   "role": "maître à danser de Jourdain",
+   "description": "Le maître à danser est le second visiteur de l’acte I. Il se dit plus attaché à la gloire qu’à l’argent, mais reçoit volontiers celui de Jourdain. Il enseigne le menuet et la révérence pour saluer une marquise. Comme son collègue, il soutient que son art est indispensable : sans la danse, un homme ne saurait rien faire. Sa vanité d’artiste fait écho à celle de son élève, et sa querelle avec le maître d’armes déclenche la dispute de l’acte II.",
+   "citation": "Sans la danse, un homme ne sauroit rien faire."
+  },
+  {
+   "nom": "Le Maître d’armes",
+   "role": "maître d’armes de Jourdain",
+   "description": "Le maître d’armes enseigne l’escrime à Jourdain avec un vocabulaire technique : quarte, tierce, botte. Il résume son art en une formule : donner sans recevoir. Il ajoute que la science des armes est supérieure à la danse et à la musique, et provoque ainsi la dispute. Sa rudesse contraste avec la politesse des deux autres maîtres. Nicole le déteste, car ses battements de pied ébranlent la salle.",
+   "citation": "tout le secret des armes ne consiste qu’en deux choses, à donner et à ne point recevoir"
+  },
+  {
+   "nom": "Le Maître de philosophie",
+   "role": "maître de philosophie, pédant battu",
+   "description": "Le maître de philosophie prêche la modération en citant Sénèque, mais se jette sur ses adversaires dès qu’ils l’insultent : il est battu. Il donne ensuite à Jourdain la leçon sur les voyelles et sur la différence entre prose et vers. Sa science est exacte mais pompeuse, et le spectateur rit de voir un sage perdre son sang-froid. Il représente le pédant, cible traditionnelle de la comédie.",
+   "citation": "Tout ce qui n’est point prose est vers, et tout ce qui n’est point vers est prose."
+  },
+  {
+   "nom": "Le Maître tailleur",
+   "role": "tailleur de Jourdain",
+   "description": "Le maître tailleur apporte l’habit de cour. Il flatte son client, lui assure que les personnes de qualité portent les fleurs en en bas, et reconnaît avoir prélevé de l’étoffe de Jourdain pour s’habiller lui-même. Il invoque les personnes de qualité pour justifier chaque choix, puis conduit l’habillement en cadence avec ses garçons. Il montre comment un commerçant exploite la vanité de son client.",
+   "citation": "Toutes les personnes de qualité les portent de la sorte."
+  },
+  {
+   "nom": "Un Garçon tailleur",
+   "role": "garçon du tailleur",
+   "description": "Le garçon tailleur est celui qui flatte Jourdain pour recevoir un pourboire. Il l’appelle d’abord « Mon gentilhomme », puis Monseigneur, puis « Votre Grandeur ». À chaque titre, Jourdain donne davantage. La scène, très courte, résume la logique de la pièce : on achète le respect, et le serviteur l’a compris avant son maître.",
+   "citation": "Mon gentilhomme, donnez, s’il vous plaît, aux garçons quelque chose pour boire."
+  },
+  {
+   "nom": "Les Laquais",
+   "role": "deux laquais de Jourdain",
+   "description": "Les deux laquais de Jourdain ont peu de répliques. Il les appelle à grands cris pour s’assurer qu’ils l’entendent et leur donne l’ordre de marcher derrière lui dans la ville. Ils portent sa robe, annoncent les visiteurs et emportent la table au repas. Leur fonction est de lui servir de décor : il les paie pour qu’on les voie à ses côtés, comme les maîtres et les habits."
+  },
+  {
+   "nom": "Le Muphti",
+   "role": "chef de la cérémonie turque",
+   "description": "Le muphti est le personnage de la mascarade qui fait de Jourdain un mamamouchi. Il parle une langue mêlée d’italien, d’espagnol et de mots arabes ; il interroge Jourdain, invoque Mahomet, lui donne le turban et le sabre. Les notes de cette édition précisent que cette langue franque met les verbes à l’infinitif. Il n’a pas de rôle dans l’intrigue : il sert la vengeance comique de Cléonte et Covielle, et fournit au spectacle son moment de ballet le plus célèbre.",
+   "citation": "Star bon Turca Giourdina ?"
+  }
+ ],
+ "analyse_intro": "Le Bourgeois gentilhomme se lit comme une satire de la vanité, de la flatterie et de la noblesse de cour, mais aussi comme un spectacle où la musique, la danse et la farce prennent la place de l’intrigue classique. Les thèmes ci-dessous répondent aux questions les plus posées sur la pièce.",
+ "themes": [
+  {
+   "titre": "Que signifie le titre Le Bourgeois gentilhomme ?",
+   "texte": [
+    "Le titre accole deux mots qui s’excluent. Un bourgeois appartient au Tiers état ; un gentilhomme est noble de naissance. Molière nomme son héros par cette contradiction : Jourdain est l’un et veut être l’autre. Le titre annonce la pièce en deux mots : un homme qui prétend sauter une frontière que la société de l’époque rend infranchissable.",
+    "Toute la pièce illustre cet écart. Jourdain se fait habiller « en personne de qualité », se paie des maîtres, loue la noblesse de son ami Dorante et rêve d’un gendre gentilhomme. Mais le texte rappelle sa condition : Madame Jourdain lui demande si son père n’était pas marchand, et Covielle, déguisé, flatte sa vanité en jurant que ce père était gentilhomme. Le mot sert de talisman à Jourdain.",
+    "La notice de cette édition cite Voltaire, pour qui la pièce offre « un des plus heureux sujets de comédie que le ridicule des hommes ait jamais pu fournir ». Le titre donne donc le ton : la vanité se moque d’elle-même par le contraste, et le spectateur sait d’avance que Jourdain ne gagnera pas le rang qu’il convoite."
+   ],
+   "citations": [
+    "Descendons-nous tous deux que de bonne bourgeoisie ?",
+    "je veux avoir un gendre gentilhomme",
+    "Mon gentilhomme ! Voilà ce que c’est que de se mettre en personne de qualité !"
+   ]
+  },
+  {
+   "titre": "Quelle est la morale du Bourgeois gentilhomme ?",
+   "texte": [
+    "La pièce ne se termine pas par une leçon dite à voix haute, mais sa pente est claire : celui qui veut paraître ce qu’il n’est pas devient la proie des autres. Jourdain veut des honneurs, il achète des titres de politesse et il est trompé deux fois : par Dorante, qui vit de son crédit, et par Covielle, qui le moque avec une mascarade. La pièce tourne en dérision la vanité et la sottise que la notice de l’édition nomme « ces deux compagnes inséparables ».",
+    "Elle oppose à Jourdain deux figures de bon sens. Madame Jourdain parle net : « Il faut à votre fille un mari qui lui soit propre ». Cléonte, lui, refuse l’imposture : « je ne suis point gentilhomme », dit-il, et ce refus l’honore, même s’il lui coûte le mariage. Les deux incarnent une morale simple : la vérité d’une condition vaut mieux qu’un titre emprunté.",
+    "Il faut pourtant nuancer. Jourdain n’est pas puni durement : il reste ravi de sa dignité à la fin, et le spectateur le laisse dans son illusion. Dorante, lui, ne subit aucune sanction directe : c’est Dorimène qui décide de l’épouser pour limiter ses dépenses. La pièce corrige la vanité plus qu’elle ne la punit, et le rire fait office de leçon."
+   ],
+   "citations": [
+    "Il faut à votre fille un mari qui lui soit propre",
+    "toute imposture est indigne d’un honnête homme",
+    "J’ai du bien assez pour ma fille ; je n’ai besoin que d’honneurs"
+   ]
+  },
+  {
+   "titre": "Pourquoi Jourdain veut-il apprendre et pourquoi est-ce comique ?",
+   "texte": [
+    "Jourdain ne veut pas seulement paraître noble : il veut savoir. Il regrette que ses parents ne l’aient pas fait étudier, il réclame tour à tour musique, danse, escrime et philosophie. Cette soif de savoir pourrait être admirable ; elle est comique parce qu’il ne cherche que la façade. Il refuse pourtant la logique, dont les mots sont « trop rébarbatifs », puis la morale et la physique, et choisit l’orthographe.",
+    "Les leçons sont des scènes de comédie pure. En II, 6, le philosophe explique la prononciation des voyelles, et Jourdain s’extasie à chaque lettre. Son enthousiasme se mêle à une colère contre ses parents : « Ah ! mon père et ma mère, que je vous veux de mal ! ». À l’acte III, il fait répéter le U à Nicole, qui ne comprend pas, puis reçoit d’elle des bottes de fleuret, qu’il avait pourtant demandées.",
+    "Le comique vient donc d’un double mouvement : le désir de savoir est vrai, mais il se manifeste sans mesure. Les maîtres, eux, flattent ce désir pour de l’argent. Molière rit à la fois de l’ignorant qui apprend mal et des spécialistes qui vivent de son illusion."
+   ],
+   "citations": [
+    "Ah ! la belle chose que de savoir quelque chose !",
+    "j’enrage que mon père et ma mère ne m’aient pas fait bien étudier dans toutes les sciences, quand j’étois jeune",
+    "Ah ! mon père et ma mère, que je vous veux de mal !"
+   ]
+  },
+  {
+   "titre": "Comment Molière se moque-t-il de la noblesse avec Dorante ?",
+   "texte": [
+    "Dorante est le vrai gentilhomme de la pièce, et il est le moins honnête. Il flatte Jourdain, l’appelle son ami, lui dit parler de lui dans la chambre du roi, et lui prend de l’argent à chaque visite. À l’acte III, il avoue une dette énorme : « Je suis votre débiteur, comme vous le savez ». Il promet de payer « au premier jour » et demande dans le même temps deux cents pistoles de plus.",
+    "Il utilise ensuite Jourdain pour séduire Dorimène : le diamant, le festin, la maison, tout vient de Jourdain, mais Dorante s’en fait honneur. Derrière le dos de son hôte, il le moque : « C’est un bon bourgeois assez ridicule, comme vous voyez, dans toutes ses manières ». Sa politesse couvre une hypocrisie complète.",
+    "La notice de l’édition rapporte que, parmi les gens de cour, on murmura contre ce rôle, qui peignait « ces chevaliers d’industrie du dix-septième siècle » acceptés sur la foi de leur titre. Le rire de la comédie vise donc les deux camps : le bourgeois qui veut se faire passer pour noble, et le noble qui vit des bourgeois. Madame Jourdain est la seule à le dire sans détour : « Cet homme-là fait de vous une vache à lait »."
+   ],
+   "citations": [
+    "Je suis votre débiteur, comme vous le savez.",
+    "C’est un bon bourgeois assez ridicule, comme vous voyez, dans toutes ses manières.",
+    "Cet homme-là fait de vous une vache à lait."
+   ]
+  },
+  {
+   "titre": "Pourquoi Le Bourgeois gentilhomme est-il une comédie-ballet ?",
+   "texte": [
+    "Le Bourgeois gentilhomme n’est pas une comédie à laquelle on aurait ajouté des danses : elle est construite avec elles. Chaque acte s’achève sur un intermède chanté et dansé : ballet des danseurs à l’acte I, garçons tailleurs à l’acte II, cuisiniers à l’acte III, cérémonie turque à l’acte IV, ballet des nations à l’acte V. Les notes de cette édition rappellent que ces intermèdes séparent les actes « à la manière des anciens ».",
+    "La musique et la danse sont aussi le sujet de la pièce : Jourdain commande une sérénade, apprend le menuet, danse avec un chapeau sur son bonnet de nuit. Les maîtres affirment que « sans la danse, un homme ne sauroit rien faire ». Le spectacle se moque de ce qu’il célèbre.",
+    "La notice cite le critique Génin : pour lui, les trois premiers actes « égalent ce que Molière a produit de meilleur », et c’est l’impatience de Louis XIV qui aurait précipité les deux derniers dans la farce. Une note de l’édition précise que Lulli avait composé la musique de la cérémonie turque."
+   ],
+   "citations": [
+    "Sans la danse, un homme ne sauroit rien faire.",
+    "Ha la ba, ba la chou, ba la ba, ba la da.",
+    "Quel dommage que l’impatience et les ordres de Louis XIV aient précipité les deux derniers dans la farce !"
+   ]
+  },
+  {
+   "titre": "Qui commande dans la famille Jourdain ? Le mariage de Lucile",
+   "texte": [
+    "La question du mariage oppose le père à sa femme et à sa fille. Jourdain veut un gendre noble, et fait passer ce désir avant le bonheur de Lucile : « je la veux faire marquise ». Madame Jourdain répond avec bon sens : un mari riche et honnête vaut mieux qu’un noble gueux, et elle refuse qu’on dise un jour que leur fille a honte de ses grands-pères marchands.",
+    "L’autorité paternelle est pourtant très forte : « Je le veux, moi, qui suis votre père », dit Jourdain quand Lucile refuse le faux prince turc. Lucile cède, mais seulement parce qu’elle reconnaît Cléonte : l’obéissance est sauvée, le cœur aussi. La ruse permet de contourner l’autorité sans la contester.",
+    "Ce sont les valets qui mènent le jeu. Covielle imagine la mascarade, Nicole prévient et soutient sa maîtresse. Le mariage de Cléonte et Lucile se fait contre la volonté du père, mais avec sa bénédiction naïve, puisqu’il croit marier sa fille à un prince. Molière applique ici le schéma de la comédie classique, où l’amour des jeunes gens triomphe de l’obstination d’un père."
+   ],
+   "citations": [
+    "je la veux faire marquise",
+    "Je le veux, moi, qui suis votre père.",
+    "Elle est à moi aussi bien qu’à vous."
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "texte": "la meilleure façon de louer, c’est de louer avec les mains",
+   "chapitre": "Acte I, scène 1, le maître de musique",
+   "contexte": "Le maître de musique répond au maître à danser, qui prétend préférer la gloire à l’argent. Il explique que les artistes vivent des dons de leurs protecteurs, et que Jourdain, ignorant mais généreux, paie ses louanges au prix fort."
+  },
+  {
+   "texte": "Il y a du mouton dedans.",
+   "chapitre": "Acte I, scène 2, Monsieur Jourdain",
+   "contexte": "Jourdain cherche à retrouver une chanson qu’on lui a apprise. Il ne se souvient plus des paroles et dit seulement qu’il y est question d’un mouton, puis il chante Jeanneton. La réplique montre son goût populaire, qui contraste avec les prétentions de ses leçons."
+  },
+  {
+   "texte": "Par ma foi, il y a plus de quarante ans que je dis de la prose, sans que j’en susse rien",
+   "chapitre": "Acte II, scène 6, Monsieur Jourdain",
+   "contexte": "Le maître de philosophie vient de lui apprendre que tout ce qui n’est pas vers est prose. Jourdain découvre qu’il en fait depuis toujours, avec une fierté naïve. C’est la réplique la plus citée de la pièce."
+  },
+  {
+   "texte": "Non, je ne veux ni prose ni vers.",
+   "chapitre": "Acte II, scène 6, Monsieur Jourdain",
+   "contexte": "Jourdain veut écrire un billet à une marquise. Le philosophe lui demande de choisir entre prose et vers ; il refuse les deux, croyant qu’il existe une troisième voie. Le malentendu prépare la découverte de la prose."
+  },
+  {
+   "texte": "Mon gentilhomme ! Voilà ce que c’est que de se mettre en personne de qualité !",
+   "chapitre": "Acte II, scène 9, Monsieur Jourdain",
+   "contexte": "Le garçon tailleur vient de lui donner du « Mon gentilhomme » pour obtenir un pourboire. Jourdain, flatté, paie un titre qu’il ne possède pas : l’argent achète le respect. Le garçon tailleur comprend qu’une formule de politesse se rémunère, et chaque titre appelle un pourboire plus grand que le précédent."
+  },
+  {
+   "texte": "Cet homme-là fait de vous une vache à lait.",
+   "chapitre": "Acte III, scène 4, Madame Jourdain",
+   "contexte": "Pendant que Dorante emprunte à Jourdain, sa femme murmure en aparté ce qu’elle pense de lui. Jourdain lui répond de se taire. Elle voit juste : Dorante vit de ses prêts et de ses cadeaux."
+  },
+  {
+   "texte": "je voudrois qu’il m’eût coûté deux doigts de la main, et être né comte ou marquis",
+   "chapitre": "Acte III, scène 15, Monsieur Jourdain",
+   "contexte": "Resté seul après la querelle du mariage, Jourdain répète qu’il n’a rien contre les grands seigneurs. Il dit son désir secret : donner deux doigts de sa main pour être noble de naissance, plutôt que de simple fortune."
+  },
+  {
+   "texte": "je veux avoir un gendre gentilhomme",
+   "chapitre": "Acte III, scène 12, Monsieur Jourdain",
+   "contexte": "Cléonte vient de demander Lucile. Jourdain, apprenant qu’il n’est pas gentilhomme, le refuse. La phrase formule son exigence : ce n’est pas l’honnêteté ou l’amour qui comptent, mais le titre de son gendre."
+  },
+  {
+   "texte": "Il faut à votre fille un mari qui lui soit propre",
+   "chapitre": "Acte III, scène 12, Madame Jourdain",
+   "contexte": "Madame Jourdain s’oppose au mariage noble voulu par son mari. Elle préfère un honnête homme riche et bien fait à un gentilhomme gueux, et défend le choix du bonheur de sa fille contre le prestige."
+  },
+  {
+   "texte": "je ne suis point gentilhomme",
+   "chapitre": "Acte III, scène 12, Cléonte",
+   "contexte": "Interrogé par Jourdain, Cléonte refuse de mentir : il se dit honnête, bien né et soldat, mais pas noble. Sa franchise fait de lui un modèle moral et lui coûte, sur le moment, la main de Lucile."
+  },
+  {
+   "texte": "Ce sont mes droits que je défends, et j’aurai pour moi toutes les femmes.",
+   "chapitre": "Acte IV, scène 3, Madame Jourdain",
+   "contexte": "Après avoir interrompu le festin, Madame Jourdain répond à la menace de son mari. Elle se présente comme la défenseuse des droits de toutes les épouses face à un mari volage et dépensier."
+  },
+  {
+   "texte": "Ha la ba, ba la chou, ba la ba, ba la da.",
+   "chapitre": "Acte IV, scène 11, le Muphti",
+   "contexte": "Refrain chanté par le muphti et repris par les Turcs à la fin de l’interrogatoire de Jourdain. Ces syllabes, sans sens en français, ont fait rire le public ; la notice cite un duc qui s’en moquait."
+  },
+  {
+   "texte": "Voyez l’impertinente, de parler de la sorte à un mamamouchi !",
+   "chapitre": "Acte V, scène 1, Monsieur Jourdain",
+   "contexte": "Jourdain, fraîchement fait mamamouchi, répond à sa femme qui s’étonne de sa tenue. Il exige désormais le respect qu’il croit dû à son titre ; le spectateur sait que c’est une farce."
+  },
+  {
+   "texte": "Si l’on en peut voir un plus fou, je l’irai dire à Rome.",
+   "chapitre": "Acte V, scène 7, Covielle",
+   "contexte": "Covielle prononce cette réplique à part, tandis que Jourdain l’appelle truchement et lui donne Nicole. Il conclut sur le triomphe de la ruse et sur l’aveuglement de Jourdain."
+  }
+ ],
+ "explications": [
+  {
+   "slug": "acte-1-scene-1",
+   "titre": "Acte I, scène 1 : les maîtres parlent de Jourdain avant qu’il paraisse",
+   "extrait": "Le maître à danser.\nEst-ce quelque chose de nouveau ?\nLe maître de musique.\nOui, c’est un air pour une sérénade, que je lui ai fait composer ici, en attendant que notre homme fût éveillé.\nLe maître à danser.\nPeut-on voir ce que c’est ?\nLe maître de musique.\nVous l’allez entendre avec le dialogue, quand il viendra. Il ne tardera guère.\nLe maître à danser.\nNos occupations, à vous et à moi, ne sont pas petites maintenant.\nLe maître de musique.\nIl est vrai. Nous avons trouvé ici un homme comme il nous le faut à tous deux. Ce nous est une douce rente que ce monsieur Jourdain, avec les visions de noblesse et de galanterie qu’il est allé se mettre en tête, et votre danse et ma musique auroient à souhaiter que tout le monde lui ressemblât.\nLe maître à danser.\nNon pas entièrement ; et je voudrois, pour lui, qu’il se connût mieux qu’il ne fait aux choses que nous lui donnons.\nLe maître de musique.\nIl est vrai qu’il les connoît mal, mais il les paie bien ; et c’est de quoi maintenant nos arts ont plus besoin que de toute autre chose.\nLe maître à danser.\nPour moi, je vous l’avoue, je me repais un peu de gloire. Les applaudissements me touchent, et je tiens que, dans tous les beaux-arts, c’est un supplice assez fâcheux que de se produire à des sots, que d’essuyer, sur des compositions, la barbarie d’un stupide. Il y a plaisir, ne m’en parlez point, à travailler pour des personnes qui soient capables de sentir les délicatesses d’un art, qui sachent faire un doux accueil aux beautés d’un ouvrage, et, par de chatouillantes approbations, vous régaler de votre travail. Oui, la récompense la plus agréable qu’on puisse recevoir des choses que l’on fait, c’est de les voir connues, de les voir caressées d’un applaudissement qui vous honore. Il n’y a rien, à mon avis, qui nous paie mieux que cela de toutes nos fatigues ; et ce sont des douceurs exquises que des louanges éclairées.\nLe maître de musique.\nJ’en demeure d’accord, et je les goûte comme vous. Il n’y a rien assurément qui chatouille davantage que les applaudissements que vous dites ; mais cet encens ne fait pas vivre. Des louanges toutes pures ne mettent point un homme à son aise : il y faut mêler du solide ; et la meilleure façon de louer, c’est de louer avec les mains. C’est un homme, à la vérité, dont les lumières sont petites, qui parle à tort et à travers de toutes choses, et n’applaudit qu’à contre-sens ; mais son argent redresse les jugements de son esprit ; il a du discernement dans sa bourse ; ses louanges sont monnoyées ; et ce bourgeois ignorant nous vaut mieux, comme vous voyez, que le grand seigneur éclairé qui nous a introduits ici.\nLe maître à danser.\nIl y a quelque chose de vrai dans ce que vous dites ; mais Je trouve que vous appuyez un peu trop sur l’argent ; et l’intérêt est quelque chose de si bas, qu’il ne faut jamais qu’un honnête homme montre pour lui de l’attachement.\nLe maître de musique.\nVous recevez fort bien pourtant l’argent que notre homme vous donne.\nLe maître à danser.\nAssurément ; mais je n’en fais pas tout mon bonheur ; et je voudrois qu’avec son bien il eût encore quelque bon goût des choses.\nLe maître de musique.\nJe le voudrois aussi ; et c’est à quoi nous travaillons tous deux autant que nous pouvons. Mais, en tout cas, il nous donne moyen de nous faire connoître dans le monde ; et il paiera pour les autres ce que les autres loueront pour lui.\nLe maître à danser.\nLe voilà qui vient.",
+   "situation": "C’est la première scène de la pièce. Le maître de musique et le maître à danser sont dans la maison de Monsieur Jourdain et attendent qu’il se lève. L’extrait commence quand ils parlent d’un air composé pour une sérénade ; ils en viennent vite à juger leur client, à comparer la gloire et l’argent, et à convenir d’en tirer profit.",
+   "problematique": "Comment Molière présente-t-il Monsieur Jourdain avant son entrée, par le regard intéressé de ses maîtres, et que révèle cet exposé sur la société où il évolue ?",
+   "mouvements": [
+    {
+     "titre": "Un client idéal : « une douce rente »",
+     "lignes": "l. 1 à 6",
+     "analyse": [
+      "La scène s’ouvre sur une conversation de coulisses, ce qui est une manière d’exposition efficace : le spectateur entend parler de Jourdain avant de le voir. Les premières répliques sont courtes et techniques (« Est-ce quelque chose de nouveau ? », « Peut-on voir ce que c’est ? »). Elles installent un décor d’atelier où l’on prépare un spectacle pour un seul client. L’expression « notre homme » (l. 2) est révélatrice : le possessif et le nom commun, sans nom propre, font de Jourdain un produit de la maison, un objet de travail plutôt qu’une personne. Les deux maîtres le désignent ainsi quelques répliques avant de prononcer son nom.",
+      "À la ligne 6, le maître de musique donne sa première appréciation, qui est aussi un portrait. « Ce nous est une douce rente que ce monsieur Jourdain » : la métaphore financière transforme un homme en revenu, et l’adjectif « douce » ajoute une nuance de tendresse intéressée. Les « visions de noblesse et de galanterie qu’il est allé se mettre en tête » disent le défaut central : le mot « visions » rattache ses désirs à l’illusion, et l’expression « se mettre en tête » à une idée fixe. La phrase s’achève sur une antiphrase : les deux arts « auroient à souhaiter que tout le monde lui ressemblât ». Elle ne souhaite pas que tous soient ignorants, mais que tous paient comme lui. La ligne 5 prépare ce moment par une litote, « ne sont pas petites », qui dit en fait que les occupations sont rentables."
+     ]
+    },
+    {
+     "titre": "Gloire ou argent : deux discours d’artistes",
+     "lignes": "l. 7 à 10",
+     "analyse": [
+      "La ligne 7 est un souhait poli, celui du maître à danser : qu’il « se connût mieux » aux arts qu’on lui donne. La ligne 8 lui répond par une formule à deux membres symétriques, « il les connoît mal, mais il les paie bien », où le « mais » balance l’ignorance par la richesse. Le maître de musique tient donc le raisonnement du commerçant : « nos arts ont plus besoin » d’argent « que de toute autre chose ». Les arts sont personnifiés en demandeurs, et c’est leur besoin qui justifie tout.",
+      "Le maître à danser (l. 9) prétend le contraire et se donne un langage élevé : « je me repais un peu de gloire », où le verbe de nourriture est détourné au profit d’une image noble. Il s’épanche en périphrases précieuses (« chatouillantes approbations », « douceurs exquises », « louanges éclairées ») et prend le ton de l’artiste incompris, qui souffre « de se produire à des sots ». Le spectateur sourit de l’emphase : la phrase est longue, ses termes sont forts, et son thème, l’applaudissement, est aussi intéressé que l’argent.",
+      "Le maître de musique (l. 10) lui retourne l’argument en l’empruntant : « cet encens ne fait pas vivre ». Sa réplique est un chef-d’œuvre de formules : « louer avec les mains », « il a du discernement dans sa bourse », « ses louanges sont monnoyées ». Chacune joue sur un mot, louer, discernement, louanges, et le relie au vocabulaire de l’argent. Le paradoxe, « son argent redresse les jugements de son esprit », est le centre de la scène : ce qu’il faudrait à Jourdain, ce sont des idées, et ce sont ses pièces qui font la différence. La dernière antithèse, « ce bourgeois ignorant » contre « le grand seigneur éclairé », renvoie à l’intermédiaire qui les a « introduits ici ». Elle annonce Dorante, sans le nommer, comme l’autre pôle de l’intrigue."
+     ]
+    },
+    {
+     "titre": "Un compromis cynique et l’entrée attendue",
+     "lignes": "l. 11 à 15",
+     "analyse": [
+      "Le maître à danser réplique en moraliste : « l’intérêt est quelque chose de si bas, qu’il ne faut jamais qu’un honnête homme montre pour lui de l’attachement ». La maxime emploie une négation absolue (« jamais ») et se réfère à l’idéal classique de l’honnête homme, discret et désintéressé. Elle sonne faux dans sa bouche, et le maître de musique le lui fait sentir en un trait sec, la ligne 12 : « Vous recevez fort bien pourtant l’argent que notre homme vous donne. » L’adverbe « pourtant » ouvre la contradiction ; l’adverbe « fort bien » est une ironie.",
+      "Le maître à danser se défend par une concession : « Assurément ; mais je n’en fais pas tout mon bonheur ». Il avoue qu’il touche l’argent, et reste dans le registre des sentiments, ce qui le rend ridicule sans le rendre odieux. Il termine sur un vœu : que Jourdain ait « quelque bon goût des choses ». Les deux maîtres ne rêvent donc pas de l’éduquer, mais de le voir mieux s’y connaître pour mieux les applaudir.",
+      "La ligne 14 formule leur accord : « c’est à quoi nous travaillons tous deux autant que nous pouvons ». Leur « travail » est un jeu de dupes, puisque l’éducation de Jourdain les enrichit. Le maître de musique ajoute une phrase construite en symétrie : « il paiera pour les autres ce que les autres loueront pour lui ». Elle résume la scène : Jourdain finance la gloire qu’il ne sait pas juger. La ligne 15, brève (« Le voilà qui vient. »), brise le rythme des longues répliques et déclenche l’entrée du personnage dont on vient de parler. Le spectateur le voit paraître avec le jugement des maîtres en tête."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la phrase « Il est vrai qu’il les connoît mal, mais il les paie bien » (l. 8). Réponse : la phrase est complexe et contient deux propositions coordonnées par « mais ». La première est introduite par la tournure impersonnelle « il est vrai que », suivie d’une proposition subordonnée complétive, « qu’il les connoît mal », qui apporte le contenu de ce qui est « vrai ». La seconde, « il les paie bien », est une proposition indépendante coordonnée. Le pronom « les » est complément d’objet direct des deux verbes et reprend les choses que nous lui donnons, dans la réplique précédente. Les deux verbes sont à l’indicatif présent ; « connoît » conserve l’orthographe ancienne, avec « oi » devenu « ai » dans la graphie moderne. Le « mais » exprime ici une opposition : un défaut (il connaît mal) est compensé par une qualité commerciale (il paie bien)."
+   ],
+   "conclusion": [
+    "Cette scène d’exposition annonce déjà tout le sujet de la pièce : un bourgeois ignorant mais riche, des flatteurs qui vivent de lui, un grand seigneur en coulisse. Le comique tient à ce que les maîtres disent à voix haute ce que le spectateur soupçonne, avant que Jourdain n’entre pour confirmer leurs mots par ses actes.",
+    "La scène prépare aussi un double regard. Les maîtres se moquent de Jourdain mais ne valent pas mieux : le maître à danser se pose en désintéressé, tout en recevant l’argent. Molière rit donc dès la première scène du bourgeois vaniteux et de ceux qui l’exploitent."
+   ],
+   "ouverture": [
+    "Dans Le Malade imaginaire (1673), les médecins vivent eux aussi de l’obsession d’un homme, Argan. Comme les maîtres de Jourdain, ils flattent la manie de leur client et se garantissent des revenus. Dans les deux comédies, les spécialistes sont tout aussi ridicules que celui qu’ils exploitent."
+   ]
+  },
+  {
+   "slug": "acte-2-scene-6-la-prose",
+   "titre": "Acte II, scène 6 : la leçon de philosophie et la découverte de la prose",
+   "extrait": "Le maître de philosophie.\nSans doute. Sont-ce des vers que vous lui voulez écrire ?\nMonsieur Jourdain.\nNon, non ; point de vers.\nLe maître de philosophie.\nVous ne voulez que de la prose ?\nMonsieur Jourdain.\nNon, je ne veux ni prose ni vers.\nLe maître de philosophie.\nIl faut bien que ce soit l’un ou l’autre.\nMonsieur Jourdain.\nPourquoi ?\nLe maître de philosophie.\nPar la raison, monsieur, qu’il n’y a, pour s’exprimer, que la prose ou les vers.\nMonsieur Jourdain.\nIl n’y a que la prose ou les vers ?\nLe maître de philosophie.\nNon, monsieur. Tout ce qui n’est point prose est vers, et tout ce qui n’est point vers est prose.\nMonsieur Jourdain.\nEt comme l’on parle, qu’est-ce que c’est donc que cela ?\nMaître de philosophie.\nDe la prose.\nMonsieur Jourdain.\nQuoi ! quand je dis : Nicole, apportez-moi mes pantoufles, et me donnez mon bonnet de nuit, c’est de la prose ?\nLe maître de philosophie.\nOui, monsieur.\nMonsieur Jourdain.\nPar ma foi, il y a plus de quarante ans que je dis de la prose, sans que j’en susse rien ; et je vous suis le plus obligé du monde de m’avoir appris cela. Je voudrois donc lui mettre dans un billet : Belle marquise, vos beaux yeux me font mourir d’amour ; mais je voudrois que cela fût mis d’une manière galante, que cela fût tourné gentiment.\nLe maître de philosophie.\nMettre que les feux de ses yeux réduisent votre cœur en cendres ; que vous souffrez nuit et jour pour elle les violences d’un…\nMonsieur Jourdain.\nNon, non, non, je ne veux point tout cela. Je ne veux que ce que je vous ai dit : Belle marquise, vos beaux yeux me font mourir d’amour.\nLe maître de philosophie.\nIl faut bien étendre un peu la chose.\nMonsieur Jourdain.\nNon, vous dis-je. Je ne veux que ces seules paroles-là dans le billet, mais tournées à la mode, bien arrangées comme il faut. Je vous prie de me dire un peu, pour voir, les diverses manières dont on les peut mettre.\nLe maître de philosophie.\nOn les peut mettre premièrement comme vous avez dit : Belle marquise, vos beaux yeux me font mourir d’amour. Ou bien : D’amour mourir me font, belle marquise, vos beaux yeux. Ou bien : Vos yeux beaux d’amour me font, belle marquise, mourir. Ou bien : Mourir vos beaux yeux, belle marquise, d’amour me font. Ou bien : Me font vos yeux beaux mourir, belle marquise, d’amour.\nMonsieur Jourdain.\nMais de toutes ces façons-là, laquelle est la meilleure ?\nLe maître de philosophie.\nCelle que vous avez dite : Belle marquise, vos beaux yeux me font mourir d’amour.",
+   "situation": "Cette scène est numérotée 6 dans cette édition ; certaines éditions scolaires la désignent comme la scène 4 de l’acte II. Jourdain, resté seul avec le maître de philosophie après la bagarre des maîtres, vient de lui confier qu’il est amoureux d’une personne de qualité et veut lui écrire un billet. L’extrait porte sur la différence entre prose et vers, puis sur les manières de tourner la phrase.",
+   "problematique": "Comment Molière fait-il rire d’un savoir pédant en faisant découvrir à Jourdain qu’il parle en prose, et que dit la scène de son désir de forme galante ?",
+   "mouvements": [
+    {
+     "titre": "Ni prose ni vers : un malentendu logique",
+     "lignes": "l. 1 à 9",
+     "analyse": [
+      "Le dialogue est construit en répliques très courtes, qui répondent l’une à l’autre : c’est une stichomythie de bonne comédie. Le philosophe pose une alternative, « des vers » ou « de la prose », et Jourdain la refuse deux fois (« point de vers », « ni prose ni vers »). Le double « ni » est une négation complète qui montre son ignorance : il croit qu’un message galant peut se placer en dehors des deux catégories. La logique du philosophe, elle, est rigoureuse : « Il faut bien que ce soit l’un ou l’autre », « il n’y a, pour s’exprimer, que la prose ou les vers ».",
+      "Le « Pourquoi ? » de la ligne 6, réduit à un mot, souligne le décalage : Jourdain demande la raison d’une évidence, et la réponse du philosophe est sérieuse. À la ligne 8, il répète en question l’énoncé qu’on vient de lui donner (« Il n’y a que la prose ou les vers ? »), geste typique de l’élève qui reprend ce qu’il ne comprend pas. La définition de la ligne 9, « Tout ce qui n’est point prose est vers, et tout ce qui n’est point vers est prose », est un chiasme parfait mais tautologique : elle se contente d’opposer les deux termes l’un à l’autre. Le philosophe est exact et vide à la fois. Le spectateur rit de voir la science expliquer au bourgeois ce qu’il sait déjà sans le savoir."
+     ]
+    },
+    {
+     "titre": "La découverte : « de la prose »",
+     "lignes": "l. 10 à 14",
+     "analyse": [
+      "La question de la ligne 10, « Et comme l’on parle, qu’est-ce que c’est donc que cela ? », porte sur la langue de tous les jours. La réponse du philosophe est la plus courte de la scène : « De la prose. » Le contraste entre une question de plus de dix mots et une réponse de trois produit l’effet comique. Jourdain réagit en donnant un exemple concret : « Nicole, apportez-moi mes pantoufles, et me donnez mon bonnet de nuit ». Cet exemple est savoureux : il met côte à côte l’idée noble de la prose, langue des écrivains, et deux objets de la vie domestique. Les impératifs d’un maître envers sa servante deviennent un objet de théorie.",
+      "À la ligne 14, il tire la conséquence : « il y a plus de quarante ans que je dis de la prose, sans que j’en susse rien ». La phrase est devenue proverbiale. Elle contient une hyperbole (plus de quarante ans), une négation (« sans que j’en susse rien »), et un remerciement exagéré (« le plus obligé du monde »). Jourdain ne s’humilie pas : il s’émerveille. Sa naïveté est productive : il découvre qu’il y a un savoir dans ce qu’il fait sans y penser. Le spectateur rit de lui sans cesser de l’aimer. La comédie est elle-même écrite en prose : tout ce que le public entend depuis le début de la scène illustre la leçon."
+     ]
+    },
+    {
+     "titre": "Le billet : cinq façons de dire la même chose",
+     "lignes": "l. 15 à 21",
+     "analyse": [
+      "Jourdain revient à son projet : écrire à une marquise. Le philosophe propose une phrase précieuse, « Mettre que les feux de ses yeux réduisent votre cœur en cendres », qui accumule les clichés de la poésie galante : le feu, la cendre, la souffrance « nuit et jour ». Il est coupé net par « Non, non, non » : la triple négation est une des réponses les plus nettes de Jourdain. Il sait ce qu’il veut dire, et il tient à sa formule initiale, qu’il répète telle quelle : « Belle marquise, vos beaux yeux me font mourir d’amour ». Elle est plus simple que celle du philosophe, mais lui paraît plus galante.",
+      "Ce qu’il réclame, c’est une forme : « tournées à la mode, bien arrangées comme il faut » (l. 18). Le philosophe lui propose alors cinq variations (l. 19), qui ne changent que l’ordre des mots : « D’amour mourir me font, belle marquise, vos beaux yeux », « Mourir vos beaux yeux, belle marquise, d’amour me font ». Les inversions créent une syntaxe absurde, qui imite les exercices de rhétorique de l’école. Leur accumulation joue aussi comme un numéro de comédie.",
+      "La chute est la ligne 21 : à la question « laquelle est la meilleure ? », le philosophe répond « Celle que vous avez dite ». La leçon n’a donc rien produit. Le spectateur voit se moquer à la fois du pédant, dont la science ne sert à rien, et de Jourdain, qui exige une élégance qu’il possède déjà par instinct. La scène laisse même penser que le bon sens est plus sûr que la rhétorique."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la proposition « sans que j’en susse rien » dans « il y a plus de quarante ans que je dis de la prose, sans que j’en susse rien » (l. 14). Réponse : « sans que » introduit une proposition subordonnée conjonctive circonstancielle, qui exprime ici une circonstance négative : Jourdain parlait en prose et ne le savait pas. La conjonction est toujours suivie du subjonctif, ici l’imparfait « susse », verbe savoir à la première personne. Cet imparfait du subjonctif exprime un savoir passé (je ne savais pas), alors que le verbe principal est au présent ; la langue moderne emploie plutôt le présent, sans que j’en sache rien. Le pronom « en » reprend l’idée de la prose. Avant cela, il y a plus de quarante ans que je dis est une tournure de durée : la construction il y a… que indique depuis combien de temps se prolonge l’action."
+   ],
+   "conclusion": [
+    "Cette scène fait rire de deux vanités : celle du savant, qui ne sait que classer, et celle de l’apprenti, qui découvre la science comme une magie. Elle n’humilie pas Jourdain, qui s’en tire par un instinct sûr, et elle dit quelque chose de vrai : on peut parler sans le savoir, et le savoir n’ajoute pas toujours à la pratique.",
+    "La réplique sur les quarante ans est devenue célèbre parce qu’elle contient en deux lignes la naïveté, la joie d’apprendre et le ridicule du personnage. Elle donne à la pièce son ton : un rire où le spectateur est attendri par un homme qu’il sait pourtant dupe."
+   ],
+   "ouverture": [
+    "Les notes de cette édition rapprochent la leçon du maître de philosophie des Nuées d’Aristophane, où Socrate fait à Strepsiade une leçon de grammaire tout aussi ridicule. Molière avait déjà fait rire du langage galant dans Les Précieuses ridicules (1659), où deux jeunes filles veulent un amour exprimé dans des formules toutes faites."
+   ]
+  },
+  {
+   "slug": "acte-3-scene-12-gentilhomme",
+   "titre": "Acte III, scène 12 : Cléonte demande la main de Lucile",
+   "extrait": "Monsieur Jourdain.\nAvant que de vous rendre réponse, monsieur, je vous prie de me dire si vous êtes gentilhomme.\nCléonte.\nMonsieur, la plupart des gens, sur cette question, n’hésitent pas beaucoup ; on tranche le mot aisément. Ce nom ne fait aucun scrupule à prendre, et l’usage aujourd’hui semble en autoriser le vol. Pour moi, je vous l’avoue, j’ai les sentiments, sur cette matière, un peu plus délicats. Je trouve que toute imposture est indigne d’un honnête homme, et qu’il y a de la lâcheté à déguiser ce que le ciel nous a fait naître, à se parer aux yeux du monde d’un titre dérobé, à se vouloir donner pour ce qu’on n’est pas. Je suis né de parents, sans doute, qui ont tenu des charges honorables ; je me suis acquis, dans les armes, l’honneur de six ans de services, et je me trouve assez de bien pour tenir dans le monde un rang assez passable ; mais, avec tout cela, je ne veux point me donner un nom où d’autres en ma place croiroient pouvoir prétendre, et je vous dirai franchement que je ne suis point gentilhomme.\nMonsieur Jourdain.\nTouchez là, monsieur ; ma fille n’est pas pour vous.\nCléonte.\nComment ?\nMonsieur Jourdain.\nVous n’êtes pont gentilhomme, vous n’aurez pas ma fille.\nMadame Jourdain.\nQue voulez-vous donc dire avec votre gentilhomme ? est-ce que nous sommes, nous autres, de la côte de saint Louis ?\nMonsieur Jourdain.\nTaisez-vous, ma femme ; je vous vois venir.\nMadame Jourdain.\nDescendons-nous tous deux que de bonne bourgeoisie ?\nMonsieur Jourdain.\nVoilà pas le coup de langue ?\nMadame Jourdain.\nEt votre père n’étoit-il pas marchand aussi bien que le mien ?\nMonsieur Jourdain.\nPeste soit de la femme ! elle n’y a jamais manqué. Si votre père a été marchand, tant pis pour lui ; mais pour le mien, ce sont des malavisés qui disent cela. Tout ce que j’ai à vous dire, moi, c’est que je veux avoir un gendre gentilhomme.\nMadame Jourdain.\nIl faut à votre fille un mari qui lui soit propre ; et il vaut mieux, pour elle, un honnête homme riche et bien fait, qu’un gentilhomme gueux et mal bâti.\nNicole.\nCela est vrai : nous avons le fils du gentilhomme de notre village, qui est le plus grand malitorne et le plus sot dadais que j’aie jamais vu.\nMonsieur Jourdain, à Nicole.\nTaisez-vous, impertinente ; vous vous fourrez toujours dans la conversation. J’ai du bien assez pour ma fille ; je n’ai besoin que d’honneurs, et je la veux faire marquise.\nMadame Jourdain.\nMarquise ?\nMonsieur Jourdain.\nOui, marquise.",
+   "situation": "Cléonte vient de demander Lucile en mariage, en présence de Madame Jourdain, de Lucile, de Nicole et de Covielle. L’extrait montre Jourdain qui pose la question décisive, la réponse sincère de Cléonte, le refus du père, puis les réactions de Madame Jourdain, de Nicole et de Jourdain jusqu’au projet d’en faire une marquise.",
+   "problematique": "Comment cette scène oppose-t-elle la franchise de Cléonte et le bon sens de Madame Jourdain à la vanité d’un père qui veut des titres plutôt qu’un gendre ?",
+   "mouvements": [
+    {
+     "titre": "La question et la franchise de Cléonte",
+     "lignes": "l. 1 à 5",
+     "analyse": [
+      "Jourdain commence par une formule de politesse, « Avant que de vous rendre réponse, monsieur, je vous prie de me dire si vous êtes gentilhomme », qui contraste avec la brutalité de la suite. La question est fermée, appelle un oui ou un non, et fait basculer la demande en mariage en examen social. Pour Jourdain, tout dépend de ce mot.",
+      "Cléonte répond par une longue phrase construite en période (l. 2), dont la chute est la dernière proposition : « je ne suis point gentilhomme ». Avant d’y arriver, il s’appuie sur une critique générale : « on tranche le mot aisément », « l’usage aujourd’hui semble en autoriser le vol ». La métaphore du vol range l’usurpation de titre parmi les délits. Il formule ensuite une maxime : « toute imposture est indigne d’un honnête homme ». Le mot « honnête homme » désigne l’idéal moral de l’époque : l’homme qui ne cherche pas à paraître. Cléonte énumère enfin ses qualités avec une modestie concessive : parents qui ont tenu des charges honorables, « six ans de services » dans les armes, « assez de bien ». Les restrictions (« assez passable ») adoucissent l’éloge qu’il fait de lui-même.",
+      "Le contraste de longueur est frappant : à cette période, Jourdain oppose un « Touchez là, monsieur ; ma fille n’est pas pour vous. » La formule « Touchez là » est celle qui scelle un accord ; elle est employée ici pour sceller un refus, ce qui produit un décalage comique. Le « Comment ? » de Cléonte (l. 4) traduit sa surprise : il n’a pas compris que sa franchise le perdrait. La ligne 5 répète le refus en lui donnant un motif unique : « vous n’aurez pas ma fille »."
+     ]
+    },
+    {
+     "titre": "Le bon sens de Madame Jourdain",
+     "lignes": "l. 6 à 12",
+     "analyse": [
+      "Madame Jourdain intervient par une série de questions rhétoriques, qui sont autant d’attaques. « est-ce que nous sommes, nous autres, de la côte de saint Louis ? » : l’expression suppose une noblesse très ancienne, et la reprise de « nous autres » associe son mari à elle, qu’il le veuille ou non. La ligne 8 utilise la tournure restrictive « Descendons-nous tous deux que de bonne bourgeoisie ? », qui pose une généalogie plus modeste, mais honorable. La ligne 10, « Et votre père n’étoit-il pas marchand aussi bien que le mien ? », compare les deux pères pour faire tomber l’argument de la noblesse.",
+      "Les répliques de Jourdain sont de plus en plus nerveuses : « Taisez-vous, ma femme ; je vous vois venir », « Voilà pas le coup de langue ? », « Peste soit de la femme ! ». Le ton est familier, les exclamations remplacent les arguments. À la ligne 11, il tente de se dédouaner : « Si votre père a été marchand, tant pis pour lui ; mais pour le mien, ce sont des malavisés qui disent cela ». Le procédé est de la mauvaise foi pure : un déni, puis l’accusation de calomnie. Il revient alors à son idée fixe, « je veux avoir un gendre gentilhomme », sans l’appuyer d’aucune raison.",
+      "À la ligne 12, Madame Jourdain donne la réplique la plus argumentée de la scène. Elle construit une antithèse parallèle : « un honnête homme riche et bien fait » contre « un gentilhomme gueux et mal bâti ». Les deux groupes sont symétriques, mais les adjectifs sont opposés, et le choix de « propre » (« qui lui soit propre », avec subjonctif) signifie un mari qui lui convient. Elle défend le critère du bonheur, et laisse aux nobles ce que Jourdain leur prête, la pauvreté et la laideur."
+     ]
+    },
+    {
+     "titre": "Nicole, la marquise et l’orgueil du père",
+     "lignes": "l. 13 à 16",
+     "analyse": [
+      "Nicole appuie sa maîtresse par un exemple concret et vivant : « le fils du gentilhomme de notre village, qui est le plus grand malitorne et le plus sot dadais que j’aie jamais vu ». Le langage est rustique, avec deux insultes en cascade et un superlatif. Il fait descendre l’idéal noble au niveau du village, où un gentilhomme ne signifie pas grand-chose. Le spectateur y trouve une preuve que Jourdain se trompe de combat.",
+      "La réponse de Jourdain dévoile son vrai motif. Il traite Nicole d’impertinente, lui reproche de se fourrer toujours dans la conversation, puis déclare : « J’ai du bien assez pour ma fille ; je n’ai besoin que d’honneurs, et je la veux faire marquise ». La structure n’ai besoin que de est restrictive : il ne cherche que l’honneur. Le verbe « faire » (« je la veux faire marquise ») traite sa fille comme une matière qu’on façonne ; le père fait de sa fille son projet social.",
+      "Le dialogue se termine sur un écho : « Marquise ? » demande Madame Jourdain, « Oui, marquise » répond Jourdain. La répétition du mot et la brièveté des répliques ferment la scène sur l’obstination des deux époux. Elle annonce aussi la montée d’un cran, puisque Jourdain ira jusqu’à dire qu’il fera de sa fille une duchesse."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez « je vous prie de me dire si vous êtes gentilhomme » (l. 1). Réponse : « je vous prie » est la proposition principale, et « de me dire » est un infinitif complément du verbe « prier » (prier quelqu’un de faire quelque chose). Le verbe « dire » introduit ensuite la proposition « si vous êtes gentilhomme », qui est une proposition subordonnée interrogative indirecte, complément d’objet direct de « dire ». Elle est introduite par « si », au mode indicatif, et correspond à une interrogation directe totale : Êtes-vous gentilhomme ?. La phrase est de type déclaratif, mais elle exprime une demande polie, que la formule « je vous prie de » atténue. Dans la première partie, « Avant que de vous rendre réponse » est une tournure ancienne : avant que de équivaut à avant de dans le français moderne."
+   ],
+   "conclusion": [
+    "La scène oppose trois voix : Cléonte défend l’honnêteté, Madame Jourdain le bon sens, Jourdain la vanité. Celui qui perd est celui qui dit la vérité, et Molière fait entendre que le vrai défaut est dans l’orgueil du père, non dans la condition du prétendant.",
+    "Le refus de Jourdain est ce qui rend la ruse nécessaire : puisque l’honnêteté échoue, Covielle proposera la mascarade. La scène est donc un pivot, qui lance la seconde moitié de l’intrigue."
+   ],
+   "ouverture": [
+    "Dans Tartuffe, Orgon veut lui aussi imposer à sa fille Mariane un mari qu’elle ne veut pas, au mépris de son amour pour Valère. Dans les deux pièces, l’autorité du père se heurte à la raison d’une épouse et d’une servante, et ce sont des ruses qui rétablissent les amoureux."
+   ]
+  },
+  {
+   "slug": "acte-4-scene-11-ceremonie-turque",
+   "titre": "Acte IV, scène 11 : le muphti et la cérémonie turque",
+   "extrait": "Le Muphti.\nIoc, ioc, ioc. Mahametana ? Mahametana ?\nLes Turcs.\nHi Valla. Hi Valla.\nLe Muphti.\nComo chamara ? Como chamara ?\nLes Turcs.\nGiourdina, Giourdina.\nLe Muphti, sautant.\nGiourdina, Giourdina.\nLes Turcs.\nGiourdina, Giourdina.\nLe Muphti.\nMahameta, per Giourdina,\nMi pregar sera e matina.\nVoler far un paladina\nDe Giourdina, de Giourdina,\nDar turbanta, e dar scarrina,\nCon galera, e brigantina,\nPer deffender Palestina.\nMahameta, per Giourdina,\nMi pregar sera e matina.\n(Aux Turcs.)\nStar bon Turca Giourdina ?\nLes Turcs.\nHi Valla. Hi Yalla.\nLe Muphti, chantant et dansant.\nHa la ba, ba la chou, ba la ba, ba la da.\nLes Turcs.\nHa la ba, ba la chou, ba la ba, ba la da.",
+   "situation": "Dans la cérémonie turque, Jourdain vient d’être interrogé, puis retiré par deux dervis. Dans cette scène 11, le muphti et les Turcs chantent et dansent sans lui. L’extrait montre la fin de leur questionnaire sur la religion de l’inconnu, la chanson du muphti qui annonce ce qu’il fera de lui, puis un refrain repris par tous.",
+   "problematique": "Comment Molière transforme-t-il un rituel imaginaire en ballet comique, et que dit ce jargon de la crédulité de Jourdain et du plaisir du spectateur ?",
+   "mouvements": [
+    {
+     "titre": "Questions, réponses et nom déformé",
+     "lignes": "l. 1 à 4",
+     "analyse": [
+      "Cette scène est une séquence de questions et de réponses rapides. Le muphti questionne (« Mahametana ? », « Como chamara ? »), et les Turcs répondent avec des formules d’acquiescement, « Hi Valla ». Les notes de l’édition précisent qu’il s’agit d’un mot arabe qui signifie « oui, par Dieu ». Le rythme de ces phrases très courtes, répétées deux fois, est celui d’un ballet : on peut imaginer que les voix et les corps suivent la même cadence. Les paroles du muphti se répètent en écho chez les Turcs, dont le chœur est un personnage collectif.",
+      "L’extrait montre aussi la déformation du nom de Jourdain. À la question « Como chamara ? », les Turcs répondent « Giourdina, Giourdina » : le nom français est italianisé, sans que le sens soit changé. L’indication scénique « sautant » (l. 4) ajoute une dimension physique à la scène. Le muphti répète le nom en bondissant, et les Turcs le reprennent à leur tour. Le comique est celui du détournement : un nom propre est dit, redit et chanté jusqu’à devenir un refrain.",
+      "Il faut noter que Jourdain est absent de la scène : le spectateur voit le rite sans l’intéressé, et comprend que tout est un jeu. Ce que Jourdain prend pour une cérémonie grave, le public le reçoit comme une chorégraphie."
+     ]
+    },
+    {
+     "titre": "La chanson du muphti : un paladin en langue franque",
+     "lignes": "l. 5 à 11",
+     "analyse": [
+      "Les lignes 5 à 11 forment une petite chanson, dont les deux premiers vers reviennent à la fin, aux lignes 10 et 15 : « Mahameta, per Giourdina, / Mi pregar sera e matina. » Cette structure de refrain encadrant donne une impression de prière rituelle. Les rimes sont presque toutes en « -ina » : « matina », « paladina », « Giourdina », « scarrina », « brigantina », « Palestina ». Cette rime unique donne au passage son caractère de comptine et de ballet, et facilite la mémoire.",
+      "La langue est celle que les notes de l’édition appellent la « langue franque » : un mélange d’italien, d’espagnol et de portugais, où les verbes ne se conjuguent pas et restent à l’infinitif. Le spectateur français la comprend en partie par les ressemblances avec sa propre langue : « pregar sera e matina » fait penser à prier soir et matin. Il peut donc saisir ce que Jourdain ne comprend pas. Les notes en donnent la traduction : « Je prierai soir et matin Mahomet pour Jourdain. Je veux faire de Jourdain un paladin ».",
+      "Le contenu est une promesse d’investiture : « Voler far un paladina / De Giourdina », puis les attributs, « Dar turbanta, e dar scarrina, / Con galera, e brigantina, / Per deffender Palestina ». La liste réunit un turban, un sabre, une galère et un brigantin, c’est-à-dire des signes de chevalerie maritime, et un but, défendre la Palestine. Le paladin est un chevalier de l’époque des croisades, ce qui est étrange pour un Turc : Molière mêle volontairement les époques et les religions. Le comique vient aussi de la musique : les notes de l’édition précisent que Lulli avait composé la musique de la cérémonie."
+     ]
+    },
+    {
+     "titre": "Une question de bon Turc et le refrain absurde",
+     "lignes": "l. 12 à 15",
+     "analyse": [
+      "La ligne 12, « (Aux Turcs.) », est une didascalie qui change l’adresse du muphti : il quitte le registre de la prière pour interroger le chœur. La question, « Star bon Turca Giourdina ? », est brève et donne la mesure de cette langue : peu de mots, un verbe à l’infinitif, aucune articulation. Les Turcs répondent par la même formule que plus haut, « Hi Valla. Hi Yalla. », et le muphti peut alors conclure le rite.",
+      "Il le fait par un refrain : « Ha la ba, ba la chou, ba la ba, ba la da. » (l. 15). La phrase n’a pas de sens en français ; elle ne repose que sur des sons. Les consonnes [b] et [l] se répètent, avec la voyelle [a] qui revient à chaque syllabe sauf une : l’effet est celui d’une onomatopée rythmée. Les Turcs reprennent exactement la même ligne à la ligne 16, ce qui donne à la scène une fin de ballet. Il faut imaginer le muphti « chantant et dansant », comme l’indique la didascalie.",
+      "La notice de l’édition raconte que, à la création, un duc de la cour s’en était moqué : « Qu’est ce qu’il veut dire avec son Ha la ba, ba la chou ? » Cette protestation prouve que le public de 1670 a été surpris, et ce refrain est devenu l’un des signes les plus célèbres de la pièce. Une note, qui reprend le commentateur Auger, explique que ces syllabes, rapprochées, forment des mots turcs qui signifient Dieu, mon père. Le rire naît donc de l’écart entre ce que Jourdain croit entendre, un rituel sacré, et ce que le public voit, un jeu de sons."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : comparez les deux interrogations « Como chamara ? » et « Star bon Turca Giourdina ? ». Réponse : la première est une interrogation partielle, car elle porte sur une information précise, le nom, et contient un mot interrogatif, « como », qui correspond au français « comment ». Les notes de l’édition la traduisent par « Comment se nomme-t-il ? », avec inversion du sujet. La seconde est une interrogation totale : elle appelle une réponse par oui ou par non (« Hi Valla ») et n’a pas de mot interrogatif ; la note de l’édition la rend par « Jourdain est-il bon Turc ? ». Dans les deux cas, le verbe est à l’infinitif, ce qui est caractéristique de la langue franque décrite dans les notes : le sens de la phrase repose sur le contexte et sur l’intonation, que marque ici la ponctuation."
+   ],
+   "conclusion": [
+    "Cette scène est un moment pur de comédie-ballet : la musique, le chant et le jeu du corps remplacent les mots, et le jargon fait comprendre la tromperie sans la dire. Les Turcs sont des personnages de spectacle, non des étrangers observés, et leur langue est un instrument de rire.",
+    "Le public sait que tout est faux, et il jouit de la naïveté de Jourdain, qui prend ce spectacle pour un honneur. La scène prépare la suite immédiate : l’investiture par le turban, le sabre et les coups de bâton, qui constitue le sommet burlesque de la pièce."
+   ],
+   "ouverture": [
+    "Dans Le Malade imaginaire (1673), Molière met en scène une autre cérémonie burlesque, la réception d’un candidat en médecine, dite dans un latin de fantaisie et accompagnée de chants et de danses. Comme dans Le Bourgeois gentilhomme, un faux savoir est habillé d’une langue inventée, que le spectateur reçoit comme une farce."
+   ]
+  }
+ ],
+ "fiche_bac": {
+  "intro": "Le Bourgeois gentilhomme est une comédie du XVIIe siècle souvent étudiée en classe pour la satire sociale, le comique de caractère et le mélange de théâtre, de musique et de danse. Les sujets portent sur la vanité de Jourdain, la critique de la noblesse, le rôle des valets et la forme de la comédie-ballet.",
+  "problematiques": [
+   "Comment Molière fait-il rire d’un homme qui veut changer de condition sans changer de nature ?",
+   "Qui est le plus ridicule dans la pièce : Jourdain qui rêve de noblesse, ou Dorante qui vit de son argent ?",
+   "En quoi la musique, la danse et la farce turque transforment-elles la comédie de caractère ?",
+   "Que défendent Madame Jourdain, Nicole et Cléonte face à la folie du père ?"
+  ],
+  "axes": [
+   {
+    "titre": "Axe 1 : la vanité d’un bourgeois qui veut être noble",
+    "arguments": [
+     "Jourdain imite les signes extérieurs de la noblesse : habits (II, 8-9), maîtres (acte II), laquais qui doivent le suivre (III, 1). Il paie des titres de politesse, « Mon gentilhomme », « Monseigneur », « Votre Grandeur », jusqu’à vider sa bourse.",
+     "Il apprend sans mesure et prend la science pour un spectacle : la découverte de la prose (II, 6) montre à la fois sa naïveté et sa joie d’apprendre. Le comique repose sur le décalage entre l’ambition et les moyens.",
+     "Son désir est un défaut de caractère : il le dit lui-même, « je voudrois qu’il m’eût coûté deux doigts de la main, et être né comte ou marquis » (III, 15)."
+    ]
+   },
+   {
+    "titre": "Axe 2 : la satire de la noblesse et des flatteurs",
+    "arguments": [
+     "Dorante, comte de cour, vit de ses emprunts et profite de Jourdain pour séduire Dorimène (III, 4 et 6 ; IV, 1-2). Il l’appelle son ami, et le moque à ses dépens.",
+     "Les maîtres flattent Jourdain pour l’argent : « la meilleure façon de louer, c’est de louer avec les mains » (I, 1). Leur dispute (II, 3-4) montre qu’ils ne valent pas mieux que lui.",
+     "Face à eux, Madame Jourdain, Nicole et Cléonte incarnent le bon sens et l’honnêteté. Cléonte refuse de mentir sur sa naissance (III, 12) et en paie le prix."
+    ]
+   },
+   {
+    "titre": "Axe 3 : une comédie-ballet qui finit en farce",
+    "arguments": [
+     "Chaque acte se termine sur un intermède dansé et chanté : ballet des danseurs, garçons tailleurs, cuisiniers, cérémonie turque, ballet des nations. La musique est un sujet de la pièce autant qu’un ornement.",
+     "La mascarade de Covielle (III, 14 ; IV, 5-13) retourne contre Jourdain son désir d’honneur : on lui offre un titre absurde, mamamouchi, et il l’accepte.",
+     "Le dénouement reste dans la logique de la comédie : les amoureux se marient, la mère se rend à la ruse, Jourdain reste dans son erreur. La notice de l’édition cite le critique Génin, qui regrette que les deux derniers actes se précipitent dans la farce."
+    ]
+   }
+  ],
+  "sujets": [
+   "Dans Le Bourgeois gentilhomme, le ridicule de Jourdain vient-il de ses ambitions ou de la manière dont il les poursuit ?",
+   "Pensez-vous, comme Voltaire cité dans la notice, que Le Bourgeois gentilhomme offre un des plus heureux sujets de comédie que le ridicule des hommes ait jamais pu fournir ?",
+   "La fin de la pièce corrige-t-elle la folie de Jourdain ou la célèbre-t-elle ?",
+   "Étudiez le rôle de Dorante dans Le Bourgeois gentilhomme : en quoi sert-il la satire sociale de Molière ?"
+  ],
+  "oeuvres_en_echo": [
+   "Le Malade imaginaire de Molière (1673) : un autre père obsédé, Argan, entouré de spécialistes qui vivent de sa manie ; la pièce s’achève aussi sur une cérémonie burlesque avec chants et danses.",
+   "L’Avare de Molière (1668) : Harpagon, comme Jourdain, fait passer sa passion avant le bonheur de ses enfants et veut les marier selon son intérêt.",
+   "Tartuffe de Molière (1664, version définitive en 1669) : un père dupé par un imposteur, une épouse lucide, une servante qui parle franc.",
+   "Le Mariage de Figaro de Beaumarchais (1784) : un valet intelligent trompe un noble et dénonce les privilèges de naissance."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Où et quand Le Bourgeois gentilhomme a-t-il été joué pour la première fois, selon la notice de l’édition ?",
+   "choix": [
+    "Au Palais-Royal, le 23 novembre 1670",
+    "À Chambord, le 14 octobre 1670",
+    "À Versailles, en 1673",
+    "Au Louvre, en 1659"
+   ],
+   "bonne": 1,
+   "explication": "La notice indique que la pièce fut jouée pour la première fois à Chambord le 14 octobre 1670. La représentation parisienne du Palais-Royal eut lieu le 23 novembre de la même année."
+  },
+  {
+   "q": "En combien d’actes la pièce est-elle divisée ?",
+   "choix": [
+    "Trois",
+    "Quatre",
+    "Cinq",
+    "Six"
+   ],
+   "bonne": 2,
+   "explication": "Le texte comprend cinq actes, chacun clos par un intermède dansé et chanté : ballet, garçons tailleurs, cuisiniers, cérémonie turque, ballet des nations."
+  },
+  {
+   "q": "Que découvre Monsieur Jourdain pendant sa leçon de philosophie ?",
+   "choix": [
+    "Qu’il parle en vers sans le savoir",
+    "Qu’il dit de la prose depuis plus de quarante ans",
+    "Qu’il connaît le latin",
+    "Qu’il est de naissance noble"
+   ],
+   "bonne": 1,
+   "explication": "À l’acte II, scène 6 de cette édition, le maître de philosophie lui apprend que tout ce qui n’est pas vers est prose. Jourdain répond qu’il en dit depuis plus de quarante ans sans le savoir."
+  },
+  {
+   "q": "Qui est Dorante ?",
+   "choix": [
+    "Le frère de Madame Jourdain",
+    "Le maître de philosophie",
+    "Un comte à qui Jourdain prête de l’argent",
+    "Le fils du Grand Turc"
+   ],
+   "bonne": 2,
+   "explication": "Dorante est un comte qui se dit l’ami de Jourdain. À l’acte III, scène 4, il reconnaît lui devoir une grosse somme et lui en demande davantage."
+  },
+  {
+   "q": "Pourquoi Jourdain refuse-t-il de donner Lucile à Cléonte ?",
+   "choix": [
+    "Cléonte n’est pas gentilhomme",
+    "Cléonte est trop pauvre",
+    "Lucile est trop jeune",
+    "Cléonte est un soldat"
+   ],
+   "bonne": 0,
+   "explication": "À l’acte III, scène 12, Cléonte avoue qu’il n’est pas gentilhomme. Jourdain répond qu’il veut un gendre gentilhomme et qu’il veut faire de sa fille une marquise."
+  },
+  {
+   "q": "Quel est le rôle de Covielle ?",
+   "choix": [
+    "Maître d’armes de Jourdain",
+    "Valet de Cléonte et inventeur de la ruse turque",
+    "Cuisinier du banquet",
+    "Notaire de la famille"
+   ],
+   "bonne": 1,
+   "explication": "Covielle est le valet de Cléonte. À l’acte III, scène 14, il annonce une mascarade pour tromper Jourdain, puis il se fait passer pour l’interprète du fils du Grand Turc."
+  },
+  {
+   "q": "Que signifie mamamouchi dans la bouche de Covielle ?",
+   "choix": [
+    "Marquis",
+    "Prince",
+    "Paladin",
+    "Notaire"
+   ],
+   "bonne": 2,
+   "explication": "Covielle explique à l’acte IV, scène 5, que mamamouchi veut dire, en notre langue, paladin. Une note de l’édition ajoute que ce mot a été forgé par Molière."
+  },
+  {
+   "q": "Quelle somme totale Jourdain annonce-t-il avoir prêtée à Dorante dans son mémoire (acte III, scène 4) ?",
+   "choix": [
+    "Quatre cent soixante livres",
+    "Quinze mille huit cents livres",
+    "Dix-huit mille livres",
+    "Deux mille livres"
+   ],
+   "bonne": 1,
+   "explication": "Jourdain lit : « Somme totale, quinze mille huit cents livres. » Dorante demande ensuite deux cents pistoles de plus, ce qui fait dix-huit mille francs."
+  },
+  {
+   "q": "Que décide Dorimène à l’acte V ?",
+   "choix": [
+    "De quitter Paris",
+    "D’épouser Jourdain",
+    "De se marier promptement avec Dorante",
+    "D’entrer au couvent"
+   ],
+   "bonne": 2,
+   "explication": "À l’acte V, scène 2, Dorimène dit à Dorante qu’elle a résolu de se marier promptement avec lui pour rompre le cours de ses dépenses."
+  },
+  {
+   "q": "Quel est le comportement de Nicole quand elle voit Jourdain en habit neuf (acte III, scène 2) ?",
+   "choix": [
+    "Elle pleure",
+    "Elle éclate de rire",
+    "Elle s’évanouit",
+    "Elle s’enfuit"
+   ],
+   "bonne": 1,
+   "explication": "Nicole rit sans pouvoir s’arrêter. Jourdain la menace d’un soufflet, mais elle ne parvient à se calmer qu’en parlant de la compagnie à recevoir."
+  },
+  {
+   "q": "Que fait Madame Jourdain quand Covielle lui parle à l’oreille à l’acte V ?",
+   "choix": [
+    "Elle refuse toujours",
+    "Elle appelle le commissaire",
+    "Elle se rend et consent au mariage",
+    "Elle quitte la maison"
+   ],
+   "bonne": 2,
+   "explication": "Covielle lui révèle que le prétendu fils du Grand Turc est Cléonte. Elle répond « comme cela, je me rends » et réclame un notaire."
+  },
+  {
+   "q": "Quel refrain le muphti chante-t-il à la fin de son interrogation (acte IV, scène 11) ?",
+   "choix": [
+    "Ioc, ioc, ioc",
+    "Ha la ba, ba la chou, ba la ba, ba la da",
+    "Mahameta, per Giourdina",
+    "Hou, hou, hou"
+   ],
+   "bonne": 1,
+   "explication": "Le muphti chante, en dansant, Ha la ba, ba la chou, ba la ba, ba la da, repris par les Turcs. La notice cite un duc qui s’en moquait."
+  },
+  {
+   "q": "Que réclame Jourdain comme instrument dans le concert qu’on lui conseille (acte II, scène 1) ?",
+   "choix": [
+    "Une trompette marine",
+    "Un orgue",
+    "Une cornemuse",
+    "Une harpe"
+   ],
+   "bonne": 0,
+   "explication": "Après l’énumération du maître de musique (basse de viole, téorbe, clavecin), Jourdain demande qu’on ajoute une trompette marine, instrument qui lui plaît."
+  }
+ ],
+ "contexte": {
+  "intro": "Le Bourgeois gentilhomme est une comédie-ballet créée en 1670, pour la cour de Louis XIV, par la troupe de Molière.",
+  "auteur": [
+   "Molière, de son vrai nom Jean-Baptiste Poquelin, est né à Paris en 1622 et mort à Paris en 1673. Il est à la fois auteur, acteur et chef de troupe. Il est l’auteur de comédies comme Tartuffe, Dom Juan, Le Misanthrope, L’Avare et Le Malade imaginaire.",
+   "La notice de l’édition rappelle qu’il remplissait auprès de Louis XIV les fonctions de valet de chambre. Pour cette pièce, il a travaillé avec le compositeur Lulli, qui a écrit la musique de la cérémonie turque, d’après les notes de l’édition. Le texte indique aussi que Molière jouait lui-même Monsieur Jourdain."
+  ],
+  "epoque": [
+   "La pièce paraît sous le règne de Louis XIV, dans une société divisée en ordres, où la noblesse de cour est entourée d’une bourgeoisie riche. Le titre met en scène le désir de passer d’une catégorie à l’autre.",
+   "Elle fut jouée à Chambord devant le roi et la cour, le 14 octobre 1670, puis à Paris sur le théâtre du Palais-Royal le 23 novembre de la même année."
+  ],
+  "reception": [
+   "La notice de l’édition rapporte que la pièce fut d’abord critiquée par une partie de la cour, notamment à cause du rôle de Dorante, mais que Molière resta protégé par Louis XIV. Elle ajoute qu’à Paris le succès fut grand, d’après Grimarest, parce que chaque bourgeois croyait y reconnaître son voisin.",
+   "La notice cite aussi Voltaire, qui voit dans la pièce un des plus heureux sujets de comédie que le ridicule des hommes ait jamais pu fournir. Les critiques cités par la notice jugent les trois premiers actes égaux à ce que Molière a produit de meilleur, et les deux derniers plus proches de la farce.",
+   "Le mot mamamouchi, inventé par Molière, est entré dans la langue, comme le signale une note de l’édition."
+  ]
+ },
+ "faq_pages": {
+  "resume": [
+   {
+    "q": "Quel est le résumé du Bourgeois gentilhomme de Molière ?",
+    "r": "Monsieur Jourdain, riche bourgeois, veut devenir homme de qualité. Il engage des maîtres, prête de l’argent au comte Dorante et refuse de donner sa fille Lucile à Cléonte, qui n’est pas gentilhomme. Cléonte et son valet Covielle montent une mascarade turque : Jourdain est fait mamamouchi et marie sa fille à un faux prince."
+   },
+   {
+    "q": "Que se passe-t-il à l’acte 1 du Bourgeois gentilhomme ?",
+    "r": "L’acte I se joue en deux scènes. Le maître de musique et le maître à danser attendent Jourdain en parlant de son ignorance et de son argent. Jourdain paraît en robe de chambre, écoute une sérénade, chante Jeanneton, entend les maîtres vanter leurs arts et regarde un petit ballet."
+   },
+   {
+    "q": "Que se passe-t-il à l’acte 4 du Bourgeois gentilhomme ?",
+    "r": "Pendant le festin, Madame Jourdain interrompt Dorante et Dorimène. Covielle, déguisé, annonce à Jourdain que le fils du Grand Turc veut épouser sa fille. Cléonte paraît en Turc, puis la cérémonie turque fait de Jourdain un mamamouchi : le muphti lui donne un turban et un sabre, et les Turcs le frappent."
+   },
+   {
+    "q": "Comment le Bourgeois gentilhomme se termine-t-il ?",
+    "r": "Jourdain présente à ses invités le prétendu prince turc, qui est Cléonte, et amène Lucile, qui le reconnaît et accepte. Madame Jourdain refuse, puis cède quand Covielle la prévient de la ruse. Dorante annonce son mariage avec Dorimène. Jourdain, resté dupe, donne Nicole à Covielle. Un ballet des nations termine la comédie."
+   },
+   {
+    "q": "Peut-on résumer la pièce acte par acte ?",
+    "r": "Acte I : les maîtres de musique et de danse. Acte II : la querelle des maîtres, la leçon de philosophie, l’habit neuf. Acte III : la dette de Dorante, le refus de Cléonte, le festin. Acte IV : la dispute avec Madame Jourdain et la cérémonie turque. Acte V : le mariage de Lucile et le ballet final."
+   }
+  ],
+  "personnages": [
+   {
+    "q": "Quels sont les personnages principaux et secondaires du Bourgeois gentilhomme ?",
+    "r": "Les personnages principaux sont Monsieur Jourdain, Madame Jourdain, leur fille Lucile, Cléonte, Dorante, Dorimène, Nicole et Covielle. Les rôles secondaires sont les maîtres de musique, de danse, d’armes et de philosophie, le tailleur et son garçon, les laquais, l’élève et le muphti de la cérémonie turque."
+   },
+   {
+    "q": "Qui est Monsieur Jourdain dans la pièce de Molière ?",
+    "r": "Monsieur Jourdain est un bourgeois riche, père de Lucile et époux de Madame Jourdain. Il rêve d’être homme de qualité : il prend des leçons, s’habille en courtisan, prête de l’argent à Dorante et veut donner sa fille à un gentilhomme. Il est trompé par Dorante et par Covielle. Dans la troupe de Molière, c’est Molière qui jouait ce rôle."
+   },
+   {
+    "q": "Quels sont les deux personnages de la leçon d’orthographe à l’acte II ?",
+    "r": "La leçon oppose Monsieur Jourdain au maître de philosophie. Jourdain refuse la logique, la morale et la physique, puis demande à apprendre l’orthographe. Le maître lui enseigne la prononciation des voyelles et des consonnes, puis lui apprend que tout ce qu’il dit est de la prose."
+   },
+   {
+    "q": "Qui est Dorante et quel rôle joue-t-il ?",
+    "r": "Dorante est un comte qui se dit l’ami de Jourdain. Il lui emprunte de l’argent à chaque visite, se sert de sa maison et de ses cadeaux pour séduire la marquise Dorimène, et se moque de lui en son absence. Il est le principal représentant de la noblesse dans la pièce et la cible de la satire."
+   },
+   {
+    "q": "Quel rôle jouent Nicole et Madame Jourdain ?",
+    "r": "Madame Jourdain et Nicole sont la voix du bon sens. Elles se moquent de Jourdain, dénoncent Dorante et soutiennent Cléonte contre la folie du père. Nicole rit de son maître, espionne pour sa maîtresse et finit mariée à Covielle. Madame Jourdain refuse d’abord le faux prince turc, puis se rend à la ruse."
+   }
+  ],
+  "themes-et-analyse": [
+   {
+    "q": "Y a-t-il une morale à la fin du Bourgeois gentilhomme ?",
+    "r": "La pièce n’énonce pas de morale en toutes lettres. Elle montre qu’un homme qui veut paraître ce qu’il n’est pas devient la proie des flatteurs. Jourdain, trompé par Dorante puis par Covielle, reste ravi de son titre ; Cléonte, qui refuse de mentir, obtient pourtant Lucile. Le rire corrige la vanité plus qu’il ne la punit."
+   },
+   {
+    "q": "Que veut dire gentilhomme dans le titre de la pièce ?",
+    "r": "Un gentilhomme est un noble de naissance. Bourgeois et gentilhomme s’excluent, et le titre annonce le ridicule d’un marchand qui veut devenir noble. Jourdain imite les gestes de la noblesse, mais il reste un homme sans titre, que ses proches nomment bourgeois et que Dorante appelle en secret un bon bourgeois assez ridicule."
+   },
+   {
+    "q": "Quels sont les grands thèmes du Bourgeois gentilhomme ?",
+    "r": "Les thèmes principaux sont la vanité et le désir d’ascension sociale, la satire de la noblesse qui vit de l’argent des bourgeois, l’opposition entre le bon sens de la famille et l’illusion du père, l’autorité paternelle dans le mariage et la place de la musique et de la danse dans la comédie-ballet."
+   },
+   {
+    "q": "Quelle est la scène de la prose, et comment la numéroter ?",
+    "r": "Jourdain découvre qu’il parle en prose pendant la leçon du maître de philosophie, à l’acte II. Cette scène est numérotée 6 dans cette édition ; certaines éditions scolaires la désignent comme la scène 4 de l’acte II. Dans les deux cas, c’est la scène où Jourdain dit qu’il fait de la prose depuis plus de quarante ans."
+   },
+   {
+    "q": "Quelles sont les citations célèbres du Bourgeois gentilhomme ?",
+    "r": "La plus célèbre est celle de l’acte II : « il y a plus de quarante ans que je dis de la prose, sans que j’en susse rien ». On cite aussi « Mon gentilhomme ! Voilà ce que c’est que de se mettre en personne de qualité ! », « je veux avoir un gendre gentilhomme » et le refrain « Ha la ba, ba la chou, ba la ba, ba la da »."
+   },
+   {
+    "q": "Quels passages étudier pour une analyse linéaire du Bourgeois gentilhomme ?",
+    "r": "Les passages les plus étudiés sont l’ouverture de l’acte I, scène 1, où les maîtres parlent de Jourdain ; la leçon de philosophie de l’acte II, qui contient la prose ; la demande de Cléonte à l’acte III, scène 12 ; et la cérémonie turque de l’acte IV, avec le muphti et son refrain."
+   }
+  ]
+ }
+}

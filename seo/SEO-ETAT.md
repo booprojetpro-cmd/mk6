@@ -6,16 +6,20 @@ Plan, objectifs et calcul à rebours : [PLAN.md](PLAN.md). Règles des agents : 
 ## Objectif
 1 000 €/mois venant de Google et des IA en juin 2027. Il faut environ 25 000 visites SEO par mois, soit environ 30 pages « tête » et 400 pages de longue traîne en top 5 (voir le calcul dans PLAN.md).
 
-## Où en est-on (dernière mise à jour : 20/12/2026)
+## Où en est-on (dernière mise à jour : 20/12/2026, fin de soirée)
 
 | Vague | Commit | Contenu |
 |---|---|---|
 | 0 | 8792bd0 | 829 hubs livres enrichis avec des données mesurées sur le texte ; page bac 2027 ; 5 listes ; 4 études (Dataset CC BY) ; À propos ; charte éditoriale ; sitemaps par type ; robots.txt qui ouvre l'accès aux robots IA ; llms.txt ; vignettes WebP |
 | 1a | 234da1c | On ne badine pas avec l'amour (12 fiches) ; Cahier de Douai (recueil et 22 poèmes) |
 | 1b | c3a5c43 | Fiches bac : La Boétie, Fontenelle, Graffigny (hors catalogue), Le Menteur (hors catalogue), Thérèse Raquin, Pot-Bouille, Candide ; textes sources des Fables et des Fleurs du mal |
-| 1c | à faire | 245 fables de La Fontaine (agents en cours le 20/12) ; 127 poèmes des Fleurs du mal |
+| 1c | 3df238e | 245 fables de La Fontaine ; gabarit corrigé après l'évaluation qualité (6,3/10) : fiche d'identité, sommaire, vers numérotés, fautes et doublons |
+| 1d | 928450b | 127 poèmes des Fleurs du mal ; Le Cid, Dom Juan, Les Fourberies de Scapin, Phèdre ; fiches bac enrichies (grammaire, ouverture, citations attribuées) ; ressources profs/CDI + 22 lecteurs audio intégrables |
 
-Environ 1 130 pages publiées ; verifier_seo : 0 erreur.
+1 554 pages publiées, 407 fiches de contenu validées ; verifier_seo : 0 erreur. IndexNow : tout le site soumis le 20/12 (1 392 URL, réponse 200), puis les nouveautés.
+
+### En cours à la fin de la session du 20/12
+Agents lancés (résultat à intégrer dans la vague 1e) : Le Bourgeois gentilhomme (192), Le Malade imaginaire (193), Andromaque (179), Le Misanthrope (188), Cyrano de Bergerac (183), Le Dernier Jour d'un condamné (338), Le Médecin malgré lui (194), Le Jeu de l'amour et du hasard (195), Boule de suif (521), Pierre et Jean (305). Modèle de mission des agents : `seo/MISSION-OEUVRE.txt` (remplacer __ID__, __TITRE__, __AUTEUR__).
 
 ## Chaîne de production (toujours dans cet ordre)
 1. `seo-venv/bin/python outils/extraire_textes.py`, puis `texte.py` et `donnees.py` (uniquement si les PDF changent)
@@ -28,13 +32,19 @@ Environ 1 130 pages publiées ; verifier_seo : 0 erreur.
 Clone de travail : `~/Desktop/Éditions Promet/mk6-seo` (sparse, sans audio/). Cache hors repo : `~/Desktop/Éditions Promet/seo-cache/`.
 
 ## Prochaines étapes
-1. Vague 1c : fables, puis Fleurs du mal → générer, vérifier, pousser, IndexNow.
-2. Lire le rapport de l'évaluateur qualité. Si la note est inférieure à 8/10, corriger le gabarit avant de produire en masse.
-3. Régénérer `seo/mots-cles.csv` (relance wiki et suggest terminées) et fixer les niveaux A/B/C.
-4. Reste du niveau A : fiches complètes pour les ~100 œuvres les plus demandées du catalogue.
-5. Bac 2028 : Poèmes saturniens (Verlaine, hors catalogue, Wikisource).
-6. Pages notions et méthode (explication linéaire, dissertation, registres…) ; page ressources profs/CDI ; widget audio intégrable.
-7. Niveaux B puis C.
+1. Vague 1e : intégrer les 10 fiches en cours (vérifier, générer, pousser), puis continuer le niveau A dans l'ordre de `seo/mots-cles.csv` (colonne niveau = A). Privilégier les œuvres de moins de 60 000 mots ; pour les romans longs (Les Misérables, Monte-Cristo…), découper la lecture par tranches de chapitres (`preparer_agent.py <id> "<titre>" a b`) et produire des notes avant la fiche (méthode Pot-Bouille).
+2. Le Horla (70) : le PDF bibebook a perdu les lettrines → prendre le texte sur Wikisource (`seo/sources/oeuvres/70.txt`) avant de rédiger.
+3. Nouvelle évaluation qualité sur un échantillon (fable, poème Baudelaire, Le Cid, Candide résumé) : objectif ≥ 8/10.
+4. Bac 2028 : Poèmes saturniens (Verlaine, Wikisource, hors catalogue).
+5. Guides de méthode (explication linéaire, dissertation, commentaire) et pages notions.
+6. Niveaux B puis C.
+
+## Leçons apprises (à respecter)
+- Toujours relire les numéros de vers : la page numérote comme les éditions (dédicaces, sous-titres en capitales et chiffres romains exclus ; au théâtre, les noms des personnages exclus).
+- Les textes Wikisource contiennent des scories (renvois vers d'autres fables, clés de tri, numéros collés au titre) : `recueil_wikisource.py --nettoyer <recueil>`.
+- Les poèmes dont le titre est le premier vers (« … ») : le vers doit rester dans le texte.
+- Au théâtre, la numérotation des scènes de nos éditions diffère parfois des éditions scolaires (Scapin, la galère = II, 7 en classe ; Dom Juan, les paysannes = II, 4) : le dire dans la fiche.
+- Ne jamais committer pendant qu'un agent modifie une fiche : une fiche modifiée et pas encore revalidée disparaît du site à la génération. Lancer `verifier_contenu.py` sur tout avant `seo.py`.
 
 ## Indicateurs à suivre chaque mois
 - Search Console : clics, impressions, pages indexées, 20 premières requêtes (export à demander à Oscar).

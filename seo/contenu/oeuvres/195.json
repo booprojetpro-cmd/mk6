@@ -1,0 +1,789 @@
+{
+ "id": 195,
+ "titre_court": "Le Jeu de l’amour et du hasard",
+ "genre": "comédie en trois actes et en prose",
+ "date": "1730",
+ "reponse_directe": "Le Jeu de l’amour et du hasard est une comédie en trois actes de Marivaux, créée en 1730. Silvia et Dorante, promis l’un à l’autre sans se connaître, se déguisent chacun en domestique pour observer l’autre. Le hasard les rend amoureux malgré le déguisement, et la pièce s’achève sur une double union.",
+ "resume_court": "Dans la maison de monsieur Orgon, Silvia craint le mari qu’on lui destine. Son père l’autorise à échanger son rôle avec Lisette, sa femme de chambre. Dorante arrive de son côté sous l’habit de son valet, rebaptisé Bourguignon. Les maîtres s’éprennent de ceux qu’ils croient des domestiques, les valets jouent aux maîtres. Dorante avoue d’abord qui il est, puis offre sa main à celle qu’il prend pour une suivante : Silvia peut alors se dévoiler.",
+ "resume": [
+  "La scène est à Paris, dans la maison de monsieur Orgon. Celui-ci veut marier sa fille Silvia à Dorante, le fils d’un vieil ami, que ni l’un ni l’autre n’ont jamais vu. Silvia redoute d’avance le mariage. Elle explique à sa femme de chambre Lisette qu’un homme se montre aimable au-dehors et change de visage chez lui : Ergaste, Léandre et Tersandre passent pour les meilleures gens du monde auprès de leurs amis et sont, chez eux, des maris sombres, glacés ou brutaux. Orgon entre, laisse à sa fille toute liberté de refuser Dorante, et annonce qu’il arrive aujourd’hui. Silvia lui demande alors une grâce : voir Dorante sans être connue, en prenant la place de Lisette pendant que Lisette prendra la sienne. Orgon accepte, intrigué de ce qui peut en sortir.",
+  "Il révèle à son fils Mario le contenu d’une lettre du père de Dorante : Dorante a eu la même idée et viendra d’abord sous la figure de son valet, qui jouera le maître. Orgon et Mario décident de ne rien dire à Silvia et de laisser les deux jeunes gens se tromper. Le faux valet se présente sous le nom de Bourguignon ; Mario lui fait tutoyer Lisette, c’est-à-dire Silvia. Restés seuls à l’acte I, scène 7, Silvia et Dorante s’étonnent l’un de l’autre : chacun trouve à l’autre trop de distinction pour son état, et chacun a juré de n’épouser que quelqu’un de condition. Arlequin, le vrai valet, entre ensuite en monsieur, avec des manières de cuisine que Dorante lui reproche aussitôt.",
+  "À l’acte II, Lisette, en dame, rapporte à Orgon que le faux Dorante commence à l’aimer ; Orgon lui permet de l’épouser si elle l’y amène. Arlequin lui fait sa cour, et l’on échange de part et d’autre des serments d’amour. Silvia, qui a besoin de parler à sa femme de chambre, la querelle : Lisette soupçonne qu’elle s’intéresse à Bourguignon, et Silvia s’emporte, ce qui trahit son trouble. Resté seul avec elle, Dorante lui déclare son amour ; elle répond qu’elle ne le hait ni ne l’aime, puis le laisse se mettre à genoux sous les yeux d’Orgon et de Mario, qui ne disent rien. Silvia se défend mal devant eux. À la fin de l’acte, Dorante, qui juge qu’il doit arrêter cette situation, avoue à cette Lisette qu’il est Dorante et que son valet fait le maître. Silvia lui cache qui elle est : elle vient de comprendre ce qu’elle éprouve. Elle prévient son frère et son père, et leur demande de la laisser aller jusqu’au bout.",
+  "À l’acte III, Arlequin supplie Dorante de le laisser épouser la fille d’Orgon, et Dorante menace de le dénoncer. Mario joue le rival jaloux pour pousser Dorante à bout. Silvia raconte à Orgon et à Mario qu’elle attend que Dorante lui offre sa main alors qu’il la croit suivante : elle veut qu’il fasse ce sacrifice. Elle laisse aussi Lisette s’occuper d’Arlequin. Lisette et Arlequin se dévoilent l’un à l’autre : elle est femme de chambre, lui valet, et ils décident de se pardonner et de se taire. Arlequin laisse croire à Dorante que la fille d’Orgon, informée de sa condition, accepte de l’épouser. Dorante, persuadé que Mario est aimé de Lisette et que la situation ne peut plus durer, décide de partir en laissant un billet à Orgon. Silvia tente de le retenir, puis lui avoue ce qu’elle ressent à mots couverts. Dorante répond qu’il lui donne son cœur et sa main malgré la distance qui les sépare.",
+  "Silvia se découvre alors, devant son père, son frère, Lisette et Arlequin. Orgon montre à Dorante la lettre de son propre père, qui l’avait averti de la ruse. Dorante remercie Mario de la colère qu’il lui a causée. Arlequin, qui a perdu sa fausse dignité de maître, console Lisette de la perte de son rang : sa dot valait mieux qu’elle, mais maintenant elle vaut mieux que sa dot. Les deux couples sont formés, celui des maîtres et celui des valets."
+ ],
+ "chapitres": [
+  {
+   "titre": "Acte I, scène 1 — Silvia et Lisette : la peur du mariage (Silvia, Lisette)",
+   "resume": "Silvia reproche à Lisette d’avoir assuré son père qu’elle se réjouissait d’être mariée. Lisette vante le futur, aimable et bien fait ; Silvia s’en méfie, car un bel homme est souvent fat. Elle ne demande qu’un bon caractère et cite Ergaste, Léandre et Tersandre, maris doux dehors, glacés ou brutaux chez eux. Lisette conclut qu’un mari reste un mari. La scène installe la peur du mariage qui motivera tout le déguisement.",
+   "citation": "Un mari, c’est un mari ; vous ne deviez pas finir par ce mot-là ; il me raccommode avec tout le reste."
+  },
+  {
+   "titre": "Acte I, scène 2 — Orgon accorde le déguisement (Monsieur Orgon, Silvia, Lisette)",
+   "resume": "Orgon annonce que Dorante arrive aujourd’hui. Devant l’air triste de sa fille, Lisette résume maladroitement leur conversation sur les maris ; Orgon déclare que Silvia et Dorante auront la liberté de se refuser. Silvia propose de se faire passer pour Lisette afin d’observer Dorante. Orgon, qui devine « quelque chose de bien singulier », accepte. Lisette se prête au jeu avec gourmandise et prend déjà des airs de dame.",
+   "citation": "Si Dorante ne te convient point, tu n’as qu’à le dire, il repart ; si tu ne lui convenais pas, il repart de même."
+  },
+  {
+   "titre": "Acte I, scène 3 — Mario félicite sa sœur (Mario, Monsieur Orgon, Silvia)",
+   "resume": "Mario entre en félicitant Silvia de la nouvelle : on va voir son amant. Silvia, qui n’a pas le temps de s’arrêter, répond qu’elle a des affaires sérieuses et que son père les lui expliquera. Cette très brève scène sert de passage : elle écarte Silvia pour laisser Orgon seul avec son fils, à qui il va confier le secret de la lettre."
+  },
+  {
+   "titre": "Acte I, scène 4 — La lettre du père de Dorante (Monsieur Orgon, Mario)",
+   "resume": "Orgon lit à Mario la lettre du père de Dorante : son fils, par délicatesse, veut arriver sous l’habit de son valet, qui jouera le maître, afin de saisir quelques traits du caractère de sa future. Orgon ajoute que Silvia lui a demandé la même comédie. Mario conseille de ne rien changer, curieux de savoir si le cœur des deux jeunes gens les avertira de leur valeur. Le public sait ainsi plus que les personnages."
+  },
+  {
+   "titre": "Acte I, scène 5 — Silvia en femme de chambre (Silvia, Monsieur Orgon, Mario)",
+   "resume": "Silvia reparaît en tablier et demande à son frère comment elle se trouve. Mario la taquine : elle pourrait bien lui prendre Dorante en plus de son valet. Silvia avoue qu’elle ne serait pas fâchée de plaire sous ce personnage, pour « subjuguer sa raison », et compte faire du valet l’historien de son maître. Un valet annonce l’arrivée d’un domestique, suivi d’un crocheteur chargé d’une valise."
+  },
+  {
+   "titre": "Acte I, scène 6 — Arrivée de Bourguignon (Dorante en valet, Monsieur Orgon, Silvia, Mario)",
+   "resume": "Dorante, habillé en valet, se présente à Orgon. Silvia le trouve bienvenu, Mario se moque de leur style trop cérémonieux et les force à se tutoyer. Le faux valet se dit Bourguignon. Mario annonce qu’il est lui-même amoureux de Lisette et ne veut pas que Bourguignon aille sur ses brisées ; Silvia répond qu’elle veut que Bourguignon l’aime. Orgon emmène son fils et charge Lisette de montrer l’appartement au valet. Le jeu de masques commence."
+  },
+  {
+   "titre": "Acte I, scène 7 — Première conversation de Silvia et Dorante (Silvia, Dorante)",
+   "resume": "Seuls, Silvia et Dorante se parlent en apartés : chacun s’étonne de la distinction de l’autre. Dorante dit à Lisette qu’il n’était pas venu lui dire des douceurs ; elle lui propose de n’être que bons amis. Elle affirme qu’on lui a prédit un mari de condition ; lui répond qu’il a juré de n’aimer sérieusement qu’une fille de condition. Ils veulent s’en aller et restent. Dorante désigne enfin son maître qui arrive.",
+   "citation": "on m’a prédit que je n’épouserais jamais qu’un homme de condition"
+  },
+  {
+   "titre": "Acte I, scène 8 — Arlequin fait le maître (Dorante, Silvia, Arlequin)",
+   "resume": "Arlequin entre en monsieur, et parle d’épouser avec une bagatelle de cérémonie. Silvia, qu’Arlequin prend pour la soubrette, se moque de lui avec politesse : « Je vous trouve… plaisant ». Il lui fait déjà la cour. Silvia remarque en aparté qu’aucun de ces deux hommes n’est à sa place. Le contraste entre la finesse de Bourguignon et la balourdise d’Arlequin lui fait sentir que les rôles ne correspondent pas aux personnes.",
+   "citation": "Que le sort est bizarre ! aucun de ces deux hommes n’est à sa place."
+  },
+  {
+   "titre": "Acte I, scène 9 — Dorante réprimande Arlequin (Dorante, Arlequin)",
+   "resume": "Arlequin est ravi de son début et se vante déjà de plaire à la soubrette. Dorante, furieux, le traite de butor : il lui avait promis de laisser ses façons de parler sottes et triviales et d’être sérieux. Arlequin répond qu’il donnera dans le mélancolique et pleurera s’il le faut. Dorante avoue qu’il ne sait plus où il en est : l’aventure l’étourdit. L’arrivée d’Orgon coupe court à la scène."
+  },
+  {
+   "titre": "Acte I, scène 10 — Orgon accueille le faux maître (Monsieur Orgon, Dorante, Arlequin)",
+   "resume": "Orgon reçoit Arlequin avec mille excuses, et celui-ci répond en jouant sur les mots : « il n’en faut qu’un, quand on n’a fait qu’une faute ». Il parle de boire et se montre aussitôt gourmand. Orgon fait servir un rafraîchissement et recommande à Bourguignon de prendre soin de lui. Arlequin ajoute que le gaillard est gourmet et boira du meilleur. L’acte se ferme sur cette plaisanterie de valet."
+  },
+  {
+   "titre": "Acte II, scène 1 — Lisette prévient Orgon (Lisette, Monsieur Orgon)",
+   "resume": "Lisette, qui tient le rôle de la maîtresse, avertit Orgon : si on ne met pas ordre à ce qui arrive, le faux Dorante n’aura plus de cœur à donner à sa fille, car il s’éprend d’elle. Orgon rit et lui permet de l’épouser, si elle le peut. Il lui interdit de rebuter son prétendu et lui demande de soupçonner Bourguignon de prévenir Silvia contre son maître. Lisette remarque que Silvia rougit quand le valet la regarde."
+  },
+  {
+   "titre": "Acte II, scène 2 — Orgon laisse les amoureux (Lisette, Arlequin, Monsieur Orgon)",
+   "resume": "Arlequin cherche Lisette et salue « cher beau-père, ou peu s’en faut ». Orgon les laisse ensemble, convaincu qu’il est bon qu’ils s’aiment un peu avant de se marier. Arlequin répond qu’il pourrait faire les deux besognes à la fois. La scène sert d’enchaînement : elle met Lisette et Arlequin face à face pour leur dialogue amoureux de la scène suivante."
+  },
+  {
+   "titre": "Acte II, scène 3 — Arlequin fait sa cour à Lisette (Lisette, Arlequin)",
+   "resume": "Lisette doute que l’amour d’Arlequin soit déjà grand ; il répond que son premier coup d’œil l’a fait naître, le deuxième lui a donné des forces et le troisième l’a rendu grand garçon. Il lui fait donner sa main, qu’il baise : cela le réjouit comme du vin délicieux. La scène oppose le langage précieux de Lisette à la gourmandise d’Arlequin, dont les images se rapportent toujours à la table et au vin."
+  },
+  {
+   "titre": "Acte II, scène 4 — Dorante veut parler à son valet (Dorante, Arlequin, Lisette)",
+   "resume": "Dorante interrompt le tête-à-tête et demande un moment à Arlequin. Celui-ci refuse d’abord, puis s’éloigne avec lui. Dorante lui glisse tout bas de ne pas se livrer et de paraître sérieux et rêveur. Arlequin, offensé qu’on le traite d’impertinent, répond sur le même ton à voix basse. Une note de l’édition indique que l’acteur qui joue Dorante donne ici un coup de pied dans le derrière à son valet pendant que Lisette ne les voit pas."
+  },
+  {
+   "titre": "Acte II, scène 5 — Aveu mutuel d’Arlequin et de Lisette (Arlequin, Lisette)",
+   "resume": "Arlequin demande à Lisette quand son amour tiendra compagnie au sien. Elle finit par dire « je vous aime » et il en perd presque la tête. Ils se jurent de s’aimer toujours, quelles que soient les fautes d’orthographe qu’elle fera sur son compte. Il se met à genoux, puis Lisette lui demande de se lever. C’est la version bouffonne de la déclaration que Silvia et Dorante n’osent pas encore faire.",
+   "citation": "Quel insatiable ! Eh bien, monsieur, je vous aime."
+  },
+  {
+   "titre": "Acte II, scène 6 — Silvia interrompt le couple (Lisette, Arlequin, Silvia)",
+   "resume": "Silvia vient parler à sa maîtresse supposée. Arlequin la renvoie comme une servante importune ; Silvia insiste, et dit à part « Ah le vilain homme ! ». Lisette, tenue de jouer son rôle, demande à Arlequin de les laisser un moment. Il s’en va en maugréant contre les sottes gens que sont les gens. La scène renverse les rôles : Silvia obéit aux ordres de sa propre femme de chambre."
+  },
+  {
+   "titre": "Acte II, scène 7 — Silvia et Lisette se querellent (Silvia, Lisette)",
+   "resume": "Silvia se plaint de n’avoir pas été délivrée d’Arlequin et refuse d’épouser un homme qu’elle n’a vu qu’un instant. Lisette lui rappelle qu’Orgon a défendu de rebuter le prétendu, puis insinue que Bourguignon l’a prévenue contre son maître. Silvia le défend avec une colère disproportionnée et s’effraie qu’on y voie quelque finesse. Elle finit en larmes d’indignation. Lisette a deviné ce que sa maîtresse n’ose pas s’avouer."
+  },
+  {
+   "titre": "Acte II, scène 8 — Silvia seule devant son trouble (Silvia)",
+   "resume": "Silvia, restée seule, reprend son souffle et se plaint des domestiques, qui « dégradent » ceux dont ils parlent. Elle s’efforce d’écarter l’idée que la suivante a fait naître en elle. Voici Bourguignon, cet objet en question pour lequel elle s’emporte ; elle se dit que ce n’est pas sa faute. Cet aparté montre que la distance sociale la gêne plus qu’elle ne le dit."
+  },
+  {
+   "titre": "Acte II, scène 9 — « Ni toi non plus » : Silvia et Bourguignon (Dorante, Silvia)",
+   "resume": "Dorante se plaint de Lisette, qui lui demande de ne plus la tutoyer, puis le tutoie elle-même. Elle déclare qu’elle ne le hait ni ne l’aime ; il répond que son malheur est inconcevable. Il avoue qu’il n’a pris qu’un prétexte pour la voir et lui demande de lui répéter cent fois qu’elle ne l’aimera pas. Il se jette à genoux au moment où Orgon et Mario entrent sans rien dire.",
+   "citation": "je ne te hais, ni ne t’aime, ni ne t’aimerai"
+  },
+  {
+   "titre": "Acte II, scène 10 — Orgon et Mario surprennent le couple (Monsieur Orgon, Mario, Silvia, Dorante)",
+   "resume": "Silvia supplie Dorante de se lever : il peut venir quelqu’un. Elle lui dit qu’elle ne le hait point, qu’elle l’aimerait si elle pouvait. Orgon s’approche et dit qu’il est bien dommage de les interrompre. Silvia, embarrassée, se défend de pouvoir empêcher ce garçon de se mettre à genoux. Orgon renvoie Dorante en l’invitant à parler de son maître avec plus de ménagement."
+  },
+  {
+   "titre": "Acte II, scène 11 — Silvia se défend (Silvia, Monsieur Orgon, Mario)",
+   "resume": "Orgon et Mario font parler Silvia : son aversion pour Dorante vient-elle de son valet ? Elle s’emporte contre chaque insinuation et jure qu’elle est seulement « équitable ». Mario fait remarquer qu’elle a dit « volontiers » à Bourguignon pour le faire lever. Silvia, agacée, demande quand finira la comédie qu’on lui joue. Orgon lui demande de ne pas se déterminer avant d’avoir connu Dorante. Elle sort le cœur serré."
+  },
+  {
+   "titre": "Acte II, scène 12 — « C’est moi qui suis Dorante » (Silvia, Dorante)",
+   "resume": "Resté seul avec Silvia, Dorante l’arrête et lui promet une confidence. Il lui avoue qu’il l’aime, puis révèle que le Dorante qui est avec la maîtresse n’est qu’un valet et que lui est Dorante. Il dit qu’il hait la maîtresse et aime la suivante. Silvia, à part, ne se découvre pas : elle comprend qu’elle est amoureuse, promet de l’aider à se tirer d’affaire et reste dans son rôle.",
+   "citation": "Ah ! je vois clair dans mon cœur."
+  },
+  {
+   "titre": "Acte II, scène 13 — Silvia confie son secret à Mario (Silvia, Mario)",
+   "resume": "Mario vient réconforter sa sœur. Elle lui annonce que Bourguignon est Dorante, mais Mario ne comprend rien à son agitation. Elle l’entraîne trouver leur père et lui demande de feindre de l’aimer, elle, la prétendue Lisette, en gardant le secret. Mario, qui ne comprend rien, espère qu’elle n’extravague pas. Le deuxième acte se clôt sur cette promesse d’un nouveau coup de théâtre."
+  },
+  {
+   "titre": "Acte III, scène 1 — Arlequin supplie Dorante (Dorante, Arlequin)",
+   "resume": "Arlequin, qui refuse d’abandonner son rôle, supplie Dorante de ne pas gêner son « bonheur » et de le laisser épouser la fille d’Orgon. Dorante le traite de misérable et de maraud. Arlequin répond qu’il ne se refuse pas aux coups de bâton, mais qu’il veut en mériter davantage. Dorante lui interdit de tromper un honnête homme et menace de le chasser. Arlequin part prévenir la jeune personne qu’il est valet."
+  },
+  {
+   "titre": "Acte III, scène 2 — Mario éprouve Bourguignon (Dorante, Mario)",
+   "resume": "Resté seul, Dorante désire revoir Lisette. Mario l’arrête et l’interroge sur son amour pour la soubrette. Il lui défend de lui parler davantage, car il lui déplaît d’avoir Bourguignon pour rival, et se présente comme amoureux sérieux. Dorante, qui prétend n’imiter personne, répond avec une politesse piquante. Mario lui dit que sa livrée n’est pas faite pour lutter contre lui."
+  },
+  {
+   "titre": "Acte III, scène 3 — Mario, Silvia et Dorante : un triangle comique (Silvia, Dorante, Mario)",
+   "resume": "Silvia entre et trouve Mario ému. Dorante lui dit que Mario l’aime et lui défend de l’aimer. Silvia répond qu’il lui défend de paraître aimable ; Mario veut qu’il se taise. Dorante, qui souffre, demande à Lisette si elle a de l’inclination pour Mario : elle répond qu’on n’aura pas besoin de le lui défendre. Mario le renvoie ; Dorante sort en lui disant qu’elle ne lui avait pas dit cet amour-là. C’est une scène de jalousie jouée pour rire."
+  },
+  {
+   "titre": "Acte III, scène 4 — Silvia expose son plan (Monsieur Orgon, Mario, Silvia)",
+   "resume": "Mario rit de la colère de Dorante. Silvia explique à son père qu’elle espère que Dorante ira jusqu’à lui offrir sa main alors qu’il la croit suivante. Elle devine ses scrupules : il pense chagriner son père et trahir sa fortune et sa naissance. Elle veut arracher sa victoire, et non la recevoir. Orgon et Mario relèvent son amour-propre de femme.",
+   "citation": "je veux un combat entre l’amour et la raison."
+  },
+  {
+   "titre": "Acte III, scène 5 — Lisette obtient Dorante (Monsieur Orgon, Silvia, Mario, Lisette)",
+   "resume": "Lisette rappelle à Orgon qu’il lui a abandonné la tête de Dorante. Elle demande si Silvia le lui cède. Silvia le lui donne, Orgon et Mario y consentent. Orgon met pourtant une restriction : que Lisette lui dise « un peu » qui elle est, pour disculper la maison de ce qui arrivera. Lisette répond que, si elle le lui dit un peu, il le saura tout à fait. Elle voit venir Arlequin."
+  },
+  {
+   "titre": "Acte III, scène 6 — Lisette et Arlequin se dévoilent (Lisette, Arlequin)",
+   "resume": "Arlequin prépare Lisette à une mauvaise nouvelle : il ressemble à un louis d’or faux. Il avoue être un soldat d’antichambre, dont Dorante est le capitaine. Lisette, d’abord indignée, éclate de rire, lui apprend qu’elle est la coiffeuse de madame et lui demande s’il l’aime encore. Ils décident de ne rien dire à Dorante et de laisser la comédie aller son train. La scène boucle le couple des valets, qui s’avouent leurs fausses identités par le rire.",
+   "citation": "Touche là, Arlequin ; je suis prise pour dupe."
+  },
+  {
+   "titre": "Acte III, scène 7 — Arlequin raconte à Dorante (Dorante, Arlequin)",
+   "resume": "Dorante demande à Arlequin s’il a dit la vérité à Lisette. Arlequin répond que oui : quand il a dit son nom et son habit, elle lui a répondu que chacun a son nom et son habit. Dorante, incrédule, menace d’avertir Orgon ; Arlequin s’en moque et tient Orgon pour un brave homme. Il recommande Bourguignon à Silvia, qui arrive, et sort. Il laisse croire que la fille d’Orgon l’épouse en connaissance de cause."
+  },
+  {
+   "titre": "Acte III, scène 8 — Dorante veut partir, Silvia le retient (Dorante, Silvia)",
+   "resume": "Dorante, persuadé que Mario est aimé de Lisette, annonce à Silvia qu’il va partir en laissant un billet à Orgon. Elle désapprouve : « Partir ! ce n’est pas là mon compte », dit-elle à part. Il revient sur ses pas. Elle lui demande de lui cacher son amour, puisqu’elle ne s’en remettrait pas. Dorante lui offre son cœur et sa main malgré la distance sociale. Silvia lui demande de répéter qu’il ne changera jamais.",
+   "citation": "Il n’est ni rang, ni naissance, ni fortune qui ne disparaisse devant une âme comme la tienne."
+  },
+  {
+   "titre": "Acte III, scène 9 — Dénouement : tous réunis (Monsieur Orgon, Silvia, Dorante, Lisette, Arlequin, Mario)",
+   "resume": "Silvia appelle son père : elle obéit avec joie, car elle sait désormais que Dorante l’aime. Dorante comprend la ruse. Orgon lui montre la lettre qui l’avertissait. Dorante remercie Mario de lui avoir fait sentir la jalousie. Arlequin console Lisette de la perte de son rang : il lui reste, et ils se valent. La pièce se termine par la réplique d’Arlequin.",
+   "citation": "Allons, saute, marquis !"
+  }
+ ],
+ "personnages_intro": "Six personnages font marcher l’intrigue : deux jeunes maîtres, deux domestiques, le père et le frère de Silvia. Chacun joue un rôle qui n’est pas le sien pendant presque toute la pièce, et leurs noms sont ceux du texte. Ergaste, Léandre et Tersandre, simples exemples de maris cités par Silvia, ne paraissent jamais.",
+ "personnages": [
+  {
+   "nom": "Silvia",
+   "role": "fille de monsieur Orgon, promise à Dorante",
+   "description": "Silvia craint le mariage parce qu’elle sait qu’un homme montre un visage aimable dehors et un autre chez lui. Dès l’acte I, scène 1, elle cite Ergaste, Léandre et Tersandre, et déclare ne demander qu’un bon caractère. Pour juger Dorante sans qu’il le sache, elle échange son rôle avec Lisette et devient la suivante. Elle est vive, fière et moqueuse ; sa raison se défend contre un sentiment qu’elle découvre à l’acte II, scène 12 : « Ah ! je vois clair dans mon cœur. » Elle cache alors son identité, laisse Dorante se compromettre et demande à son père, au prix d’un combat entre l’amour et la raison, de la laisser aller jusqu’au bout. Elle veut que Dorante l’épouse en la croyant servante, pour savoir s’il l’aime vraiment. Son orgueil la pousse à ne pas se laisser donner la victoire. À la dernière scène, elle se découvre et reçoit l’aveu qu’elle a provoqué.",
+   "citation": "Partir ! ce n’est pas là mon compte."
+  },
+  {
+   "nom": "Dorante",
+   "role": "fils d’un ami d’Orgon, promis à Silvia ; il se fait appeler Bourguignon",
+   "description": "Dorante arrive chez Orgon sous l’habit de son valet, qui joue le maître à sa place : il veut observer sa future avant de s’engager, par délicatesse selon la lettre de son père. Il se fait appeler Bourguignon. Poli, spirituel, il parle avec trop de distinction pour un valet, ce que remarque Mario à l’acte III, scène 2. Il tombe amoureux de la suivante, ce qui le désole : il croit aimer sous son rang. À l’acte II, scène 12, il avoue son identité à Lisette. À l’acte III, scène 8, il va jusqu’à lui offrir son cœur et sa main, au mépris des convenances. Il ne sait pas que Silvia le met à l’épreuve et que son stratagème lui revient en pleine face : il est « la dupe de son propre stratagème », dit Orgon. Son parcours est celui d’un jeune noble qui dépasse ses préjugés de naissance.",
+   "citation": "Il n’est ni rang, ni naissance, ni fortune qui ne disparaisse devant une âme comme la tienne."
+  },
+  {
+   "nom": "Lisette",
+   "role": "femme de chambre de Silvia",
+   "description": "Lisette est la suivante de Silvia. Elle parle avec bon sens, sans respect excessif, et se moque de la méfiance de sa maîtresse à l’acte I, scène 1. Quand elle prend la place de Silvia, elle joue son rôle de dame avec gourmandise : elle annonce à Orgon que Dorante n’aura bientôt plus de cœur à donner à sa fille, parce qu’il s’éprend d’elle. Elle devine avant Silvia ce que celle-ci éprouve, à l’acte II, scène 7, et la met mal à l’aise en insinuant un intérêt pour le valet. Pour Arlequin, elle est la fille d’Orgon ; elle lui répond avec une grâce étudiée avant de rire avec lui, à l’acte III, scène 6, quand tous deux avouent leur condition. Lisette est une soubrette, personnage de comédie : elle fait avancer l’action tout en parodiant les manières de sa maîtresse.",
+   "citation": "Un mari, c’est un mari ; vous ne deviez pas finir par ce mot-là ; il me raccommode avec tout le reste."
+  },
+  {
+   "nom": "Arlequin",
+   "role": "valet de Dorante, qui joue le maître",
+   "description": "Arlequin est le valet de Dorante, que celui-ci a chargé de jouer le maître. C’est un personnage de la comédie italienne, gourmand, bavard et naïf. Il ne maîtrise pas son rôle : il parle d’Orgon et de sa fille comme de « mon beau-père et ma femme, autant vaut » dès son entrée (acte I, scène 8) et décrit la cérémonie comme une bagatelle. Il s’éprend de Lisette, qu’il prend pour la fille d’Orgon, et lui promet son amour avec des images de table et de vin. À l’acte III, scène 6, il lui avoue sa condition avec plus de peur que de honte : il ressemble à un louis d’or faux. Sa franchise le sauve : Lisette l’accepte. Son bon sens de valet corrige les illusions de Dorante, et il résume le dénouement avec une formule drôle et juste : désormais, Lisette vaut mieux que sa dot.",
+   "citation": "Je ne me soucie pas de ce qui est possible, moi ; mais je vous aime comme un perdu"
+  },
+  {
+   "nom": "Monsieur Orgon",
+   "role": "père de Silvia et de Mario",
+   "description": "Monsieur Orgon est un père bienveillant, qui laisse à sa fille toute liberté de refuser Dorante : « tu n’as qu’à le dire, il repart ». Il accepte son déguisement dès l’acte I, scène 2 et garde le secret reçu du père de Dorante : il sait avant tous que les deux jeunes gens jouent le même rôle. Il dirige l’intrigue sans le montrer, en laissant les masques tomber d’eux-mêmes ; il interrompt les scènes d’amour au bon moment, comme à l’acte II, scène 10. Il se plaît à voir ce que le hasard fera des projets de chacun. Il donne à la pièce son ton de comédie douce : il rit avec ses enfants, jamais contre eux. Il présente la lettre qui explique tout à l’acte III, scène 9. Il incarne un pouvoir paternel qui n’impose pas et laisse choisir.",
+   "citation": "Eh bien, abuse. Va, dans ce monde, il faut être un peu trop bon pour l’être assez."
+  },
+  {
+   "nom": "Mario",
+   "role": "fils de monsieur Orgon, frère de Silvia",
+   "description": "Mario est le frère de Silvia. Il apprend le déguisement des deux jeunes gens par son père et choisit de laisser faire, curieux de savoir « si leur cœur ne les avertirait pas de ce qu’ils valent ». Il taquine sa sœur, oblige Bourguignon et Lisette à se tutoyer à l’acte I, scène 6, et prétend aimer Lisette pour mettre Dorante à l’épreuve à l’acte III, scène 2. Sa jalousie jouée provoque la jalousie véritable de Dorante, qui a besoin d’y voir clair dans son cœur. Mario n’est pas un personnage secondaire décoratif : il sert à Silvia de complice et d’aiguillon, et rend l’intrigue plus vive en multipliant les malentendus. Au dénouement, il demande pardon à Dorante de la colère où il l’a mis.",
+   "citation": "Je ne saurais empêcher qu’il ne t’aime, belle Lisette ; mais je ne veux pas qu’il te le dise."
+  },
+  {
+   "nom": "Ergaste, Léandre et Tersandre (maris cités par Silvia)",
+   "role": "hommes aimables au-dehors, maris sombres chez eux",
+   "description": "Ces trois noms sont ceux d’exemples cités par Silvia à l’acte I, scène 1, pour expliquer sa peur du mariage. Ergaste passe pour un « galant homme » avant de devenir, après son mariage, un visage « brutal, farouche » pour toute sa maison. Léandre est content en société, mais chez lui « une âme glacée, solitaire, inaccessible ». Tersandre vient de s’emporter contre sa femme et accueille Silvia les bras ouverts, « d’un air serein, dégagé », alors que sa femme est abattue. Aucun de ces trois maris n’apparaît, mais leur portrait structure la première scène : il montre ce que Silvia cherche chez Dorante et ce qu’elle redoute, un masque d’homme aimable. Le déguisement qu’elle choisit est la réponse à cette hantise : voir Dorante sans masque, avant le mariage.",
+   "citation": "Eh bien, chez lui, c’est un homme qui ne dit mot, qui ne rit ni qui ne gronde ; c’est une âme glacée, solitaire, inaccessible."
+  }
+ ],
+ "analyse_intro": "La pièce de Marivaux repose sur une expérience : que se passe-t-il quand deux jeunes gens se voient sans leur rang ? Les réponses tiennent à la peur du mariage, au double déguisement, à la place des domestiques et à une langue qui dit l’amour en le niant. Voici les questions que se posent le plus souvent les lecteurs, avec des réponses appuyées sur le texte.",
+ "themes": [
+  {
+   "titre": "De quoi parle Marivaux : l’amour peut-il naître sous un faux nom ?",
+   "texte": [
+    "Le sujet de la pièce est la naissance de l’amour. Silvia et Dorante, promis l’un à l’autre, ne veulent pas se marier sans se connaître ; leur déguisement leur donne l’occasion de se voir sans leur rang. L’amour naît alors là où ni l’un ni l’autre ne l’attendait : chacun s’éprend de ce qu’il croit un domestique. À l’acte I, scène 7, Dorante avoue à Lisette qu’il est « presque timide » devant elle, et Silvia, à part, s’avoue qu’elle l’écoute plus qu’elle ne devrait. Le titre associe le jeu, qui suppose des règles, et le hasard, qui les dérange.",
+    "Marivaux donne à ce hasard un air de nécessité. Les deux déguisements ne sont pas un caprice : ils sont dictés par la même prudence, et c’est cette symétrie qui trompe les héros. Quand Silvia se dit à elle-même « je vois clair dans mon cœur » (acte II, scène 12), l’amour a pris le dessus sur le projet. La suite de la pièce consiste à faire passer Dorante de l’aveu à la proposition de mariage, sans que Silvia se découvre : elle veut être aimée pour elle-même, sous un habit qui ne lui donne aucun avantage. L’amour naît donc de la parole et du regard, sans la fortune ni la famille."
+   ],
+   "citations": [
+    "Ah ! je vois clair dans mon cœur."
+   ]
+  },
+  {
+   "titre": "Pourquoi Silvia et Dorante se déguisent-ils tous les deux ?",
+   "texte": [
+    "Le déguisement répond à la peur de l’illusion. Silvia sait, par les exemples d’Ergaste, de Léandre et de Tersandre, qu’un homme peut cacher son vrai caractère. Elle veut donc voir Dorante avant qu’il ne se sache observé, et propose à son père de prendre la place de Lisette : « si je pouvais le voir, l’examiner un peu sans qu’il me connût ! » (acte I, scène 2). Dorante a le même projet, expliqué dans la lettre de son père : il veut « saisir quelques traits du caractère de notre future » (acte I, scène 4).",
+    "La pièce tire de ce double projet toute sa mécanique. Orgon et Mario connaissent les deux secrets, et le public aussi : chaque réplique de Silvia et de Dorante est donc lue deux fois, une fois par eux et une fois par nous. Cette ironie dramatique permet de rire de leurs maladresses et de sentir leur trouble. Elle donne aussi une réponse à la question du titre : si le hasard réunit les deux masques, ce n’est pas un hasard pur. Il a été préparé par les deux pères, par les deux jeunes gens, et par Orgon et Mario, qui laissent faire."
+   ],
+   "citations": [
+    "Dorante arrive ici aujourd’hui ; si je pouvais le voir, l’examiner un peu sans qu’il me connût !",
+    "il espère, dit-il, sous ce déguisement de peu de durée, saisir quelques traits du caractère de notre future"
+   ]
+  },
+  {
+   "titre": "La pièce critique-t-elle les différences de classe entre maîtres et valets ?",
+   "texte": [
+    "Le déguisement met les rangs en question. Dorante, valet d’emprunt, s’exprime avec une politesse que Mario remarque : « Vous avez le langage bien précieux pour un garçon de votre espèce » (acte III, scène 2). Silvia, dans un tablier, parle avec la même fierté qu’en robe. Marivaux suggère que la distinction est affaire de nature, pas de condition. À l’acte III, scène 8, Dorante déclare que « le mérite vaut bien la naissance » : il est prêt à épouser, croit-il, une servante.",
+    "En face, les vrais valets jouent à la dame et au monsieur, et la comédie y gagne un contrepoint. Arlequin fait le grand seigneur en parlant de son « beau-père » ; Lisette adopte les manières d’une femme du monde. Ils s’avouent pourtant leur condition à l’acte III, scène 6, et ils se choisissent. La pièce est plus tendre que subversive : elle n’abolit pas les rangs, car le dénouement unit chacun avec son égal. Mais elle montre que les préjugés de naissance cèdent devant le sentiment, au moins le temps d’une aventure."
+   ],
+   "citations": [
+    "Vous avez le langage bien précieux pour un garçon de votre espèce.",
+    "le mérite vaut bien la naissance"
+   ]
+  },
+  {
+   "titre": "Quelle morale tirer du dénouement ?",
+   "texte": [
+    "La pièce se termine bien : deux couples se forment, et la lettre qui révélait la ruse à Orgon rend tout le monde complice. On peut en tirer une morale en trois temps. Le sentiment vaut mieux que la prudence : Silvia et Dorante se méfiaient des maris trompeurs, et ils sont les premiers à se laisser prendre. L’amour demande du courage : Dorante accepte de s’engager malgré la distance qu’il croit voir entre lui et Silvia, et Silvia accepte de s’avouer vaincue. Enfin, le hasard n’est qu’un autre nom pour une préparation que les personnages ne voient pas.",
+    "Orgon, au milieu de la pièce, juge que Dorante est « la dupe de son propre stratagème ». La formule dit l’essentiel : en voulant observer l’autre, chacun s’est mis à découvert. Mario prédit dès l’acte II, scène 11 que Silvia épousera Dorante « et même avec inclination ». À la fin, Silvia a obtenu ce qu’elle voulait, la certitude d’être aimée sans son rang, et Dorante a gagné d’être aimé pour son seul mérite. Le dénouement dit que l’amour véritable s’éprouve à travers un masque, et que la raison ne le met à l’abri de rien."
+   ],
+   "citations": [
+    "Je ne suis pas fâché qu’il soit la dupe de son propre stratagème"
+   ]
+  },
+  {
+   "titre": "Pourquoi Silvia a-t-elle peur du mariage ?",
+   "texte": [
+    "La peur du mariage ouvre la pièce. Dans la première scène, Silvia reproche à Lisette d’avoir dit à son père qu’elle se réjouissait de se marier. Elle ne rejette pas l’amour, elle redoute l’homme que l’on ne connaît qu’au-dehors. Ses exemples tiennent en trois portraits : Ergaste, doux en société et « brutal, farouche » à la maison, Léandre « âme glacée, solitaire, inaccessible », Tersandre souriant juste après une dispute. Dans chacun, un masque d’amabilité cache le vrai caractère.",
+    "Cette crainte est aussi une réflexion sur la condition des femmes. Silvia n’a aucune garantie : une fois mariée, elle ne pourra plus revenir sur son choix. Orgon lui donne la liberté de refuser, mais elle doute que le refus soit si simple. D’où l’échange des rôles, qui lui permet d’observer sans s’engager. Cette peur est justifiée dans l’ironie de la pièce : Dorante, lui aussi, porte un masque en entrant chez Orgon. Silvia a donc raison de se méfier, mais le masque, ici, est une marque de sincérité."
+   ],
+   "citations": [
+    "Ergaste s’est marié ; sa femme, ses enfants, son domestique ne lui connaissent encore que ce visage-là, pendant qu’il promène partout ailleurs cette physionomie si aimable que nous lui voyons, et qui n’est qu’un masque qu’il prend au sortir de chez lui."
+   ]
+  },
+  {
+   "titre": "Quel est le style de Marivaux et que désigne le mot marivaudage ?",
+   "texte": [
+    "Le style de Marivaux tient à des dialogues rapides, faits de reprises, de reproches détournés et de demi-aveux. Ses personnages disent le contraire de ce qu’ils éprouvent, puis se reprennent. Silvia à l’acte II, scène 9 : « je ne te hais, ni ne t’aime, ni ne t’aimerai ». La triple négation sonne comme une promesse et comme une dénégation. Dorante lui répond : « Ni toi non plus ; tu me dis : je t’en prie ». Le dialogue avance par ces petites phrases qui se renvoient les mots.",
+    "Le mot marivaudage est né de ce style : on l’emploie pour désigner une conversation galante, subtile et un peu précieuse. Chez Marivaux, ce jeu n’est pas gratuit : il sert à montrer comment un sentiment avance sous les mots. Les apartés de Silvia, comme « Quel homme pour un valet ! » (acte I, scène 7), en sont la preuve : le spectateur entend ce que les personnages se cachent à eux-mêmes. À côté, les scènes d’Arlequin reposent sur la farce, avec des images de table, des jeux de mots et des gestes. Le mélange des deux registres, subtil et populaire, donne à la pièce son rythme."
+   ],
+   "citations": [
+    "je ne te hais, ni ne t’aime, ni ne t’aimerai",
+    "Quel homme pour un valet !"
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "texte": "Un mari, c’est un mari ; vous ne deviez pas finir par ce mot-là ; il me raccommode avec tout le reste.",
+   "chapitre": "Acte I, scène 1, Lisette",
+   "contexte": "Lisette répond au portrait de maris sombres que vient de faire Silvia. Sa réplique ramène la peur du mariage à une évidence et montre le bon sens de la suivante devant l’inquiétude de sa maîtresse."
+  },
+  {
+   "texte": "Eh bien, abuse. Va, dans ce monde, il faut être un peu trop bon pour l’être assez.",
+   "chapitre": "Acte I, scène 2, Monsieur Orgon",
+   "contexte": "Orgon répond à Silvia, qui craint d’abuser de ses bontés en demandant un déguisement. Il lui accorde sa demande sans la connaître. La maxime fait de lui un père qui préfère la confiance à l’autorité."
+  },
+  {
+   "texte": "Ils se donnent la comédie ; n’importe, mettons tout à profit, ce garçon-ci n’est pas sot, et je ne plains pas la soubrette qui l’aura.",
+   "chapitre": "Acte I, scène 7, Silvia",
+   "contexte": "Silvia, seule avec Bourguignon, devine que son père et son frère jouent à leur tour une comédie. Elle décide d’en profiter pour observer le valet. C’est le premier signe de son intérêt pour lui."
+  },
+  {
+   "texte": "Quelle espèce de suivante es-tu donc, avec ton air de princesse ?",
+   "chapitre": "Acte I, scène 7, Dorante",
+   "contexte": "Dorante, déguisé en valet, s’étonne de la distinction de la femme de chambre. La phrase dit sans le savoir la vérité : il parle à une jeune fille de condition. Elle fait sourire le public, qui connaît le secret."
+  },
+  {
+   "texte": "Que le sort est bizarre ! aucun de ces deux hommes n’est à sa place.",
+   "chapitre": "Acte I, scène 8, Silvia",
+   "contexte": "Après avoir vu Arlequin, Silvia constate à part que le faux maître et le faux valet ne ressemblent pas à leur rôle. Elle est la première à sentir que la naissance et l’esprit ne coïncident pas."
+  },
+  {
+   "texte": "je ne te hais, ni ne t’aime, ni ne t’aimerai",
+   "chapitre": "Acte II, scène 9, Silvia",
+   "contexte": "Silvia veut mettre fin à la passion de Bourguignon par une négation en trois temps. La phrase prouve le contraire de ce qu’elle dit : on ne répète pas un refus avec cette insistance si l’on est indifférente."
+  },
+  {
+   "texte": "Ah ! je vois clair dans mon cœur.",
+   "chapitre": "Acte II, scène 12, Silvia",
+   "contexte": "Silvia prononce cette phrase à part, au moment où Dorante lui dit qu’il est Dorante et non son valet. L’aveu de l’homme qu’elle aime éclaire d’un coup les troubles de la journée."
+  },
+  {
+   "texte": "Cachons-lui qui je suis…",
+   "chapitre": "Acte II, scène 12, Silvia",
+   "contexte": "Silvia vient d’apprendre l’identité de Dorante. Elle décide de ne pas dévoiler la sienne, car elle veut savoir s’il l’aimerait en la croyant servante. L’aparté engage la seconde partie de la pièce."
+  },
+  {
+   "texte": "je veux un combat entre l’amour et la raison.",
+   "chapitre": "Acte III, scène 4, Silvia",
+   "contexte": "Silvia explique à son père et à son frère qu’elle veut arracher sa victoire. Elle espère que Dorante lui proposera de l’épouser sous son déguisement. La phrase résume l’affrontement entre sentiment et prudence."
+  },
+  {
+   "texte": "Je ne suis pas fâché qu’il soit la dupe de son propre stratagème",
+   "chapitre": "Acte III, scène 4, Monsieur Orgon",
+   "contexte": "Orgon se réjouit de voir Dorante pris à son propre piège : en voulant observer Silvia sous un faux nom, il tombe amoureux d’elle. La formule donne la clé de la pièce, où chacun est dupe du jeu qu’il a imaginé."
+  },
+  {
+   "texte": "Partir ! ce n’est pas là mon compte.",
+   "chapitre": "Acte III, scène 8, Silvia",
+   "contexte": "Dorante vient d’annoncer qu’il va partir en laissant un billet. Silvia, qui dit tout bas sa réaction, révèle qu’elle ne peut supporter cette idée. Le ton est comique mais l’inquiétude est réelle."
+  },
+  {
+   "texte": "Il n’est ni rang, ni naissance, ni fortune qui ne disparaisse devant une âme comme la tienne.",
+   "chapitre": "Acte III, scène 8, Dorante",
+   "contexte": "Dorante déclare son amour à Silvia, qu’il croit suivante, et renonce à sa condition. Les trois termes du rang forment une énumération qui monte vers l’aveu. C’est l’aboutissement de l’épreuve que Silvia voulait lui faire subir."
+  },
+  {
+   "texte": "Avant notre connaissance, votre dot valait mieux que vous ; à présent, vous valez mieux que votre dot.",
+   "chapitre": "Acte III, scène 9, Arlequin",
+   "contexte": "Arlequin console Lisette, qui a perdu son rôle de fille d’Orgon. Son compliment est un jeu de mots sur la valeur d’une dot et d’une personne. Il achève la pièce sur un contrepoint comique à l’union des maîtres."
+  },
+  {
+   "texte": "Allons, saute, marquis !",
+   "chapitre": "Acte III, scène 9, Arlequin",
+   "contexte": "Dernier mot de la pièce, adressé à Lisette. Arlequin retourne un surnom noble en plaisanterie : la formule transforme en saut de joie l’affection entre valets, et clôt la comédie sur un éclat populaire."
+  }
+ ],
+ "explications": [
+  {
+   "slug": "acte-1-scene-1",
+   "titre": "Acte I, scène 1 : le portrait des maris (Silvia et Lisette)",
+   "extrait": "Silvia.\nTu ne sais ce que tu dis.\nDans le mariage, on a plus souvent affaire à l’homme raisonnable qu’à l’aimable homme ; en un mot, je ne lui demande qu’un bon caractère, et cela est plus difficile à trouver qu’on ne pense.\nOn loue beaucoup le sien ; mais qui est-ce qui a vécu avec lui ?\nLes hommes ne se contrefont-ils pas, surtout quand ils ont de l’esprit ?\nN’en ai-je pas vu moi, qui paraissaient avec leurs amis les meilleures gens du monde ?\nC’est la douceur, la raison, l’enjouement même, il n’y a pas jusqu’à leur physionomie qui ne soit garante de toutes les bonnes qualités qu’on leur trouve.\n« Monsieur un tel a l’air d’un galant homme, d’un homme bien raisonnable, disait-on tous les jours d’Ergaste. — Aussi l’est-il, répondait-on ; je l’ai répondu moi-même ; sa physionomie ne vous ment pas d’un mot. » Oui, fiez-vous-y à cette physionomie si douce, si prévenante, qui disparaît un quart d’heure après pour faire place à un visage sombre, brutal, farouche qui devient l’effroi de toute une maison !\nErgaste s’est marié ; sa femme, ses enfants, son domestique ne lui connaissent encore que ce visage-là, pendant qu’il promène partout ailleurs cette physionomie si aimable que nous lui voyons, et qui n’est qu’un masque qu’il prend au sortir de chez lui.\nLisette.\nQuel fantasque avec ces deux visages !\nSilvia.\nN’est-on pas content de Léandre quand on le voit ?\nEh bien, chez lui, c’est un homme qui ne dit mot, qui ne rit ni qui ne gronde ; c’est une âme glacée, solitaire, inaccessible.\nSa femme ne la connaît point, n’a point de commerce avec elle ; elle n’est mariée qu’avec une figure qui sort d’un cabinet, qui vient à table et qui fait expirer de langueur, de froid et d’ennui tout ce qui l’environne.\nN’est-ce pas là un mari bien amusant ?\nLisette.\nJe gèle au récit que vous m’en faites ; mais Tersandre, par exemple ?\nSilvia.\nOui, Tersandre ! Il venait l’autre jour de s’emporter contre sa femme ; j’arrive, on m’annonce, je vois un homme qui vient à moi les bras ouverts, d’un air serein, dégagé ; vous auriez dit qu’il sortait de la conversation la plus badine ; sa bouche et ses yeux riaient encore.\nLe fourbe ! Voilà ce que c’est que les hommes.\nQui est-ce qui croit que sa femme est à plaindre avec lui ?\nJe la trouvai tout abattue, le teint plombé, avec des yeux qui venaient de pleurer ; je la trouvai comme je serai peut-être ; voilà mon portrait à venir ; je vais du moins risquer d’en être une copie.\nElle me fit pitié, Lisette ; si j’allais te faire pitié aussi !\nCela est terrible ! qu’en dis-tu ?\nSonge à ce que c’est qu’un mari.\nLisette.\nUn mari, c’est un mari ; vous ne deviez pas finir par ce mot-là ; il me raccommode avec tout le reste.",
+   "situation": "Première scène de la pièce, chez monsieur Orgon, à Paris. Silvia vient de reprocher à Lisette d’avoir dit à son père qu’elle se réjouissait d’être mariée, puis elle a entendu l’éloge de son futur mari. L’extrait montre sa réponse : elle refuse de juger un homme sur son apparence et cite trois maris trompeurs, devant Lisette qui plaisante.",
+   "problematique": "Comment ce portrait de maris à double visage fait-il comprendre la méfiance de Silvia et annonce-t-il le motif du masque qui gouverne toute la pièce ?",
+   "mouvements": [
+    {
+     "titre": "Silvia pose sa thèse : l’apparence ne dit rien du caractère",
+     "lignes": "l. 1 à 8",
+     "analyse": [
+      "Silvia coupe la parole à Lisette par une pique : « Tu ne sais ce que tu dis. » (l. 1). Elle pose ensuite sa thèse en opposant « l’homme raisonnable » à « l’aimable homme » (l. 2). Les deux expressions ont presque les mêmes mots, mais la place de l’adjectif change tout : l’amabilité est une qualité de surface, la raison une qualité de fond. Silvia réduit ce qu’elle demande à une seule chose, « un bon caractère », et ajoute que c’est « plus difficile à trouver qu’on ne pense ».",
+      "Elle avance ensuite par questions : « mais qui est-ce qui a vécu avec lui ? » (l. 3), « Les hommes ne se contrefont-ils pas, surtout quand ils ont de l’esprit ? » (l. 4). Ces interrogations rhétoriques n’attendent pas de réponse ; elles imposent une évidence. L’énumération « la douceur, la raison, l’enjouement même » (l. 6) accumule les qualités que les hommes savent afficher. Silvia emploie le vocabulaire du témoin : la physionomie est « garante » des bonnes qualités, mais elle ne garantit rien.",
+      "Le discours rapporté de la ligne 7 donne la parole à l’opinion commune : « Monsieur un tel a l’air d’un galant homme ». Le mot « air » suffit à dire que la bonne réputation repose sur une apparence. Le portrait d’Ergaste se termine par la métaphore du masque, « n’est qu’un masque qu’il prend au sortir de chez lui » (l. 8). L’image annonce toute la pièce : des personnages vont porter, par jeu, le masque qu’elle dénonce ici."
+     ]
+    },
+    {
+     "titre": "Léandre ou l’ennui : la réplique comique de Lisette",
+     "lignes": "l. 9 à 14",
+     "analyse": [
+      "Lisette intervient par une exclamation brève, « Quel fantasque avec ces deux visages ! » (l. 9). Le mot « fantasque » et l’expression « deux visages » traduisent en langage de suivante la thèse de Silvia. Sa réplique soulage le ton et relance le discours de sa maîtresse, qui passe de l’hypocrite à l’indifférent.",
+      "Le portrait de Léandre est fait de négations : « un homme qui ne dit mot, qui ne rit ni qui ne gronde » (l. 11). Le vide est plus inquiétant que la colère. Silvia développe : il est « une âme glacée, solitaire, inaccessible » (l. 11), et sa femme n’est mariée qu’avec « une figure qui sort d’un cabinet » (l. 12). Le mot « figure » réduit l’homme à une apparence, tout en le séparant de sa femme. La gradation « de langueur, de froid et d’ennui » (l. 12) installe un champ lexical de la mort lente : les mots « expirer » et « glacée » le montrent.",
+      "La question finale, « N’est-ce pas là un mari bien amusant ? » (l. 13), est ironique. Silvia emploie ici l’antiphrase : amusant veut dire le contraire. La réplique de Lisette, « Je gèle au récit que vous m’en faites » (l. 14), prend le portrait au mot et l’exagère en plaisanterie. Elle transforme l’angoisse de Silvia en effet comique, sans nier son sérieux, et passe la parole à un troisième exemple."
+     ]
+    },
+    {
+     "titre": "Tersandre : de l’exemple à l’identification",
+     "lignes": "l. 15 à 24",
+     "analyse": [
+      "Le dernier portrait est le plus narratif et le plus chargé de sentiment. Silvia raconte une scène vue : Tersandre vient « de s’emporter contre sa femme », puis l’accueille « les bras ouverts, d’un air serein, dégagé » (l. 16). Le contraste entre la colère qui précède et le sourire qui suit se lit dans le détail « sa bouche et ses yeux riaient encore ». Le jugement tombe, bref, en exclamation : « Le fourbe ! » (l. 17), puis en généralisation, « Voilà ce que c’est que les hommes » (l. 18).",
+      "L’image de la femme abattue est précise et pathétique : « le teint plombé, avec des yeux qui venaient de pleurer » (l. 20). Silvia s’y reconnaît : « voilà mon portrait à venir ». Le futur devient une menace, et le mot « copie » assimile le mariage à un destin qu’on reproduit. Elle s’adresse à Lisette, « si j’allais te faire pitié aussi ! » (l. 21), puis conclut par un impératif, « Songe à ce que c’est qu’un mari » (l. 23).",
+      "La chute appartient à Lisette : « Un mari, c’est un mari ; vous ne deviez pas finir par ce mot-là ; il me raccommode avec tout le reste » (l. 24). La tautologie retourne l’argument. Pour la servante, le mariage est une promotion, pas un risque. Cette réplique rappelle que Silvia raisonne en fille de condition et que son inquiétude est un luxe. Elle annonce aussi la distance sociale dont toute la pièce va jouer."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la phrase « Les hommes ne se contrefont-ils pas, surtout quand ils ont de l’esprit ? » (l. 4).",
+    "Réponse : c’est une phrase interrogative totale, qui appelle oui ou non. Le sujet « Les hommes » est repris par le pronom « ils » inversé après le verbe (« se contrefont-ils ») : c’est l’inversion complexe du sujet. La négation ne… pas entoure le verbe pronominal « se contrefont » (contrefaire). Le groupe « surtout quand ils ont de l’esprit » contient une proposition subordonnée conjonctive circonstancielle de temps, introduite par « quand », avec une nuance de condition. Effet : la forme négative-interrogative attend un « si » de l’interlocutrice, ce qui fait de la question une affirmation déguisée."
+   ],
+   "conclusion": [
+    "Cette première scène installe la peur de Silvia et son raisonnement : on ne connaît un homme que lorsqu’on vit avec lui. Elle prépare le déguisement, qui lui permettra de voir Dorante sans le masque de la politesse. La réplique de Lisette ajoute au portrait un ton comique : le rire, dès le début, s’appuie sur l’écart entre la maîtresse et la suivante."
+   ],
+   "ouverture": [
+    "La peur du masque rappelle Tartuffe de Molière, où un faux dévot trompe toute une maison. Chez Molière, l’imposteur est un danger, et Orgon, le père, en est la victime. Chez Marivaux, le masque devient un outil : Silvia s’en sert pour observer, et ce qu’elle découvre est un sentiment qu’elle n’attendait pas."
+   ]
+  },
+  {
+   "slug": "acte-1-scene-7",
+   "titre": "Acte I, scène 7 : la première conversation de Silvia et de Dorante",
+   "extrait": "Silvia.\nBourguignon, cette question-là m’annonce que, suivant la coutume, tu arrives avec l’intention de me dire des douceurs : n’est-il pas vrai ?\nDorante.\nMa foi, je n’étais pas venu dans ce dessein-là, je te l’avoue.\nTout valet que je suis, je n’ai jamais eu de grande liaison avec les soubrettes ; je n’aime pas l’esprit domestique ; mais, à ton égard, c’est une autre affaire.\nComment donc ! tu me soumets ; je suis presque timide ; ma familiarité n’oserait s’apprivoiser avec toi ; j’ai toujours envie d’ôter mon chapeau de dessus ma tête, et quand je te tutoie, il me semble que je jure ; enfin j’ai un penchant à te traiter avec des respects qui te feraient rire.\nQuelle espèce de suivante es-tu donc, avec ton air de princesse ?\nSilvia.\nTiens, tout ce que tu dis avoir senti en me voyant, est précisément l’histoire de tous les valets qui m’ont vue.\nDorante.\nMa foi, je ne serais pas surpris quand ce serait aussi l’histoire de tous les maîtres.\nSilvia.\nLe trait est joli assurément ; mais je te le répète encore, je ne suis pas faite aux cajoleries de ceux dont la garde-robe ressemble à la tienne.\nDorante.\nC’est-à-dire que ma parure ne te plaît pas ?\nSilvia.\nNon, Bourguignon ; laissons là l’amour, et soyons bons amis.\nDorante.\nRien que cela ?\nTon petit traité n’est composé que de deux clauses impossibles.\nSilvia, à part.\nQuel homme pour un valet !\n(Haut.) Il faut pourtant qu’il s’exécute ; on m’a prédit que je n’épouserais jamais qu’un homme de condition, et j’ai juré depuis de n’en écouter jamais d’autres.\nDorante.\nParbleu, cela est plaisant ; ce que tu as juré pour homme, je l’ai juré pour femme, moi ; j’ai fait serment de n’aimer sérieusement qu’une fille de condition.\nSilvia.\nNe t’écarte donc pas de ton projet.\nDorante.\nJe ne m’en écarte peut-être pas tant que nous le croyons ; tu as l’air bien distingué, et l’on est quelquefois fille de condition sans le savoir.\nSilvia.\nAh ! ah ! ah ! je te remercierais de ton éloge, si ma mère n’en faisait pas les frais.\nDorante.\nEh bien venge-t’en sur la mienne, si tu me trouves assez bonne mine pour cela.",
+   "situation": "Silvia, déguisée en femme de chambre, et Dorante, déguisé en valet sous le nom de Bourguignon, se retrouvent seuls pour la première fois. Aucun des deux ne sait que l’autre est son promis. L’extrait montre Dorante cherchant à flatter la soubrette, Silvia le repoussant, puis chacun invoquant un serment de condition.",
+   "problematique": "Comment ce dialogue de galanterie entre faux domestiques révèle-t-il l’attirance de Silvia et de Dorante à travers l’ironie dramatique ?",
+   "mouvements": [
+    {
+     "titre": "Dorante trahit son trouble sous le masque du valet",
+     "lignes": "l. 1 à 5",
+     "analyse": [
+      "Silvia ouvre sur une phrase de soubrette avertie : elle devine d’avance que Bourguignon veut « me dire des douceurs » (l. 1). Elle croit connaître les valets, ce qui la place en position de force. Dorante répond par un aveu qui se retourne : « je n’étais pas venu dans ce dessein-là » (l. 2). Il refuse la flatterie, mais il en fait aussitôt une, d’une autre sorte.",
+      "La phrase suivante, « Tout valet que je suis, je n’ai jamais eu de grande liaison avec les soubrettes » (l. 3), joue sur le déguisement : il parle en valet pour dire une vérité de maître, qui n’a pas l’habitude de courtiser des servantes. Il ajoute : « je n’aime pas l’esprit domestique ». La suite est un enchaînement de symptômes, « tu me soumets ; je suis presque timide » (l. 4). Les phrases courtes, séparées par des points-virgules, imitent l’embarras.",
+      "Il décrit son trouble par un détail drôle : « j’ai toujours envie d’ôter mon chapeau de dessus ma tête » (l. 4). Un valet tutoyant une femme de chambre n’a pas ce scrupule, mais un homme du monde en a. La question finale, « Quelle espèce de suivante es-tu donc, avec ton air de princesse ? » (l. 5), dit sans le savoir la vérité : « princesse » est presque exact. Le public, qui connaît les deux secrets, y goûte l’ironie dramatique."
+     ]
+    },
+    {
+     "titre": "Un jeu de reparties : chacun renvoie l’autre à sa condition",
+     "lignes": "l. 6 à 12",
+     "analyse": [
+      "Silvia répond avec son aplomb de maîtresse : ce que Dorante dit avoir senti « est précisément l’histoire de tous les valets qui m’ont vue » (l. 6). Elle l’enferme dans un type, celui du valet séducteur, et se met au rang des femmes qui font tourner les têtes. Dorante riposte en retournant la phrase : « l’histoire de tous les maîtres » (l. 7). Il fait passer la galanterie du côté des maîtres sans se découvrir.",
+      "Silvia revient sur le costume : « la garde-robe » de Dorante la tient à distance (l. 8). Il répond avec humour : « C’est-à-dire que ma parure ne te plaît pas ? » (l. 9). Le mot « parure » donne à la livrée un éclat de pacotille. L’échange sur les vêtements montre que l’habit sert à désigner la condition et que le dialogue en est tout occupé.",
+      "Silvia propose alors un contrat : « laissons là l’amour, et soyons bons amis » (l. 10). Dorante répond avec esprit en reprenant le mot : « Ton petit traité n’est composé que de deux clauses impossibles » (l. 12). Le vocabulaire juridique prolonge la métaphore du contrat. Les deux clauses sont l’amour écarté et l’amitié acceptée, que l’un et l’autre jugent impossibles. L’impossibilité est déjà un aveu : si l’on n’avait aucun attrait, le traité serait facile."
+     ]
+    },
+    {
+     "titre": "Le serment symétrique et l’ironie dramatique",
+     "lignes": "l. 13 à 19",
+     "analyse": [
+      "L’aparté « Quel homme pour un valet ! » (l. 13) est un mouvement du cœur : Silvia admire. Elle poursuit par un argument : « on m’a prédit que je n’épouserais jamais qu’un homme de condition » (l. 14). Le serment de la prédiction cache ses propres sentiments. Dorante lui oppose aussitôt un serment symétrique : « ce que tu as juré pour homme, je l’ai juré pour femme, moi » (l. 15). La symétrie des deux propos, avec le jeu des verbes « jurer », rapproche les personnages que tout sépare en apparence.",
+      "Silvia lui dit « Ne t’écarte donc pas de ton projet » (l. 16). Dorante répond avec audace : « l’on est quelquefois fille de condition sans le savoir » (l. 17). La phrase se lit à double sens : pour le valet qui prétend flatter, c’est un compliment hardi ; pour le public, c’est une vérité. L’ironie dramatique atteint ici son sommet.",
+      "Silvia relève, « je te remercierais de ton éloge, si ma mère n’en faisait pas les frais » (l. 18). Elle se défend avec esprit, et Dorante répond par une plaisanterie, « venge-t’en sur la mienne » (l. 19). Les mères de chacun sont tirées dans le jeu. L’échange se termine sans avantage : les deux se sont tendu la perche, aucun ne s’est dérobé."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la proposition « Tout valet que je suis » dans la phrase « Tout valet que je suis, je n’ai jamais eu de grande liaison avec les soubrettes » (l. 3).",
+    "Réponse : « Tout valet que je suis » est une proposition subordonnée circonstancielle de concession. Elle suit la tournure tout… que suivie de l’indicatif, avec un nom ou un adjectif en tête (« Tout valet ») : le mot « valet » est ici attribut du sujet « je ». Le sens est : bien que je sois valet. La principale est « je n’ai jamais eu de grande liaison avec les soubrettes ». Effet : la concession met en avant la condition que Dorante simule et prépare le démenti : il parle en maître, qui n’a aucune familiarité avec les servantes."
+   ],
+   "conclusion": [
+    "Le dialogue progresse par échos : chaque réplique reprend un mot de la précédente et le retourne. Il montre l’attirance des deux jeunes gens à travers les apartés de Silvia et la timidité de Dorante, sans qu’aucun des deux ne puisse l’avouer. Le spectateur, qui sait la vérité, goûte le décalage entre ce qu’ils disent et ce qu’ils éprouvent."
+   ],
+   "ouverture": [
+    "Dans L’Île des esclaves (1725), Marivaux pousse plus loin l’échange des rôles : sur une île, maîtres et valets changent vraiment de place et d’habit. Ici le déguisement n’est qu’une apparence provisoire, et il sert l’amour. Là-bas, il sert une leçon sociale. Comparer les deux pièces montre comment Marivaux se sert des rôles pour observer les cœurs."
+   ]
+  },
+  {
+   "slug": "acte-2-scene-12",
+   "titre": "Acte II, scène 12 : l’aveu de Dorante",
+   "extrait": "Dorante.\nAh, Lisette ! C’est ici où tu vas juger des peines qu’a dû ressentir mon cœur.\nSilvia.\nCe n’est pas à ton cœur que je parle, c’est à toi.\nDorante.\nPersonne ne vient-il ?\nSilvia.\nNon.\nDorante.\nL’état où sont toutes les choses me force à te le dire, je suis trop honnête homme pour n’en pas arrêter le cours.\nSilvia.\nSoit.\nDorante.\nSache que celui qui est avec ta maîtresse n’est pas ce qu’on pense.\nSilvia, vivement.\nQui est-il donc ?\nDorante.\nUn valet.\nSilvia.\nAprès ?\n[…]\nSilvia, à part.\nAh ! je vois clair dans mon cœur.\nDorante.\nJe voulais sous cet habit pénétrer un peu ce que c’était que ta maîtresse, avant de l’épouser.\nMon père, en partant, me permit ce que j’ai fait, et l’événement m’en paraît un songe.\nJe hais la maîtresse dont je devais être l’époux, et j’aime la suivante qui ne devait trouver en moi qu’un nouveau maître.\nQue faut-il que je fasse à présent ?\nJe rougis pour elle de le dire, mais ta maîtresse a si peu de goût qu’elle est éprise de mon valet au point qu’elle l’épousera si on la laisse faire.\nQuel parti prendre ?\nSilvia, à part.\nCachons-lui qui je suis…\n(Haut.) Votre situation est neuve assurément !\nMais, monsieur, je vous fais d’abord mes excuses de tout ce que mes discours ont pu avoir d’irrégulier dans nos entretiens.",
+   "situation": "Dorante vient d’arrêter Silvia, qu’il prend pour la femme de chambre Lisette, et lui annonce une confidence qui regarde ses maîtres. L’extrait commence par son avertissement, puis, après une coupure, donne la réaction de Silvia, l’aveu de Dorante qui explique sa situation et la réponse prudente de Silvia.",
+   "problematique": "Comment cette scène d’aveu entretient-elle le suspense et met-elle en lumière la double position de Silvia, qui sait et se tait ?",
+   "mouvements": [
+    {
+     "titre": "Un suspense de dialogue : les phrases courtes de Silvia",
+     "lignes": "l. 1 à 10",
+     "analyse": [
+      "Dorante prépare son aveu en dramatisant : « C’est ici où tu vas juger des peines qu’a dû ressentir mon cœur » (l. 1). La réplique de Silvia, « Ce n’est pas à ton cœur que je parle, c’est à toi » (l. 2), le remet à sa place. Elle refuse le pathos, avec une antithèse nette entre le « cœur » et la personne. Dorante, trop ému pour lui répondre, passe à la précaution : « Personne ne vient-il ? » (l. 3).",
+      "Le dialogue prend alors le rythme d’une stichomythie, avec des répliques très courtes de Silvia : « Non. » (l. 4), « Soit. » (l. 6), « Après ? » (l. 10). Chacune coupe l’élan de Dorante et fait attendre la révélation. Dorante, lui, parle en phrases longues et solennelles : « je suis trop honnête homme pour n’en pas arrêter le cours » (l. 5). Le contraste entre deux rythmes crée un suspense : le spectateur sait que Silvia a compris qu’il y aurait un aveu, et qu’elle ne sait encore rien.",
+      "Quand Dorante dit : « Sache que celui qui est avec ta maîtresse n’est pas ce qu’on pense » (l. 7), Silvia demande « vivement » : « Qui est-il donc ? » (l. 8). L’adverbe est dans la didascalie, et indique à l’acteur que la réplique trahit son impatience. Dorante lâche « Un valet. » (l. 9), et Silvia revient à « Après ? » (l. 10), comme si elle voulait cacher sa curiosité. La coupure marque la révélation : Dorante dit qu’il est Dorante."
+     ]
+    },
+    {
+     "titre": "L’aveu : un cœur clair, une position sociale troublée",
+     "lignes": "l. 12 à 18",
+     "analyse": [
+      "L’aparté de Silvia, « Ah ! je vois clair dans mon cœur » (l. 12), est la clé de la scène. L’exclamation et le verbe voir clair disent la fin de l’aveuglement : ses mouvements de colère, ses troubles, tout s’explique. Le spectateur le sait déjà ; Silvia vient de le comprendre. La phrase est courte parce que l’émotion l’emporte sur le commentaire.",
+      "Dorante explique alors son projet : « pénétrer un peu ce que c’était que ta maîtresse » (l. 13), puis dit son désarroi par une antithèse, « Je hais la maîtresse dont je devais être l’époux, et j’aime la suivante qui ne devait trouver en moi qu’un nouveau maître » (l. 15). La symétrie des deux relatives, avec le verbe « devait » répété, exprime le renversement : ce qu’il devait trouver (une épouse) est devenu un obstacle, et ce qui ne devait être qu’un service (la suivante) est devenu un amour. Le mot « songe » dans « l’événement m’en paraît un songe » (l. 14) souligne l’impression d’irréalité.",
+      "L’ironie dramatique est à son comble à la ligne 17 : Dorante rougit pour sa « maîtresse » de ce qu’elle soit « éprise de mon valet », alors qu’il est lui-même épris de la suivante qu’il voit en Silvia. Il reproche à l’autre l’erreur qu’il fait. La question « Quel parti prendre ? » (l. 18) ouvre sur l’action : la pièce ne peut plus continuer comme avant."
+     ]
+    },
+    {
+     "titre": "Silvia choisit le silence : l’aparté qui prépare la suite",
+     "lignes": "l. 19 à 21",
+     "analyse": [
+      "Silvia prend une décision en une phrase : « Cachons-lui qui je suis… » (l. 19). L’impératif à la première personne du pluriel est un impératif de complicité avec elle-même, et les points de suspension laissent entendre une hésitation. Elle ne veut pas dévoiler son identité parce que son projet d’observation a changé de sens : elle ne veut plus voir si Dorante est digne d’elle, elle veut qu’il l’aime sans connaître son rang.",
+      "Le passage à la réplique publique est marqué par « (Haut.) » : elle dit à Dorante « Votre situation est neuve assurément ! » (l. 20). La litote « neuve assurément » est plaisante : la situation est, de fait, sans précédent pour elle aussi. Le vouvoiement qu’elle reprend, avec le titre de « monsieur », rétablit la distance sociale que le tutoiement avait effacée.",
+      "Elle s’excuse enfin « de tout ce que mes discours ont pu avoir d’irrégulier dans nos entretiens » (l. 21). La phrase est longue, formelle, administrative : Silvia retrouve le langage de la bienséance au moment même où elle est le plus troublée. Cette politesse est un masque, comme le serait le sourire de Tersandre : mais elle sert un sentiment, pas une tromperie."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la phrase « Je hais la maîtresse dont je devais être l’époux, et j’aime la suivante qui ne devait trouver en moi qu’un nouveau maître. » (l. 15).",
+    "Réponse : c’est une phrase complexe formée de deux propositions principales coordonnées par « et » : « Je hais la maîtresse… » et « j’aime la suivante… ». Chacune est complétée par une proposition subordonnée relative. La première, « dont je devais être l’époux », est introduite par « dont », complément du nom « l’époux » (l’époux de la maîtresse). La seconde, « qui ne devait trouver en moi qu’un nouveau maître », a pour sujet le pronom relatif « qui », qui représente « la suivante » ; la négation restrictive ne… que met l’accent sur « un nouveau maître ». L’imparfait « devait » exprime une obligation envisagée dans le passé. Effet : la symétrie des deux relatives met en scène l’inversion des attentes."
+   ],
+   "conclusion": [
+    "La scène est le centre de la pièce. Elle donne à Dorante l’aveu qu’il croyait impossible et à Silvia la clé de ses troubles, mais elle renverse l’avantage : Silvia sait, Dorante ne sait pas. Le reste de l’intrigue vient de ce déséquilibre, qui permet à Silvia de conduire l’épreuve jusqu’à la demande en mariage."
+   ],
+   "ouverture": [
+    "Dans Les Fausses Confidences (1737), Marivaux reprend un prénom, Dorante, et un personnage qui sait ce que l’autre ignore : le valet Dubois mène l’intrigue pour que Dorante soit aimé d’Araminte. Dans les deux pièces, la vérité circule inégalement et le plaisir naît de l’écart entre ceux qui savent et ceux qui parlent."
+   ]
+  },
+  {
+   "slug": "acte-3-scene-8-et-9",
+   "titre": "Acte III, scènes 8 et 9 : la déclaration et le dénouement",
+   "extrait": "Silvia.\nEn vérité, ne mériteriez-vous pas que je les prisse ? ne faut-il pas être bien généreuse pour vous dissimuler le plaisir qu’ils me font ? et croyez-vous que cela puisse durer ?\nDorante.\nVous m’aimez donc ?\nSilvia.\nNon, non ; mais si vous me le demandez encore, tant pis pour vous.\nDorante.\nVos menaces ne me font point de peur.\nSilvia.\nEt Mario, vous n’y songez donc plus ?\nDorante.\nNon, Lisette. Mario ne m’alarme plus ; vous ne l’aimez point ; vous ne pouvez plus me tromper ; vous avez le cœur vrai ; vous êtes sensible à ma tendresse.\nJe ne saurais en douter au transport qui m’a pris, j’en suis sûr ; et vous ne sauriez plus m’ôter cette certitude-là.\nSilvia.\nOh ! je n’y tâcherai point, gardez-la ; nous verrons ce que vous en ferez.\nDorante.\nNe consentez-vous pas d’être à moi ?\nSilvia.\nQuoi ! vous m’épouserez malgré ce que vous êtes, malgré la colère d’un père, malgré votre fortune ?\nDorante.\nMon père me pardonnera dès qu’il vous aura vue ; ma fortune nous suffit à tous deux, et le mérite vaut bien la naissance.\nNe disputons point, car je ne changerai jamais.\nSilvia.\nIl ne changera jamais !\nSavez-vous bien que vous me charmez, Dorante ?\n[…]\nSilvia.\nQue d’amour !\n[…]\nArlequin.\nDe la joie, madame !\nVous avez perdu votre rang, mais vous n’êtes point à plaindre, puisque Arlequin vous reste.\nLisette.\nBelle consolation ! il n’y a que toi qui gagnes à cela.\nArlequin.\nJe n’y perds pas.\nAvant notre connaissance, votre dot valait mieux que vous ; à présent, vous valez mieux que votre dot.\nAllons, saute, marquis !",
+   "situation": "Fin de la pièce. À l’acte III, scène 8, Dorante, décidé à partir, s’est ravisé et s’adresse à Silvia, qu’il croit suivante. L’extrait donne la fin de leur échange, où il offre son cœur et sa main, puis, après deux coupures, la réplique de Silvia à la scène 9 et les derniers mots d’Arlequin et de Lisette.",
+   "problematique": "Comment le dénouement fait-il triompher l’amour sur la condition sociale, tout en laissant à la farce le dernier mot ?",
+   "mouvements": [
+    {
+     "titre": "Silvia laisse entendre ce qu’elle cache",
+     "lignes": "l. 1 à 9",
+     "analyse": [
+      "Silvia ouvre sur un reproche feint : « ne mériteriez-vous pas que je les prisse ? » (l. 1), au subjonctif imparfait qui la place dans la politesse du XVIIIe siècle. Elle se plaint de devoir « dissimuler le plaisir » que lui font le cœur et la main de Dorante, ce qui est une manière de l’avouer. La phrase est faite de trois questions qui s’enchaînent, avec le mot « durer » qui laisse deviner qu’elle ne tiendra pas longtemps.",
+      "Le dialogue est vif. À « Vous m’aimez donc ? » (l. 2), Silvia répond « Non, non ; mais si vous me le demandez encore, tant pis pour vous » (l. 3). La répétition « Non, non » nie par un redoublement qui équivaut à un oui. La menace « tant pis pour vous » annonce un aveu : Dorante a raison d’y répondre, « Vos menaces ne me font point de peur » (l. 4).",
+      "Quand Silvia évoque Mario (l. 5), Dorante le met de côté avec assurance : « vous avez le cœur vrai ; vous êtes sensible à ma tendresse » (l. 6). Sa certitude, construite en trois propositions, est celle d’un amoureux qui a cessé de douter. Silvia l’y encourage, avec une pointe : « nous verrons ce que vous en ferez » (l. 8). Le futur du verbe « verrons » laisse l’épreuve ouverte : elle n’a pas fini de le mettre à l’épreuve."
+     ]
+    },
+    {
+     "titre": "Le sacrifice du rang : « malgré » et « jamais »",
+     "lignes": "l. 10 à 16",
+     "analyse": [
+      "La question de Silvia est la dernière étape de l’épreuve : « vous m’épouserez malgré ce que vous êtes, malgré la colère d’un père, malgré votre fortune ? » (l. 10). L’anaphore de « malgré » énumère les obstacles dans l’ordre, du plus intime au plus matériel : ce qu’il est, son père, sa fortune. La tournure « ce que vous êtes » désigne la naissance sans la nommer. Elle fait entendre à Dorante ce qu’il va sacrifier, sans qu’il sache qu’elle le sait.",
+      "Dorante répond sans hésiter : « le mérite vaut bien la naissance » (l. 11). La formule, brève et symétrique, est la maxime morale de la scène. Il ajoute « Ne disputons point, car je ne changerai jamais » (l. 12). L’adverbe « jamais » fixe l’engagement, et l’impératif coupe court à la discussion.",
+      "Silvia reprend le mot : « Il ne changera jamais ! » (l. 13). Elle parle de lui à la troisième personne, comme pour s’en convaincre, puis le nomme enfin : « Savez-vous bien que vous me charmez, Dorante ? » (l. 14). Elle emploie son vrai nom, Dorante, alors qu’elle disait Bourguignon : le masque commence à tomber. Après la coupure, son cri final, « Que d’amour ! » (l. 16), est une exclamation sans verbe, qui dit l’émotion plus qu’un discours."
+     ]
+    },
+    {
+     "titre": "Le dénouement : la farce reprend ses droits",
+     "lignes": "l. 18 à 23",
+     "analyse": [
+      "Après la coupure, la scène 9 laisse la parole au couple des valets. Arlequin s’adresse à Lisette avec la même emphase qu’au début : « De la joie, madame ! » (l. 18), puis il constate : « Vous avez perdu votre rang, mais vous n’êtes point à plaindre, puisque Arlequin vous reste » (l. 19). Il parle de lui à la troisième personne, comme un personnage de comédie italienne qui se nomme en scène. La modestie est feinte.",
+      "Lisette répond sèchement : « Belle consolation ! il n’y a que toi qui gagnes à cela » (l. 20). Elle utilise le tutoiement, qui marque la fin du jeu des rôles et le retour à l’égalité des valets. Arlequin riposte avec un chiasme : « votre dot valait mieux que vous ; à présent, vous valez mieux que votre dot » (l. 22). La formule joue sur le sens de « valoir » et rend hommage à Lisette en la comparant à la fortune qu’elle ne possède pas.",
+      "Le dernier mot est une réplique de farce : « Allons, saute, marquis ! » (l. 23). Elle reprend le titre que Silvia avait donné à Lisette à l’acte I (« marquise ») sous une forme masculine : Arlequin transforme le rôle en plaisanterie. L’éclat de rire final empêche la comédie de tourner à la leçon. Chez Marivaux, l’amour des maîtres s’achève sur un rire de valets."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la phrase « Quoi ! vous m’épouserez malgré ce que vous êtes, malgré la colère d’un père, malgré votre fortune ? » (l. 10).",
+    "Réponse : c’est une phrase interrogative totale exprimée par l’intonation, sans inversion ni « est-ce que ». Après l’interjection « Quoi ! », le verbe « épouserez » est au futur de l’indicatif, avec le pronom complément « m’ ». La préposition « malgré » est répétée trois fois, devant trois compléments circonstanciels d’opposition. Le premier, « ce que vous êtes », est une proposition subordonnée relative sans antécédent, introduite par « ce que » ; elle est complément de la préposition « malgré ». Effet : l’anaphore de « malgré » énumère les obstacles et donne à la question la force d’un défi."
+   ],
+   "conclusion": [
+    "Le dénouement présente la même idée à deux niveaux. Chez les maîtres, l’amour triomphe de la condition parce que Dorante accepte de l’oublier. Chez les valets, il s’achève sur un compliment de farce. La comédie récompense les deux couples, mais rit avec le second de ce qu’elle a fait respecter chez le premier."
+   ],
+   "ouverture": [
+    "Dans On ne badine pas avec l’amour (1834), Musset conduit lui aussi deux jeunes gens à l’aveu après un long jeu de paroles, mais l’aveu vient trop tard et la mort de Rosette le gâte. Chez Marivaux, l’épreuve est plus douce et l’aveu, arraché à temps, ouvre sur un mariage. Les deux pièces posent la même question : peut-on jouer avec l’amour sans le perdre ?"
+   ]
+  }
+ ],
+ "fiche_bac": {
+  "intro": "Le Jeu de l’amour et du hasard sert de texte d’étude pour la comédie classique, le langage amoureux et la peinture des conditions sociales. Les sujets de dissertation portent surtout sur le déguisement, le hasard, la parole et le rapport entre maîtres et valets.",
+  "parcours": "",
+  "problematiques": [
+   "En quoi le déguisement permet-il à Silvia et à Dorante de se connaître sans le poids de leur condition ?",
+   "Le hasard du titre est-il vraiment un hasard, ou le résultat d’une préparation ?",
+   "Marivaux critique-t-il la hiérarchie sociale ou se contente-t-il de la mettre en scène ?",
+   "Comment la parole dit-elle l’amour qu’elle prétend nier ?"
+  ],
+  "axes": [
+   {
+    "titre": "Axe 1 : un double déguisement pour observer l’autre",
+    "arguments": [
+     "Le projet naît de la peur : à l’acte I, scène 1, Silvia cite Ergaste, Léandre et Tersandre, maris aimables au-dehors, pour justifier sa méfiance. À l’acte I, scène 2, elle propose de voir Dorante « sans qu’il me connût ».",
+     "La lettre lue à l’acte I, scène 4 montre que Dorante forme le même projet, ce qui crée une symétrie. Orgon et Mario savent tout, le public aussi : l’ironie dramatique transforme chaque aparté de Silvia et de Dorante en révélation pour nous.",
+     "La scène I, 7 est un duel de reparties où chacun renvoie l’autre à sa condition. Le serment symétrique, « ce que tu as juré pour homme, je l’ai juré pour femme, moi », rapproche les deux personnages avant même qu’ils le sachent."
+    ]
+   },
+   {
+    "titre": "Axe 2 : l’amour naît malgré la raison",
+    "arguments": [
+     "Silvia s’emporte quand Lisette soupçonne son intérêt pour Bourguignon (acte II, scène 7). Sa colère, jusqu’aux larmes, prouve le sentiment qu’elle nie, et l’aparté « Ah ! je vois clair dans mon cœur » (acte II, scène 12) le dit.",
+     "À l’acte III, scène 4, Silvia voudrait « un combat entre l’amour et la raison ». Elle veut que Dorante lui offre sa main alors qu’il la croit suivante : l’amour passe avant le calcul.",
+     "Quand Dorante décide de partir, Silvia dit à part « Partir ! ce n’est pas là mon compte » (III, 8). Le sentiment l’emporte sur sa stratégie."
+    ]
+   },
+   {
+    "titre": "Axe 3 : une comédie sociale à double étage",
+    "arguments": [
+     "Arlequin et Lisette jouent en bas ce que les maîtres jouent en haut. Leur déclaration (acte II, scène 5) parodie la galanterie de leurs maîtres : « je vous aime » arrive après beaucoup de détours.",
+     "Dorante déclare que « le mérite vaut bien la naissance » (acte III, scène 8) : le jeune noble dépasse les préjugés de rang. Mais le dénouement rapproche chacun de son égal, ce qui limite la portée critique.",
+     "La dernière réplique, « Allons, saute, marquis ! », rend la comédie aux valets : l’amour des maîtres s’achève par un éclat populaire."
+    ]
+   }
+  ],
+  "sujets": [
+   "Dans Le Jeu de l’amour et du hasard, le déguisement est-il seulement un moyen de comédie ou aussi un moyen de connaissance ?",
+   "Peut-on dire que l’amour, dans la pièce de Marivaux, naît de la parole plus que du regard ?",
+   "Le dénouement du Jeu de l’amour et du hasard bouleverse-t-il l’ordre social ou le confirme-t-il ?",
+   "Marivaux fait-il de Silvia une héroïne libre ou une prisonnière de son orgueil ?"
+  ],
+  "oeuvres_en_echo": [
+   "Marivaux, L’Île des esclaves (1725) : maîtres et valets y échangent leurs places pour de bon, ce qui permet de comparer la portée sociale du déguisement.",
+   "Marivaux, Les Fausses Confidences (1737) : un autre Dorante aime Araminte, et le valet Dubois mène une intrigue où la parole manipule les sentiments.",
+   "Molière, Tartuffe (1664) : un faux dévot trompe une famille, face à la peur de Silvia d’un mari qui porte un masque.",
+   "Musset, On ne badine pas avec l’amour (1834) : le jeu de la parole entre deux jeunes gens se termine en drame, par contraste avec le dénouement heureux de Marivaux."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "En quelle année Le Jeu de l’amour et du hasard est-il créé ?",
+   "choix": [
+    "1688",
+    "1730",
+    "1737",
+    "1784"
+   ],
+   "bonne": 1,
+   "explication": "La pièce est créée en 1730 par les Comédiens-Italiens. C’est une comédie en trois actes et en prose."
+  },
+  {
+   "q": "Que propose Silvia à son père à l’acte I, scène 2 ?",
+   "choix": [
+    "De refuser Dorante",
+    "De prendre la place de Lisette",
+    "De partir pour la province",
+    "D’épouser Mario"
+   ],
+   "bonne": 1,
+   "explication": "Silvia dit : « Lisette a de l’esprit, monsieur ; elle pourrait prendre ma place pour un peu de temps, et je prendrais la sienne. » Orgon accepte."
+  },
+  {
+   "q": "Sous quel nom Dorante se présente-t-il chez Orgon ?",
+   "choix": [
+    "Pasquin",
+    "Arlequin",
+    "Mario",
+    "Bourguignon"
+   ],
+   "bonne": 3,
+   "explication": "À l’acte I, scène 6, Mario lui demande son nom et Dorante répond : « Bourguignon, monsieur, pour vous servir. »"
+  },
+  {
+   "q": "Qui connaît le double déguisement dès le début de la pièce ?",
+   "choix": [
+    "Lisette et Arlequin",
+    "Monsieur Orgon et Mario",
+    "Silvia seule",
+    "Personne"
+   ],
+   "bonne": 1,
+   "explication": "Orgon lit à Mario la lettre du père de Dorante (acte I, scène 4) : il sait que Dorante vient déguisé et que Silvia veut elle aussi se déguiser."
+  },
+  {
+   "q": "Quel nom Silvia ne cite-t-elle pas dans son portrait de maris à l’acte I, scène 1 ?",
+   "choix": [
+    "Ergaste",
+    "Léandre",
+    "Arlequin",
+    "Tersandre"
+   ],
+   "bonne": 2,
+   "explication": "Silvia cite Ergaste, Léandre et Tersandre. Arlequin est le valet de Dorante, il n’est pas un mari cité en exemple."
+  },
+  {
+   "q": "Que lui a-t-on prédit, selon Silvia, à l’acte I, scène 7 ?",
+   "choix": [
+    "Qu’elle ne se marierait jamais",
+    "Qu’elle épouserait un valet",
+    "Qu’elle n’épouserait qu’un homme de condition",
+    "Qu’elle serait veuve jeune"
+   ],
+   "bonne": 2,
+   "explication": "Silvia dit à Bourguignon : « on m’a prédit que je n’épouserais jamais qu’un homme de condition »."
+  },
+  {
+   "q": "À quelle scène Dorante avoue-t-il son identité à Silvia ?",
+   "choix": [
+    "Acte I, scène 7",
+    "Acte II, scène 12",
+    "Acte III, scène 8",
+    "Acte III, scène 9"
+   ],
+   "bonne": 1,
+   "explication": "À l’acte II, scène 12, Dorante annonce : « C’est moi qui suis Dorante » à celle qu’il prend pour Lisette."
+  },
+  {
+   "q": "Que comprend Silvia dans son aparté de l’acte II, scène 12 ?",
+   "choix": [
+    "Qu’Arlequin est le vrai Dorante",
+    "Que Mario s’est moqué d’elle",
+    "Qu’elle déteste Dorante",
+    "Qu’elle est amoureuse de lui"
+   ],
+   "bonne": 3,
+   "explication": "Elle dit à part : « Ah ! je vois clair dans mon cœur. » L’aveu de Dorante lui explique les troubles qu’elle ressentait."
+  },
+  {
+   "q": "Quel rôle joue Mario à l’acte III, scène 2 ?",
+   "choix": [
+    "Celui d’un rival jaloux",
+    "Celui d’un notaire",
+    "Celui d’un messager",
+    "Celui d’un confident"
+   ],
+   "bonne": 0,
+   "explication": "Mario prétend aimer Lisette et défend à Bourguignon de lui parler : « il me déplaît à moi d’avoir Bourguignon pour rival »."
+  },
+  {
+   "q": "Comment Arlequin avoue-t-il sa condition à Lisette (acte III, scène 6) ?",
+   "choix": [
+    "Il lui remet une lettre",
+    "Il s’enfuit",
+    "Il se compare à un louis d’or faux",
+    "Il appelle Orgon"
+   ],
+   "bonne": 2,
+   "explication": "Il demande : « savez-vous ce que c’est qu’un louis d’or faux ? » puis s’avoue soldat d’antichambre. Lisette en rit et lui avoue qu’elle est coiffeuse."
+  },
+  {
+   "q": "Que décide Dorante à l’acte III, scène 8 avant de se raviser ?",
+   "choix": [
+    "De partir en laissant un billet",
+    "D’épouser Lisette",
+    "De provoquer Mario",
+    "De demander conseil à Orgon"
+   ],
+   "bonne": 0,
+   "explication": "Dorante dit : « Je vais partir incognito, et je laisserai un billet qui instruira M. Orgon de tout. » Silvia, à part, s’exclame : « Partir ! ce n’est pas là mon compte. »"
+  },
+  {
+   "q": "Qui montre la lettre à Dorante dans la dernière scène ?",
+   "choix": [
+    "Mario",
+    "Arlequin",
+    "Lisette",
+    "Monsieur Orgon"
+   ],
+   "bonne": 3,
+   "explication": "Orgon demande à Dorante : « Connaissez-vous cette lettre-là ? » Elle lui a appris le déguisement."
+  },
+  {
+   "q": "Quelle est la dernière réplique de la pièce ?",
+   "choix": [
+    "Que d’amour !",
+    "Il ne changera jamais !",
+    "Belle consolation !",
+    "Allons, saute, marquis !"
+   ],
+   "bonne": 3,
+   "explication": "C’est Arlequin qui prononce ces mots, après avoir dit à Lisette qu’elle vaut mieux que sa dot."
+  }
+ ],
+ "contexte": {
+  "intro": "Le Jeu de l’amour et du hasard est créé en 1730 par les Comédiens-Italiens de Paris, sous le règne de Louis XV.",
+  "auteur": [
+   "Marivaux est né à Paris en 1688 et mort à Paris en 1763. Avant de se consacrer au théâtre, il écrit des romans et des textes de journaliste. Ses pièces sont jouées par les Comédiens-Italiens, dont la troupe garde les types de la commedia dell’arte, comme Arlequin, et par la Comédie-Française.",
+   "Il a écrit de nombreuses comédies d’amour : La Double Inconstance (1723), L’Île des esclaves (1725), Les Fausses Confidences (1737). Ses romans, La Vie de Marianne et Le Paysan parvenu, observent eux aussi les rapports entre les conditions. Il est élu à l’Académie française en 1743."
+  ],
+  "epoque": [
+   "En 1730, la France est sous Louis XV et la vie mondaine parisienne est un sujet de conversation. Marivaux écrit à l’époque du début des Lumières, où l’on interroge la naissance et le mérite. La pièce se passe dans la maison d’un bourgeois aisé, à Paris.",
+   "Le personnage d’Arlequin vient de la commedia dell’arte italienne, importée en France par les comédiens italiens : le valet gourmand, naïf et bavard. Marivaux le fait entrer dans une comédie de sentiments où les valets imitent leurs maîtres."
+  ],
+  "reception": [
+   "La pièce est créée le 23 janvier 1730 par les Comédiens-Italiens. Elle est restée l’une des comédies de Marivaux les plus jouées et elle est souvent étudiée en classe.",
+   "Le mot marivaudage, formé sur le nom de l’auteur, désigne un langage galant, raffiné, fait de nuances. Il a d’abord été employé de façon critique, avant de désigner simplement la manière de Marivaux."
+  ]
+ },
+ "faq_pages": {
+  "resume": [
+   {
+    "q": "Quel est le résumé du Jeu de l’amour et du hasard ?",
+    "r": "Silvia, fille de monsieur Orgon, doit épouser Dorante, qu’elle ne connaît pas. Elle prend la place de sa femme de chambre Lisette pour l’observer. Dorante a eu la même idée et se présente en valet, sous le nom de Bourguignon. Ils tombent amoureux l’un de l’autre malgré leurs déguisements, et la vérité éclate à la dernière scène."
+   },
+   {
+    "q": "Comment se termine Le Jeu de l’amour et du hasard ?",
+    "r": "À l’acte III, scène 8, Dorante offre son cœur et sa main à celle qu’il croit être une suivante. À la scène 9, Silvia se dévoile devant son père, son frère, Lisette et Arlequin. Orgon montre la lettre qui avait révélé la ruse. Dorante remercie Mario, et Arlequin console Lisette en lui disant qu’elle vaut mieux que sa dot."
+   },
+   {
+    "q": "En quelle année a été écrit et joué Le Jeu de l’amour et du hasard ?",
+    "r": "La pièce est créée le 23 janvier 1730 par les Comédiens-Italiens de Paris. Marivaux est alors âgé d’une quarantaine d’années et a déjà écrit plusieurs comédies pour cette troupe. C’est une comédie en trois actes et en prose, qui se déroule dans la maison de monsieur Orgon, à Paris."
+   },
+   {
+    "q": "Combien d’actes et de scènes compte la pièce ?",
+    "r": "Le Jeu de l’amour et du hasard compte trois actes et trente-deux scènes en tout. L’acte I a dix scènes, l’acte II treize scènes et l’acte III neuf scènes. Le deuxième acte, le plus fourni en scènes, contient la révélation de Dorante à Silvia (scène 12)."
+   },
+   {
+    "q": "Que se passe-t-il à l’acte II ?",
+    "r": "Lisette et Arlequin se déclarent leur amour. Silvia se querelle avec Lisette en défendant Bourguignon avec trop de colère, puis laisse Dorante se mettre à genoux. À la scène 12, Dorante lui avoue qu’il est Dorante. Silvia garde son identité secrète et prévient son frère."
+   }
+  ],
+  "personnages": [
+   {
+    "q": "Quels sont les personnages principaux du Jeu de l’amour et du hasard ?",
+    "r": "Silvia et Dorante, les deux jeunes promis, en sont les personnages principaux. Lisette, femme de chambre de Silvia, et Arlequin, valet de Dorante, jouent les rôles de leurs maîtres. Monsieur Orgon, père de Silvia, et Mario, son frère, connaissent le secret et organisent la comédie."
+   },
+   {
+    "q": "Qui est Dorante, ou Bourguignon, dans la pièce ?",
+    "r": "Dorante est le fils d’un ami d’Orgon, promis à Silvia. Il arrive déguisé en valet sous le nom de Bourguignon, pendant que son valet Arlequin joue le maître. Il tombe amoureux de la suivante, c’est-à-dire de Silvia, et lui avoue qu’il est Dorante à l’acte II, scène 12."
+   },
+   {
+    "q": "Qui est Arlequin dans Le Jeu de l’amour et du hasard ?",
+    "r": "Arlequin est le valet de Dorante. Il se fait passer pour son maître et fait la cour à Lisette, qu’il prend pour la fille d’Orgon. Gourmand et bavard, il trahit sans cesse son rôle. À l’acte III, scène 6, il avoue sa condition à Lisette, qui est elle aussi une servante."
+   }
+  ],
+  "themes-et-analyse": [
+   {
+    "q": "Quelle est la morale du Jeu de l’amour et du hasard ?",
+    "r": "La pièce montre que l’amour résiste au rang : Silvia et Dorante s’aiment sans connaître leur condition réelle, et Dorante déclare que « le mérite vaut bien la naissance ». Elle montre aussi qu’on est souvent « la dupe de son propre stratagème » : chacun voulait observer l’autre et se trouve pris."
+   },
+   {
+    "q": "Quels sont les thèmes abordés dans la pièce ?",
+    "r": "Les thèmes principaux sont l’amour qui naît malgré la raison, le déguisement et le jeu des masques, la peur du mariage, la différence de condition entre maîtres et valets, et la parole, qui dit l’amour en le niant. La comédie y ajoute la farce, avec les gourmandises et les bévues d’Arlequin."
+   },
+   {
+    "q": "Quelles figures de style repère-t-on dans Le Jeu de l’amour et du hasard ?",
+    "r": "On repère la négation ironique (« je ne te hais, ni ne t’aime, ni ne t’aimerai »), l’antiphrase, l’anaphore (« malgré » répété à l’acte III, scène 8), le chiasme d’Arlequin (« vous valez mieux que votre dot ») et l’énumération (« ni rang, ni naissance, ni fortune »). Les apartés et l’ironie dramatique complètent ces effets."
+   },
+   {
+    "q": "Quelle est la citation la plus importante de la pièce ?",
+    "r": "La plus souvent citée est l’aparté de Silvia à l’acte II, scène 12 : « Ah ! je vois clair dans mon cœur. » Elle marque le moment où Silvia comprend qu’elle aime Dorante. On retient aussi « Partir ! ce n’est pas là mon compte » (acte III, scène 8) et la dernière réplique d’Arlequin."
+   }
+  ]
+ }
+}
