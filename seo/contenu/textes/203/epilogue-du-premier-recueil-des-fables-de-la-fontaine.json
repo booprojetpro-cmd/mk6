@@ -1,0 +1,58 @@
+{
+  "recueil": 203,
+  "slug": "epilogue-du-premier-recueil-des-fables-de-la-fontaine",
+  "titre": "Épilogue du premier recueil des Fables de La Fontaine",
+  "ordre": 125,
+  "type": "fable",
+  "section": "Livre VI",
+  "reponse_directe": "Dans cet épilogue de seize vers, La Fontaine clôt le premier recueil des Fables. Il juge que « les longs ouvrages » l’effraient, qu’il faut en prendre « la fleur », et annonce qu’Amour lui demande de changer de sujet. Il se tourne donc vers Psyché, que son ami Damon l’exhorte à raconter.",
+  "faits": [
+    ["Forme", "16 vers mêlés (mesures variées), rimes irrégulières"],
+    ["Place", "texte final du Livre VI, qui ferme le premier recueil (Livres I à VI)"],
+    ["Date", "premier recueil publié en 1668"],
+    ["Destinataire", "Damon, nommé au vers 11 du poème"],
+    ["Morale", "aucune : c’est une adresse au lecteur, non une fable"]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle l’épilogue du premier recueil ?",
+      "texte": [
+        "Ce petit texte n’est pas une fable : il ne met en scène aucun animal. C’est une sortie de scène. Les Livres I à VI forment le premier recueil des Fables, publié en 1668, et La Fontaine y prend congé de son lecteur en seize vers. Il explique pourquoi il s’arrête et ce qu’il compte écrire ensuite."
+      ]
+    },
+    {
+      "titre": "Pourquoi La Fontaine veut-il s’arrêter ?",
+      "texte": [
+        "Le premier vers fixe la règle du jeu : « Bornons ici cette carrière ». Le mot « carrière » évoque une course, et la course est finie. Le poète donne deux raisons. La première est un principe d’art : « Les longs ouvrages me font peur », puisque l’on ne doit pas épuiser un sujet : « On n’en doit prendre que la fleur ». L’image est celle du cueilleur, qui choisit le meilleur et laisse le reste. Cette défense de la brièveté est un programme de fabuliste.",
+        "La seconde raison est personnelle : « Il s’en va temps que je reprenne / Un peu de forces et d’haleine ». Le vers est volontairement court et essoufflé, comme un coureur qui reprend son souffle. La Fontaine se présente sans emphase, fatigué d’un long travail, et il demande un repos."
+      ]
+    },
+    {
+      "titre": "Qui sont Amour, Psyché et Damon ?",
+      "texte": [
+        "Le poète ne se repose pas pour autant : il a « d’autres projets ». Le plus ancien, Amour, est traité en maître : « Amour, ce tyran de ma vie, / Veut que je change de sujets ». La formule est ironique : le tyran dicte, le poète obéit, et la dernière phrase du passage le confirme avec « Il faut contenter son envie ». Le registre est celui de la galanterie.",
+        "Le sujet nouveau est annoncé avec naturel : « Retournons à Psyché ». Le verbe « retournons » suppose que ce projet existait déjà. Le poète cite alors un ami, Damon, qui l’« exhorte » à « peindre ses malheurs et ses félicités ». Le jeu des deux noms abstraits (malheurs, félicités) résume l’histoire de Psyché en un seul vers. La Fontaine fit paraître en 1669 Les Amours de Psyché et de Cupidon, qui répond à cette annonce."
+      ]
+    },
+    {
+      "titre": "Comment lire les deux derniers vers ?",
+      "texte": [
+        "La chute est une plaisanterie : « Heureux si ce travail est la dernière peine / Que son époux me causera ! ». Le poète souhaite que Psyché soit la dernière « peine » que lui cause son époux, c’est-à-dire Amour, déjà nommé « tyran » plus haut. Il avoue donc que l’amour, dans ses vers comme dans sa vie, ne cesse de le faire souffrir. Avant de quitter les animaux, La Fontaine laisse son lecteur sur un sourire."
+      ]
+    }
+  ],
+  "procedes": [
+    {"procede": "Métaphore de la course", "citation": "Bornons ici cette carrière", "effet": "Le poète présente son recueil comme une course dont il fixe la fin."},
+    {"procede": "Image du cueilleur", "citation": "On n’en doit prendre que la fleur", "effet": "L’art d’écrire consiste à choisir l’essentiel plutôt qu’à tout dire."},
+    {"procede": "Vers court et haletant", "citation": "Un peu de forces et d’haleine", "effet": "Le rythme imite le souffle que le poète veut reprendre."},
+    {"procede": "Apostrophe ironique", "citation": "Amour, ce tyran de ma vie", "effet": "Le dieu galant est traité comme un maître que l’on ne peut contredire."},
+    {"procede": "Interpellation d’un ami", "citation": "Damon, vous m’exhortez", "effet": "L’adresse à Damon donne à la conclusion un ton de conversation entre amis."},
+    {"procede": "Chute plaisante", "citation": "Que son époux me causera", "effet": "Le dernier vers retourne le souhait en reproche amusé contre l’Amour."}
+  ],
+  "morale": "Aucune morale : ce n’est pas une fable. Le texte énonce seulement un principe de brièveté : « On n’en doit prendre que la fleur ».",
+  "faq": [
+    {"q": "À quoi sert l’épilogue du premier recueil des Fables ?", "r": "Il clôt le Livre VI, donc le premier recueil publié en 1668. La Fontaine y annonce qu’il cesse d’écrire de longs ouvrages, qu’il veut se reposer et qu’il va se consacrer à Psyché à la demande de son ami Damon."},
+    {"q": "Quelle est la forme de ce texte ?", "r": "L’épilogue compte seize vers mêlés, c’est-à-dire de longueurs différentes, avec des rimes irrégulières. Les vers courts, comme « Les longs ouvrages me font peur », alternent avec des vers plus longs, comme « Retournons à Psyché. Damon, vous m’exhortez »."},
+    {"q": "Qui est Damon dans l’épilogue ?", "r": "Damon est l’ami à qui La Fontaine s’adresse au vers 11. Il l’exhorte à raconter les malheurs et les félicités de Psyché, et le poète répond par un consentement : « J’y consens »."}
+  ]
+}

@@ -1,0 +1,837 @@
+{
+ "id": 108,
+ "titre_court": "Thérèse Raquin",
+ "genre": "roman naturaliste",
+ "date": "1867",
+ "reponse_directe": "Thérèse Raquin est un roman d’Émile Zola publié en 1867. Dans une mercerie sombre du passage du Pont-Neuf, à Paris, Thérèse et son amant Laurent noient Camille, le mari maladif, pour vivre ensemble. Une fois mariés, le remords, la peur et la haine les détruisent sous le regard muet de Mme Raquin, la mère de la victime.",
+ "resume_court": "Mariée à son cousin Camille, enfant chétif et égoïste, Thérèse étouffe dans la boutique humide du passage du Pont-Neuf tenue par sa tante, Mme Raquin. Elle devient la maîtresse de Laurent, un ami de son mari. Les amants noient Camille dans la Seine, à Saint-Ouen, et maquillent le meurtre en accident. Mariés quinze mois plus tard, ils sont hantés chaque nuit par le noyé. Mme Raquin, paralysée, découvre la vérité. Les deux meurtriers finissent par s’empoisonner ensemble sous ses yeux.",
+ "resume": [
+  "Mme Raquin, ancienne mercière de Vernon, a élevé ensemble son fils Camille, enfant maladif qu’elle a disputé à la mort pendant quinze ans, et sa nièce Thérèse, fille de son frère le capitaine Degans et d’une femme née à Oran. Thérèse, d’une santé de fer, grandit dans la chambre du malade et apprend à cacher sous un visage immobile une nature ardente. À vingt et un ans, elle épouse son cousin sans protester. Huit jours après les noces, Camille exige de vivre à Paris : sa mère achète une petite mercerie dans le passage du Pont-Neuf, galerie étroite et humide, et Camille entre comme employé à l’administration du chemin de fer d’Orléans. Pendant trois ans, la vie de Thérèse se réduit au comptoir et aux soirées du jeudi, où l’on joue aux dominos avec l’ancien commissaire Michaud, son fils Olivier, la femme de celui-ci, Suzanne, et le vieux collègue de Camille, Grivet.",
+  "Un jeudi, Camille ramène Laurent, un camarade d’enfance devenu employé à la même compagnie après avoir essayé le droit et la peinture. Grand, sanguin, paresseux, Laurent propose de faire le portrait de Camille. Pendant les séances, Thérèse ne quitte plus la pièce ; Laurent calcule qu’une maîtresse qui ne lui coûterait rien est une bonne affaire. Le jour où le portrait est achevé, il la prend dans ses bras. Pendant huit mois, les amants se retrouvent dans la chambre conjugale, l’après-midi, à deux pas de Mme Raquin qui tient la boutique. Quand le chef de Laurent lui interdit de s’absenter, les rendez-vous deviennent impossibles. Dans la mansarde de la rue Saint-Victor, Thérèse et Laurent évoquent pour la première fois la mort du mari.",
+  "Un dimanche d’automne, à Saint-Ouen, Laurent propose une promenade en canot avant le dîner. Au milieu d’un bras de la Seine, il saisit Camille et le jette à l’eau ; dans la lutte, Camille le mord au cou et lui arrache un morceau de chair. Laurent fait chavirer la barque, sauve Thérèse évanouie et joue l’ami désespéré. Des canotiers se disent témoins de l’accident, l’ancien commissaire Michaud et Olivier appuient le récit de Laurent, et les journaux en font un fait-divers. Laurent passe chaque matin à la Morgue jusqu’à reconnaître le cadavre, quinze jours plus tard. Mme Raquin, brisée, voit ses jambes s’alourdir.",
+  "Pendant quinze mois, les amants s’évitent : le meurtre a éteint leur désir. Thérèse lit des romans, Laurent prend un modèle pour maîtresse. Puis le désir revient, et avec lui les cauchemars : chaque nuit, le noyé les visite. Pour se protéger, ils décident de se marier et manœuvrent pour que l’idée vienne de Michaud et de Mme Raquin, qui donne à sa nièce les quarante et quelques mille francs de sa fortune. La nuit de noces tourne à l’épouvante : la morsure de Camille brûle le cou de Laurent, le portrait du mort les regarde, le chat François gratte à la porte. Ils ne peuvent plus se toucher : il leur semble que le cadavre est couché entre eux dans le lit.",
+  "Laurent quitte son emploi, loue un atelier et découvre qu’il a du talent, mais toutes les têtes qu’il peint ressemblent à Camille. Mme Raquin est frappée de paralysie ; seuls ses yeux vivent. Un soir, pendant une crise, les époux laissent échapper des aveux et elle comprend tout. Au jeudi suivant, elle parvient à tracer sur la toile cirée « Thérèse et Laurent ont… » avant que sa main ne retombe ; Grivet complète la phrase à contresens. Le couple se déchire : querelles, coups, accusations mutuelles. Thérèse joue le remords à genoux devant sa tante, puis se jette dans la débauche ; Laurent tue le chat contre la muraille, extorque cinq mille francs et s’étourdit à son tour, sans succès.",
+  "Chacun décide alors de tuer l’autre : Laurent vole un flacon d’acide prussique, Thérèse fait aiguiser un couteau. Le dernier jeudi est le plus gai de tous ; Grivet appelle la salle à manger le Temple de la Paix. Une fois les invités partis, les époux se surprennent l’un l’autre, le flacon et le couteau à la main. Ils éclatent en sanglots, se partagent le verre de poison et tombent morts, la bouche de Thérèse contre la cicatrice de Laurent. Mme Raquin, immobile, contemple leurs cadavres pendant près de douze heures."
+ ],
+ "chapitres": [
+  {
+   "titre": "Préface de la deuxième édition (1868)",
+   "resume": "Datée du 15 avril 1868, la préface répond aux critiques qui ont traité le roman d’ordure. Zola affirme avoir voulu étudier « des tempéraments et non des caractères » : Thérèse et Laurent sont des personnages dominés par leurs nerfs et leur sang, privés de libre arbitre. Leur remords n’est qu’un désordre organique. Le but est scientifique : chaque chapitre serait l’étude d’un cas de physiologie. Zola imagine ensuite les objections d’une critique sérieuse (cas trop exceptionnel, style trop tendu) et se réclame du groupe des écrivains naturalistes.",
+   "citation": "J’ai simplement fait sur deux corps vivants le travail analytique que les chirurgiens font sur des cadavres."
+  },
+  {
+   "titre": "Chapitre I — Le passage du Pont-Neuf",
+   "resume": "Le roman s’ouvre sur la description d’un passage étroit et sombre entre la rue Mazarine et la rue de Seine : dalles humides, vitrage noir de crasse, boutiques comme des trous. Une mercerie porte sur sa vitre le nom de Thérèse Raquin. Derrière le comptoir, on aperçoit un profil pâle de jeune femme, une vieille dame qui somnole, un gros chat tigré et un homme d’une trentaine d’années, chétif, à l’air d’enfant malade. Le soir, la famille monte au logement ; la jeune femme fixe longuement la grande muraille noire avant de se coucher.",
+   "citation": "Elle promenait sur cette muraille un regard vague, et, muette, elle venait se coucher à son tour, dans une indifférence dédaigneuse."
+  },
+  {
+   "titre": "Chapitre II — L’enfance à Vernon",
+   "resume": "Retour en arrière. Mme Raquin, veuve, a vendu sa mercerie de Vernon et vit de deux mille francs de rente dans une maison au bord de la Seine. Elle a sauvé son fils Camille de toutes les maladies et l’a gardé ignorant. Thérèse lui a été confiée à deux ans par son frère, le capitaine Degans, revenu d’Algérie ; l’enfant est née à Oran. Élevée dans la chambre du malade, Thérèse cache une énergie sauvage sous des airs soumis. Mme Raquin décide de marier les deux cousins ; le mariage ne change rien.",
+   "citation": "Elle possédait un sang-froid suprême, une apparente tranquillité qui cachait des emportements terribles."
+  },
+  {
+   "titre": "Chapitre III — L’installation à Paris",
+   "resume": "Huit jours après le mariage, Camille exige de partir pour Paris. Mme Raquin achète pour deux mille francs une mercerie du passage du Pont-Neuf, qui lui rappelle sa boutique de province. En y entrant, Thérèse se sent ensevelie. Camille trouve un emploi à cent francs par mois à l’administration du chemin de fer d’Orléans ; il longe la Seine, regarde les ours du Jardin des Plantes et lit Buffon par devoir. Thérèse sert les clientes avec un sourire mécanique. Trois années identiques passent.",
+   "citation": "Quand Thérèse entra dans la boutique où elle allait vivre désormais, il lui sembla qu’elle descendait dans la terre grasse d’une fosse."
+  },
+  {
+   "titre": "Chapitre IV — Les soirées du jeudi",
+   "resume": "Mme Raquin retrouve à Paris Michaud, ancien commissaire de police de Vernon, retraité rue de Seine. Il vient chaque jeudi avec son fils Olivier, employé à la préfecture de police, et la femme de celui-ci, Suzanne, petite et maladive. Camille amène Grivet, premier commis de son bureau. On boit du thé et l’on joue aux dominos de huit heures à onze heures. Thérèse caresse François, le chat tigré, et regarde ces visages avec dégoût ; elle descend avec soulagement dès que la sonnette annonce une cliente.",
+   "citation": "elle se croyait enfouie au fond d’un caveau, en compagnie de cadavres mécaniques, remuant la tête, agitant les jambes et les bras, lorsqu’on tirait des ficelles."
+  },
+  {
+   "titre": "Chapitre V — L’arrivée de Laurent",
+   "resume": "Un jeudi, Camille ramène Laurent, fils d’un paysan de Jeufosse et camarade d’école, employé à la même compagnie depuis dix-huit mois. Laurent raconte qu’il a fait semblant d’étudier le droit pour toucher la pension paternelle et qu’il a vécu dans un atelier de peintre ; il attend la mort de son père pour ne plus rien faire. Thérèse détaille son cou large, ses grosses mains, sa beauté sanguine. Quand il évoque ses modèles nus, elle le fixe avec une ardeur muette. Laurent propose de faire le portrait de Camille.",
+   "citation": "Elle n’avait jamais vu un homme."
+  },
+  {
+   "titre": "Chapitre VI — Le portrait",
+   "resume": "Laurent vient presque chaque soir et peint Camille dans la chambre des époux. Thérèse ne quitte plus la pièce. Dans les rues, Laurent pèse froidement le pour et le contre : Thérèse est laide, il ne l’aime pas, mais une maîtresse qui ne lui coûtera rien est une économie, et il assommerait Camille d’un coup de poing en cas de problème. Le portrait achevé est hideux, mais la famille crie à la ressemblance. Camille sort chercher du champagne ; Laurent saisit Thérèse, qui s’abandonne.",
+   "citation": "le visage de Camille ressemblait à la face verdâtre d’un noyé"
+  },
+  {
+   "titre": "Chapitre VII — Les rendez-vous dans la chambre",
+   "resume": "Thérèse organise les rendez-vous : Laurent obtient des congés, monte par l’allée et l’escalier dérobé jusqu’à la chambre conjugale pendant que Mme Raquin tient la boutique. Transfigurée, Thérèse raconte sa jeunesse étouffée et sa haine de la douceur bourgeoise. Un jour, Mme Raquin monte ; Thérèse cache Laurent au pied du lit sous un jupon et feint une migraine. Une autre fois, elle imagine en riant que le chat François va tout raconter à Camille ; Laurent, glacé, met l’animal à la porte.",
+   "citation": "Tous ces gens-là sont aveugles : ils n’aiment pas."
+  },
+  {
+   "titre": "Chapitre VIII — La double vie",
+   "resume": "Le soir, Laurent dîne chez les Raquin comme chez lui. Thérèse joue à la perfection le rôle de la femme froide qui le déteste, au point que Camille lui reproche son hostilité. Elle achète des fleurs, fait poser du papier neuf : tout ce luxe est pour son amant. Zola présente le couple comme complémentaire, la femme nerveuse et hypocrite, l’homme sanguin. Thérèse savoure la comparaison entre les baisers de l’après-midi et la scène morte du soir. Cette vie dure huit mois.",
+   "citation": "il était devenu l’amant de la femme, l’ami du mari, l’enfant gâté de la mère."
+  },
+  {
+   "titre": "Chapitre IX — La mansarde de la rue Saint-Victor",
+   "resume": "Le chef de Laurent lui interdit toute absence. Après quinze jours de séparation, Thérèse invente une cliente à relancer aux Batignolles et court au grenier de Laurent. Avant de partir, elle dit qu’elle ne pourra plus revenir. Laurent souhaite la mort du mari ; Thérèse répond que les gens meurent quelquefois. Laurent parle d’accidents, d’un pied qui glisse. Seul, la nuit, il calcule les avantages du crime : épouser Thérèse, hériter, ne plus travailler. Il s’endort en murmurant qu’il le tuera.",
+   "citation": "Il n’y a qu’un voyage dont on ne revient pas…"
+  },
+  {
+   "titre": "Chapitre X — Les crimes impunis",
+   "resume": "Pendant trois semaines, les amants ne se voient plus seuls ; ils se serrent les mains à se les briser derrière les portes. Un jeudi, le vieux Michaud raconte des histoires d’assassinats et affirme que bien des meurtriers échappent à la justice, comme l’assassin d’un roulier près de Vernon. Grivet, effrayé, répond par l’histoire d’une pie voleuse qui prouverait que les coupables sont toujours punis ; Olivier se moque de lui. Thérèse et Laurent écoutent en silence, pâles, et échangent un regard.",
+   "citation": "Que de crimes restent inconnus ! que d’assassins échappent à la justice des hommes !"
+  },
+  {
+   "titre": "Chapitre XI — La noyade de Saint-Ouen",
+   "resume": "Un dimanche d’automne, Camille, Thérèse et Laurent vont à Saint-Ouen. Dans une île, Camille s’endort ; Laurent lève le talon pour lui écraser la face, puis renonce et conçoit un meurtre sans danger. Avant le dîner, il propose une promenade en canot et prévient Thérèse à voix basse. Au milieu d’un bras désert, il saisit Camille, qui appelle sa femme et le mord au cou avant d’être jeté à l’eau. Laurent fait chavirer la barque, soutient Thérèse évanouie et appelle au secours. Des canotiers se disent témoins.",
+   "citation": "Ce furent les canotiers qui mangèrent le dîner de Camille."
+  },
+  {
+   "titre": "Chapitre XII — L’impunité",
+   "resume": "Laurent va chercher Michaud pour éviter d’annoncer lui-même la nouvelle à Mme Raquin. Pendant que Michaud lui parle, il attend dehors et se bourre de gâteaux. À Saint-Ouen, Thérèse fait la malade pour ne pas parler. Olivier fait valoir sa qualité d’employé de la préfecture : le procès-verbal est réglé en dix minutes et mentionne que Laurent s’est jeté à l’eau pour sauver la victime. Dans le fiacre du retour, les amants se serrent la main en secret. Laurent rentre chez lui et dort profondément.",
+   "citation": "le furieux serrement de main qu’ils échangeaient était comme un poids écrasant jeté sur la tête de Camille pour le maintenir sous l’eau."
+  },
+  {
+   "titre": "Chapitre XIII — La Morgue",
+   "resume": "Au réveil, Laurent examine la morsure, un trou rouge sous l’oreille droite. Au bureau, il passe pour un héros. Le corps n’ayant pas été retrouvé, il va chaque matin à la Morgue examiner les noyés. Zola décrit ce spectacle gratuit et son public : ouvriers, rentiers, dames élégantes, gamins. Au bout d’une semaine, Laurent découvre Camille sur une dalle, après quinze jours dans l’eau, la face grimaçante et le torse pourri. Il prévient Michaud ; on enterre le noyé et l’on dresse l’acte de décès.",
+   "citation": "Voilà ce que j’en ai fait. Il est ignoble."
+  },
+  {
+   "titre": "Chapitre XIV — Le deuil",
+   "resume": "La boutique reste fermée trois jours. Mme Raquin, assommée par la douleur, délire dans son lit ; Thérèse reste couchée, le visage contre le mur, pour préparer le rôle qu’elle doit jouer. Le troisième jour, elle se lève et va voir sa tante, qui l’embrasse en pleurant son fils et lui dit qu’elle n’a plus qu’elle au monde. Les jambes de Mme Raquin se sont alourdies : il lui faut une canne. Elle veut pourtant rouvrir la boutique et reste désormais clouée derrière le comptoir.",
+   "citation": "À côté d’elle, Thérèse songeait et attendait."
+  },
+  {
+   "titre": "Chapitre XV — La place vide",
+   "resume": "Laurent revient de temps en temps ; Mme Raquin voit en lui le sauveur de sa nièce. Un jeudi, Michaud, Grivet, Olivier et Suzanne reviennent d’eux-mêmes. Devant la boîte de dominos et la place vide de son fils, Mme Raquin éclate en sanglots. Les invités, qui ne pensent plus à Camille, l’exhortent à ne pas gâcher la soirée par des formules toutes faites, puis l’on joue. Laurent, satisfait de voir revenir les jeudis, ose enfin regarder Thérèse, vêtue de noir.",
+   "citation": "Ce désespoir glaça et ennuya la société."
+  },
+  {
+   "titre": "Chapitre XVI — Quinze mois d’attente",
+   "resume": "Pendant quinze mois, le meurtre semble avoir éteint le désir des amants : ils s’évitent et mettent leur froideur sur le compte de la prudence. Thérèse s’apaise, s’intéresse au passage, s’éprend une semaine d’un étudiant et dévore des romans qui la rendent plus nerveuse. Laurent engraisse, devient un employé modèle et garde pendant près d’un an un modèle pour maîtresse. Quand celle-ci le quitte, son désir pour Thérèse revient. Il lui demande de venir dans sa chambre ; elle répond par une condition.",
+   "citation": "Marions-nous, je serai à toi."
+  },
+  {
+   "titre": "Chapitre XVII — La première nuit d’épouvante",
+   "resume": "En rentrant rue Saint-Victor, Laurent a peur pour la première fois : il redoute un homme caché dans l’allée, ses allumettes se brisent, il inspecte sa chambre. Au lit, il rêve qu’il court chez Thérèse ; la morsure le brûle. Dans son demi-sommeil, c’est Camille, tel qu’à la Morgue, qui lui ouvre la porte, et le cauchemar revient plus de dix fois. Au matin, la cicatrice s’empourpre devant le miroir. Le soir, Mme Raquin raconte que Thérèse a crié toute la nuit.",
+   "citation": "son esprit le conduisait à l’épouvante en le conduisant à la volupté."
+  },
+  {
+   "titre": "Chapitre XVIII — La chaîne des forçats",
+   "resume": "Thérèse a été visitée la même nuit par le spectre. Zola compare les amants à deux forçats liés par une chaîne qui se tend brusquement. Ils décident de se faire offrir le mariage par Mme Raquin et les invités. En attendant, les nuits sont atroces : Thérèse laisse sa bougie allumée ; Laurent passe une nuit sous un pont à regarder couler l’eau. Il refait ses calculs : l’héritage paternel tarde, il veut ne plus travailler et hériter des quarante et quelques mille francs de Mme Raquin.",
+   "citation": "Chaque nuit, le noyé les visitait, l’insomnie les couchait sur un lit de charbons ardents et les retournait avec des pinces de feu."
+  },
+  {
+   "titre": "Chapitre XIX — La comédie des fiançailles",
+   "resume": "Thérèse joue la veuve qui dépérit ; Michaud conseille à Mme Raquin de la remarier. Laurent se rend indispensable et fait pleurer la vieille femme en vantant Camille. Un jeudi, Michaud désigne Laurent comme le mari idéal ; Mme Raquin y voit l’assurance de garder un second fils. Laurent feint la surprise, Thérèse l’abnégation. Aux fiançailles, Laurent prétend que Camille lui a crié en tombant de sauver sa femme. Mme Raquin donne à sa nièce toute sa fortune ; le père de Laurent répond par quatre lignes méprisantes.",
+   "citation": "Elle pensait, comme on dit, que cela ne sortait pas de la famille."
+  },
+  {
+   "titre": "Chapitre XX — Le jour des noces",
+   "resume": "Le mariage a lieu en décembre. En s’habillant, Laurent sent le faux-col écorcher la morsure, qui le fait souffrir toute la journée, à la mairie comme à l’église. Le repas, dans un cabinet jaune d’un restaurant de Belleville, est morne : les époux se sentent plus étrangers qu’avant. Grivet porte un toast aux futurs enfants, qui les fait pâlir. Au retour, le sourire de la marchande de bijoux faux les terrifie. Laurent entre dans la chambre nuptiale comme un homme ivre.",
+   "citation": "Je bois aux enfants de monsieur et de madame, dit-il d’un ton égrillard."
+  },
+  {
+   "titre": "Chapitre XXI — La nuit de noces",
+   "resume": "Dans la chambre fleurie, Thérèse refuse le baiser de Laurent sur l’épaule. Le nom de Camille, prononcé par mégarde, déclenche entre eux un récit muet du crime. Thérèse demande s’il a vu le corps à la Morgue. Laurent exige un baiser sur sa morsure ; elle crie qu’il y a du sang, il la force. Il croit voir Camille dans un coin : c’est le portrait qu’il a peint. Un grattement à la porte les terrifie : c’est le chat François. Ils attendent le jour sans se coucher.",
+   "citation": "Telle fut la nuit de noces de Thérèse et de Laurent."
+  },
+  {
+   "titre": "Chapitre XXII — Le cadavre dans le lit",
+   "resume": "Zola explique le changement physiologique : les nerfs de Thérèse ont pris le dessus sur le tempérament sanguin de Laurent, devenu peureux comme un nerveux. Ses remords sont purement physiques ; il ne regrette rien. Thérèse, elle, a de vagues regrets. Les premières nuits, ils restent debout près du feu, où ils croient voir Camille assis. Quand ils se couchent enfin, ils laissent une large place entre eux : ils y sentent le cadavre. Laurent se demande comment tuer Camille une seconde fois.",
+   "citation": "Ses remords étaient purement physiques."
+  },
+  {
+   "titre": "Chapitre XXIII — L’étreinte manquée",
+   "resume": "Exaspéré, Laurent décide de chasser le noyé du lit par la violence et prend Thérèse dans ses bras. Ils s’étreignent dans la douleur et l’épouvante. Thérèse cherche des lèvres la morsure pour la guérir et songe un instant à mordre à son tour pour effacer la marque ; Laurent la repousse, brûlé. Après plusieurs tentatives, ils retombent aux deux bords du lit et sanglotent. Ils croient entendre le noyé rire de sa victoire et comprennent qu’ils n’oseront plus s’embrasser.",
+   "citation": "Ils n’avaient pu le chasser du lit ; ils étaient vaincus."
+  },
+  {
+   "titre": "Chapitre XXIV — Le jour et la nuit",
+   "resume": "Les jeudis reprennent leur gaieté : Michaud a sauvé ses soirées en mariant la veuve. La vie des époux se dédouble. Le jour, Laurent se rassure devant un bol de café au lait et flâne au bureau ; Thérèse s’épuise au ménage puis somnole au comptoir, apaisée par la présence de Suzanne. Le soir, la voix de Mme Raquin les protège, et ils préfèrent les jeudis bruyants. Mais la paralysie gagne la vieille femme. Les invités voient en eux un ménage modèle ; Grivet les appelle les tourtereaux.",
+   "citation": "Eux seuls savaient que le cadavre de Camille couchait entre eux"
+  },
+  {
+   "titre": "Chapitre XXV — Les cinq têtes",
+   "resume": "Quatre mois après la noce, Laurent démissionne et obtient, grâce à Mme Raquin, cent francs par mois et un atelier rue Mazarine. Il y dort d’abord. Son ancien ami peintre, rencontré devant l’Institut, le trouve aminci et distingué, puis découvre avec stupeur cinq études d’une vraie puissance. Mais il remarque qu’elles se ressemblent toutes. Laurent comprend qu’elles ressemblent à Camille. Il lacère les toiles et constate que sa main ne dessine plus que le noyé, jusque dans les chiens et les chats.",
+   "citation": "Il a raison, murmura-t-il, ils se ressemblent tous… Ils ressemblent à Camille."
+  },
+  {
+   "titre": "Chapitre XXVI — La révélation",
+   "resume": "Mme Raquin est frappée de paralysie : elle ne peut plus parler, puis plus bouger les mains. Seuls ses yeux vivent. Les époux l’installent entre eux pour ne pas rester seuls ; Grivet prétend lire dans son regard et se trompe toujours. Elle est heureuse des soins de ses enfants. Un soir, Laurent, en pleine crise, laisse échapper des aveux : elle comprend tout. Sa bonté se change en désir de vengeance. Laurent la porte jusqu’à son lit et la provoque.",
+   "citation": "Ce sont mes enfants qui ont tué mon enfant"
+  },
+  {
+   "titre": "Chapitre XXVII — La main de Mme Raquin",
+   "resume": "Le jeudi suivant, les époux hésitent à laisser la paralytique avec les invités, puis s’y résignent pour ne pas éveiller de soupçon. Par un effort de volonté, Mme Raquin fait ramper sa main droite jusqu’à la table et trace des lettres sur la toile cirée. Olivier lit les noms de Thérèse et de Laurent, puis le verbe ont ; la paralysie revient et la main retombe. Grivet complète la phrase à sa façon, et tous louent les époux. Mme Raquin se sent abandonnée par le ciel.",
+   "citation": "Thérèse et Laurent ont bien soin de moi."
+  },
+  {
+   "titre": "Chapitre XXVIII — La haine",
+   "resume": "Deux mois après le mariage, la haine s’installe. Chaque soir, après le repas, une querelle éclate pour un rien et revient toujours à la noyade. Mme Raquin, immobile, apprend ainsi chaque détail du crime. Un soir, Laurent se plaint que l’eau de la carafe a un goût de rivière : Thérèse éclate en sanglots et l’accuse. Il répond qu’elle l’a poussé au meurtre. Chacun se défend comme devant un tribunal. Une joie ardente brille dans les yeux de la paralytique quand Laurent lève la main sur Thérèse.",
+   "citation": "Ils ne voulaient pas reconnaître tout haut que leur mariage était le châtiment fatal du meurtre"
+  },
+  {
+   "titre": "Chapitre XXIX — La comédie du remords",
+   "resume": "Thérèse change de tactique : elle pleure Camille, s’agenouille dix fois par jour devant Mme Raquin comme devant un prie-Dieu, lui demande pardon et finit par l’embrasser, persuadée d’avoir obtenu sa grâce. La paralytique, qui ne peut ni crier ni s’essuyer les joues, vit ces baisers comme un supplice. Thérèse fait l’éloge de son premier mari pour torturer Laurent, qui la bat. À force d’être comparé à Camille et de toucher ses objets, Laurent finit par croire qu’il est Camille.",
+   "citation": "Elle eut ainsi des remords par calcul"
+  },
+  {
+   "titre": "Chapitre XXX — La mort du chat",
+   "resume": "Mme Raquin tente de se laisser mourir de faim, puis se ravise pour assister au châtiment. Thérèse fait venir Suzanne, laisse la boutique se vider de clientes : il faut entamer le capital. Enceinte, elle provoque Laurent pour recevoir des coups au ventre et fait une fausse couche. Laurent, désœuvré, ne peut plus peindre ; la morsure le ronge. Exaspéré par le regard de François, il jette le chat contre la muraille noire. Thérèse devient sombre et multiplie les sorties, ce qui inquiète Laurent.",
+   "citation": "La paresse, cette existence de brute qu’il avait rêvée, était son châtiment."
+  },
+  {
+   "titre": "Chapitre XXXI — La débauche et les projets de meurtre",
+   "resume": "Laurent suit Thérèse, persuadé qu’elle va le dénoncer : elle boit une absinthe au café avec des étudiants et entre dans un hôtel meublé avec un jeune homme blond. Soulagé, Laurent lui extorque cinq mille francs en menaçant d’aller chez le commissaire. Tous deux cherchent en vain l’oubli dans la débauche. La méfiance les enchaîne : ils s’espionnent, vont plus de vingt fois jusqu’à la porte du commissariat. Chacun décide de tuer l’autre : Laurent vole de l’acide prussique, Thérèse fait aiguiser un couteau.",
+   "citation": "Thérèse et Laurent en arrivèrent, chacun de son côté, à rêver d’échapper par un nouveau crime aux conséquences de leur premier crime."
+  },
+  {
+   "titre": "Chapitre XXXII — Le dénouement",
+   "resume": "Le dernier jeudi est d’une gaieté particulière ; Olivier assure que la pièce sent les honnêtes gens, Grivet la nomme le Temple de la Paix. Restés seuls, Laurent verse le poison dans le verre d’eau sucrée pendant que Thérèse glisse le couteau dans sa poche. Ils se voient, se comprennent, éclatent en sanglots et choisissent la mort ensemble : Thérèse boit la moitié du verre, Laurent l’achève. Ils tombent foudroyés. Mme Raquin contemple leurs cadavres jusqu’au lendemain midi.",
+   "citation": "Ils tombèrent l’un sur l’autre, foudroyés, trouvant enfin une consolation dans la mort."
+  }
+ ],
+ "personnages_intro": "Le roman repose sur un trio, Thérèse, Laurent et Camille, sous le regard de Mme Raquin, la mère. Autour d’eux, les invités du jeudi forment un chœur aveugle qui ne soupçonne jamais rien.",
+ "personnages": [
+  {
+   "nom": "Thérèse Raquin",
+   "role": "nièce de Mme Raquin, épouse de Camille puis de Laurent",
+   "description": "Fille du capitaine Degans et d’une femme indigène née à Oran, Thérèse est confiée à sa tante à deux ans. Elle grandit dans la chambre de son cousin malade, partage ses tisanes et apprend à se taire. Zola en fait une nature nerveuse : derrière un visage immobile et un profil pâle, au nez long et aux lèvres minces, couvent des emportements terribles. Mariée sans amour à Camille, enfermée dans la boutique, elle naît à la passion avec Laurent et se montre la plus audacieuse des deux amants. Après le meurtre, elle traverse plusieurs phases : calme, lecture de romans, terreur nocturne, comédie du remords aux pieds de Mme Raquin, débauche, puis abandon dans la crasse. Elle est aussi la seule à éprouver de vagues regrets. Sa fin est un geste partagé : elle boit la première la moitié du verre de poison.",
+   "citation": "Je suis restée là toute douce, toute silencieuse, rêvant de frapper et de mordre."
+  },
+  {
+   "nom": "Laurent",
+   "role": "ami d’enfance de Camille, amant de Thérèse puis son second mari",
+   "description": "Fils d’un paysan de Jeufosse, Laurent a une trentaine d’années quand il entre dans la boutique. Grand, carré, au cou de taureau et aux poings énormes, il incarne le tempérament sanguin. Il a fait semblant d’étudier le droit, a raté sa carrière de peintre et rêve de ne rien faire. Sa liaison avec Thérèse naît d’un calcul (une maîtresse gratuite), et le meurtre de Camille aussi : il veut épouser Thérèse, hériter et vivre en paresseux. Prudent, il choisit la noyade pour faire croire à un accident. Après le crime, son tempérament se transforme : les nerfs prennent le dessus, il devient peureux, halluciné, et découvre un talent de peintre qui ne produit plus que des visages de Camille. La morsure au cou le torture jusqu’au bout. Brutal avec Thérèse, il tue le chat et finit par vouloir empoisonner sa femme.",
+   "citation": "Le père mourra bien un de ces jours ; j’attends ça pour vivre sans rien faire."
+  },
+  {
+   "nom": "Camille Raquin",
+   "role": "fils de Mme Raquin, premier mari de Thérèse, victime",
+   "description": "Enfant maladif sauvé de toutes les fièvres par sa mère, Camille reste petit, malingre, blond fade, avec une barbe rare et des taches de rousseur. Zola insiste sur son égoïsme : choyé depuis l’enfance, il n’aime que son bien-être. Il impose le départ pour Paris, rêve d’un bureau et se croit instruit parce qu’il lit Buffon sans plaisir. Il ne voit rien de la liaison de sa femme et reproche même à Thérèse sa froideur envers Laurent. Il a une peur horrible de l’eau, ce qui rend sa mort plus cruelle. Pendant la lutte dans la barque, il mord Laurent au cou : cette morsure fait de lui, mort, une présence permanente. Après la noyade, il revient sous forme de cadavre de la Morgue, de portrait, de spectre couché dans le lit et de visage reproduit malgré lui par la main de Laurent.",
+   "citation": "J’ai besoin de croire que la police est bien faite et que je ne coudoyerai jamais un meurtrier sur un trottoir."
+  },
+  {
+   "nom": "Madame Raquin",
+   "role": "mère de Camille, tante et belle-mère de Thérèse",
+   "description": "Ancienne mercière de Vernon, veuve, Mme Raquin a une soixantaine d’années au début du roman. Bonne, bavarde, attachée à ses habitudes, elle a consacré sa vie à sauver son fils et organise tout : le mariage des cousins, l’achat de la boutique, puis le remariage de Thérèse avec Laurent, qu’elle aime comme un second fils et à qui elle confie toute sa fortune. Après la noyade, elle s’affaiblit, puis la paralysie la prive de la parole et du mouvement. Elle devient alors le centre du drame : en comprenant que ses enfants ont tué son enfant, la vieille femme douce se change en être impitoyable. Sa tentative d’écrire la vérité échoue, mais ses yeux deviennent un tribunal. Elle assiste à la fin des meurtriers et les contemple morts pendant près de douze heures.",
+   "citation": "Ce sont mes enfants qui ont tué mon enfant"
+  },
+  {
+   "nom": "Michaud",
+   "role": "ancien commissaire de police de Vernon, ami de Mme Raquin",
+   "description": "Retraité rue de Seine avec quinze cents francs de pension, le vieux Michaud fonde les soirées du jeudi. Zola le décrit avec une face blafarde tachée de plaques rouges. Il raconte sans cesse des histoires de meurtres et affirme que bien des assassins restent impunis, ce qui nourrit le projet des amants. Après la noyade, c’est lui qui annonce la nouvelle à Mme Raquin et qui, avec son fils, rend le procès-verbal favorable à Laurent. Par égoïsme, pour sauver ses soirées de dominos, il pousse au remariage de Thérèse et désigne lui-même Laurent. L’homme de police, aveugle jusqu’au bout, illustre l’ironie du roman : la justice est à table chaque jeudi et ne voit rien.",
+   "citation": "Tenez, voilà le mari qu’il faut à votre nièce."
+  },
+  {
+   "nom": "Olivier Michaud",
+   "role": "fils de Michaud, employé à la préfecture de police",
+   "description": "Grand garçon de trente ans, sec et maigre, Olivier occupe un emploi de trois mille francs dans le bureau de la police d’ordre et de sûreté, ce qui rend Camille jaloux. Thérèse le déteste dès le premier jour pour sa raideur. Il se moque de Grivet et de ses histoires naïves. Après la noyade, son regard fixe épouvante Laurent, mais il ne soupçonne rien : il fait valoir sa qualité d’employé de la préfecture pour boucler le procès-verbal en dix minutes. Au dernier chapitre, il plaisante en disant que la salle à manger sent les honnêtes gens, une réplique dont l’ironie est totale. C’est lui qui déchiffre les noms tracés par Mme Raquin sans comprendre la phrase.",
+   "citation": "si on ne les arrête pas, c’est qu’on ignore qu’ils ont assassiné."
+  },
+  {
+   "nom": "Suzanne",
+   "role": "épouse d’Olivier, amie de Thérèse",
+   "description": "Toute petite femme, lente et maladive, Suzanne a un visage pâle, des yeux vagues et des lèvres blanches. Elle soutient Mme Raquin au moment où celle-ci apprend la mort de son fils, puis garde les deux femmes pendant leur deuil. Elle s’attache à Thérèse avec une sorte de terreur respectueuse. Plus tard, sa présence douce et presque morte apaise Thérèse, qui la fait venir broder au comptoir et lui confie la boutique pendant ses absences. Personnage en marge, elle sert de contraste : en la regardant, Thérèse comprend qu’on peut ne pas tuer son mari et être heureuse. Au dernier jeudi, Suzanne est enceinte et parle de ses joies pendant que Thérèse prépare le meurtre.",
+   "citation": "Je viendrai demain matin à neuf heures."
+  },
+  {
+   "nom": "Grivet",
+   "role": "premier commis au chemin de fer d’Orléans, invité du jeudi",
+   "description": "Vieil employé à vingt ans de service et deux mille cent francs, Grivet est le chef de bureau de Camille. Il vient chaque jeudi mécaniquement et ne vit que pour les dominos. Thérèse lui trouve le masque d’un crétin. Zola en fait un personnage comique : il croit à la morale de l’histoire de la pie voleuse, porte un toast aux enfants des nouveaux mariés et appelle les époux les tourtereaux. Après la paralysie de Mme Raquin, il prétend lire dans ses yeux et se trompe toujours. Sa sottise devient décisive au chapitre XXVII : il achève la phrase accusatrice par une phrase d’éloge. Au dernier soir, il nomme la salle à manger le Temple de la Paix.",
+   "citation": "Moi, je lis dans ses yeux comme dans un livre."
+  },
+  {
+   "nom": "François",
+   "role": "le chat tigré de Mme Raquin",
+   "description": "Gros chat tigré apporté de Vernon, François est présent dès le premier chapitre, accroupi sur le comptoir. Thérèse le tient sur ses genoux pendant les dominos. Il assiste aux rendez-vous des amants, immobile, les yeux ronds ; Thérèse imagine qu’il va tout raconter à Camille, et Laurent prend peur. Pendant la nuit de noces, son grattement à la petite porte fait croire au retour du noyé, et Laurent pense que Camille est entré dans le chat. Réfugié ensuite sur les genoux de Mme Raquin, il devient pour Laurent un second témoin muet. Exaspéré par son regard, Laurent le jette contre la muraille ; l’animal agonise toute la nuit, et Mme Raquin le pleure presque autant que son fils.",
+   "citation": "Laurent, à la lettre, avait peur de François."
+  }
+ ],
+ "analyse_intro": "Thérèse Raquin est le premier grand roman naturaliste de Zola : il y applique à un fait-divers criminel une méthode qu’il veut scientifique. Les thèmes ci-dessous suivent les questions que posent les élèves et les sujets de bac.",
+ "themes": [
+  {
+   "titre": "Que veut dire Zola quand il parle de tempéraments et non de caractères ?",
+   "texte": [
+    "Dans la préface de 1868, Zola donne lui-même la clé du livre : il a voulu étudier des tempéraments, c’est-à-dire des corps gouvernés par le sang et les nerfs, et non des caractères au sens moral. Ses personnages sont « dépourvus de libre arbitre » et entraînés par « les fatalités de leur chair ». Le meurtre est présenté comme une conséquence de l’adultère, et le remords comme un simple désordre organique.",
+    "Le roman applique ce programme. Laurent est le type sanguin : corps puissant, appétits, paresse, calme épais. Thérèse est la nerveuse : immobile en apparence, tendue à se rompre en dedans. Au chapitre VIII, Zola montre ce couple comme complémentaire ; au chapitre XXII, il décrit le dérèglement : les nerfs de Thérèse l’emportent sur le sang de Laurent, qui devient peureux, puis artiste. Le narrateur adopte le vocabulaire médical (éréthisme nerveux, névrose, organisme, physiologie) et parle de son récit comme d’une observation : chaque chapitre serait « l’étude d’un cas curieux de physiologie ».",
+    "Cette ambition explique le scandale : la critique a vu de l’obscénité là où Zola revendique la curiosité du savant. Elle explique aussi les limites que Zola reconnaît lui-même dans la préface, en imaginant une critique sérieuse qui lui reprocherait un cas trop exceptionnel et un style trop tendu."
+   ],
+   "citations": [
+    "Dans Thérèse Raquin, j’ai voulu étudier des tempéraments et non des caractères.",
+    "Thérèse et Laurent sont des brutes humaines, rien de plus.",
+    "L’âme est parfaitement absente, j’en conviens aisément, puisque je l’ai voulu ainsi."
+   ]
+  },
+  {
+   "titre": "Comment le désir conduit-il Thérèse et Laurent au crime ?",
+   "texte": [
+    "Le désir naît d’un regard. Au chapitre V, Thérèse, qui n’a connu que le corps chétif de Camille, détaille Laurent comme un objet : le front bas, les joues pleines, le cou large et court, les poings qui pourraient assommer un bœuf. Chez Laurent, le désir est d’abord un calcul : une maîtresse qui ne lui coûterait rien. La liaison commence par un acte sans paroles, au chapitre VI.",
+    "Zola relie ensuite l’adultère au meurtre par une logique d’obstacle. Quand les rendez-vous deviennent impossibles (chapitre IX), Camille n’est plus seulement un mari ennuyeux : il gêne. Thérèse lance l’idée d’un voyage dont on ne revient pas ; Laurent la transforme en plan. Mais le roman montre que le désir n’est pas seul en cause. Laurent tue aussi par intérêt et par paresse : au chapitre XVIII, le narrateur précise qu’il voulait surtout se mettre à la place de Camille, se faire soigner et ne plus rien faire.",
+    "Le paradoxe central est que le crime tue le désir qu’il devait satisfaire. Après la noyade, les amants n’ont plus envie l’un de l’autre ; au soir des noces, un frôlement de l’épaule suffit à les écœurer. La passion se renverse en peur, puis en haine. La culpabilité ne passe pas par la conscience morale mais par le corps : la morsure, le froid du cadavre imaginé dans le lit, la nausée des baisers."
+   ],
+   "citations": [
+    "Il tuait afin de vivre calme et heureux.",
+    "Tous deux s’avouaient avec terreur que leur passion était morte, qu’ils avaient tué leurs désirs en tuant Camille."
+   ]
+  },
+  {
+   "titre": "Remords ou maladie nerveuse : que montrent les hallucinations ?",
+   "texte": [
+    "À partir du chapitre XVII, le roman change de registre : il devient un récit d’épouvante. Laurent a peur de l’allée sombre de son hôtel, rêve que Camille lui ouvre la porte de Thérèse, croit le voir dans un coin de la chambre nuptiale, puis couché entre eux dans le lit. Thérèse laisse sa bougie allumée toute la nuit. Le spectre a un aspect précis, celui du cadavre vu à la Morgue au chapitre XIII : face verdâtre, langue noirâtre, rire ignoble.",
+    "Zola refuse pourtant le fantastique. Le noyé n’existe que dans les sens surexcités des meurtriers, et le portrait n’est qu’une toile mal peinte que Laurent reconnaît au jour. Le narrateur insiste sur le caractère physique de ce remords : au chapitre XXII, il écrit que le corps souffre et que « l’âme restait absente », et parle d’une sorte d’hystérie du meurtre.",
+    "Thérèse et Laurent ne réagissent d’ailleurs pas de la même façon. Laurent ne regrette rien : il recommencerait s’il était sûr de l’impunité. Thérèse a de vagues regrets, puis joue le remords par calcul au chapitre XXIX, comme une dévote qui croit tromper Dieu. Le châtiment ne vient ni de la justice ni de la religion, mais de l’organisme lui-même : c’est la thèse naturaliste. La fin le confirme : les meurtriers se tuent eux-mêmes, épuisés, sans avoir jamais été inquiétés par la police."
+   ],
+   "citations": [
+    "Le corps souffrait horriblement, l’âme restait absente.",
+    "Là couchait le cadavre de Camille."
+   ]
+  },
+  {
+   "titre": "Pourquoi la morsure, le portrait et le chat sont-ils des symboles ?",
+   "texte": [
+    "Trois objets font revenir la victime. La morsure d’abord : en mourant, Camille arrache un morceau de chair au cou de Laurent. La cicatrice, à droite sous l’oreille, rougit à chaque émotion, brûle au contact du faux-col le jour des noces et devient le lieu de toutes les scènes du couple : baiser forcé au chapitre XXI, tentation de Thérèse de mordre à son tour au chapitre XXIII, ongles enfoncés pendant les disputes. La dernière phrase du suicide y revient : la bouche de Thérèse heurte la cicatrice.",
+    "Le portrait ensuite. Peint au chapitre VI, il donne déjà à Camille l’air d’un noyé, avant le meurtre. Pendant la nuit de noces, Laurent le prend pour le spectre. Au chapitre XXV, sa main ne sait plus peindre que ce visage : l’art lui-même est contaminé par le crime.",
+    "Le chat François, enfin, est un témoin muet. Thérèse plaisante en imaginant qu’il va parler ; Laurent croit que Camille est entré en lui ; il finit par le tuer. Ses yeux ronds et fixes annoncent ceux de Mme Raquin paralysée, que Laurent rapproche explicitement de la bête au chapitre XXX."
+   ],
+   "citations": [
+    "Oh ! non, pas là… Il y a du sang.",
+    "Il portait ainsi partout avec lui le souvenir vivant et dévorant de son crime."
+   ]
+  },
+  {
+   "titre": "Quel rôle jouent Paris et le passage du Pont-Neuf ?",
+   "texte": [
+    "Le passage du Pont-Neuf est le premier personnage du roman. L’incipit le décrit comme un corridor étroit, humide, éclairé de lueurs pâles, qui prend le soir l’aspect d’une galerie souterraine. La boutique est un trou noir ; Thérèse s’y sent descendre « dans la terre grasse d’une fosse ». Le lexique de la tombe revient sans cesse : caveau, cimetière, fosse commune. Au chapitre XXIV, Thérèse s’imagine enterrée vive au comptoir et cette idée la console.",
+    "Ce décor illustre la thèse de la préface sur l’influence du milieu. L’enfermement commence à Vernon, dans la chambre du malade, et se poursuit dans les espaces clos de Paris : mansarde de la rue Saint-Victor, chambre conjugale, salle à manger des jeudis, atelier qui ressemble à un caveau. Les rares sorties sont liées à la Seine : la promenade de Saint-Ouen mène à la noyade, et la Morgue montre le fleuve rendant ses cadavres.",
+    "Paris est aussi un théâtre social : le passage, la Morgue où le public vient se distraire, les cafés du quartier Latin où Thérèse se perd. La muraille noire qui fait face à la fenêtre ouvre et ferme le roman : Thérèse la regarde au chapitre I, et c’est contre elle que Laurent écrase le chat au chapitre XXX."
+   ],
+   "citations": [
+    "Le passage du Pont-Neuf n’est pas un lieu de promenade.",
+    "on dirait une galerie souterraine vaguement éclairée par trois lampes funéraires."
+   ]
+  },
+  {
+   "titre": "Pourquoi le regard de Mme Raquin est-il si important ?",
+   "texte": [
+    "Pendant la première moitié du roman, Mme Raquin ne voit rien : elle monte dans la chambre où Laurent est caché sans le découvrir, accueille le meurtrier comme le sauveur de sa nièce, organise elle-même le remariage. Thérèse résume cet aveuglement au chapitre VII : ces gens-là sont aveugles parce qu’ils n’aiment pas.",
+    "La paralysie inverse la situation. Privée de la parole et du geste, Mme Raquin n’a plus que ses yeux, d’abord tendres, puis « noirs et durs, pareils à des morceaux de métal » quand elle comprend la vérité au chapitre XXVI. Elle tente de dénoncer les coupables en écrivant sur la toile cirée, mais sa main retombe. Dès lors, son regard devient une forme de justice muette : elle écoute les querelles, apprend chaque détail du crime, se réjouit quand Laurent frappe Thérèse et renonce à mourir pour voir le dénouement.",
+    "Zola en fait un dispositif tragique. La victime est attachée à ses bourreaux, qui la portent, la nourrissent et l’embrassent, et les bourreaux sont surveillés par leur victime. La dernière image du roman lui appartient : elle contemple les deux cadavres pendant près de douze heures, sans pouvoir se rassasier les yeux. Le châtiment n’est pas prononcé par un tribunal, il est regardé."
+   ],
+   "citations": [
+    "Ses yeux, si doux d’ordinaire, étaient devenus noirs et durs, pareils à des morceaux de métal.",
+    "son dernier désir était de repaître ses regards du spectacle des souffrances suprêmes qui briseraient Thérèse et Laurent."
+   ]
+  },
+  {
+   "titre": "Que représentent les invités du jeudi ?",
+   "texte": [
+    "Michaud, Olivier, Suzanne et Grivet forment le petit monde des soirées du jeudi, que Zola peint avec une ironie constante. Thérèse les voit comme des « poupées de carton » et des cadavres mécaniques. Ils jouent aux dominos de huit heures à onze heures, répètent les mêmes histoires et tiennent à leurs habitudes avec l’entêtement des brutes, selon le narrateur.",
+    "Leur aveuglement sert l’intrigue. Deux d’entre eux sont des hommes de police, et ce sont eux qui couvrent le crime : Michaud parle des assassins impunis devant les futurs assassins ; Olivier fait rédiger un procès-verbal favorable à Laurent ; Michaud arrange le remariage pour sauver ses soirées. Au chapitre XXVII, la vérité est écrite sur la table, et Grivet la transforme en compliment.",
+    "Leur égoïsme est souligné à chaque deuil : ils s’ennuient des larmes de Mme Raquin, ne savent comment se tenir devant la paralytique et finissent par lui parler comme à une poupée. Le dernier soir, la salle à manger devient sous leurs yeux le Temple de la Paix, quelques minutes avant le double suicide. Cette satire de la petite bourgeoisie annonce les Rougon-Macquart."
+   ],
+   "citations": [
+    "Jamais ils n’avaient soupçonné un instant le drame qui se jouait dans cette maison, si paisible et si douce, lorsqu’ils y entraient.",
+    "Cette pièce est le Temple de la Paix."
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "texte": "Dans Thérèse Raquin, j’ai voulu étudier des tempéraments et non des caractères. Là est le livre entier.",
+   "chapitre": "Préface",
+   "contexte": "Zola répond en 1868 aux critiques qui l’ont accusé d’obscénité. Il pose le principe du naturalisme : peindre des corps soumis au sang et aux nerfs, et non des âmes libres. C’est la phrase la plus citée pour présenter le roman au bac."
+  },
+  {
+   "texte": "J’ai simplement fait sur deux corps vivants le travail analytique que les chirurgiens font sur des cadavres.",
+   "chapitre": "Préface",
+   "contexte": "Zola compare le romancier au chirurgien qui dissèque. La comparaison justifie la crudité du livre par une ambition scientifique, éclaire le titre du parcours, Anatomie des passions, et annonce la théorie du roman expérimental que Zola développera en 1880."
+  },
+  {
+   "texte": "Le passage du Pont-Neuf n’est pas un lieu de promenade.",
+   "chapitre": "Chapitre I",
+   "contexte": "Phrase de l’incipit, au présent de description. Le lieu est défini par la négation : on ne fait qu’y passer vite. Le décor de l’enfermement est posé avant les personnages."
+  },
+  {
+   "texte": "Elle n’avait jamais vu un homme.",
+   "chapitre": "Chapitre V",
+   "contexte": "Thérèse découvre Laurent, le soir où Camille l’amène à la boutique. La phrase courte marque l’éveil du désir chez une femme mariée à un enfant malade ; elle est suivie d’un portrait de Laurent vu par ses yeux."
+  },
+  {
+   "texte": "Laurent avait deviné juste : il était devenu l’amant de la femme, l’ami du mari, l’enfant gâté de la mère.",
+   "chapitre": "Chapitre VIII",
+   "contexte": "Le narrateur résume la position confortable de Laurent pendant les huit mois de la liaison. La structure ternaire montre qu’il profite de toute la famille Raquin, ce qui éclaire son mobile : le confort autant que la passion."
+  },
+  {
+   "texte": "Il n’y a qu’un voyage dont on ne revient pas…",
+   "chapitre": "Chapitre IX",
+   "contexte": "Dans la mansarde de la rue Saint-Victor, Laurent demande si l’on ne pourrait pas envoyer Camille en voyage. Thérèse répond par cette périphrase de la mort : c’est elle qui formule la première l’idée du meurtre."
+  },
+  {
+   "texte": "Je le tuerai, je le tuerai.",
+   "chapitre": "Chapitre IX",
+   "contexte": "Laurent s’endort après avoir calculé les avantages du crime. La phrase est murmurée par sa pensée comme une berceuse ; cinq minutes plus tard, il dort paisiblement. Zola montre un meurtre décidé à froid."
+  },
+  {
+   "texte": "Thérèse ! Thérèse !",
+   "chapitre": "Chapitre XI",
+   "contexte": "Seules paroles de Camille pendant la lutte dans la barque. Il appelle sa femme au secours sans comprendre qu’elle est complice ; au second appel, Thérèse s’effondre au fond du canot."
+  },
+  {
+   "texte": "Ce furent les canotiers qui mangèrent le dîner de Camille.",
+   "chapitre": "Chapitre XI",
+   "contexte": "Phrase finale du chapitre de la noyade. Le détail trivial du repas réservé et mangé par d’autres efface la victime avec une ironie froide : la vie continue, et le meurtre passe pour un accident."
+  },
+  {
+   "texte": "Voilà ce que j’en ai fait. Il est ignoble.",
+   "chapitre": "Chapitre XIII",
+   "contexte": "Laurent se répète ces mots en sortant de la Morgue, où il vient de reconnaître le cadavre de Camille. L’image du noyé se grave en lui et reviendra dans toutes ses hallucinations."
+  },
+  {
+   "texte": "Marions-nous, je serai à toi.",
+   "chapitre": "Chapitre XVI",
+   "contexte": "Quinze mois après le meurtre, Laurent veut rejoindre Thérèse dans sa chambre. Elle pose le mariage comme condition. La réplique lance la seconde partie du roman, celle du couple maudit."
+  },
+  {
+   "texte": "Lorsque Camille est tombé à l’eau, il m’a crié : « Sauve ma femme, je te la confie. » Je crois accomplir ses derniers vœux en épousant Thérèse.",
+   "chapitre": "Chapitre XIX",
+   "contexte": "Laurent invente ces derniers mots de la victime devant Mme Raquin, le soir des fiançailles. Thérèse elle-même est écrasée par cette impudence ; la mère y voit au contraire une preuve de dévouement."
+  },
+  {
+   "texte": "Oh ! non, pas là… Il y a du sang.",
+   "chapitre": "Chapitre XXI",
+   "contexte": "Nuit de noces. Laurent demande à Thérèse d’embrasser la morsure de Camille pour en apaiser la brûlure. Elle refuse : la cicatrice est pour elle la trace vivante du crime. Laurent lui impose ensuite ce baiser de force."
+  },
+  {
+   "texte": "Telle fut la nuit de noces de Thérèse et de Laurent.",
+   "chapitre": "Chapitre XXI",
+   "contexte": "Phrase de clôture, après une nuit passée debout entre le portrait du mort et le chat. La sobriété de la formule souligne l’échec complet du projet des amants : le mariage, but du crime, est vide."
+  },
+  {
+   "texte": "Ses remords étaient purement physiques.",
+   "chapitre": "Chapitre XXII",
+   "contexte": "Le narrateur analyse les terreurs de Laurent. Il ne regrette pas d’avoir tué ; seuls son corps et ses nerfs ont peur. La phrase applique au récit la thèse de la préface sur le remords réduit à un désordre organique."
+  },
+  {
+   "texte": "Ce sont mes enfants qui ont tué mon enfant",
+   "chapitre": "Chapitre XXVI",
+   "contexte": "Pensée de Mme Raquin, paralysée, quand elle comprend la vérité. Le chiasme oppose les enfants adoptifs à l’enfant réel et résume la trahison. C’est le tournant qui fait d’elle un juge muet."
+  },
+  {
+   "texte": "Thérèse et Laurent ont bien soin de moi.",
+   "chapitre": "Chapitre XXVII",
+   "contexte": "Mme Raquin a écrit sur la table les mots Thérèse et Laurent ont, avant que sa main ne retombe. Grivet complète la phrase à contresens. L’ironie dramatique est totale : le lecteur sait ce que la mère voulait écrire."
+  },
+  {
+   "texte": "Cette pièce est le Temple de la Paix.",
+   "chapitre": "Chapitre XXXII",
+   "contexte": "Grivet déclame cette formule au dernier jeudi, quelques minutes avant le double suicide. Le roman se termine sur le décalage entre l’apparence d’un ménage modèle et le drame caché."
+  },
+  {
+   "texte": "Ils tombèrent l’un sur l’autre, foudroyés, trouvant enfin une consolation dans la mort.",
+   "chapitre": "Chapitre XXXII",
+   "contexte": "Après avoir découvert chacun le projet de l’autre, Thérèse et Laurent partagent le verre d’acide prussique. La mort est présentée comme le seul repos possible, et non comme une rédemption."
+  }
+ ],
+ "explications": [
+  {
+   "slug": "incipit",
+   "titre": "L’incipit : le passage du Pont-Neuf (chapitre I)",
+   "extrait": "Au bout de la rue Guénégaud, lorsqu’on vient des quais, on trouve le passage du Pont-Neuf, une sorte de corridor étroit et sombre qui va de la rue Mazarine à la rue de Seine. Ce passage a trente pas de long et deux de large, au plus ; il est pavé de dalles jaunâtres, usées, descellées, suant toujours une humidité âcre ; le vitrage qui le couvre, coupé à angle droit, est noir de crasse.\nPar les beaux jours d’été, quand un lourd soleil brûle les rues, une clarté blanchâtre tombe des vitres sales et traîne misérablement dans le passage. Par les vilains jours d’hiver, par les matinées de brouillard, les vitres ne jettent que de la nuit sur les dalles gluantes, de la nuit salie et ignoble.\nÀ gauche, se creusent des boutiques obscures, basses, écrasées, laissant échapper des souffles froids de caveau. Il y a là des bouquinistes, des marchands de jouets d’enfant, des cartonniers, dont les étalages gris de poussière dorment vaguement dans l’ombre ; les vitrines, faites de petits carreaux, moirent étrangement les marchandises de reflets verdâtres ; au-delà, derrière les étalages, les boutiques pleines de ténèbres sont autant de trous lugubres dans lesquels s’agitent des formes bizarres.\nÀ droite, sur toute la longueur du passage, s’étend une muraille contre laquelle les boutiquiers d’en face ont plaqué d’étroites armoires ; des objets sans nom, des marchandises oubliées là depuis vingt ans s’y étalent le long de minces planches peintes d’une horrible couleur brune. Une marchande de bijoux faux s’est établie dans une des armoires ; elle y vend des bagues de quinze sous, délicatement posées sur un lit de velours bleu, au fond d’une boîte en acajou.\nAu-dessus du vitrage, la muraille monte, noire, grossièrement crépie, comme couverte d’une lèpre et toute couturée de cicatrices.\nLe passage du Pont-Neuf n’est pas un lieu de promenade. On le prend pour éviter un détour, pour gagner quelques minutes. Il est traversé par un public de gens affairés dont l’unique souci est d’aller vite et droit devant eux. On y voit des apprentis en tablier de travail, des ouvrières reportant leur ouvrage, des hommes et des femmes tenant des paquets sous leur bras ; on y voit encore des vieillards se traînant dans le crépuscule morne qui tombe des vitres, et des bandes de petits enfants qui viennent là, au sortir de l’école, pour faire du tapage en courant, en tapant à coups de sabots sur les dalles. Toute la journée, c’est un bruit sec et pressé de pas sonnant sur la pierre avec une irrégularité irritante ; personne ne parle, personne ne stationne ; chacun court à ses occupations, la tête basse, marchant rapidement, sans donner aux boutiques un seul coup d’œil. Les boutiquiers regardent d’un air inquiet les passants qui, par miracle, s’arrêtent devant leurs étalages.",
+   "situation": "Ce sont les six premiers paragraphes du roman. Avant de présenter le moindre personnage, Zola décrit au présent le lieu où vivra la famille Raquin : un passage couvert de la rive gauche, à Paris. La boutique et le profil de Thérèse n’apparaîtront que plus loin dans le chapitre. Le lecteur entre donc dans le roman par un décor, conformément à l’idée naturaliste selon laquelle le milieu façonne les êtres.",
+   "problematique": "Comment cette description réaliste d’un passage parisien transforme-t-elle un lieu banal en espace de mort qui annonce le drame ?",
+   "mouvements": [
+    {
+     "titre": "Un lieu étroit, sale et sans lumière",
+     "lignes": "Paragraphes 1 et 2",
+     "analyse": [
+      "Le texte s’ouvre sur une localisation précise : la rue Guénégaud, les quais, la rue Mazarine, la rue de Seine. Ces noms réels créent un effet de réel et ancrent le roman dans le Paris contemporain. Le passage est aussitôt défini par une périphrase dévalorisante, « une sorte de corridor étroit et sombre » : le mot corridor rapproche la rue d’un couloir intérieur, et l’approximation une sorte de suggère un lieu difficile à nommer. Les dimensions chiffrées, « trente pas de long et deux de large, au plus », relèvent de l’observation exacte, mais la restriction au plus insiste sur l’étroitesse.",
+      "La description du sol procède par accumulation d’adjectifs : « jaunâtres, usées, descellées ». Le suffixe péjoratif -âtre, qui reviendra tout au long du roman, salit la couleur. Le participe « suant toujours une humidité âcre » personnifie les dalles comme un corps fiévreux ; l’adverbe toujours fige ce mal dans la durée. Le vitrage, censé laisser passer le jour, est « noir de crasse ».",
+      "Le deuxième paragraphe est construit sur un parallélisme : « Par les beaux jours d’été » répond à « Par les vilains jours d’hiver ». L’opposition attendue entre les saisons est neutralisée. En été, la lumière n’est qu’une « clarté blanchâtre » qui « traîne misérablement », personnification qui lui prête la fatigue d’un vagabond. En hiver, le paradoxe est complet : les vitres « ne jettent que de la nuit ». La reprise amplifiée « de la nuit salie et ignoble » ajoute un jugement moral au constat visuel. Le passage est un lieu hors du temps, où aucune saison ne fait entrer la vie."
+     ]
+    },
+    {
+     "titre": "Un inventaire qui glisse vers le macabre",
+     "lignes": "Paragraphes 3 à 5",
+     "analyse": [
+      "Le regard s’organise méthodiquement : « À gauche », « À droite », « Au-dessus du vitrage ». Cet ordre spatial est celui d’un observateur qui dresse un inventaire, à la manière du savant que revendique la préface. Mais chaque étape glisse vers le lugubre. Les boutiques de gauche sont qualifiées par un rythme ternaire décroissant, « obscures, basses, écrasées », et laissent échapper « des souffles froids de caveau ». Le mot caveau introduit le champ lexical de la tombe, qui traversera tout le roman.",
+      "Les marchandises semblent mortes : les étalages « dorment vaguement dans l’ombre », les vitrines les colorent de « reflets verdâtres ». Cette couleur prépare la face verdâtre du noyé, que le portrait peint par Laurent annonce au chapitre VI et que la Morgue montre au chapitre XIII. Les boutiques deviennent enfin « autant de trous lugubres dans lesquels s’agitent des formes bizarres » : l’indéfini et l’adjectif bizarres ouvrent une inquiétude presque fantastique, sans sortir du réel.",
+      "À droite, l’humain disparaît derrière les choses : « des objets sans nom, des marchandises oubliées là depuis vingt ans ». Le temps est arrêté. La seule figure humaine est la marchande de bijoux faux, qui vend des bagues de quinze sous sur du velours bleu : un luxe de pacotille, image d’un monde où tout est imitation. Elle restera en face de l’allée par laquelle Laurent montera chez Thérèse.",
+      "Le cinquième paragraphe, très bref, se termine sur une comparaison médicale : la muraille est « comme couverte d’une lèpre et toute couturée de cicatrices ». Le mur devient un corps malade et balafré. Le mot cicatrices prend tout son sens à la relecture, puisque la cicatrice de la morsure de Camille sera la marque du crime sur le cou de Laurent. Cette même muraille noire est celle que Thérèse regarde chaque soir à la fin du chapitre."
+     ]
+    },
+    {
+     "titre": "Un lieu de passage où personne ne regarde",
+     "lignes": "Paragraphe 6",
+     "analyse": [
+      "Le dernier paragraphe s’ouvre sur une phrase négative au présent de vérité générale : « Le passage du Pont-Neuf n’est pas un lieu de promenade. » Le lieu est défini par ce qu’il n’est pas : on ne s’y arrête jamais. Les deux propositions suivantes, « pour éviter un détour, pour gagner quelques minutes », en font un simple raccourci.",
+      "Zola dresse alors un tableau social par énumération : apprentis, ouvrières, hommes et femmes chargés de paquets, vieillards, petits enfants sortant de l’école. C’est le petit peuple parisien, que les Rougon-Macquart peindront plus tard. Les vieillards se traînent dans un « crépuscule morne qui tombe des vitres » : le crépuscule, normalement moment de la journée, devient ici l’état permanent du passage.",
+      "La description passe du visuel au sonore : « un bruit sec et pressé de pas sonnant sur la pierre ». L’anaphore « personne ne parle, personne ne stationne » souligne l’indifférence générale, et les passants marchent « sans donner aux boutiques un seul coup d’œil ». Les boutiquiers, eux, regardent « d’un air inquiet » ceux qui s’arrêtent par miracle : le commerce est mourant.",
+      "Ce détail a une portée dramatique. Dans un lieu où personne ne regarde, un crime peut se cacher. L’indifférence des passants annonce l’aveuglement des invités du jeudi, qui fréquenteront la maison pendant quatre ans sans rien voir. Le seul regard qui comptera, à la fin, sera celui de Mme Raquin."
+     ]
+    }
+   ],
+   "conclusion": [
+    "Cet incipit est une description naturaliste par sa précision topographique et son ordre méthodique, mais c’est aussi une description symbolique. Par la personnification, le vocabulaire de la maladie et celui de la tombe, le passage devient un caveau où Thérèse sera enterrée vive. Plusieurs mots annoncent la suite : verdâtre, cicatrices, caveau, crépuscule.",
+    "On peut rapprocher cette ouverture de celle de Germinal (1885), où Zola fait aussi entrer le lecteur par un paysage hostile avant de lui présenter les personnages, ou de la pension Vauquer qui ouvre Le Père Goriot de Balzac, autre décor qui explique les êtres qui l’habitent."
+   ]
+  },
+  {
+   "slug": "noyade-de-camille",
+   "titre": "La noyade de Camille (chapitre XI)",
+   "extrait": "Camille, qui avait fini par se coucher à plat ventre, la tête au-dessus de l’eau, trempa ses mains dans la rivière.\n— Fichtre ! que c’est froid ! s’écria-t-il. Il ne ferait pas bon de piquer une tête dans ce bouillon-là.\nLaurent ne répondit pas. Depuis un instant il regardait les deux rives avec inquiétude ; il avançait ses grosses mains sur ses genoux, en serrant les lèvres. Thérèse, roide, immobile, la tête un peu renversée, attendait.\nLa barque allait s’engager dans un petit bras, sombre et étroit, s’enfonçant entre deux îles. On entendait, derrière l’une des îles, les chants adoucis d’une équipe de canotiers qui devaient remonter la Seine. Au loin, en amont, la rivière était libre.\nAlors Laurent se leva et prit Camille à bras-le-corps. Le commis éclata de rire.\n— Ah ! non, tu me chatouilles, dit-il, pas de ces plaisanteries-là… Voyons, finis : tu vas me faire tomber.\nLaurent serra plus fort, donna une secousse. Camille se tourna et vit la figure effrayante de son ami, toute convulsionnée. Il ne comprit pas ; une épouvante vague le saisit. Il voulut crier, et sentit une main rude qui le serrait à la gorge. Avec l’instinct d’une bête qui se défend, il se dressa sur les genoux, se cramponnant au bord de la barque. Il lutta ainsi pendant quelques secondes.\n— Thérèse ! Thérèse ! appela-t-il d’une voix étouffée et sifflante.\nLa jeune femme regardait, se tenant des deux mains à un banc du canot qui craquait et dansait sur la rivière. Elle ne pouvait fermer les yeux ; une effrayante contraction les tenait grands ouverts, fixés sur le spectacle horrible de la lutte. Elle était rigide, muette.\n— Thérèse ! Thérèse ! appela de nouveau le malheureux qui râlait.\nÀ ce dernier appel, Thérèse éclata en sanglots. Ses nerfs se détendaient. La crise qu’elle redoutait la jeta toute frémissante au fond de la barque. Elle y resta pliée, pâmée, morte.\nLaurent secouait toujours Camille, en le serrant d’une main à la gorge. Il finit par l’arracher de la barque à l’aide de son autre main. Il le tenait en l’air, ainsi qu’un enfant, au bout de ses bras vigoureux. Comme il penchait la tête, découvrant le cou, sa victime, folle de rage et d’épouvante, se tordit, avança les dents et les enfonça dans ce cou. Et lorsque le meurtrier, retenant un cri de souffrance, lança brusquement le commis à la rivière, les dents de celui-ci lui emportèrent un morceau de chair.\nCamille tomba en poussant un hurlement. Il revint deux ou trois fois sur l’eau, jetant des cris de plus en plus sourds.\nLaurent ne perdit pas une seconde. Il releva le collet de son paletot pour cacher sa blessure. Puis, il saisit entre ses bras Thérèse évanouie, fit chavirer le canot d’un coup de pied, et se laissa tomber dans la Seine en tenant sa maîtresse. Il la soutint sur l’eau, appelant au secours d’une voix lamentable.",
+   "situation": "Un dimanche d’automne, Camille, Thérèse et Laurent passent la journée à Saint-Ouen. Dans un taillis, Laurent a levé le talon au-dessus de Camille endormi, puis a renoncé à ce meurtre trop dangereux. Avant le dîner, il propose une promenade en canot et souffle à Thérèse, sur la rive, qu’il va jeter son mari à l’eau. Le passage commence quand la barque dérive au crépuscule vers les îles.",
+   "problematique": "Comment Zola fait-il de la noyade une scène à la fois brutale et méthodique, qui contient déjà le châtiment des meurtriers ?",
+   "mouvements": [
+    {
+     "titre": "L’attente : une ironie tragique",
+     "lignes": "Du début à « la rivière était libre »",
+     "analyse": [
+      "Le passage s’ouvre sur l’insouciance de la victime. Couché à plat ventre, Camille trempe ses mains dans l’eau et plaisante : « Il ne ferait pas bon de piquer une tête dans ce bouillon-là. » Le lecteur, qui connaît le projet de Laurent, perçoit l’ironie tragique : la victime décrit sans le savoir sa propre mort. Le registre familier (Fichtre, piquer une tête, bouillon) souligne la naïveté de ce personnage qui a une peur horrible de l’eau et fait le brave.",
+      "En face, deux attitudes muettes. Laurent ne répond pas ; il « regardait les deux rives avec inquiétude ». Les gestes, mains avancées sur les genoux, lèvres serrées, trahissent la tension physique d’un homme qui guette le moment. Thérèse est décrite par une série d’adjectifs détachés, « roide, immobile », et le paragraphe se clôt sur un verbe isolé en fin de phrase : « attendait ». Ce verbe intransitif, sans complément, fait d’elle une complice passive.",
+      "Le quatrième paragraphe donne les conditions du crime avec une précision presque policière : un petit bras « sombre et étroit », des canotiers qu’on entend derrière une île, la rivière libre en amont. On comprend que Laurent a choisi l’endroit : caché, mais assez proche des secours pour jouer ensuite le sauveteur. Le meurtre est prémédité, conformément au caractère prudent de Laurent analysé au chapitre IX. Le décor du crépuscule d’automne, décrit juste avant le passage, prépare cette mort."
+     ]
+    },
+    {
+     "titre": "La lutte : la bête et la spectatrice",
+     "lignes": "De « Alors Laurent se leva » à « pâmée, morte »",
+     "analyse": [
+      "Le connecteur Alors marque le passage à l’acte. La première réaction de Camille est un malentendu : il croit à un jeu et rit, « Ah ! non, tu me chatouilles ». Jusqu’au bout, il est traité comme un enfant ; le rire précède la terreur, ce qui rend la scène plus cruelle.",
+      "La compréhension vient par le regard : Camille voit « la figure effrayante de son ami, toute convulsionnée ». Le mot convulsionnée appartient au vocabulaire médical que Zola emploie pour les crises nerveuses. Puis le récit bascule dans l’animalité : Camille se défend « avec l’instinct d’une bête qui se défend ». La répétition du verbe insiste sur un réflexe vital. Le naturalisme réduit la lutte à un combat de corps, sans paroles ni pensées.",
+      "Les seules paroles de la victime sont un double appel, répété deux fois : « Thérèse ! Thérèse ! ». Camille appelle au secours celle qui est complice du meurtre, ce qui donne à la scène une ironie atroce. La voix se dégrade, d’abord « étouffée et sifflante », puis celle d’un malheureux qui râle.",
+      "Thérèse est réduite au rôle de spectatrice forcée : « Elle ne pouvait fermer les yeux ; une effrayante contraction les tenait grands ouverts ». Ce n’est pas sa volonté mais son corps qui la contraint à voir. Au second appel, ses nerfs cèdent ; la série « pliée, pâmée, morte », avec son allitération en p et sa gradation, mime l’effondrement. L’adjectif morte, au sens figuré, annonce qu’elle aussi sera détruite par ce crime."
+     ]
+    },
+    {
+     "titre": "La morsure, la chute et la mise en scène",
+     "lignes": "De « Laurent secouait toujours Camille » à la fin",
+     "analyse": [
+      "Laurent soulève sa victime « ainsi qu’un enfant, au bout de ses bras vigoureux » : la comparaison souligne la disproportion des forces et prolonge l’image de Camille comme éternel petit malade. C’est alors que la victime, « folle de rage et d’épouvante », enfonce ses dents dans le cou découvert. La phrase complexe retarde le moment de la chute pour mettre en relief la morsure : « les dents de celui-ci lui emportèrent un morceau de chair ». Ce détail est le plus important du passage : la cicatrice deviendra la marque permanente du crime, la plaie qui brûle à chaque émotion et sur laquelle se termine le roman.",
+      "La disparition de Camille est rendue par une gradation descendante : il revient deux ou trois fois sur l’eau, « jetant des cris de plus en plus sourds ». Le narrateur n’ajoute aucun commentaire : la mort est un fait.",
+      "Le dernier paragraphe montre le sang-froid du meurtrier : « Laurent ne perdit pas une seconde. » Une suite de verbes d’action au passé simple (releva, saisit, fit chavirer, se laissa tomber, soutint) décrit une mise en scène efficace : cacher la blessure sous le collet, faire chavirer le canot d’un coup de pied, sauver Thérèse évanouie, appeler au secours « d’une voix lamentable ». L’adjectif dit le théâtre : Laurent joue déjà le rôle de l’ami désespéré qu’il tiendra devant les canotiers, la police et Mme Raquin."
+     ]
+    }
+   ],
+   "conclusion": [
+    "Cette scène est le centre du roman. Zola y décrit le meurtre sans pathos, avec une précision qui en fait une observation clinique : préméditation, réflexes animaux, crise nerveuse de Thérèse, sang-froid de Laurent. Mais deux détails contiennent déjà le châtiment : la morsure, qui ne guérira jamais, et le regard forcé de Thérèse, qui reverra sans cesse la lutte.",
+    "La suite du roman montre que la justice des hommes ne verra rien, puisque le procès-verbal fera de Laurent un héros. On peut comparer ce meurtre à la scène où Macbeth, chez Shakespeare, croit voir le spectre de Banquo : chez Zola aussi, c’est la victime qui revient hanter les meurtriers."
+   ]
+  },
+  {
+   "slug": "excipit",
+   "titre": "L’excipit : la mort de Thérèse et de Laurent (chapitre XXXII)",
+   "extrait": "Il enleva la carafe des mains de sa femme et remplit un verre d’eau. Puis, se tournant à demi, il y vida le petit flacon de grès, en y mettant un morceau de sucre. Pendant ce temps, Thérèse s’était accroupie devant le buffet ; elle avait pris le couteau de cuisine et cherchait à le glisser dans une des grandes poches qui pendaient à sa ceinture.\nÀ ce moment, cette sensation étrange qui prévient de l’approche d’un danger, fit tourner la tête aux époux, d’un mouvement instinctif. Ils se regardèrent. Thérèse vit le flacon dans les mains de Laurent, et Laurent aperçut l’éclair blanc du couteau qui luisait entre les plis de la jupe de Thérèse. Ils s’examinèrent ainsi pendant quelques secondes, muets et froids, le mari près de la table, la femme pliée devant le buffet. Ils comprenaient. Chacun d’eux resta glacé en retrouvant sa propre pensée chez son complice. En lisant mutuellement leur secret dessein sur leur visage bouleversé, ils se firent pitié et horreur.\nMadame Raquin, sentant que le dénouement était proche, les regardait avec des yeux fixes et aigus.\nEt brusquement Thérèse et Laurent éclatèrent en sanglots. Une crise suprême les brisa, les jeta dans les bras l’un de l’autre, faibles comme des enfants. Il leur sembla que quelque chose de doux et d’attendri s’éveillait dans leur poitrine. Ils pleurèrent, sans parler, songeant à la vie de boue qu’ils avaient menée et qu’ils mèneraient encore, s’ils étaient assez lâches pour vivre. Alors, au souvenir du passé, ils se sentirent tellement las et écœurés d’eux-mêmes, qu’ils éprouvèrent un besoin immense de repos, de néant. Ils échangèrent un dernier regard, un regard de remerciement, en face du couteau et du verre de poison. Thérèse prit le verre, le vida à moitié et le tendit à Laurent qui l’acheva d’un trait. Ce fut un éclair. Ils tombèrent l’un sur l’autre, foudroyés, trouvant enfin une consolation dans la mort. La bouche de la jeune femme alla heurter, sur le cou de son mari, la cicatrice qu’avaient laissée les dents de Camille.\nLes cadavres restèrent toute la nuit sur le carreau de la salle à manger, tordus, vautrés, éclairés de lueurs jaunâtres par les clartés de la lampe que l’abat-jour jetait sur eux. Et, pendant près de douze heures, jusqu’au lendemain vers midi, madame Raquin, roide et muette, les contempla à ses pieds, ne pouvant se rassasier les yeux, les écrasant de regards lourds.",
+   "situation": "C’est la fin du roman. Chacun des deux époux a décidé de tuer l’autre : Laurent a volé un flacon d’acide prussique, Thérèse a fait aiguiser un couteau de cuisine. Le dernier jeudi a été très gai, et Grivet a appelé la salle à manger le Temple de la Paix. Les invités partis, il ne reste dans la pièce que les deux meurtriers et Mme Raquin, paralysée dans son fauteuil.",
+   "problematique": "En quoi ce dénouement accomplit-il le châtiment des meurtriers sans aucune intervention de la justice ?",
+   "mouvements": [
+    {
+     "titre": "Deux projets de meurtre en miroir",
+     "lignes": "Paragraphes 1 et 2",
+     "analyse": [
+      "Le passage s’ouvre sur deux gestes simultanés. Laurent, qui se propose de préparer le verre d’eau sucrée, y vide le flacon « en y mettant un morceau de sucre » : le détail domestique couvre le crime. Thérèse, accroupie devant le buffet, glisse le couteau dans une poche de sa ceinture. Les deux actions sont reliées par « Pendant ce temps », qui souligne leur parallélisme.",
+      "La découverte se fait par une intuition physique : « cette sensation étrange qui prévient de l’approche d’un danger ». Le narrateur l’explique comme un réflexe, conformément à sa méthode. La phrase suivante est construite en miroir : « Thérèse vit le flacon dans les mains de Laurent, et Laurent aperçut l’éclair blanc du couteau ». Les deux propositions coordonnées échangent sujet et objet, comme les deux époux échangent leur secret.",
+      "Ce miroir accomplit une idée formulée au chapitre XVIII : les deux meurtriers n’ont plus qu’un seul corps pour souffrir. Ici, ils découvrent qu’ils ont eu la même pensée : « Chacun d’eux resta glacé en retrouvant sa propre pensée chez son complice. » Le mot complice rappelle le premier crime. La phrase finale, « ils se firent pitié et horreur », associe deux émotions qui rappellent la tragédie : la pitié et la terreur. Les meurtriers deviennent pour eux-mêmes des personnages tragiques."
+     ]
+    },
+    {
+     "titre": "Le regard de la mère et la mort partagée",
+     "lignes": "Paragraphes 3 et 4",
+     "analyse": [
+      "Un paragraphe d’une seule phrase isole Mme Raquin : elle sent que le dénouement est proche et « les regardait avec des yeux fixes et aigus ». Sa présence silencieuse fait de la scène un spectacle et d’elle un juge. Le lecteur se souvient qu’elle a renoncé à se laisser mourir pour assister à ce moment.",
+      "Le retournement est brutal : « brusquement Thérèse et Laurent éclatèrent en sanglots ». Les meurtriers redeviennent « faibles comme des enfants », et, pour la première fois depuis le crime, quelque chose de doux et d’attendri s’éveille en eux. Le suicide naît du dégoût de soi : ils pensent à la « vie de boue » qu’ils ont menée et éprouvent « un besoin immense de repos, de néant ». Aucune idée de rédemption religieuse n’apparaît ; la mort est un repos, un néant.",
+      "Le dernier regard qu’ils échangent est paradoxal : « un regard de remerciement, en face du couteau et du verre de poison ». Le partage du verre, que Thérèse vide à moitié et que Laurent achève, ressemble à une communion inversée : le couple se réunit dans la mort comme il s’était uni dans le crime. La phrase très brève « Ce fut un éclair. » traduit la rapidité de l’acide prussique, et le participe foudroyés renvoie à l’image du châtiment céleste que Mme Raquin attendait en vain au chapitre XXVI.",
+      "La dernière image du couple boucle le roman : « La bouche de la jeune femme alla heurter, sur le cou de son mari, la cicatrice qu’avaient laissée les dents de Camille. » Le dernier contact des amants se fait sur la marque de la victime, ce qui fait de Camille le témoin de leur fin."
+     ]
+    },
+    {
+     "titre": "Le tableau final : une vengeance par le regard",
+     "lignes": "Paragraphe 5",
+     "analyse": [
+      "Le dernier paragraphe est un tableau. Les corps sont désignés par un mot sans affect, les cadavres, et décrits par deux participes, « tordus, vautrés », qui les ramènent à l’animalité : Thérèse et Laurent finissent comme les brutes humaines dont parlait la préface. Le lieu est le carreau de la salle à manger, le même mot que pour leur premier rapport, au chapitre VI.",
+      "L’éclairage reprend le décor des soirées du jeudi : les lueurs jaunâtres de la lampe et de l’abat-jour. La pièce que Grivet appelait le Temple de la Paix devient un tombeau. Le suffixe -âtre, présent dès l’incipit, referme le roman.",
+      "La phrase finale accorde le dernier mot à Mme Raquin. La durée est précisée, « pendant près de douze heures, jusqu’au lendemain vers midi », comme dans un constat. La mère « roide et muette » ne peut ni crier ni bouger, mais son regard agit : elle les contemple « ne pouvant se rassasier les yeux, les écrasant de regards lourds ». Le verbe se rassasier fait du regard une nourriture, celle de la vengeance. Aucun policier, aucun juge n’apparaît : le seul tribunal du roman est cet œil immobile."
+     ]
+    }
+   ],
+   "conclusion": [
+    "Ce dénouement accomplit le programme naturaliste : le crime produit mécaniquement sa propre punition, par l’usure des nerfs et la haine, sans intervention de la justice ni de Dieu. Le suicide n’est ni un repentir ni une expiation, mais un épuisement. Le roman se clôt sur une composition circulaire : la morsure de Camille, la salle à manger des jeudis et le regard de Mme Raquin, qui ne voyait rien au début et voit tout à la fin.",
+    "On peut rapprocher cette fin de celle des tragédies classiques, comme Phèdre de Racine, où la mort clôt une passion coupable, en notant la différence : chez Zola, aucun dieu, aucune fatalité extérieure, seulement des corps et un témoin."
+   ]
+  }
+ ],
+ "fiche_bac": {
+  "intro": "Thérèse Raquin est au programme des épreuves anticipées de français en voie technologique, dans l’objet d’étude consacré au roman et au récit du Moyen Âge au XXIe siècle. Le parcours associé invite à étudier comment le roman observe et dissèque les passions humaines.",
+  "parcours": "Anatomie des passions",
+  "problematiques": [
+   "En quoi Thérèse Raquin fait-il de la passion un objet d’observation quasi scientifique ?",
+   "Thérèse et Laurent sont-ils responsables de leurs actes ou les jouets de leurs tempéraments ?",
+   "Comment le crime, censé libérer la passion, finit-il par la détruire ?",
+   "Quel rôle jouent les lieux clos dans la peinture des passions ?",
+   "Le châtiment des meurtriers est-il moral ou physiologique ?"
+  ],
+  "axes": [
+   {
+    "titre": "Axe 1 : une dissection des passions",
+    "arguments": [
+     "La préface de 1868 revendique une méthode : étudier des tempéraments, suivre « le travail sourd des passions » et faire sur des corps vivants le travail des chirurgiens sur les cadavres. Le titre du parcours, Anatomie des passions, reprend exactement cette image.",
+     "Le narrateur emploie un lexique médical (nerfs, sang, organisme, névrose, éréthisme nerveux) et commente les personnages comme des cas : au chapitre XVIII, il présente l’union des amants comme un fait de psychologie et de physiologie.",
+     "Les deux tempéraments sont opposés puis transformés : Laurent, sanguin, devient nerveux et peureux sous l’influence de Thérèse (chapitre XXII), jusqu’à développer un talent de peintre (chapitre XXV)."
+    ]
+   },
+   {
+    "titre": "Axe 2 : de la passion au crime, du crime à la haine",
+    "arguments": [
+     "Le désir naît du corps et du regard : Thérèse détaille le cou et les poings de Laurent au chapitre V. La liaison commence par un acte sans paroles au chapitre VI.",
+     "Le meurtre naît de l’obstacle et de l’intérêt : quand les rendez-vous deviennent impossibles, Laurent calcule les avantages du crime (chapitre IX). Le narrateur montre au chapitre XVIII qu’il voulait surtout ne plus travailler.",
+     "Le crime détruit la passion : la nuit de noces est un échec (chapitre XXI), l’étreinte devient torture (chapitre XXIII), puis la haine s’installe et les querelles reviennent toujours à la noyade (chapitre XXVIII)."
+    ]
+   },
+   {
+    "titre": "Axe 3 : un châtiment sans juge",
+    "arguments": [
+     "La justice humaine échoue : Michaud et Olivier, hommes de police, couvrent le crime par leur témoignage et ne soupçonnent rien en quatre ans de jeudis.",
+     "Le remords est physique : hallucinations du noyé couché dans le lit, morsure qui brûle, main de Laurent qui ne peint plus que Camille. Le narrateur précise que ses remords sont purement physiques (chapitre XXII).",
+     "Le regard de Mme Raquin paralysée remplace le tribunal : elle apprend tout, échoue à dénoncer les coupables (chapitre XXVII), puis assiste à leur suicide et contemple leurs cadavres (chapitre XXXII)."
+    ]
+   }
+  ],
+  "sujets": [
+   "Dans Thérèse Raquin, Zola affirme avoir voulu étudier des tempéraments et non des caractères. Cette ambition prive-t-elle les personnages de toute humanité ?",
+   "La passion amoureuse est-elle, dans Thérèse Raquin, une force de vie ou une force de mort ?",
+   "Peut-on dire que Thérèse Raquin est davantage le roman du remords que celui du crime ?",
+   "Selon vous, le roman qui dissèque les passions cherche-t-il à les comprendre ou à les condamner ? Vous répondrez en vous appuyant sur Thérèse Raquin et sur les textes étudiés dans le parcours.",
+   "Dans Thérèse Raquin, les lieux sont-ils seulement un décor ou participent-ils au destin des personnages ?"
+  ],
+  "oeuvres_en_echo": [
+   "Racine, Phèdre (1677) : une passion coupable vécue comme une maladie du corps, la culpabilité et la mort. Utile pour comparer la fatalité divine de la tragédie et la fatalité physiologique de Zola.",
+   "Flaubert, Madame Bovary (1857) : une femme qui étouffe dans un mariage médiocre et cherche dans l’adultère une vie plus intense ; Thérèse lit elle aussi des romans qui troublent ses nerfs (chapitre XVI).",
+   "Edmond et Jules de Goncourt, Germinie Lacerteux (1865) : roman revendiqué comme une étude vraie d’une femme du peuple dominée par ses passions ; il précède de deux ans Thérèse Raquin.",
+   "Shakespeare, Macbeth (vers 1606) : un couple criminel hanté par sa victime et par le sang ; le spectre de Banquo éclaire les hallucinations de Laurent et de Thérèse.",
+   "Dostoïevski, Crime et Châtiment (1866) : un meurtre suivi d’une longue enquête intérieure ; le remords y est moral et religieux, alors que Zola le décrit comme nerveux.",
+   "Zola, L’Assommoir (1877) : dix ans plus tard, Zola applique la même méthode à toute une famille ouvrière et à l’hérédité, dans le cycle des Rougon-Macquart."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Où se trouve la mercerie de la famille Raquin à Paris ?",
+   "choix": [
+    "Rue Saint-Victor",
+    "Dans le passage du Pont-Neuf",
+    "Aux Batignolles",
+    "Près du Jardin des Plantes"
+   ],
+   "bonne": 1,
+   "explication": "Le chapitre I décrit le passage du Pont-Neuf, qui va de la rue Mazarine à la rue de Seine. La rue Saint-Victor est l’adresse de la mansarde de Laurent."
+  },
+  {
+   "q": "Dans quelle ville la famille vivait-elle avant de s’installer à Paris ?",
+   "choix": [
+    "Rouen",
+    "Oran",
+    "Vernon",
+    "Saint-Ouen"
+   ],
+   "bonne": 2,
+   "explication": "Mme Raquin est une ancienne mercière de Vernon (chapitre II). Oran est la ville natale de Thérèse ; Saint-Ouen est le lieu de la noyade."
+  },
+  {
+   "q": "Qui est le père de Thérèse ?",
+   "choix": [
+    "Le capitaine Degans",
+    "Le vieux Michaud",
+    "Le père Laurent",
+    "M. Raquin"
+   ],
+   "bonne": 0,
+   "explication": "Au chapitre II, le capitaine Degans, frère de Mme Raquin, revient d’Algérie et lui confie la petite fille qu’il a reconnue."
+  },
+  {
+   "q": "Quel est le prétexte qui permet à Laurent de passer de longues heures près de Thérèse ?",
+   "choix": [
+    "Des leçons de dessin",
+    "Le portrait de Camille",
+    "La tenue de la boutique",
+    "Des parties de dominos"
+   ],
+   "bonne": 1,
+   "explication": "Au chapitre V, Laurent propose de faire le portrait de Camille ; il peint dans la chambre des époux, et Thérèse ne quitte plus la pièce (chapitre VI)."
+  },
+  {
+   "q": "Combien de temps dure la liaison heureuse des amants avant que le chef de Laurent ne lui interdise de s’absenter ?",
+   "choix": [
+    "Huit jours",
+    "Trois mois",
+    "Huit mois",
+    "Deux ans"
+   ],
+   "bonne": 2,
+   "explication": "Le chapitre VIII se termine ainsi : pendant huit mois, dura cette vie de secousses et d’apaisements. Au chapitre IX, le chef de Laurent lui défend de quitter le bureau."
+  },
+  {
+   "q": "Comment Camille meurt-il ?",
+   "choix": [
+    "Il est empoisonné",
+    "Il tombe d’un échafaudage",
+    "Laurent le jette dans la Seine",
+    "Il meurt de maladie"
+   ],
+   "bonne": 2,
+   "explication": "Au chapitre XI, pendant une promenade en canot à Saint-Ouen, Laurent saisit Camille, le serre à la gorge et le jette à la rivière, puis fait chavirer la barque pour simuler un accident."
+  },
+  {
+   "q": "Quelle trace la victime laisse-t-elle sur le corps de son meurtrier ?",
+   "choix": [
+    "Une griffure au visage",
+    "Une morsure au cou",
+    "Une blessure à la main",
+    "Une brûlure à l’épaule"
+   ],
+   "bonne": 1,
+   "explication": "Pendant la lutte, Camille enfonce ses dents dans le cou de Laurent et lui emporte un morceau de chair. La cicatrice, sous l’oreille droite, le fera souffrir jusqu’à la fin."
+  },
+  {
+   "q": "Où Laurent retrouve-t-il le corps de Camille ?",
+   "choix": [
+    "Sur une berge de Saint-Ouen",
+    "À la Morgue",
+    "Dans un filet de pêcheur",
+    "Il ne le retrouve jamais"
+   ],
+   "bonne": 1,
+   "explication": "Au chapitre XIII, Laurent passe chaque matin à la Morgue et y reconnaît enfin Camille, après quinze jours passés dans l’eau."
+  },
+  {
+   "q": "Combien de temps s’écoule entre la mort de Camille et le moment où Laurent demande Thérèse en mariage ?",
+   "choix": [
+    "Un mois",
+    "Environ quinze mois",
+    "Cinq ans",
+    "Huit jours"
+   ],
+   "bonne": 1,
+   "explication": "Le chapitre XVI s’ouvre sur ces mots : Quinze mois se passèrent. C’est au terme de cette attente que Thérèse répond à Laurent qu’elle sera à lui s’ils se marient."
+  },
+  {
+   "q": "Qui propose officiellement le mariage de Thérèse et de Laurent ?",
+   "choix": [
+    "Thérèse elle-même",
+    "Olivier",
+    "Le vieux Michaud",
+    "Grivet"
+   ],
+   "bonne": 2,
+   "explication": "Au chapitre XIX, les amants manœuvrent pour que l’idée vienne des autres. C’est Michaud qui désigne Laurent à Mme Raquin comme le mari qu’il faut à sa nièce."
+  },
+  {
+   "q": "Que croit voir Laurent dans un coin de la chambre pendant la nuit de noces ?",
+   "choix": [
+    "Le chat François",
+    "Mme Raquin",
+    "Camille, qui est en réalité son portrait",
+    "Un voleur"
+   ],
+   "bonne": 2,
+   "explication": "Au chapitre XXI, Laurent croit apercevoir le visage verdâtre de Camille. Thérèse lui explique que c’est le portrait qu’il a peint et que sa tante a oublié de décrocher."
+  },
+  {
+   "q": "Quels mots Mme Raquin parvient-elle à tracer sur la table avant que sa main ne retombe ?",
+   "choix": [
+    "Thérèse et Laurent ont…",
+    "Camille est mort",
+    "Au secours",
+    "Mes enfants"
+   ],
+   "bonne": 0,
+   "explication": "Au chapitre XXVII, Mme Raquin écrit sur la toile cirée les noms des meurtriers suivis du verbe ont. Grivet complète la phrase en prétendant qu’elle voulait dire qu’ils ont bien soin d’elle."
+  },
+  {
+   "q": "Quel talent inattendu Laurent découvre-t-il après le meurtre ?",
+   "choix": [
+    "La musique",
+    "La peinture",
+    "L’écriture",
+    "La sculpture"
+   ],
+   "bonne": 1,
+   "explication": "Au chapitre XXV, son ancien ami peintre est stupéfait par ses études ; mais toutes les têtes peintes par Laurent ressemblent à Camille."
+  },
+  {
+   "q": "Comment le roman se termine-t-il ?",
+   "choix": [
+    "Laurent est arrêté par la police",
+    "Thérèse se dénonce",
+    "Thérèse et Laurent s’empoisonnent ensemble",
+    "Mme Raquin meurt de chagrin"
+   ],
+   "bonne": 2,
+   "explication": "Au chapitre XXXII, chacun voulait tuer l’autre. Découvrant leur projet commun, ils éclatent en sanglots et boivent le verre d’acide prussique. Mme Raquin contemple leurs cadavres."
+  }
+ ],
+ "contexte": {
+  "intro": "Thérèse Raquin paraît en 1867, sous le Second Empire, quatre ans avant le premier volume des Rougon-Macquart ; c’est le roman qui fait connaître Émile Zola, en grande partie par le scandale.",
+  "auteur": [
+   "Émile Zola naît à Paris en 1840 et meurt à Paris en 1902. Il passe son enfance à Aix-en-Provence, s’installe à Paris en 1858 et travaille plusieurs années à la librairie Hachette, au service de la publicité, avant de vivre de sa plume comme journaliste et critique.",
+   "Thérèse Raquin est l’un de ses premiers romans. Il conçoit ensuite le vaste cycle des Rougon-Macquart, vingt romans publiés de 1871 à 1893, parmi lesquels L’Assommoir (1877) et Germinal (1885). En 1880, il théorise sa méthode dans Le Roman expérimental. En 1898, il publie J’accuse dans L’Aurore pour défendre le capitaine Dreyfus.",
+   "En 1873, Zola adapte lui-même Thérèse Raquin pour le théâtre, sous la forme d’un drame en quatre actes."
+  ],
+  "epoque": [
+   "Le roman se déroule sous le Second Empire : Camille travaille à l’administration du chemin de fer d’Orléans, Laurent évoque le procureur impérial, et Notre-Dame est alors en réparation. Paris est décrit dans ses lieux ordinaires : un passage couvert de la rive gauche, les quais, la Morgue ouverte au public, les guinguettes de Saint-Ouen.",
+   "Les années 1860 sont marquées par le prestige des sciences, en particulier de la médecine et de la physiologie. Zola veut appliquer au roman la démarche de l’observateur : décrire des corps soumis à leur tempérament et à leur milieu. Dans la préface, il se présente comme un analyste et se réclame du groupe des écrivains naturalistes.",
+   "Le roman s’inscrit dans la suite du réalisme de Balzac et de Flaubert, et dans le voisinage des frères Goncourt, qui publient Germinie Lacerteux en 1865."
+  ],
+  "reception": [
+   "Le roman paraît d’abord en feuilleton dans la revue L’Artiste en 1867, puis en volume chez l’éditeur Lacroix à la fin de la même année.",
+   "La critique se montre violente. Dans la préface de la deuxième édition, datée du 15 avril 1868, Zola rapporte qu’on a traité son livre de « flaque de boue et de sang », d’égout et d’immondice, et qu’un journaliste a parlé de « la littérature putride ». Cette formule est le titre d’un article publié en janvier 1868 dans Le Figaro par Louis Ulbach, sous le pseudonyme de Ferragus.",
+   "La préface transforme cette querelle en manifeste : Zola y affirme que le reproche d’immoralité ne prouve rien en matière de science et revendique une méthode d’observation. Elle est aujourd’hui étudiée comme l’un des premiers textes théoriques du naturalisme."
+  ]
+ },
+ "faq_pages": {
+  "resume": [
+   {
+    "q": "Quel est le résumé de Thérèse Raquin ?",
+    "r": "Thérèse, mariée à son cousin Camille, enfant chétif, s’ennuie dans une mercerie sombre du passage du Pont-Neuf. Elle devient la maîtresse de Laurent, un ami de Camille. Les amants noient Camille dans la Seine et font croire à un accident. Une fois mariés, ils sont hantés par le noyé, se haïssent, et finissent par s’empoisonner sous les yeux de Mme Raquin, paralysée, qui a tout compris."
+   },
+   {
+    "q": "Que se passe-t-il dans le chapitre 1 de Thérèse Raquin ?",
+    "r": "Le chapitre I décrit le passage du Pont-Neuf, corridor étroit, humide et sombre entre la rue Mazarine et la rue de Seine, puis la mercerie qui porte le nom de Thérèse Raquin. On y aperçoit une jeune femme au profil pâle, une vieille dame, un chat tigré et un homme chétif. Le soir, la jeune femme regarde la muraille noire avant de se coucher."
+   },
+   {
+    "q": "Comment se termine Thérèse Raquin ?",
+    "r": "Au chapitre XXXII, Laurent et Thérèse ont chacun décidé de tuer l’autre, lui avec de l’acide prussique, elle avec un couteau. Ils se surprennent, éclatent en sanglots et choisissent de mourir ensemble : Thérèse boit la moitié du verre empoisonné, Laurent l’achève. Mme Raquin, paralysée, contemple leurs cadavres jusqu’au lendemain midi."
+   },
+   {
+    "q": "Combien de chapitres compte Thérèse Raquin ?",
+    "r": "Le roman compte 32 chapitres numérotés en chiffres romains, précédés dans les éditions courantes de la préface de la deuxième édition, datée du 15 avril 1868. Le texte complet fait environ 70 000 mots. Le meurtre de Camille a lieu au chapitre XI, le mariage des amants au chapitre XX et le dénouement au chapitre XXXII."
+   },
+   {
+    "q": "Où se passe Thérèse Raquin ?",
+    "r": "L’essentiel du roman se passe à Paris, dans la mercerie et le logement du passage du Pont-Neuf, sur la rive gauche. Le chapitre II évoque l’enfance à Vernon, au bord de la Seine. La noyade a lieu à Saint-Ouen, au chapitre XI, et Laurent retrouve le corps à la Morgue au chapitre XIII."
+   }
+  ],
+  "personnages": [
+   {
+    "q": "Qui sont les personnages principaux de Thérèse Raquin ?",
+    "r": "Les personnages principaux sont Thérèse, la jeune femme nerveuse et silencieuse ; Laurent, son amant, homme sanguin et paresseux ; Camille, son premier mari, maladif et égoïste, que les amants noient ; et Mme Raquin, mère de Camille, qui découvre la vérité une fois paralysée. Michaud, Olivier, Suzanne et Grivet sont les invités des soirées du jeudi."
+   },
+   {
+    "q": "Quelle est la description physique des personnages de Thérèse Raquin ?",
+    "r": "Thérèse a un profil pâle, un nez long et étroit, des lèvres minces et une épaisse chevelure sombre. Laurent est grand, carré, avec un cou de taureau, des joues pleines et de grosses mains. Camille est petit, chétif, blond fade, avec une barbe rare et des taches de rousseur. Mme Raquin a environ soixante ans et un visage gras et placide."
+   },
+   {
+    "q": "Quel est le caractère de Thérèse et de Laurent ?",
+    "r": "Zola les définit par leur tempérament. Thérèse est nerveuse : calme en apparence, elle cache des emportements terribles et une grande audace. Laurent est sanguin : paresseux, prudent, guidé par ses appétits et son intérêt. Après le meurtre, leurs natures se dérèglent : Laurent devient peureux et halluciné, Thérèse passe de la terreur au remords joué puis à la débauche."
+   },
+   {
+    "q": "Quels sont les personnages en marge dans Thérèse Raquin ?",
+    "r": "Les personnages secondaires sont les invités du jeudi : le vieux Michaud, ancien commissaire de police, son fils Olivier, employé à la préfecture, Suzanne, la femme d’Olivier, et Grivet, collègue de Camille. Ils ne voient rien du drame. Le chat François joue aussi le rôle d’un témoin muet que Laurent redoute."
+   }
+  ],
+  "themes-et-analyse": [
+   {
+    "q": "Quels sont les thèmes principaux de Thérèse Raquin ?",
+    "r": "Les grands thèmes sont la passion charnelle et l’adultère, le crime, le remords présenté comme une maladie nerveuse, les hallucinations, l’enfermement dans le passage du Pont-Neuf, l’aveuglement de la petite bourgeoisie et la vengeance muette de Mme Raquin. Tous sont reliés par la thèse naturaliste de la préface : les personnages sont gouvernés par leur sang et leurs nerfs."
+   },
+   {
+    "q": "Quelle est la morale de Thérèse Raquin ?",
+    "r": "Zola refuse de faire une leçon de morale : dans la préface, il dit ne s’être jamais inquiété de rendre son roman plus ou moins chaste. Le récit montre pourtant que le crime détruit ceux qui le commettent. Les meurtriers ne sont jamais punis par la justice, mais le remords physique, la peur et la haine les conduisent au suicide."
+   },
+   {
+    "q": "Comment faire l’analyse linéaire de l’incipit de Thérèse Raquin ?",
+    "r": "On peut suivre trois mouvements : la situation et la lumière du passage (paragraphes 1 et 2), l’inventaire des boutiques et de la muraille (paragraphes 3 à 5), puis les passants indifférents (paragraphe 6). On montre comment la description réaliste devient un tableau de mort : humidité, verdâtre, caveau, cicatrices, qui annoncent le drame."
+   },
+   {
+    "q": "Pourquoi Thérèse Raquin est-il un roman naturaliste ?",
+    "r": "Parce que Zola y étudie, selon sa préface, des tempéraments et non des caractères : des personnages dominés par leurs nerfs et leur sang, privés de libre arbitre, observés comme des cas de physiologie. Le roman décrit l’influence du milieu, emploie un vocabulaire médical et présente le remords comme un désordre organique."
+   }
+  ]
+ }
+}

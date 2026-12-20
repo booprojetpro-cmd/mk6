@@ -1,0 +1,106 @@
+{
+  "recueil": 203,
+  "slug": "les-medecins",
+  "titre": "Les Médecins",
+  "ordre": 94,
+  "type": "fable",
+  "section": "Livre V",
+  "reponse_directe": "Dans Les Médecins, deux praticiens, Tant-pis et Tant-mieux, soignent le même malade en se contredisant : l’un annonce sa mort, l’autre sa guérison. Le malade meurt, et chacun s’en prévaut, le premier parce qu’il l’avait prévu, le second parce qu’on ne l’a pas écouté. La fable raille les prédictions invérifiables.",
+  "faits": [
+    [
+      "Forme",
+      "10 alexandrins"
+    ],
+    [
+      "Livre",
+      "Livre V, fable 12"
+    ],
+    [
+      "Date",
+      "1668 (livres I à VI du premier recueil)"
+    ],
+    [
+      "Personnages",
+      "les médecins Tant-pis et Tant-mieux, et leur malade"
+    ],
+    [
+      "Morale",
+      "implicite : aucune formule finale, la chute en tient lieu"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle la fable Les Médecins ?",
+      "texte": [
+        "Dix alexandrins suffisent à La Fontaine pour raconter une consultation qui tourne mal. Un médecin, « Tant-pis », va voir un malade que visite aussi son confrère « Tant-mieux ». Les deux ne s’entendent pas sur le traitement : « Tous deux s’étant trouvés différents pour la cure ». Le patient meurt, et la fable s’achève sur la dispute des deux hommes, chacun persuadé d’avoir eu raison."
+      ]
+    },
+    {
+      "titre": "Que signifient les noms Tant-pis et Tant-mieux ?",
+      "texte": [
+        "Les deux médecins n’ont pas d’autre nom que leur pronostic. Tant-pis est celui qui annonce le pire : son camarade « Soutînt que le gisant irait voir ses aïeux ». Tant-mieux, lui, « espérait ». Ces noms parlants réduisent chaque praticien à une seule attitude, pessimiste ou optimiste, sans qu’on sache rien de son savoir.",
+        "La Fontaine ne dit pas quelle maladie frappe le patient, ni quel remède chacun propose. Seul compte le désaccord. Le malade n’est d’ailleurs désigné que par « un malade », puis par « le gisant » : on ne connaît ni son nom ni son mal."
+      ]
+    },
+    {
+      "titre": "Comment la mort du malade est-elle racontée ?",
+      "texte": [
+        "Le poète évite le mot. Le malade « paya le tribut à nature », expression qui adoucit la chute et lui donne un ton presque administratif : la mort est une dette qu’on règle. L’euphémisme précédent, « irait voir ses aïeux », fonctionnait déjà ainsi. Le contraste est cruel : la gravité du fait est traitée avec légèreté, et le lecteur comprend que les médecins, eux, n’en sont pas affectés."
+      ]
+    },
+    {
+      "titre": "Pourquoi chacun des deux médecins se croit-il vainqueur ?",
+      "texte": [
+        "Les deux derniers vers donnent la parole aux médecins, en répliques symétriques. Le premier dit : « Il est mort ; je l’avais bien prévu. » Le second répond : « S’il m’eût cru, disait l’autre, il serait plein de vie. » Le vers 8, « Ils triomphaient encor sur cette maladie », annonce l’absurdité : la mort sert d’argument à l’un, et un avenir qui n’a pas eu lieu sert d’argument à l’autre.",
+        "L’argument de Tant-mieux est invérifiable : personne ne saura jamais ce que son traitement aurait donné. Celui de Tant-pis ne prouve rien non plus : prévoir une mort n’est pas soigner. La fable ne contient aucune morale séparée ; le portrait des deux hommes sûrs d’eux et inutiles en tient lieu."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Noms parlants",
+      "citation": "Le médecin Tant-pis allait voir un malade",
+      "effet": "Le nom résume la méthode du personnage : il annonce toujours le pire."
+    },
+    {
+      "procede": "Euphémisme",
+      "citation": "irait voir ses aïeux",
+      "effet": "La mort est dite par une formule détournée, qui prend la forme d’une visite."
+    },
+    {
+      "procede": "Euphémisme",
+      "citation": "Leur malade paya le tribut à nature",
+      "effet": "La mort devient une dette réglée, ce qui renforce le ton ironique."
+    },
+    {
+      "procede": "Ironie",
+      "citation": "Ils triomphaient encor sur cette maladie.",
+      "effet": "Les deux médecins célèbrent une victoire alors que le malade est mort."
+    },
+    {
+      "procede": "Discours direct",
+      "citation": "L’un disait : Il est mort ; je l’avais bien prévu.",
+      "effet": "La réplique donne la voix au premier médecin, qui s’attribue le mérite de la prédiction."
+    },
+    {
+      "procede": "Chute en miroir",
+      "citation": "S’il m’eût cru, disait l’autre, il serait plein de vie.",
+      "effet": "Le dernier vers répond au précédent par une phrase conditionnelle impossible à vérifier."
+    }
+  ],
+  "morale": "Aucune morale n’est énoncée : elle est implicite. La fable montre deux médecins qui s’opposent, voient mourir le malade et se renvoient la responsabilité, chacun triomphant de son pronostic.",
+  "faq": [
+    {
+      "q": "Quelle est la morale des Médecins de La Fontaine ?",
+      "r": "La fable ne l’énonce pas. Le dernier vers laisse deux médecins se vanter tous les deux alors que leur malade est mort : la leçon se lit dans cette contradiction, qui montre des prédictions que rien ne permet de vérifier."
+    },
+    {
+      "q": "Que veulent dire Tant-pis et Tant-mieux ?",
+      "r": "Ce sont deux noms parlants. Tant-pis annonce le pire pour le malade, Tant-mieux espère sa guérison. Leur seule caractéristique est ce pronostic, ce qui ridiculise d’emblée leur autorité de médecins."
+    },
+    {
+      "q": "Combien de vers compte la fable Les Médecins ?",
+      "r": "Elle compte dix vers, tous des alexandrins. C’est une fable très brève du livre V, sans morale séparée : la chute faite des deux répliques des médecins conclut directement le récit."
+    }
+  ]
+}

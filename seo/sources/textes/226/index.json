@@ -1,898 +1,1018 @@
 [
  {
   "ordre": 1,
-  "slug": "texte-entier",
-  "titre": "Texte entier",
-  "section": "",
-  "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Texte_entier"
- },
- {
-  "ordre": 2,
   "slug": "au-lecteur",
   "titre": "Au lecteur",
   "section": "",
+  "numero": 2,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Au_lecteur"
  },
  {
-  "ordre": 3,
+  "ordre": 2,
   "slug": "benediction",
   "titre": "Bénédiction",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 1,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Bénédiction"
  },
  {
-  "ordre": 4,
+  "ordre": 3,
   "slug": "lalbatros",
   "titre": "L’Albatros",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 2,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/L’Albatros"
  },
  {
-  "ordre": 5,
+  "ordre": 4,
   "slug": "elevation",
   "titre": "Élévation",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 3,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Élévation"
  },
  {
-  "ordre": 6,
+  "ordre": 5,
   "slug": "correspondances",
   "titre": "Correspondances",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 4,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Correspondances"
  },
  {
-  "ordre": 7,
+  "ordre": 6,
   "slug": "jaime-le-souvenir-de-ces-epoques-nues",
   "titre": "« J’aime le souvenir de ces époques nues »",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 5,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/«_J’aime_le_souvenir_de_ces_époques_nues_»"
  },
  {
-  "ordre": 8,
+  "ordre": 7,
   "slug": "les-phares",
   "titre": "Les Phares",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 6,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Les_Phares"
  },
  {
-  "ordre": 9,
+  "ordre": 8,
   "slug": "la-muse-malade",
   "titre": "La Muse malade",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 7,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/La_Muse_malade"
  },
  {
-  "ordre": 10,
+  "ordre": 9,
   "slug": "la-muse-venale",
   "titre": "La Muse vénale",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 8,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/La_Muse_vénale"
  },
  {
-  "ordre": 11,
+  "ordre": 10,
   "slug": "le-mauvais-moine",
   "titre": "Le Mauvais Moine",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 9,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Le_Mauvais_Moine"
  },
  {
-  "ordre": 12,
+  "ordre": 11,
   "slug": "lennemi",
   "titre": "L’Ennemi",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 10,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/L’Ennemi"
  },
  {
-  "ordre": 13,
+  "ordre": 12,
   "slug": "le-guignon",
   "titre": "Le Guignon",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 11,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Le_Guignon"
  },
  {
-  "ordre": 14,
+  "ordre": 13,
   "slug": "la-vie-anterieure",
   "titre": "La Vie antérieure",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 12,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/La_Vie_antérieure"
  },
  {
-  "ordre": 15,
+  "ordre": 14,
   "slug": "bohemiens-en-voyage",
   "titre": "Bohémiens en voyage",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 13,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Bohémiens_en_voyage"
  },
  {
-  "ordre": 16,
+  "ordre": 15,
   "slug": "lhomme-et-la-mer",
   "titre": "L’Homme et la Mer",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 14,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/L’Homme_et_la_Mer"
  },
  {
-  "ordre": 17,
+  "ordre": 16,
   "slug": "don-juan-aux-enfers",
   "titre": "Don Juan aux enfers",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 15,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Don_Juan_aux_enfers"
  },
  {
-  "ordre": 18,
+  "ordre": 17,
   "slug": "chatiment-de-lorgueil",
   "titre": "Châtiment de l’orgueil",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 16,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Châtiment_de_l’orgueil"
  },
  {
-  "ordre": 19,
+  "ordre": 18,
   "slug": "la-beaute",
   "titre": "La Beauté",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 17,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/La_Beauté"
  },
  {
-  "ordre": 20,
+  "ordre": 19,
   "slug": "lideal",
   "titre": "L’Idéal",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 18,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/L’Idéal"
  },
  {
-  "ordre": 21,
+  "ordre": 20,
   "slug": "la-geante",
   "titre": "La Géante",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 19,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/La_Géante"
  },
  {
-  "ordre": 22,
+  "ordre": 21,
   "slug": "le-masque",
   "titre": "Le Masque",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 20,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Le_Masque"
  },
  {
-  "ordre": 23,
+  "ordre": 22,
   "slug": "hymne-a-la-beaute",
   "titre": "Hymne à la beauté",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 21,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Hymne_à_la_beauté"
  },
  {
-  "ordre": 24,
+  "ordre": 23,
   "slug": "parfum-exotique",
   "titre": "Parfum exotique",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 22,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Parfum_exotique"
  },
  {
-  "ordre": 25,
+  "ordre": 24,
   "slug": "la-chevelure",
   "titre": "La Chevelure",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 23,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/La_Chevelure"
  },
  {
-  "ordre": 26,
+  "ordre": 25,
   "slug": "je-tadore-a-legal-de-la-voute-nocturne",
   "titre": "« Je t’adore à l’égal de la voûte nocturne »",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 24,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/«_Je_t’adore_à_l’égal_de_la_voûte_nocturne_»"
  },
  {
-  "ordre": 27,
+  "ordre": 26,
   "slug": "tu-mettrais-lunivers-entier-dans-ta-ruelle",
   "titre": "« Tu mettrais l’univers entier dans ta ruelle »",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 25,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/«_Tu_mettrais_l’univers_entier_dans_ta_ruelle_»"
  },
  {
-  "ordre": 28,
+  "ordre": 27,
   "slug": "sed-non-satiata",
   "titre": "Sed non satiata",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 26,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Sed_non_satiata"
  },
  {
-  "ordre": 29,
+  "ordre": 28,
   "slug": "avec-ses-vetements-ondoyants-et-nacres",
   "titre": "« Avec ses vêtements ondoyants et nacrés »",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 27,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/«_Avec_ses_vêtements_ondoyants_et_nacrés_»"
  },
  {
-  "ordre": 30,
+  "ordre": 29,
   "slug": "le-serpent-qui-danse",
   "titre": "Le Serpent qui danse",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 28,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Le_Serpent_qui_danse"
  },
  {
-  "ordre": 31,
+  "ordre": 30,
   "slug": "une-charogne",
   "titre": "Une charogne",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 29,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Une_charogne"
  },
  {
-  "ordre": 32,
+  "ordre": 31,
   "slug": "de-profundis-clamavi",
   "titre": "De profundis clamavi",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 30,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/De_profundis_clamavi"
  },
  {
-  "ordre": 33,
+  "ordre": 32,
   "slug": "le-vampire",
   "titre": "Le Vampire",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 31,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Le_Vampire"
  },
  {
-  "ordre": 34,
+  "ordre": 33,
   "slug": "une-nuit-que-jetais-pres-dune-affreuse-juive",
   "titre": "« Une nuit que j’étais près d’une affreuse Juive »",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 32,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/«_Une_nuit_que_j’étais_près_d’une_affreuse_Juive_»"
  },
  {
-  "ordre": 35,
+  "ordre": 34,
   "slug": "remords-posthume",
   "titre": "Remords posthume",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 33,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Remords_posthume"
  },
  {
-  "ordre": 36,
+  "ordre": 35,
   "slug": "le-chat-viens-mon-beau-chat-sur-mon-cur-amoureux",
   "titre": "Le Chat (« Viens, mon beau chat, sur mon cœur amoureux »)",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 34,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Le_Chat_(«_Viens,_mon_beau_chat,_sur_mon_cœur_amoureux_»)"
  },
  {
-  "ordre": 37,
+  "ordre": 36,
   "slug": "duellum",
   "titre": "Duellum",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 35,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Duellum"
  },
  {
-  "ordre": 38,
+  "ordre": 37,
   "slug": "le-balcon",
   "titre": "Le Balcon",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 36,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Le_Balcon"
  },
  {
-  "ordre": 39,
+  "ordre": 38,
   "slug": "le-possede",
   "titre": "Le Possédé",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 37,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Le_Possédé"
  },
  {
-  "ordre": 40,
+  "ordre": 39,
   "slug": "un-fantome",
   "titre": "Un Fantôme",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 38,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Un_Fantôme"
  },
  {
-  "ordre": 41,
+  "ordre": 40,
   "slug": "je-te-donne-ces-vers-afin-que-si-mon-nom",
   "titre": "« Je te donne ces vers afin que si mon nom »",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 39,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/«_Je_te_donne_ces_vers_afin_que_si_mon_nom_»"
  },
  {
-  "ordre": 42,
+  "ordre": 41,
   "slug": "semper-eadem",
   "titre": "Semper eadem",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 40,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Semper_eadem"
  },
  {
-  "ordre": 43,
+  "ordre": 42,
   "slug": "tout-entiere",
   "titre": "Tout entière",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 41,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Tout_entière"
  },
  {
-  "ordre": 44,
+  "ordre": 43,
   "slug": "que-diras-tu-ce-soir-pauvre-ame-solitaire",
   "titre": "« Que diras-tu ce soir, pauvre âme solitaire »",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 42,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/«_Que_diras-tu_ce_soir,_pauvre_âme_solitaire_»"
  },
  {
-  "ordre": 45,
+  "ordre": 44,
   "slug": "le-flambeau-vivant",
   "titre": "Le Flambeau vivant",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 43,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Le_Flambeau_vivant"
  },
  {
-  "ordre": 46,
+  "ordre": 45,
   "slug": "reversibilite",
   "titre": "Réversibilité",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 44,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Réversibilité"
  },
  {
-  "ordre": 47,
+  "ordre": 46,
   "slug": "confession",
   "titre": "Confession",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 45,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Confession"
  },
  {
-  "ordre": 48,
+  "ordre": 47,
   "slug": "laube-spirituelle",
   "titre": "L’Aube spirituelle",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 46,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/L’Aube_spirituelle"
  },
  {
-  "ordre": 49,
+  "ordre": 48,
   "slug": "harmonie-du-soir",
   "titre": "Harmonie du soir",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 47,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Harmonie_du_soir"
  },
  {
-  "ordre": 50,
+  "ordre": 49,
   "slug": "le-flacon",
   "titre": "Le Flacon",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 48,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Le_Flacon"
  },
  {
-  "ordre": 51,
+  "ordre": 50,
   "slug": "le-poison",
   "titre": "Le Poison",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 49,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Le_Poison"
  },
  {
-  "ordre": 52,
+  "ordre": 51,
   "slug": "ciel-brouille",
   "titre": "Ciel brouillé",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 50,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Ciel_brouillé"
  },
  {
-  "ordre": 53,
+  "ordre": 52,
   "slug": "le-chat-dans-ma-cervelle-se-promene",
   "titre": "Le Chat (« Dans ma cervelle se promène »)",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 51,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Le_Chat_(«_Dans_ma_cervelle_se_promène_»)"
  },
  {
-  "ordre": 54,
+  "ordre": 53,
   "slug": "le-beau-navire",
   "titre": "Le Beau Navire",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 52,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Le_Beau_Navire"
  },
  {
-  "ordre": 55,
+  "ordre": 54,
   "slug": "linvitation-au-voyage",
   "titre": "L’Invitation au voyage",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 53,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/L’Invitation_au_voyage"
  },
  {
-  "ordre": 56,
+  "ordre": 55,
   "slug": "lirreparable",
   "titre": "L’Irréparable",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 54,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/L’Irréparable"
  },
  {
-  "ordre": 57,
+  "ordre": 56,
   "slug": "causerie",
   "titre": "Causerie",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 55,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Causerie"
  },
  {
-  "ordre": 58,
+  "ordre": 57,
   "slug": "chant-dautomne",
   "titre": "Chant d’automne",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 56,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Chant_d’automne"
  },
  {
-  "ordre": 59,
+  "ordre": 58,
   "slug": "a-une-madone",
   "titre": "À une madone",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 57,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/À_une_madone"
  },
  {
-  "ordre": 60,
+  "ordre": 59,
   "slug": "chanson-dapres-midi",
   "titre": "Chanson d’après-midi",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 58,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Chanson_d’après-midi"
  },
  {
-  "ordre": 61,
+  "ordre": 60,
   "slug": "sisina",
   "titre": "Sisina",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 59,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Sisina"
  },
  {
-  "ordre": 62,
+  "ordre": 61,
   "slug": "franciscae-meae-laudes",
   "titre": "Franciscae meae laudes",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 60,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Franciscae_meae_laudes"
  },
  {
-  "ordre": 63,
+  "ordre": 62,
   "slug": "a-une-dame-creole",
   "titre": "À une dame créole",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 61,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/À_une_dame_créole"
  },
  {
-  "ordre": 64,
+  "ordre": 63,
   "slug": "moesta-et-errabunda",
   "titre": "Moesta et errabunda",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 62,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Moesta_et_errabunda"
  },
  {
-  "ordre": 65,
+  "ordre": 64,
   "slug": "le-revenant",
   "titre": "Le Revenant",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 63,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Le_Revenant"
  },
  {
-  "ordre": 66,
+  "ordre": 65,
   "slug": "sonnet-dautomne",
   "titre": "Sonnet d’automne",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 64,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Sonnet_d’automne"
  },
  {
-  "ordre": 67,
+  "ordre": 66,
   "slug": "tristesses-de-la-lune",
   "titre": "Tristesses de la lune",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 65,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Tristesses_de_la_lune"
  },
  {
-  "ordre": 68,
+  "ordre": 67,
   "slug": "les-chats",
   "titre": "Les Chats",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 66,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Les_Chats"
  },
  {
-  "ordre": 69,
+  "ordre": 68,
   "slug": "les-hiboux",
   "titre": "Les Hiboux",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 67,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Les_Hiboux"
  },
  {
-  "ordre": 70,
+  "ordre": 69,
   "slug": "la-pipe",
   "titre": "La Pipe",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 68,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/La_Pipe"
  },
  {
-  "ordre": 71,
+  "ordre": 70,
   "slug": "la-musique",
   "titre": "La Musique",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 69,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/La_Musique"
  },
  {
-  "ordre": 72,
+  "ordre": 71,
   "slug": "sepulture",
   "titre": "Sépulture",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 70,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Sépulture"
  },
  {
-  "ordre": 73,
+  "ordre": 72,
   "slug": "une-gravure-fantastique",
   "titre": "Une gravure fantastique",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 71,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Une_gravure_fantastique"
  },
  {
-  "ordre": 74,
+  "ordre": 73,
   "slug": "le-mort-joyeux",
   "titre": "Le Mort joyeux",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 72,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Le_Mort_joyeux"
  },
  {
-  "ordre": 75,
+  "ordre": 74,
   "slug": "le-tonneau-de-la-haine",
   "titre": "Le Tonneau de la haine",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 73,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Le_Tonneau_de_la_haine"
  },
  {
-  "ordre": 76,
+  "ordre": 75,
   "slug": "la-cloche-felee",
   "titre": "La Cloche fêlée",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 74,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/La_Cloche_fêlée"
  },
  {
-  "ordre": 77,
+  "ordre": 76,
   "slug": "spleen-pluviose-irrite-contre-la-ville-entiere",
   "titre": "Spleen (« Pluviôse, irrité contre la ville entière »)",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 75,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Spleen_(«_Pluviôse,_irrité_contre_la_ville_entière_»)"
  },
  {
-  "ordre": 78,
+  "ordre": 77,
   "slug": "spleen-jai-plus-de-souvenirs-que-si-javais-mille-ans",
   "titre": "Spleen (« J’ai plus de souvenirs que si j’avais mille ans »)",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 76,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Spleen_(«_J’ai_plus_de_souvenirs_que_si_j’avais_mille_ans_»)"
  },
  {
-  "ordre": 79,
+  "ordre": 78,
   "slug": "spleen-je-suis-comme-le-roi-dun-pays-pluvieux",
   "titre": "Spleen (« Je suis comme le roi d’un pays pluvieux »)",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 77,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Spleen_(«_Je_suis_comme_le_roi_d’un_pays_pluvieux_»)"
  },
  {
-  "ordre": 80,
+  "ordre": 79,
   "slug": "spleen-quand-le-ciel-bas-et-lourd-pese-comme-un-couvercle",
   "titre": "Spleen (« Quand le ciel bas et lourd pèse comme un couvercle »)",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 78,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Spleen_(«_Quand_le_ciel_bas_et_lourd_pèse_comme_un_couvercle_»)"
  },
  {
-  "ordre": 81,
+  "ordre": 80,
   "slug": "obsession",
   "titre": "Obsession",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 79,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Obsession"
  },
  {
-  "ordre": 82,
+  "ordre": 81,
   "slug": "le-gout-du-neant",
   "titre": "Le Goût du néant",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 80,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Le_Goût_du_néant"
  },
  {
-  "ordre": 83,
+  "ordre": 82,
   "slug": "alchimie-de-la-douleur",
   "titre": "Alchimie de la douleur",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 81,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Alchimie_de_la_douleur"
  },
  {
-  "ordre": 84,
+  "ordre": 83,
   "slug": "horreur-sympathique",
   "titre": "Horreur sympathique",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 82,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Horreur_sympathique"
  },
  {
-  "ordre": 85,
+  "ordre": 84,
   "slug": "lheautontimoroumenos",
   "titre": "L’Héautontimorouménos",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 83,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/L’Héautontimorouménos"
  },
  {
-  "ordre": 86,
+  "ordre": 85,
   "slug": "lirremediable",
   "titre": "L’Irremédiable",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 84,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/L’Irremédiable"
  },
  {
-  "ordre": 87,
+  "ordre": 86,
   "slug": "lhorloge",
   "titre": "L’Horloge",
-  "section": "",
+  "section": "Spleen et Idéal",
+  "numero": 85,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/L’Horloge"
  },
  {
-  "ordre": 88,
+  "ordre": 87,
   "slug": "paysage",
   "titre": "Paysage",
-  "section": "",
+  "section": "Tableaux parisiens",
+  "numero": 1,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Paysage"
  },
  {
-  "ordre": 89,
+  "ordre": 88,
   "slug": "le-soleil",
   "titre": "Le Soleil",
-  "section": "",
+  "section": "Tableaux parisiens",
+  "numero": 2,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Le_Soleil"
  },
  {
-  "ordre": 90,
+  "ordre": 89,
   "slug": "a-une-mendiante-rousse",
   "titre": "À une mendiante rousse",
-  "section": "",
+  "section": "Tableaux parisiens",
+  "numero": 3,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/À_une_mendiante_rousse"
  },
  {
-  "ordre": 91,
+  "ordre": 90,
   "slug": "le-cygne",
   "titre": "Le Cygne",
-  "section": "",
+  "section": "Tableaux parisiens",
+  "numero": 4,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Le_Cygne"
  },
  {
-  "ordre": 92,
+  "ordre": 91,
   "slug": "les-sept-vieillards",
   "titre": "Les Sept Vieillards",
-  "section": "",
+  "section": "Tableaux parisiens",
+  "numero": 5,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Les_Sept_Vieillards"
  },
  {
-  "ordre": 93,
+  "ordre": 92,
   "slug": "les-petites-vieilles",
   "titre": "Les Petites Vieilles",
-  "section": "",
+  "section": "Tableaux parisiens",
+  "numero": 6,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Les_Petites_Vieilles"
  },
  {
-  "ordre": 94,
+  "ordre": 93,
   "slug": "les-aveugles",
   "titre": "Les Aveugles",
-  "section": "",
+  "section": "Tableaux parisiens",
+  "numero": 7,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Les_Aveugles"
  },
  {
-  "ordre": 95,
+  "ordre": 94,
   "slug": "a-une-passante",
   "titre": "À une passante",
-  "section": "",
+  "section": "Tableaux parisiens",
+  "numero": 8,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/À_une_passante"
  },
  {
-  "ordre": 96,
+  "ordre": 95,
   "slug": "le-squelette-laboureur",
   "titre": "Le Squelette laboureur",
-  "section": "",
+  "section": "Tableaux parisiens",
+  "numero": 9,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Le_Squelette_laboureur"
  },
  {
-  "ordre": 97,
+  "ordre": 96,
   "slug": "le-crepuscule-du-soir",
   "titre": "Le Crépuscule du soir",
-  "section": "",
+  "section": "Tableaux parisiens",
+  "numero": 10,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Le_Crépuscule_du_soir"
  },
  {
-  "ordre": 98,
+  "ordre": 97,
   "slug": "le-jeu",
   "titre": "Le Jeu",
-  "section": "",
+  "section": "Tableaux parisiens",
+  "numero": 11,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Le_Jeu"
  },
  {
-  "ordre": 99,
+  "ordre": 98,
   "slug": "danse-macabre",
   "titre": "Danse macabre",
-  "section": "",
+  "section": "Tableaux parisiens",
+  "numero": 12,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Danse_macabre"
  },
  {
-  "ordre": 100,
+  "ordre": 99,
   "slug": "lamour-du-mensonge",
   "titre": "L’Amour du mensonge",
-  "section": "",
+  "section": "Tableaux parisiens",
+  "numero": 13,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/L’Amour_du_mensonge"
  },
  {
-  "ordre": 101,
+  "ordre": 100,
   "slug": "je-nai-pas-oublie-voisine-de-la-ville",
   "titre": "« Je n’ai pas oublié, voisine de la ville »",
-  "section": "",
+  "section": "Tableaux parisiens",
+  "numero": 14,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/«_Je_n’ai_pas_oublié,_voisine_de_la_ville_»"
  },
  {
-  "ordre": 102,
+  "ordre": 101,
   "slug": "la-servante-au-grand-cur-dont-vous-etiez-jalouse",
   "titre": "« La servante au grand cœur dont vous étiez jalouse »",
-  "section": "",
+  "section": "Tableaux parisiens",
+  "numero": 15,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/«_La_servante_au_grand_cœur_dont_vous_étiez_jalouse_»"
  },
  {
-  "ordre": 103,
+  "ordre": 102,
   "slug": "brumes-et-pluies",
   "titre": "Brumes et Pluies",
-  "section": "",
+  "section": "Tableaux parisiens",
+  "numero": 16,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Brumes_et_Pluies"
  },
  {
-  "ordre": 104,
+  "ordre": 103,
   "slug": "reve-parisien",
   "titre": "Rêve parisien",
-  "section": "",
+  "section": "Tableaux parisiens",
+  "numero": 17,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Rêve_parisien"
  },
  {
-  "ordre": 105,
+  "ordre": 104,
   "slug": "le-crepuscule-du-matin",
   "titre": "Le Crépuscule du matin",
-  "section": "",
+  "section": "Tableaux parisiens",
+  "numero": 18,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Le_Crépuscule_du_matin"
  },
  {
-  "ordre": 106,
+  "ordre": 105,
   "slug": "lame-du-vin",
   "titre": "L’Âme du vin",
-  "section": "",
+  "section": "Le Vin",
+  "numero": 1,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/L’Âme_du_vin"
  },
  {
-  "ordre": 107,
+  "ordre": 106,
   "slug": "le-vin-des-chiffonniers",
   "titre": "Le Vin des chiffonniers",
-  "section": "",
+  "section": "Le Vin",
+  "numero": 2,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Le_Vin_des_chiffonniers"
  },
  {
-  "ordre": 108,
+  "ordre": 107,
   "slug": "le-vin-de-lassassin",
   "titre": "Le Vin de l’assassin",
-  "section": "",
+  "section": "Le Vin",
+  "numero": 3,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Le_Vin_de_l’assassin"
  },
  {
-  "ordre": 109,
+  "ordre": 108,
   "slug": "le-vin-du-solitaire",
   "titre": "Le Vin du solitaire",
-  "section": "",
+  "section": "Le Vin",
+  "numero": 4,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Le_Vin_du_solitaire"
  },
  {
-  "ordre": 110,
+  "ordre": 109,
   "slug": "le-vin-des-amants",
   "titre": "Le Vin des amants",
-  "section": "",
+  "section": "Le Vin",
+  "numero": 5,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Le_Vin_des_amants"
  },
  {
-  "ordre": 111,
+  "ordre": 110,
   "slug": "la-destruction",
   "titre": "La Destruction",
-  "section": "",
+  "section": "Fleurs du mal",
+  "numero": 1,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/La_Destruction"
  },
  {
-  "ordre": 112,
+  "ordre": 111,
   "slug": "une-martyre",
   "titre": "Une martyre",
-  "section": "",
+  "section": "Fleurs du mal",
+  "numero": 2,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Une_martyre"
  },
  {
-  "ordre": 113,
+  "ordre": 112,
   "slug": "femmes-damnees-comme-un-betail-pensif-sur-le-sable-couchees",
   "titre": "Femmes damnées (« Comme un bétail pensif sur le sable couchées »)",
-  "section": "",
+  "section": "Fleurs du mal",
+  "numero": 3,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Femmes_damnées_(«_Comme_un_bétail_pensif_sur_le_sable_couchées_»)"
  },
  {
-  "ordre": 114,
+  "ordre": 113,
   "slug": "les-deux-bonnes-surs",
   "titre": "Les Deux Bonnes Sœurs",
-  "section": "",
+  "section": "Fleurs du mal",
+  "numero": 4,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Les_Deux_Bonnes_Sœurs"
  },
  {
-  "ordre": 115,
+  "ordre": 114,
   "slug": "la-fontaine-de-sang",
   "titre": "La Fontaine de sang",
-  "section": "",
+  "section": "Fleurs du mal",
+  "numero": 5,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/La_Fontaine_de_sang"
  },
  {
-  "ordre": 116,
+  "ordre": 115,
   "slug": "allegorie",
   "titre": "Allégorie",
-  "section": "",
+  "section": "Fleurs du mal",
+  "numero": 6,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Allégorie"
  },
  {
-  "ordre": 117,
+  "ordre": 116,
   "slug": "la-beatrice",
   "titre": "La Béatrice",
-  "section": "",
+  "section": "Fleurs du mal",
+  "numero": 7,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/La_Béatrice"
  },
  {
-  "ordre": 118,
+  "ordre": 117,
   "slug": "un-voyage-a-cythere",
   "titre": "Un voyage à Cythère",
-  "section": "",
+  "section": "Fleurs du mal",
+  "numero": 8,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Un_voyage_à_Cythère"
  },
  {
-  "ordre": 119,
+  "ordre": 118,
   "slug": "lamour-et-le-crane",
   "titre": "L’Amour et le Crâne",
-  "section": "",
+  "section": "Fleurs du mal",
+  "numero": 9,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/L’Amour_et_le_Crâne"
  },
  {
-  "ordre": 120,
+  "ordre": 119,
   "slug": "le-reniement-de-saint-pierre",
   "titre": "Le Reniement de saint Pierre",
-  "section": "",
+  "section": "Révolte",
+  "numero": 1,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Le_Reniement_de_saint_Pierre"
  },
  {
-  "ordre": 121,
+  "ordre": 120,
   "slug": "abel-et-cain",
   "titre": "Abel et Caïn",
-  "section": "",
+  "section": "Révolte",
+  "numero": 2,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Abel_et_Caïn"
  },
  {
-  "ordre": 122,
+  "ordre": 121,
   "slug": "les-litanies-de-satan",
   "titre": "Les Litanies de Satan",
-  "section": "",
+  "section": "Révolte",
+  "numero": 3,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Les_Litanies_de_Satan"
  },
  {
-  "ordre": 123,
+  "ordre": 122,
   "slug": "la-mort-des-amants",
   "titre": "La Mort des amants",
-  "section": "",
+  "section": "La Mort",
+  "numero": 1,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/La_Mort_des_amants"
  },
  {
-  "ordre": 124,
+  "ordre": 123,
   "slug": "la-mort-des-pauvres",
   "titre": "La Mort des pauvres",
-  "section": "",
+  "section": "La Mort",
+  "numero": 2,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/La_Mort_des_pauvres"
  },
  {
-  "ordre": 125,
+  "ordre": 124,
   "slug": "la-mort-des-artistes",
   "titre": "La Mort des artistes",
-  "section": "",
+  "section": "La Mort",
+  "numero": 3,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/La_Mort_des_artistes"
  },
  {
-  "ordre": 126,
+  "ordre": 125,
   "slug": "la-fin-de-la-journee",
   "titre": "La Fin de la journée",
-  "section": "",
+  "section": "La Mort",
+  "numero": 4,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/La_Fin_de_la_journée"
  },
  {
-  "ordre": 127,
+  "ordre": 126,
   "slug": "le-reve-dun-curieux",
   "titre": "Le Rêve d’un curieux",
-  "section": "",
+  "section": "La Mort",
+  "numero": 5,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Le_Rêve_d’un_curieux"
  },
  {
-  "ordre": 128,
+  "ordre": 127,
   "slug": "le-voyage",
   "titre": "Le Voyage",
-  "section": "",
+  "section": "La Mort",
+  "numero": 6,
   "source": "https://fr.wikisource.org/wiki/Les_Fleurs_du_mal_(1861)/Le_Voyage"
  }
 ]

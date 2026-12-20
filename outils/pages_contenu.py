@@ -158,8 +158,18 @@ def render_sub(b, c, d, reg, kind, x=None, base="livres"):
     court = ""
     if kind.startswith("explication-lineaire-"):
         h1 = f"Explication linéaire : {x['titre']}"
-        court = x["titre"].split(" : ")[0].split(" — ")[0]
-        court = court[0].lower() + court[1:] if court[:4] in ("Acte", "Scèn", "Chap", "Lett") else court
+        cut = lambda s: s.split(" : ")[0].split(" — ")[0]
+        court = cut(x["titre"])
+        if sum(cut(y["titre"]) == court for y in c.get("explications", [])) > 1:  # libellé court ambigu
+            reste = re.sub(r"\s*\(.*?\)", "", x["titre"]).split(" : ", 1)[-1].split()
+            mots = []
+            for w in reste:
+                if len(" ".join(mots + [w])) > 28: break
+                mots.append(w)
+            while mots and mots[-1].lower() in ("à", "a", "au", "aux", "de", "du", "des", "d’", "un", "une", "le", "la", "les", "l’", "et", "dans", "en", "sur"):
+                mots.pop()
+            court = f"{court}, {' '.join(mots)}"
+        court = court[0].lower() + court[1:] if (court[:4] in ("Acte", "Scèn", "Chap", "Lett") or re.match(r"(Le|La|Les|L’|Un|Une) ", court + " ") or court.startswith("L’")) else court
         title = fit([f"{tc}, {court} : explication linéaire", f"{tc} {court} : explication linéaire", f"{court} : explication linéaire ({tc})"], f"Explication linéaire : {court}", 70)
     else:
         h1 = H1[kind].format(t=tc, u=unite)

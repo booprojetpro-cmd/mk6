@@ -1,0 +1,92 @@
+{
+  "recueil": 203,
+  "slug": "la-cigale-et-la-fourmi",
+  "titre": "La Cigale et la Fourmi",
+  "ordre": 1,
+  "type": "fable",
+  "section": "Livre I",
+  "reponse_directe": "Dans La Cigale et la Fourmi, une cigale qui a chanté tout l’été demande à sa voisine la fourmi quelques grains pour passer l’hiver. La fourmi refuse et la renvoie à son chant : « Eh bien ! dansez maintenant. » La fable oppose l’imprévoyance à la prévoyance, et la morale n’est pas écrite : la chute la suggère.",
+  "faits": [
+    ["Forme", "22 vers mêlés (longueurs variées), en un seul mouvement"],
+    ["Recueil", "Fables, livre I, fable 1"],
+    ["Date", "1668 (livres I à VI des Fables)"],
+    ["Personnages", "la cigale, la fourmi"],
+    ["Morale", "implicite, portée par la réplique finale de la fourmi"]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle La Cigale et la Fourmi ?",
+      "texte": [
+        "La fable raconte une demande d’aide et son refus. Une cigale, « ayant chanté / Tout l’été », se retrouve sans nourriture quand l’hiver arrive. Elle va chez sa voisine la fourmi pour emprunter de quoi vivre « Jusqu’à la saison nouvelle ». La fourmi l’interroge sur son été, puis la congédie avec une ironie cinglante. Tout le récit tient en 22 vers, et les deux dernières répliques, en dialogue serré, forment la chute."
+      ]
+    },
+    {
+      "titre": "Pourquoi la cigale est-elle « dépourvue » ?",
+      "texte": [
+        "L’ouverture pose la cause et la conséquence dans la même phrase : la cigale s’est mise à chanter, et c’est pourquoi elle « Se trouva fort dépourvue / Quand la bise fut venue ». La bise, vent froid de l’hiver, arrive comme un fait inévitable ; le verbe « se trouva » suggère que l’insecte est surpris, alors que la saison revient chaque année. Le garde-manger est vide : « Pas un seul petit morceau / De mouche ou de vermisseau ».",
+        "Quand elle va demander secours, elle emploie le vocabulaire de la banque : « Je vous paierai, lui dit-elle, / Avant l’oût, foi d’animal, / Intérêt et principal ». Le « principal » est la somme prêtée, l’« intérêt » son prix. La promesse paraît solide, mais le lecteur sait déjà que la cigale n’a rien mis de côté."
+      ]
+    },
+    {
+      "titre": "La fourmi est-elle un modèle de sagesse ?",
+      "texte": [
+        "La Fontaine ne la présente pas ainsi. Le vers « La fourmi n’est pas prêteuse : / C’est là son moindre défaut » est une litote : dire que le refus de prêter est son « moindre défaut », c’est laisser entendre qu’elle en a de plus graves. Le narrateur ne la loue pas, il la juge sèche. Plus loin, il lui prête un reproche qui sonne comme un interrogatoire : « Que faisiez-vous au temps chaud ? »",
+        "Le mot « emprunteuse », que la fourmi lance à la cigale, la réduit à sa dette avant même qu’elle ait reçu un grain. Cette fable ne dit donc pas simplement « il faut travailler » : elle montre aussi une voisine qui n’a aucune générosité."
+      ]
+    },
+    {
+      "titre": "Que signifie « Eh bien ! dansez maintenant » ?",
+      "texte": [
+        "La cigale répond avec franchise, presque avec fierté : « Nuit et jour à tout venant / Je chantais, ne vous déplaise ». Elle n’a rien à cacher. La fourmi retourne alors ses propres mots : « Vous chantiez, j’en suis fort aise ! / Eh bien ! dansez maintenant. » Le vers final reprend l’activité de la cigale, le chant, et la transforme en danse, c’est-à-dire en mouvement pour se réchauffer ou en gesticulation inutile. L’ironie est cruelle : la fourmi feint de se réjouir, puis conclut par un ordre qui équivaut à un refus.",
+        "La morale n’est jamais énoncée par le narrateur. Il revient au lecteur de la tirer : prévoir l’avenir est une condition de survie, et l’artiste insouciant en paie le prix. Mais le portrait peu aimable de la fourmi laisse aussi la place à une autre lecture, plus nuancée, sur la dureté de ceux qui ont de quoi donner et refusent."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Cause et conséquence",
+      "citation": "La cigale, ayant chanté / Tout l’été, / Se trouva fort dépourvue",
+      "effet": "Dès l’ouverture, le chant de l’été explique le dénuement de l’hiver."
+    },
+    {
+      "procede": "Vocabulaire financier",
+      "citation": "Avant l’oût, foi d’animal, / Intérêt et principal",
+      "effet": "La cigale parle comme une emprunteuse, ce qui rend la scène plus humaine et plus comique."
+    },
+    {
+      "procede": "Litote",
+      "citation": "La fourmi n’est pas prêteuse : / C’est là son moindre défaut.",
+      "effet": "Le narrateur laisse entendre que la fourmi a de plus gros défauts que sa dureté."
+    },
+    {
+      "procede": "Interrogation",
+      "citation": "Que faisiez-vous au temps chaud ?",
+      "effet": "La question sert d’accusation et prépare le renvoi."
+    },
+    {
+      "procede": "Ironie",
+      "citation": "Vous chantiez, j’en suis fort aise !",
+      "effet": "La fourmi feint la satisfaction pour mieux écraser la cigale."
+    },
+    {
+      "procede": "Chute",
+      "citation": "Eh bien ! dansez maintenant.",
+      "effet": "Le dernier vers tient lieu de morale et conclut la fable par un ordre ironique."
+    }
+  ],
+  "morale": "La fable n’a pas de morale écrite : elle est implicite, et la réplique finale de la fourmi, « Eh bien ! dansez maintenant », la résume. Qui n’a pas prévu l’hiver ne peut compter sur autrui.",
+  "faq": [
+    {
+      "q": "Quelle est la morale de La Cigale et la Fourmi ?",
+      "r": "La Fontaine ne l’écrit pas. La chute, « Eh bien ! dansez maintenant », suggère qu’il faut prévoir l’avenir au lieu de vivre au jour le jour. Le portrait de la fourmi, qui « n’est pas prêteuse », ajoute une critique de l’égoïsme."
+    },
+    {
+      "q": "Pourquoi la cigale va-t-elle chez la fourmi ?",
+      "r": "Parce que la bise est venue et qu’elle n’a rien à manger : « Pas un seul petit morceau / De mouche ou de vermisseau ». Elle demande « Quelque grain pour subsister » jusqu’à la saison nouvelle et promet de rembourser avant l’oût."
+    },
+    {
+      "q": "Combien de vers compte La Cigale et la Fourmi ?",
+      "r": "La fable compte 22 vers mêlés, c’est-à-dire de longueurs différentes. Elle ouvre le livre I des Fables, publié en 1668 avec les six premiers livres."
+    }
+  ]
+}
