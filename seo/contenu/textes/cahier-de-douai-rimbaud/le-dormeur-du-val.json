@@ -1,0 +1,119 @@
+{
+  "recueil": "cahier-de-douai-rimbaud",
+  "slug": "le-dormeur-du-val",
+  "titre": "Le Dormeur du val",
+  "ordre": 17,
+  "type": "sonnet",
+  "section": "Cahier de Douai",
+  "reponse_directe": "Le Dormeur du val de Rimbaud est un sonnet daté d’octobre 1870. Il décrit un jeune soldat allongé dans un vallon ensoleillé, que l’on croit endormi. Le dernier vers révèle qu’il est mort : il a « deux trous rouges au côté droit ». Le calme de la nature s’oppose à la violence de la guerre.",
+  "faits": [
+    [
+      "Forme",
+      "Sonnet : deux quatrains puis deux tercets, soit 14 vers"
+    ],
+    [
+      "Rimes",
+      "Quatrains en rimes croisées (ABAB)"
+    ],
+    [
+      "Date",
+      "Octobre 1870 (inscrite à la fin du poème)"
+    ],
+    [
+      "Recueil",
+      "Cahier de Douai"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle Le Dormeur du val ?",
+      "texte": [
+        "Le poème est un sonnet daté « Octobre 1870 », écrit par Rimbaud, alors adolescent, pendant la guerre contre la Prusse. Il montre un jeune soldat étendu dans un vallon et paraît d’abord décrire une sieste. Le dernier vers retourne tout : « Il a deux trous rouges au côté droit. » Le soldat est mort, et chaque détail précédent se relit autrement."
+      ]
+    },
+    {
+      "titre": "Comment le premier quatrain installe-t-il un décor rassurant ?",
+      "texte": [
+        "Aucun être humain n’apparaît dans les quatre premiers vers. La nature seule agit : une rivière « chante », le soleil « Luit », le val « mousse de rayons ». Les verbes de mouvement et de lumière font du lieu un refuge. L’adverbe de « Accrochant follement aux herbes des haillons » prête à l’eau une gaieté d’enfant.",
+        "Une ombre pourtant : l’expression « trou de verdure » contient le mot trou, que le dernier vers reprendra pour la blessure. Le lecteur ne le remarque pas encore. La phrase, longue et fluide, s’arrête sur le rejet « Luit », qui fait briller le vers à l’instant où on le lit."
+      ]
+    },
+    {
+      "titre": "Pourquoi le soldat semble-t-il seulement dormir ?",
+      "texte": [
+        "Le second quatrain retarde le verbe. Le soldat est décrit sur deux vers, « bouche ouverte, tête nue », la nuque dans le « frais cresson bleu », et le verbe « Dort » n’arrive qu’au vers 7. Ni uniforme ni arme : un corps jeune, abandonné.",
+        "Deux indices glissent dans cette douceur. Le soldat est « Pâle dans son lit vert où la lumière pleut ». La pâleur n’est pas celle d’un dormeur en bonne santé, et le « lit vert » peut se lire comme une tombe d’herbe. La rime « nue » / « nue » (« tête nue », « sous la nue ») joue sur deux sens du même mot : nu, puis nuage."
+      ]
+    },
+    {
+      "titre": "Que change le premier tercet ?",
+      "texte": [
+        "Le ton bascule. Le poète parle pour la première fois, en s’adressant à la nature : « Nature, berce-le chaudement : il a froid. » Le froid contredit l’adverbe « chaudement », et c’est le premier signe explicite que le corps n’est plus vivant.",
+        "La comparaison de l’enfant fait entendre la tendresse : le soldat sourit comme « Sourirait un enfant malade ». Le mot « comme » reste seul à la fin du vers 9, puis la phrase repart au vers suivant : la lecture bute juste avant la comparaison. Le verbe « il dort » revient pour la troisième fois, avec « Les pieds dans les glaïeuls, il dort. » À force d’être répété, il sonne comme un mensonge."
+      ]
+    },
+    {
+      "titre": "Comment le dernier tercet révèle-t-il la mort ?",
+      "texte": [
+        "Le second tercet accumule les négations tranquilles. « Les parfums ne font pas frissonner sa narine » : le corps ne réagit plus. La main « sur sa poitrine » rejette l’adjectif au début du vers 14, comme un dernier souffle suspendu.",
+        "Puis vient la chute, sans exclamation ni adjectif d’horreur : « Il a deux trous rouges au côté droit. » Le rouge heurte le vert du val. Le mot « trou » répond au « trou de verdure » du début. La rime « froid » / « droit » relie le froid du vers 11 à la blessure. Le mot guerre n’apparaît nulle part dans le poème : la dénonciation passe entièrement par ce contraste entre la beauté du lieu et le corps tué."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Personnification",
+      "citation": "où chante une rivière",
+      "effet": "La nature est vivante et joyeuse ; elle contraste avec l’immobilité du soldat."
+    },
+    {
+      "procede": "Métaphore",
+      "citation": "Pâle dans son lit vert où la lumière pleut",
+      "effet": "La lumière tombe comme de la pluie ; le « lit vert » évoque aussi une tombe."
+    },
+    {
+      "procede": "Rejet",
+      "citation": "Tranquille",
+      "effet": "Le mot isolé au début du vers 14 prépare la chute par un silence."
+    },
+    {
+      "procede": "Comparaison",
+      "citation": "Sourirait un enfant malade",
+      "effet": "Le soldat paraît fragile et innocent ; le mot « malade » annonce la mort."
+    },
+    {
+      "procede": "Apostrophe",
+      "citation": "Nature, berce-le chaudement",
+      "effet": "Le poète parle à la nature comme à une mère et laisse paraître sa compassion."
+    },
+    {
+      "procede": "Répétition",
+      "citation": "Les pieds dans les glaïeuls, il dort.",
+      "effet": "Le verbe « dort » revient aux vers 7, 9 et 12 : il fait douter le lecteur."
+    },
+    {
+      "procede": "Négation",
+      "citation": "Les parfums ne font pas frissonner sa narine",
+      "effet": "Le corps ne répond plus aux sensations : premier signe net de mort."
+    },
+    {
+      "procede": "Chute",
+      "citation": "Il a deux trous rouges au côté droit.",
+      "effet": "Le ton neutre et la couleur rouge produisent un choc d’autant plus fort."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quelle est la date du Dormeur du val ?",
+      "r": "Le texte porte la mention « Octobre 1870 » à la fin. Cette date correspond à la guerre entre la France et la Prusse. Le poème appartient au Cahier de Douai, recueil de Rimbaud, qui est au programme du bac de français 2027."
+    },
+    {
+      "q": "Pourquoi le soldat a-t-il froid ?",
+      "r": "Au vers 11, le poète demande à la nature de bercer le soldat « chaudement » parce qu’« il a froid ». Ce froid est celui d’un corps sans vie. Le lecteur ne comprend vraiment qu’au dernier vers, avec les « deux trous rouges au côté droit »."
+    },
+    {
+      "q": "Quelle est la forme du Dormeur du val ?",
+      "r": "C’est un sonnet : quatorze vers répartis en deux quatrains aux rimes croisées, puis deux tercets. La chute tombe dans le dernier vers du dernier tercet."
+    }
+  ]
+}

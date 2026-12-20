@@ -32,7 +32,12 @@ def to_text(h):
     h = re.sub(r'<span id="header(prev|next)">.*?</span></span>', "", h, flags=re.S)
     h = re.sub(r'<div[^>]*>\s*<span id="header(prev|next)">.*?</div>', "", h, flags=re.S)
     h = re.sub(r'<sup[^>]*class="reference"[^>]*>.*?</sup>', "", h, flags=re.S)
-    h = re.sub(r'<div[^>]*class="poem"[^>]*>\s*<p>(.*?)</p>\s*</div>', lambda m: "<pre-poem>" + m.group(1).replace("\n", "") + "</pre-poem>\n\n", h, flags=re.S)
+    h = re.sub(r"<figure.*?</figure>", "", h, flags=re.S)
+    h = re.sub(r'<div style="padding-bottom:[^"]*">\s*</div>', "", h)
+    # un poème coupé par un saut de page = plusieurs <div class="poem"> qui se suivent : on les recolle
+    # (une strophe qui commence en haut de page garde son <br /> initial, donc sa ligne vide)
+    h = re.sub(r'\s*</p>\s*</div>(?:\s|&#32;|<span>\s*</span>|<span><span class="pagenum[^>]*></span></span>)*<div[^>]*class="poem[^"]*"[^>]*>\s*<p>', "<br />", h)
+    h = re.sub(r'<div[^>]*class="poem[^"]*"[^>]*>\s*<p>(.*?)</p>\s*</div>', lambda m: "<pre-poem>" + m.group(1).replace("\n", "") + "</pre-poem>\n\n", h, flags=re.S)
     h = re.sub(r"<br\s*/?>", "\n", h)
     h = re.sub(r"</(p|div|h\d|li|tr|dd|dt|blockquote)>", "\n\n", h)
     h = re.sub(r"<[^>]+>", "", h)

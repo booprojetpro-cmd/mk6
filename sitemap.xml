@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <sitemap><loc>https://editionspromet.fr/sitemaps/livres.xml</loc><lastmod>2026-12-20</lastmod></sitemap>
+  <sitemap><loc>https://editionspromet.fr/sitemaps/fiches.xml</loc><lastmod>2026-12-20</lastmod></sitemap>
+  <sitemap><loc>https://editionspromet.fr/sitemaps/oeuvres.xml</loc><lastmod>2026-12-20</lastmod></sitemap>
   <sitemap><loc>https://editionspromet.fr/sitemaps/listes-etudes.xml</loc><lastmod>2026-12-20</lastmod></sitemap>
   <sitemap><loc>https://editionspromet.fr/sitemaps/pages.xml</loc><lastmod>2026-12-20</lastmod></sitemap>
 </sitemapindex>

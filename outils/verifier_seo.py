@@ -3,7 +3,7 @@
 liens internes, JSON-LD valide, <title> (10-70 car.), meta description (50-170 car.), un seul <h1>, canonical,
 titres et descriptions en double, pages orphelines (aucun lien entrant depuis une autre page du site), sitemaps.
 Usage : python3 outils/verifier_seo.py   (code de sortie 1 en cas d'erreur bloquante)"""
-import os, re, json, glob, sys
+import os, re, json, glob, sys, html
 from collections import defaultdict
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://editionspromet.fr"
@@ -33,11 +33,11 @@ for f in pages:
         try: json.loads(j)
         except Exception as e: err("JSON-LD", rel, e)
     m = re.search(r"<title>(.*?)</title>", s)
-    t = m.group(1) if m else ""
+    t = html.unescape(m.group(1)) if m else ""
     if not 10 <= len(t) <= 70: avert("TITRE longueur", len(t), rel)
     titles[t].append(rel)
     m = re.search(r'<meta name="description" content="([^"]*)"', s)
-    d = m.group(1) if m else ""
+    d = html.unescape(m.group(1)) if m else ""
     if not 50 <= len(d) <= 170: avert("DESCRIPTION longueur", len(d), rel)
     descs[d].append(rel)
     if s.count("<h1") != 1: err("H1", s.count("<h1"), rel)

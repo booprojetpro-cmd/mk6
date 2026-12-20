@@ -169,16 +169,16 @@ def generate(books, data, pct, contenus, textes, cats, auths, cat_slug, auth_slu
                 + f'<section><h2>Méthode</h2><p>{M_MOTS} Liste officielle : <a href="{p.rel("bac-francais-2027.html")}">œuvres du bac de français 2027</a>.</p></section>\n')
     etude("temps-de-lecture-oeuvres-bac-francais-2027", "Combien de temps pour lire les œuvres du bac de français 2027 ?",
           "Combien de temps pour lire les œuvres du bac 2027 ?", "Temps de lecture mesuré de chaque œuvre du bac de français 2027 disponible dans le domaine public, et planning de lecture.", b_bac)
-    lisibles = sorted([x for x in fr if x[1]["mots"] > 5000], key=lambda x: -x[1]["lisibilite"])
+    lisibles = sorted([x for x in fr if x[1]["mots"] > 5000 and x[0]["category"] not in ("Drame", "Comédie")], key=lambda x: -x[1]["lisibilite"])
     def b_lisib(p):
         top, bas = lisibles[:20], lisibles[-20:][::-1]
         cols = [("Livre", lambda b, d: lien(p, b)), ("Auteur", lambda b, d: E(b["author"])), ("Indice", lambda b, d: str(d["lisibilite"])), ("Mots/phrase", lambda b, d: nb(d["mots_par_phrase"]))]
         return (f'<p class="reponse">Selon l’indice de Kandel-Moles calculé sur le texte intégral, le classique le plus facile à lire du catalogue est {E(top[0][0]["title"])} ({top[0][1]["lisibilite"]}/100) et le plus difficile {E(bas[0][0]["title"])} ({bas[0][1]["lisibilite"]}/100).</p>\n'
                 + '<h2>Les 20 classiques les plus faciles à lire</h2>' + table_livres(p, top, cols)
                 + '<h2>Les 20 classiques les plus difficiles à lire</h2>' + table_livres(p, bas, cols)
-                + f'<section><h2>Méthode</h2><p>Indice de Kandel-Moles = 207 − 1,015 × (mots par phrase) − 73,6 × (syllabes par mot), borné entre 0 et 100. Syllabes estimées par groupes de voyelles avec e muet final. Corpus : {len(lisibles)} œuvres françaises de plus de 5 000 mots. L’indice mesure la difficulté de surface (phrases et mots longs), pas la difficulté des idées.</p></section>\n')
+                + f'<section><h2>Méthode</h2><p>Indice de Kandel-Moles = 207 − 1,015 × (mots par phrase) − 73,6 × (syllabes par mot), borné entre 0 et 100. Syllabes estimées par groupes de voyelles avec e muet final. Corpus : {len(lisibles)} œuvres françaises de plus de 5 000 mots, théâtre exclu (les répliques courtes faussent l’indice). L’indice mesure la difficulté de surface (phrases et mots longs), pas la difficulté des idées.</p></section>\n')
     etude("classiques-les-plus-faciles-et-difficiles-a-lire", "Classiques les plus faciles et difficiles à lire (données)",
-          "Les classiques les plus faciles et les plus difficiles à lire", "Classement de lisibilité de plus de 600 classiques français (indice Kandel-Moles calculé sur le texte intégral).", b_lisib)
+          "Les classiques les plus faciles et les plus difficiles à lire", "Classement de lisibilité des classiques français en prose et en vers (indice Kandel-Moles calculé sur le texte intégral, théâtre exclu).", b_lisib)
     def idx_etudes(p):
         return '<p class="reponse">Nos études s’appuient sur le texte intégral des œuvres du catalogue, mesuré par nos scripts. Les chiffres sont libres de réutilisation (CC BY 4.0) avec un lien vers la page source.</p><ul class="puces">' + "".join(
             f'<li><a href="{s}.html">{E(h)}</a></li>' for s, h in etudes) + "</ul>\n"

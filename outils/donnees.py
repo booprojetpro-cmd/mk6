@@ -63,13 +63,22 @@ def main():
         words = MOT.findall(t)
         toks[i] = (ch, t, words)
         df.update({w for w in words if w.islower() and len(w) > 3})
-    out = {}
+    out, anomalies = {}, {}
     for b in bs:
         i = b["id"]
         if i not in toks: continue
         ch, t, words = toks[i]
         n = len(words)
-        if n < 300: continue
+        raw = open(os.path.join(CACHE, "textes", f"{i}.txt"), encoding="utf-8").read()
+        pages_pdf = raw.count("\f") + 1
+        densite = len(raw.split()) / pages_pdf
+        if densite < 60 or n < 300:
+            anomalies[i] = {"titre": b["title"], "pages_pdf": pages_pdf, "mots_extraits": len(raw.split()),
+                            "cause": "PDF scanné sans texte (ou presque)" if densite < 60 else "texte trop court"}
+            continue
+        if pages_pdf < 25 and n < 5000 and b["category"] not in ("Poésie",):
+            anomalies[i] = {"titre": b["title"], "pages_pdf": pages_pdf, "mots_extraits": n, "cause": "PDF très court : vérifier qu'il contient l'œuvre entière (aucun chiffre publié)"}
+            continue
         phrases = max(1, len(re.findall(r"[.!?…]+(?=\s|$|»)", t)))
         syl = sum(syllabes(w) for w in words)
         wps, spw = n / phrases, syl / n
@@ -96,7 +105,8 @@ def main():
                   "source": "pdf-promet" if docs[i]["promet"] else "pdf-tiers"}
     os.makedirs(os.path.join(ROOT, "seo"), exist_ok=True)
     json.dump(out, open(os.path.join(ROOT, "seo", "donnees.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
-    print(len(out), "œuvres mesurées -> seo/donnees.json")
+    json.dump(anomalies, open(os.path.join(ROOT, "seo", "donnees-anomalies.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print(len(out), "œuvres mesurées -> seo/donnees.json ;", len(anomalies), "anomalies -> seo/donnees-anomalies.json")
 
 if __name__ == "__main__":
     main()

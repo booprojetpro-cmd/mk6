@@ -1,0 +1,107 @@
+{
+  "recueil": "cahier-de-douai-rimbaud",
+  "slug": "rages-de-cesars",
+  "titre": "Rages de Césars",
+  "ordre": 15,
+  "type": "poème",
+  "section": "Cahier de Douai",
+  "reponse_directe": "Rages de Césars est un sonnet d’alexandrins qui suit « l’Homme pâle », un empereur en habit noir, cigare aux dents, dans les jardins des Tuileries. Il se souvient de vingt ans d’orgie, de sa promesse de « souffler la Liberté » et de son échec : il a l’œil mort et regarde partir sa fumée.",
+  "faits": [
+    [
+      "Forme",
+      "sonnet d’alexandrins : 2 quatrains et 2 tercets"
+    ],
+    [
+      "Personnage",
+      "« l’Homme pâle », identifié à l’Empereur"
+    ],
+    [
+      "Lieux cités",
+      "les Tuileries, Saint-Cloud"
+    ],
+    [
+      "Recueil",
+      "Cahier de Douai"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Qui est « l’Homme pâle » dans Rages de Césars ?",
+      "texte": [
+        "Le poème n’emploie jamais le nom de Napoléon III, mais il désigne l’empereur du Second Empire par plusieurs indices : le titre au pluriel, « Césars », renvoie aux maîtres de la Rome impériale ; les « Tuileries » et « Saint-Cloud » étaient des résidences impériales ; et le texte emploie « l’Empereur » à deux reprises. Au premier vers, il n’est encore que « L’Homme pâle ». Cette absence de nom ravale le pouvoir à une silhouette."
+      ]
+    },
+    {
+      "titre": "Comment le premier quatrain montre-t-il l’homme en promenade ?",
+      "texte": [
+        "« L’Homme pâle, le long des pelouses fleuries, / Chemine, en habit noir, et le cigare aux dents ». Le contraste est net entre les pelouses fleuries et l’habit noir : la silhouette d’un homme sombre dans un cadre joyeux. L’anaphore de « L’Homme pâle » au premier et au troisième vers installe une obsession, et le complément « aux fleurs des Tuileries » rappelle l’ancien lieu du pouvoir.",
+        "Le portrait se fait en demi-teinte : « son œil terne a des regards ardents… ». Le mot « terne » dit l’épuisement ; « ardents » dit qu’un feu couve encore. La phrase s’arrête sur des points de suspension, comme la mémoire de l’homme qui se perd."
+      ]
+    },
+    {
+      "titre": "Que dit le second quatrain de l’Empereur ?",
+      "texte": [
+        "Le début du second quatrain explique la fatigue : « Car l’Empereur est soûl de ses vingt ans d’orgie ! ». Le mot « orgie » condamne un règne de fêtes et de débauche, et « soûl » en fait un ivrogne rassasié. Rimbaud met alors dans sa bouche une phrase rapportée : « Je vais souffler la Liberté / Bien délicatement, ainsi qu’une bougie ! ».",
+        "La comparaison est la clé du quatrain. La liberté est une petite flamme, qu’on éteint d’un souffle. Mais le dernier vers renverse tout : « La Liberté revit ! Il se sent éreinté ! ». Le contraste entre la bougie qui se rallume et l’empereur épuisé annonce la fin d’un pouvoir qui se croyait fort."
+      ]
+    },
+    {
+      "titre": "Pourquoi le poème se termine-t-il sur de la fumée ?",
+      "texte": [
+        "Les tercets rapprochent l’empereur d’un homme vaincu : « Il est pris. ». Les deux questions, « quel nom sur ses lèvres muettes / Tressaille ? Quel regret implacable le mord ? », restent sans réponse : « On ne le saura pas. L’Empereur a l’œil mort ». Le poète refuse d’entrer dans l’esprit de son personnage, ce qui le rend plus opaque et plus pitoyable.",
+        "Le dernier tercet évoque un souvenir sans le préciser : « Il repense peut-être au Compère en lunettes… ». Le texte ne donne aucune clé, et l’on peut laisser cette figure ouverte. La dernière image est celle du cigare : l’Empereur « regarde filer de son cigare en feu, / Comme aux soirs de Saint-Cloud, un fin nuage bleu ». La fumée qui monte et se dissipe remplace le pouvoir disparu."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Répétition",
+      "citation": "L’Homme pâle",
+      "effet": "La reprise du syntagme fait du personnage un type et non un individu."
+    },
+    {
+      "procede": "Antithèse",
+      "citation": "son œil terne a des regards ardents",
+      "effet": "La fatigue de l’œil contraste avec le feu des souvenirs."
+    },
+    {
+      "procede": "Métaphore",
+      "citation": "soûl de ses vingt ans d’orgie",
+      "effet": "Le règne est décrit comme une longue ivresse débauchée."
+    },
+    {
+      "procede": "Comparaison",
+      "citation": "Bien délicatement, ainsi qu’une bougie",
+      "effet": "La liberté semble fragile : on pourrait l’éteindre d’un souffle."
+    },
+    {
+      "procede": "Renversement",
+      "citation": "La Liberté revit ! Il se sent éreinté !",
+      "effet": "L’espoir de l’Empereur est contredit par la réalité."
+    },
+    {
+      "procede": "Question oratoire",
+      "citation": "Quel regret implacable le mord ?",
+      "effet": "L’absence de réponse rend l’homme énigmatique."
+    },
+    {
+      "procede": "Image finale",
+      "citation": "un fin nuage bleu",
+      "effet": "La fumée du cigare symbolise un pouvoir qui s’évapore."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Qui est l’Homme pâle dans Rages de Césars ?",
+      "r": "C’est l’Empereur, que le poème n’appelle jamais par son nom. Les Tuileries et Saint-Cloud le désignent comme le souverain du Second Empire, vaincu, réduit à fumer un cigare en promenade."
+    },
+    {
+      "q": "Quelle est la forme de Rages de Césars ?",
+      "r": "C’est un sonnet d’alexandrins, avec deux quatrains puis deux tercets. Le dernier tercet décrit un geste simple, la fumée d’un cigare, pour conclure."
+    },
+    {
+      "q": "Quel est le thème de Rages de Césars ?",
+      "r": "Le thème est la chute d’un empereur. Rimbaud le montre usé par vingt ans d’orgie, incapable d’avoir éteint la Liberté, et réduit à regarder disparaître sa puissance en fumée."
+    }
+  ]
+}

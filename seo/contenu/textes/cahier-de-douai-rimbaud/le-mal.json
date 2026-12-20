@@ -1,0 +1,112 @@
+{
+  "recueil": "cahier-de-douai-rimbaud",
+  "slug": "le-mal",
+  "titre": "Le Mal",
+  "ordre": 14,
+  "type": "poème",
+  "section": "Cahier de Douai",
+  "reponse_directe": "Le Mal est un sonnet d’alexandrins qui oppose la guerre à l’indifférence de Dieu. Les quatrains montrent « les crachats rouges de la mitraille » et cent milliers d’hommes réduits à « un tas fumant ». Les tercets dénoncent un Dieu qui s’endort dans l’or des autels et ne se réveille que pour un « gros sou ».",
+  "faits": [
+    [
+      "Forme",
+      "sonnet d’alexandrins : 2 quatrains et 2 tercets"
+    ],
+    [
+      "Construction",
+      "deux quatrains de guerre, une apostrophe à la Nature, deux tercets sur Dieu"
+    ],
+    [
+      "Contraste central",
+      "le Roi et Dieu, indifférents ; les soldats et les mères, victimes"
+    ],
+    [
+      "Recueil",
+      "Cahier de Douai"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Comment le sonnet est-il construit ?",
+      "texte": [
+        "Le titre n’annonce pas de sujet, il pose une catégorie : Le Mal. Le sonnet l’illustre en deux temps. Les quatrains décrivent la guerre, avec la locution « Tandis que » répétée au début de chacun, comme si deux scènes se déroulaient en même temps. Les tercets enchaînent sur un autre « tandis que » implicite : pendant que les hommes meurent, un Dieu se repose. L’opposition de la violence et de l’indifférence donne au poème sa force."
+      ]
+    },
+    {
+      "titre": "Quelle image de la guerre le premier quatrain donne-t-il ?",
+      "texte": [
+        "La mitraille est vue de loin : « les crachats rouges de la mitraille / Sifflent tout le jour par l’infini du ciel bleu ». La métaphore des « crachats » donne à l’arme un mépris visqueux, et le contraste du rouge et du bleu fait voir la souillure dans un ciel pur. Les soldats sont « écarlates ou verts » et ils « Croulent » « en masse dans le feu » : les adjectifs de couleur les rendent anonymes.",
+        "Un personnage reste à distance : le « Roi qui les raille ». Il regarde mourir ses bataillons en se moquant. Le poème ne le nomme pas plus précisément, et cette absence renforce l’impression d’un pouvoir qui se désintéresse du sang qu’il fait couler."
+      ]
+    },
+    {
+      "titre": "Pourquoi Rimbaud s’adresse-t-il à la Nature dans le second quatrain ?",
+      "texte": [
+        "La guerre prend une dimension de catastrophe : « une folie épouvantable, broie / Et fait de cent milliers d’hommes un tas fumant ». Le verbe « broie » traite les hommes en matière, et « tas fumant » les ramène à un bûcher. Entre tirets, le poète change soudain de ton : « Pauvres morts ! dans l’été, dans l’herbe, dans ta joie, / Nature ! ô toi qui fis ces hommes saintement !… ».",
+        "L’apostrophe fait contraster la joie estivale de la terre et la mort. Les trois compléments, « dans l’été, dans l’herbe, dans ta joie », forment une gradation douce que le mot « Pauvres morts » vient briser. L’adverbe « saintement » rappelle que ces hommes étaient bons à leur naissance : c’est la guerre qui les défait."
+      ]
+    },
+    {
+      "titre": "Que reproche-t-il à Dieu dans les tercets ?",
+      "texte": [
+        "Le sonnet change de décor : « Il est un Dieu, qui rit aux nappes damassées / Des autels, à l’encens, aux grands calices d’or ; / Qui dans le bercement des hosannah s’endort. ». La tournure « Il est un Dieu » ressemble à une formule de catéchisme, mais elle introduit un Dieu repu, qui rit et s’endort au milieu des richesses de l’Église.",
+        "La chute reprend le pauvre contre le riche : ce Dieu « se réveille, quand des mères, ramassées / Dans l’angoisse, et pleurant sous leur vieux bonnet noir, / Lui donnent un gros sou lié dans leur mouchoir ! ». Les « grands calices d’or » s’opposent au « gros sou lié dans leur mouchoir ». Le Dieu ne répond qu’à l’argent, même quand il vient de mères en deuil. Rimbaud accuse l’Église d’indifférence plutôt que de nier toute foi."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Anaphore",
+      "citation": "Tandis que les crachats rouges de la mitraille",
+      "effet": "La répétition de « Tandis que » met en parallèle plusieurs scènes de guerre."
+    },
+    {
+      "procede": "Métaphore",
+      "citation": "les crachats rouges de la mitraille",
+      "effet": "Les balles deviennent des crachats, sanglants et méprisants."
+    },
+    {
+      "procede": "Contraste de couleurs",
+      "citation": "par l’infini du ciel bleu",
+      "effet": "Le bleu paisible du ciel fait ressortir le rouge du feu et du sang."
+    },
+    {
+      "procede": "Apostrophe",
+      "citation": "Nature ! ô toi qui fis ces hommes saintement !…",
+      "effet": "Le poète s’adresse à la Nature pour souligner la contradiction."
+    },
+    {
+      "procede": "Gradation",
+      "citation": "dans l’été, dans l’herbe, dans ta joie",
+      "effet": "La série décrit la douceur du monde pendant que meurent les hommes."
+    },
+    {
+      "procede": "Ironie",
+      "citation": "Il est un Dieu, qui rit aux nappes damassées",
+      "effet": "Dieu est montré comme un convive repu qui rit parmi les riches nappes."
+    },
+    {
+      "procede": "Opposition",
+      "citation": "aux grands calices d’or",
+      "effet": "La richesse de l’autel contraste avec la pauvreté des mères."
+    },
+    {
+      "procede": "Chute",
+      "citation": "Lui donnent un gros sou lié dans leur mouchoir",
+      "effet": "Le dernier vers montre un Dieu qui ne s’éveille que pour l’argent."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quelle est la forme du Mal de Rimbaud ?",
+      "r": "C’est un sonnet d’alexandrins : deux quatrains qui évoquent la guerre, puis deux tercets consacrés à Dieu. Le deuxième quatrain contient une apostrophe à la Nature, entre tirets."
+    },
+    {
+      "q": "Quel est le thème du Mal ?",
+      "r": "Le thème est l’indifférence de Dieu et des puissants devant la guerre. Rimbaud met en regard la mort de milliers d’hommes et un Dieu qui s’endort dans l’or des autels."
+    },
+    {
+      "q": "Que signifie la chute du Mal ?",
+      "r": "Le dernier vers montre des mères en deuil qui donnent « un gros sou lié dans leur mouchoir » à un Dieu qui ne s’éveille que pour cela. Rimbaud dénonce une Église enrichie qui profite de la souffrance des pauvres."
+    }
+  ]
+}

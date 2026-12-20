@@ -1,0 +1,111 @@
+{
+  "recueil": "cahier-de-douai-rimbaud",
+  "slug": "la-maline",
+  "titre": "La Maline",
+  "ordre": 19,
+  "type": "poème",
+  "section": "Cahier de Douai",
+  "reponse_directe": "La Maline est un sonnet d’alexandrins daté de Charleroi, octobre 70. Dans une salle à manger belge, un jeune homme mange à son aise quand une servante entre, « malinement coiffée », arrange les plats et lui glisse tout bas qu’elle a froid sur la joue : un prétexte transparent pour obtenir un baiser.",
+  "faits": [
+    [
+      "Forme",
+      "sonnet d’alexandrins : 2 quatrains et 2 tercets"
+    ],
+    [
+      "Date et lieu",
+      "Charleroi, octobre 70 (inscrits à la fin du poème)"
+    ],
+    [
+      "Personnages",
+      "le « je » qui mange, une servante"
+    ],
+    [
+      "Recueil",
+      "Cahier de Douai"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Que veut dire le titre La Maline ?",
+      "texte": [
+        "« Maline » est le féminin de « malin » : l’adjectif désigne une personne rusée, espiègle. Rimbaud l’emploie comme nom, avec l’article, pour désigner la servante, que le poème montre en train de jouer. Le mot n’est jamais répété dans le texte, mais l’adverbe « malinement » apparaît dans le dernier vers du premier quatrain, et il suffit à relier le titre à la scène."
+      ]
+    },
+    {
+      "titre": "Comment le premier quatrain installe-t-il le confort du narrateur ?",
+      "texte": [
+        "La scène s’ouvre sur un intérieur chaud : « Dans la salle à manger brune, que parfumait / Une odeur de vernis et de fruits ». Les couleurs et les odeurs forment un cocon. Le narrateur attaque « un plat de je ne sais quel met / Belge » et, selon ses mots, « je m’épatais dans mon immense chaise ». Le plat est indéfini, et l’ignorance fait sourire : il mange avec appétit sans s’occuper de ce qu’il mange.",
+        "Le second quatrain prolonge le bien-être : « En mangeant, j’écoutais l’horloge, — heureux et coi ». Le seul bruit est le tic-tac d’une horloge, et l’adjectif « coi » dit un silence content. L’heure ne presse pas. L’entrée de la servante rompra ce calme."
+      ]
+    },
+    {
+      "titre": "Comment la servante entre-t-elle en scène ?",
+      "texte": [
+        "La porte s’ouvre sur un geste sonore : « La cuisine s’ouvrit avec une bouffée, / — Et la servante vint, je ne sais pas pourquoi ». La « bouffée » apporte les odeurs et la chaleur de la cuisine, et la formule « je ne sais pas pourquoi » rappelle l’ignorance du plat précédent. Le narrateur prétend ne pas comprendre : le lecteur, lui, devine déjà.",
+        "Le portrait est un seul geste étiré sur le premier tercet. La servante est « Fichu moitié défait, malinement coiffée », elle promène « son petit doigt tremblant / Sur sa joue, un velours de pêche rose et blanc », et fait « de sa lèvre enfantine, une moue ». La métaphore du « velours de pêche » traduit la douceur de la peau, et « enfantine » ajoute l’idée d’un jeu innocent."
+      ]
+    },
+    {
+      "titre": "Quelle est la chute du poème ?",
+      "texte": [
+        "Le dernier tercet résume l’action : « Elle arrangeait les plats, près de moi, pour m’aiser ; / — Puis, comme ça, — bien sûr, pour avoir un baiser, » puis, tout bas, la phrase attendue : « Sens donc, j’ai pris une froid sur la joue… ». Le narrateur n’est pas dupe. La parenthèse « bien sûr, pour avoir un baiser » dévoile le but, et les mots de la servante, murmurés « Tout bas », tendent leur joue comme un piège.",
+        "La chute vient de la parole elle-même. La phrase, simple et un peu fautive, n’a pas besoin de suite : le poème s’arrête sur l’invitation, et le lecteur sait ce qui suit. Rimbaud reprend ici le thème de Première soirée, celui d’une jeune femme qui mène le jeu, avec la même légèreté."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Adverbe de manière",
+      "citation": "malinement coiffée",
+      "effet": "L’adverbe donne un air espiègle à la servante dès son entrée."
+    },
+    {
+      "procede": "Formule d’ignorance",
+      "citation": "un plat de je ne sais quel met",
+      "effet": "Le narrateur feint de ne pas se soucier de ce qu’il mange."
+    },
+    {
+      "procede": "Ironie",
+      "citation": "Et la servante vint, je ne sais pas pourquoi",
+      "effet": "Le narrateur fait semblant de ne pas comprendre l’intention de la jeune fille."
+    },
+    {
+      "procede": "Métaphore",
+      "citation": "un velours de pêche rose et blanc",
+      "effet": "La joue de la servante a la douceur d’un fruit."
+    },
+    {
+      "procede": "Adjectif de l’enfance",
+      "citation": "sa lèvre enfantine",
+      "effet": "Le geste de la moue joue sur l’innocence."
+    },
+    {
+      "procede": "Parenthèse",
+      "citation": "bien sûr, pour avoir un baiser",
+      "effet": "Le narrateur révèle le prétexte de la servante."
+    },
+    {
+      "procede": "Discours direct",
+      "citation": "Sens donc, j’ai pris une froid sur la joue",
+      "effet": "La chute vient de la parole murmurée, qui tend la joue."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Que veut dire La Maline de Rimbaud ?",
+      "r": "« Maline » est le féminin de « malin », c’est-à-dire rusée ou espiègle. Le titre désigne la servante, qui invente un prétexte, un froid sur la joue, pour obtenir un baiser."
+    },
+    {
+      "q": "Quelle est la date de La Maline ?",
+      "r": "Le poème porte la mention « Charleroi, octobre 70 », soit octobre 1870. Il fait partie du Cahier de Douai."
+    },
+    {
+      "q": "Que raconte La Maline de Rimbaud ?",
+      "r": "Un jeune homme mange paisiblement dans une salle à manger belge quand une servante entre, arrange les plats près de lui et lui dit tout bas qu’elle a pris froid sur la joue, pour avoir un baiser."
+    },
+    {
+      "q": "Quelle est la forme de La Maline ?",
+      "r": "C’est un sonnet de quatorze alexandrins : deux quatrains et deux tercets. Le dernier tercet porte la chute, avec la réplique de la servante."
+    }
+  ]
+}

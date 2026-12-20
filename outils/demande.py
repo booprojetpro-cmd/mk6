@@ -74,18 +74,21 @@ def views(article):
 def tokens(s): return set(slug(s).split("-")) - {"le", "la", "les", "de", "du", "des", "l", "d", "un", "une", "et", "ou", "a", "en", "sur"}
 
 def pick(title, author, results):
-    """Article Wikipédia de l'œuvre : le titre doit partager l'essentiel des mots du titre du livre."""
-    tt = tokens(title)
-    for r in results:
-        rt = tokens(re.sub(r"\(.*?\)", "", r))
-        if tt and len(tt & rt) >= max(1, math.ceil(len(tt) * 0.6)) and not (tokens(author) >= rt): return r
+    """Article Wikipédia de l'œuvre : mêmes mots que le titre (complet ou court), pas l'article de l'auteur."""
+    for tl in dict.fromkeys([title, short_title(title)]):
+        tt = tokens(tl)
+        for r in results:
+            rt = tokens(re.sub(r"\(.*?\)", "", r))
+            if not tt or not rt or tokens(author) >= rt: continue
+            if len(tt & rt) >= max(1, math.ceil(len(tt) * 0.6)) and len(rt & tt) >= math.ceil(len(rt) * 0.6) and len(rt) >= len(tt) * 0.6:
+                return r
     return None
 
 def cmd_wiki():
     bs = books(); auteurs = {}
     for k, b in enumerate(bs):
         def look():
-            res = wiki_article(f'{b["title"]} {b["author"]}')
+            res = wiki_article(f'{b["title"]} {b["author"]}') + wiki_article(short_title(b["title"]) + " " + b["author"].split()[-1])
             art = pick(b["title"], b["author"], res)
             time.sleep(0.3)
             return {"article": art, "vues": views(art) if art else {"total": 0, "mois": {}}}

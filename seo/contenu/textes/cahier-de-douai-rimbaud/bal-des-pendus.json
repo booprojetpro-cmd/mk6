@@ -1,0 +1,113 @@
+{
+  "recueil": "cahier-de-douai-rimbaud",
+  "slug": "bal-des-pendus",
+  "titre": "Bal des pendus",
+  "ordre": 6,
+  "type": "poème",
+  "section": "Cahier de Douai",
+  "reponse_directe": "Bal des pendus est un poème de onze quatrains où des squelettes de pendus dansent à un gibet sous la conduite de Belzébuth. Rimbaud les compare à des chevaliers en armure de carton et mêle l’horreur à la farce. Le dernier quatrain reprend le premier, comme un refrain de ballade.",
+  "faits": [
+    [
+      "Forme",
+      "11 quatrains : le premier et le dernier en octosyllabes, les neuf autres en alexandrins, rimes croisées"
+    ],
+    [
+      "Refrain",
+      "le dernier quatrain reprend le premier"
+    ],
+    [
+      "Figure centrale",
+      "Belzébuth, meneur de la danse"
+    ],
+    [
+      "Recueil",
+      "Cahier de Douai"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Quelle scène le poème met-il en place ?",
+      "texte": [
+        "Tout se passe autour d’un « gibet noir ». Le premier quatrain, en octosyllabes, nomme les danseurs : « les maigres paladins du diable », qui sont des « squelettes de Saladins ». Le gibet lui-même est « manchot aimable », comme un partenaire à un seul bras. Dès l’ouverture, le vocabulaire de la chevalerie sert à décrire des pendus.",
+        "Le deuxième quatrain introduit le chef d’orchestre : « Messire Belzébuth tire par la cravate / Ses petits pantins noirs grimaçant sur le ciel ». La danse n’est pas libre. Les corps sont des marionnettes, que le diable fait danser à coups de « revers de savate » et « aux sons d’un vieux Noël ». La chanson de fête chrétienne, associée à l’enfer, donne la première note de dérision."
+      ]
+    },
+    {
+      "titre": "Pourquoi les pendus sont-ils comparés à des chevaliers ?",
+      "texte": [
+        "Les mots de la chevalerie reviennent d’un quatrain à l’autre : « paladins », « preux », « capitans funèbres ». Les squelettes ont des « gentes damoiselles » dans leur passé et des « armures de carton » dans le présent : « Des preux, raides, heurtant armures de carton ». La comparaison fait rire parce qu’elle montre des soldats ruinés, qui continuent à parader malgré leurs os.",
+        "Le registre religieux est détourné de la même façon. Les pendus égrènent « Un chapelet d’amour sur leurs pâles vertèbres », et le narrateur leur rappelle : « Ce n’est pas un moustier ici, les trépassés ! ». Le chapelet est fait de vertèbres, et l’église devient un bal. Le poème s’en prend ainsi aux grands symboles, la guerre noble et la dévotion, en les ramenant à un tas d’ossements."
+      ]
+    },
+    {
+      "titre": "Comment Rimbaud mêle-t-il le comique et le macabre ?",
+      "texte": [
+        "Le narrateur parle comme un meneur de bal. Il lance des interjections, « Hurrah ! », « Hop ! », « Holà », et des ordres : « On peut cabrioler, les tréteaux sont si longs ! ». Ses apostrophes, « Les gais danseurs, qui n’avez plus de panse ! », associent la gaieté à la privation de ventre, donc de vie. Même la mort est soumise à un spectacle de foire, avec ses « tréteaux ».",
+        "Le décor ajoute l’horreur. La neige met un « blanc chapeau » sur les crânes, « Le corbeau fait panache à ces têtes fêlées », le gibet « mugit comme un orgue de fer », et « À l’horizon, le ciel est d’un rouge d’enfer… ». Les poitrines « à jour » font un instrument de musique, des « orgues noirs ». Les images sont à la fois cocasses et dérangeantes."
+      ]
+    },
+    {
+      "titre": "Que se passe-t-il à la fin du poème ?",
+      "texte": [
+        "Le neuvième quatrain isole un squelette qui « Bondit dans le ciel rouge », « Emporté par l’élan, comme un cheval se cabre ». Rimbaud ajoute un détail cruel : le pendu se sent « encor la corde raide au cou ». Il « Crispe ses petits doigts sur son fémur qui craque », pousse « des cris pareils à des ricanements », puis, « comme un baladin rentre dans la baraque », « Rebondit dans le bal au chant des ossements ».",
+        "La danse macabre reprend donc de plus belle. Le dernier quatrain répète le premier, en transformant la fin en ronde. Le lecteur ne sait pas si le spectacle s’arrêtera un jour, et le poème, comme un air de ballade, revient à son point de départ."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Personnification",
+      "citation": "Messire Belzébuth tire par la cravate / Ses petits pantins noirs",
+      "effet": "Le diable manipule les morts comme des marionnettes."
+    },
+    {
+      "procede": "Comparaison",
+      "citation": "Comme des orgues noirs, les poitrines à jour",
+      "effet": "Les cages thoraciques vides deviennent des instruments de musique."
+    },
+    {
+      "procede": "Antithèse",
+      "citation": "aux sons d’un vieux Noël",
+      "effet": "Le chant de fête chrétienne accompagne une danse infernale."
+    },
+    {
+      "procede": "Interjection",
+      "citation": "Hurrah ! Les gais danseurs, qui n’avez plus de panse !",
+      "effet": "Le ton de meneur de bal rend la scène à la fois joyeuse et cruelle."
+    },
+    {
+      "procede": "Comparaison dérisoire",
+      "citation": "Des preux, raides, heurtant armures de carton",
+      "effet": "Les chevaliers sont des squelettes en carton, sans noblesse."
+    },
+    {
+      "procede": "Détournement religieux",
+      "citation": "Un chapelet d’amour sur leurs pâles vertèbres",
+      "effet": "Les objets de la piété s’appliquent à des ossements."
+    },
+    {
+      "procede": "Comparaison théâtrale",
+      "citation": "comme un baladin rentre dans la baraque",
+      "effet": "Le squelette devient un saltimbanque, et le gibet un théâtre de foire."
+    },
+    {
+      "procede": "Reprise",
+      "citation": "Dansent, dansent les paladins",
+      "effet": "Le quatrain initial revient à la fin et fait de la danse une ronde."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Que raconte Bal des pendus de Rimbaud ?",
+      "r": "Des squelettes de pendus dansent au bout d’un gibet, menés par Belzébuth, qui les tire comme des pantins. Rimbaud les décrit comme des chevaliers dérisoires, puis montre l’un d’eux bondir, rentrer dans le bal et reprendre la danse."
+    },
+    {
+      "q": "Quelle est la forme de Bal des pendus ?",
+      "r": "Le poème est composé de onze quatrains en rimes croisées. Le premier et le dernier sont en octosyllabes et se répètent, les neuf autres sont en alexandrins."
+    },
+    {
+      "q": "Quel est le thème de Bal des pendus ?",
+      "r": "Le thème est la danse macabre, traitée sur un ton farcesque. Rimbaud rabaisse la chevalerie et la dévotion en les appliquant à des squelettes mis en mouvement par le diable."
+    }
+  ]
+}

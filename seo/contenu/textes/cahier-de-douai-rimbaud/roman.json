@@ -1,0 +1,119 @@
+{
+  "recueil": "cahier-de-douai-rimbaud",
+  "slug": "roman",
+  "titre": "Roman",
+  "ordre": 12,
+  "type": "poème",
+  "section": "Cahier de Douai",
+  "reponse_directe": "Roman de Rimbaud est un poème en quatre parties de huit vers qui raconte une promenade de juin : un garçon de dix-sept ans s’éprend d’une passante, rêve, écrit des sonnets, puis se fait moquer. Le texte mêle tendresse et ironie, et reprend en refrain « On n’est pas sérieux, quand on a dix-sept ans ».",
+  "faits": [
+    [
+      "Forme",
+      "4 parties numérotées de 8 vers, soit 32 vers"
+    ],
+    [
+      "Date",
+      "29 septembre 70 (inscrite à la fin du poème)"
+    ],
+    [
+      "Pronoms",
+      "« on » dans les premières parties, puis « vous »"
+    ],
+    [
+      "Recueil",
+      "Cahier de Douai"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle Roman, et pourquoi ce titre ?",
+      "texte": [
+        "Le poème suit une soirée d’amour naïf, découpée en quatre parties numérotées de I à IV. Il est daté « 29 septembre 70 ». Le titre renvoie à deux sens : le roman d’amour que le jeune homme se raconte, et les romans qu’il a lus, puisque « Le cœur fou Robinsonne à travers les romans ». Rimbaud raconte sa propre jeunesse à distance, avec des phrases à la fois tendres et moqueuses."
+      ]
+    },
+    {
+      "titre": "Que dit la maxime « On n’est pas sérieux, quand on a dix-sept ans » ? (partie I)",
+      "texte": [
+        "Le premier vers est une maxime : le pronom « on » généralise et la négation ferme la porte à la raison. Le programme est donné aussitôt : « foin des bocks et de la limonade », loin des « cafés tapageurs aux lustres éclatants ». Le garçon quitte le bruit pour les « tilleuls verts de la promenade ».",
+        "La nature de juin y est sensuelle : « L’air est parfois si doux, qu’on ferme la paupière ». Mais la ville reste proche, puisque le vent « A des parfums de vigne et des parfums de bière… ». Le rêve n’est donc pas coupé du réel, et la bière ramène l’ironie dès le dernier vers de la partie."
+      ]
+    },
+    {
+      "titre": "Comment l’ivresse de la jeunesse se met-elle en place ? (partie II)",
+      "texte": [
+        "Le regard se rétrécit sur un détail minuscule : « un tout petit chiffon ». La partie accumule les diminutifs : « petite branche », « petite et toute blanche », « petite bête ». Cette répétition donne un ton enfantin et attendri.",
+        "Les phrases s’accélèrent en exclamations nominales : « Nuit de juin ! Dix-sept ans ! ». L’ivresse est une métaphore : « La sève est du champagne et vous monte à la tête… ». Le pronom change à ce moment-là : le « on » se transforme en « vous ». Le baiser imaginé palpite « comme une petite bête », image d’un désir encore indécis, qui vit sur les lèvres avant d’être donné."
+      ]
+    },
+    {
+      "titre": "Pourquoi le héros se ridiculise-t-il ? (partie III)",
+      "texte": [
+        "Le verbe « Robinsonne » est un néologisme tiré du héros de Defoe : le cœur erre dans les livres comme sur une île. Une passante arrive, mais le décor est comique : « une demoiselle aux petits airs charmants » marche « Sous l’ombre du faux-col effrayant de son père ». Le père, absent, pèse sur la scène par un détail de vêtement.",
+        "La jeune fille juge le garçon « immensément naïf ». L’adverbe est un jugement exagéré qui montre que le regard devient celui de la fille. Elle s’éloigne en faisant « trotter ses petites bottines ». Le vers « Sur vos lèvres alors meurent les cavatines » met fin au chant : le rêve lyrique s’éteint à cause d’un simple mouvement de tête."
+      ]
+    },
+    {
+      "titre": "Comment le poème se referme-t-il ? (partie IV)",
+      "texte": [
+        "La dernière partie répète : « Vous êtes amoureux. » Le verbe « Loué jusqu’au mois d’août » sonne comme une location : l’amour a une durée, comme un meublé de vacances. Le rejet de la poésie suit : « Vos sonnets La font rire. » La majuscule de « La » élève l’adorée au rang de déesse. Les amis partent, car « vous êtes mauvais goût ».",
+        "Puis une lettre arrive : « Puis l’adorée, un soir, a daigné vous écrire… ! ». Son contenu reste muet, et les points de suspension de « Ce soir-là,… » laissent au lecteur le soin de l’imaginer. Le garçon revient alors au point de départ : « vous rentrez aux cafés éclatants » et demandez « des bocks ou de la limonade ». C’est exactement ce qu’il refusait au début. Le dernier vers reprend le premier : « On n’est pas sérieux, quand on a dix-sept ans ». Le poème forme une boucle, et la phrase de la fin, avec ses « tilleuls verts sur la promenade », garde une nostalgie sous la moquerie."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Maxime",
+      "citation": "On n’est pas sérieux, quand on a dix-sept ans",
+      "effet": "Une vérité générale ouvre et ferme le poème, en refrain."
+    },
+    {
+      "procede": "Diminutifs",
+      "citation": "petite et toute blanche",
+      "effet": "La répétition de « petit » donne une tendresse enfantine à la scène."
+    },
+    {
+      "procede": "Métaphore",
+      "citation": "La sève est du champagne et vous monte à la tête",
+      "effet": "L’ivresse du printemps et de l’amour est comparée à celle du vin."
+    },
+    {
+      "procede": "Comparaison",
+      "citation": "comme une petite bête",
+      "effet": "Le baiser rêvé palpite comme un animal vivant sur les lèvres."
+    },
+    {
+      "procede": "Néologisme",
+      "citation": "Le cœur fou Robinsonne à travers les romans",
+      "effet": "Le verbe inventé donne au cœur l’errance d’un naufragé de la lecture."
+    },
+    {
+      "procede": "Ironie",
+      "citation": "elle vous trouve immensément naïf",
+      "effet": "L’adverbe d’exagération montre le jugement ironique de la jeune fille."
+    },
+    {
+      "procede": "Changement de pronom",
+      "citation": "Vous êtes amoureux.",
+      "effet": "Le « on » général devient « vous » : le poète désigne un héros précis."
+    },
+    {
+      "procede": "Reprise en boucle",
+      "citation": "vous rentrez aux cafés éclatants",
+      "effet": "Le héros retrouve les cafés qu’il refusait : son aventure n’a rien changé."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Quelle est la date de Roman de Rimbaud ?",
+      "r": "Le poème porte à la fin la date « 29 septembre 70 ». Il fait partie du Cahier de Douai, recueil de Rimbaud inscrit au programme du bac de français 2027."
+    },
+    {
+      "q": "Quel est le thème de Roman ?",
+      "r": "Le thème est le premier amour d’un garçon de dix-sept ans, entre rêve, ivresse et déception. Rimbaud mêle l’enchantement de la nuit de juin à l’ironie : le héros écrit des sonnets, essuie la moquerie, puis retourne au café."
+    },
+    {
+      "q": "Que signifie « Le cœur fou Robinsonne à travers les romans » ?",
+      "r": "Le verbe « Robinsonne » est inventé à partir de Robinson : le cœur erre au gré des lectures romanesques, comme un naufragé sur une île. Le garçon vit l’amour d’abord à travers les livres, avant de le vivre vraiment."
+    }
+  ]
+}

@@ -253,31 +253,6 @@
 "langue": "fr",
 "source": "pdf-tiers"
 },
-"5": {
-"mots": 3230,
-"pages": 13,
-"lecture_min": 14,
-"ecoute_min": 22,
-"ecoute_reelle": false,
-"chapitres": 0,
-"phrases": 146,
-"mots_par_phrase": 22.1,
-"indice": "Kandel-Moles",
-"lisibilite": 77,
-"niveau": "facile",
-"vocabulaire_rare": [
-"scholè",
-"clientélisme"
-],
-"noms": [
-[
-"Sénèque",
-7
-]
-],
-"langue": "fr",
-"source": "pdf-tiers"
-},
 "6": {
 "mots": 121763,
 "pages": 487,
@@ -495,53 +470,6 @@
 [
 "Braudel",
 17
-]
-],
-"langue": "fr",
-"source": "pdf-tiers"
-},
-"9": {
-"mots": 2969,
-"pages": 12,
-"lecture_min": 13,
-"ecoute_min": 20,
-"ecoute_reelle": false,
-"chapitres": 0,
-"phrases": 131,
-"mots_par_phrase": 22.7,
-"indice": "Kandel-Moles",
-"lisibilite": 51,
-"niveau": "standard",
-"vocabulaire_rare": [
-"ricardienne",
-"sépharades",
-"rééquilibrent",
-"interbranche",
-"mondialisation",
-"marxiste",
-"autarcie",
-"compétitif"
-],
-"noms": [
-[
-"Les",
-29
-],
-[
-"Ricardo",
-22
-],
-[
-"David",
-5
-],
-[
-"Portugal",
-5
-],
-[
-"Une",
-5
 ]
 ],
 "langue": "fr",
@@ -1603,25 +1531,6 @@
 27
 ]
 ],
-"langue": "fr",
-"source": "pdf-tiers"
-},
-"30": {
-"mots": 2301,
-"pages": 9,
-"lecture_min": 10,
-"ecoute_min": 15,
-"ecoute_reelle": false,
-"chapitres": 0,
-"phrases": 124,
-"mots_par_phrase": 18.6,
-"indice": "Kandel-Moles",
-"lisibilite": 71,
-"niveau": "facile",
-"vocabulaire_rare": [
-"mémoriser"
-],
-"noms": [],
 "langue": "fr",
 "source": "pdf-tiers"
 },
@@ -3747,36 +3656,6 @@
 "langue": "fr",
 "source": "pdf-tiers"
 },
-"69": {
-"mots": 2282,
-"pages": 9,
-"lecture_min": 10,
-"ecoute_min": 15,
-"ecoute_reelle": false,
-"chapitres": 0,
-"phrases": 176,
-"mots_par_phrase": 13.0,
-"indice": "Kandel-Moles",
-"lisibilite": 84,
-"niveau": "très facile",
-"vocabulaire_rare": [],
-"noms": [
-[
-"Librio",
-32
-],
-[
-"Numilog",
-11
-],
-[
-"Morte",
-5
-]
-],
-"langue": "fr",
-"source": "pdf-tiers"
-},
 "70": {
 "mots": 44102,
 "pages": 176,
@@ -3832,122 +3711,6 @@
 [
 "Rien",
 14
-]
-],
-"langue": "fr",
-"source": "pdf-tiers"
-},
-"71": {
-"mots": 3275,
-"pages": 13,
-"lecture_min": 14,
-"ecoute_min": 22,
-"ecoute_reelle": false,
-"chapitres": 0,
-"phrases": 178,
-"mots_par_phrase": 18.4,
-"indice": "Kandel-Moles",
-"lisibilite": 64,
-"niveau": "assez facile",
-"vocabulaire_rare": [
-"lituanien",
-"lituanienne",
-"lituaniens",
-"traductrice",
-"samogitien",
-"litua",
-"vaidila",
-"lituaniennes",
-"inios",
-"lituanisation",
-"miszka",
-"samogitienne",
-"sziml",
-"multilinguisme",
-"matecznik"
-],
-"noms": [
-[
-"Mérimée",
-32
-],
-[
-"Lituanie",
-21
-],
-[
-"Prosper",
-12
-],
-[
-"Cahiers",
-9
-],
-[
-"Paris",
-8
-],
-[
-"Michel",
-6
-],
-[
-"Péroune",
-6
-]
-],
-"langue": "fr",
-"source": "pdf-tiers"
-},
-"72": {
-"mots": 1246,
-"pages": 5,
-"lecture_min": 5,
-"ecoute_min": 8,
-"ecoute_reelle": false,
-"chapitres": 0,
-"phrases": 48,
-"mots_par_phrase": 26.0,
-"indice": "Kandel-Moles",
-"lisibilite": 60,
-"niveau": "assez facile",
-"vocabulaire_rare": [],
-"noms": [
-[
-"Book",
-5
-]
-],
-"langue": "fr",
-"source": "pdf-tiers"
-},
-"73": {
-"mots": 1303,
-"pages": 5,
-"lecture_min": 6,
-"ecoute_min": 9,
-"ecoute_reelle": false,
-"chapitres": 0,
-"phrases": 117,
-"mots_par_phrase": 11.1,
-"indice": "Kandel-Moles",
-"lisibilite": 92,
-"niveau": "très facile",
-"vocabulaire_rare": [
-"piochons"
-],
-"noms": [
-[
-"Peyrehorade",
-13
-],
-[
-"Ille",
-8
-],
-[
-"Coll",
-5
 ]
 ],
 "langue": "fr",
@@ -5041,28 +4804,6 @@
 "langue": "fr",
 "source": "pdf-tiers"
 },
-"95": {
-"mots": 1246,
-"pages": 5,
-"lecture_min": 5,
-"ecoute_min": 8,
-"ecoute_reelle": false,
-"chapitres": 0,
-"phrases": 48,
-"mots_par_phrase": 26.0,
-"indice": "Kandel-Moles",
-"lisibilite": 60,
-"niveau": "assez facile",
-"vocabulaire_rare": [],
-"noms": [
-[
-"Book",
-5
-]
-],
-"langue": "fr",
-"source": "pdf-tiers"
-},
 "96": {
 "mots": 64339,
 "pages": 257,
@@ -5464,28 +5205,6 @@
 [
 "Lisabeta",
 33
-]
-],
-"langue": "fr",
-"source": "pdf-tiers"
-},
-"102": {
-"mots": 506,
-"pages": 2,
-"lecture_min": 2,
-"ecoute_min": 3,
-"ecoute_reelle": false,
-"chapitres": 0,
-"phrases": 21,
-"mots_par_phrase": 24.1,
-"indice": "Kandel-Moles",
-"lisibilite": 65,
-"niveau": "assez facile",
-"vocabulaire_rare": [],
-"noms": [
-[
-"Book",
-5
 ]
 ],
 "langue": "fr",
@@ -5990,28 +5709,6 @@
 "langue": "fr",
 "source": "pdf-tiers"
 },
-"110": {
-"mots": 1012,
-"pages": 4,
-"lecture_min": 4,
-"ecoute_min": 7,
-"ecoute_reelle": false,
-"chapitres": 0,
-"phrases": 42,
-"mots_par_phrase": 24.1,
-"indice": "Kandel-Moles",
-"lisibilite": 65,
-"niveau": "assez facile",
-"vocabulaire_rare": [],
-"noms": [
-[
-"Book",
-10
-]
-],
-"langue": "fr",
-"source": "pdf-tiers"
-},
 "111": {
 "mots": 139421,
 "pages": 558,
@@ -6081,28 +5778,6 @@
 [
 "Rouen",
 81
-]
-],
-"langue": "fr",
-"source": "pdf-tiers"
-},
-"112": {
-"mots": 1246,
-"pages": 5,
-"lecture_min": 5,
-"ecoute_min": 8,
-"ecoute_reelle": false,
-"chapitres": 0,
-"phrases": 48,
-"mots_par_phrase": 26.0,
-"indice": "Kandel-Moles",
-"lisibilite": 60,
-"niveau": "assez facile",
-"vocabulaire_rare": [],
-"noms": [
-[
-"Book",
-5
 ]
 ],
 "langue": "fr",
@@ -6256,28 +5931,6 @@
 "langue": "fr",
 "source": "pdf-tiers"
 },
-"115": {
-"mots": 2492,
-"pages": 10,
-"lecture_min": 11,
-"ecoute_min": 17,
-"ecoute_reelle": false,
-"chapitres": 0,
-"phrases": 96,
-"mots_par_phrase": 26.0,
-"indice": "Kandel-Moles",
-"lisibilite": 60,
-"niveau": "assez facile",
-"vocabulaire_rare": [],
-"noms": [
-[
-"Book",
-10
-]
-],
-"langue": "fr",
-"source": "pdf-tiers"
-},
 "116": {
 "mots": 258273,
 "pages": 1033,
@@ -6347,28 +6000,6 @@
 [
 "Oui",
 127
-]
-],
-"langue": "fr",
-"source": "pdf-tiers"
-},
-"117": {
-"mots": 2492,
-"pages": 10,
-"lecture_min": 11,
-"ecoute_min": 17,
-"ecoute_reelle": false,
-"chapitres": 0,
-"phrases": 96,
-"mots_par_phrase": 26.0,
-"indice": "Kandel-Moles",
-"lisibilite": 60,
-"niveau": "assez facile",
-"vocabulaire_rare": [],
-"noms": [
-[
-"Book",
-10
 ]
 ],
 "langue": "fr",
@@ -6739,23 +6370,6 @@
 "langue": "fr",
 "source": "pdf-tiers"
 },
-"123": {
-"mots": 387,
-"pages": 2,
-"lecture_min": 2,
-"ecoute_min": 3,
-"ecoute_reelle": false,
-"chapitres": 0,
-"phrases": 20,
-"mots_par_phrase": 19.4,
-"indice": "Kandel-Moles",
-"lisibilite": 55,
-"niveau": "standard",
-"vocabulaire_rare": [],
-"noms": [],
-"langue": "fr",
-"source": "pdf-tiers"
-},
 "124": {
 "mots": 139509,
 "pages": 558,
@@ -6830,50 +6444,6 @@
 "langue": "fr",
 "source": "pdf-tiers"
 },
-"125": {
-"mots": 1246,
-"pages": 5,
-"lecture_min": 5,
-"ecoute_min": 8,
-"ecoute_reelle": false,
-"chapitres": 0,
-"phrases": 48,
-"mots_par_phrase": 26.0,
-"indice": "Kandel-Moles",
-"lisibilite": 60,
-"niveau": "assez facile",
-"vocabulaire_rare": [],
-"noms": [
-[
-"Book",
-5
-]
-],
-"langue": "fr",
-"source": "pdf-tiers"
-},
-"126": {
-"mots": 1246,
-"pages": 5,
-"lecture_min": 5,
-"ecoute_min": 8,
-"ecoute_reelle": false,
-"chapitres": 0,
-"phrases": 48,
-"mots_par_phrase": 26.0,
-"indice": "Kandel-Moles",
-"lisibilite": 60,
-"niveau": "assez facile",
-"vocabulaire_rare": [],
-"noms": [
-[
-"Book",
-5
-]
-],
-"langue": "fr",
-"source": "pdf-tiers"
-},
 "127": {
 "mots": 63936,
 "pages": 256,
@@ -6943,28 +6513,6 @@
 [
 "Jack",
 37
-]
-],
-"langue": "fr",
-"source": "pdf-tiers"
-},
-"128": {
-"mots": 506,
-"pages": 2,
-"lecture_min": 2,
-"ecoute_min": 3,
-"ecoute_reelle": false,
-"chapitres": 0,
-"phrases": 21,
-"mots_par_phrase": 24.1,
-"indice": "Kandel-Moles",
-"lisibilite": 65,
-"niveau": "assez facile",
-"vocabulaire_rare": [],
-"noms": [
-[
-"Book",
-5
 ]
 ],
 "langue": "fr",
@@ -7390,28 +6938,6 @@
 "langue": "fr",
 "source": "pdf-tiers"
 },
-"135": {
-"mots": 1246,
-"pages": 5,
-"lecture_min": 5,
-"ecoute_min": 8,
-"ecoute_reelle": false,
-"chapitres": 0,
-"phrases": 48,
-"mots_par_phrase": 26.0,
-"indice": "Kandel-Moles",
-"lisibilite": 60,
-"niveau": "assez facile",
-"vocabulaire_rare": [],
-"noms": [
-[
-"Book",
-5
-]
-],
-"langue": "fr",
-"source": "pdf-tiers"
-},
 "136": {
 "mots": 173350,
 "pages": 693,
@@ -7754,28 +7280,6 @@
 [
 "Indien",
 20
-]
-],
-"langue": "fr",
-"source": "pdf-tiers"
-},
-"141": {
-"mots": 1246,
-"pages": 5,
-"lecture_min": 5,
-"ecoute_min": 8,
-"ecoute_reelle": false,
-"chapitres": 0,
-"phrases": 48,
-"mots_par_phrase": 26.0,
-"indice": "Kandel-Moles",
-"lisibilite": 60,
-"niveau": "assez facile",
-"vocabulaire_rare": [],
-"noms": [
-[
-"Book",
-5
 ]
 ],
 "langue": "fr",
@@ -8860,28 +8364,6 @@
 "langue": "fr",
 "source": "pdf-tiers"
 },
-"157": {
-"mots": 452,
-"pages": 2,
-"lecture_min": 2,
-"ecoute_min": 3,
-"ecoute_reelle": false,
-"chapitres": 0,
-"phrases": 24,
-"mots_par_phrase": 18.8,
-"indice": "Kandel-Moles",
-"lisibilite": 54,
-"niveau": "standard",
-"vocabulaire_rare": [],
-"noms": [
-[
-"BnF",
-5
-]
-],
-"langue": "fr",
-"source": "pdf-tiers"
-},
 "158": {
 "mots": 59207,
 "pages": 237,
@@ -8951,28 +8433,6 @@
 [
 "Coupard",
 21
-]
-],
-"langue": "fr",
-"source": "pdf-tiers"
-},
-"159": {
-"mots": 1246,
-"pages": 5,
-"lecture_min": 5,
-"ecoute_min": 8,
-"ecoute_reelle": false,
-"chapitres": 0,
-"phrases": 48,
-"mots_par_phrase": 26.0,
-"indice": "Kandel-Moles",
-"lisibilite": 60,
-"niveau": "assez facile",
-"vocabulaire_rare": [],
-"noms": [
-[
-"Book",
-5
 ]
 ],
 "langue": "fr",
@@ -9194,28 +8654,6 @@
 [
 "Népomucène",
 14
-]
-],
-"langue": "fr",
-"source": "pdf-tiers"
-},
-"163": {
-"mots": 1246,
-"pages": 5,
-"lecture_min": 5,
-"ecoute_min": 8,
-"ecoute_reelle": false,
-"chapitres": 0,
-"phrases": 48,
-"mots_par_phrase": 26.0,
-"indice": "Kandel-Moles",
-"lisibilite": 60,
-"niveau": "assez facile",
-"vocabulaire_rare": [],
-"noms": [
-[
-"Book",
-5
 ]
 ],
 "langue": "fr",

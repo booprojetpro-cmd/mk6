@@ -1,0 +1,112 @@
+{
+  "recueil": "cahier-de-douai-rimbaud",
+  "slug": "ma-boheme",
+  "titre": "Ma Bohème",
+  "ordre": 22,
+  "type": "sonnet",
+  "section": "Cahier de Douai",
+  "reponse_directe": "Dans Ma Bohème, Rimbaud raconte à l’imparfait une errance de jeune poète vagabond, sans argent, dormant à la belle étoile. La misère devient une aventure : le ciel sert d’auberge et les rimes remplacent les cailloux du Petit Poucet. Le sonnet mêle humour familier et images lyriques.",
+  "faits": [
+    [
+      "Forme",
+      "Sonnet : deux quatrains puis deux tercets, soit 14 vers"
+    ],
+    [
+      "Rimes",
+      "Quatrains en rimes embrassées (ABBA)"
+    ],
+    [
+      "Temps dominant",
+      "L’imparfait, temps du souvenir et de la durée"
+    ],
+    [
+      "Recueil",
+      "Cahier de Douai"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Qui parle dans Ma Bohème et que raconte-t-il ?",
+      "texte": [
+        "Un poète, qui dit « je », se rappelle une fugue à pied par les routes. Le sonnet est un récit à l’imparfait : « Je m’en allais », « J’allais », « j’égrenais ». Le jeune homme est pauvre, mais il présente sa pauvreté comme un choix joyeux. Le titre l’annonce : « bohème » désigne une vie libre d’artiste vagabond, et le possessif « Ma » en fait une vie revendiquée."
+      ]
+    },
+    {
+      "titre": "Comment la misère devient-elle une aventure dans le premier quatrain ?",
+      "texte": [
+        "Le vers 1 commence par une image de dénuement : « Je m’en allais, les poings dans mes poches crevées ». Les poches sont trouées, le manteau aussi, mais Rimbaud écrit : « Mon paletot aussi devenait idéal ». L’adjectif abstrait « idéal » transforme un vêtement usé en objet de rêve, avec une ironie bien visible.",
+        "Le vocabulaire se fait chevaleresque : « J’allais sous le ciel, Muse ! et j’étais ton féal ». Le féal est le vassal fidèle ; le vagabond sert la poésie comme un seigneur. L’exclamation « Oh ! là là ! » casse alors le ton solennel avec un registre de conversation. Les amours « splendides » sont seulement « rêvées » : le garçon ne les a pas vécues."
+      ]
+    },
+    {
+      "titre": "Pourquoi le Petit Poucet dans le deuxième quatrain ?",
+      "texte": [
+        "Le vers 5 recommence la liste des manques : « Mon unique culotte avait un large trou ». Puis le poète se compare au héros du conte : « Petit-Poucet rêveur, j’égrenais dans ma course » des « rimes ». Poucet sème des cailloux pour retrouver sa maison ; le poète sème des rimes sans chercher à rentrer. La poésie remplace les cailloux, et la route n’a pas de retour.",
+        "Le ciel prend la place d’un logis : « Mon auberge était à la Grande-Ourse ». Le possessif revient dans « Mes étoiles », comme si les astres lui appartenaient. Le bruit « doux frou-frou » imite le froissement d’une étoffe et rend l’étoile presque audible. Les deux tirets qui isolent ces vers donnent un ton d’aparté, comme une confidence."
+      ]
+    },
+    {
+      "titre": "Que se passe-t-il dans les deux tercets ?",
+      "texte": [
+        "Le vers 9 change le sens dominant : « Et je les écoutais, assis au bord des routes ». On n’écoute pas des étoiles : Rimbaud mêle les sens. Les « bons soirs de septembre » apportent des « gouttes » de rosée tombant sur son front « comme un vin de vigueur ». La comparaison fait de la rosée une boisson : le marcheur est grisé par la nature, non par l’alcool.",
+        "Le dernier tercet résume tout le poème en une image : « Comme des lyres, je tirais les élastiques » de « mes souliers blessés, un pied près de mon cœur ». Les élastiques de chaussures deviennent des cordes de lyre, instrument du poète antique. Le sublime et le grotesque se rejoignent. Les souliers « blessés » sont personnifiés, et le pied levé « près de mon cœur » dessine la pose d’un musicien. Le sonnet se clôt donc sur un geste de poète, au milieu des « ombres fantastiques »."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Ironie",
+      "citation": "Mon paletot aussi devenait idéal",
+      "effet": "Un vêtement usé est élevé au rang d’idéal : le dénuement est présenté avec humour."
+    },
+    {
+      "procede": "Archaïsme",
+      "citation": "j’étais ton féal",
+      "effet": "Le mot de la féodalité fait du poète le serviteur fidèle de la Muse."
+    },
+    {
+      "procede": "Apostrophe",
+      "citation": "J’allais sous le ciel, Muse !",
+      "effet": "Le poète s’adresse à la Muse, comme dans la poésie traditionnelle, mais avec légèreté."
+    },
+    {
+      "procede": "Registre familier",
+      "citation": "Oh ! là là !",
+      "effet": "L’exclamation de conversation brise le ton lyrique et rapproche le lecteur du narrateur."
+    },
+    {
+      "procede": "Allusion",
+      "citation": "Petit-Poucet rêveur",
+      "effet": "La référence au conte fait du poète un enfant errant qui sème des rimes."
+    },
+    {
+      "procede": "Métaphore",
+      "citation": "Mon auberge était à la Grande-Ourse",
+      "effet": "Le ciel étoilé devient un logis : dormir dehors est vécu comme un privilège."
+    },
+    {
+      "procede": "Comparaison",
+      "citation": "comme un vin de vigueur",
+      "effet": "La rosée grise comme un vin : la nature donne force et ivresse."
+    },
+    {
+      "procede": "Image finale",
+      "citation": "Comme des lyres, je tirais les élastiques",
+      "effet": "Le geste banal de lacer ses souliers rejoint celui du musicien : le grotesque devient poésie."
+    }
+  ],
+  "faq": [
+    {
+      "q": "Que signifie le titre Ma Bohème ?",
+      "r": "Le mot bohème désigne une vie d’artiste vagabond, sans argent ni domicile fixe. Avec le possessif « Ma », Rimbaud revendique cette existence comme la sienne et la raconte avec fierté plutôt qu’avec plainte."
+    },
+    {
+      "q": "Que représente le Petit-Poucet dans Ma Bohème ?",
+      "r": "Le Petit-Poucet est le héros du conte qui sème des cailloux sur sa route. Rimbaud écrit : « j’égrenais dans ma course » des « rimes ». Le poète sème des vers à la place des cailloux, et le sonnet devient la trace de sa fugue."
+    },
+    {
+      "q": "Quelle est la forme de Ma Bohème ?",
+      "r": "C’est un sonnet de quatorze vers : deux quatrains en rimes embrassées (ABBA), puis deux tercets. Le texte est au passé, surtout à l’imparfait, et ne porte aucune date dans le fichier de référence."
+    }
+  ]
+}

@@ -73,7 +73,7 @@ def incipit(book_id):
 # ---------- sous-pages d'une œuvre ----------
 SUB_TYPES = [  # (slug, libellé, clé de contenu requise)
     ("resume", "Résumé", "resume"),
-    ("resume-par-chapitre", "Résumé chapitre par chapitre", "chapitres"),
+    ("resume-par-chapitre", "Résumé détaillé", "chapitres"),
     ("personnages", "Personnages", "personnages"),
     ("themes-et-analyse", "Thèmes et analyse", "themes"),
     ("citations", "Citations", "citations"),
@@ -112,20 +112,38 @@ def inline(s):
     s = E(s)
     return re.sub(r"«\s*(.+?)\s*»", r"<q>\1</q>", s)
 
-TITRES = {
-    "resume": "{t} : résumé complet et résumé court",
-    "resume-par-chapitre": "{t} : résumé chapitre par chapitre",
-    "personnages": "{t} : liste des personnages et analyse",
-    "themes-et-analyse": "{t} : thèmes principaux et analyse",
-    "citations": "{t} : citations vérifiées et commentées",
-    "fiche-bac": "{t} : fiche de lecture bac (problématiques, sujets)",
-    "quiz": "Quiz sur {t} : {n} questions pour réviser",
-    "contexte-et-auteur": "{t} : contexte historique et auteur",
-    "lire-en-ligne": "{t} : lire en ligne le début gratuitement",
-    "livre-audio": "{t} : livre audio gratuit en français",
+TITRES = {  # candidats du plus complet au plus court ; le premier qui tient en 66 caractères gagne
+    "resume": ["{t} : résumé complet et résumé court", "{t} : résumé complet", "Résumé : {t}"],
+    "resume-par-chapitre": ["{t} : résumé {u}", "Résumé {u} : {t}"],
+    "personnages": ["{t} : liste des personnages et analyse", "{t} : les personnages", "Personnages : {t}"],
+    "themes-et-analyse": ["{t} : thèmes principaux et analyse", "{t} : thèmes et analyse", "Analyse : {t}"],
+    "citations": ["{t} : citations vérifiées et commentées", "{t} : citations commentées", "Citations : {t}"],
+    "fiche-bac": ["{t} : fiche bac (problématiques, sujets)", "{t} : fiche de lecture bac", "Fiche bac : {t}"],
+    "quiz": ["Quiz sur {t} : {n} questions pour réviser", "Quiz sur {t} ({n} questions)", "Quiz : {t}"],
+    "contexte-et-auteur": ["{t} : contexte historique et auteur", "{t} : contexte et auteur", "Contexte : {t}"],
+    "lire-en-ligne": ["{t} : lire le début en ligne gratuitement", "{t} : lire en ligne", "Lire {t} en ligne"],
+    "livre-audio": ["{t} : livre audio gratuit en français", "{t} : livre audio gratuit", "{t} en livre audio"],
 }
+
+CRUMB = {"resume": "Résumé", "resume-par-chapitre": "Résumé détaillé", "personnages": "Personnages", "themes-et-analyse": "Thèmes et analyse",
+         "citations": "Citations", "fiche-bac": "Fiche bac", "quiz": "Quiz", "contexte-et-auteur": "Contexte et auteur",
+         "lire-en-ligne": "Lire en ligne", "livre-audio": "Livre audio"}
+
+def fit(cands, fallback, n=66):
+    for c in cands:
+        if len(c) <= n: return c
+    return fallback if len(fallback) <= 70 else trunc(fallback, 66)
+
+def unite_de(c):
+    t = " ".join(ch.get("titre", "") for ch in c.get("chapitres", [])[:3]).lower()
+    if "scène" in t: return "scène par scène"
+    if "lettre" in t: return "lettre par lettre"
+    if "acte" in t: return "acte par acte"
+    if "soir" in t: return "soir par soir"
+    if "partie" in t: return "partie par partie"
+    return "chapitre par chapitre"
 H1 = {
-    "resume": "Résumé de {t}", "resume-par-chapitre": "{t} : résumé par chapitre", "personnages": "Les personnages de {t}",
+    "resume": "Résumé de {t}", "resume-par-chapitre": "{t} : résumé {u}", "personnages": "Les personnages de {t}",
     "themes-et-analyse": "{t} : thèmes et analyse", "citations": "Citations de {t}", "fiche-bac": "{t} : fiche bac",
     "quiz": "Quiz : {t}", "contexte-et-auteur": "{t} : contexte et auteur", "lire-en-ligne": "Lire {t} en ligne",
     "livre-audio": "{t} en livre audio",
@@ -136,16 +154,20 @@ def render_sub(b, c, d, reg, kind, x=None, base="livres"):
     tc = c.get("titre_court") or re.split(r" ou l’| ou le | ou la | — ", t)[0]
     p = Page(f"{base}/{slug}/{kind}.html")
     hub_url = f"{SITE}/{base}/{slug}.html"
+    unite = unite_de(c)
+    court = ""
     if kind.startswith("explication-lineaire-"):
-        title = trunc(f"{tc} : explication linéaire — {x['titre']}", 65)
         h1 = f"Explication linéaire : {x['titre']}"
+        court = x["titre"].split(" : ")[0].split(" — ")[0]
+        court = court[0].lower() + court[1:] if court[:4] in ("Acte", "Scèn", "Chap", "Lett") else court
+        title = fit([f"{tc}, {court} : explication linéaire", f"{tc} {court} : explication linéaire", f"{court} : explication linéaire ({tc})"], f"Explication linéaire : {court}", 70)
     else:
-        title = trunc(TITRES[kind].format(t=tc, n=len(c.get("quiz", []))), 65)
-        h1 = H1[kind].format(t=tc)
+        h1 = H1[kind].format(t=tc, u=unite)
+        title = fit([v.format(t=tc, n=len(c.get("quiz", [])), u=unite) for v in TITRES[kind]], h1)
     seo = (c.get("seo") or {}).get(kind, {})
     title = seo.get("title", title); desc_override = seo.get("description")
     cr = [("Accueil", SITE + "/"), ("Tous les livres", SITE + "/livres/index.html") if base == "livres" else ("Bac de français", SITE + "/bac-francais-2027.html"),
-          (tc, hub_url), (h1 if len(h1) < 50 else kind.replace("-", " ").capitalize(), p.url)]
+          (tc, hub_url), (CRUMB.get(kind) or (f"Explication linéaire ({court})" if kind.startswith("explication") else h1), p.url)]
     body, lds, intro = "", [], ""
     cta_kind = "audio" if b.get("audio") else "livre"
     cta = app_link(b["id"], slug, cta_kind) if b.get("id") else (b.get("lien_app") or f"{SITE}/app.html?src=seo&p={slug}")
@@ -156,7 +178,7 @@ def render_sub(b, c, d, reg, kind, x=None, base="livres"):
         body += f'<section><h2>Que raconte {E(tc)} ? Le résumé complet</h2>{paras(c["resume"])}</section>\n'
         if c.get("chapitres"): body += f'<p class="liens"><a href="resume-par-chapitre.html">Le résumé chapitre par chapitre →</a></p>\n'
     elif kind == "resume-par-chapitre":
-        intro = c.get("reponse_directe", "")
+        intro = f"Résumé {unite} de {tc} : {len(c['chapitres'])} sections, dans l’ordre du texte, avec pour chacune une citation tirée de l’œuvre."
         body += '<nav class="toc"><ol>' + "".join(f'<li><a href="#ch{k+1}">{E(ch["titre"])}</a></li>' for k, ch in enumerate(c["chapitres"])) + '</ol></nav>\n'
         for k, ch in enumerate(c["chapitres"]):
             body += f'<section id="ch{k+1}"><h2>{E(ch["titre"])}</h2>{paras(ch["resume"])}'
@@ -290,7 +312,7 @@ def render_texte(b, x, prev, nxt, items, reg, base="livres"):
             {"@type": "Question", "name": q["q"], "acceptedAnswer": {"@type": "Answer", "text": q["r"]}} for q in x["faq"]]})
     h = p.head(title, desc, None, lds, "article")
     h += crumbs_html(cr, p.rel)
-    h += f'<article class="redac"><h1>{E(t)}</h1>\n<p class="sign">{E(b["author"])} · {E(b["title"])}' + (f' · {E(x["section"])}' if x.get("section") else "") + f' · fiche mise à jour le <time datetime="%%MAJISO%%">%%MAJ%%</time></p>\n'
+    h += f'<article class="redac"><h1>{E(t)}</h1>\n<p class="sign">{E(b["author"])} · {E(b["title"])}' + (f' · {E(x["section"])}' if x.get("section") and x["section"] != b["title"] else "") + f' · fiche mise à jour le <time datetime="%%MAJISO%%">%%MAJ%%</time></p>\n'
     h += f'<p class="reponse">{inline(x["reponse_directe"])}</p>\n'
     if x.get("faits"):
         h += '<table class="faits">' + "".join(f'<tr><th scope="row">{E(k)}</th><td>{E(v)}</td></tr>' for k, v in x["faits"]) + '</table>\n'

@@ -22,7 +22,7 @@ SOURCES = os.path.join(ROOT, "seo", "sources")
 CREUX = ["il est important de noter", "il convient de noter", "en conclusion", "en somme", "force est de constater", "il va sans dire",
          "dans un monde où", "à travers cette œuvre", "véritable chef-d’œuvre", "véritable chef-d'œuvre", "plongez", "plonger dans l'univers",
          "plonger dans l’univers", "n'hésitez pas", "n’hésitez pas", "intemporel", "incontournable", "un must", "il est essentiel de",
-         "joue un rôle crucial", "joue un rôle clé", "riche en émotions", "un voyage captivant", "fascinant voyage", "tapisserie",
+         "joue un rôle crucial", "joue un rôle clé", "riche en émotions", "un voyage captivant", "fascinant voyage", "riche tapisserie",
          "témoigne de la richesse", "en définitive", "au fil des pages", "nul doute que", "il est intéressant de noter",
          "dans cet article", "nous allons voir", "comme nous l'avons vu", "comme nous l’avons vu", "en tant qu'ia", "en tant qu’ia"]
 MIN = {"resume": 350, "resume_court": 40, "chapitre": 45, "personnage": 45, "theme": 90, "explication": 500, "texte_court": 250}
@@ -45,6 +45,7 @@ def found(quote, src_n):
     parts = [p for p in re.split(r"\s*(?:\[\s*(?:…|\.\.\.)\s*\]|\(\s*(?:…|\.\.\.)\s*\))\s*", quote) if p.strip()]
     pos = 0
     for p in parts:
+        p = re.sub(r"\s+/\s+", " ", p)            # « vers 1 / vers 2 » : passage sur plusieurs vers
         q = norm(p).strip(" .,;:!?-")
         if not q: continue
         i = src_n.find(q, pos)
