@@ -1,0 +1,105 @@
+{
+  "recueil": 203,
+  "slug": "lane-portant-des-reliques",
+  "titre": "L’Âne portant des reliques",
+  "ordre": 96,
+  "type": "fable",
+  "section": "Livre V",
+  "reponse_directe": "Dans L’Âne portant des reliques, un baudet chargé de reliques croit qu’on l’adore et se carre sous l’encens. Quelqu’un le détrompe : l’honneur va à l’idole, pas à lui. La morale, au dernier vers, vise le magistrat ignorant que l’on salue pour sa robe, non pour sa valeur.",
+  "faits": [
+    [
+      "Forme",
+      "12 vers mêlés"
+    ],
+    [
+      "Livre",
+      "Livre V, fable 14"
+    ],
+    [
+      "Date",
+      "1668 (livres I à VI du premier recueil)"
+    ],
+    [
+      "Morale",
+      "à la fin : « D’un magistrat ignorant / C’est la robe qu’on salue. »"
+    ],
+    [
+      "Personnages",
+      "le baudet et « Quelqu’un » qui lui parle"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle L’Âne portant des reliques ?",
+      "texte": [
+        "Le baudet de cette fable porte sur son dos des reliques, et les hommages qui les entourent lui paraissent adressés à lui. Les quatre premiers vers racontent l’erreur de l’âne ; les huit suivants rapportent la leçon qu’on lui donne, puis son application à un homme de justice. La fable repose sur un malentendu entre l’objet vénéré et celui qui le transporte."
+      ]
+    },
+    {
+      "titre": "Comment l’âne se trompe-t-il ?",
+      "texte": [
+        "Le premier vers installe la situation : « Un baudet chargé de reliques ». Le participe « chargé » rappelle que l’animal n’est qu’un porteur. Pourtant il « S’imagina qu’on l’adorait ». Le verbe « s’imagina » signale une pure illusion, sans fondement dans les faits.",
+        "Les vers suivants détaillent sa vanité : « Dans ce penser il se carrait, / Recevant comme sien l’encens et les cantiques ». Le verbe « se carrait » est un mot de posture : l’âne prend des airs. Le possessif « sien » est le cœur de l’erreur : il s’approprie ce qui ne lui est pas destiné. La scène est comique, car on voit l’animal gonflé de fierté sous les cantiques."
+      ]
+    },
+    {
+      "titre": "Que lui dit-on pour le détromper ?",
+      "texte": [
+        "Le discours de « Quelqu’un » est court et sans ménagement : « Maître baudet, ôtez-vous de l’esprit / Une vanité si folle. » Le titre de « Maître », accolé au mot « baudet », est ironique. La phrase suivante oppose deux pronoms : « Ce n’est pas vous, c’est l’idole ». L’idole désigne ici ce que porte l’âne, et c’est « À qui cet honneur se rend ». La rime « folle » / « idole » rapproche la vanité de son objet réel."
+      ]
+    },
+    {
+      "titre": "Quelle est la morale et qui vise-t-elle ?",
+      "texte": [
+        "La fable se referme par deux vers de comparaison : « D’un magistrat ignorant / C’est la robe qu’on salue. » L’âne est le magistrat, les reliques sont la robe. Le public n’honore pas la personne mais le costume et la fonction. L’adjectif « ignorant » précise la cible : un homme en place sans mérite. La Fontaine ne demande pas qu’on cesse de respecter les robes ; il avertit ceux qui les portent qu’ils ne sont pas ce que la robe représente. Le passage de l’animal à l’homme est brusque, et ce raccourci rend la satire plus tranchante."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Verbe d’illusion",
+      "citation": "S’imagina qu’on l’adorait",
+      "effet": "Le verbe indique une erreur de jugement, due à la vanité de l’âne."
+    },
+    {
+      "procede": "Posture",
+      "citation": "Dans ce penser il se carrait",
+      "effet": "Le verbe décrit l’attitude orgueilleuse de l’animal, qui prend des airs."
+    },
+    {
+      "procede": "Possessif",
+      "citation": "Recevant comme sien l’encens et les cantiques",
+      "effet": "Le mot sien montre que l’âne s’attribue un honneur qui ne lui revient pas."
+    },
+    {
+      "procede": "Apostrophe ironique",
+      "citation": "Maître baudet, ôtez-vous de l’esprit",
+      "effet": "Le titre de maître, accolé à baudet, moque la prétention de l’animal."
+    },
+    {
+      "procede": "Opposition de pronoms",
+      "citation": "Ce n’est pas vous, c’est l’idole",
+      "effet": "Le tour présentatif sépare l’âne de l’objet réellement honoré."
+    },
+    {
+      "procede": "Chute allégorique",
+      "citation": "C’est la robe qu’on salue.",
+      "effet": "Le dernier vers applique l’histoire à un magistrat sans mérite."
+    }
+  ],
+  "morale": "La morale est explicite et placée à la fin : « D’un magistrat ignorant / C’est la robe qu’on salue. » On salue l’habit, non l’homme qui le porte.",
+  "faq": [
+    {
+      "q": "Quelle est la morale de L’Âne portant des reliques ?",
+      "r": "Elle figure dans les deux derniers vers : « D’un magistrat ignorant / C’est la robe qu’on salue. » Le respect va à la fonction et au costume, pas à celui qui les porte, s’il est ignorant."
+    },
+    {
+      "q": "Que représente l’âne dans cette fable ?",
+      "r": "L’âne figure un magistrat ignorant, c’est-à-dire un homme investi d’une charge sans en avoir le savoir. Les reliques qu’il porte sont l’image de sa robe : tous deux reçoivent des hommages qui ne s’adressent pas à celui qui les porte."
+    },
+    {
+      "q": "Combien de vers compte L’Âne portant des reliques ?",
+      "r": "La fable compte douze vers mêlés. Les premiers installent l’erreur du baudet, le milieu rapporte la remarque de Quelqu’un, et les deux derniers contiennent la morale adressée au magistrat."
+    }
+  ]
+}

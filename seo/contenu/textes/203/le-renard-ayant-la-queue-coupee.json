@@ -1,0 +1,114 @@
+{
+  "recueil": 203,
+  "slug": "le-renard-ayant-la-queue-coupee",
+  "titre": "Le Renard ayant la queue coupée",
+  "ordre": 87,
+  "type": "fable",
+  "section": "Livre V",
+  "reponse_directe": "Dans Le Renard ayant la queue coupée, un vieux renard qui a perdu sa queue dans un piège conseille à ses pareils de se couper la leur. Quelqu’un lui répond : « Mais tournez-vous, de grâce ». Une huée l’empêche de parler : la mode de la queue est conservée.",
+  "faits": [
+    [
+      "Forme",
+      "20 vers mêlés (alexandrins et octosyllabes), rimes variées"
+    ],
+    [
+      "Livre",
+      "Livre V, fable 5"
+    ],
+    [
+      "Publication",
+      "1668, premier recueil (livres I à VI)"
+    ],
+    [
+      "Morale",
+      "implicite : « La mode en fut continuée »"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle Le Renard ayant la queue coupée ?",
+      "texte": [
+        "La fable raconte un échec de persuasion. Un « vieux renard, mais des plus fins, / Grand croqueur de poulets, grand preneur de lapins » est « enfin au piège attrapé ». Il en réchappe, mais « pour gage il y laissa sa queue ». Le portrait est ambigu : le renard est « habile », mais « tout honteux ». Il cherche donc « des pareils » : il veut que ses semblables partagent sa mutilation, pour que la sienne cesse d’être remarquée."
+      ]
+    },
+    {
+      "titre": "Quel discours le renard tient-il ?",
+      "texte": [
+        "Il choisit son moment : « Un jour que les renards tenaient conseil entre eux ». Son argument est pratique : « Que faisons-nous, dit-il, de ce poids inutile, / Et qui va balayant tous les sentiers fangeux ? / Que nous sert cette queue ? » Le « poids inutile » est une formule de raisonneur, et la queue qui balaie les sentiers fangeux est une image précise. Il conclut avec modestie : « S’y l’on me croit, chacun s’y résoudra. » Sa tactique repose sur un renversement : ce qui lui manque devient un avantage, tandis que la queue devient un défaut."
+      ]
+    },
+    {
+      "titre": "Pourquoi l’assemblée se moque-t-elle de lui ?",
+      "texte": [
+        "La riposte tient en un vers poli : « Votre avis est fort bon, dit quelqu’un de la troupe : / Mais tournez-vous, de grâce ; et l’on vous répondra. » Il suffit que le renard se retourne pour que l’on voie son défaut : sa queue manque. « À ces mots il se fit une telle huée / Que le pauvre écourté ne put être entendu. » Le mot « écourté » désigne un animal qui a perdu un morceau : le renard est ramené à son handicap."
+      ]
+    },
+    {
+      "titre": "Quelle est la morale ?",
+      "texte": [
+        "La dernière phrase donne le résultat : « Prétendre ôter la queue eût été temps perdu : / La mode en fut continuée. » Le mot « mode » est l’indice : on garde ce qu’on a, par habitude et par vanité, et personne n’accepte un conseil venu de celui qui l’applique à son profit. La Fontaine ne commente pas. Le dernier vers, très court, ferme l’histoire sur le constat que la queue reste portée."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Portrait",
+      "citation": "Grand croqueur de poulets, grand preneur de lapins",
+      "effet": "L’anaphore de « grand » dessine un renard fanfaron."
+    },
+    {
+      "procede": "Aveu sous-entendu",
+      "citation": "pour gage il y laissa sa queue",
+      "effet": "La périphrase atténue la perte avec une formule juridique."
+    },
+    {
+      "procede": "Question rhétorique",
+      "citation": "Que nous sert cette queue ?",
+      "effet": "Le renard feint de poser un problème pratique."
+    },
+    {
+      "procede": "Image",
+      "citation": "Et qui va balayant tous les sentiers fangeux",
+      "effet": "La queue devient un balai inutile."
+    },
+    {
+      "procede": "Politesse ironique",
+      "citation": "Mais tournez-vous, de grâce",
+      "effet": "La demande polie cache un piège."
+    },
+    {
+      "procede": "Effet sonore",
+      "citation": "il se fit une telle huée",
+      "effet": "Le bruit couvre les paroles du renard."
+    },
+    {
+      "procede": "Désignation",
+      "citation": "le pauvre écourté",
+      "effet": "L’adjectif réduit le renard à son infirmité."
+    },
+    {
+      "procede": "Chute neutre",
+      "citation": "La mode en fut continuée",
+      "effet": "Le dernier vers constate l’échec sans commentaire."
+    }
+  ],
+  "morale": "Morale implicite, dans le dernier vers : « Prétendre ôter la queue eût été temps perdu : / La mode en fut continuée. »",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Renard ayant la queue coupée ?",
+      "r": "La fable n’a pas de morale écrite. Elle montre que le renard ne convainc personne de se couper la queue : « La mode en fut continuée ». Un conseil intéressé n’est pas suivi."
+    },
+    {
+      "q": "Que veut obtenir le renard dans la fable ?",
+      "r": "Ayant perdu sa queue dans un piège, il veut que tous les renards se la coupent pour ne plus être seul à en manquer. Il leur dit qu’elle est un « poids inutile »."
+    },
+    {
+      "q": "Que répond l’assemblée au renard ?",
+      "r": "Quelqu’un lui répond : « Mais tournez-vous, de grâce ». À ces mots, tout le monde voit qu’il n’a plus de queue et une huée l’empêche de parler."
+    },
+    {
+      "q": "Combien de vers compte cette fable ?",
+      "r": "Elle compte 20 vers mêlés, dans le livre V du recueil de 1668."
+    }
+  ]
+}

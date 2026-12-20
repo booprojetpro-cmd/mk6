@@ -1,0 +1,80 @@
+{
+  "recueil": 203,
+  "slug": "la-grenouille-qui-se-veut-faire-aussi-grosse-que-le-buf",
+  "titre": "La Grenouille qui se veut faire aussi grosse que le Bœuf",
+  "ordre": 3,
+  "type": "fable",
+  "section": "Livre I",
+  "reponse_directe": "Dans cette fable, une grenouille jalouse de la taille d’un bœuf s’enfle pour l’égaler et finit par éclater. La Fontaine en tire une morale sociale : le monde est plein de gens aussi peu sages, du bourgeois qui veut bâtir comme un grand seigneur au petit prince qui s’offre des ambassadeurs.",
+  "faits": [
+    ["Forme", "14 vers mêlés (alexandrins et vers plus courts)"],
+    ["Recueil", "Fables, livre I, fable 3"],
+    ["Date", "1668 (livres I à VI des Fables)"],
+    ["Morale", "explicite, à la fin, sous forme d’une énumération de types sociaux"]
+  ],
+  "explication": [
+    {
+      "titre": "Que raconte la fable de la grenouille et du bœuf ?",
+      "texte": [
+        "Le récit est très bref. « Une grenouille vit un bœuf / Qui lui sembla de belle taille. » Elle n’est « pas grosse en tout comme un œuf », mais elle est « Envieuse ». Elle décide d’« égaler l’animal en grosseur » en gonflant son corps. L’histoire se termine par un éclatement : « La chétive pécore / S’enfla si bien qu’elle creva ». Ensuite, du vers 11 au vers 14, le narrateur élargit le propos aux humains."
+      ]
+    },
+    {
+      "titre": "Comment La Fontaine rend-il l’effort de la grenouille comique ?",
+      "texte": [
+        "Le verbe est répété trois fois en un vers : « Envieuse, s’étend, et s’enfle, et se travaille ». Chaque « et » ajoute un effort, comme si la grenouille tirait sur sa peau. Le dialogue avec une compagne qui sert de juge fait suivre un jeu de questions : « Est-ce assez ? dites-moi ; n’y suis-je point encore ? » Les réponses sont de plus en plus sèches : « Nenni », « Point du tout », « Vous n’en approchez point ». La grenouille demande trois fois, la réponse est trois fois négative, et le lecteur comprend que sa démarche est sans issue.",
+        "Les mots employés pour la désigner la rabaissent : « chétive », « pécore ». Le premier désigne la faiblesse, le second une bête sotte. La chute, « qu’elle creva », est sèche, sans commentaire."
+      ]
+    },
+    {
+      "titre": "Quelle est la morale de La Grenouille qui se veut faire aussi grosse que le Bœuf ?",
+      "texte": [
+        "Les quatre derniers vers déplacent la scène : « Le monde est plein de gens qui ne sont pas plus sages ». Suit une énumération parallèle, construite sur le mot « Tout » : « Tout bourgeois veut bâtir comme les grands seigneurs, / Tout petit prince a des ambassadeurs, / Tout marquis veut avoir des pages. » Trois rangs sociaux sont visés, du bourgeois au marquis en passant par le « petit prince ». Chacun veut imiter celui qui est au-dessus de lui.",
+        "La grenouille devient alors l’image de la vanité sociale : vouloir paraître plus grand que son état finit mal. La morale ne dit pas ce qu’il faut faire, elle laisse la chute de la grenouille parler à la place du narrateur."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Polysyndète",
+      "citation": "Envieuse, s’étend, et s’enfle, et se travaille",
+      "effet": "La répétition de « et » multiplie les efforts et donne au vers un rythme haletant."
+    },
+    {
+      "procede": "Dialogue vif",
+      "citation": "Est-ce assez ? dites-moi ; n’y suis-je point encore ?",
+      "effet": "La question naïve de la grenouille la montre obsédée par sa taille."
+    },
+    {
+      "procede": "Termes dépréciatifs",
+      "citation": "La chétive pécore",
+      "effet": "Le narrateur la présente comme faible et sotte avant la chute."
+    },
+    {
+      "procede": "Chute brutale",
+      "citation": "S’enfla si bien qu’elle creva.",
+      "effet": "L’éclatement est annoncé en une demi-ligne, sans pitié."
+    },
+    {
+      "procede": "Énumération parallèle",
+      "citation": "Tout bourgeois veut bâtir comme les grands seigneurs",
+      "effet": "Le même schéma se répète pour trois catégories sociales, ce qui généralise la leçon."
+    },
+    {
+      "procede": "Généralisation",
+      "citation": "Le monde est plein de gens qui ne sont pas plus sages",
+      "effet": "Le vers passe de l’animal aux hommes et donne sa portée à la fable."
+    }
+  ],
+  "morale": "Elle est explicite et placée à la fin : « Le monde est plein de gens qui ne sont pas plus sages », puis la liste des bourgeois, petits princes et marquis qui veulent imiter plus grand qu’eux.",
+  "faq": [
+    {
+      "q": "Quelle est la morale de La Grenouille qui se veut faire aussi grosse que le Bœuf ?",
+      "r": "La morale critique la vanité : « Le monde est plein de gens qui ne sont pas plus sages ». La Fontaine cite le bourgeois qui veut bâtir comme un grand seigneur, le petit prince qui veut des ambassadeurs, le marquis qui veut des pages."
+    },
+    {
+      "q": "Pourquoi la grenouille éclate-t-elle ?",
+      "r": "Envieuse de la taille du bœuf, elle s’enfle pour l’égaler. Elle demande à sa compagne si elle y est presque, mais la réponse est toujours négative. À force de gonfler, elle « S’enfla si bien qu’elle creva »."
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "recueil": 203,
+  "slug": "le-philosophe-scythe",
+  "titre": "Le Philosophe Scythe",
+  "ordre": 237,
+  "type": "fable",
+  "section": "Livre XII, fable 21",
+  "reponse_directe": "Un philosophe austère, venu de Scythie, voit chez les Grecs un sage qui taille son jardin. De retour chez lui, il se met à tout couper, jusqu’à ruiner son verger. La Fontaine y reconnaît un stoïcien indiscret, qui retranche de l’âme jusqu’aux désirs innocents et fait « cesser de vivre avant que l’on soit mort ».",
+  "faits": [
+    [
+      "Forme",
+      "37 vers mêlés (alexandrins, octosyllabes et vers plus courts)"
+    ],
+    [
+      "Livre",
+      "Livre XII, fable 21"
+    ],
+    [
+      "Date",
+      "livre XII publié en 1694"
+    ],
+    [
+      "Morale",
+      "explicite, dans les derniers vers : contre les stoïciens indiscrets"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Qui sont le Scythe et le sage dans la fable ?",
+      "texte": [
+        "Le premier est « Un philosophe austère, et né dans la Scythie », qui cherche « une plus douce vie ». Il voyage chez les Grecs et y trouve un sage « assez semblable au vieillard de Virgile », « Homme égalant les rois, homme approchant des dieux ». Son bonheur est dans un jardin : « Son bonheur consistait aux beautés d’un jardin ». Les termes donnent un contraste entre l’austérité du voyageur et la sérénité de son hôte."
+      ]
+    },
+    {
+      "titre": "Pourquoi le Scythe s’indigne-t-il du jardinier ?",
+      "texte": [
+        "Le sage taille ses arbres à fruit, « Ébranchait, émondait, ôtait ceci, cela ». Le Scythe lui demande « Pourquoi cette ruine » et le somme : « Quittez-moi votre serpe, instrument de dommage ; / Laissez agir la faux du temps ». Le jardinier répond avec calme : « J’ôte le superflu […] et l’abattant, / Le reste en profite d’autant. » La taille est une aide à la nature, à condition d’être mesurée."
+      ]
+    },
+    {
+      "titre": "Que fait le Scythe une fois chez lui ?",
+      "texte": [
+        "Il applique le principe sans l’entendre : « Prend la serpe à son tour, coupe et taille à toute heure ». Il va plus loin, « Conseille à ses voisins, prescrit à ses amis / Un universel abattis ». Il détruit son propre verger : « Il tronque son verger contre toute raison, / Sans observer temps ni saison, / Lunes ni vieilles ni nouvelles ». Le résultat tient en quatre mots : « Tout languit et tout meurt »."
+      ]
+    },
+    {
+      "titre": "À qui La Fontaine adresse-t-il la leçon ?",
+      "texte": [
+        "Il l’explique lui-même : « Ce Scythe exprime bien / Un indiscret stoïcien ». Le stoïcien « retranche de l’âme / Désirs et passions, le bon et le mauvais, / Jusqu’aux plus innocents souhaits ». La Fontaine proteste : « Contre de telles gens, quant à moi, je réclame. » Le raisonnement est simple : ces gens retirent à nos cœurs « le principal ressort », et leur philosophie revient à mourir avant l’heure.",
+        "La fable repose sur un geste qui se répète : tailler. Chez le Grec, il vise « l’inutile » ; chez le Scythe, il retranche « les branches les plus belles ». La différence n’est pas dans l’outil, mais dans la mesure, et c’est tout l’argument contre le stoïcien excessif."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Portrait antithétique",
+      "citation": "Un philosophe austère, et né dans la Scythie",
+      "effet": "L’adjectif et l’origine installent un personnage rude."
+    },
+    {
+      "procede": "Allusion littéraire",
+      "citation": "assez semblable au vieillard de Virgile",
+      "effet": "Le jardinier sage est rattaché à un modèle antique de bonheur simple."
+    },
+    {
+      "procede": "Énumération verbale",
+      "citation": "Ébranchait, émondait, ôtait ceci, cela",
+      "effet": "Les verbes d’action imitent le geste répété du sécateur."
+    },
+    {
+      "procede": "Gradation",
+      "citation": "coupe et taille à toute heure",
+      "effet": "Le Scythe pousse l’imitation jusqu’à l’excès."
+    },
+    {
+      "procede": "Formule brève",
+      "citation": "Tout languit et tout meurt",
+      "effet": "Le vers court dit le résultat sans commentaire."
+    },
+    {
+      "procede": "Sentence",
+      "citation": "Ils font cesser de vivre avant que l’on soit mort",
+      "effet": "La morale condense le reproche aux stoïciens."
+    }
+  ],
+  "morale": "La morale est explicite : contre ceux qui veulent retrancher de l’âme « Désirs et passions », La Fontaine proteste. De telles gens « ôtent à nos cœurs le principal ressort » et « font cesser de vivre avant que l’on soit mort ».",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Philosophe Scythe ?",
+      "r": "La Fontaine s’élève contre le stoïcien « indiscret » qui retranche de l’âme les désirs et passions, même les plus innocents. Il en tire que de telles gens font « cesser de vivre avant que l’on soit mort »."
+    },
+    {
+      "q": "Pourquoi le Scythe taille-t-il tout son verger ?",
+      "r": "Il a vu un sage tailler les arbres de son jardin et il veut l’imiter. Mais il coupe tout, sans mesure, et son verger meurt."
+    },
+    {
+      "q": "Qu’est-ce qu’un stoïcien dans la fable ?",
+      "r": "La fable désigne par là un philosophe qui veut supprimer en l’homme désirs et passions. La Fontaine juge cette taille excessive, comparable à celle du Scythe sur ses arbres."
+    }
+  ]
+}

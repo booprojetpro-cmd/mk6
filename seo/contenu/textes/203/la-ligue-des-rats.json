@@ -1,0 +1,104 @@
+{
+  "recueil": 203,
+  "slug": "la-ligue-des-rats",
+  "titre": "La Ligue des Rats",
+  "ordre": 242,
+  "type": "fable",
+  "section": "Livre XII, fable 26",
+  "reponse_directe": "Une souris menacée par un chat demande conseil à un rat fanfaron. Celui-ci réunit les rats du voisinage pour la secourir. Mais quand le chat gronde et marche au-devant de la troupe, les rats se retirent chacun dans son trou. La fable montre la faiblesse d’une alliance de poltrons, sans formuler de morale explicite.",
+  "faits": [
+    [
+      "Forme",
+      "48 vers mêlés (alexandrins, octosyllabes et vers plus courts)"
+    ],
+    [
+      "Livre",
+      "Livre XII, fable 26"
+    ],
+    [
+      "Date",
+      "livre XII publié en 1694"
+    ],
+    [
+      "Morale",
+      "implicite : la fable se termine sur le retour des rats dans leur trou"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Que raconte La Ligue des Rats ?",
+      "texte": [
+        "Une souris « craignait un chat / Qui dès longtemps la guettait au passage ». Elle consulte un voisin, « maître rat », qui s’était vanté « De ne craindre ni chat, ni chatte, / Ni coup de dent, ni coup de patte ». Le rat promet : « assemblons tous les rats d’alentour, / Je lui pourrai jouer d’un mauvais tour ». Il court à l’office, où « maints rats assemblés / Faisaient, aux frais de l’hôte une entière bombance »."
+      ]
+    },
+    {
+      "titre": "Comment le rat convainc-t-il les autres ?",
+      "texte": [
+        "Il arrive « les sens troublés, / Et tous les poumons essoufflés » et annonce que « Raminagrobis / Fait en tous lieux un étrange carnage ». Il ajoute un argument d’intérêt : « S’il manque de souris, voudra manger des rats. » La réponse fuse : « Sus ! sus ! courons aux armes ! » L’enthousiasme est comique : « Chacun met dans son sac un morceau de fromage », comme pour une partie de campagne, et tous vont « comme à la fête »."
+      ]
+    },
+    {
+      "titre": "Pourquoi l’expédition tourne-t-elle court ?",
+      "texte": [
+        "Pendant que les rats s’équipent, le chat est déjà passé à l’acte : « le chat, plus fin qu’eux, / Tenait déjà la souris par la tête. » La troupe arrive. Le chat, « qui n’en démord pas, / Gronde, et marche au-devant de la troupe ennemie ». Les rats, « très-prudents », n’insistent pas : ils font « Une retraite fortunée ». Le narrateur décrit comme un exploit ce qui est une déroute."
+      ]
+    },
+    {
+      "titre": "Quel sens donner à la fin du récit ?",
+      "texte": [
+        "La Fontaine ne conclut pas par une maxime. Il laisse le tableau final parler : « Chaque rat rentre dans son trou ; / Et si quelqu’un en sort, gare encor le matou. » La ligue est un simple élan de paroles. Le « fanfaron » qui se vantait de ne craindre rien en est le premier acteur. La leçon est que l’union de ceux qui ne risquent rien ne sert à personne."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Portrait comique",
+      "citation": "Dame souris, lui dit ce fanfaron",
+      "effet": "Le titre de « fanfaron » annonce la défaillance du rat."
+    },
+    {
+      "procede": "Anaphore",
+      "citation": "Chacun se met en équipage ; […] Chacun promet",
+      "effet": "La reprise de « Chacun » imite l’emballement collectif."
+    },
+    {
+      "procede": "Comparaison",
+      "citation": "Ils allaient tous comme à la fête",
+      "effet": "L’image dit l’inconscience du danger."
+    },
+    {
+      "procede": "Antiphrase",
+      "citation": "nos très-prudents rats",
+      "effet": "Le narrateur loue ironiquement la prudence qui est une fuite."
+    },
+    {
+      "procede": "Euphémisme",
+      "citation": "Une retraite fortunée",
+      "effet": "La déroute est présentée comme une manœuvre heureuse."
+    },
+    {
+      "procede": "Chute",
+      "citation": "Chaque rat rentre dans son trou",
+      "effet": "La fable se termine sur l’image du retour au point de départ."
+    }
+  ],
+  "morale": "La morale est implicite : une ligue de poltrons ne tient pas devant l’ennemi. Les rats, partis « comme à la fête », rentrent chacun dans leur trou dès que le chat gronde, et « si quelqu’un en sort, gare encor le matou ».",
+  "faq": [
+    {
+      "q": "Quelle est la morale de La Ligue des Rats ?",
+      "r": "La Fontaine n’en donne pas de formule. Le sens se lit dans la fin : les rats, partis en guerre, rentrent chacun dans leur trou dès que le chat les affronte. Une alliance de poltrons ne tient pas face au danger."
+    },
+    {
+      "q": "Qui est Raminagrobis dans La Ligue des Rats ?",
+      "r": "C’est le nom du chat qui menace la souris. Le rat qui a lancé la ligue annonce qu’il fait « en tous lieux un étrange carnage »."
+    },
+    {
+      "q": "Que signifie « une retraite fortunée » ?",
+      "r": "L’expression est ironique : elle désigne la fuite des rats, présentée comme une manœuvre réussie. Les rats se sauvent avant même de s’être battus."
+    },
+    {
+      "q": "Quel est le sens de La Ligue des Rats en anglais ?",
+      "r": "The League of the Rats : a mouse threatened by a cat asks a boastful rat for help. He gathers the other rats, but they all run back to their holes when the cat advances. The fable shows that an alliance of cowards cannot protect anyone."
+    }
+  ]
+}

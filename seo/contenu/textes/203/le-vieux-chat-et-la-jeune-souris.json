@@ -1,0 +1,104 @@
+{
+  "recueil": 203,
+  "slug": "le-vieux-chat-et-la-jeune-souris",
+  "titre": "Le vieux Chat et la jeune Souris",
+  "ordre": 222,
+  "type": "fable",
+  "section": "Livre XII, fable 6",
+  "reponse_directe": "Une jeune souris attrapée par un vieux chat le supplie de l’épargner : elle mange si peu ! Le chat refuse : vieux, il ne pardonne guère, et ses petits trouveront à manger. Il tient parole. La morale, donnée à la fin, est que la jeunesse croit tout obtenir tandis que la vieillesse est impitoyable.",
+  "faits": [
+    [
+      "Forme",
+      "47 vers mêlés : un prologue construit sur un refrain, puis la fable"
+    ],
+    [
+      "Livre",
+      "Livre XII, fable 6"
+    ],
+    [
+      "Dédicataire",
+      "le duc de Bourgogne, qui avait demandé une fable intitulée Le Chat et la Souris"
+    ],
+    [
+      "Date",
+      "livre XII publié en 1694"
+    ],
+    [
+      "Morale",
+      "explicite, dans les quatre derniers vers"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Pourquoi La Fontaine commence-t-il par des questions ?",
+      "texte": [
+        "L’en-tête explique que le duc de Bourgogne avait demandé une fable intitulée Le Chat et la Souris. La Fontaine fait donc de la commande un jeu. Il se demande « Comment composerai-je une fable nommée / Le Chat et la Souris ? » et essaie plusieurs sujets : la coquette qui joue des cœurs, la Fortune et ses favoris, le roi qui fixe sa roue. Chaque strophe finit sur le même refrain, « Comme le chat de la souris », avec de petites variations. Le fabuliste s’amuse à décliner le même couple en images de la vie."
+      ]
+    },
+    {
+      "titre": "Que raconte la fable elle-même ?",
+      "texte": [
+        "Après le prologue, un récit rapide : « Une jeune souris, de peu d’expérience, / Crut fléchir un vieux chat ». La souris plaide avec des arguments de petite taille : « D’un grain de blé je me nourris : / Une noix me rend toute ronde. » Elle propose d’attendre qu’elle ait engraissé et de « Réservez ce repas à messieurs vos enfants ». Le chat, nommé « Raminagrobis », lui répond sèchement : « Tu gagnerais autant de parler à des sourds »."
+      ]
+    },
+    {
+      "titre": "Quels sont les arguments du chat ?",
+      "texte": [
+        "Il ne discute pas le fond : il décline la demande en deux traits. D’abord son âge : « Chat, et vieux, pardonner ! cela n’arrive guères. » Ensuite l’intérêt de ses petits : « Mes enfants trouveront assez d’autres repas. » Il renvoie la souris vers « les sœurs filandières », c’est-à-dire les Parques. La scène se règle en deux mots : « Il tint parole »."
+      ]
+    },
+    {
+      "titre": "Quelle est la morale ?",
+      "texte": [
+        "La Fontaine l’annonce par une phrase : « Voici le sens moral qui peut y convenir ». Elle oppose deux âges : « La jeunesse se flatte, et croit tout obtenir : / La vieillesse est impitoyable. » La souris est jeune et inexpérimentée ; elle croit que de bonnes raisons suffisent à désarmer un vieux chat. L’expérience lui aurait appris le contraire."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Refrain",
+      "citation": "Comme le chat de la souris",
+      "effet": "Le groupe revient à la fin de chaque strophe du prologue et relie les exemples."
+    },
+    {
+      "procede": "Question rhétorique",
+      "citation": "Dois-je représenter dans ces vers une belle",
+      "effet": "La Fontaine feint d’hésiter sur le sujet et fait attendre la fable."
+    },
+    {
+      "procede": "Argument de la souris",
+      "citation": "D’un grain de blé je me nourris : / Une noix me rend toute ronde",
+      "effet": "La plaideuse insiste sur sa petitesse pour désarmer le chat."
+    },
+    {
+      "procede": "Proverbe",
+      "citation": "Tu gagnerais autant de parler à des sourds",
+      "effet": "Le chat refuse par une expression populaire."
+    },
+    {
+      "procede": "Antithèse",
+      "citation": "La jeunesse se flatte, et croit tout obtenir : / La vieillesse est impitoyable",
+      "effet": "La morale oppose deux âges."
+    },
+    {
+      "procede": "Chute brève",
+      "citation": "Il tint parole",
+      "effet": "Deux mots disent l’exécution sans commentaire."
+    }
+  ],
+  "morale": "La morale est explicite et donnée à la fin : « La jeunesse se flatte, et croit tout obtenir : / La vieillesse est impitoyable. » La souris, trop confiante, pensait fléchir un chat dont l’âge a durci le cœur.",
+  "faq": [
+    {
+      "q": "Quelle est la morale du vieux Chat et de la jeune Souris ?",
+      "r": "Le texte la formule à la fin : « La jeunesse se flatte, et croit tout obtenir : / La vieillesse est impitoyable. » La jeune souris espère que ses raisons vont attendrir le vieux chat, mais il se montre sans pitié."
+    },
+    {
+      "q": "Qui a demandé la fable à La Fontaine ?",
+      "r": "L’en-tête indique que le duc de Bourgogne avait demandé une fable nommée Le Chat et la Souris. La Fontaine répond par un prologue en questions, puis par le récit de la souris et du chat."
+    },
+    {
+      "q": "Que signifie le refrain « Comme le chat de la souris » ?",
+      "r": "Il compare à chaque fois une situation de pouvoir à celle d’un chat qui s’amuse d’une souris : la belle avec les cœurs, la Fortune avec ses amis, le roi avec ses ennemis, puis le prince avec la muse du poète."
+    }
+  ]
+}

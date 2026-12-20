@@ -1,0 +1,65 @@
+{
+  "recueil": 203,
+  "slug": "les-animaux-malades-de-la-peste",
+  "titre": "Les Animaux malades de la peste",
+  "ordre": 128,
+  "type": "fable",
+  "section": "Livre VII",
+  "reponse_directe": "Une peste frappe les animaux. Le lion propose de sacrifier le plus coupable. Les puissants, lion, tigre et ours, sont absous par des flatteurs, mais l’âne, qui avoue avoir brouté un peu d’herbe chez des moines, est condamné. La morale : selon qu’on est puissant ou misérable, la justice change.",
+  "faits": [
+    ["Forme", "64 vers mêlés (alexandrins, octosyllabes et vers très courts), rimes irrégulières"],
+    ["Livre", "Livre VII, fable 1"],
+    ["Date", "Livre VII publié en 1678, dans le second recueil"],
+    ["Morale", "explicite, placée à la fin, dans les deux derniers vers"],
+    ["Personnages", "le lion, le renard, l’âne, le loup, avec le tigre et l’ours évoqués"]
+  ],
+  "explication": [
+    {
+      "titre": "Quel est le sujet des Animaux malades de la peste ?",
+      "texte": [
+        "La fable ouvre le Livre VII, premier du second recueil. Elle raconte comment une épidémie devient l’occasion d’un procès truqué. Le lion, roi des animaux, réunit son conseil et propose que « le plus coupable de nous » se sacrifie au ciel. Chacun avoue ses fautes, mais les aveux ne pèsent pas du même poids : le lion et les grands sont blanchis, et le plus humble est condamné pour presque rien. La Fontaine termine par une leçon sur la justice des cours."
+      ]
+    },
+    {
+      "titre": "Comment la peste est-elle décrite au début ?",
+      "texte": [
+        "Les six premiers vers sont une seule phrase, sans verbe principal avant « Faisait aux animaux la guerre ». La peste y est d’abord une périphrase : « Un mal qui répand la terreur », puis un « mal que le ciel en sa fureur / Inventa pour punir les crimes de la terre ». Le ciel punisseur donne à l’épidémie un sens moral, ce qui prépare l’idée d’un coupable à désigner. Puis le poète s’excuse presque de la nommer : « La peste (puisqu’il faut l’appeler par son nom) ». Le paysage est ensuite dépeint par ses absences : « Ni loups ni renards n’épiaient / La douce et l’innocente proie », et « Les tourterelles se fuyaient ». Le dernier vers de la peinture, « Plus d’amour, partant plus de joie », en tire une conséquence logique."
+      ]
+    },
+    {
+      "titre": "Pourquoi le lion se confesse-t-il en premier ?",
+      "texte": [
+        "Le lion « tint conseil » et prend la parole, avec les mots d’un souverain pieux : « Je crois que le ciel a permis / Pour nos péchés cette infortune ». Il invite à examiner « l’état de notre conscience » et il donne l’exemple : il a dévoré « force moutons » et même, « quelquefois », le berger. Ce dernier mot forme un vers de trois syllabes, « Le berger. », comme un aveu glissé. Mais l’autocritique est un piège : il se dit prêt à se dévouer « s’il le faut », puis demande que « chacun s’accuse ainsi que moi », et laisse comprendre qu’il se sacrifiera seulement si les autres ne sont pas pires."
+      ]
+    },
+    {
+      "titre": "Comment le renard et les flatteurs sauvent-ils les puissants ?",
+      "texte": [
+        "Le renard réagit en courtisan : « Sire, dit le renard, vous êtes trop bon roi ». Il retourne la faute en mérite : dévorer les moutons, « canaille, sotte espèce », c’est leur faire « beaucoup d’honneur ». Quant au berger, il avait « un chimérique empire » sur les bêtes. La flatterie est collective : « Ainsi dit le renard ; et flatteurs d’applaudir ». On épargne ensuite le tigre, l’ours et les « autres puissances », et même les « simples mâtins » deviennent « de petits saints ». L’ironie vient de l’emploi du mot « saints » pour des gens « querelleurs »."
+      ]
+    },
+    {
+      "titre": "Pourquoi l’âne est-il condamné ?",
+      "texte": [
+        "L’âne parle ensuite sans calcul. Il a brouté, dans « un pré de moines », « la largeur de ma langue », et il reconnaît : « Je n’en avais nul droit, puisqu’il faut parler net ». La meute réagit aussitôt : « on cria haro sur le baudet ». Un loup, « quelque peu clerc », fait une harangue qui le désigne comme « ce pelé, ce galeux, d’où venait tout leur mal ». Le vocabulaire est celui d’un procès : la « peccadille » devient « un cas pendable » et le délit d’avoir mangé « l’herbe d’autrui » un « crime abominable ». La mort est exécutée sans autre phrase : « On le lui fit bien voir ». La leçon suit : « Selon que vous serez puissant ou misérable, / Les jugements de cour vous rendront blanc ou noir »."
+      ]
+    }
+  ],
+  "procedes": [
+    {"procede": "Périphrase", "citation": "Un mal qui répand la terreur", "effet": "La peste est nommée de loin, avec un effroi presque sacré."},
+    {"procede": "Parenthèse ironique", "citation": "puisqu’il faut l’appeler par son nom", "effet": "Le narrateur feint de reculer devant le mot, ce qui accentue l’horreur."},
+    {"procede": "Vers très court", "citation": "Le berger.", "effet": "Le lion avoue le pire en un vers de trois syllabes, comme à regret."},
+    {"procede": "Ironie", "citation": "étaient de petits saints", "effet": "Le mot « saints » pour des querelleurs montre l’indulgence de la cour envers les puissants."},
+    {"procede": "Flatterie", "citation": "Sire, dit le renard, vous êtes trop bon roi", "effet": "Le renard transforme une faute en vertu, pour plaire au roi."},
+    {"procede": "Vocabulaire du procès", "citation": "Sa peccadille fut jugée un cas pendable", "effet": "Le contraste entre une faute minuscule et la peine capitale dénonce l’injustice."},
+    {"procede": "Hyperbole", "citation": "quel crime abominable", "effet": "L’exclamation imite l’indignation des juges, qui grossissent le délit de l’âne."},
+    {"procede": "Antithèse", "citation": "puissant ou misérable", "effet": "La morale oppose deux conditions sociales et annonce deux sorts opposés."}
+  ],
+  "morale": "Explicite, à la fin : « Selon que vous serez puissant ou misérable, / Les jugements de cour vous rendront blanc ou noir. » La justice dépend du rang de l’accusé.",
+  "faq": [
+    {"q": "Quelle est la morale des Animaux malades de la peste ?", "r": "La morale est dans les deux derniers vers : « Selon que vous serez puissant ou misérable, / Les jugements de cour vous rendront blanc ou noir ». Elle dénonce une justice qui absout les puissants et condamne les faibles, quelle que soit la gravité des fautes."},
+    {"q": "Quels sont les personnages de la fable et que représentent-ils ?", "r": "Le lion est le roi qui juge dans sa propre cause. Le renard et les flatteurs sont les courtisans. L’âne est la victime sans appui, et le loup, « quelque peu clerc », prononce la sentence. Le tigre et l’ours incarnent les puissants que l’on n’ose pas juger."},
+    {"q": "Pourquoi l’âne est-il condamné à mort ?", "r": "L’âne avoue avoir brouté « la largeur de ma langue » d’un pré de moines. Le loup transforme cette faute en « crime abominable » et affirme que seule la mort peut l’expier. Le choix de l’âne vient moins de sa faute que de sa faiblesse."},
+    {"q": "Quelle est la forme de cette fable et sa date ?", "r": "Les Animaux malades de la peste compte 64 vers mêlés. C’est la première fable du Livre VII, publié en 1678 avec le second recueil. Le récit est conduit par des dialogues rapportés, comme celui du renard au lion."}
+  ]
+}

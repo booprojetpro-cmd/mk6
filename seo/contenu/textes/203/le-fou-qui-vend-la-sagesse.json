@@ -1,0 +1,96 @@
+{
+  "recueil": 203,
+  "slug": "le-fou-qui-vend-la-sagesse",
+  "titre": "Le Fou qui vend la Sagesse",
+  "ordre": 180,
+  "type": "fable",
+  "section": "Livre IX",
+  "reponse_directe": "Dans Le Fou qui vend la Sagesse, un fou crie dans les carrefours qu’il vend la sagesse : on lui paie un soufflet et un fil de deux brasses. Un sage explique qu’il faut mettre entre soi et les fous la longueur de ce fil. La Fontaine ouvre sur un conseil : ne jamais se mettre à portée des fous.",
+  "faits": [
+    [
+      "Forme",
+      "31 vers mêlés (alexandrins, octosyllabes et vers courts)"
+    ],
+    [
+      "Livre",
+      "Livre IX, fable 8"
+    ],
+    [
+      "Recueil",
+      "Fables de La Fontaine, second recueil (livres VII à XI, publiés en 1678-1679)"
+    ],
+    [
+      "Morale",
+      "explicite, au début (vers 1-4) et à la fin (explication du sage)"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Quel conseil donne le début de la fable ?",
+      "texte": [
+        "Le poète parle directement au lecteur : « Jamais auprès des fous ne te mets à portée : / Je ne te puis donner un plus sage conseil. » Il ajoute que « Il n’est enseignement pareil / À celui-là de fuir une tête éventée ». Cette ouverture est une leçon avant le récit. Elle prépare l’énigme du fou qui vend la sagesse : le lecteur sait déjà qu’il faut s’en défier."
+      ]
+    },
+    {
+      "titre": "Que vend le fou ?",
+      "texte": [
+        "Le texte rappelle que les fous sont fréquents « dans les cours » : « Le prince y prend plaisir ; car ils donnent toujours / Quelque trait aux fripons, aux sots, aux ridicules. » L’un d’eux « allait criant par tous les carrefours / Qu’il vendait la sagesse », et « les mortels crédules / De courir à l’achat ». Ce qu’ils reçoivent n’a rien de savant : « force grimaces ; / Puis on avait pour son argent, / Avec un bon soufflet, un fil long de deux brasses. » Chaque acheteur est donc giflé, puis muni d’un fil. Les plus moqués sont ceux qui s’en fâchent : « le mieux était de rire, / Ou de s’en aller sans rien dire »."
+      ]
+    },
+    {
+      "titre": "Pourquoi chercher un sens à l’affaire ?",
+      "texte": [
+        "Le narrateur hésite : on se serait « fait siffler ainsi qu’un ignorant » en cherchant à y trouver du sens. « La raison est-elle garant / De ce que fait un fou ? le hasard est la cause / De tout ce qui se passe en un cerveau blessé. » Pourtant, l’un des « dupes » reste « embarrassé » par le fil et le soufflet, et il va « trouver un sage ». Celui-ci répond sans hésiter : « Ce sont ici hiéroglyphes tout purs. »"
+      ]
+    },
+    {
+      "titre": "Quelle explication le sage donne-t-il ?",
+      "texte": [
+        "Le sage interprète le soufflet et le fil comme un message codé : « Les gens bien conseillés, et qui voudront bien faire, / Entre eux et les gens fous mettront, pour l’ordinaire, / La longueur de ce fil ; sinon je les tiens sûrs / De quelque semblable caresse. » Le soufflet est donc le prix de ceux qui s’approchent des fous, et la longueur du fil, la distance à garder. La fable se termine par un trait : « Vous n’êtes point trompé ; ce fou vend la sagesse. » Le fou, qui n’avait pas d’intention, enseigne par accident exactement ce que le poète conseillait dès le premier vers."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Conseil direct",
+      "citation": "Jamais auprès des fous ne te mets à portée",
+      "effet": "Le premier vers s’adresse au lecteur avec le tutoiement."
+    },
+    {
+      "procede": "Satire de la cour",
+      "citation": "Le prince y prend plaisir",
+      "effet": "Les fous de cour servent à railler les travers."
+    },
+    {
+      "procede": "Ironie",
+      "citation": "Avec un bon soufflet, un fil long de deux brasses.",
+      "effet": "La sagesse achetée est un soufflet et un fil : la marchandise est dérisoire."
+    },
+    {
+      "procede": "Question rhétorique",
+      "citation": "La raison est-elle garant / De ce que fait un fou ?",
+      "effet": "Le narrateur nie qu’il y ait du sens dans les actes d’un fou."
+    },
+    {
+      "procede": "Allégorie",
+      "citation": "Ce sont ici hiéroglyphes tout purs.",
+      "effet": "Le sage lit la scène comme une énigme à déchiffrer."
+    },
+    {
+      "procede": "Chute paradoxale",
+      "citation": "Vous n’êtes point trompé ; ce fou vend la sagesse.",
+      "effet": "Le fou vend bien ce qu’il annonce, mais sans le savoir."
+    }
+  ],
+  "morale": "Morale explicite, au début : « Jamais auprès des fous ne te mets à portée » et, à la fin, dans la bouche du sage : mettre « entre eux et les gens fous » la longueur du fil.",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Fou qui vend la Sagesse ?",
+      "r": "Il faut se tenir à distance des fous : « Jamais auprès des fous ne te mets à portée ». Le sage explique que le fil de deux brasses figure la distance à garder, et le soufflet le prix à payer sinon."
+    },
+    {
+      "q": "Que vend le fou dans la fable ?",
+      "r": "Il prétend vendre la sagesse, mais donne pour de l’argent des grimaces, un soufflet et un fil long de deux brasses. Un sage comprend que c’est là un enseignement : il faut garder ses distances avec les fous."
+    }
+  ]
+}

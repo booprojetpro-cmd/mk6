@@ -1,0 +1,110 @@
+{
+  "recueil": 203,
+  "slug": "le-fermier-le-chien-et-le-renard",
+  "titre": "Le Fermier, le Chien, et le Renard",
+  "ordre": 210,
+  "type": "fable",
+  "section": "Livre XI",
+  "reponse_directe": "Un renard qui guette un poulailler profite d’une nuit où le fermier dort sans fermer la porte : il massacre la volaille. Le fermier gronde son chien, qui lui répond que c’est au maître de veiller. On donne tort au chien. La leçon : ne compte pas sur autrui, et fais toi-même tes affaires.",
+  "faits": [
+    [
+      "Forme",
+      "65 vers mêlés (longueurs variées)"
+    ],
+    [
+      "Livre",
+      "Livre XI, fable 3"
+    ],
+    [
+      "Date",
+      "Livres VII à XI publiés en 1678-1679"
+    ],
+    [
+      "Recueil",
+      "Fables de La Fontaine, second recueil"
+    ],
+    [
+      "Personnages",
+      "le fermier, le chien, le renard"
+    ],
+    [
+      "Moralité",
+      "dans les derniers vers, adressés au père de famille"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Que raconte Le Fermier, le Chien, et le Renard ?",
+      "texte": [
+        "La fable s’ouvre sur une remarque du narrateur : « Le loup et le renard sont d’étranges voisins ! / Je ne bâtirai point autour de leur demeure. » Le renard guette « les poules d’un fermier » mais n’a « pu donner d’atteinte à la volaille ». Il se plaint à haute voix : « le rustre, en paix chez soi, / Vous fait argent de tout ». Lui, « maître passé », est « au comble de la joie » quand il attrape un vieux coq."
+      ]
+    },
+    {
+      "titre": "Comment le renard se venge-t-il ?",
+      "texte": [
+        "Il met en cause Jupiter : « Pourquoi sire Jupin m’a-t-il donc appelé / Au métier de renard ? » Il choisit « une nuit libérale en pavots », où tout dort : « Le maître du logis, les valets, le chien même, / Poules, poulets, chapons, tout dormait ». Le fermier, « Laissant ouvert son poulailler, / Commit une sottise extrême ». Le renard « dépeuple, remplit de meurtres la cité ».",
+        "Au matin, « on vit un étalage / De corps sanglants et de carnage ». La Fontaine compare cette tuerie à des scènes de la guerre de Troie : Apollon qui ravage le camp des Grecs, puis Ajax qui s’en prend à des moutons et à des boucs en croyant frapper Ulysse. Le renard devient « autre Ajax aux volailles funeste »."
+      ]
+    },
+    {
+      "titre": "Pourquoi le chien est-il puni ?",
+      "texte": [
+        "Le fermier s’en prend à ses gens et à son chien : « Ah ! maudit animal, qui n’est bon qu’à noyer, / Que n’avertissais-tu dès l’abord du carnage ? » Le chien répond : « Que ne l’évitiez-vous ? c’eût été plus tôt fait ». Il explique : « Si vous, maître et fermier, à qui touche le fait, / Dormez sans avoir soin que la porte soit close, / Voulez-vous que moi, chien, qui n’ai rien à la chose, / Sans aucun intérêt je perde le repos ? »",
+        "Le narrateur juge son raisonnement « Fort bon dans la bouche d’un maître ». Mais venant d’un chien, « On trouva qu’il ne valait rien : / On vous sangla le pauvre drille ». Puis La Fontaine s’adresse au « père de famille » : « T’attendre aux yeux d’autrui quand tu dors, c’est erreur ! » Il termine par deux conseils : « Couche-toi le dernier, et vois fermer ta porte » et « Ne la fais point par procureur »."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Remarque initiale",
+      "citation": "Le loup et le renard sont d’étranges voisins !",
+      "effet": "Le narrateur introduit la fable par une réflexion personnelle."
+    },
+    {
+      "procede": "Monologue",
+      "citation": "Pourquoi sire Jupin m’a-t-il donc appelé / Au métier de renard ?",
+      "effet": "Le renard se plaint comme un homme injustement traité."
+    },
+    {
+      "procede": "Périphrase poétique",
+      "citation": "une nuit libérale en pavots",
+      "effet": "La nuit est associée aux pavots du sommeil."
+    },
+    {
+      "procede": "Parallèle épique",
+      "citation": "Apollon irrité contre le fier Atride",
+      "effet": "La comparaison mythologique donne de l’ampleur au massacre."
+    },
+    {
+      "procede": "Comparaison",
+      "citation": "Le renard, autre Ajax aux volailles funeste",
+      "effet": "Le renard est comparé au héros grec qui frappe des moutons."
+    },
+    {
+      "procede": "Répartie",
+      "citation": "Que ne l’évitiez-vous ? c’eût été plus tôt fait",
+      "effet": "Le chien renvoie la faute à son maître."
+    },
+    {
+      "procede": "Antithèse sociale",
+      "citation": "Fort bon dans la bouche d’un maître. / Mais, n’étant que d’un simple chien",
+      "effet": "Le narrateur montre que la parole dépend du rang de celui qui parle."
+    },
+    {
+      "procede": "Conseil",
+      "citation": "Couche-toi le dernier, et vois fermer ta porte.",
+      "effet": "La morale prend la forme d’un ordre à un lecteur."
+    }
+  ],
+  "morale": "« T’attendre aux yeux d’autrui quand tu dors, c’est erreur ! / Couche-toi le dernier, et vois fermer ta porte. / Que si quelque affaire t’importe, / Ne la fais point par procureur. »",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Fermier, le Chien et le Renard ?",
+      "r": "La Fontaine conseille au père de famille de ne pas compter sur autrui pour veiller à sa place : « Couche-toi le dernier, et vois fermer ta porte ». Les affaires importantes ne se font pas « par procureur »."
+    },
+    {
+      "q": "Pourquoi le chien est-il battu ?",
+      "r": "Il a répondu au fermier que c’était à lui de fermer la porte, et non au chien de veiller sans intérêt. Le texte dit que ce raisonnement aurait été bon dans la bouche d’un maître, mais qu’il fut jugé mauvais dans celle d’un chien."
+    }
+  ]
+}

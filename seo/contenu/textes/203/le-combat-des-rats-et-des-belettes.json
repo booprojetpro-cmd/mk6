@@ -1,0 +1,106 @@
+{
+  "recueil": 203,
+  "slug": "le-combat-des-rats-et-des-belettes",
+  "titre": "Le Combat des Rats et des Belettes",
+  "ordre": 66,
+  "type": "fable",
+  "section": "Livre IV",
+  "reponse_directe": "Dans Le Combat des Rats et des Belettes, une guerre entre les deux peuples tourne à la déroute des rats. Les chefs, reconnaissables à leurs panaches, ne passent pas dans les trous où la foule se réfugie : ils meurent presque tous. La morale tient en deux vers : les petits se glissent, les grands ne le peuvent pas.",
+  "faits": [
+    [
+      "Forme",
+      "56 vers courts, surtout des heptasyllabes, en rimes plates"
+    ],
+    [
+      "Livre",
+      "Livre IV, fable 6"
+    ],
+    [
+      "Publication",
+      "1668, premier recueil (livres I à VI)"
+    ],
+    [
+      "Morale",
+      "explicite, aux derniers vers : les petits esquivent, les grands ne le peuvent pas"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle Le Combat des Rats et des Belettes ?",
+      "texte": [
+        "La fable est une petite épopée comique. Les belettes, « Non plus que celle des chats », ne veulent aucun bien aux rats, qui se protègent par leurs « portes étraites ». Une année de surpopulation, leur roi « nommé Ratapon, / Mit en campagne une armée ». Les belettes déploient l’étendard. La Fontaine emploie le vocabulaire de la guerre (« armée », « étendard », « déroute », « capitaine ») pour des animaux de cave, ce qui crée un contraste plaisant."
+      ]
+    },
+    {
+      "titre": "Comment se déroule le combat ?",
+      "texte": [
+        "Le poète garde ses distances : « Si l’on croit la renommée, / La victoire balança ». Il ne raconte pas la bataille, il dit seulement que le sang de « plus d’une bande » engraisse les guérets. La suite est plus précise : « la perte la plus grande / Tomba presque en tous endroits / Sur le peuple souriquois ». Le mot « souriquois » est un adjectif forgé sur souris : il donne un ton de chronique ancienne. Les chefs aux noms grecs et grotesques, « Artarpax, / Psicarpax, Méridarpax », résistent « assez longtemps », mais leur « résistance fut vaine ». La ruine est totale : « Les princes périrent tous »."
+      ]
+    },
+    {
+      "titre": "Pourquoi les chefs meurent-ils et pas les soldats ?",
+      "texte": [
+        "La réponse tient dans un détail du costume. Les seigneurs ont chacun « sur leur tête » un « plumail, / Des cornes ou des aigrettes », soit « comme marques d’honneur », soit pour inspirer la peur. Le poète offre les deux explications sans choisir. Au moment de la fuite, le défaut devient évident : « Trou, ni fente, ni crevasse, / Ne fut large assez pour eux ; / Au lieu que la populace / Entrait dans les moindres creux. » L’opposition entre « principaux rats » et « racaille » est celle de l’ornement et de l’utile. Le panache est un signe de rang ; il devient une cible et un obstacle."
+      ]
+    },
+    {
+      "titre": "Quelle est la morale ?",
+      "texte": [
+        "La fable s’achève sur une réflexion qui prend la forme d’un proverbe : « Une tête empanachée / N’est pas petit embarras. » Puis la leçon s’élargit : « Le trop superbe équipage / Peut souvent en un passage / Causer du retardement. » Le dernier mouvement oppose deux groupes : « Les petits, en toute affaire, / Esquivent fort aisément : / Les grands ne le peuvent faire. » La morale ne condamne pas le rang. Elle observe que le prestige, au moment du danger, devient une charge."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Épopée parodique",
+      "citation": "Mit en campagne une armée",
+      "effet": "Un vocabulaire noble s’applique à des rats pour faire sourire."
+    },
+    {
+      "procede": "Périphrase savante",
+      "citation": "le peuple souriquois",
+      "effet": "L’adjectif inventé donne un ton d’histoire ancienne à un conflit de cave."
+    },
+    {
+      "procede": "Noms grotesques",
+      "citation": "Artarpax, / Psicarpax, Méridarpax",
+      "effet": "Les noms de chefs, longs et rimés, parodient les héros épiques."
+    },
+    {
+      "procede": "Antithèse",
+      "citation": "Au lieu que la populace / Entrait dans les moindres creux",
+      "effet": "Le contraste entre les grands et les petits fait le nœud du récit."
+    },
+    {
+      "procede": "Énumération",
+      "citation": "Trou, ni fente, ni crevasse",
+      "effet": "L’accumulation montre qu’aucun passage n’est assez large."
+    },
+    {
+      "procede": "Litote",
+      "citation": "N’est pas petit embarras",
+      "effet": "L’expression ironique dit un grand inconvénient par sa négation."
+    },
+    {
+      "procede": "Maxime finale",
+      "citation": "Les petits, en toute affaire, / Esquivent fort aisément",
+      "effet": "La morale prend la forme d’un proverbe général."
+    },
+    {
+      "procede": "Distance du narrateur",
+      "citation": "Si l’on croit la renommée",
+      "effet": "Le poète refuse de garantir le récit, ce qui allège le ton."
+    }
+  ],
+  "morale": "Morale explicite, à la fin : « Les petits, en toute affaire, / Esquivent fort aisément : / Les grands ne le peuvent faire. »",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Combat des Rats et des Belettes ?",
+      "r": "Le texte conclut que « Les petits, en toute affaire, / Esquivent fort aisément : / Les grands ne le peuvent faire. » Les marques de rang, ici les panaches, deviennent un danger quand il faut fuir."
+    },
+    {
+      "q": "Pourquoi les rats meurent-ils dans cette fable ?",
+      "r": "Les belettes remportent la bataille. Les simples soldats se cachent dans les « moindres creux », mais les chefs, coiffés de plumails, de cornes ou d’aigrettes, ne passent par aucun trou et sont tués."
+    }
+  ]
+}

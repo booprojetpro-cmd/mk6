@@ -1,0 +1,51 @@
+{
+  "recueil": 203,
+  "slug": "lhomme-et-la-puce",
+  "titre": "L’Homme et la Puce",
+  "ordre": 150,
+  "type": "fable",
+  "section": "Livre VIII",
+  "reponse_directe": "Un homme mordu par une puce invoque Hercule et Jupiter pour qu’ils le débarrassent de cette « hydre » et lui prêtent « leur foudre et leur massue ». La Fontaine s’en sert pour dénoncer nos prières importunes : nous fatiguons les dieux pour des bagatelles, comme si le ciel devait s’occuper de chacun de nos petits soucis.",
+  "faits": [
+    ["Forme", "16 alexandrins, rimes mêlées (plates, croisées, embrassées)"],
+    ["Livre", "Livre VIII, fable 5"],
+    ["Date", "Livre VIII publié en 1678"],
+    ["Morale", "explicite, placée au début (vers 1 à 8)"],
+    ["Personnages", "un homme (« un sot »), une puce, Hercule et Jupiter invoqués"]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle L’Homme et la Puce ?",
+      "texte": [
+        "C’est l’une des fables les plus courtes du recueil : seize vers, dont huit de prologue et huit de récit. La première moitié énonce un principe : les hommes importunent le ciel pour des riens. La seconde l’illustre par un homme mordu à l’épaule par une puce, qui appelle les dieux à son secours. L’histoire n’a pas de dénouement : elle s’arrête au moment où l’homme veut mobiliser le tonnerre."
+      ]
+    },
+    {
+      "titre": "Quelle est la leçon énoncée au début ?",
+      "texte": [
+        "Le premier vers pose la thèse : « Par des vœux importuns nous fatiguons les dieux, / Souvent pour des sujets même indignes des hommes ». Le poète décrit une illusion : il semble que le ciel soit « obligé d’avoir incessamment les yeux » sur chacun de nous, et que « le plus petit de la race mortelle, / À chaque pas qu’il fait, à chaque bagatelle, / Doive intriguer l’Olympe et tous ses citoyens ». Le mot « intriguer » signifie ici mettre en peine ou en agitation. La comparaison finale grandit l’absurde : « Comme s’il s’agissait des Grecs et des Troyens »."
+      ]
+    },
+    {
+      "titre": "Pourquoi l’homme invoque-t-il Hercule et Jupiter ?",
+      "texte": [
+        "Le récit commence par une phrase brève : « Un sot par une puce eut l’épaule mordue ». Le mot « sot » est le jugement du narrateur. La puce « alla se loger » « Dans les plis de ses draps ». L’homme s’adresse alors à Hercule : « tu devais bien purger / La terre de cette hydre au printemps revenue ! ». Le rapprochement entre l’insecte et l’hydre de Lerne crée un effet burlesque. Il interpelle aussi Jupiter : « Que fais-tu, Jupiter, que du haut de la nue / Tu n’en perdes la race afin de me venger ! ». La Fontaine termine sur ce vers : « Pour tuer une puce, il voulait obliger / Ces dieux à lui prêter leur foudre et leur massue ». L’écart entre le but (une puce) et les armes demandées (la foudre, la massue) fait toute la leçon."
+      ]
+    }
+  ],
+  "procedes": [
+    {"procede": "Maxime d’ouverture", "citation": "Par des vœux importuns nous fatiguons les dieux", "effet": "La leçon est énoncée dès le premier vers, avec un « nous » qui inclut le lecteur."},
+    {"procede": "Hyperbole", "citation": "Doive intriguer l’Olympe et tous ses citoyens", "effet": "Le ciel entier est mis en émoi par les soucis d’un seul homme."},
+    {"procede": "Comparaison épique", "citation": "Comme s’il s’agissait des Grecs et des Troyens", "effet": "La guerre de Troie sert de mesure à une querelle ridicule."},
+    {"procede": "Contraste", "citation": "Un sot par une puce eut l’épaule mordue", "effet": "Le récit est ramené à la plus petite échelle, avec un ton moqueur."},
+    {"procede": "Burlesque", "citation": "La terre de cette hydre au printemps revenue", "effet": "La puce est élevée au rang de monstre mythologique."},
+    {"procede": "Apostrophe", "citation": "Que fais-tu, Jupiter, que du haut de la nue", "effet": "L’homme exige l’intervention des dieux comme on réclame un service."},
+    {"procede": "Chute disproportionnée", "citation": "leur foudre et leur massue", "effet": "Les armes de Jupiter et d’Hercule sont invoquées pour tuer un insecte."}
+  ],
+  "morale": "Explicite, au début : « Par des vœux importuns nous fatiguons les dieux, / Souvent pour des sujets même indignes des hommes ». Nous prions le ciel pour des bagatelles, comme si chacun était le centre du monde.",
+  "faq": [
+    {"q": "Quelle est la morale de L’Homme et la Puce ?", "r": "La morale est dans le premier vers : « Par des vœux importuns nous fatiguons les dieux ». Les hommes prient pour des riens, comme si le ciel devait se mobiliser pour chacun de leurs petits soucis, de même que l’homme de la fable veut la foudre contre une puce."},
+    {"q": "Quel est le résumé de la fable ?", "r": "Un homme est mordu par une puce, qui se loge dans ses draps. Il appelle Hercule et Jupiter à son secours, leur demande de la détruire et d’emprunter pour cela leur foudre et leur massue. La fable en reste là, et la disproportion fait la leçon."},
+    {"q": "Combien de vers compte L’Homme et la Puce ?", "r": "La fable compte 16 vers : huit vers de prologue, qui énoncent la leçon, et huit vers de récit. Elle appartient au Livre VIII, publié en 1678, et reste l’une des plus courtes du second recueil."}
+  ]
+}

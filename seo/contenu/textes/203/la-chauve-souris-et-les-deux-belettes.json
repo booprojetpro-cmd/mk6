@@ -1,0 +1,81 @@
+{
+  "recueil": 203,
+  "slug": "la-chauve-souris-et-les-deux-belettes",
+  "titre": "La Chauve-souris et les deux Belettes",
+  "ordre": 27,
+  "type": "fable",
+  "section": "Livre II",
+  "reponse_directe": "Dans cette fable, une chauve-souris tombe chez une belette ennemie des souris et se dit oiseau pour échapper à la mort. Deux jours plus tard, chez une belette ennemie des oiseaux, elle se dit souris. Elle sauve deux fois sa vie par une réponse adroite. La Fontaine conclut qu’on change d’opinion selon les circonstances.",
+  "faits": [
+    ["Forme", "34 vers mêlés (alexandrins et octosyllabes)"],
+    ["Recueil", "Fables, livre II, fable 5"],
+    ["Date", "1668 (livres I à VI des Fables)"],
+    ["Personnages", "une chauve-souris, deux belettes"],
+    ["Morale", "explicite, dans les quatre derniers vers : le sage change de parti selon les gens"]
+  ],
+  "explication": [
+    {
+      "titre": "Quel est le sujet de La Chauve-souris et les deux Belettes ?",
+      "texte": [
+        "Une chauve-souris « donna tête baissée / Dans un nid de belette ». Cette belette est « envers la souris de longtemps courroucée » et « accourut » pour la dévorer. La fable se déroule en deux scènes, une par belette, et la chauve-souris s’y sauve en changeant d’identité. La Fontaine fait de l’animal un symbole : celui qui s’adapte à celui qui menace."
+      ]
+    },
+    {
+      "titre": "Comment la chauve-souris échappe-t-elle à la première belette ?",
+      "texte": [
+        "La belette l’accuse : « Quoi ! vous osez, dit-elle, à mes yeux vous produire / Après que votre race a tâché de me nuire ! » Elle la presse : « N’êtes-vous pas souris ? Parlez sans fiction. » La chauve-souris répond avec une habile politesse : « Pardonnez-moi, dit la pauvrette, / Ce n’est pas ma profession. » Elle nie : « Moi, souris, des méchants vous ont dit ces nouvelles. » Puis elle s’appuie sur la preuve de ses ailes : « Je suis oiseau ; voyez mes ailes : / Vive la gent qui fend les airs ! » Le cri final est un slogan, qui sert à rassurer la belette.",
+        "La belette est persuadée : « Sa raison plut, et sembla bonne. » La chauve-souris obtient « Liberté de se retirer »."
+      ]
+    },
+    {
+      "titre": "Et face à la seconde belette ?",
+      "texte": [
+        "Elle commet la même imprudence : « notre étourdie / Aveuglément se va fourrer / Chez une autre belette aux oiseaux ennemie ». Cette fois, la belette veut la manger « en qualité d’oiseau ». La chauve-souris se défend en inversant son discours : « Moi, pour telle passer ! Vous n’y regardez pas. / Qui fait l’oiseau ? c’est le plumage. / Je suis souris ; vive les rats ! / Jupiter confonde les chats ! » Elle change de camp, y compris dans ses slogans, qui reprennent la même forme que le premier.",
+        "La Fontaine commente : « Par cette adroite repartie / Elle sauva deux fois sa vie. » Puis il rapproche cette conduite des hommes qui changent de parti : « Plusieurs se sont trouvés qui, d’écharpes changeants, / Aux dangers, ainsi qu’elle, ont souvent fait la figue. / Le sage dit, selon les gens : / Vive le roi ! vive la ligue ! » Le dernier vers est son propre slogan à double face : on crie le mot d’ordre du moment. Le texte ne juge pas ouvertement, mais l’énumération rapproche cette adresse de l’opportunisme."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Récit en deux scènes",
+      "citation": "Deux jours après, notre étourdie",
+      "effet": "La seconde scène répète la première en la renversant."
+    },
+    {
+      "procede": "Accusation directe",
+      "citation": "N’êtes-vous pas souris ? Parlez sans fiction.",
+      "effet": "La question presse la chauve-souris et la met en danger."
+    },
+    {
+      "procede": "Excuse polie",
+      "citation": "Pardonnez-moi, dit la pauvrette",
+      "effet": "L’humilité de la chauve-souris la protège dans le premier cas."
+    },
+    {
+      "procede": "Cri de ralliement",
+      "citation": "Vive la gent qui fend les airs !",
+      "effet": "Le slogan flatte la belette, qui déteste les souris."
+    },
+    {
+      "procede": "Renversement",
+      "citation": "Je suis souris ; vive les rats !",
+      "effet": "Le même procédé sert l’argument inverse face à la seconde belette."
+    },
+    {
+      "procede": "Généralisation",
+      "citation": "Vive le roi ! vive la ligue !",
+      "effet": "Le dernier vers fait entendre deux mots d’ordre opposés, criés selon les circonstances."
+    }
+  ],
+  "morale": "Elle est explicite à la fin : « Le sage dit, selon les gens : / Vive le roi ! vive la ligue ! » On change de discours selon l’interlocuteur pour sauver sa vie.",
+  "faq": [
+    {
+      "q": "Quelle est la morale de La Chauve-souris et les deux Belettes ?",
+      "r": "La Fontaine l’exprime en fin de fable : « Le sage dit, selon les gens : / Vive le roi ! vive la ligue ! » Il faut parfois s’adapter à son interlocuteur pour échapper au danger. Il compare la chauve-souris aux hommes qui changent d’opinion."
+    },
+    {
+      "q": "Pourquoi la chauve-souris se dit-elle tantôt oiseau, tantôt souris ?",
+      "r": "Parce que la première belette hait les souris et la seconde les oiseaux. Elle se dit oiseau (« voyez mes ailes ») devant la première, puis souris (« vive les rats ! ») devant la seconde. Elle « sauva deux fois sa vie »."
+    }
+  ]
+}

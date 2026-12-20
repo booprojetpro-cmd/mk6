@@ -1,0 +1,100 @@
+{
+  "recueil": 203,
+  "slug": "le-loup-et-le-renard-livre-xii",
+  "titre": "Le Loup et le Renard (Livre XII)",
+  "ordre": 226,
+  "type": "fable",
+  "section": "Livre XII, fable 10",
+  "reponse_directe": "Un renard veut devenir loup pour manger du mouton. Le loup lui prête la peau d’un frère mort et lui apprend le métier, mais le faux loup abandonne tout dès qu’il entend un coq. La morale : on reprend sa première trace à la première occasion. Le sujet vient du prince, selon La Fontaine.",
+  "faits": [
+    [
+      "Forme",
+      "68 vers mêlés (alexandrins, octosyllabes et vers plus courts)"
+    ],
+    [
+      "Livre",
+      "Livre XII, fable 10"
+    ],
+    [
+      "Date",
+      "livre XII publié en 1694"
+    ],
+    [
+      "Morale",
+      "explicite, dans les vers qui suivent le récit"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Que raconte Le Loup et le Renard ?",
+      "texte": [
+        "Le fabuliste ouvre par une question : « D’où vient que personne en la vie / N’est satisfait de son état ? » Un renard fatigué de « vieux coq » et de « maigres poulets » demande au loup de lui apprendre son métier. Le loup accepte, lui donne la peau d’un frère mort et lui explique : « Voici comme il faut faire, / Si tu veux écarter les mâtins du troupeau ». L’élève progresse : « D’abord il s’y prit mal, puis un peu mieux, puis bien, / Puis enfin il n’y manqua rien »."
+      ]
+    },
+    {
+      "titre": "Que fait le faux loup devant le troupeau ?",
+      "texte": [
+        "Il réussit tout de suite. Le renard déguisé « répand la terreur dans les lieux d’alentour » et un troupeau s’enfuit au village. Le poète compare cet exploit à celui de Patrocle : « Tel, vêtu des armes d’Achille, / Patrocle mit l’alarme au camp et dans la ville ». La phrase « Chien, berger et troupeau, tout fuit vers le village » dit l’efficacité du déguisement. Le « larron » prend « une brebis pour gage »."
+      ]
+    },
+    {
+      "titre": "Pourquoi la fable bascule-t-elle avec le chant d’un coq ?",
+      "texte": [
+        "À quelques pas, le faux loup « entendit chanter un coq du voisinage ». Le disciple va droit vers lui, « Jetant bas sa robe de classe, / Oubliant les brebis, les leçons, le régent ». La Fontaine appelle « robe de classe » la peau du loup et « régent » le maître. La liste d’oublis (les brebis, les leçons, le régent) précipite la chute : les habitudes l’emportent sur l’apprentissage."
+      ]
+    },
+    {
+      "titre": "Quelle est la morale, et pourquoi le prince y est-il cité ?",
+      "texte": [
+        "La morale est donnée par une question puis une sentence : « Que sert-il qu’on se contrefasse ? / Prétendre ainsi changer est une illusion : / L’on reprend sa première trace / À la première occasion. » Le dernier quatrain est adressé au prince : « Vous m’avez donné le sujet, / Le dialogue et la morale ». Plus haut, La Fontaine s’étonne qu’« à huit ans / Un prince en fable ait mis la chose »."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Question rhétorique",
+      "citation": "D’où vient que personne en la vie / N’est satisfait de son état ?",
+      "effet": "La fable s’ouvre sur une interrogation générale sur l’insatisfaction."
+    },
+    {
+      "procede": "Gradation",
+      "citation": "D’abord il s’y prit mal, puis un peu mieux, puis bien",
+      "effet": "L’apprentissage est rendu par une progression en quatre temps."
+    },
+    {
+      "procede": "Comparaison épique",
+      "citation": "Tel, vêtu des armes d’Achille, / Patrocle mit l’alarme au camp et dans la ville",
+      "effet": "Le déguisement du renard est rapproché d’un épisode de l’Iliade."
+    },
+    {
+      "procede": "Métaphore scolaire",
+      "citation": "Jetant bas sa robe de classe",
+      "effet": "La peau de loup devient un vêtement d’élève."
+    },
+    {
+      "procede": "Énumération",
+      "citation": "Oubliant les brebis, les leçons, le régent",
+      "effet": "L’oubli complet précipite la chute."
+    },
+    {
+      "procede": "Sentence",
+      "citation": "L’on reprend sa première trace / À la première occasion",
+      "effet": "La morale énonce une règle générale sur les habitudes."
+    }
+  ],
+  "morale": "La morale est explicite : « Que sert-il qu’on se contrefasse ? / Prétendre ainsi changer est une illusion : / L’on reprend sa première trace / À la première occasion. » La nature l’emporte sur le déguisement.",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Loup et du Renard (Livre XII) ?",
+      "r": "« Prétendre ainsi changer est une illusion : / L’on reprend sa première trace / À la première occasion. » Le renard s’habille en loup, mais il court vers le coq dès qu’il l’entend chanter."
+    },
+    {
+      "q": "Que fait le renard quand il entend le coq ?",
+      "r": "Il laisse la brebis, oublie les leçons du loup et court droit vers le coq. Le déguisement ne tient pas devant son appétit naturel."
+    },
+    {
+      "q": "Qui a donné le sujet de la fable à La Fontaine ?",
+      "r": "Le texte le dit à la fin : « Vous m’avez donné le sujet, / Le dialogue et la morale. » Le prince est le dédicataire. Plus haut, le poète s’étonne qu’il ait mis la chose en fable à huit ans."
+    }
+  ]
+}

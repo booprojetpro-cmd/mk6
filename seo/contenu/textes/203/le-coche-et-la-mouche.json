@@ -1,0 +1,58 @@
+{
+  "recueil": 203,
+  "slug": "le-coche-et-la-mouche",
+  "titre": "Le Coche et la Mouche",
+  "ordre": 136,
+  "type": "fable",
+  "section": "Livre VII",
+  "reponse_directe": "Six chevaux tirent péniblement un coche dans une côte, tandis que les voyageurs sont descendus. Une mouche bourdonne autour d’eux et s’attribue tout le mérite du succès, puis réclame son salaire. La morale vise les importuns qui s’introduisent dans les affaires des autres et font « partout les nécessaires ».",
+  "faits": [
+    ["Forme", "32 vers mêlés (alexandrins et vers plus courts), rimes irrégulières"],
+    ["Livre", "Livre VII, fable 9"],
+    ["Date", "Livre VII publié en 1678"],
+    ["Morale", "explicite, à la fin (vers 29 à 32)"],
+    ["Personnages", "six chevaux, un moine, une femme, le cocher, la mouche"]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle Le Coche et la Mouche ?",
+      "texte": [
+        "La fable met en scène un effort collectif et une vanité individuelle. Un coche monte une côte, tiré par six chevaux. Une mouche s’agite autour de lui, puis se vante d’avoir tout fait. Le récit est court, mais il comporte trois moments nets : l’effort, l’agitation, la réclamation."
+      ]
+    },
+    {
+      "titre": "Quelle scène La Fontaine décrit-il au début ?",
+      "texte": [
+        "Les trois premiers vers installent le décor : « Dans un chemin montant, sablonneux, malaisé, / Et de tous les côtés au soleil exposé, / Six forts chevaux tiraient un coche ». Les trois adjectifs du premier vers font sentir la difficulté du chemin. Le texte note que « Femmes, moine, vieillards, tout était descendu » : les voyageurs sont à pied pour soulager l’attelage. Le vers suivant dit l’épuisement par un rythme heurté : « L’attelage suait, soufflait, était rendu »."
+      ]
+    },
+    {
+      "titre": "Que fait la mouche pendant la montée ?",
+      "texte": [
+        "La mouche « survient », « s’approche » et « Prétend les animer par son bourdonnement ». Les verbes se succèdent : elle « Pique l’un, pique l’autre » et croit qu’« elle fait aller la machine ». Elle « s’assied sur le timon, sur le nez du cocher ». Dès que le char avance, elle « s’en attribue uniquement la gloire ». La Fontaine compare son agitation à celle d’« un sergent de bataille » qui veut « hâter la victoire », ce qui rend l’insecte ridicule.",
+        "La mouche se plaint ensuite que personne n’aide : elle « agit seule » et « a tout le soin ». Elle critique les voyageurs : « Le moine disait son bréviaire : / Il prenait bien son temps ! », et une femme chantait : « C’était bien de chansons qu’alors il s’agissait ! ». Dans ces deux exclamations, le lecteur reconnaît la voix de la mouche passée dans le discours du narrateur. Elle va ensuite « chanter à leurs oreilles » et « fait cent sottises pareilles »."
+      ]
+    },
+    {
+      "titre": "Qui sont les mouches du coche ?",
+      "texte": [
+        "La chute est une demande de paiement : « Respirons maintenant ! dit la mouche aussitôt : / J’ai tant fait que nos gens sont enfin dans la plaine. / Çà, messieurs les chevaux, payez-moi de ma peine ». Le « nos gens » et le « messieurs les chevaux » traduisent un faux ton de politesse. La morale est donnée dans les quatre derniers vers : « certaines gens, faisant les empressés, / S’introduisent dans les affaires : / Ils font partout les nécessaires, / Et, partout importuns, devraient être chassés ». De cette fable vient l’expression la mouche du coche : celui qui s’agite sans utilité et réclame le mérite des autres."
+      ]
+    }
+  ],
+  "procedes": [
+    {"procede": "Énumération d’adjectifs", "citation": "Dans un chemin montant, sablonneux, malaisé", "effet": "Les trois adjectifs imposent la difficulté de la montée."},
+    {"procede": "Rythme heurté", "citation": "L’attelage suait, soufflait, était rendu", "effet": "Trois verbes courts miment l’essoufflement des chevaux."},
+    {"procede": "Répétition", "citation": "Pique l’un, pique l’autre", "effet": "Le rythme binaire fait entendre le bourdonnement agité de la mouche."},
+    {"procede": "Comparaison militaire", "citation": "Un sergent de bataille allant en chaque endroit", "effet": "L’insecte est comparé à un officier, ce qui souligne sa prétention."},
+    {"procede": "Discours indirect libre", "citation": "Il prenait bien son temps !", "effet": "L’exclamation fait passer la voix de la mouche dans celle du narrateur."},
+    {"procede": "Revendication cocasse", "citation": "payez-moi de ma peine", "effet": "La mouche demande un salaire pour un travail qu’elle n’a pas fait."},
+    {"procede": "Généralisation", "citation": "Ils font partout les nécessaires", "effet": "La mouche devient le type de tous les importuns."}
+  ],
+  "morale": "Explicite, à la fin : « Ainsi certaines gens, faisant les empressés, / S’introduisent dans les affaires : / Ils font partout les nécessaires, / Et, partout importuns, devraient être chassés. »",
+  "faq": [
+    {"q": "Quelle est la morale du Coche et la Mouche ?", "r": "La morale vise les gens qui, « faisant les empressés » et s’introduisent dans les affaires des autres. Ils font « partout les nécessaires » et, « partout importuns », devraient être chassés. La mouche en est le portrait."},
+    {"q": "Quel est le résumé du Coche et la Mouche ?", "r": "Six chevaux tirent un coche dans une montée, les voyageurs à pied. Une mouche les pique et bourdonne, puis, quand le coche arrive en haut, elle prétend avoir tout fait et réclame d’être payée de sa peine."},
+    {"q": "Que veut dire être la mouche du coche ?", "r": "L’expression vient de cette fable : elle désigne quelqu’un qui s’agite beaucoup, se croit indispensable et s’attribue le mérite du travail des autres, alors qu’il n’a rien fait d’utile et qu’il gêne souvent ceux qui travaillent."}
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "recueil": 203,
+  "slug": "la-poule-aux-ufs-dor",
+  "titre": "La Poule aux œufs d’or",
+  "ordre": 95,
+  "type": "fable",
+  "section": "Livre V",
+  "reponse_directe": "Dans La Poule aux œufs d’or, un homme possède une poule qui pond chaque jour un œuf d’or. Persuadé qu’elle cache un trésor, il la tue et l’ouvre : elle est semblable aux autres. L’avare a détruit sa source de richesse. La morale, placée au début, dit que l’avarice perd tout en voulant tout gagner.",
+  "faits": [
+    [
+      "Forme",
+      "12 vers mêlés (alexandrins et vers plus courts), rimes irrégulières"
+    ],
+    [
+      "Livre",
+      "Livre V, fable 13"
+    ],
+    [
+      "Date",
+      "1668 (livres I à VI du premier recueil)"
+    ],
+    [
+      "Morale",
+      "au début : « L’avarice perd tout en voulant tout gagner. »"
+    ],
+    [
+      "Personnages",
+      "un homme avare (non nommé) et sa poule"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle La Poule aux œufs d’or ?",
+      "texte": [
+        "Cette fable de douze vers commence par sa morale : « L’avarice perd tout en voulant tout gagner. » La Fontaine annonce ensuite l’exemple qui le prouve : il ne veut citer que celui dont la poule, « à ce que dit la fable », pondait chaque jour un œuf d’or. Le poète renvoie ainsi à un récit déjà connu de ses lecteurs, qu’il condense en quelques vers, puis il termine par une réflexion sur son temps."
+      ]
+    },
+    {
+      "titre": "Pourquoi l’homme tue-t-il la poule ?",
+      "texte": [
+        "L’erreur naît d’une supposition : « Il crut que, dans son corps, elle avait un trésor ». Le verbe « crut » marque que l’homme n’a aucune preuve. Il se trompe parce qu’il veut posséder d’un coup ce qu’il reçoit chaque jour. Chaque œuf lui suffisait, mais il juge cette lenteur insupportable. Le poète ne lui prête aucune parole : on ne l’entend pas, on le voit seulement agir, ce qui rend son geste plus brutal et son avidité plus nue.",
+        "Le vers suivant accélère : « Il la tua, l’ouvrit, et la trouva semblable ». Trois verbes au passé simple, enchaînés dans un seul vers, imitent la hâte du geste. La poule n’a aucune des richesses qu’il espérait : elle est « semblable / À celle dont les œufs ne lui rapportaient rien ». La comparaison est dure : le trésor n’était pas dans le corps de l’animal, mais dans sa patience de tous les jours."
+      ]
+    },
+    {
+      "titre": "Quelle perte l’avare subit-il exactement ?",
+      "texte": [
+        "La conclusion de l’histoire tient en un vers : « S’étant lui-même ôté le plus beau de son bien ». Le participe « ôté » et l’adverbe « lui-même » désignent le responsable : personne ne l’a volé, il s’est ruiné seul. L’homme possédait un revenu régulier, il a gagné un cadavre. On comprend alors la morale du premier vers : « perd tout » et « tout gagner » s’opposent, et leur parallélisme dit que vouloir tout, c’est tout perdre."
+      ]
+    },
+    {
+      "titre": "Que signifie tuer la poule aux œufs d’or ?",
+      "texte": [
+        "Dans le langage courant, tuer la poule aux œufs d’or signifie détruire, par impatience ou par avidité, la source qui rapportait régulièrement un profit. La fable en donne l’image exacte : l’avare met fin lui-même à ce qui l’enrichissait.",
+        "La Fontaine ne se contente pas de l’anecdote. Il ajoute : « Belle leçon pour les gens chiches ! » Le mot « chiches » désigne les avares, ceux qui comptent chaque pièce. Puis il se tourne vers ses contemporains : « combien en a-t-on vus / Qui du soir au matin sont pauvres devenus / Pour vouloir trop tôt être riches ! » Les rimes « vus » et « devenus », « chiches » et « riches », relient la cause, le désir de s’enrichir, à la conséquence, l’appauvrissement. Cette double adresse, au lecteur avare puis au lecteur ordinaire, élargit l’exemple : l’homme à la poule n’est plus un cas isolé, il devient un type que l’on peut rencontrer. Le poème s’ouvre donc sur une sentence et se ferme sur un constat d’époque : la fable vaut aussi pour son présent."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Maxime initiale",
+      "citation": "L’avarice perd tout en voulant tout gagner.",
+      "effet": "La morale est placée avant l’histoire ; le chiasme perd/gagner et la répétition de tout résument la fable."
+    },
+    {
+      "procede": "Renvoi à la tradition",
+      "citation": "à ce que dit la fable",
+      "effet": "Le poète présente son sujet comme un récit connu, qu’il reprend sans le commenter."
+    },
+    {
+      "procede": "Hypothèse de l’avare",
+      "citation": "Il crut que, dans son corps, elle avait un trésor",
+      "effet": "Le verbe crut montre que l’homme agit sur une simple supposition."
+    },
+    {
+      "procede": "Rythme rapide",
+      "citation": "Il la tua, l’ouvrit, et la trouva semblable",
+      "effet": "Trois verbes enchaînés dans le vers imitent la précipitation du geste."
+    },
+    {
+      "procede": "Ironie tragique",
+      "citation": "S’étant lui-même ôté le plus beau de son bien",
+      "effet": "L’avare est l’auteur de sa propre perte, ce que souligne lui-même."
+    },
+    {
+      "procede": "Apostrophe finale",
+      "citation": "Belle leçon pour les gens chiches !",
+      "effet": "Le poète s’adresse à tous ceux qui comptent chaque pièce."
+    },
+    {
+      "procede": "Constat d’époque",
+      "citation": "Qui du soir au matin sont pauvres devenus",
+      "effet": "L’expression du soir au matin souligne la rapidité de la ruine."
+    }
+  ],
+  "morale": "La morale est explicite et placée au début : « L’avarice perd tout en voulant tout gagner. » Elle est reprise à la fin par un constat : « Pour vouloir trop tôt être riches ! »",
+  "faq": [
+    {
+      "q": "Quelle est la morale de La Poule aux œufs d’or ?",
+      "r": "La morale ouvre la fable : « L’avarice perd tout en voulant tout gagner. » Celui qui veut s’enrichir trop vite détruit ce qui le rendait riche. Les derniers vers la confirment avec ceux qui deviennent pauvres « Pour vouloir trop tôt être riches »."
+    },
+    {
+      "q": "Qui tue la poule aux œufs d’or dans la fable de La Fontaine ?",
+      "r": "C’est son propre maître, un homme avare que le poète ne nomme pas. Il croit qu’elle a un trésor dans le corps, la tue, l’ouvre et ne trouve rien : elle est semblable à toute autre poule."
+    },
+    {
+      "q": "Que signifie l’expression tuer la poule aux œufs d’or ?",
+      "r": "Elle désigne le fait de détruire, par avidité ou impatience, ce qui rapportait un gain régulier. Elle s’appuie sur l’histoire de l’homme qui, dans la fable, tue sa poule pour avoir tous ses œufs d’or d’un coup."
+    },
+    {
+      "q": "Combien de vers compte La Poule aux œufs d’or ?",
+      "r": "La fable compte douze vers mêlés, qui alternent alexandrins et vers plus courts, dans le livre V du premier recueil de 1668. Sa première ligne énonce la morale, la dernière reprend l’idée de la ruine due à l’impatience de s’enrichir."
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "recueil": 203,
+  "slug": "du-thesauriseur-et-du-singe",
+  "titre": "Du Thésauriseur et du Singe",
+  "ordre": 220,
+  "type": "fable",
+  "section": "Livre XII, fable 4",
+  "reponse_directe": "Un avare passe ses nuits et ses jours à compter ses ducats, dans un lieu que la mer protège des voleurs. Son singe, plus sage selon le narrateur, jette des pièces par la fenêtre. La Fontaine compare leurs plaisirs et termine en souhaitant que Dieu préserve les financiers qui n’en font pas meilleur usage.",
+  "faits": [
+    [
+      "Forme",
+      "40 vers mêlés (alexandrins et vers plus courts)"
+    ],
+    [
+      "Livre",
+      "Livre XII, fable 4"
+    ],
+    [
+      "Date",
+      "livre XII publié en 1694"
+    ],
+    [
+      "Morale",
+      "implicite, dans la dernière phrase sur les financiers"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle Du Thésauriseur et du Singe ?",
+      "texte": [
+        "Le thésauriseur, c’est celui qui entasse. La fable commence par un diagnostic : « Un homme accumulait. On sait que cette erreur / Va souvent jusqu’à la fureur. » Cet homme, appelé « dom Bertrand », ne pense qu’aux « ducats et pistoles ». Il vit dans un lieu protégé par la mer, que La Fontaine désigne par « Amphitrite », nom d’une déesse marine : elle « Défendait aux voleurs de toutes parts l’abord »."
+      ]
+    },
+    {
+      "titre": "Que font l’avare et le singe ?",
+      "texte": [
+        "L’avare occupe ses jours à compter : « À compter, calculer, supputer sans relâche ». La triple énumération, puis la reprise « Calculant, supputant, comptant comme à la tâche », imite le travail mécanique d’un employé. Son plaisir est jugé « fort petite » par le narrateur, mais « fort grande » par lui. Le singe, lui, jette des pièces par la fenêtre : « quelque doublon », « Un jacobus, un ducaton », « quelque noble à la rose ». Il rend ainsi « le compte imparfait ». Le singe a l’air d’un malfaisant, mais le texte le déclare « plus sage, à mon sens, que son maître »."
+      ]
+    },
+    {
+      "titre": "Qui l’emporte, du singe ou de l’avare ?",
+      "texte": [
+        "La Fontaine ne tranche pas : « Je ne sais bonnement auquel donner le prix ». Les deux manières de traiter l’argent sont des divertissements vains. L’avare le garde sans l’utiliser (« Quand ces biens sont oisifs, je tiens qu’ils sont frivoles »), le singe le jette sans y gagner. Le singe, qui ne songe « qu’à nuire », ne fait pas de bien non plus ; il ne dépasse son maître que parce qu’il se moque de la vanité du calcul."
+      ]
+    },
+    {
+      "titre": "Que signifie le dernier vers ?",
+      "texte": [
+        "Le singe aurait tout jeté si l’avare n’avait pas entendu son compteur « Mettre la clef dans la serrure ». Ses pièces auraient couru « la même aventure » : le « gouffre enrichi par maint et maint naufrage », c’est la mer. Le dernier vœu est une pointe : « Dieu veuille préserver maint et maint financier / Qui n’en fait pas meilleur usage ! » Les financiers, dit La Fontaine, ne dépensent pas mieux leur argent que l’animal qui le lance à l’eau."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Énumération",
+      "citation": "À compter, calculer, supputer sans relâche",
+      "effet": "Trois verbes presque synonymes imitent la répétition du calcul."
+    },
+    {
+      "procede": "Répétition",
+      "citation": "Calculant, supputant, comptant comme à la tâche",
+      "effet": "Le participe présent répété donne l’idée d’un travail sans fin."
+    },
+    {
+      "procede": "Antithèse",
+      "citation": "D’une volupté selon moi fort petite, / Et selon lui fort grande",
+      "effet": "Le narrateur oppose son jugement à celui de l’avare."
+    },
+    {
+      "procede": "Jugement du narrateur",
+      "citation": "plus sage, à mon sens, que son maître",
+      "effet": "La Fontaine renverse la hiérarchie du maître et de l’animal."
+    },
+    {
+      "procede": "Énumération",
+      "citation": "Un jacobus, un ducaton, / Et puis quelque noble à la rose",
+      "effet": "Les noms de monnaies donnent un tableau précis de l’argent jeté."
+    },
+    {
+      "procede": "Chute ironique",
+      "citation": "Dieu veuille préserver maint et maint financier / Qui n’en fait pas meilleur usage !",
+      "effet": "Le vœu pieux vise les gens d’argent contemporains."
+    }
+  ],
+  "morale": "La fable se clôt par un vœu ironique : « Dieu veuille préserver maint et maint financier / Qui n’en fait pas meilleur usage ! » La Fontaine y dit que l’argent accumulé ou gaspillé sans usage utile est une folie, celle de l’avare comme celle du singe.",
+  "faq": [
+    {
+      "q": "Quelle est la morale de Du Thésauriseur et du Singe ?",
+      "r": "Elle est implicite. Le poète juge que les biens « oisifs » sont « frivoles » et que l’avare n’est guère plus raisonnable que le singe qui jette les pièces. Il termine par un vœu moqueur sur les financiers qui n’en font pas meilleur usage."
+    },
+    {
+      "q": "Qui est dom Bertrand dans la fable ?",
+      "r": "C’est le nom que La Fontaine donne au thésauriseur, l’homme qui entasse des ducats et des pistoles. Il passe ses jours et ses nuits à compter. L’animal qui jette ses pièces par la fenêtre est son singe."
+    }
+  ]
+}

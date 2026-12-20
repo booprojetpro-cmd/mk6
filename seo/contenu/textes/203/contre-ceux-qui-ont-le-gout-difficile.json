@@ -1,0 +1,86 @@
+{
+  "recueil": 203,
+  "slug": "contre-ceux-qui-ont-le-gout-difficile",
+  "titre": "Contre ceux qui ont le goût difficile",
+  "ordre": 23,
+  "type": "fable",
+  "section": "Livre II",
+  "reponse_directe": "Dans cette fable, La Fontaine se défend contre les critiques qui jugent ses fables trop simples. Il essaie un récit épique (le cheval de Troie), puis un récit pastoral (Amarylle et Alcippe) : à chaque fois un censeur l’interrompt. Sa conclusion est que les délicats sont malheureux, car rien ne peut les satisfaire.",
+  "faits": [
+    ["Forme", "56 vers mêlés (alexandrins et octosyllabes), à rimes variées"],
+    ["Recueil", "Fables, livre II, fable 1"],
+    ["Date", "1668 (livres I à VI des Fables)"],
+    ["Registres", "poème sur la fable, récit épique (Troie), récit pastoral (Amarylle)"],
+    ["Morale", "explicite, dans les quatre derniers vers : « Les délicats sont malheureux »"]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle Contre ceux qui ont le goût difficile ?",
+      "texte": [
+        "Cette fable ouvre le livre II. Elle ne raconte pas une histoire d’animaux : le poète y parle de son propre travail. Il déclare qu’il consacrerait volontiers les dons reçus de « Calliope » aux « mensonges d’Ésope », car « Le mensonge et les vers de tout temps sont amis ». Il prétend être modeste : « Mais je ne me crois pas si chéri du Parnasse / Que de savoir orner toutes ces fictions. » Il parle ensuite de ce qu’il a fait : « J’ai fait parler le loup et répondre l’agneau », puis les arbres et les plantes."
+      ]
+    },
+    {
+      "titre": "Que reprochent les critiques à La Fontaine ?",
+      "texte": [
+        "Ses critiques se moquent de son sujet : « Vraiment, me diront nos critiques, / Vous parlez magnifiquement / De cinq ou six contes d’enfant. » La Fontaine répond en proposant un sujet plus noble : la guerre de Troie. Il raconte comment un « cheval de bois, par Minerve inventé », reçut dans son ventre les chefs grecs : « Dans ses énormes flancs reçut le sage Ulysse, / Le vaillant Diomède, Ajax l’impétueux ». C’est un récit épique, avec des périodes longues et un vocabulaire noble. Un auteur l’arrête : « La période est longue, il faut reprendre haleine ».",
+        "Le reproche change aussitôt : ces héros « Ce sont des contes plus étranges / Qu’un renard qui cajole un corbeau sur sa voix ». Le critique renvoie ainsi à la fable Le Corbeau et le Renard. Il ajoute qu’« il vous sied mal d’écrire en si haut style »."
+      ]
+    },
+    {
+      "titre": "Quelle est la conclusion de la fable ?",
+      "texte": [
+        "La Fontaine propose : « Eh bien ! baissons d’un ton ». Il change de registre. Il commence une pastorale : « La jalouse Amarylle / Songeait à son Alcippe », et le berger Tircis l’entend prier le zéphyr de porter ses paroles à son amant. Il est interrompu une troisième fois : « Je vous arrête à cette rime, / Dira mon censeur à l’instant ». Le critique veut qu’on refasse les deux vers : « Remettez, pour le mieux, ces deux vers à la fonte. »",
+        "Le poète s’emporte : « Maudit censeur ! te tairas-tu ? / Ne saurais-je achever mon conte ? » La morale est alors dite en deux phrases brèves : « Les délicats sont malheureux : / Rien ne saurait les satisfaire. » La Fontaine, en trois essais, montre que le critique reste insatisfait quel que soit le style choisi."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Allusion mythologique",
+      "citation": "Quand j’aurais en naissant reçu de Calliope",
+      "effet": "La muse évoquée fait de l’ouverture une profession de modestie poétique."
+    },
+    {
+      "procede": "Maxime",
+      "citation": "Le mensonge et les vers de tout temps sont amis.",
+      "effet": "Le vers définit la fable comme un mensonge au service de la poésie."
+    },
+    {
+      "procede": "Discours rapporté",
+      "citation": "Vraiment, me diront nos critiques",
+      "effet": "Le poète met en scène ses détracteurs et leur répond à l’avance."
+    },
+    {
+      "procede": "Récit épique",
+      "citation": "Quand un cheval de bois, par Minerve inventé",
+      "effet": "Le style noble contraste avec celui des fables d’animaux."
+    },
+    {
+      "procede": "Interruption",
+      "citation": "La période est longue, il faut reprendre haleine",
+      "effet": "Le critique coupe le récit pour en dénoncer la longueur."
+    },
+    {
+      "procede": "Apostrophe",
+      "citation": "Maudit censeur ! te tairas-tu ?",
+      "effet": "Le poète perd patience et s’adresse à son critique."
+    },
+    {
+      "procede": "Maxime finale",
+      "citation": "Les délicats sont malheureux : / Rien ne saurait les satisfaire.",
+      "effet": "La conclusion tient en deux vers et vise ceux dont le goût est trop difficile."
+    }
+  ],
+  "morale": "Elle est explicite et placée à la fin : « Les délicats sont malheureux : / Rien ne saurait les satisfaire ».",
+  "faq": [
+    {
+      "q": "Quelle est la morale de Contre ceux qui ont le goût difficile ?",
+      "r": "La Fontaine conclut : « Les délicats sont malheureux : / Rien ne saurait les satisfaire. » Ceux qui ont le goût difficile critiquent tout, quel que soit le style choisi par l’auteur, et ne sont jamais contents."
+    },
+    {
+      "q": "Quels styles La Fontaine essaie-t-il dans cette fable ?",
+      "r": "Après la fable d’animaux, il essaie un récit épique sur le cheval de bois de Troie, puis un récit pastoral sur Amarylle, Alcippe et Tircis. Dans les deux cas, un critique l’interrompt."
+    }
+  ]
+}

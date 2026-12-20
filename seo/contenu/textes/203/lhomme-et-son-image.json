@@ -1,0 +1,85 @@
+{
+  "recueil": 203,
+  "slug": "lhomme-et-son-image",
+  "titre": "L’Homme et son Image",
+  "ordre": 11,
+  "type": "fable",
+  "section": "Livre I",
+  "reponse_directe": "Dans L’Homme et son Image, un homme persuadé d’être le plus beau du monde accuse les miroirs d’être faux. Pour le guérir, le sort lui en présente partout. Il se cache, mais il se voit dans un canal. La Fontaine explique que le canal est le livre des Maximes, dédié au duc de La Rochefoucauld.",
+  "faits": [
+    ["Forme", "28 vers mêlés (alexandrins et octosyllabes), précédés d’une dédicace"],
+    ["Dédicace", "« POUR M. LE DUC DE LA ROCHEFOUCAULD »"],
+    ["Recueil", "Fables, livre I, fable 11"],
+    ["Date", "1668 (livres I à VI des Fables)"],
+    ["Morale", "explicite, dans les derniers vers : l’homme, c’est notre âme"]
+  ],
+  "explication": [
+    {
+      "titre": "Que raconte L’Homme et son Image ?",
+      "texte": [
+        "Un homme « qui s’aimait sans avoir de rivaux » se croit « le plus beau du monde ». Il accuse « toujours les miroirs d’être faux ». Le « sort officieux » veut le guérir : il lui montre des miroirs partout, « dans les logis », « chez les marchands », « aux poches des galants », « aux ceintures des femmes ». L’homme s’enfuit « Aux lieux les plus cachés ». Mais il trouve un « canal formé par une source pure » : il s’y voit et se fâche. La beauté de l’eau le retient pourtant : le canal « est si beau / Qu’il ne le quitte qu’avec peine »."
+      ]
+    },
+    {
+      "titre": "Pourquoi le héros est-il appelé « notre Narcisse » ?",
+      "texte": [
+        "La question du narrateur le dit : « Que fait notre Narcisse ? » Narcisse est le héros de la mythologie amoureux de son propre reflet dans l’eau. La Fontaine reprend cette image et la renverse : son héros n’est pas séduit, il est mécontent de ce qu’il voit, car son image ne correspond pas à ce qu’il croit être. Il garde son erreur : ses yeux « irrités / Pensent apercevoir une chimère vaine ». Le mot « chimère » désigne un monstre illusoire : l’homme préfère nier la réalité plutôt que de se corriger.",
+        "L’énumération des miroirs forme un rythme régulier : « Miroirs dans les logis, miroirs chez les marchands, / Miroirs aux poches des galants, / Miroirs aux ceintures des femmes. » Le mot est répété trois fois pour montrer que l’homme n’échappe pas à son reflet."
+      ]
+    },
+    {
+      "titre": "Que signifie la fin de la fable ?",
+      "texte": [
+        "À partir du vers 21, le narrateur interrompt le récit : « On voit bien où je veux venir. / Je parle à tous ». La fable est une allégorie, que la Fontaine explique image par image : « Notre âme, c’est cet homme amoureux de lui-même ; / Tant de miroirs, ce sont les sottises d’autrui, / Miroirs, de nos défauts les peintres légitimes ». Le regard des autres, avec ses moqueries, nous montre nos défauts. Quant au canal, c’est « celui / Que chacun sait, le livre des Maximes ».",
+        "La dédicace « POUR M. LE DUC DE LA ROCHEFOUCAULD » éclaire ce dernier vers : le livre des Maximes est de La Rochefoucauld, dont les pensées sur l’amour-propre sont ainsi présentées comme un miroir moral. Le texte devient un hommage à cet auteur."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Allusion mythologique",
+      "citation": "Que fait notre Narcisse ?",
+      "effet": "Le héros est assimilé à Narcisse, symbole de l’amour de soi."
+    },
+    {
+      "procede": "Répétition",
+      "citation": "Miroirs dans les logis, miroirs chez les marchands",
+      "effet": "Le mot est répété pour montrer que les miroirs sont partout."
+    },
+    {
+      "procede": "Parallélisme",
+      "citation": "Miroirs aux poches des galants, / Miroirs aux ceintures des femmes.",
+      "effet": "Deux vers symétriques prolongent l’énumération."
+    },
+    {
+      "procede": "Métaphore filée",
+      "citation": "Tant de miroirs, ce sont les sottises d’autrui",
+      "effet": "Les miroirs deviennent l’image des critiques d’autrui."
+    },
+    {
+      "procede": "Interpellation du lecteur",
+      "citation": "On voit bien où je veux venir.",
+      "effet": "Le narrateur sort du récit pour expliquer l’allégorie."
+    },
+    {
+      "procede": "Hommage final",
+      "citation": "Que chacun sait, le livre des Maximes.",
+      "effet": "La dédicace trouve sa réponse dans le dernier vers."
+    }
+  ],
+  "morale": "Elle est explicite et placée à la fin : « Notre âme, c’est cet homme amoureux de lui-même ; / Tant de miroirs, ce sont les sottises d’autrui ». L’amour de soi nous aveugle et les défauts d’autrui nous les montrent.",
+  "faq": [
+    {
+      "q": "Quelle est la morale de L’Homme et son Image ?",
+      "r": "La Fontaine l’explique à la fin : « Notre âme, c’est cet homme amoureux de lui-même ; / Tant de miroirs, ce sont les sottises d’autrui ». Nous refusons de voir nos défauts, qui apparaissent pourtant dans ceux des autres."
+    },
+    {
+      "q": "À qui est dédiée L’Homme et son Image ?",
+      "r": "La fable porte la dédicace « POUR M. LE DUC DE LA ROCHEFOUCAULD ». Le dernier vers cite le livre des Maximes, dont La Rochefoucauld est l’auteur."
+    },
+    {
+      "q": "Pourquoi l’homme est-il appelé Narcisse ?",
+      "r": "Il aime sa propre image comme Narcisse de la mythologie, mais il se fâche de ce qu’il voit. Il accuse les miroirs d’être faux et préfère croire en sa beauté imaginaire."
+    }
+  ]
+}

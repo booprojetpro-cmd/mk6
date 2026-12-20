@@ -1,0 +1,91 @@
+{
+  "recueil": 203,
+  "slug": "un-fou-et-un-sage",
+  "titre": "Un Fou et un Sage",
+  "ordre": 239,
+  "type": "fable",
+  "section": "Livre XII, fable 23",
+  "reponse_directe": "Un fou jette des pierres à un sage, qui lui donne un écu et l’envoie recommencer sur un riche passant. Le fou s’exécute et se fait rouer de coups par les valets. La Fontaine en tire une leçon pour les fous de cour : mieux vaut les envoyer vers quelqu’un qui peut se venger.",
+  "faits": [
+    [
+      "Forme",
+      "18 vers mêlés (alexandrins et octosyllabes)"
+    ],
+    [
+      "Livre",
+      "Livre XII, fable 23"
+    ],
+    [
+      "Date",
+      "livre XII publié en 1694"
+    ],
+    [
+      "Morale",
+      "explicite, dans les derniers vers : engager les fous à s’adresser à qui peut se venger"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Que raconte Un Fou et un Sage ?",
+      "texte": [
+        "Le texte est parmi les plus brefs : « Certain fou poursuivait à coups de pierre un sage. » Le sage ne répond pas par la violence. Il se retourne et lui dit : « Mon ami, / C’est fort bien fait à toi, reçois cet écu-ci. » Il justifie le don : « Tu fatigues assez pour gagner davantage ; / Toute peine, dit-on, est digne de loyer ». Il montre ensuite un autre homme, qui « a de quoi payer »."
+      ]
+    },
+    {
+      "titre": "Comment le sage se débarrasse-t-il du fou ?",
+      "texte": [
+        "Par une ruse. Il offre au fou un salaire pour viser un autre, plus riche : « Vois cet homme qui passe […] Adresse-lui tes dons, ils auront leur salaire. » Le fou est « Amorcé par le gain » et s’en va faire « Même insulte à l’autre bourgeois ». Cette fois il n’est pas payé en argent : « Maint estafier accourt : on vous happe notre homme, / On vous l’échine, on vous l’assomme. »"
+      ]
+    },
+    {
+      "titre": "Quel est le rapport avec les fous des rois ?",
+      "texte": [
+        "La Fontaine élargit : « Auprès des rois il est de pareils fous : / À vos dépens ils font rire le maître. » Le conseil est pratique : il ne faut pas les maltraiter, car on risque de ne pas être « Assez puissant ». Il faut plutôt « les engager / À s’adresser à qui peut se venger ». L’habileté consiste à retourner l’impertinence contre un adversaire capable de la châtier."
+      ]
+    },
+    {
+      "titre": "Pourquoi le sage paie-t-il le fou ?",
+      "texte": [
+        "Le geste surprend : le sage donne un écu à celui qui le lapide. Mais le salaire est un piège de langage. En répétant « Toute peine, dit-on, est digne de loyer », il transforme l’insulte en métier, puis choisit lui-même le client. Le fou, « Amorcé par le gain », n’examine pas qui il attaque ; il voit seulement qu’il sera payé. Le sage n’a utilisé ni force ni colère : il a seulement détourné l’appât du gain, qui est le propre du fou."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Discours du sage",
+      "citation": "C’est fort bien fait à toi, reçois cet écu-ci",
+      "effet": "L’ironie du sage retourne la violence en commerce."
+    },
+    {
+      "procede": "Proverbe",
+      "citation": "Toute peine, dit-on, est digne de loyer",
+      "effet": "Le sage invoque une maxime pour justifier le don."
+    },
+    {
+      "procede": "Familiarité",
+      "citation": "On vous happe notre homme, / On vous l’échine, on vous l’assomme",
+      "effet": "Le « vous » de conversation entraîne le lecteur dans la scène."
+    },
+    {
+      "procede": "Généralisation",
+      "citation": "Auprès des rois il est de pareils fous",
+      "effet": "La fable passe du fou à ceux qui font rire le maître."
+    },
+    {
+      "procede": "Conseil",
+      "citation": "Il faut les engager / À s’adresser à qui peut se venger",
+      "effet": "La conclusion donne une règle de conduite."
+    }
+  ],
+  "morale": "La morale est explicite : contre les railleurs qui amusent le maître aux dépens des autres, on ne peut pas toujours sévir. La Fontaine recommande donc de « les engager / À s’adresser à qui peut se venger ».",
+  "faq": [
+    {
+      "q": "Quelle est la morale d’Un Fou et d’un Sage ?",
+      "r": "La Fontaine conseille d’« engager » les fous qui font rire le maître à s’en prendre à « qui peut se venger ». L’habileté du sage consiste à diriger l’impertinence vers quelqu’un d’assez puissant pour la punir."
+    },
+    {
+      "q": "Que fait le sage face au fou qui lui jette des pierres ?",
+      "r": "Il lui donne un écu, le félicite et l’envoie recommencer sur un homme qui « a de quoi payer ». Le fou y va et reçoit des coups des valets de cet homme."
+    }
+  ]
+}

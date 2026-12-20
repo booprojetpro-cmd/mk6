@@ -1,0 +1,104 @@
+{
+  "recueil": 203,
+  "slug": "le-cierge",
+  "titre": "Le Cierge",
+  "ordre": 184,
+  "type": "fable",
+  "section": "Livre IX",
+  "reponse_directe": "Dans Le Cierge, un cierge de cire, voyant la terre cuite durcir au feu, veut en faire autant et se jette dans les flammes, où il fond. La Fontaine le compare à Empédocle et en tire une leçon : tout être est différent, et nul ne doit se croire composé comme un autre.",
+  "faits": [
+    [
+      "Forme",
+      "20 vers mêlés (alexandrins, octosyllabes et vers courts)"
+    ],
+    [
+      "Livre",
+      "Livre IX, fable 12"
+    ],
+    [
+      "Recueil",
+      "Fables de La Fontaine, second recueil (livres VII à XI, publiés en 1678-1679)"
+    ],
+    [
+      "Morale",
+      "explicite, dans les 4 derniers vers"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Qui est le cierge et d’où vient-il ?",
+      "texte": [
+        "La fable commence par une origine mythologique : « C’est du séjour des dieux que les abeilles viennent. » Les premières abeilles se sont logées « Au mont Hymette », où elles se sont gorgées « Des trésors qu’en ce lieu les zéphyrs entretiennent ». Quand on eut enlevé « l’ambroisie » de leurs ruches, il ne resta que la cire : « on fit mainte bougie ; / Maint cierge aussi fut façonné. » L’explication de départ, longue pour une fable si brève, donne au cierge une noble ascendance."
+      ]
+    },
+    {
+      "titre": "Que fait le cierge et pourquoi ?",
+      "texte": [
+        "Un de ces cierges voit « la terre en brique au feu durcie / Vaincre l’effort des ans ». Il « eut la même envie ». La suite est un trait de comédie : il se jette dans les flammes comme « nouvel Empédocle aux flammes condamné / Par sa propre et pure folie ». Le narrateur juge sèchement : « Ce fut mal raisonné : / Ce cierge ne savait grain de philosophie. » Le cierge raisonne par imitation : ce qui se durcit au feu pour la brique devrait le renforcer aussi."
+      ]
+    },
+    {
+      "titre": "Quelle leçon La Fontaine donne-t-il ?",
+      "texte": [
+        "Le narrateur en tire une règle : « Tout en tout est divers : ôtez-vous de l’esprit / Qu’aucun être ait été composé sur le vôtre. » L’expérience des autres ne vaut donc pas pour moi, car chacun est différent. Le feu qui durcit la terre fait fondre la cire. La fable se clôt sur une chute : « L’Empédocle de cire au brasier se fondit : / Il n’était pas plus fou que l’autre. » La comparaison avec le philosophe grec Empédocle, cité par son nom, donne au cierge un sérieux comique. L’autre Empédocle n’est pas plus sage que lui, et le texte ne dit pas plus."
+      ]
+    },
+    {
+      "titre": "Pourquoi ce récit si court est-il construit ainsi ?",
+      "texte": [
+        "La fable fait cinq mouvements dans vingt vers : l’origine, la fabrication, l’envie, le geste, la morale. Elle utilise des objets (la brique, la cire) pour parler d’une erreur de comportement : imiter sans comprendre les différences. Le ton reste léger : le cierge « ne savait grain de philosophie » et son « Empédocle de cire » est une fantaisie."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Mythologie",
+      "citation": "C’est du séjour des dieux que les abeilles viennent.",
+      "effet": "L’origine divine donne de la noblesse au cierge, pour faire contraste avec sa chute."
+    },
+    {
+      "procede": "Périphrase",
+      "citation": "filles du ciel",
+      "effet": "Les abeilles sont désignées par une expression poétique."
+    },
+    {
+      "procede": "Allusion savante",
+      "citation": "nouvel Empédocle aux flammes condamné",
+      "effet": "Le cierge est comparé à un philosophe qui se jette dans le feu."
+    },
+    {
+      "procede": "Ironie",
+      "citation": "Ce cierge ne savait grain de philosophie.",
+      "effet": "Le narrateur plaisante sur la prétention du cierge."
+    },
+    {
+      "procede": "Maxime",
+      "citation": "Tout en tout est divers",
+      "effet": "La morale tient en une formule frappante."
+    },
+    {
+      "procede": "Chute comique",
+      "citation": "L’Empédocle de cire au brasier se fondit",
+      "effet": "Le sort du cierge est dit en peu de mots, avec un jeu de matière."
+    }
+  ],
+  "morale": "Morale explicite, vers 17-18 : « Tout en tout est divers : ôtez-vous de l’esprit / Qu’aucun être ait été composé sur le vôtre. »",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Cierge ?",
+      "r": "Tout en tout est divers : il ne faut pas croire qu’aucun être soit composé sur le même modèle que soi. Le feu qui durcit la brique fait fondre la cire."
+    },
+    {
+      "q": "Qui est Empédocle dans Le Cierge ?",
+      "r": "Empédocle est cité par La Fontaine comme exemple de celui qui s’est lancé dans les flammes. Le cierge est un « nouvel Empédocle », condamné « Par sa propre et pure folie »."
+    },
+    {
+      "q": "Que signifie la fable du Cierge ?",
+      "r": "Elle montre qu’on ne peut pas imiter sans réfléchir : le cierge voit la brique se durcir au feu et s’y jette, mais il est en cire et fond. Chacun doit tenir compte de sa propre nature."
+    },
+    {
+      "q": "Pourquoi le cierge se jette-t-il dans le feu ?",
+      "r": "Il voit que la terre cuite résiste aux années après avoir passé par le feu, et il en conclut qu’il durcira de même. Son raisonnement est faux car sa matière est différente."
+    }
+  ]
+}

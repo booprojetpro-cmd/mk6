@@ -1,0 +1,105 @@
+{
+  "recueil": 203,
+  "slug": "la-perdrix-et-les-coqs",
+  "titre": "La Perdrix et les Coqs",
+  "ordre": 199,
+  "type": "fable",
+  "section": "Livre X",
+  "reponse_directe": "Une perdrix vit avec des coqs violents qui la frappent à coups de bec. Elle s’en afflige, puis se console en les voyant s’entre-battre : c’est dans leur nature. Elle conclut que c’est de l’homme qu’il faut se plaindre, car il enferme les perdrix avec des coqs et leur coupe les ailes.",
+  "faits": [
+    [
+      "Forme",
+      "24 vers mêlés (longueurs variées)"
+    ],
+    [
+      "Livre",
+      "Livre X, fable 8"
+    ],
+    [
+      "Date",
+      "Livres VII à XI publiés en 1678-1679"
+    ],
+    [
+      "Recueil",
+      "Fables de La Fontaine, second recueil"
+    ],
+    [
+      "Moralité",
+      "dans le discours final de la perdrix"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Qu’arrive-t-il à la perdrix ?",
+      "texte": [
+        "Elle est « nourrie » parmi des coqs « incivils, peu galants, / Toujours en noise, et turbulents ». Le premier vers fait un portrait en quatre épithètes. La perdrix espère mieux : son « sexe, et l’hospitalité » devraient lui valoir de « honnêteté », puisque les coqs, « peuple à l’amour porté », « feraient les honneurs de la ménagerie ». Le texte s’amuse de ces attentes polies."
+      ]
+    },
+    {
+      "titre": "Pourquoi les coqs sont-ils violents ?",
+      "texte": [
+        "La déception est rapide : le « peuple, cependant, fort souvent en furie, / Pour la dame étrangère ayant peu de respect, / Lui donnait fort souvent d’horribles coups de bec ». La répétition de « fort souvent » donne l’impression de coups réguliers. La perdrix « fut affligée », mais change de regard quand elle voit les coqs « S’entre-battre elle-même et se percer les flancs ».",
+        "Le dernier vers de ce mouvement dit la naissance d’un raisonnement : « Elle se consola. » Elle ne s’en prend plus aux coqs : « Ce sont leurs mœurs, dit-elle ; / Ne les accusons point, plaignons plutôt ces gens ». Elle admet que « Jupiter sur un seul modèle / N’a pas formée tous les esprits ; / Il est des naturels de coqs et de perdrix »."
+      ]
+    },
+    {
+      "titre": "Qui est responsable, selon la perdrix ?",
+      "texte": [
+        "Elle met un terme à sa résignation. Elle voudrait vivre « En plus honnête compagnie », mais « Le maître de ces lieux en ordonne autrement ». Elle décrit alors le système qui la retient : « Il nous prend avec des tonnelles, / Nous loge avec des coqs, et nous coupe les ailes ». La chute dénonce le véritable coupable : « C’est de l’homme qu’il faut se plaindre seulement. »",
+        "La fable est ainsi construite en deux temps : d’abord l’indulgence envers ceux qui ne sont pas responsables de leur nature, puis l’accusation contre celui qui impose la situation. La perdrix raisonne et juge, comme les animaux que La Fontaine montre capables de réflexion."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Accumulation d’adjectifs",
+      "citation": "incivils, peu galants, / Toujours en noise, et turbulents",
+      "effet": "Le portrait des coqs est fait de défauts successifs."
+    },
+    {
+      "procede": "Attente ironique",
+      "citation": "Ils feraient les honneurs de la ménagerie.",
+      "effet": "Le langage de la politesse contraste avec la violence qui suit."
+    },
+    {
+      "procede": "Répétition",
+      "citation": "fort souvent en furie",
+      "effet": "La répétition accentue l’habitude des coups."
+    },
+    {
+      "procede": "Paroles rapportées",
+      "citation": "Ce sont leurs mœurs, dit-elle",
+      "effet": "La perdrix tient un raisonnement mesuré, presque philosophique."
+    },
+    {
+      "procede": "Maxime",
+      "citation": "Il est des naturels de coqs et de perdrix.",
+      "effet": "La perdrix généralise : chaque espèce a sa nature."
+    },
+    {
+      "procede": "Énumération",
+      "citation": "Il nous prend avec des tonnelles, / Nous loge avec des coqs, et nous coupe les ailes",
+      "effet": "Trois actions résument la captivité."
+    },
+    {
+      "procede": "Chute",
+      "citation": "C’est de l’homme qu’il faut se plaindre seulement.",
+      "effet": "Le dernier vers déplace la responsabilité vers l’homme."
+    }
+  ],
+  "morale": "« C’est de l’homme qu’il faut se plaindre seulement. »",
+  "faq": [
+    {
+      "q": "Quelle est la morale de La Perdrix et les Coqs ?",
+      "r": "La perdrix finit par ne plus accuser les coqs : c’est l’homme, qui l’a prise au piège et lui a coupé les ailes, qu’il faut mettre en cause. La Fontaine suggère aussi qu’on doit plaindre ceux qui suivent leur naturel."
+    },
+    {
+      "q": "Que signifie « Ce sont leurs mœurs » dans la fable ?",
+      "r": "La perdrix constate que les coqs se battent entre eux comme ils la frappent. Elle comprend que la violence est dans leur nature et choisit de les plaindre au lieu de les accuser."
+    },
+    {
+      "q": "Comment analyser La Perdrix et les Coqs ?",
+      "r": "On peut suivre le texte en trois temps : la vie avec les coqs, la consolation de la perdrix, puis son discours final. Le registre est ironique au début, puis la fable prend un ton plus grave en dénonçant la captivité imposée par l’homme."
+    }
+  ]
+}

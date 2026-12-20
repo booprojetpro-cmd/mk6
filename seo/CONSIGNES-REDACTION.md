@@ -35,7 +35,7 @@ Tu rédiges des fiches de littérature publiées sur editionspromet.fr. Elles do
   "analyse_intro": "1-2 phrases",
   "themes": [{"titre": "Question formulée comme un internaute : « Comment Voltaire ridiculise-t-il l'optimisme ? »", "texte": ["150-300 mots, avec exemples précis"], "citations": ["exacte", "…"]}],
   "citations": [{"texte": "exacte", "chapitre": "Chapitre 30", "contexte": "qui parle, à quel moment, ce que ça signifie (30-70 mots)"}],
-  "explications": [{"slug": "incipit", "titre": "L'incipit (chapitre 1)", "extrait": "le passage étudié, recopié exactement (10-30 lignes)", "situation": "situer le passage (40-80 mots)", "problematique": "une question", "mouvements": [{"titre": "…", "lignes": "l. 1 à 6 (ou v. 1-8)", "analyse": ["paragraphes : procédés précis + citations courtes « … » + effet + interprétation ; 200-400 mots par mouvement"]}], "conclusion": ["bilan + ouverture"]}],
+  "explications": [{"slug": "incipit", "titre": "L'incipit (chapitre 1)", "extrait": "le passage étudié, recopié exactement (10-30 lignes)", "situation": "situer le passage (40-80 mots)", "problematique": "une question", "mouvements": [{"titre": "…", "lignes": "l. 1 à 6 (ou v. 1-8)", "analyse": ["paragraphes : procédés précis + citations courtes « … » + effet + interprétation ; 200-400 mots par mouvement"]}], "grammaire": ["question de grammaire de l'oral (proposition subordonnée, négation, interrogation…) posée sur une phrase exacte de l'extrait, avec la réponse rédigée : 80-150 mots"], "conclusion": ["bilan"], "ouverture": ["rapprochement avec une autre œuvre ou un autre passage : 40-80 mots"]}],
   "fiche_bac": {"intro": "1-2 phrases", "parcours": "intitulé officiel si œuvre au programme", "problematiques": ["…"], "axes": [{"titre": "Axe 1 : …", "arguments": ["argument + exemple précis du texte"]}], "sujets": ["sujet de dissertation"], "oeuvres_en_echo": ["autre œuvre + pourquoi"]},
   "quiz": [{"q": "question", "choix": ["a", "b", "c", "d"], "bonne": 0, "explication": "pourquoi (avec référence au texte)"}],   // 10 à 15 questions, la bonne réponse pas toujours en première position
   "contexte": {"intro": "1 phrase", "auteur": ["…"], "epoque": ["…"], "reception": ["…"]},
@@ -66,3 +66,12 @@ Le texte du poème/de la fable est déjà dans `seo/sources/textes/<recueil>/<sl
 ```
 - Le premier paragraphe de l'explication situe le texte et annonce le sens. Ensuite, une lecture qui suit le mouvement du texte (strophe par strophe, ou temps du récit pour une fable), avec citations courtes et précises.
 - Ne recopie pas les mêmes tournures d'un poème à l'autre : chaque fiche doit pouvoir être lue seule et paraître écrite pour ce texte.
+
+## Exigences ajoutées après l'évaluation qualité du 20/12/2026 (note moyenne 6,3/10)
+- **Numéros de vers et de lignes** : la page affiche les vers numérotés (poèmes) et les lignes numérotées (extraits). Tout numéro cité (« vers 13 », « l. 4 ») doit être compté sur le fichier source, sans les lignes vides ni le titre. Ne jamais estimer.
+- **Explication linéaire** : `situation` doit annoncer seulement ce que contient l'extrait. Remplis `grammaire` et `ouverture`. Chaque mouvement indique ses lignes (`"lignes": "l. 1 à 6"`), numérotées comme sur la page (les noms des personnages ne comptent pas).
+- **Citations attribuées** : dans `citations[]`, `chapitre` = chapitre, ou acte et scène, et locuteur (« Acte II, scène 5, Camille »). Dans les personnages et les thèmes, préfère « citation » (chapitre X) au texte nu.
+- **Pas de répétition** : `resume_court` ne doit pas recopier `reponse_directe`. La FAQ ne doit pas reprendre un intertitre de la page.
+- **Personnages** : le tableau doit lister tous les personnages qui comptent dans l'intrigue, y compris les secondaires récurrents.
+- **Essais** : pour un essai, `personnages` = « figures et exemples cités ». Ajoute `"these_plan"` : la thèse en 2 phrases et le plan de l'argumentation, partie par partie.
+- **Fautes** : relis l'accord des participes et des pronoms (« la laisse repartir », « un parasite »).

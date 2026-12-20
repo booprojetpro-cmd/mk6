@@ -1,0 +1,106 @@
+{
+  "recueil": 203,
+  "slug": "les-obseques-de-la-lionne",
+  "titre": "Les Obsèques de la Lionne",
+  "ordre": 159,
+  "type": "fable",
+  "section": "Livre VIII",
+  "reponse_directe": "Dans Les Obsèques de la Lionne, tous les courtisans pleurent à la mort de la reine, sauf le cerf, dont la famille a été tuée par elle. Accusé de rire, il invente que la reine lui est apparue en songe, heureuse chez les dieux. Le roi le comble de présents : La Fontaine conseille de flatter les rois.",
+  "faits": [
+    [
+      "Forme",
+      "55 vers mêlés (alexandrins, octosyllabes et vers courts)"
+    ],
+    [
+      "Livre",
+      "Livre VIII, fable 14"
+    ],
+    [
+      "Recueil",
+      "Fables de La Fontaine, second recueil (livres VII à XI, publiés en 1678-1679)"
+    ],
+    [
+      "Morale",
+      "explicite, à la fin (4 derniers vers)"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Quel est le sujet des Obsèques de la Lionne ?",
+      "texte": [
+        "La femme du lion meurt et tous les animaux viennent présenter au prince « De certains compliments de consolation, / Qui sont surcroît d’affliction ». Le roi fait annoncer la cérémonie : ses prévôts doivent « Pour régler la cérémonie, / Et pour placer la compagnie ». « Jugez si chacun s’y trouva », ajoute le narrateur. La fable est une satire de la cour : le deuil est un spectacle auquel chacun doit se plier.",
+        "Le deuil est d’abord bruyant : « Le prince aux cris s’abandonna, / Et tout son antre en résonna : / Les lions n’ont point d’autre temple. » Les courtisans l’imitent : « On entendit, à son exemple, / Rugir en leur patois messieurs les courtisans. » Rugir « en leur patois » est un détail comique : les bêtes de la cour miment le cri du lion sans en avoir la voix."
+      ]
+    },
+    {
+      "titre": "Pourquoi La Fontaine définit-il la cour au milieu du récit ?",
+      "texte": [
+        "Au vers 17, le récit s’interrompt. « Je définis la cour un pays où les gens, / Tristes, gais, prêts à tout, à tout indifférents, / Sont ce qu’il plaît au prince ». Les courtisans sont des « Peuple caméléon, peuple singe du maître » : ils changent de couleur selon le prince, comme le caméléon, et l’imitent, comme le singe. La dernière image est mécanique : « On dirait qu’un esprit anime mille corps ». Les courtisans sont de « simples ressorts ». Cette parenthèse fait passer la fable d’une histoire d’animaux à une critique d’un système, celui de la cour, et prépare l’épisode du cerf."
+      ]
+    },
+    {
+      "titre": "Pourquoi le cerf est-il accusé ?",
+      "texte": [
+        "Le cerf, lui, « ne pleura point ». La raison est donnée sans détour : « Cette mort le vengeait : la reine avait jadis / Étranglé sa femme et son fils. » Un flatteur dénonce son attitude et prétend l’avoir vu rire. La colère du roi est « terrible », et le narrateur ajoute avec malice : « Mais ce cerf n’avait pas accoutumé de lire », car il ne connaît pas la sentence de Salomon sur la colère du roi. Le lion s’en prend à lui : « Tu ris ! tu ne suis pas ces gémissantes voix ! », puis appelle les loups pour le punir."
+      ]
+    },
+    {
+      "titre": "Comment le cerf se sauve-t-il ?",
+      "texte": [
+        "Le cerf choisit le mensonge qui flatte. La reine, dit-il, lui est apparue « couchée entre des fleurs » et lui a demandé de ne pas pleurer : « Aux champs élysiens j’ai goûté mille charmes ». Elle ajoute : « Laisse agir quelque temps le désespoir du roi. / J’y prends plaisir. » Tout change aussitôt : la foule crie « Miracle ! Apothéose ! » et « Le cerf eut un présent, bien loin d’être puni ». La morale tient en une consigne : « Amusez les rois par des songes, / Flattez-les, payez-les d’agréables mensonges ». Le cerf n’a rien dit de vrai, mais il a dit ce qu’on voulait entendre."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Satire",
+      "citation": "De certains compliments de consolation, / Qui sont surcroît d’affliction",
+      "effet": "La Fontaine moque les consolations de pure forme, qui aggravent le chagrin au lieu de l’adoucir."
+    },
+    {
+      "procede": "Définition ironique",
+      "citation": "Je définis la cour un pays où les gens",
+      "effet": "Le narrateur interrompt la fable pour dire sa vision de la cour."
+    },
+    {
+      "procede": "Métaphores animales",
+      "citation": "Peuple caméléon, peuple singe du maître",
+      "effet": "Les courtisans changent d’humeur comme le caméléon et copient le prince comme le singe."
+    },
+    {
+      "procede": "Comparaison mécanique",
+      "citation": "C’est bien là que les gens sont de simples ressorts.",
+      "effet": "Les courtisans n’ont plus de volonté propre."
+    },
+    {
+      "procede": "Ironie",
+      "citation": "Mais ce cerf n’avait pas accoutumé de lire.",
+      "effet": "Le cerf ignore le proverbe sur la colère des rois, ce qui explique son imprudence."
+    },
+    {
+      "procede": "Mensonge flatteur",
+      "citation": "Aux champs élysiens j’ai goûté mille charmes",
+      "effet": "Le cerf invente une apparition de la reine pour apaiser le roi."
+    },
+    {
+      "procede": "Impératif final",
+      "citation": "Amusez les rois par des songes",
+      "effet": "La morale prend la forme d’un conseil pratique adressé au lecteur."
+    }
+  ],
+  "morale": "Morale explicite, à la fin : « Amusez les rois par des songes, / Flattez-les, payez-les d’agréables mensonges : / Quelque indignation dont leur cœur soit rempli, / Ils goberont l’appât ; vous serez leur ami. »",
+  "faq": [
+    {
+      "q": "Quelle est la morale des Obsèques de la Lionne ?",
+      "r": "Il faut amuser les rois par des songes et les flatter par d’agréables mensonges : quelle que soit leur colère, ils « goberont l’appât » et deviendront l’ami de celui qui les flatte. Le cerf s’en tire ainsi en inventant une apparition de la reine."
+    },
+    {
+      "q": "Pourquoi le cerf ne pleure-t-il pas à la mort de la lionne ?",
+      "r": "Le texte le dit : « Cette mort le vengeait ». La reine avait jadis étranglé sa femme et son fils. Un flatteur, pourtant, rapporte au roi qu’il a vu le cerf rire."
+    },
+    {
+      "q": "Que dit La Fontaine de la cour dans cette fable ?",
+      "r": "Il la définit comme un pays où les gens sont ce qu’il plaît au prince, un « Peuple caméléon, peuple singe du maître ». Les courtisans y sont de « simples ressorts » que le pouvoir fait agir."
+    }
+  ]
+}

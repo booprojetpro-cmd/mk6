@@ -1,0 +1,100 @@
+{
+  "recueil": 203,
+  "slug": "le-cerf-malade",
+  "titre": "Le Cerf malade",
+  "ordre": 223,
+  "type": "fable",
+  "section": "Livre XII, fable 7",
+  "reponse_directe": "Un cerf tombe malade et réclame le repos. Ses camarades accourent le consoler, mais ils broutent tout le pâturage voisin pendant leur visite. Le malade n’a plus rien à manger et meurt de faim. La Fontaine en tire une pique contre les médecins du corps et de l’âme, car tout le monde se fait payer.",
+  "faits": [
+    [
+      "Forme",
+      "22 vers mêlés (alexandrins et octosyllabes)"
+    ],
+    [
+      "Livre",
+      "Livre XII, fable 7"
+    ],
+    [
+      "Date",
+      "livre XII publié en 1694"
+    ],
+    [
+      "Morale",
+      "explicite, dans les quatre derniers vers"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Que se passe-t-il dans Le Cerf malade ?",
+      "texte": [
+        "Le récit tient en quelques vers. Le cerf, malade, voit arriver « maint camarade » qui vient « le voir, le secourir, / Le consoler du moins ». Il les supplie : « Eh ! messieurs, laissez-moi mourir ». Personne n’écoute : les consolateurs « de ce triste devoir tout au long s’acquittèrent ». Ils ne partent qu’après avoir pris leur part : « Tout se mit à brouter les bois du voisinage ». Le cerf n’a plus de nourriture et finit par « jeûner et mourir de faim »."
+      ]
+    },
+    {
+      "titre": "Pourquoi les visiteurs sont-ils une « multitude importune » ?",
+      "texte": [
+        "Le mot « importune » dit tout du ton de la fable : les visiteurs, venus au nom de la sympathie, sont un fardeau. Le cerf n’a besoin que du calme. La Fontaine se moque des devoirs sociaux de la visite aux malades, où l’on pleure beaucoup et où l’on vit aux frais de celui qu’on veut consoler. Il traduit cet appétit par une formule plaisante : le départ ne se fait pas « sans boire un coup », « c’est-à-dire sans prendre un droit de pâturage »."
+      ]
+    },
+    {
+      "titre": "Comment le cerf passe-t-il « d’un mal » à « un pire » ?",
+      "texte": [
+        "Le texte résume la chute en deux vers : « D’un mal il tomba dans un pire, / Et se vit réduit à la fin / À jeûner et mourir de faim. » Il parle de « la pitance du cerf » qui « en déchut de beaucoup ». L’animal malade est d’abord désarmé face à l’invasion, puis dépouillé. Le registre familier (« Il ne trouva plus rien à frire ») adoucit à peine la cruauté de la scène."
+      ]
+    },
+    {
+      "titre": "Que dit la morale sur les médecins ?",
+      "texte": [
+        "Le fabuliste élargit : « Il en coûte à qui vous réclame, / Médecins du corps et de l’âme ! » Deux types de soigneurs sont visés, ceux du corps et ceux de l’âme, c’est-à-dire les médecins et les confesseurs. Le cri « Ô temps ! ô mœurs ! » termine la fable sur un air d’indignation théâtrale. Le dernier vers, « Tout le monde se fait payer », fait du cerf le client de tous les secours payants."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Mot péjoratif",
+      "citation": "multitude importune",
+      "effet": "La compagnie est réduite à une foule gênante."
+    },
+    {
+      "procede": "Prière du malade",
+      "citation": "Eh ! messieurs, laissez-moi mourir",
+      "effet": "Le cerf refuse le secours, ce qui renverse la situation habituelle."
+    },
+    {
+      "procede": "Euphémisme comique",
+      "citation": "Ce ne fut pas sans boire un coup",
+      "effet": "L’expression populaire sert à dire que les visiteurs mangent sans scrupule."
+    },
+    {
+      "procede": "Expression familière",
+      "citation": "Il ne trouva plus rien à frire",
+      "effet": "Le ton plaisant allège une situation cruelle."
+    },
+    {
+      "procede": "Apostrophe",
+      "citation": "Médecins du corps et de l’âme !",
+      "effet": "La Fontaine généralise la critique à deux professions."
+    },
+    {
+      "procede": "Sentence",
+      "citation": "Tout le monde se fait payer",
+      "effet": "Le dernier vers fait de la fable une leçon de défiance."
+    }
+  ],
+  "morale": "La morale est explicite, dans les quatre derniers vers : « Il en coûte à qui vous réclame, / Médecins du corps et de l’âme ! […] Tout le monde se fait payer. » Les secours coûtent cher à celui qui les appelle, car ceux qui les rendent se font payer.",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Cerf malade ?",
+      "r": "Elle est donnée à la fin : « Il en coûte à qui vous réclame, / Médecins du corps et de l’âme ! […] Tout le monde se fait payer. » Chaque service rendu au malade se paie, et le cerf en meurt."
+    },
+    {
+      "q": "Pourquoi le cerf meurt-il ?",
+      "r": "Ses camarades, venus le consoler, broutent tout le pâturage voisin. Il ne lui reste rien, et il meurt de faim après sa maladie."
+    },
+    {
+      "q": "Que signifie « Ô temps ! ô mœurs ! » ?",
+      "r": "L’exclamation exprime l’indignation devant la corruption des usages. La Fontaine l’emploie sur un ton un peu comique pour dénoncer les gens qui se font payer leurs secours."
+    }
+  ]
+}

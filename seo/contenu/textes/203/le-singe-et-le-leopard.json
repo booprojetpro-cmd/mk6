@@ -1,0 +1,100 @@
+{
+  "recueil": 203,
+  "slug": "le-singe-et-le-leopard",
+  "titre": "Le Singe et le Léopard",
+  "ordre": 175,
+  "type": "fable",
+  "section": "Livre IX",
+  "reponse_directe": "Un singe et un léopard gagnent de l’argent à la foire. Le léopard vante sa peau tachetée, qu’on voit vite ; le singe promet des tours d’esprit. La Fontaine lui donne raison : la diversité de l’esprit lasse moins que celle de l’habit, et trop de grands seigneurs n’ont que l’habit pour talents.",
+  "faits": [
+    [
+      "Forme",
+      "31 vers mêlés (alexandrins, octosyllabes et vers courts)"
+    ],
+    [
+      "Livre",
+      "Livre IX, fable 3"
+    ],
+    [
+      "Recueil",
+      "Fables de La Fontaine, second recueil (livres VII à XI, publiés en 1678-1679)"
+    ],
+    [
+      "Morale",
+      "explicite, aux 6 derniers vers"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Quelle est la situation du Singe et du Léopard ?",
+      "texte": [
+        "La fable commence à la foire : « Le singe avec le léopard / Gagnaient de l’argent ». Chacun a son affiche : « Ils affichaient chacun à part. » Le léopard parle le premier, et sa réclame tourne autour de sa peau : « Le roi m’a voulu voir ; / Et si je meurs, il veut avoir / Un manchon de ma peau ». Il détaille son pelage avec trois adjectifs, presque une comptine : « bigarrée, / Pleine de taches, marquetée, / Et vergetée, et mouchetée ! » Le rythme montre que son seul argument est visuel."
+      ]
+    },
+    {
+      "titre": "Pourquoi le léopard perd-il son public ?",
+      "texte": [
+        "Le résultat est annoncé en deux brefs vers : « La bigarrure plaît : partant chacun le vit. / Mais ce fut bientôt fait ; bientôt chacun sortit. » Il suffit de regarder une fois le léopard pour avoir tout vu. Les deux « bientôt » donnent la rapidité du jugement. La Fontaine ne dit pas que le léopard n’est pas beau, mais que son spectacle n’a qu’une seule surprise."
+      ]
+    },
+    {
+      "titre": "Que propose le singe ?",
+      "texte": [
+        "Le singe met en avant son esprit : « Cette diversité dont on vous parle tant, / Mon voisin léopard l’a sur soi seulement ; / Moi, je l’ai dans l’esprit. » Il se présente (« Votre serviteur Gille, / Cousin et gendre de Bertrand, / Singe du pape en son vivant ») et promet : « il parle, on l’entend : il sait danser, baller, / Faire des tours de toute sorte ». Il ajoute une garantie commerciale : « si vous n’êtes contents, / Nous rendrons à chacun son argent à la porte. » Le ton est celui d’un bateleur adroit, avec une parenté fictive qui sourit des généalogies de foire."
+      ]
+    },
+    {
+      "titre": "Quelle leçon La Fontaine en tire-t-il ?",
+      "texte": [
+        "Le narrateur tranche : « Le singe avait raison. » Il précise : « Ce n’est pas sur l’habit / Que la diversité me plaît ; c’est dans l’esprit ». Deux raisons sont données : « L’une fournit toujours des choses agréables ; / L’autre, en moins d’un moment, lasse les regardants. » La chute vise les puissants : « Oh ! que de grands seigneurs, au léopard semblables, / N’ont que l’habit pour tous talents ! » La fable fait donc de la foire un lieu où s’opposent l’apparence et le mérite."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Réclame",
+      "citation": "Messieurs, mon mérite et ma gloire",
+      "effet": "Le léopard parle comme un bateleur."
+    },
+    {
+      "procede": "Accumulation de mots",
+      "citation": "Pleine de taches, marquetée, / Et vergetée, et mouchetée !",
+      "effet": "La liste des adjectifs imite l’éloge forain."
+    },
+    {
+      "procede": "Répétition",
+      "citation": "bientôt chacun sortit",
+      "effet": "Le mot « bientôt » dit la rapidité de la lassitude."
+    },
+    {
+      "procede": "Antithèse",
+      "citation": "Cette diversité dont on vous parle tant, / Mon voisin léopard l’a sur soi seulement",
+      "effet": "Le singe oppose l’extérieur à l’intérieur."
+    },
+    {
+      "procede": "Garantie commerciale",
+      "citation": "Nous rendrons à chacun son argent à la porte.",
+      "effet": "Le singe parle comme un marchand sûr de lui."
+    },
+    {
+      "procede": "Chute satirique",
+      "citation": "N’ont que l’habit pour tous talents !",
+      "effet": "La leçon vise les grands seigneurs sans mérite."
+    }
+  ],
+  "morale": "Morale explicite, à la fin : « Ce n’est pas sur l’habit / Que la diversité me plaît ; c’est dans l’esprit » et « Oh ! que de grands seigneurs, au léopard semblables, / N’ont que l’habit pour tous talents ! »",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Singe et du Léopard ?",
+      "r": "La diversité de l’esprit vaut mieux que celle de l’habit : l’une fournit toujours des choses agréables, l’autre lasse vite. La Fontaine vise les grands seigneurs qui n’ont que l’habit pour talents."
+    },
+    {
+      "q": "Qui a raison dans la fable, le singe ou le léopard ?",
+      "r": "Le narrateur donne raison au singe : « Le singe avait raison. » Le léopard n’offre qu’un pelage qu’on voit en un instant, alors que le singe promet des tours variés."
+    },
+    {
+      "q": "Résume Le Singe et le Léopard.",
+      "r": "Un singe et un léopard attirent le public à la foire. Le léopard montre sa peau tachetée, et le public part vite ; le singe vante son esprit et ses tours. La Fontaine conclut que l’esprit divertit plus longtemps que l’habit."
+    }
+  ]
+}

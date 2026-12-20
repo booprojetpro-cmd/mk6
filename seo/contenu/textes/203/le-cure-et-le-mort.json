@@ -1,0 +1,58 @@
+{
+  "recueil": 203,
+  "slug": "le-cure-et-le-mort",
+  "titre": "Le Curé et le Mort",
+  "ordre": 138,
+  "type": "fable",
+  "section": "Livre VII",
+  "reponse_directe": "Un curé, Messire Jean Chouart, accompagne un mort au cimetière et ne songe qu’à son salaire : du vin, des cotillons pour sa nièce et sa servante. Un choc renverse le char, le cercueil lui casse la tête, et tous deux partent ensemble. La fable rapproche cet homme de la laitière au pot au lait.",
+  "faits": [
+    ["Forme", "38 vers mêlés (alexandrins, octosyllabes), rimes irrégulières"],
+    ["Livre", "Livre VII, fable 11"],
+    ["Date", "Livre VII publié en 1678"],
+    ["Morale", "explicite, en trois vers à la fin, qui rapprochent le curé de la fable du Pot au lait"],
+    ["Personnages", "Messire Jean Chouart, sa nièce, sa chambrière Pâquette, le mort"]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle Le Curé et le Mort ?",
+      "texte": [
+        "La fable raconte un enterrement qui tourne mal pour celui qui l’accompagne. Le curé n’a que son salaire en tête et il meurt, tué par le cercueil qu’il escortait. Le texte joue de l’humour noir : le ton léger rend la scène plus macabre. La chute rapproche explicitement le curé de Perrette, la laitière de la fable précédente."
+      ]
+    },
+    {
+      "titre": "Comment la fable ouvre-t-elle sur la mort ?",
+      "texte": [
+        "Les quatre premiers vers dessinent une symétrie : « Un mort s’en allait tristement / S’emparer de son dernier gîte ; / Un curé s’en allait gaîment / Enterrer ce mort au plus vite ». Les deux rimes opposent « tristement » à « gaîment ». Le défunt est « en carrosse porté, / Bien et dûment empaqueté », et la périphrase est macabre : une « robe, hélas ! qu’on nomme bière, / Robe d’hiver, robe d’été, / Que les morts ne dépouillent guère ». La Fontaine joue ici sur le mot « robe » pour parler du cercueil."
+      ]
+    },
+    {
+      "titre": "À quoi pense le curé pendant la cérémonie ?",
+      "texte": [
+        "Le curé récite « Maintes dévotes oraisons, / Et des psaumes et des leçons, / Et des versets et des répons », mais ses mots révèlent son vrai souci : « Monsieur le mort, laissez-nous faire, / On vous en donnera de toutes les façons ; / Il ne s’agit que du salaire ». Messire Jean Chouart « couvait des yeux son mort, / Comme si l’on eût dû lui ravir ce trésor ». Le narrateur lui prête des pensées par ses regards : « j’aurai de vous / Tant en argent, et tant en cire, / Et tant en autres menus coûts ». Le curé prévoit « l’achat d’une feuillette / Du meilleur vin des environs », et des cotillons pour sa nièce et sa chambrière Pâquette. La répétition de « tant en » transforme la mort en comptabilité."
+      ]
+    },
+    {
+      "titre": "Quelle est la chute de la fable ?",
+      "texte": [
+        "L’accident arrive au moment de la plus « agréable pensée » : « Un heurt survient : adieu le char ». Le curé en meurt : « Voilà messire Jean Chouart / Qui du choc de son mort a la tête cassée ». Le texte parle d’un « paroissien en plomb » qui « entraîne son pasteur ». Le dernier vers de la scène dit le sort commun : « Tous deux s’en vont de compagnie ». La morale est un rapprochement : « Proprement toute notre vie / Est le curé Chouart qui sur son mort comptait, / Et la fable du Pot au lait ». La vie humaine est faite de projets sur un gain futur que la mort ou le hasard interrompt."
+      ]
+    }
+  ],
+  "procedes": [
+    {"procede": "Parallélisme et antithèse", "citation": "Un mort s’en allait tristement", "effet": "Le mort triste et le curé gai sont mis en symétrie dès l’ouverture."},
+    {"procede": "Périphrase plaisante", "citation": "Et vêtu d’une robe, hélas ! qu’on nomme bière", "effet": "Le cercueil est présenté comme un vêtement, avec un humour noir."},
+    {"procede": "Accumulation", "citation": "Et des versets et des répons", "effet": "L’énumération des prières montre un office routinier."},
+    {"procede": "Adresse au mort", "citation": "Monsieur le mort, laissez-nous faire", "effet": "Le curé traite le défunt comme un client, ce qui dévoile son intérêt."},
+    {"procede": "Comparaison", "citation": "Comme si l’on eût dû lui ravir ce trésor", "effet": "Le mort devient un trésor pour le curé, qui y voit un revenu."},
+    {"procede": "Répétition", "citation": "Tant en argent, et tant en cire", "effet": "La répétition de « tant » met en chiffres l’espoir du curé."},
+    {"procede": "Périphrase", "citation": "Le paroissien en plomb entraîne son pasteur", "effet": "Le défunt, dans son cercueil, devient l’agent de la mort du curé."},
+    {"procede": "Intertextualité", "citation": "Et la fable du Pot au lait", "effet": "La fable précédente est rappelée pour rapprocher les deux rêveurs."}
+  ],
+  "morale": "Explicite, à la fin : « Proprement toute notre vie / Est le curé Chouart qui sur son mort comptait, / Et la fable du Pot au lait. » La vie humaine ressemble à ces projets sur un gain que le hasard anéantit.",
+  "faq": [
+    {"q": "Quelle est la morale du Curé et le Mort ?", "r": "La morale tient dans les trois derniers vers : « toute notre vie / Est le curé Chouart qui sur son mort comptait, / Et la fable du Pot au lait ». Nous faisons tous des plans sur un gain à venir, et un accident suffit à les détruire."},
+    {"q": "Quel est le résumé du Curé et le Mort ?", "r": "Un curé escorte un mort et songe au vin et aux cotillons qu’il achètera avec son salaire. Un choc renverse le char : le cercueil lui casse la tête, et le curé suit son mort. La fable le compare à la laitière."},
+    {"q": "Pourquoi La Fontaine cite-t-il le Pot au lait ?", "r": "Le curé Chouart, comme Perrette, bâtit un avenir sur un gain qu’il n’a pas encore. La fable précédente (la 10 du Livre VII) fournit la leçon : celui qui compte sur un profit futur peut tout perdre en un instant."}
+  ]
+}

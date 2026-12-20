@@ -1,0 +1,101 @@
+{
+  "recueil": 203,
+  "slug": "la-foret-et-le-bucheron",
+  "titre": "La Forêt et le Bûcheron",
+  "ordre": 233,
+  "type": "fable",
+  "section": "Livre XII, fable 17",
+  "reponse_directe": "Un bûcheron qui a perdu le manche de sa cognée prie la forêt de lui laisser prendre une seule branche. Elle accepte, et il se sert de son outil pour la dépouiller. La Fontaine y voit le train du monde : on se sert du bienfait contre les bienfaiteurs.",
+  "faits": [
+    [
+      "Forme",
+      "26 vers mêlés (alexandrins, octosyllabes et vers courts)"
+    ],
+    [
+      "Livre",
+      "Livre XII, fable 17"
+    ],
+    [
+      "Date",
+      "livre XII publié en 1694"
+    ],
+    [
+      "Morale",
+      "explicite, à partir du vers « Voilà le train du monde et de ses sectateurs »"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle La Forêt et le Bûcheron ?",
+      "texte": [
+        "Un bûcheron a perdu ou cassé le manche de sa cognée. La forêt, épargnée quelque temps par cette perte, reçoit sa demande : « L’homme enfin la prie humblement / De lui laisser tout doucement / Emporter une unique branche ». Il promet d’aller « employer ailleurs son gagne-pain », et de laisser « debout maint chêne et maint sapin ». La forêt est qualifiée d’« innocente » : elle fournit « d’autres armes » à l’homme, et elle en a du regret."
+      ]
+    },
+    {
+      "titre": "Que fait le bûcheron de son manche ?",
+      "texte": [
+        "Il « emmanche son fer » et ne s’en sert que pour dépouiller sa bienfaitrice « De ses principaux ornements ». Le terme « Le misérable » le juge sans appel. La forêt, elle, « gémit à tous moments : / Son propre don fait son supplice. » Les vers sont courts, et la rime entre ornements et moments donne un rythme de plainte qui se prolonge."
+      ]
+    },
+    {
+      "titre": "Pourquoi la forêt est-elle une « bienfaitrice » ?",
+      "texte": [
+        "Le mot est le centre du texte : la forêt, personnifiée, donne ce qu’on lui demande, sans condition. L’homme, lui, reprend l’habitude de prendre. L’inégalité est dite dès l’adjectif « humblement » ; le « tout doucement » de la demande contraste avec la dévastation qui suit. La Fontaine ne dit pas que la forêt ait été sotte, mais qu’elle a été bonne et que l’homme en a abusé."
+      ]
+    },
+    {
+      "titre": "Quelle est la morale ?",
+      "texte": [
+        "La morale est explicite : « Voilà le train du monde et de ses sectateurs : / On s’y sert du bienfait contre les bienfaiteurs. » Le poète dit qu’il est « las d’en parler » et se demande qui ne se plaindrait pas de voir « de doux ombrages » exposés « à ces outrages ». Il conclut avec amertume : « L’ingratitude et les abus / N’en seront pas moins à la mode. »",
+        "La fable n’a ni dialogue ni animal : une forêt et un homme s’opposent seulement. Le récit occupe les vingt premiers vers, puis le narrateur prend la parole, « Je suis las d’en parler », et s’implique plus que dans une narration neutre."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Personnification",
+      "citation": "L’innocente forêt lui fournit d’autres armes",
+      "effet": "La forêt est un être sensible, qui agit et regrette."
+    },
+    {
+      "procede": "Antithèse",
+      "citation": "Son propre don fait son supplice",
+      "effet": "Le don devient la cause de la souffrance."
+    },
+    {
+      "procede": "Vocabulaire du jugement",
+      "citation": "Le misérable ne s’en sert",
+      "effet": "Le narrateur condamne l’homme sans nuance."
+    },
+    {
+      "procede": "Généralisation",
+      "citation": "On s’y sert du bienfait contre les bienfaiteurs",
+      "effet": "Le présent de vérité générale étend l’anecdote au monde."
+    },
+    {
+      "procede": "Question rhétorique",
+      "citation": "Qui ne se plaindrait là-dessus ?",
+      "effet": "Le poète prend le lecteur à témoin."
+    },
+    {
+      "procede": "Chute désabusée",
+      "citation": "L’ingratitude et les abus / N’en seront pas moins à la mode",
+      "effet": "La plainte reste sans espoir."
+    }
+  ],
+  "morale": "La morale est explicite : « On s’y sert du bienfait contre les bienfaiteurs. » La forêt est dépouillée avec l’outil qu’elle a donné, et le poète conclut que l’ingratitude sera toujours à la mode.",
+  "faq": [
+    {
+      "q": "Quelle est la morale de La Forêt et le Bûcheron ?",
+      "r": "« On s’y sert du bienfait contre les bienfaiteurs. » La forêt donne une branche, et le bûcheron l’utilise pour la dépouiller. La Fontaine dénonce l’ingratitude."
+    },
+    {
+      "q": "Que demande le bûcheron à la forêt ?",
+      "r": "Une seule branche pour refaire le manche de sa cognée. Il promet d’aller travailler ailleurs et de laisser debout maint chêne et maint sapin."
+    },
+    {
+      "q": "Que veut dire « Son propre don fait son supplice » ?",
+      "r": "La forêt a donné la branche qui sert d’outil à l’homme ; cet outil sert ensuite à l’abattre. Ce qu’elle a donné devient la cause de sa souffrance."
+    }
+  ]
+}

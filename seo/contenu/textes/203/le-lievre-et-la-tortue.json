@@ -1,0 +1,129 @@
+{
+  "recueil": 203,
+  "slug": "le-lievre-et-la-tortue",
+  "titre": "Le Lièvre et la Tortue",
+  "ordre": 113,
+  "type": "fable",
+  "section": "Livre VI",
+  "reponse_directe": "Dans Le Lièvre et la Tortue, une tortue parie qu’elle atteindra le but avant le lièvre. Sûr de sa vitesse, le lièvre broute et se repose, puis part trop tard : la tortue arrive la première. La morale, placée au début, dit que rien ne sert de courir : il faut partir à point.",
+  "faits": [
+    [
+      "Forme",
+      "35 vers mêlés (alexandrins et octosyllabes)"
+    ],
+    [
+      "Livre",
+      "Livre VI, fable 10"
+    ],
+    [
+      "Date",
+      "1668 (livres I à VI du premier recueil)"
+    ],
+    [
+      "Morale",
+      "au début : « Rien ne sert de courir ; il faut partir à point »"
+    ],
+    [
+      "Source",
+      "reprend un sujet d’Ésope"
+    ],
+    [
+      "Personnages",
+      "le lièvre, la tortue"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle Le Lièvre et la Tortue ?",
+      "texte": [
+        "La fable commence par sa morale : « Rien ne sert de courir ; il faut partir à point : / Le lièvre et la tortue en sont un témoignage. » Elle reprend un sujet d’Ésope. La tortue lance un pari au lièvre, qui le juge ridicule. Il le perd par excès de confiance. En trente-cinq vers, La Fontaine raconte une course et la façon dont la vitesse peut être ruinée par le mépris de l’adversaire."
+      ]
+    },
+    {
+      "titre": "Comment le pari est-il lancé ?",
+      "texte": [
+        "C’est la tortue qui provoque : « Gageons, dit celle-ci, que vous n’atteindrez point / Sitôt que moi ce but. » Le lièvre est stupéfait : « Sitôt ! êtes-vous sage ? » Il lui conseille de se soigner : « Ma commère, il vous faut purger / Avec quatre grains d’ellébore. » La plante est associée à la folie, ce qui fait de la proposition un défi insensé. La tortue répond avec calme : « Sage ou non, je parie encore. »",
+        "Les enjeux sont placés « près du but ». Le narrateur refuse de s’y attarder : « Savoir quoi, ce n’est pas l’affaire, / Ni de quel juge l’on convint. » L’histoire se concentre sur les deux caractères."
+      ]
+    },
+    {
+      "titre": "Que révèle l’attitude du lièvre ?",
+      "texte": [
+        "Il est « l’animal léger » qui n’a que « quatre pas à faire », comme lorsqu’il se débarrasse des chiens : il les « renvoie aux calendes » et leur fait « arpenter les landes ». Ayant « du temps de reste », il choisit « pour brouter, / Pour dormir, et pour écouter / D’où vient le vent ». Il « méprise une telle victoire, / Tient la gageure à peu de gloire » et croit même « qu’il y va de son honneur / De partir tard ». Ce n’est pas la paresse qui le perd, mais l’orgueil : il pense que la victoire est acquise et qu’il serait honteux de la préparer. Le narrateur le dit avec ironie, en reprenant sa logique : pour lui, partir tard est une preuve de force."
+      ]
+    },
+    {
+      "titre": "Comment la tortue avance-t-elle ?",
+      "texte": [
+        "Elle va son « train de sénateur », expression qui lui donne de la gravité. Puis le texte multiplie les verbes d’effort : « Elle part, elle s’évertue ; / Elle se hâte avec lenteur. » L’oxymore « se hâte avec lenteur » résume son caractère : régulière, appliquée, sans panache. Le contraste est total avec le lièvre qui « s’amuse à toute autre chose / Qu’à la gageure »."
+      ]
+    },
+    {
+      "titre": "Comment la course se termine-t-elle, et quelle est la leçon ?",
+      "texte": [
+        "Quand le lièvre voit que « l’autre touchait presque au bout de la carrière », il « partit comme un trait ; mais les élans qu’il fit / Furent vains : la tortue arriva la première. » La tortue se moque alors : « De quoi vous sert votre vitesse ? / Moi l’emporter ! et que serait-ce / Si vous portiez une maison ? » La plaisanterie est cruelle : elle rappelle que le lièvre aurait pu gagner même avec un handicap. La morale initiale reste donc précise : ce n’est pas la lenteur qui est louée, c’est l’art de « partir à point », sans mépriser l’adversaire."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Maxime initiale",
+      "citation": "Rien ne sert de courir ; il faut partir à point",
+      "effet": "La morale est donnée d’emblée, avant l’histoire."
+    },
+    {
+      "procede": "Dialogue vif",
+      "citation": "Gageons, dit celle-ci, que vous n’atteindrez point",
+      "effet": "La tortue lance le défi avec assurance."
+    },
+    {
+      "procede": "Allusion à la médecine",
+      "citation": "Ma commère, il vous faut purger / Avec quatre grains d’ellébore.",
+      "effet": "Le lièvre croit la tortue folle et le dit de façon moqueuse."
+    },
+    {
+      "procede": "Hyperbole",
+      "citation": "il s’éloigne des chiens, les renvoie aux calendes",
+      "effet": "L’image montre la facilité avec laquelle le lièvre échappe aux chiens."
+    },
+    {
+      "procede": "Périphrase",
+      "citation": "Aller son train de sénateur",
+      "effet": "La lenteur de la tortue reçoit une dignité comique."
+    },
+    {
+      "procede": "Oxymore",
+      "citation": "Elle se hâte avec lenteur.",
+      "effet": "L’alliance de mots résume la méthode de la tortue."
+    },
+    {
+      "procede": "Comparaison",
+      "citation": "Il partit comme un trait",
+      "effet": "La vitesse du lièvre arrive trop tard."
+    },
+    {
+      "procede": "Ironie",
+      "citation": "Si vous portiez une maison ?",
+      "effet": "La tortue clôt la fable par une moquerie qui retourne la vanité du lièvre."
+    }
+  ],
+  "morale": "La morale est explicite et placée au début : « Rien ne sert de courir ; il faut partir à point ». La suite l’illustre : le lièvre perd parce qu’il méprise la course et part trop tard.",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Lièvre et la Tortue ?",
+      "r": "La fable s’ouvre sur sa morale : « Rien ne sert de courir ; il faut partir à point. » Il ne suffit pas d’être rapide : il faut commencer à temps et ne pas mépriser son adversaire. Le lièvre, trop sûr de lui, l’apprend à ses dépens, devant une tortue plus lente mais régulière."
+    },
+    {
+      "q": "Pourquoi le lièvre perd-il la course ?",
+      "r": "Il se croit sûr de gagner. Il broute, se repose, écoute le vent et tient la gageure « à peu de gloire ». Quand il voit la tortue près du but, il part « comme un trait », mais ses élans sont vains."
+    },
+    {
+      "q": "Comment décrire les personnages du Lièvre et la Tortue ?",
+      "r": "Le lièvre est rapide, moqueur et trop sûr de lui. La tortue est lente mais obstinée et régulière : elle « se hâte avec lenteur » et garde son sang-froid. Elle plaisante à la fin sur la maison qu’elle porte."
+    },
+    {
+      "q": "La fable de La Fontaine reprend-elle Ésope ?",
+      "r": "Oui : Le Lièvre et la Tortue reprend un sujet d’Ésope. La Fontaine le met en vers mêlés, y ajoute un ton ironique, des détails comiques sur le lièvre, et place la morale au tout début."
+    }
+  ]
+}

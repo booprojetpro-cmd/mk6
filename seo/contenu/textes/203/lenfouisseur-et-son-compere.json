@@ -1,0 +1,105 @@
+{
+  "recueil": 203,
+  "slug": "lenfouisseur-et-son-compere",
+  "titre": "L’Enfouisseur et son Compère",
+  "ordre": 196,
+  "type": "fable",
+  "section": "Livre X",
+  "reponse_directe": "Un avare ne sait où cacher son argent et l’enfouit avec l’aide d’un compère, qui le vole. Pour le récupérer, l’avare annonce qu’il va y ajouter une somme : le voleur remet tout en place. La fable conclut qu’il n’est pas malaisé de tromper un trompeur.",
+  "faits": [
+    [
+      "Forme",
+      "35 vers mêlés (longueurs variées)"
+    ],
+    [
+      "Livre",
+      "Livre X, fable 5"
+    ],
+    [
+      "Date",
+      "Livres VII à XI publiés en 1678-1679"
+    ],
+    [
+      "Recueil",
+      "Fables de La Fontaine, second recueil"
+    ],
+    [
+      "Moralité",
+      "dernier vers du texte"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle L’Enfouisseur et son Compère ?",
+      "texte": [
+        "Le personnage principal est un « pincemaille » : le mot désigne un avare. Il a « tant amassé / Qu’il ne savait où loger sa finance ». Le narrateur explique d’où vient son embarras : « L’avarice, compagne et sœur de l’ignorance, / Le rendait fort embarrassé / Dans le choix d’un dépositaire ». Cette phrase pose un portrait en trois traits : la richesse, l’avarice, l’ignorance."
+      ]
+    },
+    {
+      "titre": "Que dit l’avare, et que lui répond-on ?",
+      "texte": [
+        "Il donne sa raison : « L’objet tente ; il faudra que ce monceau s’altère / Si je le laisse à la maison : / Moi-même de mon bien je serai le larron. » Il craint de se voler lui-même en y touchant. Une voix lui répond d’un ton moqueur : « Le larron ! Quoi ! jouir, c’est se voler soi-même ? » Elle lui enseigne que « Le bien n’est bien qu’en tant que l’on s’en peut défaire ; / Sans cela c’est un mal ».",
+        "La leçon se développe : « La peine d’acquérir, le soin de conserver / Ôtent le prix à l’or, qu’on croit si nécessaire ». L’avare ne l’écoute pas. Il pouvait confier son argent à « des gens sûrs », mais « Il aima mieux la terre » et prit son compère pour l’aider."
+      ]
+    },
+    {
+      "titre": "Comment le piège se retourne-t-il ?",
+      "texte": [
+        "Quelque temps après, « l’homme va voir son or : / Il ne retrouva que le gîte ». Le mot « gîte » fait sourire : il ne reste que le trou. L’avare soupçonne « à bon droit le compère » et met sa ruse en œuvre : « il me reste encor / Quelques deniers : je veux les joindre à l’autre masse. » Le compère remet « aussitôt » l’argent à sa place, car il compte « Tout reprendre à la fois ».",
+        "Cette fois, « l’autre fut sage : / Il retint tout chez lui, résolu de jouir, / Plus n’entasser, plus n’enfouir ». Le voleur, déçu, « Pensa tomber de sa hauteur ». La chute est l’aphorisme : « Il n’est pas malaisé de tromper un trompeur. » La Fontaine fait coïncider la ruse de l’avare avec l’avarice guérie."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Mot rare",
+      "citation": "Un pincemaille",
+      "effet": "Le terme familier désigne un avare et donne une tonalité populaire."
+    },
+    {
+      "procede": "Personnification",
+      "citation": "L’avarice, compagne et sœur de l’ignorance",
+      "effet": "Le vice est présenté comme un membre de la famille de l’ignorance."
+    },
+    {
+      "procede": "Paradoxe",
+      "citation": "Moi-même de mon bien je serai le larron.",
+      "effet": "L’avare se croit son propre voleur, ce qui rend sa logique absurde."
+    },
+    {
+      "procede": "Question rhétorique",
+      "citation": "Quoi ! jouir, c’est se voler soi-même ?",
+      "effet": "Le moraliste fait ressortir l’absurdité de l’avare."
+    },
+    {
+      "procede": "Maxime",
+      "citation": "Le bien n’est bien qu’en tant que l’on s’en peut défaire",
+      "effet": "La leçon est donnée sous forme de principe."
+    },
+    {
+      "procede": "Euphémisme comique",
+      "citation": "Il ne retrouva que le gîte.",
+      "effet": "Le mot ramène la découverte du vol à la simple trace du trou."
+    },
+    {
+      "procede": "Chute sentencieuse",
+      "citation": "Il n’est pas malaisé de tromper un trompeur.",
+      "effet": "La maxime résume le renversement de la ruse."
+    }
+  ],
+  "morale": "« Il n’est pas malaisé de tromper un trompeur. »",
+  "faq": [
+    {
+      "q": "Quelle est la morale de L’Enfouisseur et son Compère ?",
+      "r": "La morale tient en un vers : « Il n’est pas malaisé de tromper un trompeur. » L’avare piège le voleur qui l’a dépouillé. Plus largement, le texte soutient que l’or enfoui ne sert à rien : « Le bien n’est bien qu’en tant que l’on s’en peut défaire »."
+    },
+    {
+      "q": "Que signifie le mot pincemaille ?",
+      "r": "Dans la fable, le pincemaille est un homme qui a tant amassé d’argent qu’il ne sait où le ranger. Le mot désigne donc un avare, un homme qui ne dépense pas."
+    },
+    {
+      "q": "Comment l’avare récupère-t-il son argent ?",
+      "r": "Il soupçonne son compère d’avoir pris l’or et lui annonce qu’il veut ajouter d’autres deniers au trésor. Le compère, espérant tout prendre à la fois, remet l’argent volé à sa place. L’avare le reprend aussitôt et le garde chez lui."
+    }
+  ]
+}

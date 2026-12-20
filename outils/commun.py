@@ -172,3 +172,21 @@ def save_lastmod(paths):
     keep = {p: LASTMOD[p] for p in paths if p in LASTMOD}
     json.dump(keep, open(LASTMOD_F, "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
     return keep
+
+# ---------- petites règles de langue ----------
+VOYELLES = "AEIOUYÉÈÊÂÎÔÛaeiouyéèêâîôûhH"
+def de(a):
+    """« de Voltaire », « d’Étienne de La Boétie »."""
+    return ("d’" if a[:1] in VOYELLES[:-2] else "de ") + a
+
+def nom_court(auteur):
+    """Nom pour les titres : « Jean de La Fontaine » -> « La Fontaine », « Alfred de Musset » -> « Musset »."""
+    m = re.search(r"\b((?:La|Le|Du|Des|De) [A-ZÉ][\w’'-]+)$", auteur)
+    return m.group(1) if m else auteur.split()[-1]
+
+def qui_est(nom):
+    """Intertitre de fiche personnage, sans faute d'accord : « Qui est l’abbé Mauduit ? », « Valérie et Théophile Vabre »."""
+    if ":" in nom or " et " in nom or re.match(r"(Les|Des) ", nom) or nom.endswith("s") and nom.split()[0].lower() in ("les", "des"):
+        return nom
+    n = re.sub(r"^(Le |La |L’|L')", lambda m: m.group(1).lower(), nom)
+    return f"Qui est {n} ?"

@@ -1,0 +1,58 @@
+{
+  "recueil": 203,
+  "slug": "la-tete-et-la-queue-du-serpent",
+  "titre": "La Tête et la Queue du Serpent",
+  "ordre": 144,
+  "type": "fable",
+  "section": "Livre VII",
+  "reponse_directe": "La queue du serpent demande au ciel de passer devant la tête, au nom de l’égalité. Le ciel exauce ce vœu, mais la queue, qui n’y voit rien, conduit le serpent contre les marbres, les passants et les arbres, puis jusqu’aux ondes du Styx. La morale : malheur aux États qui tombent dans la même erreur.",
+  "faits": [
+    ["Forme", "37 vers mêlés (heptasyllabes, octosyllabes, alexandrins), rimes irrégulières"],
+    ["Livre", "Livre VII, fable 17"],
+    ["Date", "Livre VII publié en 1678"],
+    ["Morale", "explicite, dans le dernier vers"],
+    ["Personnages", "la queue, la tête, le ciel"]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle La Tête et la Queue du Serpent ?",
+      "texte": [
+        "Cette fable est un petit apologue politique. Les deux parties du serpent se disputent la préséance, et la queue obtient de passer devant. Le serpent est conduit à sa perte par celle qui ne voit pas où elle va. Le dernier vers étend la leçon aux États."
+      ]
+    },
+    {
+      "titre": "Pourquoi la queue réclame-t-elle la première place ?",
+      "texte": [
+        "Le début présente les deux parties comme des ennemies redoutables : le serpent a « deux parties / Du genre humain ennemies », « Tête et queue », qui ont acquis « un nom fameux / Auprès des Parques cruelles ». Une dispute s’élève « Pour le pas » : « La tête avait toujours marché devant la queue ». La queue s’en plaint « au ciel » et construit son plaidoyer : « Je fais mainte et mainte lieue / Comme il plaît à celle-ci », elle est « Sa sœur et non sa suivante », « Toutes deux de même sang ». Elle ajoute un argument de force : « Aussi bien qu’elle je porte / Un poison prompt et puissant ». Sa requête : « C’est à vous de commander / Qu’on me laisse précéder ». Elle promet : « Je la conduirai si bien / Qu’on ne se plaindra de rien »."
+      ]
+    },
+    {
+      "titre": "Que se passe-t-il quand la queue prend la tête ?",
+      "texte": [
+        "Le ciel accorde le vœu : « Le ciel eut pour ces vœux une bonté cruelle ». L’expression est un oxymore. Le narrateur y ajoute deux maximes : « Souvent sa complaisance a de méchants effets. / Il devrait être sourd aux aveugles souhaits ». « Aveugles » vaut au sens propre, puisque la queue n’a pas d’yeux : « la guide nouvelle, / Qui ne voyait, au grand jour, / Pas plus clair que dans un four » heurte « un marbre », « un passant », « un arbre ». Le trajet se termine ainsi : « Droit aux ondes du Styx elle mena sa sœur ». Le Styx est le fleuve des Enfers : le serpent est mort."
+      ]
+    },
+    {
+      "titre": "Qu’est-ce que les États ont à voir avec le serpent ?",
+      "texte": [
+        "Le dernier vers sert de morale : « Malheureux les États tombés dans son erreur ! ». Il suffit d’une exclamation pour lier l’animal aux sociétés humaines. L’erreur de la queue est de croire que l’égalité de nature donne l’égalité de fonction : toutes deux ont le même sang, mais seule la tête voit. Pour La Fontaine, un État où ceux qui ne voient pas veulent gouverner marche vers l’abîme. Le texte ne désigne personne, mais l’image est assez claire pour qu’il n’ait pas besoin de le faire."
+      ]
+    }
+  ],
+  "procedes": [
+    {"procede": "Personnification", "citation": "Je suis son humble servante", "effet": "La queue parle comme une servante en révolte, avec une ironie amère."},
+    {"procede": "Antithèse", "citation": "Sa sœur et non sa suivante", "effet": "La queue se dit égale de la tête, non subordonnée."},
+    {"procede": "Argument de force", "citation": "Aussi bien qu’elle je porte / Un poison prompt et puissant", "effet": "La queue invoque le danger commun pour réclamer l’égalité."},
+    {"procede": "Oxymore", "citation": "Le ciel eut pour ces vœux une bonté cruelle", "effet": "La bonté du ciel est une faute, car elle accorde ce qui nuit."},
+    {"procede": "Maxime", "citation": "Il devrait être sourd aux aveugles souhaits", "effet": "L’adjectif « aveugles » est à la fois sens propre et sens moral."},
+    {"procede": "Proverbe", "citation": "Pas plus clair que dans un four", "effet": "L’expression familière souligne l’aveuglement de la nouvelle guide."},
+    {"procede": "Gradation", "citation": "Donnait tantôt contre un marbre, / Contre un passant, contre un arbre", "effet": "Les chocs successifs préparent la chute finale."},
+    {"procede": "Exclamation", "citation": "Malheureux les États tombés dans son erreur", "effet": "Le dernier vers étend la leçon à la vie politique."}
+  ],
+  "morale": "Explicite, dans le dernier vers : « Malheureux les États tombés dans son erreur ! » Elle est préparée par la maxime : « Il devrait être sourd aux aveugles souhaits. »",
+  "faq": [
+    {"q": "Quelle est la morale de La Tête et la Queue du Serpent ?", "r": "La morale tient dans le dernier vers : « Malheureux les États tombés dans son erreur ! ». Elle avertit qu’un État qui laisse ceux qui n’y voient pas se placer en chef court à sa perte, comme le serpent mené par sa queue aveugle."},
+    {"q": "Quel est le résumé de la fable ?", "r": "La queue du serpent se plaint au ciel de toujours suivre la tête et demande à la précéder. Le ciel accepte. La queue, qui ne voit pas, heurte un marbre, un passant, un arbre, et mène le serpent jusqu’aux ondes du Styx."},
+    {"q": "Pourquoi le ciel a-t-il une « bonté cruelle » ?", "r": "Il exauce le vœu de la queue sans en mesurer les conséquences. L’expression est un oxymore : la bonté du ciel est cruelle, parce qu’elle sert un désir déraisonnable. Le narrateur ajoute qu’il devrait être « sourd aux aveugles souhaits »."}
+  ]
+}

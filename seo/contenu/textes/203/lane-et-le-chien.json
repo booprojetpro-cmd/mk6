@@ -1,0 +1,106 @@
+{
+  "recueil": 203,
+  "slug": "lane-et-le-chien",
+  "titre": "L’Âne et le Chien",
+  "ordre": 162,
+  "type": "fable",
+  "section": "Livre VIII",
+  "reponse_directe": "Dans L’Âne et le Chien, un âne qui broute refuse d’abord de se baisser pour que le chien affamé prenne du pain dans le panier. Quand un loup surgit, le chien refuse à son tour d’aider l’âne, qui est étranglé. La Fontaine en tire la loi de nature : il faut s’entr’aider.",
+  "faits": [
+    [
+      "Forme",
+      "38 vers mêlés (alexandrins, octosyllabes et vers courts)"
+    ],
+    [
+      "Livre",
+      "Livre VIII, fable 17"
+    ],
+    [
+      "Recueil",
+      "Fables de La Fontaine, second recueil (livres VII à XI, publiés en 1678-1679)"
+    ],
+    [
+      "Morale",
+      "explicite, au début et à la fin (vers 1 et 38)"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Quelle est l’histoire de L’Âne et le Chien ?",
+      "texte": [
+        "La fable est encadrée par sa morale. Elle s’ouvre par « Il se faut entr’aider ; c’est la loi de nature » et se termine par « Je conclus qu’il faut qu’on s’entr’aide ». Entre les deux, une scène en deux temps : l’âne a manqué à la loi qu’il connaît, et le chien lui rend la pareille. Le narrateur est indulgent pour l’âne, qu’il décrit comme « bonne créature » : le texte dit qu’il « ne sais comme il y manqua ». La faute n’est pas un acte de méchanceté, mais un oubli commode."
+      ]
+    },
+    {
+      "titre": "Pourquoi l’âne refuse-t-il d’aider le chien ?",
+      "texte": [
+        "Les deux bêtes voyagent, « suivis d’un commun maître » qui s’est endormi. L’âne se met à paître dans un pré dont « l’herbe était fort à son gré ». Il n’y a « Point de chardons », mais il s’en passe : « Il ne faut pas toujours être si délicat ». Le chien, « mourant de faim », lui demande de se baisser pour qu’il atteigne le panier : « Cher compagnon, baisse-toi, je te prie ». L’âne ne répond pas. Le texte explique pourquoi : il « Craignit qu’en perdant un moment / Il ne perdît un coup de dent ». Puis, après avoir longtemps fait la sourde oreille, il conseille d’attendre le réveil du maître. Son refus se cache derrière un conseil plein de bon sens apparent."
+      ]
+    },
+    {
+      "titre": "Que fait le chien quand le loup arrive ?",
+      "texte": [
+        "La situation s’inverse avec l’arrivée d’un loup, « autre bête affamée ». L’âne « appelle aussitôt le chien à son secours ». Le chien lui renvoie presque mot pour mot ses propres paroles : « Ami, je te conseille / De fuir en attendant que ton maître s’éveille ». Il ajoute des encouragements ironiques : « détale vite, et cours », et si le loup l’atteint, « casse-lui la mâchoire ». Pendant ce « beau discours », le loup agit : « Seigneur loup étrangla le baudet sans remède ». Le parallélisme des deux répliques est le procédé central : l’égoïsme de l’âne revient contre lui, et le chien, en le raillant, n’est lui-même pas plus généreux."
+      ]
+    },
+    {
+      "titre": "Quelle leçon La Fontaine en tire-t-il ?",
+      "texte": [
+        "Le dernier vers, « Je conclus qu’il faut qu’on s’entr’aide », reprend le premier presque à l’identique, et la fable devient un exemple circulaire. Le narrateur ne punit pas un vice grandiose : il montre une petite lâcheté, celle de refuser un service pour garder son temps ou son repas, et son prix. La mort de l’âne n’est pas racontée avec cruauté, mais avec rapidité : le verbe « étrangla » est précis. L’entraide est présentée comme une règle de la vie commune, et sa rupture entraîne sa propre punition.",
+        "Le chien ne se venge pas par cruauté : il rend à l’âne la monnaie de sa pièce, avec les mêmes mots. Cette symétrie rend la leçon concrète : celui qui refuse un service ne peut pas en attendre un."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Maxime d’ouverture",
+      "citation": "Il se faut entr’aider ; c’est la loi de nature.",
+      "effet": "Le premier vers pose la règle que la fable illustre."
+    },
+    {
+      "procede": "Euphémisme ironique",
+      "citation": "Car il est bonne créature.",
+      "effet": "Le narrateur excuse l’âne par un jugement indulgent."
+    },
+    {
+      "procede": "Périphrase",
+      "citation": "le roussin d’Arcadie",
+      "effet": "L’âne reçoit un titre noble : la tournure prête à sourire."
+    },
+    {
+      "procede": "Parallélisme",
+      "citation": "Ami, je te conseille / De fuir en attendant que ton maître s’éveille",
+      "effet": "Le chien reprend les mots de l’âne, qui subit ce qu’il avait infligé."
+    },
+    {
+      "procede": "Ironie du conseil",
+      "citation": "casse-lui la mâchoire",
+      "effet": "Le chien invite l’âne à se défendre seul, ce qui dit l’abandon."
+    },
+    {
+      "procede": "Chute rapide",
+      "citation": "Seigneur loup étrangla le baudet sans remède.",
+      "effet": "Le récit s’achève sur la mort, sans commentaire."
+    },
+    {
+      "procede": "Reprise finale",
+      "citation": "Je conclus qu’il faut qu’on s’entr’aide.",
+      "effet": "La conclusion répond à la maxime d’ouverture."
+    }
+  ],
+  "morale": "Morale explicite au début et à la fin : « Il se faut entr’aider ; c’est la loi de nature » et « Je conclus qu’il faut qu’on s’entr’aide. »",
+  "faq": [
+    {
+      "q": "Quelle est la morale de L’Âne et le Chien ?",
+      "r": "La fable affirme au premier vers : « Il se faut entr’aider ; c’est la loi de nature ». Elle conclut de même, en montrant que l’âne, qui a refusé de se baisser pour le chien, est abandonné par lui face au loup."
+    },
+    {
+      "q": "Résume L’Âne et le Chien de La Fontaine.",
+      "r": "Un âne et un chien voyagent avec leur maître endormi. Le chien affamé demande à l’âne de se baisser pour atteindre le panier de pain, mais l’âne refuse. Quand un loup arrive, le chien refuse à son tour de le défendre et l’âne meurt."
+    },
+    {
+      "q": "L’Âne et le Chien est-il la même fable que L’Âne et le petit Chien ?",
+      "r": "Non. Ici, l’âne et le chien sont deux compagnons de voyage et le loup étrangle l’âne. Dans L’Âne et le petit Chien, c’est un autre récit, où un âne imite un petit chien pour avoir les caresses du maître."
+    }
+  ]
+}

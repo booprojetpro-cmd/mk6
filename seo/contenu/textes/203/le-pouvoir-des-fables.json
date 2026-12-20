@@ -1,0 +1,59 @@
+{
+  "recueil": 203,
+  "slug": "le-pouvoir-des-fables",
+  "titre": "Le Pouvoir des Fables",
+  "ordre": 149,
+  "type": "fable",
+  "section": "Livre VIII",
+  "reponse_directe": "Dédiée à M. de Barillon, ambassadeur, cette fable plaide pour la paix en Europe, puis raconte l’histoire d’un orateur athénien. Ignoré quand il parle du danger public, il capte l’attention en racontant Cérès, l’anguille et l’hirondelle. La Fontaine en conclut que tous nous aimons les histoires, même les plus enfantines.",
+  "faits": [
+    ["Forme", "70 vers mêlés (alexandrins, octosyllabes), rimes irrégulières"],
+    ["Livre", "Livre VIII, fable 4"],
+    ["Date", "Livre VIII publié en 1678"],
+    ["Structure", "une dédicace à M. de Barillon (vers 1 à 34), puis un récit sur Athènes (vers 35 à 65), puis une moralité (vers 66 à 70)"],
+    ["Morale", "explicite, à la fin : « il le faut amuser encor comme un enfant »"]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle Le Pouvoir des Fables ?",
+      "texte": [
+        "Le titre est une défense du genre. La fable contient une dédicace, une anecdote athénienne et une moralité, et chacune de ces parties dit la même chose : on retient mieux un récit qu’un discours. La Fontaine y parle de lui-même, de son livre et du public. Le poème est aussi l’un de ses textes les plus ouvertement politiques."
+      ]
+    },
+    {
+      "titre": "À qui s’adresse la dédicace ?",
+      "texte": [
+        "Le titre est suivi de « À M. DE BARILLON », qualifié d’« ambassadeur ». Le poète hésite d’abord : « La qualité d’ambassadeur / Peut-elle s’abaisser à des contes vulgaires ? ». Il pose l’opposition entre « les débats / Du lapin et de la belette » et les « autres affaires » du destinataire. Le propos se fait ensuite politique : « empêchez qu’on ne nous mette / Toute l’Europe sur les bras ». Il redoute « que l’Angleterre / Veuille que nos deux rois se lassent d’être amis ». Il demande : « N’est-il point encor temps que Louis se repose ? ». Il file la métaphore de l’Hercule : « Quel autre Hercule enfin ne se trouverait las / De combattre cette hydre ? ». Il promet à Barillon, si celui-ci apaise les cœurs, « cent moutons » : « c’est beaucoup / Pour un habitant du Parnasse »."
+      ]
+    },
+    {
+      "titre": "Que raconte l’histoire de l’orateur athénien ?",
+      "texte": [
+        "Le récit commence « Dans Athène autrefois, peuple vain et léger » : un orateur « voyant sa patrie en danger, / Courut à la tribune ». Il « parla fortement sur le commun salut », mais « On ne l’écoutait pas ». Il emploie alors « ces figures violentes / Qui savent exciter les âmes les plus lentes » : « Il fit parler les morts, tonna, dit ce qu’il put, / Le vent emporta tout ». Le peuple, appelé « L’animal aux têtes frivoles », regarde ailleurs, « À des combats d’enfants ». L’orateur « prit un autre tour » : « Cérès, commença-t-il, faisait voyage un jour / Avec l’anguille et l’hirondelle ». L’anguille et l’hirondelle traversent le fleuve en nageant et en volant. L’assemblée crie : « Et Cérès, que fit-elle ? ». L’orateur la reprend : « Quoi de contes d’enfants son peuple s’embarrasse ; / Et du péril qui le menace / Lui seul entre les Grecs il néglige l’effet ! / Que ne demandez-vous ce que Philippe fait ? ». L’assemblée est « Par l’apologue réveillée » et « Se donne entière à l’orateur »."
+      ]
+    },
+    {
+      "titre": "Quelle est la moralité finale ?",
+      "texte": [
+        "La Fontaine tire la leçon de l’anecdote : « Un trait de fable en eut l’honneur ». Il en généralise aussitôt la portée : « Nous sommes tous d’Athène en ce point ». Et il se met lui-même en cause : « Au moment que je fais cette moralité, / Si Peau-d’âne m’était conté, / J’y prendrais un plaisir extrême ». Le dernier couplet est une formule : « Le monde est vieux, dit-on : je le crois ; cependant / Il le faut amuser encor comme un enfant ». Le pouvoir de la fable est de capter l’attention même quand le sujet est sérieux. C’est la défense de sa propre pratique : la fable arrive là où les arguments échouent."
+      ]
+    }
+  ],
+  "procedes": [
+    {"procede": "Question rhétorique", "citation": "La qualité d’ambassadeur / Peut-elle s’abaisser à des contes vulgaires ?", "effet": "La Fontaine feint de douter de la valeur de ses fables pour mieux les offrir."},
+    {"procede": "Allusion mythologique", "citation": "Quel autre Hercule enfin ne se trouverait las", "effet": "Le roi Louis est comparé à Hercule combattant l’hydre, un combat toujours recommencé."},
+    {"procede": "Litote", "citation": "Je vous sacrifierai cent moutons : c’est beaucoup / Pour un habitant du Parnasse", "effet": "L’auteur se moque de sa pauvreté d’écrivain en offrant ce qu’il peut."},
+    {"procede": "Métaphore péjorative", "citation": "L’animal aux têtes frivoles", "effet": "Le peuple athénien devient un animal à plusieurs têtes, ce qui lie l’anecdote à la fable."},
+    {"procede": "Gradation oratoire", "citation": "Il fit parler les morts, tonna, dit ce qu’il put", "effet": "Les efforts de l’orateur sont énumérés pour montrer leur échec."},
+    {"procede": "Récit enchâssé", "citation": "Cérès, commença-t-il, faisait voyage un jour", "effet": "La fable dans la fable fait de l’apologue le moyen de reprendre l’attention."},
+    {"procede": "Discours direct", "citation": "Et Cérès, que fit-elle ?", "effet": "L’assemblée crie, ce qui prouve que l’histoire l’a captivée."},
+    {"procede": "Aveu personnel", "citation": "Si Peau-d’âne m’était conté, / J’y prendrais un plaisir extrême", "effet": "L’auteur s’inclut dans la leçon, avec humour."}
+  ],
+  "morale": "Explicite, à la fin : « Nous sommes tous d’Athène en ce point […] Le monde est vieux, dit-on : je le crois ; cependant / Il le faut amuser encor comme un enfant. »",
+  "faq": [
+    {"q": "Quelle est la morale du Pouvoir des Fables ?", "r": "Nous aimons tous les histoires, même quand elles sont enfantines : « Nous sommes tous d’Athène en ce point ». La Fontaine conclut que « Le monde est vieux » mais qu’« il le faut amuser encor comme un enfant ». La fable est donc un bon moyen de capter l’attention."},
+    {"q": "Quel est le résumé du Pouvoir des Fables ?", "r": "Après une dédicace à M. de Barillon, qui plaide pour la paix, La Fontaine raconte qu’un orateur athénien, ignoré malgré ses discours, capte son public en racontant Cérès, l’anguille et l’hirondelle, puis le ramène au danger public."},
+    {"q": "À qui est dédié Le Pouvoir des Fables ?", "r": "La fable est dédiée « À M. DE BARILLON », que le texte appelle « ambassadeur ». La Fontaine lui demande d’empêcher qu’on ne mette « toute l’Europe sur les bras » de la France, et de contribuer à la paix avec l’Angleterre."},
+    {"q": "Que signifie le pouvoir des fables ici ?", "r": "C’est la capacité d’un récit à retenir un public que les arguments laissent indifférent. L’orateur d’Athènes échoue avec ses figures violentes, puis réussit avec l’histoire de Cérès : l’assemblée, « Par l’apologue réveillée », se donne entière à lui."}
+  ]
+}

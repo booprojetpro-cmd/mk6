@@ -1,0 +1,79 @@
+{
+  "recueil": 203,
+  "slug": "la-genisse-la-chevre-et-la-brebis-en-societe-avec-le-lion",
+  "titre": "La Génisse, la Chèvre et la Brebis, en société avec le Lion",
+  "ordre": 6,
+  "type": "fable",
+  "section": "Livre I",
+  "reponse_directe": "Dans cette fable, la génisse, la chèvre et la brebis s’associent avec un lion pour partager gains et pertes. Quand la chèvre prend un cerf, le lion le divise en quatre parts et se les attribue toutes, par le seul « droit du plus fort ». L’association avec plus puissant que soi est donc trompeuse.",
+  "faits": [
+    ["Forme", "18 vers mêlés (alexandrins et octosyllabes)"],
+    ["Recueil", "Fables, livre I, fable 6"],
+    ["Date", "1668 (livres I à VI des Fables)"],
+    ["Morale", "implicite, portée par le discours du lion"]
+  ],
+  "explication": [
+    {
+      "titre": "Que raconte cette fable de société avec le lion ?",
+      "texte": [
+        "Au « temps jadis », trois animaux domestiques, « La génisse, la chèvre et leur sœur la brebis », s’associent avec « un fier lion, seigneur du voisinage ». Ils « mirent en commun le gain et le dommage ». Un jour, la chèvre prend un cerf dans ses filets (« les lacs ») et fait venir ses associés. Le lion compte sur ses griffes (« par ses ongles compta ») et déclare : « Nous sommes quatre à partager la proie. » La suite montre que le partage n’aura pas lieu."
+      ]
+    },
+    {
+      "titre": "Comment le lion justifie-t-il de tout prendre ?",
+      "texte": [
+        "Il découpe le cerf « en autant de parts » qu’il y a d’associés, ce qui donne une apparence d’égalité. Puis il réclame trois parts, avec un argument différent à chaque fois. La première part lui revient parce qu’il est le seigneur : « Elle doit être à moi, dit-il ; et la raison, / C’est que je m’appelle lion ». La raison est un simple nom, d’où la formule « À cela l’on n’a rien à dire ». La seconde lui échoit parce que « c’est le droit du plus fort ». La troisième est justifiée par sa vaillance : « Comme le plus vaillant, je prétends la troisième. » Pour la quatrième, il ne donne aucune raison et se contente de menacer : « Si quelqu’une de vous touche à la quatrième / Je l’étranglerai tout d’abord. »",
+        "La progression est nette : le lion passe d’une apparence de droit à la menace pure. Le verbe « prétends » dit qu’il ne se soucie plus d’avoir raison."
+      ]
+    },
+    {
+      "titre": "Quel sens donner à cette fable ?",
+      "texte": [
+        "La fable ne comporte pas de morale rédigée. Elle se termine sur la menace du lion, laissant le lecteur conclure. Les trois bêtes n’ont pas protesté : elles n’ont aucune force pour faire respecter le contrat. Le texte montre ainsi qu’une société entre inégaux ne profite qu’au plus puissant, même quand elle est « en commun ». Le détail « dit-on », au début, prend ses distances avec ce récit présenté comme ancien."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Énumération",
+      "citation": "La génisse, la chèvre et leur sœur la brebis",
+      "effet": "Trois animaux paisibles sont regroupés comme des égaux, face au lion."
+    },
+    {
+      "procede": "Antithèse",
+      "citation": "Avec un fier lion, seigneur du voisinage",
+      "effet": "Le lion est présenté d’emblée comme un seigneur, et non comme un associé."
+    },
+    {
+      "procede": "Tautologie",
+      "citation": "C’est que je m’appelle lion",
+      "effet": "La raison donnée est un simple nom, sans argument véritable."
+    },
+    {
+      "procede": "Sentence",
+      "citation": "Ce droit, vous le savez, c’est le droit du plus fort.",
+      "effet": "Le lion avoue que seule la force fonde son droit."
+    },
+    {
+      "procede": "Gradation",
+      "citation": "Comme le plus vaillant, je prétends la troisième.",
+      "effet": "Les raisons s’affaiblissent à mesure que les prétentions s’affirment."
+    },
+    {
+      "procede": "Menace",
+      "citation": "Je l’étranglerai tout d’abord.",
+      "effet": "La chute est une menace sans justification et laisse les trois bêtes sans réponse."
+    }
+  ],
+  "morale": "Aucune morale n’est écrite. Elle est implicite : le lion se sert par « le droit du plus fort », preuve qu’une société avec plus puissant que soi tourne au profit de ce dernier.",
+  "faq": [
+    {
+      "q": "Quelle est la morale de La Génisse, la Chèvre et la Brebis, en société avec le Lion ?",
+      "r": "La fable n’écrit pas de morale. Le lion partage le cerf en quatre et prend tout, au nom du « droit du plus fort ». Le texte laisse comprendre qu’on a tort de s’associer avec plus puissant que soi."
+    },
+    {
+      "q": "Comment le lion partage-t-il le cerf ?",
+      "r": "Il découpe le cerf en quatre parts et s’en attribue trois par ses titres : seigneur (« je m’appelle lion »), plus fort, plus vaillant. Il menace d’étrangler quiconque toucherait à la quatrième."
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "recueil": 203,
+  "slug": "lours-et-les-deux-compagnons",
+  "titre": "L’Ours et les deux Compagnons",
+  "ordre": 102,
+  "type": "fable",
+  "section": "Livre V",
+  "reponse_directe": "Dans L’Ours et les deux Compagnons, deux hommes pressés d’argent vendent la peau d’un ours qu’ils n’ont pas encore tué. L’ours paraît : l’un grimpe à un arbre, l’autre fait le mort. La bête s’éloigne. Le second rapporte alors la leçon que l’ours lui aurait glissée : ne vendre la peau de l’ours qu’une fois l’animal à terre.",
+  "faits": [
+    [
+      "Forme",
+      "38 vers mêlés (alexandrins et octosyllabes)"
+    ],
+    [
+      "Livre",
+      "Livre V, fable 20"
+    ],
+    [
+      "Date",
+      "1668 (livres I à VI du premier recueil)"
+    ],
+    [
+      "Morale",
+      "à la fin, dans la bouche du compagnon : « Il m’a dit qu’il ne faut jamais / Vendre la peau de l’ours qu’on ne l’ait mis par terre. »"
+    ],
+    [
+      "Personnages",
+      "les deux compagnons, le fourreur, l’ours"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle L’Ours et les deux Compagnons ?",
+      "texte": [
+        "Deux hommes « pressés d’argent » vendent à un fourreur « La peau d’un ours encor vivant ». Ils disent qu’ils le « tueraient bientôt », et le marchand prévoit déjà d’y faire fortune. Mais l’ours est vivant, et l’affaire tourne mal. La fable, de trente-huit vers, avance en trois temps : la vente imprudente, la rencontre avec l’ours, puis le retour des deux hommes, avec la réplique finale."
+      ]
+    },
+    {
+      "titre": "Que vendent-ils exactement ?",
+      "texte": [
+        "La vente d’un ours vivant est le défaut du début. La Fontaine détaille les arguments commerciaux : la peau « garantirait des froids les plus cuisants » et permettrait de « fourrer plutôt deux robes qu’une ». L’ours est même désigné comme « le roi des ours au compte de ces gens ». La précision « au compte de ces gens » rappelle que cette estimation est la leur seulement.",
+        "Le narrateur ajoute un trait d’ironie en rapprochant les deux hommes du personnage de Dindenaut : « Dindenaut prisait moins ses moutons qu’eux leur ours ». Les compagnons vantent un animal qui ne leur appartient pas encore, et le vers suivant précise : « Leur, à leur compte, et non à celui de la bête »."
+      ]
+    },
+    {
+      "titre": "Que se passe-t-il quand l’ours arrive ?",
+      "texte": [
+        "Le registre change en un vers : « Trouvent l’ours qui s’avance et vient vers eux au trot, / Voilà mes gens frappés comme d’un coup de foudre. » Le marché est abandonné : « D’intérêts contre l’ours, on n’en dit pas un mot. » Un compagnon « grimpe au faîte d’un arbre » ; l’autre, « plus froid que n’est un marbre », se couche et « fait le mort ». L’ours, qualifié de « sot », le retourne, flaire son haleine et conclut : « C’est, dit-il, un cadavre ; ôtons-nous, car il sent. » Le comique vient de la précaution de la bête, qui croit à la supercherie, puis se laisse tromper."
+      ]
+    },
+    {
+      "titre": "Quelle est la morale ?",
+      "texte": [
+        "Le compagnon de l’arbre demande : « Mais que t’a-t-il dit à l’oreille ? » L’autre répond que l’ours lui a dit « qu’il ne faut jamais / Vendre la peau de l’ours qu’on ne l’ait mis par terre ». La morale n’est donc pas un commentaire du narrateur : elle est confiée à l’ours, qui parle comme un maître donnant une leçon. Elle s’énonce comme un proverbe, utilisable en dehors du récit : on ne dispose pas d’un profit avant de l’avoir obtenu."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Ironie",
+      "citation": "Dindenaut prisait moins ses moutons qu’eux leur ours",
+      "effet": "La comparaison avec Dindenaut souligne leur emphase de marchands."
+    },
+    {
+      "procede": "Hyperbole commerciale",
+      "citation": "On en pourrait fourrer plutôt deux robes qu’une",
+      "effet": "Les compagnons exagèrent la valeur de la peau pour obtenir la vente."
+    },
+    {
+      "procede": "Comparaison",
+      "citation": "Voilà mes gens frappés comme d’un coup de foudre.",
+      "effet": "La frayeur est rendue par une image de choc soudain."
+    },
+    {
+      "procede": "Antithèse",
+      "citation": "L’autre, plus froid que n’est un marbre",
+      "effet": "L’homme est immobile de peur, ce qui prépare la ruse du faux mort."
+    },
+    {
+      "procede": "Comique de situation",
+      "citation": "Le tourne, le retourne, approche son museau",
+      "effet": "L’énumération de verbes met en scène l’ours qui examine le prétendu cadavre."
+    },
+    {
+      "procede": "Discours direct",
+      "citation": "C’est, dit-il, un cadavre ; ôtons-nous, car il sent.",
+      "effet": "L’ours est crédule et la chute est comique."
+    },
+    {
+      "procede": "Proverbe final",
+      "citation": "Vendre la peau de l’ours qu’on ne l’ait mis par terre.",
+      "effet": "La morale est confiée à l’ours lui-même."
+    }
+  ],
+  "morale": "La morale est explicite et placée à la fin, dans la bouche du compagnon qui rapporte les mots de l’ours : « Il m’a dit qu’il ne faut jamais / Vendre la peau de l’ours qu’on ne l’ait mis par terre. »",
+  "faq": [
+    {
+      "q": "Quelle est la morale de L’Ours et les deux Compagnons ?",
+      "r": "Elle est dite à la fin : « Il ne faut jamais / Vendre la peau de l’ours qu’on ne l’ait mis par terre. » Il ne faut pas disposer d’un gain avant de l’avoir obtenu."
+    },
+    {
+      "q": "Que signifie vendre la peau de l’ours avant de l’avoir tué ?",
+      "r": "L’expression proverbiale est au cœur de cette fable : elle désigne celui qui dispose d’un bénéfice dont il n’est pas encore sûr. Les deux compagnons ont déjà vendu la peau d’un ours qu’ils n’ont même pas rencontré."
+    },
+    {
+      "q": "Que fait l’ours quand il rencontre l’homme couché ?",
+      "r": "Il le retourne, approche son museau, flaire son haleine, puis juge que c’est un cadavre et s’éloigne dans la forêt. L’homme qui fait le mort s’en tire donc avec la peur."
+    },
+    {
+      "q": "Combien de vers compte L’Ours et les deux Compagnons ?",
+      "r": "La fable compte trente-huit vers mêlés. Les premiers vers racontent la vente et la rencontre avec l’ours, les derniers rapportent la conversation des deux compagnons et la leçon prêtée à l’ours."
+    }
+  ]
+}

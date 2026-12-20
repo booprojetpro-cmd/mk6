@@ -1,0 +1,57 @@
+{
+  "recueil": 203,
+  "slug": "avertissement-du-deuxieme-recueil-des-fables-de-la-fontaine",
+  "titre": "Avertissement du deuxième recueil des Fables de La Fontaine",
+  "ordre": 126,
+  "type": "fable",
+  "section": "Livre VI",
+  "reponse_directe": "Dans cet avertissement en prose, La Fontaine présente au public son « second recueil de fables ». Il explique avoir donné aux nouvelles fables « un air et un tour un peu différent », avec moins de traits familiers, et dit devoir la plupart de ses sujets à Pilpay, sage indien. Il signale aussi des fautes d’impression.",
+  "faits": [
+    ["Forme", "texte en prose, sans vers (une préface)"],
+    ["Place", "en tête du second recueil des Fables (Livres VII à XI)"],
+    ["Date", "second recueil publié en 1678-1679"],
+    ["Sources citées", "Pilpay, sage indien ; Ésope ; Locman"],
+    ["Morale", "aucune : c’est un avis au lecteur, non une fable"]
+  ],
+  "explication": [
+    {
+      "titre": "Que dit l’avertissement du deuxième recueil ?",
+      "texte": [
+        "Ce texte n’est ni une fable ni un poème : c’est un avis au lecteur, écrit en prose, qui ouvre le second recueil. Il commence sans détour : « Voici un second recueil de fables que je présente au public ». En quelques lignes, La Fontaine annonce un changement de manière, nomme ses sources et s’excuse d’une impression défectueuse."
+      ]
+    },
+    {
+      "titre": "Pourquoi les nouvelles fables sont-elles différentes des premières ?",
+      "texte": [
+        "L’auteur dit avoir donné à la plupart de ces fables « un air et un tour un peu différent » de celui des premières. Il avance deux raisons : « la différence des sujets » et le désir de « remplir de plus de variété » son ouvrage. La seconde est franche : un même ton, répété sur des centaines de vers, finirait par lasser.",
+        "Il précise ce qui change. Les « traits familiers » semés « avec assez d’abondance » dans les deux premières parties allaient bien aux inventions d’Ésope, mais conviennent moins aux sujets nouveaux, où il en use « plus sobrement ». Le motif donné est pratique : « le nombre de ces traits n’est pas infini ». La Fontaine a donc « cherché d’autres enrichissements » et « étendu davantage les circonstances de ces récits ». C’est la raison pour laquelle les fables du second recueil sont souvent plus longues et plus détaillées."
+      ]
+    },
+    {
+      "titre": "Quelles sources La Fontaine cite-t-il ?",
+      "texte": [
+        "Il refuse de justifier tous ses choix : le lecteur, dit-il, « le reconnaîtra lui-même ». Mais il tient à remercier : il doit « la plus grande partie » de ses derniers sujets à Pilpay, « sage indien ». Il ajoute que son livre « a été traduit en toutes les langues » et que, selon « les gens du pays », il est « fort ancien », peut-être antérieur à Ésope, « si ce n’est Ésope lui-même sous le nom du sage Locman ». La Fontaine rapporte ce que l’on dit, sans trancher. D’autres auteurs lui ont aussi fourni des « sujets assez heureux ». Il conclut son bilan par une formule modeste : il a mis dans ces deux parties « toute la diversité dont j’étais capable »."
+      ]
+    },
+    {
+      "titre": "Pourquoi parle-t-il de fautes d’impression ?",
+      "texte": [
+        "Le dernier paragraphe change de ton. Il s’est « glissé quelques fautes dans l’impression » et l’auteur a fait faire « un errata », mais il le juge insuffisant : « de légers remèdes pour un défaut considérable ». Il demande donc à chaque lecteur de corriger les fautes à la main dans son exemplaire, « pour les deux premières parties » comme pour « les dernières ». Ce détail rappelle que le livre est alors un objet imprimé fragile, et que l’auteur tient à voir ses vers lus tels qu’il les a écrits."
+      ]
+    }
+  ],
+  "procedes": [
+    {"procede": "Adresse au public", "citation": "Voici un second recueil de fables que je présente au public", "effet": "L’ouverture annonce l’objet du texte avec simplicité et situe la suite du recueil."},
+    {"procede": "Aveu de changement", "citation": "un air et un tour un peu différent", "effet": "L’auteur prévient le lecteur que son style a évolué."},
+    {"procede": "Justification pratique", "citation": "le nombre de ces traits n’est pas infini", "effet": "La Fontaine explique la sobriété nouvelle par une raison d’artisan, sans emphase."},
+    {"procede": "Hommage rendu", "citation": "j’en dois la plus grande partie à Pilpay, sage indien", "effet": "Il reconnaît sa dette et nomme sa principale source."},
+    {"procede": "Prudence de l’énonciation", "citation": "Les gens du pays le croient fort ancien", "effet": "Il rapporte une opinion sans la garantir."},
+    {"procede": "Euphémisme", "citation": "de légers remèdes pour un défaut considérable", "effet": "L’auteur juge sévèrement son errata et en montre l’insuffisance."}
+  ],
+  "morale": "Aucune morale : c’est une préface en prose. Le texte contient seulement un conseil pratique au lecteur : faire corriger les fautes à la main dans son exemplaire.",
+  "faq": [
+    {"q": "Qu’explique La Fontaine dans l’avertissement du deuxième recueil ?", "r": "Il annonce que les nouvelles fables ont « un air et un tour un peu différent » des premières, avec moins de traits familiers et plus de circonstances. Il remercie Pilpay, sage indien, pour la plupart de ses sujets, et signale des fautes d’impression."},
+    {"q": "Qui est Pilpay dans l’avertissement ?", "r": "Pilpay est présenté par La Fontaine comme un « sage indien » dont le livre « a été traduit en toutes les langues ». L’auteur lui doit « la plus grande partie » des derniers sujets du recueil, qu’il ne détaille pas."},
+    {"q": "Pourquoi La Fontaine mentionne-t-il un errata ?", "r": "Des fautes se sont glissées dans l’impression. L’auteur a fait faire un errata, mais le juge insuffisant, et il demande à chaque lecteur de corriger son exemplaire à la main, pour les deux premières parties comme pour les dernières."}
+  ]
+}

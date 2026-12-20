@@ -1,0 +1,110 @@
+{
+  "recueil": 203,
+  "slug": "lastrologue-qui-se-laisse-tomber-dans-un-puits",
+  "titre": "L’Astrologue qui se laisse tomber dans un puits",
+  "ordre": 35,
+  "type": "fable",
+  "section": "Livre II",
+  "reponse_directe": "Un astrologue tombe dans un puits à force de regarder les étoiles, et on se moque de lui : comment lire dans le ciel quand on ne voit pas à ses pieds ? La Fontaine profite de l’anecdote pour attaquer l’astrologie, qu’il juge mensongère, et ceux qui rêvent au lieu de voir le danger.",
+  "faits": [
+    [
+      "Forme",
+      "48 vers mêlés (alexandrins et octosyllabes), la plupart en rimes plates"
+    ],
+    [
+      "Livre",
+      "Livre II, fable 13"
+    ],
+    [
+      "Publication",
+      "1668 (livres I à VI du premier recueil)"
+    ],
+    [
+      "Structure",
+      "un court récit au début, un long développement du fabuliste, puis retour à l’histoire"
+    ],
+    [
+      "Morale",
+      "à la fin (derniers vers)"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle cette fable ?",
+      "texte": [
+        "Le récit tient en quatre vers : « Un astrologue un jour se laissa choir / Au fond d’un puits. » On lui dit : « Pauvre bête, / Tandis qu’à peine à tes pieds tu peux voir, / Penses-tu lire au-dessus de ta tête ? » L’opposition entre « à tes pieds » et « au-dessus de ta tête » résume l’anecdote : celui qui prétend lire le ciel ne voit pas où il marche. Le reste du texte est un commentaire où La Fontaine prend la parole en son nom."
+      ]
+    },
+    {
+      "titre": "Pourquoi La Fontaine critique-t-il l’astrologie ?",
+      "texte": [
+        "Le fabuliste généralise la leçon : l’aventure « Peut servir de leçon à la plupart des hommes ». Il dénonce l’envie de croire que « Qu’au livre du Destin les mortels peuvent lire ». Il explique ensuite que ce « livre » n’est que le hasard pour les Anciens et la « Providence » pour les modernes. Or, dit-il, « du hasard il n’est point de science ». Le raisonnement est serré : s’il y avait une science du hasard, on ne l’appellerait pas hasard.",
+        "Il refuse aussi l’utilité de la prédiction : à quoi bon « éviter des maux inévitables » ? Pire, annoncer des biens les gâterait d’avance, en les convertissant « en maux devant qu’ils soient venus ». Sa conclusion est tranchée : « C’est erreur, ou plutôt c’est crime de le croire »."
+      ]
+    },
+    {
+      "titre": "Que fait le ciel, selon La Fontaine ?",
+      "texte": [
+        "Il oppose à la divination une vision de l’ordre naturel : « Le firmament se meut, les astres font leurs cours », le soleil « nous luit tous les jours ». Les astres servent à « luire et d’éclairer », à « amener les saisons » et à « mûrir les semences ». Leur régularité, le « train toujours égal dont marche l’univers », ne répond pas au « sort toujours divers » des hommes. Le fabuliste s’adresse alors aux « faiseurs d’horoscope » et leur demande de quitter « les cours des princes de l’Europe »."
+      ]
+    },
+    {
+      "titre": "Quelle est la morale ?",
+      "texte": [
+        "Le conteur reconnaît lui-même qu’il s’est écarté : « Je m’emporte un peu trop : revenons à l’histoire ». Il achève par une double leçon : l’astrologue illustre « la vanité de son art mensonger » et, plus largement, « l’image de ceux qui bâillent aux chimères, / Cependant qu’ils sont en danger ». La fable vise donc aussi les rêveurs qui négligent leurs propres affaires."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Antithèse spatiale",
+      "citation": "Tandis qu’à peine à tes pieds tu peux voir",
+      "effet": "Le bas et le haut s’opposent pour ridiculiser l’astrologue."
+    },
+    {
+      "procede": "Question oratoire",
+      "citation": "Penses-tu lire au-dessus de ta tête ?",
+      "effet": "La moquerie est formulée comme un reproche et contient déjà la leçon."
+    },
+    {
+      "procede": "Intervention du narrateur",
+      "citation": "Je m’emporte un peu trop : revenons à l’histoire",
+      "effet": "Le fabuliste commente sa propre digression avec naturel."
+    },
+    {
+      "procede": "Raisonnement",
+      "citation": "Or, du hasard il n’est point de science",
+      "effet": "Le vers utilise le style de l’argumentation (« Or ») pour réfuter l’astrologie."
+    },
+    {
+      "procede": "Jugement tranché",
+      "citation": "C’est erreur, ou plutôt c’est crime de le croire.",
+      "effet": "L’auteur passe de l’erreur au crime : le ton devient grave."
+    },
+    {
+      "procede": "Apostrophe",
+      "citation": "Charlatans, faiseurs d’horoscope",
+      "effet": "Le fabuliste s’adresse directement aux astrologues de cour."
+    },
+    {
+      "procede": "Métaphore",
+      "citation": "ceux qui bâillent aux chimères",
+      "effet": "Rêver à des illusions revient à bâiller, c’est-à-dire à rester bouche ouverte sans rien voir."
+    }
+  ],
+  "morale": "« Outre la vanité de son art mensonger, / C’est l’image de ceux qui bâillent aux chimères, / Cependant qu’ils sont en danger, / Soit pour eux, soit pour leurs affaires. » Morale explicite, à la fin.",
+  "faq": [
+    {
+      "q": "Quelle est la morale de L’Astrologue qui se laisse tomber dans un puits ?",
+      "r": "L’astrologue est « l’image de ceux qui bâillent aux chimères, / Cependant qu’ils sont en danger ». La leçon est double : l’astrologie est un « art mensonger », et il ne faut pas rêver à l’avenir au point d’oublier les dangers présents."
+    },
+    {
+      "q": "Pourquoi l’astrologue tombe-t-il dans le puits ?",
+      "r": "Parce qu’il regarde le ciel au lieu de regarder où il marche. On lui répond : « Tandis qu’à peine à tes pieds tu peux voir, / Penses-tu lire au-dessus de ta tête ? »"
+    },
+    {
+      "q": "Que pense La Fontaine de l’astrologie ?",
+      "r": "Il la rejette : il n’existe pas de science du hasard, et prétendre lire le destin dans les étoiles est « erreur, ou plutôt [...] crime ». Il demande même aux « faiseurs d’horoscope » de quitter les cours des princes."
+    }
+  ]
+}

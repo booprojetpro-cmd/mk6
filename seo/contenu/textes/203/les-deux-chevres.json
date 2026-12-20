@@ -1,0 +1,101 @@
+{
+  "recueil": 203,
+  "slug": "les-deux-chevres",
+  "titre": "Les deux Chèvres",
+  "ordre": 221,
+  "type": "fable",
+  "section": "Livre XII, fable 5",
+  "reponse_directe": "Deux chèvres, parties chacune de leur côté, se rencontrent au milieu d’une planche jetée sur un ruisseau profond. Trop fières pour céder le passage, elles refusent de reculer et tombent toutes deux dans l’eau. La Fontaine y voit un accident courant sur le chemin de la fortune.",
+  "faits": [
+    [
+      "Forme",
+      "37 vers mêlés (alexandrins et octosyllabes, quelques vers très courts)"
+    ],
+    [
+      "Livre",
+      "Livre XII, fable 5"
+    ],
+    [
+      "Date",
+      "livre XII publié en 1694"
+    ],
+    [
+      "Morale",
+      "placée à la fin, en deux vers : l’accident n’est pas nouveau « Dans le chemin de la fortune »"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Que se passe-t-il dans Les deux Chèvres ?",
+      "texte": [
+        "Les chèvres ont « certain esprit de liberté » : après avoir brouté, elles cherchent « fortune » dans les lieux les moins fréquentés. Deux d’entre elles, venues de côtés opposés, s’avancent sur une planche qui sert de pont. Elle est si étroite que « Deux belettes à peine auraient passé de front ». Aucune ne veut reculer ; au milieu du pont, « Faute de reculer, leur chute fut commune » : elles tombent à l’eau."
+      ]
+    },
+    {
+      "titre": "Pourquoi La Fontaine parle-t-il de Louis le Grand et de Philippe Quatre ?",
+      "texte": [
+        "Au milieu du récit, le poète glisse une comparaison : « Je m’imagine voir, avec Louis le Grand, / Philippe Quatre qui s’avance / Dans l’île de la Conférence. » Les chèvres sont mises sur le même plan que deux souverains. Cet écart entre petit et grand produit un effet burlesque. Les noms donnés aux bêtes confirment le procédé : elles sont « ces dames », « ces amazones », « nos aventurières »."
+      ]
+    },
+    {
+      "titre": "Pourquoi les chèvres refusent-elles de céder ?",
+      "texte": [
+        "La cause est leur fierté : « Qui toutes deux étant fort fières, / Vers le milieu du pont ne se voulurent pas / L’une à l’autre céder. » Le narrateur ajoute une généalogie qui flatte leur orgueil : l’une descend de la chèvre « Dont Polyphème fit présent à Galatée », l’autre de « la chèvre Amalthée, / Par qui fut nourri Jupiter ». Ces références mythologiques rendent comique leur refus d’abaisser leur fierté sur une simple planche."
+      ]
+    },
+    {
+      "titre": "Quelle est la morale ?",
+      "texte": [
+        "La conclusion est un constat : « Cet accident n’est pas nouveau / Dans le chemin de la fortune. » Le mot « fortune » reprend le début du poème, où les chèvres cherchent « fortune ». Au sens de la fable, la vie ambitieuse est semée de rencontres où l’orgueil de deux rivaux les perd ensemble.",
+        "Le narrateur parle comme un chroniqueur : il cite « à ce que dit l’histoire » une généalogie, rapproche la scène de deux rois, puis revient à une chute de quelques secondes. Ce décalage entre l’habillage solennel et la banalité de l’accident fait tout le charme de la fable."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Personnification",
+      "citation": "c’est où ces dames vont promener leurs caprices",
+      "effet": "Les chèvres sont traitées comme des dames de la haute société."
+    },
+    {
+      "procede": "Hyperbole",
+      "citation": "Deux belettes à peine auraient passé de front",
+      "effet": "L’image souligne l’étroitesse du passage."
+    },
+    {
+      "procede": "Comparaison historique",
+      "citation": "Je m’imagine voir, avec Louis le Grand, / Philippe Quatre qui s’avance",
+      "effet": "Le rapprochement entre bêtes et monarques donne un ton burlesque."
+    },
+    {
+      "procede": "Allusion mythologique",
+      "citation": "Dont Polyphème fit présent à Galatée",
+      "effet": "L’ascendance noble des chèvres justifie leur orgueil."
+    },
+    {
+      "procede": "Rythme",
+      "citation": "Toutes deux tombèrent dans l’eau",
+      "effet": "Le vers court, après les vers longs de l’avancée, imite la chute."
+    },
+    {
+      "procede": "Morale-sentence",
+      "citation": "Cet accident n’est pas nouveau / Dans le chemin de la fortune",
+      "effet": "La conclusion généralise l’anecdote à la vie ambitieuse."
+    }
+  ],
+  "morale": "La morale est placée à la fin du texte, sous la forme d’un constat : « Cet accident n’est pas nouveau / Dans le chemin de la fortune. » Les orgueilleux qui refusent de céder ne gagnent rien et chutent ensemble.",
+  "faq": [
+    {
+      "q": "Quelle est la morale des deux Chèvres ?",
+      "r": "Le texte dit : « Cet accident n’est pas nouveau / Dans le chemin de la fortune. » Deux orgueilleux qui refusent de céder se perdent tous les deux, comme les chèvres tombées de la planche."
+    },
+    {
+      "q": "Qui sont les deux chèvres de la fable ?",
+      "r": "Elles ne portent pas de nom, mais l’une se réclame de la chèvre offerte par Polyphème à Galatée, l’autre d’Amalthée, la chèvre qui nourrit Jupiter. Leur fierté vient de cette ascendance mythologique."
+    },
+    {
+      "q": "Quel est le sens de la comparaison avec Louis le Grand et Philippe Quatre ?",
+      "r": "La Fontaine rapproche la rencontre des chèvres de celle de deux souverains dans l’île de la Conférence. Le rapprochement est comique, mais il suggère que l’orgueil des grands ressemble à celui des bêtes."
+    }
+  ]
+}

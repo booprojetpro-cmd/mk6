@@ -1,0 +1,81 @@
+{
+  "recueil": 203,
+  "slug": "le-loup-plaidant-contre-le-renard-par-devant-le-singe",
+  "titre": "Le Loup plaidant contre le Renard par-devant le Singe",
+  "ordre": 25,
+  "type": "fable",
+  "section": "Livre II",
+  "reponse_directe": "Dans cette fable, un loup accuse un renard de l’avoir volé. Les deux plaident devant le singe, qui, lassé de leur malice, les condamne tous deux : le loup se plaint sans avoir rien perdu et le renard a pris ce qu’on lui reproche. Le juge pense qu’on ne se trompe guère en condamnant un pervers.",
+  "faits": [
+    ["Forme", "17 vers mêlés (alexandrins et octosyllabes), suivis d’une note en prose de La Fontaine"],
+    ["Recueil", "Fables, livre II, fable 3"],
+    ["Date", "1668 (livres I à VI des Fables)"],
+    ["Personnages", "un loup, un renard, le singe (le juge)"],
+    ["Morale", "explicite, dans les deux derniers vers, énoncée par le juge"]
+  ],
+  "explication": [
+    {
+      "titre": "Que se passe-t-il devant le singe ?",
+      "texte": [
+        "« Un loup disait que l’on l’avait volé : / Un renard, son voisin, d’assez mauvaise vie, / Pour ce prétendu vol par lui fut appelé. » L’affaire est portée « Devant le singe », et les deux parties plaident elles-mêmes, « Non point par avocats, mais par chaque partie ». Le débat devient confus : la déesse de la justice, « Thémis », n’avait jamais eu de cause plus « embrouillée » (« à fait plus embrouillé »). Le juge « suait en son lit de justice »."
+      ]
+    },
+    {
+      "titre": "Comment le singe rend-il son jugement ?",
+      "texte": [
+        "Après des échanges vifs (« contesté, / Répliqué, crié, tempesté »), « Le juge, instruit de leur malice, / Leur dit : Je vous connais de longtemps, mes amis ». Il ne se prononce pas sur les faits : il juge les personnes. Il lance : « Et tous deux vous paierez l’amende : / Car toi, loup, tu te plains, quoiqu’on ne t’ait rien pris ; / Et toi, renard, as pris ce que l’on te demande. »",
+        "Le jugement est absurde en apparence : le loup est condamné parce qu’il se plaint sans cause, le renard parce qu’il a pris. Mais les deux ne sont pas honnêtes. Le singe sait que l’un est un menteur et l’autre un voleur : sa réponse tient lieu de verdict global. Le ton est familier, sans pitié (« mes amis »)."
+      ]
+    },
+    {
+      "titre": "Que veut dire la morale ?",
+      "texte": [
+        "Les deux derniers vers donnent le principe du juge : « Le juge prétendait qu’à tort et à travers, / On ne saurait manquer, condamnant un pervers. » Autrement dit, quand on condamne des gens malfaisants, on a peu de risque de se tromper, même si l’on ne s’appuie pas sur la preuve. La formule reste ambiguë : « prétendait » indique que ce n’est que l’avis du juge, pas celui de La Fontaine.",
+        "Dans une note finale, l’auteur reconnaît que certains jugent cette décision contradictoire et à censurer : il répond qu’il ne s’en est servi « qu’après Phèdre ». Il revendique ainsi une idée déjà présente chez cet auteur ancien et son effet de « bon mot »."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Récit introductif",
+      "citation": "Un loup disait que l’on l’avait volé",
+      "effet": "L’accusation est rapportée sans preuve, au style indirect, ce qui la rend douteuse."
+    },
+    {
+      "procede": "Allusion mythologique",
+      "citation": "Thémis n’avait point travaillé",
+      "effet": "La déesse de la justice n’avait jamais eu d’affaire aussi confuse."
+    },
+    {
+      "procede": "Accumulation",
+      "citation": "Répliqué, crié, tempesté",
+      "effet": "Les participes accumulés rendent le tumulte du procès."
+    },
+    {
+      "procede": "Ironie",
+      "citation": "Je vous connais de longtemps, mes amis",
+      "effet": "Le juge feint la familiarité pour condamner ceux qu’il connaît trop bien."
+    },
+    {
+      "procede": "Antithèse",
+      "citation": "Car toi, loup, tu te plains, quoiqu’on ne t’ait rien pris",
+      "effet": "Chaque plaideur est condamné pour un motif symétrique."
+    },
+    {
+      "procede": "Jugement paradoxal",
+      "citation": "On ne saurait manquer, condamnant un pervers.",
+      "effet": "Le juge justifie un verdict sans preuve par la nature des accusés."
+    }
+  ],
+  "morale": "Elle est explicite, dans les deux derniers vers, et attribuée au juge : « Le juge prétendait qu’à tort et à travers, / On ne saurait manquer, condamnant un pervers ».",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Loup plaidant contre le Renard par-devant le Singe ?",
+      "r": "Elle est portée par le juge : « Le juge prétendait qu’à tort et à travers, / On ne saurait manquer, condamnant un pervers. » Le singe condamne les deux plaideurs, qu’il sait malhonnêtes, sans s’occuper des preuves."
+    },
+    {
+      "q": "Pourquoi le singe condamne-t-il le loup et le renard ?",
+      "r": "Il dit au loup qu’il se plaint alors qu’« on ne t’ait rien pris », et au renard qu’il a « pris ce que l’on te demande ». Le singe les connaît « de longtemps » et les condamne tous les deux à l’amende."
+    }
+  ]
+}

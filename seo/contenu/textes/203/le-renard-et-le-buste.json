@@ -1,0 +1,109 @@
+{
+  "recueil": 203,
+  "slug": "le-renard-et-le-buste",
+  "titre": "Le Renard et le Buste",
+  "ordre": 74,
+  "type": "fable",
+  "section": "Livre IV",
+  "reponse_directe": "Dans Le Renard et le Buste, La Fontaine compare les grands aux masques de théâtre : l’apparence impressionne les sots, mais le renard, qui les examine à fond, découvre qu’ils sont creux. Devant un buste de héros plus grand que nature, il lance : « Belle tête, dit-il ; mais de cervelle point. »",
+  "faits": [
+    [
+      "Forme",
+      "12 vers mêlés (alexandrins et octosyllabes), rimes plates"
+    ],
+    [
+      "Livre",
+      "Livre IV, fable 14"
+    ],
+    [
+      "Publication",
+      "1668, premier recueil (livres I à VI)"
+    ],
+    [
+      "Morale",
+      "au début et à la fin : « Combien de grands seigneurs sont bustes en ce point ! »"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle Le Renard et le Buste ?",
+      "texte": [
+        "La fable est une des plus brèves du recueil et la plus grande partie de ses vers est une réflexion. Elle commence par une affirmation sur les puissants : « Les grands, pour la plupart, sont masques de théâtre ». Un masque de théâtre est un visage grossi, destiné à être vu de loin : il impressionne sans rien contenir. La suite explique pourquoi cela marche : « Leur apparence impose au vulgaire idolâtre ». Le peuple adore ce qu’il voit."
+      ]
+    },
+    {
+      "titre": "Pourquoi le renard et l’âne jugent-ils différemment ?",
+      "texte": [
+        "Le poète oppose deux manières de regarder. L’âne « n’en sait juger que par ce qu’il en voit » : il s’arrête à la surface. Le renard, « au contraire, à fond les examine, / Les tourne de tous sens ». Le renard est ici un esprit critique, qui fait ce que l’âne ne fait pas : il tourne l’objet pour le regarder de côté, de dos, par-dessous. Quand il constate que « leur fait n’est que bonne mine », il applique aux grands le mot qu’un buste lui a inspiré."
+      ]
+    },
+    {
+      "titre": "Que dit le renard devant le buste ?",
+      "texte": [
+        "Le buste est « creux, et plus grand que nature » : deux traits qui disent la même chose, le volume sans le contenu. Le renard, « en louant l’effort de la sculpture », prononce le jugement : « Belle tête, dit-il ; mais de cervelle point. » Le vers est construit comme une balance. Avant le point-virgule, un compliment ; après, la critique, qui retire tout ce que la première moitié accordait. Le mot « cervelle » est le mot cru : il remplace « esprit » ou « jugement »."
+      ]
+    },
+    {
+      "titre": "Quelle est la morale du Renard et du Buste ?",
+      "texte": [
+        "La fable se clôt par une exclamation qui reprend le sujet : « Combien de grands seigneurs sont bustes en ce point ! » Le texte est ainsi encadré par deux jugements sur les grands, l’un général (les masques), l’autre sous forme de pointe (les bustes). La leçon n’est pas que tous les grands soient sots. Elle dit que l’éclat de leur rang ne prouve rien de leur valeur, et qu’il faut regarder à fond, comme le renard."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Métaphore théâtrale",
+      "citation": "Les grands, pour la plupart, sont masques de théâtre",
+      "effet": "Le masque grossit les traits sans contenu."
+    },
+    {
+      "procede": "Opposition de personnages",
+      "citation": "L’âne n’en sait juger que par ce qu’il en voit : / Le renard, au contraire",
+      "effet": "Deux manières de regarder organisent le début."
+    },
+    {
+      "procede": "Gradation du regard",
+      "citation": "à fond les examine, / Les tourne de tous sens",
+      "effet": "L’examen du renard est complet."
+    },
+    {
+      "procede": "Expression familière",
+      "citation": "leur fait n’est que bonne mine",
+      "effet": "Le tour populaire souligne que le prestige n’est qu’un air."
+    },
+    {
+      "procede": "Image concrète",
+      "citation": "C’était un buste creux, et plus grand que nature",
+      "effet": "Le buste devient l’image concrète du puissant creux."
+    },
+    {
+      "procede": "Mot d’esprit",
+      "citation": "Belle tête, dit-il ; mais de cervelle point.",
+      "effet": "Le vers se retourne sur lui-même et condamne ce qu’il loue."
+    },
+    {
+      "procede": "Exclamation",
+      "citation": "Combien de grands seigneurs sont bustes en ce point !",
+      "effet": "La pointe généralise le jugement du renard."
+    }
+  ],
+  "morale": "Morale explicite, au début et à la fin : « Les grands, pour la plupart, sont masques de théâtre » ; « Combien de grands seigneurs sont bustes en ce point ! »",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Renard et du Buste ?",
+      "r": "Les grands ne sont pas toujours ce qu’ils paraissent : leur apparence impose au peuple, mais, comme le buste, beaucoup sont creux. Le renard montre qu’il faut les examiner à fond pour en juger."
+    },
+    {
+      "q": "Que dit le renard au buste ?",
+      "r": "Il lui dit : « Belle tête, dit-il ; mais de cervelle point. » Il loue la sculpture, puis constate que la tête, creuse, n’a rien dedans."
+    },
+    {
+      "q": "Qui est l’âne dans Le Renard et le Buste ?",
+      "r": "L’âne illustre ceux qui jugent seulement par ce qu’ils voient, alors que le renard examine « à fond » et « de tous sens ». Il n’intervient que dans l’introduction."
+    },
+    {
+      "q": "Combien de vers compte cette fable ?",
+      "r": "Elle compte 12 vers mêlés. C’est l’une des plus courtes du livre IV, publié en 1668."
+    }
+  ]
+}

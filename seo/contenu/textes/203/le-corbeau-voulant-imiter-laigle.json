@@ -1,0 +1,100 @@
+{
+  "recueil": 203,
+  "slug": "le-corbeau-voulant-imiter-laigle",
+  "titre": "Le Corbeau voulant imiter l’Aigle",
+  "ordre": 38,
+  "type": "fable",
+  "section": "Livre II",
+  "reponse_directe": "Un corbeau voit un aigle enlever un mouton et veut l’imiter. Mais le mouton est trop lourd et sa laine emmêle les serres du corbeau : le berger l’attrape et l’offre à ses enfants. La morale : il faut se mesurer, et le petit ne doit pas faire comme le grand.",
+  "faits": [
+    [
+      "Forme",
+      "27 vers mêlés (alexandrins et octosyllabes)"
+    ],
+    [
+      "Livre",
+      "Livre II, fable 16"
+    ],
+    [
+      "Publication",
+      "1668 (livres I à VI du premier recueil)"
+    ],
+    [
+      "Morale",
+      "à la fin, dans les cinq derniers vers"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle Le Corbeau voulant imiter l’Aigle ?",
+      "texte": [
+        "Un corbeau, « témoin de l’affaire », voit « L’oiseau de Jupiter » emporter un mouton et décide « d’en faire autant ». Le narrateur précise tout de suite l’écart entre eux : il est « plus faible des reins, mais non pas moins glouton ». Le corbeau choisit « entre cent moutons le plus gras, le plus beau », se jette dessus, et se retrouve captif. La fable raconte un échec annoncé dès le premier vers : le verbe « voulut » indique que l’envie vient du spectacle, non d’un besoin, et le mouton choisi est « un vrai mouton de sacrifice », réservé « pour la bouche des dieux », ce qui ajoute à la faute une idée d’audace excessive."
+      ]
+    },
+    {
+      "titre": "Pourquoi le corbeau échoue-t-il ?",
+      "texte": [
+        "Il se trompe de deux manières. Il surestime ses forces : le mouton « Pesait plus qu’un fromage ». Il ne voit pas non plus le piège de la laine : elle est « d’une épaisseur extrême » et semblable à « la barbe de Polyphême », le géant à qui un fameux voyageur crève l’œil dans l’Odyssée. Cette comparaison épique grossit la difficulté. La toison « empêtra si bien les serres du corbeau » qu’il ne peut « faire retraite ».",
+        "Le corbeau parle aussi à sa proie, avec une fausse politesse : « Je ne sais qui fut ta nourrice ; / Mais ton corps me paraît en merveilleux état : / Tu me serviras de pâture. » Il se comporte en seigneur avant d’être capturé."
+      ]
+    },
+    {
+      "titre": "Quelle est la morale ?",
+      "texte": [
+        "La chute est la conséquence : le berger « l’encage bien et beau » et le « donne à ses enfants pour servir d’amusette ». Le fabuliste reprend alors avec cinq vers de leçon : « Il faut se mesurer ; la conséquence est nette ». Il vise ceux qui se prennent pour plus grands qu’ils ne sont : « Mal prend aux volereaux de faire les voleurs ». Suit un avertissement sur l’imitation : « L’exemple est un dangereux leurre ». Le dernier vers, « Où la guêpe a passé, le moucheron demeure », donne l’image d’un petit insecte pris là où un plus gros s’en sort."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Périphrase",
+      "citation": "L’oiseau de Jupiter",
+      "effet": "L’aigle est désigné par le dieu dont il est l’emblème : il est placé au sommet de la hiérarchie."
+    },
+    {
+      "procede": "Antithèse",
+      "citation": "Et plus faible des reins, mais non pas moins glouton",
+      "effet": "La faiblesse physique s’oppose à l’appétit sans limite."
+    },
+    {
+      "procede": "Discours direct",
+      "citation": "Tu me serviras de pâture",
+      "effet": "Le corbeau se parle à lui-même sur le ton d’un maître : il croit déjà tenir sa proie."
+    },
+    {
+      "procede": "Comparaison",
+      "citation": "Que la barbe de Polyphême",
+      "effet": "La laine du mouton est comparée à celle d’un géant de la légende : elle devient un obstacle."
+    },
+    {
+      "procede": "Chute comique",
+      "citation": "Le donne à ses enfants pour servir d’amusette",
+      "effet": "Le prédateur devient un jouet pour des enfants."
+    },
+    {
+      "procede": "Maxime",
+      "citation": "Il faut se mesurer",
+      "effet": "L’impératif moral est exprimé en quelques mots."
+    },
+    {
+      "procede": "Proverbe",
+      "citation": "Où la guêpe a passé, le moucheron demeure",
+      "effet": "Le dernier vers résume la fable en une image."
+    }
+  ],
+  "morale": "« Il faut se mesurer ; la conséquence est nette : / Mal prend aux volereaux de faire les voleurs. / L’exemple est un dangereux leurre : / Tous les mangeurs de gens ne sont pas grands seigneurs ; / Où la guêpe a passé, le moucheron demeure. » Morale explicite, à la fin.",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Corbeau voulant imiter l’Aigle ?",
+      "r": "Il faut connaître ses limites : « Il faut se mesurer ». Les petits ne doivent pas imiter les puissants, car ils en subissent les conséquences : « Mal prend aux volereaux de faire les voleurs »."
+    },
+    {
+      "q": "Pourquoi le corbeau est-il capturé ?",
+      "r": "Le mouton choisi est trop lourd et sa toison empêtre les serres du corbeau. Il ne peut plus s’envoler, et le berger le prend : « Le berger vient, le prend, l’encage bien et beau »."
+    },
+    {
+      "q": "Que signifie « Où la guêpe a passé, le moucheron demeure » ?",
+      "r": "Le vers dit qu’un insecte plus gros passe à travers une toile qui retient un plus petit. La force du grand ne se transmet pas à celui qui l’imite. C’est la dernière image de la fable."
+    }
+  ]
+}

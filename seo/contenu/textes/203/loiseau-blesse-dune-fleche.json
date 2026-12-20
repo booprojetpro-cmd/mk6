@@ -1,0 +1,84 @@
+{
+  "recueil": 203,
+  "slug": "loiseau-blesse-dune-fleche",
+  "titre": "L’Oiseau blessé d’une flèche",
+  "ordre": 28,
+  "type": "fable",
+  "section": "Livre II",
+  "reponse_directe": "Dans L’Oiseau blessé d’une flèche, un oiseau mortellement atteint déplore que les hommes se servent de ses propres plumes pour empenner les flèches qui le tuent. Il leur prédit un sort semblable : « Des enfants de Japet toujours une moitié / Fournira des armes à l’autre. » Les hommes s’arment les uns contre les autres.",
+  "faits": [
+    ["Forme", "10 vers, alexandrins et octosyllabes, en rimes plates puis croisées"],
+    ["Recueil", "Fables, livre II, fable 6"],
+    ["Date", "1668 (livres I à VI des Fables)"],
+    ["Personnage", "un oiseau mortellement atteint, qui s’adresse aux hommes"],
+    ["Morale", "explicite, dans les trois derniers vers, dite par l’oiseau"]
+  ],
+  "explication": [
+    {
+      "titre": "Que dit l’oiseau dans cette fable ?",
+      "texte": [
+        "La fable est l’une des plus brèves du livre II : dix vers. Elle ne raconte presque pas, elle donne la parole à la victime. L’oiseau est « Mortellement atteint d’une flèche empennée » et « déplorait sa triste destinée ». Il souffre « un surcroît de douleur » et se lamente : « Faut-il contribuer à son propre malheur ! » Ces mots font de lui un personnage qui constate une ironie cruelle."
+      ]
+    },
+    {
+      "titre": "Pourquoi l’oiseau a-t-il contribué à son propre malheur ?",
+      "texte": [
+        "Une flèche « empennée » porte des plumes à son extrémité, qui la stabilisent en vol. L’oiseau s’adresse aux hommes : « Cruels humains ! vous tirez de nos ailes / De quoi faire voler ces machines mortelles ! » La flèche qui le tue est donc équipée de plumes d’oiseau. Son propre corps entre dans l’arme. Le mot « machines » donne à la flèche une dimension technique et froide.",
+        "Le vocabulaire de l’oiseau est dur : « Cruels humains », « engeance sans pitié ». Il parle comme une victime qui retourne l’accusation. Le discours de l’oiseau avance en trois temps, qui correspondent aux trois groupes de vers : la plainte devant sa propre mort (vers 1 à 4), l’accusation contre l’homme (vers 5 et 6), puis la prédiction (vers 7 à 10). Dans ce dernier temps, le ton change : l’oiseau n’appelle plus à la pitié, il s’adresse aux hommes comme à des pairs menacés."
+      ]
+    },
+    {
+      "titre": "Quelle est la leçon pour les hommes ?",
+      "texte": [
+        "L’oiseau n’en reste pas à la plainte, il prévient : « Mais ne vous moquez point, engeance sans pitié ; / Souvent il vous arrive un sort comme le nôtre. » Les hommes ne sont pas à l’abri du même retournement. Les derniers vers le précisent : « Des enfants de Japet toujours une moitié / Fournira des armes à l’autre. » Les « enfants de Japet » désignent les humains, descendants du titan Japet dans la mythologie. Ils fabriquent eux-mêmes les armes qui servent à les détruire. La Fontaine ne nomme pas la guerre, il la fait deviner par ce parallèle entre l’animal et l’homme."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Participe détaché",
+      "citation": "Mortellement atteint d’une flèche empennée",
+      "effet": "Le premier vers pose l’état de l’oiseau dès l’ouverture."
+    },
+    {
+      "procede": "Exclamation",
+      "citation": "Faut-il contribuer à son propre malheur !",
+      "effet": "La plainte résume l’ironie de la situation."
+    },
+    {
+      "procede": "Apostrophe",
+      "citation": "Cruels humains !",
+      "effet": "L’oiseau s’adresse directement aux auteurs du tir."
+    },
+    {
+      "procede": "Métaphore",
+      "citation": "ces machines mortelles",
+      "effet": "La flèche est désignée comme un engin, ce qui accentue sa froideur."
+    },
+    {
+      "procede": "Insulte",
+      "citation": "engeance sans pitié",
+      "effet": "Le terme dénonce la cruauté des hommes, vue d’en bas."
+    },
+    {
+      "procede": "Allusion mythologique",
+      "citation": "Des enfants de Japet toujours une moitié",
+      "effet": "La périphrase désigne l’humanité entière et lui prédit un destin semblable."
+    }
+  ],
+  "morale": "Elle est explicite dans les derniers vers, dite par l’oiseau : « Des enfants de Japet toujours une moitié / Fournira des armes à l’autre ».",
+  "faq": [
+    {
+      "q": "Quelle est la morale de L’Oiseau blessé d’une flèche ?",
+      "r": "L’oiseau la formule : « Des enfants de Japet toujours une moitié / Fournira des armes à l’autre ». Les hommes fournissent les armes qui les détruisent entre eux, comme les plumes de l’oiseau équipent la flèche qui le tue."
+    },
+    {
+      "q": "Pourquoi l’oiseau dit-il « Faut-il contribuer à son propre malheur » ?",
+      "r": "Parce que la flèche qui l’a touché est empennée avec des plumes d’oiseau. Les hommes tirent « de nos ailes / De quoi faire voler ces machines mortelles ». L’oiseau aide donc à la fabrication de l’arme qui le tue."
+    },
+    {
+      "q": "Qui sont les enfants de Japet ?",
+      "r": "Dans la fable, ce sont les hommes. L’expression désigne les humains comme descendants de Japet, un titan de la mythologie grecque. L’oiseau leur dit que la moitié d’entre eux fournira des armes à l’autre."
+    }
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "recueil": 203,
+  "slug": "discours-a-monsieur-le-duc-de-la-rochefoucauld",
+  "titre": "Discours à Monsieur le Duc de La Rochefoucauld",
+  "ordre": 206,
+  "type": "fable",
+  "section": "Livre X",
+  "reponse_directe": "Dans ce discours, La Fontaine soutient que l’homme se conduit comme les animaux. Il le prouve par deux exemples : des lapins que la peur disperse et qui reviennent sous le fusil, et des chiens qui chassent les étrangers. Il termine en remerciant le duc de La Rochefoucauld, qui lui a donné le sujet.",
+  "faits": [
+    [
+      "Forme",
+      "70 vers mêlés (longueurs variées)"
+    ],
+    [
+      "Livre",
+      "Livre X, fable 15 (discours en vers adressé au duc de La Rochefoucauld)"
+    ],
+    [
+      "Date",
+      "Livres VII à XI publiés en 1678-1679"
+    ],
+    [
+      "Recueil",
+      "Fables de La Fontaine, second recueil"
+    ],
+    [
+      "Moralité",
+      "pas de moralité finale : une démonstration suivie d’un hommage"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle ce discours ?",
+      "texte": [
+        "Ce texte n’est pas une fable, mais un discours en vers qui en contient deux. Il commence à la première personne : « Je me suis souvent dit, voyant de quelle sorte / L’homme agit, et qu’il se comporte / En mille occasions, comme les animaux ». La Fontaine pose une thèse : « Le roi de ces gens-là n’a pas moins de défauts / Que ses sujets », c’est-à-dire que l’homme, roi des animaux, a les mêmes défauts qu’eux. Il annonce : « Je vais prouver ce que je dis. »"
+      ]
+    },
+    {
+      "titre": "Que prouve l’histoire des lapins ?",
+      "texte": [
+        "Le poète se met en scène en chasseur. Il guette « À l’heure de l’affût », grimpe « sur un arbre » et, « nouveau Jupiter du haut de cet olympe », il « foudroie à discrétion / Un lapin ». La comparaison avec le maître des dieux donne un ton comique à la scène. Les autres lapins fuient, car ils « S’égayaient, et de thym parfumaient leur banquet » juste avant. Ils se réfugient dans « la souterraine cité ».",
+        "Mais « le danger s’oublie, et cette peur si grande / S’évanouit bientôt : je revois les lapins, / Plus gais qu’auparavant, revenir sous mes mains ». La Fontaine retourne la remarque contre ses lecteurs : « Ne reconnaît-on pas en cela les humains ? » Ils touchent le port, puis « vont hasarder encor / Même vent, même naufrage : / Vrais lapins, on les revoit / Sous les mains de la Fortune ». Les humains oublient les leçons du malheur."
+      ]
+    },
+    {
+      "titre": "Pourquoi cite-t-il l’exemple des chiens ?",
+      "texte": [
+        "Le second exemple est « une chose commune » : quand des chiens étrangers traversent un territoire, « Les chiens du lieu, n’ayant en tête / Qu’un intérêt de gueule, à cris, à coups de dent / Vous accompagnent ces passants / Jusqu’aux confins du territoire ». La Fontaine généralise : « Un intérêt de biens, de grandeur et de gloire, / Aux gouverneurs d’États, à certains courtisans » fait « tout autant faire ». Il ajoute que la coquette et l’auteur agissent de même : « Malheur à l’écrivain nouveau ! »",
+        "Le poète s’arrête vite : « les ouvrages les plus courts / Sont toujours les meilleurs ». Il faut laisser « Dans les plus beaux sujets quelque chose à penser ». Il termine par un hommage au duc, dont il évoque la « modestie » : « Permettez-moi du moins d’apprendre à tout le monde / Que vous m’avez donné le sujet de ces vers. »"
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Thèse du poème",
+      "citation": "L’homme agit, et qu’il se comporte / En mille occasions, comme les animaux",
+      "effet": "La démonstration commence par une affirmation qui sera prouvée."
+    },
+    {
+      "procede": "Parodie héroïque",
+      "citation": "Et nouveau Jupiter du haut de cet olympe",
+      "effet": "Le chasseur sur son arbre se compare au maître des dieux."
+    },
+    {
+      "procede": "Description vive",
+      "citation": "L’œil éveillé, l’oreille au guet",
+      "effet": "Les lapins sont décrits par leurs attitudes de vigilance."
+    },
+    {
+      "procede": "Comparaison filée",
+      "citation": "Qu’ils vont hasarder encor / Même vent, même naufrage",
+      "effet": "L’image du port et du naufrage évoque les hommes qui retournent au danger."
+    },
+    {
+      "procede": "Question rhétorique",
+      "citation": "Ne reconnaît-on pas en cela les humains ?",
+      "effet": "Le poète pousse le lecteur à reconnaître sa propre conduite."
+    },
+    {
+      "procede": "Généralisation",
+      "citation": "On nous voit tous, pour l’ordinaire, / Piller le survenant",
+      "effet": "Le « nous » inclut le poète et son lecteur dans la critique."
+    },
+    {
+      "procede": "Maxime d’art",
+      "citation": "les ouvrages les plus courts / Sont toujours les meilleurs",
+      "effet": "Le poète justifie sa brièveté par un principe d’esthétique."
+    },
+    {
+      "procede": "Hommage",
+      "citation": "Que vous m’avez donné le sujet de ces vers",
+      "effet": "Le dernier vers remercie le dédicataire."
+    }
+  ],
+  "morale": "Pas de morale à proprement parler : La Fontaine conclut que les hommes agissent comme les animaux et remercie le duc de lui avoir donné le sujet.",
+  "faq": [
+    {
+      "q": "À qui s’adresse le Discours à Monsieur le Duc de La Rochefoucauld ?",
+      "r": "À François de La Rochefoucauld, désigné par son titre de duc, qui est aussi l’auteur des Maximes. Le poète le remercie à la fin d’avoir « donné le sujet de ces vers », et vante sa modestie."
+    },
+    {
+      "q": "Quelle est la thèse du discours ?",
+      "r": "La Fontaine affirme que l’homme se comporte « comme les animaux ». Il le démontre par deux exemples : les lapins qui oublient leur peur et reviennent, et les chiens qui chassent ensemble les étrangers."
+    }
+  ]
+}

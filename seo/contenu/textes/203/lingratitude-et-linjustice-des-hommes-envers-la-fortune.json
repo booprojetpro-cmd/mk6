@@ -1,0 +1,57 @@
+{
+  "recueil": 203,
+  "slug": "lingratitude-et-linjustice-des-hommes-envers-la-fortune",
+  "titre": "L’ingratitude et l’injustice des hommes envers la Fortune",
+  "ordre": 141,
+  "type": "fable",
+  "section": "Livre VII",
+  "reponse_directe": "Un négociant s’enrichit grâce au commerce maritime et attribue sa réussite à son seul talent. Il risque tout, perd sa fortune et accuse alors le sort. La morale : chacun impute son bonheur à son industrie et ses échecs à la Fortune, car « on a toujours raison, le Destin toujours tort ».",
+  "faits": [
+    ["Forme", "46 vers mêlés (alexandrins, octosyllabes), rimes irrégulières"],
+    ["Livre", "Livre VII, fable 14"],
+    ["Date", "Livre VII publié en 1678"],
+    ["Morale", "explicite, à la fin (vers 39 à 46)"],
+    ["Personnage", "un trafiquant sur mer, et son ami"]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle cette fable ?",
+      "texte": [
+        "La fable raconte l’ascension et la chute d’un marchand. Elle suit trois temps : la réussite, la vantardise et la ruine. Le titre indique déjà le sujet : les hommes se montrent « ingrats » avec la Fortune quand elle les favorise et « injustes » quand elle leur est contraire. Il n’y a pas ici d’animaux : ce sont des hommes, et le sujet est une fable de la vie ordinaire."
+      ]
+    },
+    {
+      "titre": "Comment le marchand s’enrichit-il ?",
+      "texte": [
+        "Le premier vers pose la cause : « Un trafiquant sur mer, par bonheur, s’enrichit ». Les dangers de la mer l’épargnent : « Gouffre, banc, ni rocher, n’exigea de péage / D’aucun de ses ballots ». Les divinités n’ont pas pris leur part : « Atropos et Neptune / Recueillirent leurs droits » sur ses compagnons, « tandis que la Fortune / Prenait soin d’amener son marchand à bon port ». Les affaires vont bien : il vend « son tabac, son sucre, sa cannelle », et « il plut dans son escarcelle ». Il mène alors un grand train : « chiens, chevaux, et carrosses ; / Ses jours de jeûne étaient des noces ». Un ami lui demande d’où vient cette aisance : « Et d’où me viendrait-il que de mon savoir-faire ? »."
+      ]
+    },
+    {
+      "titre": "Pourquoi perd-il sa fortune ?",
+      "texte": [
+        "Le marchand se croit habile : « Le profit lui semblant une fort douce chose, / Il risqua de nouveau le gain qu’il avait fait ». Cette fois, les événements tournent mal : « Un vaisseau mal frété périt au premier vent ; / Un autre, mal pourvu des armes nécessaires, / Fut enlevé par les corsaires ». Le texte attribue ces revers à une cause précise : « Son imprudence en fut la cause ». Il perd aussi par ses dépenses : « Mis beaucoup en plaisirs, en bâtiments beaucoup, / Il devint pauvre tout d’un coup ». Quand l’ami lui demande d’où vient le malheur, il répond : « De la Fortune, hélas ! ». L’ami l’invite à la sagesse : « s’il ne lui plaît pas / Que vous soyez heureux, tout au moins soyez sage »."
+      ]
+    },
+    {
+      "titre": "Quelle leçon La Fontaine en tire-t-il ?",
+      "texte": [
+        "Le narrateur se montre sceptique : « Je ne sais s’il crut ce conseil ». Il généralise : « chacun impute, en cas pareil, / Son bonheur à son industrie ». Dans l’échec, c’est l’inverse : « Nous disons injures au Sort ». Les deux derniers vers résument tout : « Le bien, nous le faisons ; le mal, c’est la Fortune : / On a toujours raison, le Destin toujours tort ». L’antithèse entre « raison » et « tort » prend le ton d’un constat amer. La Fontaine ne dit pas que le sort soit seul responsable ; il remarque seulement que l’homme s’arrange pour que la faute ne lui revienne jamais."
+      ]
+    }
+  ],
+  "procedes": [
+    {"procede": "Mythologie", "citation": "Sur tous ses compagnons Atropos et Neptune", "effet": "Les divinités de la mort et de la mer figurent les dangers évités par le marchand."},
+    {"procede": "Hyperbole", "citation": "Bref, il plut dans son escarcelle", "effet": "L’image d’une pluie d’argent traduit une chance excessive."},
+    {"procede": "Contraste", "citation": "Ses jours de jeûne étaient des noces", "effet": "Le luxe du marchand va jusqu’à transformer l’abstinence en fête."},
+    {"procede": "Discours direct vaniteux", "citation": "Je n’en dois rien qu’à moi, qu’à mes soins", "effet": "La triple mention de « moi » exprime l’orgueil du marchand."},
+    {"procede": "Gradation des désastres", "citation": "Un vaisseau mal frété périt au premier vent", "effet": "Les trois navires perdus sont énumérés avec précision et sans pitié."},
+    {"procede": "Conseil de l’ami", "citation": "tout au moins soyez sage", "effet": "Le dernier mot du dialogue prépare la leçon de morale."},
+    {"procede": "Antithèse finale", "citation": "On a toujours raison, le Destin toujours tort", "effet": "L’opposition résume l’injustice envers la Fortune."}
+  ],
+  "morale": "Explicite, à la fin : « chacun impute, en cas pareil, / Son bonheur à son industrie ; / Et si de quelque échec notre faute est suivie, / Nous disons injures au Sort […] Le bien, nous le faisons ; le mal, c’est la Fortune : / On a toujours raison, le Destin toujours tort. »",
+  "faq": [
+    {"q": "Quelle est la morale de cette fable ?", "r": "Les hommes s’attribuent leurs succès et rejettent leurs échecs sur le sort : « Le bien, nous le faisons ; le mal, c’est la Fortune : / On a toujours raison, le Destin toujours tort ». C’est ce que le titre appelle ingratitude et injustice."},
+    {"q": "Quel est le résumé de L’ingratitude et l’injustice des hommes envers la Fortune ?", "r": "Un marchand s’enrichit par la mer, croit devoir tout à son savoir-faire, risque sa fortune et la perd par imprudence. Il accuse alors la Fortune, et son ami lui conseille de rester sage. La Fontaine en déduit que l’homme s’attribue seul ses succès."},
+    {"q": "Pourquoi le marchand est-il ruiné ?", "r": "Il risque de nouveau son gain : un vaisseau périt, un autre est pris par des corsaires, un troisième ne trouve pas d’acheteurs. Il a aussi dépensé « en plaisirs » et « en bâtiments ». Le texte dit que « son imprudence en fut la cause »."}
+  ]
+}

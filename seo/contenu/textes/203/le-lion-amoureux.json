@@ -1,0 +1,124 @@
+{
+  "recueil": 203,
+  "slug": "le-lion-amoureux",
+  "titre": "Le Lion amoureux",
+  "ordre": 61,
+  "type": "fable",
+  "section": "Livre IV",
+  "reponse_directe": "Un lion amoureux d’une bergère demande sa main. Le père, qui n’ose refuser, lui demande de se laisser rogner les griffes et limer les dents pour ne pas blesser sa fille. Aveuglé par l’amour, le lion accepte, puis on lâche les chiens sur lui. La Fontaine conclut : Amour, quand tu nous tiens, adieu prudence.",
+  "faits": [
+    [
+      "Forme",
+      "60 vers mêlés, en grande partie des octosyllabes, précédés d’un titre et d’une dédicace « À MADEMOISELLE DE SÉVIGNÉ »"
+    ],
+    [
+      "Livre",
+      "Livre IV, fable 1 (première fable du livre IV)"
+    ],
+    [
+      "Publication",
+      "1668 (livres I à VI du premier recueil)"
+    ],
+    [
+      "Morale",
+      "à la fin, sous forme d’apostrophe à l’Amour"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "À qui la fable est-elle adressée ?",
+      "texte": [
+        "La fable commence par une dédicace, « À MADEMOISELLE DE SÉVIGNÉ ». La Fontaine lui parle directement : « Sévigné, de qui les attraits / Servent aux Grâces de modèle ». Il joue avec la modestie : il demande si elle pourra « voir, sans vous épouvanter, / Un lion qu’Amour sut dompter ». Le prologue de dix-sept vers annonce déjà le sujet : « Amour est un étrange maître ! / Heureux qui peut ne le connaître / Que par récit, lui ni ses coups ! » Il ajoute que si « la vérité » peut offenser, « La fable au moins se peut souffrir ». Le récit commence ensuite : « Du temps que les bêtes parlaient », les lions voulaient « Être admis dans notre alliance », puisqu’ils avaient « courage, intelligence, / Et belle hure outre cela »."
+      ]
+    },
+    {
+      "titre": "Pourquoi le père n’ose-t-il pas refuser ?",
+      "texte": [
+        "Un lion « de haut parentage » rencontre une bergère « à son gré » et « la demande en mariage ». Le père aurait préféré « Quelque gendre un peu moins terrible ». Le dilemme est exposé en deux vers symétriques : « La donner lui semblait bien dur : / La refuser n’était pas sûr ». Il craint même qu’un refus ne provoque « Un mariage clandestin ». La Fontaine glisse un jeu de mots : « Fille se coiffe volontiers / D’amoureux à longue crinière ». Le verbe se coiffer veut dire s’enticher, et la « crinière » est celle du lion."
+      ]
+    },
+    {
+      "titre": "Quelle ruse le père emploie-t-il ?",
+      "texte": [
+        "Il ne dit pas non ; il propose des conditions qui désarment. Il commence par la douceur de la jeune fille : « Ma fille est délicate ; / Vos griffes la pourront blesser / Quand vous voudrez la caresser. » Puis il demande que l’on lui rogne les griffes et les dents. Chaque argument fait appel à l’intérêt du lion : « Vos baisers en seront moins rudes, / Et pour vous plus délicieux ». Le lion « consent à cela, / Tant son âme était aveuglée ! » Le narrateur le montre alors diminué : « Sans dents ni griffes le voilà, / Comme place démantelée ». La comparaison avec une forteresse dont on a rasé les remparts dit sa vulnérabilité."
+      ]
+    },
+    {
+      "titre": "Quelle est la morale du Lion amoureux ?",
+      "texte": [
+        "Le dénouement est rapide et cruel : « On lâcha sur lui quelques chiens : / Il fit fort peu de résistance. » La litote « fort peu de résistance » dit que le lion, désarmé, ne se défend plus. Le narrateur s’exclame alors : « Amour ! Amour ! quand tu nous tiens, / On peut bien dire : Adieu prudence ! » L’apostrophe à l’Amour, répétée, boucle la fable commencée par la dédicace : le prologue parlait de l’Amour comme « étrange maître ». La leçon est que la passion fait perdre le sens du danger, même au plus fort."
+      ]
+    },
+    {
+      "titre": "Comment la fable est-elle construite ?",
+      "texte": [
+        "Les soixante vers se répartissent en quatre blocs inégaux. Le prologue adressé à la dédicataire occupe dix-sept vers. Huit vers installent ensuite l’époque et le sujet (« Du temps que les bêtes parlaient »). Le récit proprement dit en prend trente-trois, avec une grande part de dialogue du père. La morale n’occupe que les deux derniers vers, comme une exclamation. Cette progression donne à la fable l’allure d’un conte galant dont la fin est un coup de théâtre : le tout-puissant devient la victime de sa propre faiblesse."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Apostrophe",
+      "citation": "Sévigné, de qui les attraits",
+      "effet": "La Fontaine s’adresse directement à la dédicataire."
+    },
+    {
+      "procede": "Personnification",
+      "citation": "Amour est un étrange maître !",
+      "effet": "L’Amour est un maître qui agit sur les êtres."
+    },
+    {
+      "procede": "Dilemme",
+      "citation": "La donner lui semblait bien dur : / La refuser n’était pas sûr",
+      "effet": "Deux vers symétriques posent l’embarras du père."
+    },
+    {
+      "procede": "Jeu de mots",
+      "citation": "D’amoureux à longue crinière",
+      "effet": "Le verbe se coiffer et le mot « crinière » filent le motif du lion."
+    },
+    {
+      "procede": "Argument spécieux",
+      "citation": "Vos baisers en seront moins rudes",
+      "effet": "Le père présente la mutilation comme un avantage pour le lion."
+    },
+    {
+      "procede": "Comparaison",
+      "citation": "Comme place démantelée",
+      "effet": "Le lion désarmé est comparé à une forteresse sans remparts."
+    },
+    {
+      "procede": "Litote",
+      "citation": "Il fit fort peu de résistance.",
+      "effet": "L’expression atténuée traduit sa totale impuissance."
+    },
+    {
+      "procede": "Apostrophe finale",
+      "citation": "Amour ! Amour ! quand tu nous tiens",
+      "effet": "La morale est un cri qui répond au prologue."
+    }
+  ],
+  "morale": "« Amour ! Amour ! quand tu nous tiens, / On peut bien dire : Adieu prudence ! » Morale explicite, à la fin, sous forme d’apostrophe.",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Lion amoureux ?",
+      "r": "La passion fait perdre toute prudence : « Amour ! Amour ! quand tu nous tiens, / On peut bien dire : Adieu prudence ! » Le lion se laisse désarmer par amour et perd sa force."
+    },
+    {
+      "q": "Quel est le résumé du Lion amoureux ?",
+      "r": "Un lion demande une bergère en mariage. Le père, qui n’ose pas refuser, lui demande de se laisser couper les griffes et limer les dents. Le lion accepte. Désarmé, il est attaqué par des chiens et ne résiste presque pas."
+    },
+    {
+      "q": "À qui La Fontaine dédie-t-il cette fable ?",
+      "r": "Il la dédie à « MADEMOISELLE DE SÉVIGNÉ ». Il lui parle au début : « Sévigné, de qui les attraits / Servent aux Grâces de modèle »."
+    },
+    {
+      "q": "Pourquoi le père demande-t-il au lion de limer ses dents ?",
+      "r": "C’est un prétexte : il dit que la jeune fille est « délicate » et pourrait être blessée. En réalité, il veut priver le lion de ses armes pour s’en débarrasser sans le combattre."
+    },
+    {
+      "q": "Qui est le véritable danger pour le lion ?",
+      "r": "Le lion lui-même, par son aveuglement : il « consent à cela, / Tant son âme était aveuglée ! » Le père n’a qu’à lâcher les chiens, que le lion désarmé ne peut plus affronter."
+    }
+  ]
+}

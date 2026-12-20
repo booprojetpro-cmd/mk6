@@ -15,6 +15,7 @@ MOTS_PAGE, MOTS_MIN_LECTURE, MOTS_MIN_ECOUTE = 250, 230, 150
 
 # Durées réelles des livres audio (minutes), relevées sur les mp3 publiés (voir index.html / commits).
 AUDIO_MIN = {365: 170, 616: 50, 607: 65, 316: 62, 367: 59, 310: 79, 528: 89, 606: 60, 478: 58, 292: 40}
+SECTION_SEULE = {316: "Discours de la servitude volontaire"}  # 316 : + introduction, Mémoire de 1562, lettre
 EXCLUS = re.compile(r"^(\(début\)|notes?\b|note de l|préface de l.éditeur|introduction\b|avant-propos de l|notice|"
                     r"avertissement de l.éditeur|table\b|index\b|bibliographie|appendice|glossaire|errata|"
                     r"notes? du traducteur|vie de |essai sur la vie)", re.I)
@@ -44,9 +45,18 @@ def niveau_fr(L):
         if L >= seuil: return nom
     return "très difficile"
 
+def _cle(s):
+    s = unicodedata.normalize("NFD", s.lower())
+    return re.sub(r"[^a-z]", "", "".join(c for c in s if not unicodedata.combining(c)))
+
 def corps(d):
     ch = [c for c in d["chapitres"] if not EXCLUS.match(c["titre"].strip())]
     if not ch or sum(len(c["texte"]) for c in ch) < 0.3 * len(d["texte"]): ch = d["chapitres"]
+    # Volumes qui contiennent l'œuvre + d'autres textes : on ne compte que l'œuvre (liste vérifiée à la main).
+    seul = SECTION_SEULE.get(d.get("id"))
+    if seul:
+        x = [c for c in ch if _cle(c["titre"]).startswith(_cle(seul))]
+        if x: return x
     return ch
 
 def main():
@@ -78,6 +88,9 @@ def main():
             continue
         if pages_pdf < 25 and n < 5000 and b["category"] not in ("Poésie",):
             anomalies[i] = {"titre": b["title"], "pages_pdf": pages_pdf, "mots_extraits": n, "cause": "PDF très court : vérifier qu'il contient l'œuvre entière (aucun chiffre publié)"}
+            continue
+        if AUDIO_MIN.get(i) and n / AUDIO_MIN[i] > 260:
+            anomalies[i] = {"titre": b["title"], "pages_pdf": pages_pdf, "mots_extraits": n, "cause": "longueur incohérente avec la durée du livre audio : le PDF contient sans doute d'autres textes (aucun chiffre publié)"}
             continue
         phrases = max(1, len(re.findall(r"[.!?…]+(?=\s|$|»)", t)))
         syl = sum(syllabes(w) for w in words)

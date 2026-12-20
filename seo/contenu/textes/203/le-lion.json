@@ -1,0 +1,125 @@
+{
+  "recueil": 203,
+  "slug": "le-lion",
+  "titre": "Le Lion",
+  "ordre": 208,
+  "type": "fable",
+  "section": "Livre XI",
+  "reponse_directe": "Un lion naît près du royaume du sultan léopard. Le vizir renard conseille de s’en faire un ami ou de l’affaiblir avant qu’il grandisse. Le sultan dort ; le lionceau devient lion et les États voisins en souffrent. La fable avertit : qui laisse un pouvoir croître devra ensuite le ménager.",
+  "faits": [
+    [
+      "Forme",
+      "53 vers mêlés (longueurs variées)"
+    ],
+    [
+      "Livre",
+      "Livre XI, fable 1"
+    ],
+    [
+      "Date",
+      "Livres VII à XI publiés en 1678-1679"
+    ],
+    [
+      "Recueil",
+      "Fables de La Fontaine, second recueil"
+    ],
+    [
+      "Personnages",
+      "le sultan léopard, le renard (son vizir), le lion"
+    ],
+    [
+      "Moralité",
+      "dans les quatre derniers vers"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Que raconte Le Lion de La Fontaine ?",
+      "texte": [
+        "La fable commence comme un récit de cour. Un « Sultan léopard » possède « Force bœufs dans ses prés, force cerfs dans ses bois, / Force moutons parmi la plaine ». La répétition de « force » installe l’abondance. Un événement trouble cette sécurité : « Il naquit un lion dans la forêt prochaine. » Le sultan envoie des compliments, « Comme entre grands il se pratique », puis fait venir son « vizir le renard, / Vieux routier, et bon politique »."
+      ]
+    },
+    {
+      "titre": "Pourquoi le sultan sous-estime-t-il le lionceau ?",
+      "texte": [
+        "Le sultan raille : « Tu crains, ce lui dit-il, lionceau mon voisin : / Son père est mort ; que peut-il faire ? / Plains plutôt le pauvre orphelin. » Il pense que le jeune lion devra « beaucoup au Destin / S’il garde ce qu’il a, sans tenter de conquête ». Son jugement tient en une opinion de souverain content de lui. Le renard n’est pas dupe : « Tels orphelins, seigneur, ne me font point pitié ».",
+        "Le conseil du renard est net : « Il faut de celui-ci conserver l’amitié, / Ou s’efforcer de le détruire / Avant que la griffe et la dent / Lui soit crue ». Il fait une prédiction : « J’ai fait son horoscope : il croîtra par la guerre ». Deux choix s’offrent donc au sultan : « Tâchez donc d’en être ; sinon / Tâchez de l’affaiblir. » Le narrateur ajoute sèchement : « La harangue fut vaine. »"
+      ]
+    },
+    {
+      "titre": "Que se passe-t-il quand le lion devient adulte ?",
+      "texte": [
+        "Le sultan ne bouge pas : il « dormait lors ; et dedans son domaine / Chacun dormait aussi, bêtes, gens ». L’endormissement collectif est une image d’imprévoyance. Puis le réveil : « Le lionceau devint vrai lion. Le tocsin / Sonne aussitôt sur lui ; l’alarme se promène / De toutes parts ». Le même vizir est consulté et répond « avec un soupir » : « Pourquoi l’irritez-vous ? La chose est sans remède. » Il écarte l’idée d’appeler des alliés : « Plus ils sont, plus il coûte ».",
+        "Il explique que le lion « en a trois qui ne lui coûtent rien, / Son courage, sa force, avec sa vigilance ». Son conseil est d’offrir des moutons pour apaiser le lion : « Jetez-lui promptement sous la griffe un mouton ; / S’il n’en est pas content, jetez-en davantage ». Le vizir ajoute : « Sauvez le reste ainsi. » Mais « Ce conseil ne plut pas »."
+      ]
+    },
+    {
+      "titre": "Quelle est la morale du Lion ?",
+      "texte": [
+        "Le sultan refuse d’apaiser le lion : « Il en prit mal ; et force États / Voisins du sultan en pâtirent : / Nul n’y gagna, tous y perdirent. » Les mots « tous y perdirent » généralisent la défaite. Le narrateur conclut : « Quoi que fit ce monde ennemi, / Celui qu’ils craignaient fut le maître. » La dernière phrase, adressée à « vous », est ironique : « Proposez-vous d’avoir le lion pour ami, / Si vous voulez le laisser croître. » Le sens est que celui qui laisse une puissance grandir devra la ménager, car l’amitié du lion ne s’obtient pas quand il est devenu le plus fort.",
+        "Le texte met en jeu des États voisins plus que des individus. Les conseils du vizir ont la clarté d’un manuel de politique : agir tôt, ou composer plus tard."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Répétition",
+      "citation": "Force bœufs dans ses prés, force cerfs dans ses bois",
+      "effet": "La répétition rend sensible la richesse du sultan."
+    },
+    {
+      "procede": "Portrait",
+      "citation": "Vieux routier, et bon politique",
+      "effet": "Le renard est un conseiller expérimenté."
+    },
+    {
+      "procede": "Pitié ironique",
+      "citation": "Plains plutôt le pauvre orphelin.",
+      "effet": "Le sultan raille l’adversaire qu’il ne prend pas au sérieux."
+    },
+    {
+      "procede": "Prédiction",
+      "citation": "J’ai fait son horoscope : il croîtra par la guerre",
+      "effet": "Le renard annonce l’avenir pour convaincre le sultan."
+    },
+    {
+      "procede": "Alternative",
+      "citation": "Tâchez donc d’en être ; sinon / Tâchez de l’affaiblir.",
+      "effet": "Le conseil du vizir propose deux options contraires."
+    },
+    {
+      "procede": "Imprévoyance collective",
+      "citation": "Chacun dormait aussi, bêtes, gens",
+      "effet": "L’endormissement général dit le laisser-aller du royaume."
+    },
+    {
+      "procede": "Maxime économique",
+      "citation": "Plus ils sont, plus il coûte",
+      "effet": "Le vizir calcule le prix des alliés."
+    },
+    {
+      "procede": "Concession ironique",
+      "citation": "Si vous voulez le laisser croître.",
+      "effet": "La conclusion avertit en retournant la phrase."
+    }
+  ],
+  "morale": "« Proposez-vous d’avoir le lion pour ami, / Si vous voulez le laisser croître. » La morale vise ceux qui laissent grandir une puissance sans l’affaiblir ni s’en faire un ami à temps.",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Lion de La Fontaine ?",
+      "r": "La fable avertit qu’il faut, face à une puissance naissante, soit s’en faire un ami, soit l’affaiblir tout de suite. Si on la laisse croître, on devra ensuite la ménager. La dernière phrase le dit ironiquement : avoir le lion pour ami, si vous voulez le laisser croître."
+    },
+    {
+      "q": "Résumez Le Lion de La Fontaine.",
+      "r": "Un lionceau naît près du royaume du sultan léopard. Le vizir renard conseille de le détruire ou de l’avoir pour ami, mais le sultan dort. Devenu lion, il inquiète tout le monde. Le renard conseille de l’apaiser avec des moutons ; le conseil est refusé et des États voisins en pâtissent."
+    },
+    {
+      "q": "Le Lion est-il la même fable que Le Lion amoureux ?",
+      "r": "Non. Le Lion du livre XI met en scène un sultan léopard, son vizir le renard et un jeune lion. Le Lion amoureux est une autre fable de La Fontaine, avec un sujet différent."
+    },
+    {
+      "q": "Quel est le sens du conseil du renard ?",
+      "r": "Le renard dit au sultan de conserver l’amitié du lion ou de le détruire avant que sa griffe et sa dent aient poussé. Il entend que l’on peut agir tant que le lionceau est faible, mais plus quand il est devenu fort."
+    }
+  ]
+}

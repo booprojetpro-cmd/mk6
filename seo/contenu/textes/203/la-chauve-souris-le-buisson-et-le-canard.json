@@ -1,0 +1,100 @@
+{
+  "recueil": 203,
+  "slug": "la-chauve-souris-le-buisson-et-le-canard",
+  "titre": "La Chauve-Souris, le Buisson, et le Canard",
+  "ordre": 224,
+  "type": "fable",
+  "section": "Livre XII, fable 8",
+  "reponse_directe": "Un buisson, un canard et une chauve-souris s’associent pour faire du commerce. Leur cargaison sombre en mer, et ils sont ruinés. Poursuivis par leurs créanciers, chacun se cache à sa manière. La Fontaine termine par les grands seigneurs endettés qui se sauvent par un escalier dérobé.",
+  "faits": [
+    [
+      "Forme",
+      "41 vers mêlés (alexandrins et octosyllabes)"
+    ],
+    [
+      "Livre",
+      "Livre XII, fable 8"
+    ],
+    [
+      "Date",
+      "livre XII publié en 1694"
+    ],
+    [
+      "Morale",
+      "implicite, dans les quatre derniers vers sur les débiteurs"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle La Chauve-Souris, le Buisson, et le Canard ?",
+      "texte": [
+        "Trois personnages de la nature se font marchands. Le premier vers énumère le « buisson », le « canard » et la « chauve-souris », qui, « Voyant tous trois qu’en leur pays / Ils faisaient petite fortune », vont « trafiquer au loin » et « font bourse commune ». La Fontaine décrit leur affaire dans le vocabulaire du négoce : « comptoirs », « facteurs », « agents », « registres exacts de mise et de recette »."
+      ]
+    },
+    {
+      "titre": "Comment leur entreprise tourne-t-elle mal ?",
+      "texte": [
+        "Au passage de « certains endroits / Remplis d’écueils et fort étroits », la cargaison est perdue : elle va « tout emballée au fond des magasins / Qui du Tartare sont voisins ». Le narrateur se moque du malheur du commerçant : « Pour sauver son crédit, il faut cacher sa perte ». La perte est découverte, et il ne reste que le désastre : « Les voilà sans crédit, sans argent, sans ressource, / Prêts à porter le bonnet vert ». Plus personne ne leur prête : « Aucun ne leur ouvrit sa bourse »."
+      ]
+    },
+    {
+      "titre": "Que fait chacun des trois ?",
+      "texte": [
+        "La fable répartit les attitudes d’après la nature de chaque animal. Le buisson « accrochait les passants à tous coups » pour demander où sont ses marchandises. Le plongeon (c’est-à-dire le canard) « sous les eaux s’en allait les chercher ». La chauve-souris, elle, ne sort plus le jour : « En des trous il s’allait cacher ». Chacun se comporte donc selon ses traits naturels, et la fable en tire un effet comique : les animaux ont les gestes de débiteurs pourchassés par « les sergents »."
+      ]
+    },
+    {
+      "titre": "Quelle est la morale ?",
+      "texte": [
+        "Elle arrive sur un ton de confidence : « Je connais maint detteur, qui n’est ni souris-chauve, / Ni buisson, ni canard ». Le vrai sujet, dit La Fontaine, est « simple grand seigneur, qui tous les jours se sauve / Par un escalier dérobé ». La ruine des trois marchands sert de miroir aux nobles qui fuient leurs créanciers. L’adjectif « simple » est ironique : le titre de seigneur ne protège de rien."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Énumération",
+      "citation": "Des comptoirs, des facteurs, des agents",
+      "effet": "Le lexique du négoce donne au récit un air de gestion sérieuse."
+    },
+    {
+      "procede": "Sentence",
+      "citation": "Pour sauver son crédit, il faut cacher sa perte",
+      "effet": "La Fontaine énonce une règle de conduite des commerçants."
+    },
+    {
+      "procede": "Gradation",
+      "citation": "Sans crédit, sans argent, sans ressource",
+      "effet": "Les trois termes aggravent la ruine."
+    },
+    {
+      "procede": "Adaptation à la nature",
+      "citation": "Le buisson accrochait les passants à tous coups",
+      "effet": "Chaque animal agit comme sa nature l’y invite."
+    },
+    {
+      "procede": "Antithèse comique",
+      "citation": "Ni buisson, ni canard, ni dans tel cas tombé",
+      "effet": "Le narrateur dissocie ses trois personnages des vrais débiteurs."
+    },
+    {
+      "procede": "Chute",
+      "citation": "Par un escalier dérobé",
+      "effet": "L’image concrète livre le portrait du grand seigneur endetté."
+    }
+  ],
+  "morale": "La morale est implicite, dans la chute : le narrateur connaît « maint detteur » qui n’est pas un animal, mais « simple grand seigneur, qui tous les jours se sauve / Par un escalier dérobé ». La ruine par dettes touche les nobles autant que les marchands.",
+  "faq": [
+    {
+      "q": "Quelle est la morale de La Chauve-Souris, le Buisson, et le Canard ?",
+      "r": "Elle vise les grands seigneurs endettés : ils se sauvent chaque jour « par un escalier dérobé » pour échapper à leurs créanciers, comme les trois marchands ruinés de la fable."
+    },
+    {
+      "q": "Pourquoi les trois associés sont-ils ruinés ?",
+      "r": "Leur cargaison est perdue dans un passage étroit, plein d’écueils, et tombe au fond des magasins voisins du Tartare. Leur crédit s’effondre dès que la perte est découverte."
+    },
+    {
+      "q": "Que fait chaque personnage face aux créanciers ?",
+      "r": "Le buisson accroche les passants pour demander où sont ses marchandises, le canard plonge pour les chercher, et la chauve-souris se cache dans des trous toute la journée."
+    }
+  ]
+}

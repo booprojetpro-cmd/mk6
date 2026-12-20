@@ -1,0 +1,101 @@
+{
+  "recueil": 203,
+  "slug": "le-renard-et-les-poulets-dinde",
+  "titre": "Le Renard et les Poulets d’Inde",
+  "ordre": 235,
+  "type": "fable",
+  "section": "Livre XII, fable 19",
+  "reponse_directe": "Des dindons se perchent sur un arbre pour échapper à un renard. Celui-ci feint de grimper, fait le mort, ressuscite, agite sa queue brillante. Les dindons, qui ne le quittent pas des yeux, s’éblouissent et tombent un à un. La morale : trop d’attention portée au danger fait souvent qu’on y tombe.",
+  "faits": [
+    [
+      "Forme",
+      "26 vers mêlés (alexandrins et octosyllabes)"
+    ],
+    [
+      "Livre",
+      "Livre XII, fable 19"
+    ],
+    [
+      "Date",
+      "livre XII publié en 1694"
+    ],
+    [
+      "Morale",
+      "explicite, dans les trois derniers vers"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Que se passe-t-il dans Le Renard et les Poulets d’Inde ?",
+      "texte": [
+        "Un arbre sert de « citadelle » à des dindons contre « les assauts d’un renard ». Le renard « Eut recours à son sac de ruses scélérates » : il « Feignit vouloir gravir », puis « contrefit le mort, puis le ressuscité ». Il va jusqu’à faire briller sa queue : « Il élevait sa queue, il la faisait briller ». Les dindons ne peuvent pas détourner la vue : « Pendant quoi nul dindon n’eût osé, sommeiller »."
+      ]
+    },
+    {
+      "titre": "Pourquoi le vocabulaire est-il militaire ?",
+      "texte": [
+        "La Fontaine traite l’arbre en place forte : « citadelle », « rempart », « sentinelle ». Le renard est un « assiégeant », qui a fait « tout le tour du rempart ». Il s’indigne que ces gens osent se moquer de lui : « Eux seuls seront exempts de la commune loi ! » Puis il s’engage : « Non, par tous les dieux ! non. » Le ton épique rend plus ironique la victoire d’un siège contre des volatiles."
+      ]
+    },
+    {
+      "titre": "Comment le renard l’emporte-t-il ?",
+      "texte": [
+        "Par la fatigue : « L’ennemi les lassait en leur tenant la vue / Sur même objet toujours tendue. » Les dindons sont « éblouis », et ils tombent : « Toujours il en tombait quelqu’un : autant de pris, / Autant de mis à part ». Le chiffre est donné : « près de moitié succombe ». Le renard les porte « en son garde-manger ». Le poète compare ses tours à ceux d’un acteur : « Arlequin n’eût exécuté / Tant de différents personnages »."
+      ]
+    },
+    {
+      "titre": "Quelle est la morale ?",
+      "texte": [
+        "Elle est énoncée à la fin, comme une règle : « Le trop d’attention qu’on a pour le danger / Fait le plus souvent qu’on y tombe. » Les dindons ont fixé le danger, au lieu de le surveiller sans y céder. L’excès de vigilance lui-même fait tomber. La Fontaine décrit un mécanisme psychologique plus qu’un conseil de prudence.",
+        "Le narrateur traite le renard de « perfide » et ses ruses de « scélérates » : le vocabulaire moral condamne l’assaillant, mais l’attention portée à chaque tour trahit un plaisir de conteur. Le lecteur sourit des dindons autant qu’il se méfie du renard."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Métaphore militaire",
+      "citation": "Un arbre à des dindons servait de citadelle",
+      "effet": "Le registre du siège donne un ton épique."
+    },
+    {
+      "procede": "Énumération d’actions",
+      "citation": "Puis contrefit le mort, puis le ressuscité",
+      "effet": "Les ruses se succèdent à toute vitesse."
+    },
+    {
+      "procede": "Comparaison théâtrale",
+      "citation": "Arlequin n’eût exécuté / Tant de différents personnages",
+      "effet": "Le renard est un acteur qui joue pour sa proie."
+    },
+    {
+      "procede": "Description",
+      "citation": "Il élevait sa queue, il la faisait briller",
+      "effet": "Le détail visuel prépare l’éblouissement."
+    },
+    {
+      "procede": "Enjambement",
+      "citation": "tenant la vue / Sur même objet toujours tendue",
+      "effet": "Le groupe se prolonge sur le vers suivant, comme le regard des dindons reste fixé."
+    },
+    {
+      "procede": "Maxime",
+      "citation": "Le trop d’attention qu’on a pour le danger / Fait le plus souvent qu’on y tombe",
+      "effet": "La conclusion énonce la règle générale."
+    }
+  ],
+  "morale": "La morale est explicite : « Le trop d’attention qu’on a pour le danger / Fait le plus souvent qu’on y tombe. » À force de regarder le renard, les dindons s’éblouissent et tombent.",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Renard et des Poulets d’Inde ?",
+      "r": "« Le trop d’attention qu’on a pour le danger / Fait le plus souvent qu’on y tombe. » En fixant le renard sans relâche, les dindons s’épuisent et tombent de l’arbre."
+    },
+    {
+      "q": "Que fait le renard pour faire tomber les dindons ?",
+      "r": "Il feint de grimper, contrefait le mort puis le ressuscité, élève sa queue brillante et multiplie les « badinages ». Les dindons, éblouis, finissent par tomber un à un."
+    },
+    {
+      "q": "Pourquoi dit-on « poulets d’Inde » ?",
+      "r": "Le titre emploie le vieux nom du dindon. Dans la fable, ces oiseaux sont appelés « dindons » et « dindonnière gent »."
+    }
+  ]
+}

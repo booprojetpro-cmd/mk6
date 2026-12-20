@@ -1,0 +1,109 @@
+{
+  "recueil": 203,
+  "slug": "le-lion-et-le-moucheron",
+  "titre": "Le Lion et le Moucheron",
+  "ordre": 31,
+  "type": "fable",
+  "section": "Livre II",
+  "reponse_directe": "Dans Le Lion et le Moucheron, le lion insulte le moucheron, qui lui déclare la guerre, le rend fou de rage et l’épuise. Vainqueur, le moucheron se fait prendre dans la toile d’une araignée. La Fontaine en tire deux leçons : les plus petits ennemis sont les plus à craindre, et l’on périt parfois d’une bagatelle.",
+  "faits": [
+    [
+      "Forme",
+      "39 vers mêlés (alexandrins, octosyllabes et vers plus courts)"
+    ],
+    [
+      "Recueil",
+      "Fables, livre II, fable 9"
+    ],
+    [
+      "Date",
+      "1668 (livres I à VI des Fables)"
+    ],
+    [
+      "Personnages",
+      "le lion, le moucheron, une araignée"
+    ],
+    [
+      "Morale",
+      "explicite et double, dans les quatre derniers vers (« J’en vois deux »)"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Comment le conflit commence-t-il ?",
+      "texte": [
+        "La fable commence par une insulte : « Va-t’en, chétif insecte, excrément de la terre ! » Le lion parle « un jour au moucheron ». Le moucheron répond par une déclaration de guerre : « Penses-tu, lui dit-il, que ton titre de roi / Me fasse peur ni me soucie ? » Il mesure sa force par un exemple : « Un bœuf est plus puissant que toi ; / Je le mène à ma fantaisie. » Le mot « titre » montre que le moucheron ne reconnaît pas l’autorité du lion."
+      ]
+    },
+    {
+      "titre": "Comment le moucheron vainc-t-il le lion ?",
+      "texte": [
+        "Il passe aussitôt à l’acte : « À peine il achevait ces mots / Que lui-même il sonna la charge, / Fut le trompette et le héros. » La Fontaine le décrit comme un soldat qui se met en scène. Il manœuvre : « Dans l’abord il se met au large ; / Puis prend son temps, fond sur le cou / Du lion, qu’il rend presque fou. » Il pique « l’échine », « le museau » et même « entre au fond du naseau ». Le lion, qui n’a pas d’adversaire visible, ne peut pas se défendre.",
+        "La rage du lion est décrite avec insistance : « Le quadrupède écume, et son œil étincelle ; / Il rugit. On se cache, on tremble à l’environ ». Tout le voisinage a peur, et la cause est ridicule : « cette alarme universelle / Est l’ouvrage d’un moucheron ». Le lion finit par se faire du mal : « Le malheureux lion se déchire lui-même, / Fait résonner sa queue à l’entour de ses flancs, / Bat l’air, qui n’en peut mais ». Ses propres griffes et dents le blessent. « Le fatigue, l’abat : le voilà sur les dents. »"
+      ]
+    },
+    {
+      "titre": "Pourquoi le moucheron meurt-il à son tour ?",
+      "texte": [
+        "« L’insecte, du combat, se retire avec gloire : / Comme il sonna la charge, il sonne la victoire, / Va partout l’annoncer ». Mais, en chemin, il « rencontre en chemin / L’embuscade d’une araignée » : « Il y rencontre aussi sa fin ». La victoire du moucheron est suivie d’un malheur : le vainqueur périt dans le piège d’un être plus petit que lui, comme le lion avait succombé à plus petit que lui.",
+        "La Fontaine pose alors la question : « Quelle chose par là nous peut être enseignée ? » Il répond : « J’en vois deux, dont l’une est qu’entre nos ennemis / Les plus à craindre sont souvent les plus petits ; / L’autre qu’aux grands périls tel a pu se soustraire, / Qui périt pour la moindre affaire. » La première leçon justifie la défaite du lion : un adversaire minuscule peut être redoutable. La seconde justifie la mort du moucheron : celui qui a échappé aux grands dangers peut mourir d’un petit."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Insulte",
+      "citation": "Va-t’en, chétif insecte, excrément de la terre !",
+      "effet": "Le lion méprise l’adversaire avant d’en subir les attaques."
+    },
+    {
+      "procede": "Parodie épique",
+      "citation": "Que lui-même il sonna la charge, / Fut le trompette et le héros.",
+      "effet": "Le moucheron joue à la fois le rôle du musicien et du guerrier, ce qui tourne le combat en épopée comique."
+    },
+    {
+      "procede": "Hyperbole",
+      "citation": "Et cette alarme universelle / Est l’ouvrage d’un moucheron.",
+      "effet": "Le contraste entre l’effet (une alarme générale) et la cause (un insecte) est comique."
+    },
+    {
+      "procede": "Accumulation",
+      "citation": "Tantôt pique l’échine, et tantôt le museau, / Tantôt entre au fond du naseau.",
+      "effet": "La répétition de « tantôt » rend le harcèlement continu."
+    },
+    {
+      "procede": "Retournement",
+      "citation": "Le malheureux lion se déchire lui-même",
+      "effet": "La force du lion se retourne contre lui."
+    },
+    {
+      "procede": "Reprise",
+      "citation": "Comme il sonna la charge, il sonne la victoire",
+      "effet": "La reprise du verbe souligne l’orgueil du moucheron, juste avant sa chute."
+    },
+    {
+      "procede": "Double morale",
+      "citation": "J’en vois deux, dont l’une est qu’entre nos ennemis / Les plus à craindre sont souvent les plus petits",
+      "effet": "Le narrateur annonce deux leçons, une pour chaque vainqueur et vaincu."
+    }
+  ],
+  "morale": "Elle est explicite et double : « J’en vois deux, dont l’une est qu’entre nos ennemis / Les plus à craindre sont souvent les plus petits ; / L’autre qu’aux grands périls tel a pu se soustraire, / Qui périt pour la moindre affaire. »",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Lion et du Moucheron ?",
+      "r": "Elle est double. La première leçon : « entre nos ennemis / Les plus à craindre sont souvent les plus petits ». La seconde : « aux grands périls tel a pu se soustraire, / Qui périt pour la moindre affaire ». Le lion est vaincu par un moucheron, le moucheron par une araignée."
+    },
+    {
+      "q": "Comment le moucheron bat-il le lion ?",
+      "r": "Il le harcèle partout : il pique l’échine, le museau, il entre dans le naseau. Le lion devient fou de rage, se blesse avec ses propres griffes et ses dents, bat l’air de sa queue, jusqu’à tomber épuisé."
+    },
+    {
+      "q": "Comment meurt le moucheron ?",
+      "r": "Après sa victoire, il va l’annoncer partout. Sur son chemin, il tombe dans « l’embuscade d’une araignée ». La Fontaine dit : « Il y rencontre aussi sa fin »."
+    },
+    {
+      "q": "Résumé du Lion et du Moucheron",
+      "r": "Le lion insulte le moucheron, qui lui déclare la guerre. Le moucheron le pique au visage jusqu’à l’épuiser. Il rentre vainqueur, mais une araignée le prend dans sa toile. La Fontaine en tire deux leçons sur les petits ennemis."
+    }
+  ]
+}

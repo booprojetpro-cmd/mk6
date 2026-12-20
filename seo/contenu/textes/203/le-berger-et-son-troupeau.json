@@ -1,0 +1,104 @@
+{
+  "recueil": 203,
+  "slug": "le-berger-et-son-troupeau",
+  "titre": "Le Berger et son troupeau",
+  "ordre": 191,
+  "type": "fable",
+  "section": "Livre IX",
+  "reponse_directe": "Le berger Guillot pleure le mouton Robin, enlevé par le loup, puis harangue son troupeau. Les moutons promettent de ne pas bouger, mais quand un loup paraît, ils s’enfuient tous. La Fontaine en tire une leçon sur les soldats que les discours ne rendent pas courageux.",
+  "faits": [
+    [
+      "Forme",
+      "31 vers mêlés (longueurs variées)"
+    ],
+    [
+      "Livre",
+      "Livre IX, fable 19"
+    ],
+    [
+      "Date",
+      "Livres VII à XI publiés en 1678-1679"
+    ],
+    [
+      "Recueil",
+      "Fables de La Fontaine, second recueil"
+    ],
+    [
+      "Personnages",
+      "Guillot, Robin mouton, le troupeau, le loup"
+    ],
+    [
+      "Moralité",
+      "à la fin, adressée à celui qui harangue ses soldats"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Que raconte Le Berger et son troupeau ?",
+      "texte": [
+        "Cette fable commence par une plainte, sans présentation : « Quoi toujours il me manquera / Quelqu’un de ce peuple imbécile ! » On entend le berger avant de le connaître. Le texte le nomme plus tard, Guillot. Sa tristesse porte sur « Robin mouton, qui par la ville / Me suivait pour un peu de pain ». Le berger se lamente, compte ses bêtes, évoque la fidélité de Robin et conclut : « Ah ! le pauvre Robin mouton ! »"
+      ]
+    },
+    {
+      "titre": "Comment La Fontaine se moque-t-il de Guillot ?",
+      "texte": [
+        "Le narrateur parle d’« oraison funèbre » et dit que Guillot a « rendu de Robin la mémoire célèbre » : le vocabulaire des grands discours est appliqué à un mouton. Puis le berger « harangua tout le troupeau, / Les chefs, la multitude, et jusqu’au moindre agneau ». L’énumération donne au troupeau l’allure d’une armée ou d’un État, avec ses « chefs » et sa « multitude ».",
+        "Les moutons promettent tout, par « Foi de peuple, d’honneur », de ne pas bouger « non plus qu’un terme » — c’est-à-dire comme une borne. Ils jurent d’« étouffer le glouton / Qui nous a pris Robin mouton ». Guillot « les crut, et leur fit fête »."
+      ]
+    },
+    {
+      "titre": "Que se passe-t-il quand le loup arrive ?",
+      "texte": [
+        "La chute est brutale : « Un loup parut ; tout le troupeau s’enfuit. » Le point-virgule sépare le danger de la fuite, presque sans temps entre les deux. Le vers suivant ajoute une ironie : « Ce n’était pas un loup, ce n’en était que l’ombre. » Les moutons se sont enfuis devant une apparence.",
+        "Le dernier mouvement s’adresse à un « vous » général : « Haranguez de méchants soldats ; / Ils promettront de faire rage ». Mais « au moindre danger, adieu tout leur courage ; / Votre exemple et vos cris ne les retiendront pas ». Les discours d’un chef ne remplacent pas le courage de ceux qui doivent combattre."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Exclamation plaintive",
+      "citation": "Ah ! le pauvre Robin mouton !",
+      "effet": "La plainte exagérée du berger fait sourire."
+    },
+    {
+      "procede": "Antiphrase",
+      "citation": "Quelqu’un de ce peuple imbécile",
+      "effet": "Le berger traite son troupeau avec mépris tout en le pleurant."
+    },
+    {
+      "procede": "Parodie de discours officiel",
+      "citation": "Quand Guillot eut fini cette oraison funèbre",
+      "effet": "Le vocabulaire noble s’applique à un mouton."
+    },
+    {
+      "procede": "Énumération",
+      "citation": "Les chefs, la multitude, et jusqu’au moindre agneau",
+      "effet": "Le troupeau est présenté comme une armée."
+    },
+    {
+      "procede": "Chute ironique",
+      "citation": "Ce n’était pas un loup, ce n’en était que l’ombre.",
+      "effet": "La panique naît d’une simple apparence."
+    },
+    {
+      "procede": "Apostrophe au lecteur",
+      "citation": "Haranguez de méchants soldats",
+      "effet": "La morale s’adresse directement à celui qui commande."
+    }
+  ],
+  "morale": "« Haranguez de méchants soldats ; / Ils promettront de faire rage : / Mais, au moindre danger, adieu tout leur courage ; / Votre exemple et vos cris ne les retiendront pas. »",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Berger et son troupeau ?",
+      "r": "La morale est dans les quatre derniers vers : si vous haranguez de mauvais soldats, ils promettront de faire rage, mais ils fuiront au moindre danger. Ni l’exemple ni les cris du chef ne suffisent à les retenir."
+    },
+    {
+      "q": "Quel est le sens de cette fable ?",
+      "r": "Guillot parle à ses moutons comme un général à son armée. Les moutons jurent de rester ferme, puis s’enfuient devant l’ombre d’un loup. La Fontaine montre la distance entre les promesses et le courage réel."
+    },
+    {
+      "q": "Comment analyser Le Berger et son troupeau ?",
+      "r": "On peut suivre trois temps : la plainte de Guillot pour Robin, la harangue et les serments du troupeau, puis la fuite devant le loup. Le registre est comique par le contraste entre le ton solennel et les moutons, et la morale applique la scène aux soldats."
+    }
+  ]
+}

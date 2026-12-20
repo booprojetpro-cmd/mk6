@@ -1,0 +1,86 @@
+{
+  "recueil": 203,
+  "slug": "conseil-tenu-par-les-rats",
+  "titre": "Conseil tenu par les Rats",
+  "ordre": 24,
+  "type": "fable",
+  "section": "Livre II",
+  "reponse_directe": "Dans Conseil tenu par les Rats, des rats menacés par le chat Rodilardus décident d’attacher un grelot à son cou pour l’entendre venir. Tous approuvent, mais personne ne veut aller l’attacher. La morale critique les assemblées qui délibèrent beaucoup et n’exécutent rien.",
+  "faits": [
+    ["Forme", "33 vers mêlés (alexandrins et octosyllabes)"],
+    ["Recueil", "Fables, livre II, fable 2"],
+    ["Date", "1668 (livres I à VI des Fables)"],
+    ["Personnages", "le chat Rodilardus (Rodilard), un doyen des rats, les rats"],
+    ["Morale", "explicite, dans les derniers vers"]
+  ],
+  "explication": [
+    {
+      "titre": "Qui est Rodilardus dans Conseil tenu par les Rats ?",
+      "texte": [
+        "C’est le chat, présenté dès le premier vers : « Un chat, nommé Rodilardus, / Faisait de rats telle déconfiture / Que l’on n’en voyait presque plus ». Il a fait un tel massacre que les survivants, « n’osant quitter son trou », ne trouvent à manger que « le quart de son soûl ». Pour les rats, Rodilard n’est pas un chat, mais « un diable »."
+      ]
+    },
+    {
+      "titre": "Quelle solution les rats imaginent-ils ?",
+      "texte": [
+        "Le chat part chercher « femme », et son absence laisse aux rats le temps de tenir « chapitre en un coin / Sur la nécessité présente ». « Leur doyen, personne fort prudente, / Opina qu’il fallait, et plus tôt que plus tard, / Attacher un grelot au cou de Rodilard ». Le raisonnement est simple : s’il porte un grelot, les rats seront « de sa marche avertis » et « s’enfuiraient sous terre ». Le doyen précise : « Qu’il n’y savait que ce moyen. »",
+        "L’assemblée est unanime : « Chacun fut de l’avis de monsieur le doyen : / Chose ne leur parut à tous plus salutaire. » La Fontaine suit les formes d’un vrai conseil : débat, avis, vote. Le ton est ironique : le texte parle de « chapitre » et de « monsieur le doyen »."
+      ]
+    },
+    {
+      "titre": "Pourquoi le plan échoue-t-il ?",
+      "texte": [
+        "La difficulté vient après le vote : « La difficulté fut d’attacher le grelot. » Les rats se défilent l’un après l’autre : « L’un dit : Je n’y vas point, je ne suis pas si sot ; / L’autre : Je ne saurais. » Le récit se clôt en un mot : « Si bien que sans rien faire / On se quitta. »",
+        "Le narrateur élargit alors la leçon : « J’ai maints chapitres vus, / Qui pour néant se sont ainsi tenus ; / Chapitres, non de rats, mais chapitres de moines, / Voire chapitres de chanoines. » Le mot « chapitre » désigne une assemblée de religieux. La morale se termine sur une opposition : « Ne faut-il que délibérer ? / La cour en conseillers foisonne : / Est-il besoin d’exécuter ? / L’on ne rencontre plus personne. » Pour délibérer, on trouve beaucoup de monde ; pour agir, plus personne."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Hyperbole",
+      "citation": "Faisait de rats telle déconfiture",
+      "effet": "Les ravages du chat sont présentés comme une catastrophe."
+    },
+    {
+      "procede": "Antithèse",
+      "citation": "Non pour un chat, mais pour un diable",
+      "effet": "Les rats voient dans Rodilard un être infernal."
+    },
+    {
+      "procede": "Parodie d’assemblée",
+      "citation": "Le demeurant des rats tint chapitre en un coin",
+      "effet": "Les rats imitent un conseil humain, ce qui les ridiculise."
+    },
+    {
+      "procede": "Unanimité ironique",
+      "citation": "Chacun fut de l’avis de monsieur le doyen",
+      "effet": "Le vote sans désaccord rend l’échec plus comique."
+    },
+    {
+      "procede": "Excuses au discours direct",
+      "citation": "Je n’y vas point, je ne suis pas si sot",
+      "effet": "Le refus est exprimé avec franchise, sans honte."
+    },
+    {
+      "procede": "Chute rapide",
+      "citation": "Si bien que sans rien faire / On se quitta.",
+      "effet": "L’échec est dit en peu de mots, ce qui accentue le contraste avec la longue délibération."
+    },
+    {
+      "procede": "Antithèse finale",
+      "citation": "Ne faut-il que délibérer ? / La cour en conseillers foisonne",
+      "effet": "L’abondance de conseillers est opposée à l’absence d’exécutants."
+    }
+  ],
+  "morale": "Elle est explicite et placée à la fin : « Ne faut-il que délibérer ? / La cour en conseillers foisonne : / Est-il besoin d’exécuter ? / L’on ne rencontre plus personne. »",
+  "faq": [
+    {
+      "q": "Quelle est la morale de Conseil tenu par les Rats ?",
+      "r": "La Fontaine la donne dans les derniers vers : pour délibérer, « La cour en conseillers foisonne », mais « Est-il besoin d’exécuter ? / L’on ne rencontre plus personne. » Les assemblées parlent beaucoup mais personne n’ose agir."
+    },
+    {
+      "q": "Quelle idée les rats ont-ils pour se protéger du chat ?",
+      "r": "Leur doyen propose d’attacher un grelot au cou de Rodilard pour l’entendre arriver. Tous sont d’accord, mais personne ne veut se charger de l’attacher : « La difficulté fut d’attacher le grelot »."
+    }
+  ]
+}

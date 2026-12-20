@@ -1,0 +1,58 @@
+{
+  "recueil": 203,
+  "slug": "un-animal-dans-la-lune",
+  "titre": "Un Animal dans la Lune",
+  "ordre": 145,
+  "type": "fable",
+  "section": "Livre VII",
+  "reponse_directe": "Un Animal dans la Lune défend l’idée que les sens ne nous trompent que si nous ne corrigeons pas leurs données par la raison. Un exemple en Angleterre : on a cru voir un animal sur la lune, alors qu’une souris était cachée dans la lunette. La fable se termine par un éloge de la paix et des arts.",
+  "faits": [
+    ["Forme", "72 vers mêlés (alexandrins, octosyllabes), rimes irrégulières"],
+    ["Livre", "Livre VII, fable 18 (dernière du Livre VII)"],
+    ["Date", "Livre VII publié en 1678"],
+    ["Morale", "implicite dans la première partie (la raison corrige les sens) ; conclusion politique sur la paix"],
+    ["Cadre", "une anecdote anglaise de lunette astronomique"]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle la fable Un Animal dans la Lune ?",
+      "texte": [
+        "La fable est composée en trois parties. La première pose un problème de philosophie : les sens trompent-ils ? La deuxième raconte l’anecdote de l’animal aperçu dans la lune. La troisième, politique, regrette que les Français ne puissent se consacrer, comme les Anglais, aux sciences et aux arts. Aucun animal n’intervient avant la partie narrative : le « monstre » est un effet d’optique."
+      ]
+    },
+    {
+      "titre": "Les sens nous trompent-ils ?",
+      "texte": [
+        "Le début met deux philosophes face à face : l’un « assure / Que toujours par leurs sens les hommes sont dupés », l’autre « jure / Qu’ils ne nous ont jamais trompés ». La Fontaine tranche : « Tous les deux ont raison ». Les sens trompent « Tant que sur leur rapport les hommes jugeront », mais si l’on corrige l’image par la distance, le milieu et l’instrument, « Les sens ne tromperont personne ». Le poète prend le soleil pour exemple : « Ici-bas ce grand corps n’a que trois pieds de tour ». Il corrige par le raisonnement : « L’ignorant le croit plat ; j’épaissis sa rondeur : / Je le rends immobile ; et la terre chemine ». Le vers 30 est le plus net : « Quand l’eau courbe un bâton, ma raison le redresse ! ». Et il conclut : « La raison décide en maîtresse »."
+      ]
+    },
+    {
+      "titre": "Quelle est l’anecdote de l’animal dans la lune ?",
+      "texte": [
+        "Le poète prend un exemple : « Si je crois leur rapport, erreur assez commune : / Une tête de femme est au corps de la lune ». Il corrige : « Quelques lieux inégaux font de loin cet effet ». La lune a une surface irrégulière, où l’ombre et la lumière peuvent tracer « Un homme, un bœuf, un éléphant ». Puis il raconte que « Naguère l’Angleterre y vit chose pareille » : par la lunette, « Un animal nouveau / Parut dans cet astre si beau ». On crie « merveille » et on y voit un présage : « Savait-on si la guerre entre tant de puissances / N’en était point l’effet ? ». Le monarque accourt, regarde, et voit lui aussi « Le monstre dans la lune ». Le mystère se résout en deux vers : « C’était une souris cachée entre les verres : / Dans la lunette était la source de ces guerres ». La Fontaine glisse une ironie : la cause supposée de la guerre est une souris."
+      ]
+    },
+    {
+      "titre": "Pourquoi la fable finit-elle par un éloge de la paix ?",
+      "texte": [
+        "La fin change de ton : « On en rit. Peuple heureux ! quand pourront les Français / Se donner, comme vous, entiers à ces emplois ! ». Les Anglais ont le loisir de s’occuper de lunettes, alors que la France recueille « d’amples moissons de gloire » avec « Mars » et que « la Victoire, / Amante de Louis, suivra partout ses pas ». Le poète évoque pourtant les « filles de Mémoire » (les Muses) et dit : « La paix fait nos souhaits, et non point nos soupirs ». Il pense à Charles, qui « saurait dans la guerre / Signaler sa valeur » mais jouit de la paix, et il lui suggère : « s’il pouvait apaiser la querelle, / Que d’encens ! ». Le dernier vers est un vœu : « Ô peuple trop heureux ! quand la paix viendra-t-elle / Nous rendre, comme vous, tout entiers aux beaux-arts ? »."
+      ]
+    }
+  ],
+  "procedes": [
+    {"procede": "Symétrie", "citation": "Un autre philosophe jure", "effet": "Deux philosophes opposés ouvrent un débat que le poète tranche en les mettant d’accord."},
+    {"procede": "Raisonnement", "citation": "Les sens ne tromperont personne", "effet": "Le texte énonce la condition : il faut corriger l’image par le raisonnement."},
+    {"procede": "Exclamation", "citation": "Quand l’eau courbe un bâton, ma raison le redresse", "effet": "L’exemple de l’eau et du bâton illustre simplement la thèse."},
+    {"procede": "Paradoxe", "citation": "Ne me trompent jamais en me mentant toujours", "effet": "L’antithèse résume la position du poète : les yeux mentent, mais la raison les corrige."},
+    {"procede": "Récit anecdotique", "citation": "Un animal nouveau / Parut dans cet astre si beau", "effet": "L’exemple concret relance l’intérêt après la discussion théorique."},
+    {"procede": "Ironie", "citation": "Dans la lunette était la source de ces guerres", "effet": "La cause de l’inquiétude générale est réduite à une souris."},
+    {"procede": "Éloge de la paix", "citation": "La paix fait nos souhaits, et non point nos soupirs", "effet": "Le poète fait de la paix un vœu national."},
+    {"procede": "Interrogation finale", "citation": "quand la paix viendra-t-elle", "effet": "La fable se clôt sur une question qui est un souhait."}
+  ],
+  "morale": "Implicite au début : les sens ne trompent que celui qui ne corrige pas leur témoignage (« La raison décide en maîtresse »). La fable se termine par un vœu de paix : « quand la paix viendra-t-elle / Nous rendre, comme vous, tout entiers aux beaux-arts ? »",
+  "faq": [
+    {"q": "Quel est le résumé d’Un Animal dans la Lune ?", "r": "Le poète explique d’abord que les sens trompent seulement si on ne corrige pas leur rapport par la raison. Il raconte ensuite qu’en Angleterre on a cru voir un animal sur la lune : c’était une souris cachée dans la lunette. Il finit par un vœu de paix."},
+    {"q": "Quelle est la morale de la fable ?", "r": "La raison doit corriger les sens : « La raison décide en maîtresse ». L’animal dans la lune n’était qu’une souris entre les verres. Le dernier mouvement ajoute un souhait de paix pour que les peuples se consacrent aux sciences et aux arts."},
+    {"q": "Quelle est l’anecdote de la souris dans la lunette ?", "r": "En Angleterre, la lunette révèle « un animal nouveau » dans la lune. On y voit un présage de guerre, et le monarque accourt, voit à son tour « le monstre ». L’examen montre « une souris cachée entre les verres », cause de l’illusion."}
+  ]
+}

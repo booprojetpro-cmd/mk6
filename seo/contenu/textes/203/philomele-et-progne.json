@@ -1,0 +1,103 @@
+{
+  "recueil": 203,
+  "slug": "philomele-et-progne",
+  "titre": "Philomèle et Progné",
+  "ordre": 57,
+  "type": "fable",
+  "section": "Livre III",
+  "reponse_directe": "Progné l’hirondelle rend visite à sa sœur Philomèle, qui chante dans un bois, et lui conseille de venir faire admirer ses talents aux villes. Philomèle refuse : les bois lui rappellent l’outrage subi autrefois de la part de Térée, mais la vue des hommes le lui rappelle bien davantage.",
+  "faits": [
+    [
+      "Forme",
+      "24 vers mêlés (alexandrins, octosyllabes et vers plus courts)"
+    ],
+    [
+      "Livre",
+      "Livre III, fable 15"
+    ],
+    [
+      "Publication",
+      "1668 (livres I à VI du premier recueil)"
+    ],
+    [
+      "Morale",
+      "implicite : elle tient dans la réplique finale de Philomèle"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Qui sont Progné et Philomèle ?",
+      "texte": [
+        "La fable s’appuie sur un mythe ancien que le texte n’explique pas en entier. Il donne l’essentiel : Progné est « l’hirondelle », Philomèle « chantait » dans un bois, et leur histoire est liée à Térée, qui « Exerça sa fureur sur vos divins appas ». La Fontaine suppose le lecteur informé de la légende. Il précise seulement l’époque : « Depuis le temps de Thrace », ce qui situe les événements dans la Thrace de la légende. Le nom de Philomèle est d’ailleurs resté dans la langue poétique pour désigner le rossignol, oiseau chanteur par excellence."
+      ]
+    },
+    {
+      "titre": "Que propose Progné à sa sœur ?",
+      "texte": [
+        "Progné parle d’abord avec cérémonie : « Ma sœur, lui dit Progné, comment vous portez-vous ? » Elle exagère l’absence : « Voici tantôt mille ans que l’on ne vous a vue ». Puis elle plaide pour le monde : « cette musique, / Pour ne chanter qu’aux animaux, / Tout au plus à quelque rustique ! » Elle juge le talent de sa sœur perdu dans la solitude : « Le désert est-il fait pour des talents si beaux ? » Elle l’invite à « faire aux cités éclater leurs merveilles ». Dans son esprit, la ville est la juste récompense d’un art. Elle ajoute un second argument : les bois ne peuvent que rappeler à Philomèle sa blessure."
+      ]
+    },
+    {
+      "titre": "Que répond Philomèle ?",
+      "texte": [
+        "La réponse s’appuie sur l’argument de Progné pour le renverser. Philomèle reconnaît le souvenir de l’outrage : « c’est le souvenir d’un si cruel outrage / Qui fait [...] que je ne vous suis pas ». Mais ce n’est pas la forêt qui le ravive : « En voyant les hommes, hélas ! / Il m’en souvient bien davantage. » Les deux vers courts, avec le « hélas ! » au milieu, ont un accent de confidence. La fable s’arrête sur cette phrase, sans commentaire du narrateur. La leçon tient dans le retournement : celle qui fuit les hommes ne fuit pas le silence, mais ce qui lui rappelle sa douleur. On peut aussi y lire un éloge de la retraite loin des villes et de la cour."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Allusion mythologique",
+      "citation": "Térée autrefois",
+      "effet": "Le nom du coupable suffit à évoquer la légende."
+    },
+    {
+      "procede": "Hyperbole",
+      "citation": "Voici tantôt mille ans que l’on ne vous a vue",
+      "effet": "L’exagération de Progné dit son affection et son reproche."
+    },
+    {
+      "procede": "Question oratoire",
+      "citation": "Le désert est-il fait pour des talents si beaux ?",
+      "effet": "Progné présente le choix de la ville comme une évidence."
+    },
+    {
+      "procede": "Euphémisme",
+      "citation": "Exerça sa fureur sur vos divins appas",
+      "effet": "L’outrage est dit sans être décrit : le mot « appas » le rend pudique."
+    },
+    {
+      "procede": "Exclamation pathétique",
+      "citation": "la pauvre Philomèle",
+      "effet": "L’adjectif « pauvre » annonce une histoire douloureuse."
+    },
+    {
+      "procede": "Retournement",
+      "citation": "En voyant les hommes, hélas !",
+      "effet": "Philomèle retourne l’argument de sa sœur : la ville lui rappelle son malheur davantage."
+    },
+    {
+      "procede": "Chute",
+      "citation": "Il m’en souvient bien davantage.",
+      "effet": "Un vers court, sans commentaire, ferme la fable."
+    }
+  ],
+  "morale": "Pas de morale énoncée : la leçon est implicite dans la réponse de Philomèle, qui préfère la solitude des bois à la vue des hommes.",
+  "faq": [
+    {
+      "q": "Quelle est la morale de Philomèle et Progné ?",
+      "r": "La fable ne l’énonce pas. Philomèle refuse la ville parce que la vue des hommes lui rappelle l’outrage subi, plus encore que la forêt. On peut y lire un choix de la retraite, ou une blessure qui ne se guérit pas."
+    },
+    {
+      "q": "Qui est Térée dans la fable ?",
+      "r": "Térée est le personnage de la légende qui a commis un « cruel outrage » contre Philomèle : le texte dit qu’il « Exerça sa fureur sur vos divins appas ». La fable le mentionne sans développer l’histoire."
+    },
+    {
+      "q": "Pourquoi Philomèle refuse-t-elle de partir ?",
+      "r": "Elle dit que les bois lui rappellent son malheur, mais que la vue des hommes le lui rappelle encore plus. Elle préfère donc la solitude à la ville."
+    },
+    {
+      "q": "Qui est Progné ?",
+      "r": "Progné est l’hirondelle, sœur de Philomèle. Elle s’écarte de sa demeure et s’éloigne des villes pour la retrouver, puis lui conseille de quitter les bois."
+    }
+  ]
+}

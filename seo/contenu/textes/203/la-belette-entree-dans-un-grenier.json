@@ -1,0 +1,103 @@
+{
+  "recueil": 203,
+  "slug": "la-belette-entree-dans-un-grenier",
+  "titre": "La Belette entrée dans un Grenier",
+  "ordre": 59,
+  "type": "fable",
+  "section": "Livre III",
+  "reponse_directe": "Une belette maigre, sortie de maladie, se glisse par un trou étroit dans un grenier et s’y gave de lard. Devenue grasse, elle ne peut plus ressortir. Un rat lui dit : vous êtes entrée maigre, il faut sortir maigre. Le rat étend ensuite la remarque à d’autres, mais refuse de pousser la comparaison.",
+  "faits": [
+    [
+      "Forme",
+      "21 vers mêlés (alexandrins et octosyllabes)"
+    ],
+    [
+      "Livre",
+      "Livre III, fable 17"
+    ],
+    [
+      "Publication",
+      "1668 (livres I à VI du premier recueil)"
+    ],
+    [
+      "Morale",
+      "à la fin, dans la bouche du rat"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Que fait la belette dans le grenier ?",
+      "texte": [
+        "La fable commence par un portrait : « Damoiselle belette, au corps long et fluet ». Son aspect explique qu’elle entre « par un trou fort étroit », et le narrateur précise : « Elle sortait de maladie ». Dans le grenier, « vivant à discrétion, / La galande fit chère lie, / Mangea, rongea : Dieu sait la vie, / Et le lard qui périt en cette occasion ! » Les deux verbes à la suite, « Mangea, rongea », donnent le rythme d’une gloutonnerie sans pause. Le résultat est présenté comme une conclusion logique : « La voilà, pour conclusion, / Grasse, maflue, et rebondie. » Les trois adjectifs prolongent le portrait initial, mais à l’opposé du « corps long et fluet »."
+      ]
+    },
+    {
+      "titre": "Pourquoi la belette est-elle prise au piège ?",
+      "texte": [
+        "Le piège est son poids. Au bout d’une semaine, « ayant dîné son soûl », elle « entend quelque bruit, veut sortir par le trou, / Ne peut plus repasser, et croit s’être méprise ». Elle préfère douter de ses yeux plutôt que de son corps : « C’est, dit-elle, l’endroit, me voilà bien surprise ; / J’ai passé par ici depuis cinq ou six jours ». Elle se persuade qu’elle a mal repéré le trou, ce qui est une forme d’aveuglement comique. Le rat tire alors la conclusion : « Vous aviez lors la panse un peu moins pleine. / Vous êtes maigre entrée, il faut maigre sortir. »"
+      ]
+    },
+    {
+      "titre": "Que veut dire le rat avec ses derniers mots ?",
+      "texte": [
+        "Le vers « Vous êtes maigre entrée, il faut maigre sortir » est construit sur une symétrie : le même adjectif, avant et après, résume la fable en quelques mots. Le rat ajoute : « Ce que je vous dis là, l’on le dit à bien d’autres ; / Mais ne confondons point, par trop approfondir, / Leurs affaires avec les vôtres ». Il laisse entendre que la leçon concerne d’autres que la belette, mais il refuse de les nommer : le lecteur est invité à deviner qui sont ces « autres ». La fable n’énonce donc pas de morale générale. Elle montre une scène et laisse entrevoir un sens plus large."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Portrait",
+      "citation": "au corps long et fluet",
+      "effet": "La silhouette de la belette explique son entrée par un trou étroit."
+    },
+    {
+      "procede": "Périphrase affectée",
+      "citation": "Damoiselle belette",
+      "effet": "Un titre de jeune fille donne un air de noblesse comique à l’animal."
+    },
+    {
+      "procede": "Accumulation",
+      "citation": "Mangea, rongea : Dieu sait la vie",
+      "effet": "Deux verbes courts et rimés rendent la gloutonnerie."
+    },
+    {
+      "procede": "Gradation d’adjectifs",
+      "citation": "Grasse, maflue, et rebondie",
+      "effet": "Le portrait s’inverse : la belette fluette est devenue ronde."
+    },
+    {
+      "procede": "Pseudo-logique",
+      "citation": "La voilà, pour conclusion",
+      "effet": "La conséquence est présentée comme un raisonnement."
+    },
+    {
+      "procede": "Aveuglement",
+      "citation": "croit s’être méprise",
+      "effet": "La belette accuse le trou, non son embonpoint."
+    },
+    {
+      "procede": "Symétrie",
+      "citation": "Vous êtes maigre entrée, il faut maigre sortir.",
+      "effet": "La formule inverse « entrée » et « sortir » avec le même adjectif."
+    }
+  ],
+  "morale": "« Vous êtes maigre entrée, il faut maigre sortir. » Morale formulée par le rat, puis étendue à « bien d’autres » sans que le narrateur précise lesquels.",
+  "faq": [
+    {
+      "q": "Quelle est la morale de La Belette entrée dans un Grenier ?",
+      "r": "Elle tient dans la phrase du rat : « Vous êtes maigre entrée, il faut maigre sortir ». Celui qui s’est enrichi ou gavé à l’excès doit renoncer à ses gains pour s’en tirer. Le rat ajoute que « l’on le dit à bien d’autres »."
+    },
+    {
+      "q": "Pourquoi la belette ne peut-elle plus sortir ?",
+      "r": "Elle est entrée par un trou « fort étroit » quand elle avait le « corps long et fluet », mais elle a tant mangé qu’elle est devenue « Grasse, maflue, et rebondie »."
+    },
+    {
+      "q": "Pourquoi la belette est-elle entrée dans le grenier ?",
+      "r": "Elle sortait de maladie : le texte dit « Elle sortait de maladie ». Elle cherche sans doute à manger, et le grenier lui offre du lard."
+    },
+    {
+      "q": "Qui est le rat dans la fable ?",
+      "r": "C’est un spectateur : il voit la belette « en peine » et lui explique, avec ironie, la raison de son problème. Il est aussi le porte-parole de la morale."
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "recueil": 203,
+  "slug": "le-chat-et-les-deux-moineaux",
+  "titre": "Le Chat et les deux Moineaux",
+  "ordre": 219,
+  "type": "fable",
+  "section": "Livre XII, fable 3",
+  "reponse_directe": "Un chat élevé avec un moineau le laisse le taquiner sans se fâcher. Quand un second moineau vient se disputer avec le premier, le chat prend le parti de son ami, croque l’étranger, trouve la chair délicieuse et mange aussi l’autre. La fable ne donne pas de morale : La Fontaine la laisse chercher au prince.",
+  "faits": [
+    [
+      "Forme",
+      "36 vers mêlés (alexandrins et octosyllabes), rimes plates et croisées mêlées"
+    ],
+    [
+      "Livre",
+      "Livre XII, fable 3"
+    ],
+    [
+      "Dédicataire",
+      "le duc de Bourgogne"
+    ],
+    [
+      "Date",
+      "livre XII publié en 1694"
+    ],
+    [
+      "Morale",
+      "non formulée : le poète s’en remet au prince"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Que raconte Le Chat et les deux Moineaux ?",
+      "texte": [
+        "Un chat et un jeune moineau grandissent ensemble : « La cage et le panier avaient mêmes pénates ». L’oiseau le harcèle à coups de bec, le chat répond du bout des pattes. Un second moineau vient, et la querelle éclate entre les deux oiseaux. Raton, le chat, décide alors de défendre son compagnon, croque l’intrus, goûte sa chair, puis mange aussi l’ami qu’il prétendait protéger. Le récit est court, mais l’ordre des événements suffit à faire sourire."
+      ]
+    },
+    {
+      "titre": "Pourquoi le chat intervient-il ?",
+      "texte": [
+        "Il commence par la sagesse. Le chat « excusait ces jeux » et estime qu’entre amis on ne s’abandonne pas aux « traits d’un courroux sérieux ». La Fontaine donne aux deux animaux des noms, « Pierrot » et « Raton », ce qui les rend presque humains. Mais le chat se montre rapidement solidaire d’un camp : « Cet inconnu, dit-il, nous la vient donner belle, / D’insulter ainsi notre ami ! » L’indignation est une façon d’habiller son envie. Le vers « Non, de par tous les chats ! » donne à cette colère un ton de serment solennel."
+      ]
+    },
+    {
+      "titre": "Où est la chute de la fable ?",
+      "texte": [
+        "Elle tient dans une réflexion en deux temps. D’abord : « Vraiment, dit maître chat, / Les moineaux ont un goût exquis et délicat ! » Puis le narrateur ajoute : « Cette réflexion fit aussi croquer l’autre. » Le raisonnement du chat est dévoilé : le prétexte de la justice a servi à satisfaire un appétit."
+      ]
+    },
+    {
+      "titre": "Pourquoi La Fontaine ne donne-t-il pas de morale ?",
+      "texte": [
+        "Il pose lui-même la question : « Quelle morale puis-je inférer de ce fait ? » Il avoue qu’il croit voir « quelques traits », mais que leur « ombre » l’abuse. Il s’en remet au prince, dont l’esprit est supposé plus vif que celui de sa muse. C’est une manière de flatter le jeune lecteur, et aussi de lui confier l’exercice que demande toute fable : dégager le sens."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Personnification",
+      "citation": "Du pétulant Pierrot et du sage Raton",
+      "effet": "Les deux animaux reçoivent un nom et un caractère : l’oiseau vif, le chat réfléchi."
+    },
+    {
+      "procede": "Opposition",
+      "citation": "L’un s’escrimait du bec ; l’autre jouait des pattes",
+      "effet": "Le vers symétrique oppose l’attaque et la retenue."
+    },
+    {
+      "procede": "Discours rapporté",
+      "citation": "Le moineau du voisin viendra manger le nôtre !",
+      "effet": "La peur du chat est exprimée avec un possessif de propriétaire, « le nôtre », qui masque l’égoïsme."
+    },
+    {
+      "procede": "Chute",
+      "citation": "Les moineaux ont un goût exquis et délicat !",
+      "effet": "Le chat cesse de parler d’amitié et se met à parler de goût."
+    },
+    {
+      "procede": "Question au lecteur",
+      "citation": "Quelle morale puis-je inférer de ce fait ?",
+      "effet": "Le fabuliste s’adresse au prince et interroge sa propre fable."
+    }
+  ],
+  "morale": "Aucune morale n’est énoncée : La Fontaine demande « Quelle morale puis-je inférer de ce fait ? » et laisse le prince la trouver. Le sens qui se lit dans le récit est que le chat se sert d’un prétexte noble, défendre un ami, pour obéir à son appétit.",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Chat et des deux Moineaux ?",
+      "r": "La fable n’en donne pas : le poète demande « Quelle morale puis-je inférer de ce fait ? ». Le récit suggère qu’une bonne raison, ici défendre un ami, peut cacher un appétit. Le chat, une fois qu’il a goûté, mange aussi l’autre moineau."
+    },
+    {
+      "q": "Qui sont Pierrot et Raton ?",
+      "r": "Ce sont les deux compagnons du début : Pierrot est le moineau « pétulant », Raton le chat « sage ». Ils ont grandi ensemble dans la cage et le panier. Raton est aussi appelé « maître chat » dans la suite."
+    },
+    {
+      "q": "À qui La Fontaine adresse-t-il cette fable ?",
+      "r": "Elle est dédiée au duc de Bourgogne, comme l’indique la dédicace en tête du texte. Le poète s’adresse à lui à la fin : « Prince, vous les aurez incontinent trouvés », au sujet de la morale que sa muse n’a pas formulée."
+    }
+  ]
+}

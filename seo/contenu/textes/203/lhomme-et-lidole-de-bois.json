@@ -1,0 +1,96 @@
+{
+  "recueil": 203,
+  "slug": "lhomme-et-lidole-de-bois",
+  "titre": "L’Homme et l’Idole de bois",
+  "ordre": 68,
+  "type": "fable",
+  "section": "Livre IV",
+  "reponse_directe": "Dans L’Homme et l’Idole de bois, un païen entretient à grands frais un dieu de bois qui ne lui rend rien. Fâché, il casse l’idole à coups de levier et la trouve pleine d’or. Il lui reproche d’avoir été payée sans rien donner. La fable moque la superstition et ceux qu’on ne tire de leur dureté qu’à coups de bâton.",
+  "faits": [
+    [
+      "Forme",
+      "24 vers mêlés (alexandrins et octosyllabes), rimes plates et croisées"
+    ],
+    [
+      "Livre",
+      "Livre IV, fable 8"
+    ],
+    [
+      "Publication",
+      "1668, premier recueil (livres I à VI)"
+    ],
+    [
+      "Morale",
+      "implicite : la leçon est portée par le reproche final de l’homme"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle L’Homme et l’Idole de bois ?",
+      "texte": [
+        "La fable présente un « païen » qui « chez lui gardait un dieu de bois » et en attendait beaucoup : « le païen cependant s’en promettait merveilles ». La première scène est celle d’une dépense qui ne rapporte rien. Le dieu est « sourds, bien qu’ayant des oreilles » : le poète décrit la statue, puis la juge d’un trait. Elle coûte à son maître « autant que trois », et le texte multiplie les offrandes : « vœux », « offrandes », « Sacrifices de bœufs couronnés de guirlandes »."
+      ]
+    },
+    {
+      "titre": "Pourquoi l’homme perd-il patience ?",
+      "texte": [
+        "La dépense est justifiée par un espoir précis. L’homme voudrait « Succession, trésor, gain au jeu », une « grâce ». Rien ne vient. Pire, quand le moindre orage s’amasse « en quelque endroit », « L’homme en avait sa part ; et sa bourse en souffrait ». Le culte n’est pas gratuit : c’est un échange où l’idole reçoit tout et ne rend rien. Le poète file l’image commerciale avec les mots « pitance », « coûtait », « gain », « obole », et la « cuisine si grasse » de l’idole souligne l’injustice."
+      ]
+    },
+    {
+      "titre": "Que se passe-t-il quand l’idole est brisée ?",
+      "texte": [
+        "Le dénouement tient en trois verbes : l’homme « prend un levier, met en pièces l’idole. / Le trouve rempli d’or ». Le dieu de bois cachait un trésor. Sa première réaction est un reproche : « Quand je t’ai fait du bien, / M’as-tu valu, dit-il, seulement une obole ? » Il chasse la statue : « Va, sors de mon logis, cherche d’autres autels. »",
+        "Il l’accuse enfin de ressembler « aux naturels / Malheureux, grossiers, et stupides : / On n’en peut rien tirer qu’avecque le bâton. » La fable devient une comparaison entre le dieu de bois et les hommes qu’on ne persuade que par la force. La conclusion de l’homme est amère : « Plus je te remplissais, plus mes mains étaient vides ». Ce vers résume l’échange raté ; le dernier, « J’ai bien fait de changer de ton », fait sourire par sa satisfaction."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Antithèse comique",
+      "citation": "De ces dieux qui sont sourds, bien qu’ayant des oreilles",
+      "effet": "La phrase moque d’emblée les idoles, qui ont des organes sans pouvoir."
+    },
+    {
+      "procede": "Hyperbole financière",
+      "citation": "Il lui coûtait autant que trois",
+      "effet": "La dépense est mesurée avec une comparaison chiffrée."
+    },
+    {
+      "procede": "Énumération",
+      "citation": "Succession, trésor, gain au jeu, nulle grâce",
+      "effet": "La liste donne la mesure de ce que l’homme attendait."
+    },
+    {
+      "procede": "Verbes d’action rapide",
+      "citation": "Il vous prend un levier, met en pièces l’idole",
+      "effet": "Le tour familier « il vous prend » rend la colère vive."
+    },
+    {
+      "procede": "Question rhétorique",
+      "citation": "M’as-tu valu, dit-il, seulement une obole ?",
+      "effet": "L’homme accuse le dieu comme on accuse un débiteur."
+    },
+    {
+      "procede": "Chiasme de sens",
+      "citation": "Plus je te remplissais, plus mes mains étaient vides",
+      "effet": "Le paradoxe résume l’échange perdu."
+    },
+    {
+      "procede": "Retournement final",
+      "citation": "J’ai bien fait de changer de ton",
+      "effet": "Le « ton » reprend l’idée de la menace : il parle au dieu comme à un domestique."
+    }
+  ],
+  "morale": "Morale implicite : l’homme conclut lui-même, en reprochant au dieu de bois de ressembler à ces hommes dont « On n’en peut rien tirer qu’avecque le bâton ».",
+  "faq": [
+    {
+      "q": "Quelle est la morale de L’Homme et l’Idole de bois ?",
+      "r": "Le texte ne la sépare pas du récit. Le païen reproche à l’idole de ressembler aux hommes grossiers dont on n’obtient rien « qu’avecque le bâton » : la fable se moque d’un culte qui paie sans recevoir."
+    },
+    {
+      "q": "Que trouve l’homme dans l’idole de bois ?",
+      "r": "Quand il la brise avec un levier, il la trouve « rempli d’or ». L’idole recelait une richesse que l’homme croyait attendre d’elle par la prière."
+    }
+  ]
+}

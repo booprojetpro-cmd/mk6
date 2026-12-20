@@ -1,0 +1,110 @@
+{
+  "recueil": 203,
+  "slug": "les-deux-aventuriers-et-le-talisman",
+  "titre": "Les deux Aventuriers et le Talisman",
+  "ordre": 205,
+  "type": "fable",
+  "section": "Livre X",
+  "reponse_directe": "Deux aventuriers trouvent une inscription : traverser un torrent, prendre un éléphant de pierre et le porter au sommet d’un mont. L’un refuse, jugeant l’entreprise ridicule. L’autre la tente et devient roi d’une cité. La Fontaine en tire une leçon : il faut parfois agir avant de laisser la sagesse tout peser.",
+  "faits": [
+    [
+      "Forme",
+      "55 vers mêlés (longueurs variées)"
+    ],
+    [
+      "Livre",
+      "Livre X, fable 14"
+    ],
+    [
+      "Date",
+      "Livres VII à XI publiés en 1678-1679"
+    ],
+    [
+      "Recueil",
+      "Fables de La Fontaine, second recueil"
+    ],
+    [
+      "Personnages",
+      "deux aventuriers"
+    ],
+    [
+      "Moralité",
+      "dans les quatre derniers vers"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle cette fable ?",
+      "texte": [
+        "Elle commence par une maxime : « Aucun chemin de fleurs ne conduit à la gloire. » Le poète cite Hercule et ses travaux comme preuve. Puis il annonce son histoire : un homme que « de vieux talismans / Firent chercher fortune au pays des romans ». Le cadre est celui des romans de chevalerie, que La Fontaine traite avec une légère distance."
+      ]
+    },
+    {
+      "titre": "Que dit l’écriteau, et comment réagissent les deux hommes ?",
+      "texte": [
+        "Les deux compagnons trouvent « un poteau / Ayant au haut cet écriteau ». Les cinq vers de l’inscription proposent une aventure : passer un torrent, prendre « un éléphant de pierre », et le porter « d’une haleine, au sommet de ce mont ». L’un des chevaliers « saigna du nez » : il se met à raisonner. Il objecte que l’onde est « rapide autant que profonde », que l’éléphant sera sans doute très petit, « nain, pygmée, avorton ». Il conclut : « On nous veut attraper dedans cette écriture ». Il laisse son camarade, et lui dit : « je vous laisse avec votre éléphant ».",
+        "Le texte s’attache ensuite à l’autre : « Le raisonneur parti, l’aventureux se lance, / Les yeux clos, à travers cette eau. » La forme du vers imite l’élan. L’eau ne l’arrête pas : « Ni profondeur ni violence / Ne purent l’arrêter ». Il trouve l’éléphant, le porte au sommet, « Rencontre une esplanade, et puis une cité »."
+      ]
+    },
+    {
+      "titre": "Comment l’aventure se conclut-elle ?",
+      "texte": [
+        "L’éléphant jette un cri : « Le peuple aussitôt sort en armes. » Le héros, prêt à « mourir en héros », est « tout étonné d’ouïr cette cohorte / Le proclamer monarque au lieu de son roi mort ». Il fait semblant de refuser : « Encor que le fardeau fût, dit-il, un peu fort ». Le narrateur sourit en citant Sixte, qui en disait autant « quand on le fit saint père », et note : « On reconnut bientôt son peu de bonne foi. »",
+        "La leçon est double : « Fortune aveugle suit aveugle hardiesse. » Puis : « Le sage quelquefois fait bien d’exécuter / Avant que de donner le temps à la sagesse / D’envisager le fait, et sans la consulter. » La Fontaine ne condamne pas la réflexion, il dit qu’elle peut empêcher d’agir."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Maxime d’ouverture",
+      "citation": "Aucun chemin de fleurs ne conduit à la gloire.",
+      "effet": "La fable débute par une vérité générale appuyée sur Hercule."
+    },
+    {
+      "procede": "Cadre romanesque",
+      "citation": "au pays des romans",
+      "effet": "L’action est située dans l’univers des romans de chevalerie."
+    },
+    {
+      "procede": "Inscription au style direct",
+      "citation": "Seigneur aventurier, s’il te prend quelque envie",
+      "effet": "L’écriteau parle au héros et lui propose un défi."
+    },
+    {
+      "procede": "Argumentation du raisonneur",
+      "citation": "On nous veut attraper dedans cette écriture",
+      "effet": "Le sceptique se persuade qu’il s’agit d’un piège."
+    },
+    {
+      "procede": "Rythme",
+      "citation": "Le raisonneur parti, l’aventureux se lance",
+      "effet": "La construction rapide oppose les deux personnages."
+    },
+    {
+      "procede": "Parenthèse humoristique",
+      "citation": "Serait-ce bien une misère / Que d’être pape ou d’être roi ?",
+      "effet": "Le narrateur plaisante sur la fausse modestie des ambitieux."
+    },
+    {
+      "procede": "Personnification",
+      "citation": "Fortune aveugle suit aveugle hardiesse.",
+      "effet": "La Fortune et la hardiesse sont deux aveugles qui s’accompagnent."
+    },
+    {
+      "procede": "Maxime finale",
+      "citation": "Le sage quelquefois fait bien d’exécuter",
+      "effet": "La conclusion inverse le préjugé favorable à la prudence."
+    }
+  ],
+  "morale": "« Fortune aveugle suit aveugle hardiesse. / Le sage quelquefois fait bien d’exécuter / Avant que de donner le temps à la sagesse / D’envisager le fait, et sans la consulter. »",
+  "faq": [
+    {
+      "q": "Quelle est la morale des deux Aventuriers et le Talisman ?",
+      "r": "La Fontaine dit que la chance suit l’audace, et que le sage doit parfois agir avant que la sagesse n’ait le temps d’examiner l’affaire. Un excès de raisonnement peut faire manquer la fortune."
+    },
+    {
+      "q": "Quelle épreuve l’inscription propose-t-elle ?",
+      "r": "Elle demande de passer un torrent, de prendre un éléphant de pierre couché par terre et de le porter d’une haleine au sommet d’un mont. Celui qui le fait est proclamé roi par le peuple d’une cité."
+    }
+  ]
+}

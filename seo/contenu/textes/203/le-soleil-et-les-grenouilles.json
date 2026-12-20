@@ -1,0 +1,110 @@
+{
+  "recueil": 203,
+  "slug": "le-soleil-et-les-grenouilles",
+  "titre": "Le Soleil et les Grenouilles",
+  "ordre": 115,
+  "type": "fable",
+  "section": "Livre VI",
+  "reponse_directe": "Dans Le Soleil et les Grenouilles, le peuple fête les noces d’un tyran et Ésope s’en étonne. Il raconte que le Soleil voulait se marier : les grenouilles s’en sont plaintes, craignant que ses enfants n’assèchent les étangs. Pour Ésope, elles raisonnaient assez bien. La fable laisse la leçon implicite.",
+  "faits": [
+    [
+      "Forme",
+      "17 vers mêlés"
+    ],
+    [
+      "Livre",
+      "Livre VI, fable 12"
+    ],
+    [
+      "Date",
+      "1668 (livres I à VI du premier recueil)"
+    ],
+    [
+      "Morale",
+      "implicite : Ésope juge que les grenouilles « ne raisonnaient pas mal »"
+    ],
+    [
+      "Personnages",
+      "Ésope, le peuple, le Soleil, les grenouilles"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle Le Soleil et les Grenouilles ?",
+      "texte": [
+        "Le début situe la scène : « Aux noces d’un tyran tout le peuple en liesse / Noyait son souci dans les pots. » Seul Ésope trouve « que les gens étaient sots / De témoigner tant d’allégresse ». Pour le démontrer, il raconte un apologue : le projet de mariage du Soleil. La fable est donc un récit dans le récit, de dix-sept vers."
+      ]
+    },
+    {
+      "titre": "Que racontent les grenouilles à propos du mariage du Soleil ?",
+      "texte": [
+        "Ésope dit que le Soleil « eut dessein autrefois / De songer à l’hyménée ». Aussitôt « on ouït, d’une commune voix, / Se plaindre de leur destinée / Les citoyennes des étangs ». L’expression « citoyennes des étangs » donne aux grenouilles un statut politique, comme un peuple qui s’exprime.",
+        "Leur raisonnement est simple : « Que ferons-nous s’il lui vient des enfants ? » Un seul Soleil « à peine / Se peut souffrir » ; « une demi-douzaine / Mettra la mer à sec et tous ses habitants ». Elles prévoient la disparition : « Adieu joncs et marais : notre race est détruite ». La crainte est fondée sur un calcul."
+      ]
+    },
+    {
+      "titre": "Pourquoi Ésope approuve-t-il les grenouilles ?",
+      "texte": [
+        "La phrase finale est un jugement : « Pour un pauvre animal, / Grenouilles, à mon sens, ne raisonnaient pas mal. » La litote « ne raisonnaient pas mal » approuve beaucoup. Ésope ne dit pas ce que le Soleil représente ; mais la fable s’ouvre sur un tyran et sur la joie du peuple, et le rapprochement se fait de lui-même. Le texte suggère ainsi que les peuples n’ont pas à se réjouir de voir un puissant fonder une famille."
+      ]
+    },
+    {
+      "titre": "La fable a-t-elle une morale ?",
+      "texte": [
+        "Aucun vers ne l’énonce. On la déduit du rapport entre le début et le récit d’Ésope : les noces d’un tyran sont, pour le peuple, une mauvaise nouvelle, comme celles du Soleil le sont pour les grenouilles. La Fontaine confie le jugement à Ésope, personnage connu pour ses apologues, qui parle en connaissance de cause. La brièveté du texte laisse au lecteur le soin de conclure."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Scène d’ouverture",
+      "citation": "Noyait son souci dans les pots.",
+      "effet": "L’expression familière montre un peuple qui boit pour oublier."
+    },
+    {
+      "procede": "Contraste",
+      "citation": "Ésope seul trouvait que les gens étaient sots",
+      "effet": "Un seul esprit lucide s’oppose à la foule."
+    },
+    {
+      "procede": "Apologue",
+      "citation": "Le Soleil, disait-il, eut dessein autrefois",
+      "effet": "Ésope raconte une fable pour illustrer son opinion."
+    },
+    {
+      "procede": "Périphrase",
+      "citation": "Les citoyennes des étangs",
+      "effet": "Les grenouilles sont présentées comme une cité."
+    },
+    {
+      "procede": "Question",
+      "citation": "Que ferons-nous s’il lui vient des enfants ?",
+      "effet": "Les grenouilles expriment leur inquiétude de façon directe."
+    },
+    {
+      "procede": "Hyperbole",
+      "citation": "Mettra la mer à sec et tous ses habitants.",
+      "effet": "Elles imaginent une catastrophe totale."
+    },
+    {
+      "procede": "Litote",
+      "citation": "Grenouilles, à mon sens, ne raisonnaient pas mal.",
+      "effet": "Le jugement d’Ésope est modeste et approuve vivement."
+    }
+  ],
+  "morale": "La morale est implicite : elle se déduit du jugement d’Ésope, « Grenouilles, à mon sens, ne raisonnaient pas mal », appliqué aux noces du tyran.",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Soleil et les Grenouilles ?",
+      "r": "La fable ne l’énonce pas. Ésope approuve les grenouilles qui redoutent les enfants du Soleil, et laisse comprendre que le peuple n’a pas à se réjouir des noces d’un tyran."
+    },
+    {
+      "q": "Pourquoi les grenouilles ont-elles peur du mariage du Soleil ?",
+      "r": "Elles craignent que le Soleil ait des enfants. Un seul soleil est déjà difficile à supporter ; une demi-douzaine mettrait la mer à sec, avec tous ses habitants, et détruirait leur race."
+    },
+    {
+      "q": "Qui parle dans Le Soleil et les Grenouilles ?",
+      "r": "C’est Ésope. Seul parmi le peuple en liesse, il juge les gens sots de se réjouir des noces d’un tyran, et raconte l’histoire du Soleil et des grenouilles pour le montrer."
+    }
+  ]
+}

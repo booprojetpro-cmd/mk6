@@ -1,0 +1,107 @@
+{
+  "recueil": 203,
+  "slug": "le-loup-et-la-cigogne",
+  "titre": "Le Loup et la Cigogne",
+  "ordre": 51,
+  "type": "fable",
+  "section": "Livre III",
+  "reponse_directe": "Un loup glouton se plante un os dans la gorge et appelle une cigogne, qui le lui retire. Quand elle demande son salaire, le loup la traite d’ingrate : elle devrait déjà s’estimer heureuse d’avoir retiré son cou de sa gueule. La fable dénonce l’ingratitude de ceux à qui l’on rend service.",
+  "faits": [
+    [
+      "Forme",
+      "17 vers mêlés (alexandrins et octosyllabes)"
+    ],
+    [
+      "Livre",
+      "Livre III, fable 9"
+    ],
+    [
+      "Publication",
+      "1668 (livres I à VI du premier recueil)"
+    ],
+    [
+      "Morale",
+      "implicite : l’histoire se clôt sur la réplique du loup"
+    ],
+    [
+      "Source",
+      "reprend un sujet d’Ésope"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Comment le loup se retrouve-t-il avec un os dans la gorge ?",
+      "texte": [
+        "Le premier vers est une généralité : « Les loups mangent gloutonnement. » L’histoire en est la preuve : un loup, « de frairie » (c’est-à-dire de festin), « Se pressa, dit-on, tellement / Qu’il en pensa perdre la vie ». Un os lui reste « bien avant au gosier ». Il ne peut même plus appeler : « De bonheur pour ce loup, qui ne pouvait crier, / Près de là passe une cigogne. » Le vers « Il lui fait signe ; elle accourt » avance à vive allure : deux actions en un seul vers, sans hésitation de la cigogne. Elle devient « l’opératrice », mot de chirurgien qui dit l’habileté de son bec. La formule « dit-on », glissée au vers 3, donne à l’anecdote un air de bruit rapporté : le conteur ne garantit pas l’histoire, il la transmet avec un sourire."
+      ]
+    },
+    {
+      "titre": "Que répond le loup quand la cigogne réclame son salaire ?",
+      "texte": [
+        "La cigogne « retira l’os ; puis, pour un si bon tour, / Elle demanda son salaire ». Le loup la reprend avec une fausse politesse : « Votre salaire ! dit le loup : / Vous riez, ma bonne commère ! » Puis il se sert d’un argument de mauvaise foi : « Quoi ! ce n’est pas encor beaucoup / D’avoir de mon gosier retiré votre cou ! » Il présente comme un cadeau ce qui n’était qu’un risque : la cigogne aurait pu être mangée, elle ne l’a pas été, et c’est déjà trop payé. L’inversion est comique et cynique."
+      ]
+    },
+    {
+      "titre": "Pourquoi la fable se termine-t-elle sans commentaire ?",
+      "texte": [
+        "Le dernier couple de vers est la réplique du loup : « Allez, vous êtes une ingrate : / Ne tombez jamais sous ma patte. » Le fabuliste n’ajoute rien. La cigogne, d’ailleurs, ne parle jamais en discours direct : elle fait son travail et reçoit un affront. Le lecteur tire seul la leçon : rendre service à un être sans scrupule ne rapporte rien, et le mettre en position d’avoir une dette peut le rendre dangereux. Le menaçant « patte » rappelle que le loup, qui vient d’être sauvé, reste un prédateur."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Généralité",
+      "citation": "Les loups mangent gloutonnement.",
+      "effet": "Le premier vers pose un trait de caractère qui explique l’accident."
+    },
+    {
+      "procede": "Accélération",
+      "citation": "Il lui fait signe ; elle accourt.",
+      "effet": "Le vers très court rend la rapidité du secours."
+    },
+    {
+      "procede": "Lexique médical",
+      "citation": "Voilà l’opératrice aussitôt en besogne.",
+      "effet": "La cigogne devient une chirurgienne, ce qui donne à la scène un comique pince-sans-rire."
+    },
+    {
+      "procede": "Fausse politesse",
+      "citation": "Vous riez, ma bonne commère !",
+      "effet": "Le loup traite la cigogne en amie pour refuser le paiement."
+    },
+    {
+      "procede": "Retournement",
+      "citation": "D’avoir de mon gosier retiré votre cou !",
+      "effet": "Le loup fait de son cou un prix, ce qui renverse le service."
+    },
+    {
+      "procede": "Accusation inversée",
+      "citation": "Allez, vous êtes une ingrate",
+      "effet": "Le loup traite d’ingrate celle qui l’a sauvé."
+    },
+    {
+      "procede": "Menace finale",
+      "citation": "Ne tombez jamais sous ma patte.",
+      "effet": "La fable s’achève sur un avertissement."
+    }
+  ],
+  "morale": "Pas de morale formulée : la fable se clôt sur la menace du loup, « Ne tombez jamais sous ma patte », et laisse le lecteur conclure que le service rendu à un ingrat n’est pas payé.",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Loup et de la Cigogne ?",
+      "r": "La fable n’énonce pas de morale. Elle montre qu’un service rendu à un ingrat ne sera pas payé : le loup refuse le salaire et menace même la cigogne. Elle se lit comme une dénonciation de l’ingratitude."
+    },
+    {
+      "q": "Comment la cigogne sauve-t-elle le loup ?",
+      "r": "Elle retire l’os coincé dans son gosier : « Elle retira l’os ». Le loup ne pouvait plus crier, il lui a fait signe, elle est accourue."
+    },
+    {
+      "q": "Pourquoi le loup refuse-t-il de payer ?",
+      "r": "Il prétend que la cigogne est déjà récompensée : elle a pu retirer son cou de sa gueule, donc elle a eu de la chance. C’est un argument de mauvaise foi."
+    },
+    {
+      "q": "Que signifie « opératrice » ?",
+      "r": "Le mot désigne ici la cigogne comme une chirurgienne. Son long cou et son long bec lui permettent d’atteindre l’os au fond de la gorge."
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "recueil": 203,
+  "slug": "le-chien-a-qui-on-a-coupe-les-oreilles",
+  "titre": "Le Chien à qui on a coupé les oreilles",
+  "ordre": 200,
+  "type": "fable",
+  "section": "Livre X",
+  "reponse_directe": "Un jeune dogue, Mouflar, se plaint à grands cris qu’on lui ait coupé les oreilles. Il découvre ensuite que cette perte le protège : un chien hargneux a toujours l’oreille déchirée. La fable conclut qu’il vaut mieux offrir peu de prise aux dents des autres, et ne laisser qu’un endroit à défendre.",
+  "faits": [
+    [
+      "Forme",
+      "21 vers mêlés (longueurs variées)"
+    ],
+    [
+      "Livre",
+      "Livre X, fable 9"
+    ],
+    [
+      "Date",
+      "Livres VII à XI publiés en 1678-1679"
+    ],
+    [
+      "Recueil",
+      "Fables de La Fontaine, second recueil"
+    ],
+    [
+      "Personnage",
+      "Mouflar, jeune dogue"
+    ],
+    [
+      "Moralité",
+      "dans les derniers vers : offrir peu de prise aux autres"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Que raconte Le Chien à qui on a coupé les oreilles ?",
+      "texte": [
+        "Le début est un cri : « Qu’ai-je fait, pour me voir ainsi / Mutilé par mon propre maître ? » Puis vient une question de honte : « Devant les autres chiens oserai-je paraître ? » Le chien s’adresse aux hommes avec amertume : « Ô rois des animaux, ou plutôt leurs tyrans, / Qui vous ferait choses pareilles ! » Il faut attendre le vers 7 pour savoir qui parle : « Ainsi criait Mouflar, jeune dogue »."
+      ]
+    },
+    {
+      "titre": "Pourquoi Mouflar gagne-t-il à être mutilé ?",
+      "texte": [
+        "Le récit des faits est bref : les gens, « Peu touchés de ses cris douloureux et perçants, / Venaient de lui couper sans pitié les oreilles ». Puis le narrateur renverse la situation : « Mouflar y croyait perdre. Il vit avec le temps / Qu’il y gagnait beaucoup ». La raison tient à son caractère : « étant de nature / A piller ses pareils », il reviendrait de ses combats avec des oreilles abîmées.",
+        "Le narrateur énonce un adage : « Chien hargneux a toujours l’oreille déchirée. » Sans oreilles, plus de dommage : « Du reste ayant d’oreille autant que sur ma main, / Un loup n’eût su par où la prendre. » Le dernier vers souligne l’efficacité de la mutilation par une image de défense."
+      ]
+    },
+    {
+      "titre": "Quelle est la leçon pour les lecteurs ?",
+      "texte": [
+        "La Fontaine passe de l’exemple à la règle : « Le moins qu’on peut laisser de prise aux dents d’autrui, / C’est le mieux. » Il ajoute : « Quand on n’a qu’un endroit à défendre, / On le munit, de peur d’esclandre. » Moins on offre de points faibles, moins on est attaqué. La fable est un petit manuel de prudence : le malheur apparent de Mouflar est un bénéfice.",
+        "Le ton est celui d’une plaisanterie sérieuse : la perte apparente est un gain, mais seulement pour un chien querelleur. La fable s’applique à ceux qui cherchent le conflit, qui seraient mieux protégés en ayant moins à perdre."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Question rhétorique",
+      "citation": "Qu’ai-je fait, pour me voir ainsi / Mutilé par mon propre maître ?",
+      "effet": "Le chien se plaint comme un innocent injustement puni."
+    },
+    {
+      "procede": "Apostrophe",
+      "citation": "Ô rois des animaux, ou plutôt leurs tyrans",
+      "effet": "Mouflar accuse les hommes d’abuser de leur pouvoir."
+    },
+    {
+      "procede": "Suspense",
+      "citation": "Ainsi criait Mouflar, jeune dogue",
+      "effet": "Le nom du chien n’est donné qu’après sa plainte."
+    },
+    {
+      "procede": "Antithèse",
+      "citation": "Mouflar y croyait perdre. Il vit avec le temps / Qu’il y gagnait beaucoup",
+      "effet": "Le retournement fait basculer le récit du malheur au profit."
+    },
+    {
+      "procede": "Proverbe",
+      "citation": "Chien hargneux a toujours l’oreille déchirée.",
+      "effet": "Une formule frappante résume l’idée."
+    },
+    {
+      "procede": "Maxime",
+      "citation": "Le moins qu’on peut laisser de prise aux dents d’autrui, / C’est le mieux.",
+      "effet": "Le narrateur généralise la leçon."
+    },
+    {
+      "procede": "Image finale",
+      "citation": "Un loup n’eût su par où la prendre.",
+      "effet": "La chute évoque un adversaire privé de prise."
+    }
+  ],
+  "morale": "« Le moins qu’on peut laisser de prise aux dents d’autrui, / C’est le mieux. Quand on n’a qu’un endroit à défendre, / On le munit, de peur d’esclandre. »",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Chien à qui on a coupé les oreilles ?",
+      "r": "La fable dit que le mieux est de laisser le moins possible de prise aux dents d’autrui. Un chien qui se bat aurait ses oreilles déchirées ; sans oreilles, il n’a presque plus rien à protéger."
+    }
+  ]
+}

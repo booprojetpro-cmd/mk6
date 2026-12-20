@@ -81,3 +81,11 @@ q{quotes:"« " " »"}
 @media(max-width:700px){.barre-mobile{display:block;position:fixed;left:0;right:0;bottom:0;z-index:50;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(5,5,5,.96);border-top:1px solid #333}
 .barre-mobile .bt{width:100%}body{padding-bottom:76px}}
 .faits td,.faits th{overflow-wrap:anywhere}
+/* v3 : vers numérotés, extraits à lignes numérotées, fiche d'identité */
+.poeme .v{position:relative}.poeme .v::after{content:attr(data-n);position:absolute;left:-2.4em;width:2em;text-align:right;font:12px/1.7 system-ui,sans-serif;color:var(--gris)}
+.poeme{padding-left:2.6em}
+ol.lignes{font-family:Georgia,"Times New Roman",serif;font-size:17px;line-height:1.65;margin:12px 0 20px;padding-left:3em;color:#f0f0f0;border-left:3px solid #333}
+ol.lignes li{padding-left:.4em}ol.lignes li::marker{font:12px system-ui,sans-serif;color:var(--gris)}
+.faits.identite{margin:14px 0 18px;font-size:14px}.faits.identite th[scope=row]{width:30%}
+.toc h2{font-size:16px;margin:0 0 6px}
+ol.lignes li.loc{list-style:none;font:600 13px system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--gris);margin-top:10px}

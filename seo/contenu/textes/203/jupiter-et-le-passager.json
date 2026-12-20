@@ -1,0 +1,101 @@
+{
+  "recueil": 203,
+  "slug": "jupiter-et-le-passager",
+  "titre": "Jupiter et le Passager",
+  "ordre": 185,
+  "type": "fable",
+  "section": "Livre IX",
+  "reponse_directe": "Dans Jupiter et le Passager, un homme qui a promis cent bœufs à Jupiter pendant une tempête ne brûle que quelques os une fois à terre. Jupiter lui envoie un songe qui lui indique un trésor : il rencontre des voleurs, qui le tuent. La Fontaine raille ceux qui oublient leurs promesses dès que le danger est passé.",
+  "faits": [
+    [
+      "Forme",
+      "32 vers mêlés (alexandrins, octosyllabes et vers courts)"
+    ],
+    [
+      "Livre",
+      "Livre IX, fable 13"
+    ],
+    [
+      "Recueil",
+      "Fables de La Fontaine, second recueil (livres VII à XI, publiés en 1678-1679)"
+    ],
+    [
+      "Morale",
+      "explicite, au début (vers 1-9) ; la fin laisse la punition du passager sans commentaire"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Quelle est l’idée de départ ?",
+      "texte": [
+        "Le poète commence par une exclamation : « Oh ! combien le péril enrichirait les dieux, / Si nous nous souvenions des vœux qu’il nous fait faire ! » Mais « le péril passé, l’on ne se souvient guère / De ce qu’on a promis aux cieux ; / Ou compte seulement ce qu’on doit à la terre. » L’impie le dit : « Jupiter […] est un bon créancier ; / Il ne se sert jamais d’huissier. » Le poète répond par une question : « Eh ! qu’est-ce donc que le tonnerre ? » Ainsi, avant le récit, la fable pose déjà la réponse au défi."
+      ]
+    },
+    {
+      "titre": "Que fait le passager ?",
+      "texte": [
+        "Pendant l’orage, un passager « avait voué cent bœufs au vainqueur des Titans. / Il n’en avait pas un ». Le texte plaisante : « vouer cent éléphants / N’aurait pas coûté davantage ». Au rivage, il « brûla quelques os » et dit à Jupiter : « prends mon vœu ; le voilà : / C’est un parfum de bœuf que ta grandeur respire. / La fumée est ta part : je ne te dois plus rien. » L’homme s’adresse au dieu en l’appelant « Sire Jupin », avec une familiarité qui ressemble à du marchandage. Son raisonnement est celui d’un débiteur qui paie en fumée."
+      ]
+    },
+    {
+      "titre": "Comment Jupiter se venge-t-il ?",
+      "texte": [
+        "« Jupiter fit semblant de rire ; / Mais, après quelques jours, le dieu l’attrapa bien, / Envoyant un songe lui dire / Qu’un tel trésor était en tel lieu. » L’homme « Courut au trésor comme au feu ». Il rencontre des voleurs : n’ayant « Qu’un écu pour toute ressource », il leur promet « cent talents d’or » enterrés « dans telle bourgade ». Les voleurs trouvent l’endroit suspect : « Mon camarade, / Tu te moques de nous ; meurs, et va chez Pluton / Porter tes cent talents en don. » Le passager est puni par son propre procédé : il promet ce qu’il n’a pas, comme il avait promis cent bœufs."
+      ]
+    },
+    {
+      "titre": "Quelle leçon tirer de cette fable ?",
+      "texte": [
+        "La fable ne comporte pas de morale finale séparée. La leçon se lit dans le parallèle entre les deux promesses : le passager a promis des bœufs qu’il n’avait pas, et les voleurs ne croient pas aux trésors qu’il invente. Jupiter l’a « attrapé » en lui offrant une chance qui lui a coûté la vie. Le vers final, « Porter tes cent talents en don », est la réplique cruelle d’une justice poétique."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Exclamation initiale",
+      "citation": "Oh ! combien le péril enrichirait les dieux",
+      "effet": "Le poète évoque l’oubli des vœux pour mieux le moquer."
+    },
+    {
+      "procede": "Plaisanterie impie",
+      "citation": "Il ne se sert jamais d’huissier.",
+      "effet": "L’impie traite Jupiter de créancier trop doux."
+    },
+    {
+      "procede": "Hyperbole",
+      "citation": "vouer cent éléphants / N’aurait pas coûté davantage",
+      "effet": "Le vœu coûte autant à qui n’a rien."
+    },
+    {
+      "procede": "Familiarité",
+      "citation": "Sire Jupin, dit-il, prends mon vœu ; le voilà",
+      "effet": "Le ton du passager manque de respect."
+    },
+    {
+      "procede": "Ironie divine",
+      "citation": "Jupiter fit semblant de rire",
+      "effet": "Le dieu cache sa vengeance sous un sourire."
+    },
+    {
+      "procede": "Parallélisme",
+      "citation": "Il leur promit cent talents d’or",
+      "effet": "La promesse faite aux voleurs répond à celle faite au dieu."
+    },
+    {
+      "procede": "Chute cruelle",
+      "citation": "Porter tes cent talents en don.",
+      "effet": "La réplique du voleur fait mourir le passager par son propre procédé."
+    }
+  ],
+  "morale": "Morale implicite : l’homme qui oublie ses vœux est puni par sa propre promesse sans valeur. Le début donne l’idée : le péril passé, « l’on ne se souvient guère / De ce qu’on a promis aux cieux ».",
+  "faq": [
+    {
+      "q": "Quelle est la morale de Jupiter et le Passager ?",
+      "r": "La fable ne la formule pas à la fin, mais le début la donne : le péril passé, on oublie ce qu’on a promis aux dieux. Le passager promet cent bœufs sans en avoir, puis paie par la mort une promesse de trésor tout aussi vaine."
+    },
+    {
+      "q": "Pourquoi l’impie dit-il que Jupiter est un bon créancier ?",
+      "r": "C’est la plaisanterie de l’impie : Jupiter ne réclame jamais ses dettes par huissier. La Fontaine répond : « Eh ! qu’est-ce donc que le tonnerre ? » : le tonnerre est le moyen de rappel du dieu."
+    }
+  ]
+}

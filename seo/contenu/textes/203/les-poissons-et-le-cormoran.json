@@ -1,0 +1,101 @@
+{
+  "recueil": 203,
+  "slug": "les-poissons-et-le-cormoran",
+  "titre": "Les Poissons et le Cormoran",
+  "ordre": 195,
+  "type": "fable",
+  "section": "Livre X",
+  "reponse_directe": "Un cormoran trop vieux pour pêcher invente une ruse. Il avertit les poissons que le maître de l’étang va pêcher dans huit jours et leur promet de les emmener dans un refuge secret. Il les porte un par un, puis les mange. La Fontaine ajoute que l’homme les aurait aussi mangés.",
+  "faits": [
+    [
+      "Forme",
+      "48 vers mêlés (longueurs variées)"
+    ],
+    [
+      "Livre",
+      "Livre X, fable 4"
+    ],
+    [
+      "Date",
+      "Livres VII à XI publiés en 1678-1679"
+    ],
+    [
+      "Recueil",
+      "Fables de La Fontaine, second recueil"
+    ],
+    [
+      "Moralité",
+      "à la fin : ne pas se fier à ceux qui sont « mangeurs de gens »"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Quelle est l’histoire des Poissons et du Cormoran ?",
+      "texte": [
+        "Le début installe la situation du cormoran : jadis, il n’était « point d’étang dans tout le voisinage » qui ne lui payât tribut. Puis l’âge a changé les choses : « lorsque le long âge / Eut glacé le pauvre animal, / La même cuisine alla mal ». Trop vieux pour voir « au fond des eaux », sans « filets ni réseaux », il « Souffrait une disette extrême »."
+      ]
+    },
+    {
+      "titre": "Comment le cormoran trompe-t-il les poissons ?",
+      "texte": [
+        "Le narrateur pose la question : « Que fit-il ? » La réponse est une formule : « Le besoin, docteur en stratagème, / Lui fournit celui-ci ». Le cormoran charge une écrevisse de porter l’avis : « La maître de ce lieu dans huit jours pêchera ». Le peuple de l’étang s’affole et envoie une délégation : « Seigneur Cormoran, / D’où vous vient cet avis ? Quel est votre garant ? »",
+        "Les questions des poissons sont raisonnables, mais le cormoran répond avec aplomb : « je vous porterai tous, / L’un après l’autre, en ma retraite. » Il vante un refuge que « Nature y creusa de ses mains, / Inconnu des traîtres humains ». Le mot « humains » détourne la menace de lui vers les hommes, et le piège fonctionne : « On le crut. »"
+      ]
+    },
+    {
+      "titre": "Que devient le peuple des poissons ?",
+      "texte": [
+        "Le cormoran les porte « Sous ce rocher peu fréquenté », dans « un endroit / Transparent, peu creux, fort étroit ». L’adjectif « Transparent » dit tout : il voit ses proies. Il les prend « sans peine, un jour l’un, un jour l’autre ». Le surnom « cormoran le bon apôtre » est ironique : il a l’air du sage conseiller, il est le prédateur.",
+        "La morale est donnée sans détour : on ne doit jamais avoir confiance « En ceux qui sont mangeurs de gens ». Puis le narrateur surprend le lecteur : les poissons « y perdirent peu », car « l’humaine engeance / En aurait aussi bien croqué sa bonne part ». Il conclut : « Qu’importe qui vous mange, homme ou loup ? », « Un jour plus tôt, un jour plus tard, / Ce n’est pas grande différence. »"
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Hyperbole du passé",
+      "citation": "Viviers et réservoirs lui payaient pension.",
+      "effet": "Le cormoran est décrit comme un seigneur qui perçoit un tribut."
+    },
+    {
+      "procede": "Personnification du besoin",
+      "citation": "Le besoin, docteur en stratagème",
+      "effet": "La nécessité devient un maître qui enseigne la ruse."
+    },
+    {
+      "procede": "Style direct",
+      "citation": "Seigneur Cormoran, / D’où vous vient cet avis ?",
+      "effet": "Les poissons interrogent poliment leur ennemi."
+    },
+    {
+      "procede": "Mensonge persuasif",
+      "citation": "Inconnu des traîtres humains",
+      "effet": "Le cormoran désigne un autre coupable pour gagner leur confiance."
+    },
+    {
+      "procede": "Antiphrase",
+      "citation": "cormoran le bon apôtre",
+      "effet": "Le surnom feint le respect pour dénoncer l’hypocrisie."
+    },
+    {
+      "procede": "Adjectif révélateur",
+      "citation": "Transparent, peu creux, fort étroit",
+      "effet": "Le lieu choisi permet de surveiller et d’attraper facilement les poissons."
+    },
+    {
+      "procede": "Cynisme final",
+      "citation": "Qu’importe qui vous mange, homme ou loup ?",
+      "effet": "La Fontaine rappelle que le danger vient de partout."
+    }
+  ],
+  "morale": "« Il leur apprit à leurs dépens / Que l’on ne doit jamais avoir de confiance / En ceux qui sont mangeurs de gens. »",
+  "faq": [
+    {
+      "q": "Quelle est la morale des Poissons et du Cormoran ?",
+      "r": "La fable enseigne qu’on ne doit jamais avoir confiance « En ceux qui sont mangeurs de gens ». Le protecteur apparent est le prédateur. La Fontaine ajoute que les poissons auraient fini mangés par les hommes de toute façon."
+    },
+    {
+      "q": "Comment le cormoran trompe-t-il les poissons ?",
+      "r": "Il leur fait dire par une écrevisse que le maître de l’étang va pêcher. Il propose ensuite de les porter l’un après l’autre dans un refuge sûr, qu’il dit inconnu des hommes. En réalité, il les place dans un endroit étroit et les mange."
+    }
+  ]
+}

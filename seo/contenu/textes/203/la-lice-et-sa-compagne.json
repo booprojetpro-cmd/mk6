@@ -1,0 +1,95 @@
+{
+  "recueil": 203,
+  "slug": "la-lice-et-sa-compagne",
+  "titre": "La Lice et sa Compagne",
+  "ordre": 29,
+  "type": "fable",
+  "section": "Livre II",
+  "reponse_directe": "Dans La Lice et sa Compagne, une lice sur le point de mettre bas obtient d’une compagne un abri provisoire, puis refuse de le quitter : ses petits sont forts. La morale est que ce qu’on prête aux méchants, on le regrette ; laissez-leur prendre un pied, ils en prendront quatre.",
+  "faits": [
+    [
+      "Forme",
+      "20 vers mêlés (alexandrins, octosyllabes et vers plus courts)"
+    ],
+    [
+      "Recueil",
+      "Fables, livre II, fable 7"
+    ],
+    [
+      "Date",
+      "1668 (livres I à VI des Fables)"
+    ],
+    [
+      "Personnages",
+      "une lice (chienne), sa compagne"
+    ],
+    [
+      "Morale",
+      "explicite, dans les derniers vers"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Que raconte La Lice et sa Compagne ?",
+      "texte": [
+        "« Une lice étant sur son terme », c’est-à-dire près de mettre bas, ne sait « où mettre un fardeau si pressant ». Elle insiste tant que sa compagne « consent / De lui prêter sa hutte, où la lice s’enferme ». La Fontaine suit ensuite le prêt dans le temps, en trois échéances : l’installation, la première prolongation, puis le refus de partir."
+      ]
+    },
+    {
+      "titre": "Comment la lice fait-elle durer le prêt ?",
+      "texte": [
+        "Quand la compagne revient, la lice « demande encore une quinzaine ». Elle donne une excuse : « Ses petits ne marchaient, disait-elle, qu’à peine. » Le verbe « disait-elle » signale qu’il s’agit d’une affirmation sans preuve. Le narrateur abrège : « Pour faire court, elle l’obtient. » Il laisse entendre que la compagne est trop gentille.",
+        "Au second terme, la propriétaire réclame sa place : « Sa maison, sa chambre, son lit ». L’énumération, de plus en plus précise, souligne ce qu’elle demande simplement : son chez-soi. La lice « montre les dents, et dit : / Je suis prête à sortir avec toute ma bande / Si vous pouvez nous mettre hors. » L’expression « montre les dents » est à prendre au sens propre pour une chienne. La menace est directe, appuyée par un fait : « Ses enfants étaient déjà forts. »"
+      ]
+    },
+    {
+      "titre": "Quelle est la morale de la fable ?",
+      "texte": [
+        "La Fontaine passe au présent pour généraliser : « Ce qu’on donne aux méchants, toujours on le regrette ». Il décrit alors ce qui attend le prêteur : « Pour tirer d’eux ce qu’on leur prête, / Il faut que l’on en vienne aux coups ; / Il faut plaider ; il faut combattre. » L’anaphore de « il faut » donne à la leçon un ton d’inévitabilité. Les deux derniers vers sont un proverbe en forme de conseil : « Laissez leur prendre un pied chez vous : / Ils en auront bientôt pris quatre. » Un pied, quatre : l’image joue sur les quatre pattes de la lice, qui avance peu à peu dans la hutte."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Progression temporelle",
+      "citation": "Au bout de quelque temps sa compagne revient.",
+      "effet": "Le récit suit le prêt par étapes, avec des repères temporels précis."
+    },
+    {
+      "procede": "Discours rapporté",
+      "citation": "Ses petits ne marchaient, disait-elle, qu’à peine.",
+      "effet": "L’incise souligne que l’excuse n’est pas garantie."
+    },
+    {
+      "procede": "Gradation",
+      "citation": "Sa maison, sa chambre, son lit",
+      "effet": "L’énumération descend du plus large au plus intime."
+    },
+    {
+      "procede": "Menace",
+      "citation": "La lice cette fois montre les dents",
+      "effet": "Le geste animal marque le retournement de la lice."
+    },
+    {
+      "procede": "Anaphore",
+      "citation": "Il faut plaider ; il faut combattre.",
+      "effet": "La répétition de « il faut » exprime la contrainte."
+    },
+    {
+      "procede": "Proverbe",
+      "citation": "Laissez leur prendre un pied chez vous : / Ils en auront bientôt pris quatre.",
+      "effet": "Le dernier vers donne une formule à retenir sur les profiteurs."
+    }
+  ],
+  "morale": "Elle est explicite et placée à la fin : « Laissez leur prendre un pied chez vous : / Ils en auront bientôt pris quatre ».",
+  "faq": [
+    {
+      "q": "Quelle est la morale de La Lice et sa Compagne ?",
+      "r": "La Fontaine écrit : « Ce qu’on donne aux méchants, toujours on le regrette ». Il termine par un proverbe : « Laissez leur prendre un pied chez vous : / Ils en auront bientôt pris quatre. » Il faut se méfier de ceux qui abusent d’un service."
+    },
+    {
+      "q": "Pourquoi la lice refuse-t-elle de quitter la hutte ?",
+      "r": "Parce que ses petits sont devenus forts. Elle dit qu’elle est « prête à sortir avec toute ma bande / Si vous pouvez nous mettre hors ». Sa compagne ne peut pas la déloger sans combat."
+    }
+  ]
+}

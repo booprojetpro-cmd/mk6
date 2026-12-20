@@ -1,0 +1,114 @@
+{
+  "recueil": 203,
+  "slug": "le-lion-malade-et-le-renard",
+  "titre": "Le Lion malade et le Renard",
+  "ordre": 117,
+  "type": "fable",
+  "section": "Livre VI",
+  "reponse_directe": "Dans Le Lion malade et le Renard, le lion, malade dans son antre, exige que chaque espèce lui envoie des députés, sous la protection d’un passe-port. Les renards refusent : ils voient les traces entrer dans l’antre et aucune n’en sortir. La fable enseigne la méfiance envers les invitations d’un puissant.",
+  "faits": [
+    [
+      "Forme",
+      "24 vers mêlés (octosyllabes et alexandrins)"
+    ],
+    [
+      "Livre",
+      "Livre VI, fable 14"
+    ],
+    [
+      "Date",
+      "1668 (livres I à VI du premier recueil)"
+    ],
+    [
+      "Morale",
+      "implicite : elle se lit dans la remarque du renard sur l’antre"
+    ],
+    [
+      "Personnages",
+      "le lion, les animaux députés, les renards"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle Le Lion malade et le Renard ?",
+      "texte": [
+        "Un lion « dans son antre était malade ». Il fait annoncer à ses vassaux que chaque espèce doit lui envoyer une ambassade. En vingt-quatre vers, la fable raconte la convocation, puis le refus d’un renard de s’y rendre. Elle s’achève sur la phrase du renard, qui tient lieu de morale."
+      ]
+    },
+    {
+      "titre": "Quel est l’ordre donné par le lion ?",
+      "texte": [
+        "Le roi promet de bien traiter les députés, « eux et leur suite », avec une garantie : « Foi de lion, très bien écrite : / Bon passe-port contre la dent, / Contre la griffe tout autant ». Les mots « dent » et « griffe » rappellent le danger : la protection est un sauf-conduit contre le roi lui-même.",
+        "L’ordre est traité comme un acte administratif : « L’édit du prince s’exécute : / De chaque espèce on lui députe. » La sécheresse de ces vers contraste avec la menace implicite."
+      ]
+    },
+    {
+      "titre": "Pourquoi les renards refusent-ils ?",
+      "texte": [
+        "Les renards « gardant la maison », l’un d’eux explique son raisonnement : les pas dans la poussière « Par ceux qui s’en vont faire au malade leur cour, / Tous, sans exception, regardent sa tanière ; / Pas un ne marque de retour ». Il en tire une conclusion : « Cela nous met en méfiance. » Il remercie le roi avec ironie : « Grand merci de son passe-port. » La logique est celle d’une enquête : il observe des traces, compte les retours, et refuse de croire à la parole du lion."
+      ]
+    },
+    {
+      "titre": "Que veut dire la dernière phrase ?",
+      "texte": [
+        "Le renard conclut : « Je le crois bon : mais dans cet antre / Je vois fort bien comme l’on entre, / Et ne vois pas comme on en sort. » Il feint de croire au passe-port pour mieux dire que sa valeur ne compte pas devant l’antre, qui a une entrée et pas de sortie. La fable n’a pas de morale séparée : l’image de l’antre suffit. Le lecteur comprend qu’il faut se méfier de celui qui offre sa protection tout en détenant le pouvoir de nuire."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Formule officielle",
+      "citation": "De par le roi des animaux",
+      "effet": "La formule de chancellerie rappelle un édit royal."
+    },
+    {
+      "procede": "Parodie administrative",
+      "citation": "Foi de lion, très bien écrite",
+      "effet": "Le ton d’un acte officiel est parodié."
+    },
+    {
+      "procede": "Antithèse",
+      "citation": "Bon passe-port contre la dent, / Contre la griffe tout autant",
+      "effet": "La garantie promet l’absence de ce que le lion peut faire."
+    },
+    {
+      "procede": "Observation",
+      "citation": "Les pas empreints sur la poussière",
+      "effet": "Le renard raisonne à partir de traces."
+    },
+    {
+      "procede": "Constat",
+      "citation": "Pas un ne marque de retour",
+      "effet": "Le vers dit sans commentaire l’absence de survivant."
+    },
+    {
+      "procede": "Politesse ironique",
+      "citation": "Que sa majesté nous dispense",
+      "effet": "Le renard refuse en restant poli."
+    },
+    {
+      "procede": "Image finale",
+      "citation": "Je vois fort bien comme l’on entre, / Et ne vois pas comme on en sort.",
+      "effet": "La phrase tient lieu de morale en opposant entrer et sortir."
+    }
+  ],
+  "morale": "La morale est implicite : elle tient dans la phrase du renard, « Je vois fort bien comme l’on entre, / Et ne vois pas comme on en sort. » Il faut se méfier du puissant qui promet sa protection.",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Lion malade et le Renard ?",
+      "r": "La fable ne l’énonce pas. Elle se lit dans le dernier propos du renard : « Je vois fort bien comme l’on entre, / Et ne vois pas comme on en sort. » On doit se méfier d’un piège habillé de promesses."
+    },
+    {
+      "q": "Pourquoi le renard ne veut-il pas rendre visite au lion ?",
+      "r": "Il voit que les traces de pas entrent dans l’antre et qu’aucune n’en ressort. Même si le lion a promis un passe-port, il ne veut pas tenter de savoir comment on sort de l’antre."
+    },
+    {
+      "q": "Que signifie le passe-port du lion ?",
+      "r": "C’est la garantie écrite du roi : « Bon passe-port contre la dent, / Contre la griffe tout autant ». Il est censé protéger les députés contre le lion lui-même, mais le renard n’y croit pas."
+    },
+    {
+      "q": "Combien de vers compte cette fable ?",
+      "r": "La fable compte vingt-quatre vers mêlés. Les douze premiers expliquent l’ordre du lion, et les suivants donnent la réponse d’un renard qui refuse de se rendre dans l’antre."
+    }
+  ]
+}

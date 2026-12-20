@@ -1,0 +1,124 @@
+{
+  "recueil": 203,
+  "slug": "la-cour-du-lion",
+  "titre": "La Cour du Lion",
+  "ordre": 134,
+  "type": "fable",
+  "section": "Livre VII",
+  "reponse_directe": "Un lion réunit tous ses vassaux dans son antre, un « charnier » qui sent mauvais. L’ours, qui se bouche le nez, est tué. Le singe, qui loue l’odeur, est puni pour sa flatterie. Le renard, interrogé, prétend avoir un rhume. La morale : à la cour, ni flatteur ni trop sincère, il faut savoir répondre « en Normand ».",
+  "faits": [
+    [
+      "Forme",
+      "36 vers mêlés (alexandrins et octosyllabes), rimes irrégulières"
+    ],
+    [
+      "Livre",
+      "Livre VII, fable 7"
+    ],
+    [
+      "Date",
+      "Livre VII publié en 1678"
+    ],
+    [
+      "Morale",
+      "explicite, à la fin (vers 33 à 36)"
+    ],
+    [
+      "Personnages",
+      "le lion, l’ours, le singe, le renard"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Quel est le sujet de La Cour du Lion ?",
+      "texte": [
+        "Le lion convoque ses sujets pour une cour plénière. Il y reçoit trois animaux et en frappe deux : celui qui dit la vérité (l’ours), celui qui flatte trop (le singe). Le troisième, le renard, s’en sort par une feinte. La fable est donc un petit manuel de survie à la cour : pas de franchise brutale, pas de flatterie grossière, une réponse ambiguë."
+      ]
+    },
+    {
+      "titre": "Pourquoi le lion réunit-il sa cour ?",
+      "texte": [
+        "La fable commence comme un décret : « Sa majesté lionne un jour voulut connaître / De quelles nations le ciel l’avait fait maître ». Le roi envoie « une circulaire écriture / Avec son sceau », annonçant qu’un « mois durant » il tiendrait « Cour plénière ». Le vocabulaire administratif est ici un jeu : il rend un lion bureaucrate. Le texte parle de « magnificence » et de « puissance », mais l’invitation cache un piège. « En son louvre il les invita. / Quel louvre ! un vrai charnier ». La rime entre « invita » et « se porta » enchaîne l’invitation et l’odeur, qui arrive aussitôt « au nez des gens »."
+      ]
+    },
+    {
+      "titre": "Que se passe-t-il avec l’ours et avec le singe ?",
+      "texte": [
+        "L’ours « boucha sa narine », et le narrateur en tire un commentaire : « Il se fût bien passé de faire cette mine ». La sanction est immédiate : « le monarque irrité / L’envoya chez Pluton faire le dégoûté ». Le verbe « envoya » suffit à dire la mort, avec un humour noir : l’ours est envoyé « chez Pluton ». Le singe voit le danger et applaudit : il « approuva fort cette sévérité » et, « flatteur excessif », loua « la colère / Et la griffe du prince, et l’antre, et cette odeur ». Sa flatterie va trop loin : « Il n’était ambre, il n’était fleur / Qui ne fût ail au prix ». Le résultat est un échec : « Sa sotte flatterie / Eut un mauvais succès, et fut encor punie ». Le narrateur compare le lion à un tyran célèbre : « Ce monseigneur du lion-là / Fut parent de Caligula »."
+      ]
+    },
+    {
+      "titre": "Comment le renard évite-t-il la punition ?",
+      "texte": [
+        "Le roi interroge le renard : « Que sens-tu ? dis-le-moi : parle sans déguiser ». La consigne est un piège, car répondre franchement ou flatter mène au même danger. Le renard « aussitôt de s’excuser » : il allègue « un grand rhume ». Il « ne pouvait que dire / Sans odorat ». L’esquive est efficace, et le narrateur le constate : « Bref, il s’en tire ». La leçon est donnée aussitôt : « Ceci vous sert d’enseignement : / Ne soyez à la cour, si vous voulez y plaire, / Ni fade adulateur, ni parleur trop sincère, / Et tâchez quelquefois de répondre en Normand ». « Répondre en Normand » signifie donner une réponse qui ne s’engage ni pour ni contre. Le conseil tient en peu de mots, et le dernier vers a la souplesse qu’il recommande."
+      ]
+    },
+    {
+      "titre": "Que représentent l’ours, le singe et le renard ?",
+      "texte": [
+        "Les trois courtisans incarnent trois attitudes devant le pouvoir. L’ours, dont la grimace dit tout haut ce qu’il pense, paie sa franchise. Le singe, qui « loua la colère / Et la griffe du prince », paie son excès de zèle : la flatterie trop visible déplaît autant que la critique. Le renard, lui, trouve la voie moyenne et le narrateur le dit en trois mots : « Bref, il s’en tire »."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Ton de décret",
+      "citation": "Sa majesté lionne un jour voulut connaître",
+      "effet": "Le lion est présenté comme un souverain officiel, ce qui rend la suite plus cruelle."
+    },
+    {
+      "procede": "Exclamation et rejet",
+      "citation": "Quel louvre ! un vrai charnier",
+      "effet": "Le contraste entre « louvre » et « charnier » ruine la magnificence annoncée."
+    },
+    {
+      "procede": "Euphémisme macabre",
+      "citation": "L’envoya chez Pluton faire le dégoûté",
+      "effet": "La mort de l’ours est dite comme une plaisanterie, ce qui montre la cruauté du lion."
+    },
+    {
+      "procede": "Hyperbole",
+      "citation": "Il n’était ambre, il n’était fleur / Qui ne fût ail au prix",
+      "effet": "La flatterie du singe est si excessive qu’elle en devient grotesque."
+    },
+    {
+      "procede": "Allusion historique",
+      "citation": "Fut parent de Caligula",
+      "effet": "Le lion est comparé à un tyran cruel de l’Antiquité."
+    },
+    {
+      "procede": "Discours direct",
+      "citation": "Que sens-tu ? dis-le-moi : parle sans déguiser",
+      "effet": "La question du roi est un piège, car toute réponse risque de déplaire."
+    },
+    {
+      "procede": "Esquive",
+      "citation": "Alléguant un grand rhume",
+      "effet": "Le renard fait une réponse qui ne le compromet pas, et sauve sa vie."
+    },
+    {
+      "procede": "Conseil final",
+      "citation": "Et tâchez quelquefois de répondre en Normand",
+      "effet": "La leçon en un vers recommande la prudence, et s’énonce en clin d’œil."
+    }
+  ],
+  "morale": "Explicite, à la fin : « Ceci vous sert d’enseignement : / Ne soyez à la cour, si vous voulez y plaire, / Ni fade adulateur, ni parleur trop sincère, / Et tâchez quelquefois de répondre en Normand. »",
+  "faq": [
+    {
+      "q": "Quelle est la morale de La Cour du Lion ?",
+      "r": "La morale est dans les quatre derniers vers : à la cour, il ne faut être « Ni fade adulateur, ni parleur trop sincère », et il faut « quelquefois » savoir « répondre en Normand », c’est-à-dire donner une réponse prudente qui ne s’engage pas."
+    },
+    {
+      "q": "Quel est le résumé de La Cour du Lion ?",
+      "r": "Le lion convoque ses vassaux dans son antre, qui sent le charnier. L’ours se bouche le nez et est tué. Le singe flatte l’odeur et est puni. Le renard prétend avoir un rhume et s’en tire sans dommage."
+    },
+    {
+      "q": "Que signifie répondre en Normand ?",
+      "r": "Dans la fable, c’est donner une réponse prudente, qui n’affirme ni ne nie. Le renard l’illustre : il ne dit ni que l’antre sent bon, ni qu’il sent mauvais, mais qu’il a un grand rhume et ne sent rien."
+    },
+    {
+      "q": "Quelle est la date de La Cour du Lion ?",
+      "r": "La Cour du Lion est la fable 7 du Livre VII, publié en 1678 dans le second recueil des Fables. Elle compte 36 vers mêlés, d’un récit alerte qui va de la convocation du roi à la morale."
+    }
+  ]
+}

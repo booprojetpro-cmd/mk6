@@ -1,0 +1,105 @@
+{
+  "recueil": 203,
+  "slug": "le-marchand-le-gentilhomme-le-patre-et-le-fils-de-roi",
+  "titre": "Le Marchand, le Gentilhomme, le Pâtre et le Fils de Roi",
+  "ordre": 207,
+  "type": "fable",
+  "section": "Livre X",
+  "reponse_directe": "Quatre naufragés, un marchand, un noble, un pâtre et un fils de roi, sont réduits à la misère. Chacun propose d’enseigner son savoir, mais seul le pâtre pense au repas du jour et va faire des fagots. La Fontaine conclut que la main est le plus sûr et le plus prompt secours.",
+  "faits": [
+    [
+      "Forme",
+      "52 vers mêlés (longueurs variées)"
+    ],
+    [
+      "Livre",
+      "Livre X, fable 16"
+    ],
+    [
+      "Date",
+      "Livres VII à XI publiés en 1678-1679"
+    ],
+    [
+      "Recueil",
+      "Fables de La Fontaine, second recueil"
+    ],
+    [
+      "Personnages",
+      "un marchand, un gentilhomme, un pâtre, un fils de roi"
+    ],
+    [
+      "Moralité",
+      "dans les quatre derniers vers"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle cette fable ?",
+      "texte": [
+        "Les quatre premiers vers installent une scène de naufrage : « Quatre chercheurs de nouveaux mondes, / Presque nus, échappés à la fureur des ondes ». Le vers 3 les énumère : « Un trafiquant, un noble, un pâtre, un fils de roi ». Ils sont « Réduits au sort de Bélisaire », général tombé dans la pauvreté. Ils mendient et racontent « quel sort les avait assemblés ». Le narrateur élude : « C’est un récit de longue haleine »."
+      ]
+    },
+    {
+      "titre": "Que décident-ils au bord de la fontaine ?",
+      "texte": [
+        "Les naufragés tiennent conseil « au bord d’une fontaine ». « Le prince s’étendit sur le malheur des grands », mais le pâtre fait une proposition pratique : oublier le passé et « De pourvoir au commun besoin ». Sa formule est vive : « La plainte, ajouta-t-il, guérit-elle son homme ? / Travaillons ». Le narrateur s’étonne avec ironie : « Un pâtre ainsi parler ! » et affirme que le ciel n’a pas donné « qu’aux têtes couronnées / De l’esprit et de la raison ».",
+        "Les trois autres approuvent d’abord, mais ils proposent des savoirs inutiles. Le marchand donnera des leçons d’arithmétique « A tant par mois ». Le prince enseignera « la politique ». Le noble : « Moi je sais le blason ». Le narrateur remarque que, en Inde, on n’a que faire de « La sotte vanité de ce jargon frivole »."
+      ]
+    },
+    {
+      "titre": "Qu’est-ce que le pâtre leur répond ?",
+      "texte": [
+        "Le pâtre répond avec bon sens : « Le mois a trente jours : jusqu’à cette échéance / Jeûnerons-nous, par votre foi ? » Il met le doigt sur le calendrier : « Vous me donnez une espérance / Belle, mais éloignée ; et cependant j’ai faim. » Il ajoute : « Votre science / Est courte là-dessus : ma main y suppléera. » Il part dans un bois, y fait « des fagots », dont la vente nourrit le groupe deux jours.",
+        "La morale est portée par le narrateur : « Je conclus de cette aventure / Qu’il ne faut pas tant d’art pour conserver ses jours ; / Et, grâce aux dons de la nature, / La main est le plus sûr et le plus prompt secours. » La Fontaine donne l’avantage au travail manuel sur les savoirs prestigieux."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Énumération",
+      "citation": "Un trafiquant, un noble, un pâtre, un fils de roi",
+      "effet": "Le vers rassemble quatre conditions sociales qui deviennent égales dans la misère."
+    },
+    {
+      "procede": "Allusion historique",
+      "citation": "Réduits au sort de Bélisaire",
+      "effet": "Le nom de Bélisaire évoque une chute de la grandeur à la misère."
+    },
+    {
+      "procede": "Question rhétorique",
+      "citation": "La plainte, ajouta-t-il, guérit-elle son homme ?",
+      "effet": "Le pâtre pose une question qui invite à l’action."
+    },
+    {
+      "procede": "Exclamation ironique",
+      "citation": "Un pâtre ainsi parler !",
+      "effet": "Le narrateur imite la surprise des préjugés sociaux."
+    },
+    {
+      "procede": "Satire",
+      "citation": "La sotte vanité de ce jargon frivole",
+      "effet": "Le blason est traité avec dédain."
+    },
+    {
+      "procede": "Argument concret",
+      "citation": "Le mois a trente jours",
+      "effet": "Le pâtre oppose la durée du mois à la faim du moment."
+    },
+    {
+      "procede": "Maxime",
+      "citation": "La main est le plus sûr et le plus prompt secours.",
+      "effet": "La conclusion donne la valeur du travail pratique."
+    }
+  ],
+  "morale": "« Je conclus de cette aventure / Qu’il ne faut pas tant d’art pour conserver ses jours ; / Et, grâce aux dons de la nature, / La main est le plus sûr et le plus prompt secours. »",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Marchand, du Gentilhomme, du Pâtre et du Fils de Roi ?",
+      "r": "La Fontaine conclut qu’il ne faut pas tant d’art pour conserver ses jours : la main est le plus sûr et le plus prompt secours. Le travail concret vaut mieux que les savoirs de prestige."
+    },
+    {
+      "q": "Pourquoi le pâtre fait-il des fagots ?",
+      "r": "Parce que les trois autres lui proposent des leçons payées à la fin du mois, alors qu’il a faim tout de suite. Il va couper du bois, vend des fagots, et assure ainsi deux jours de nourriture au groupe."
+    }
+  ]
+}

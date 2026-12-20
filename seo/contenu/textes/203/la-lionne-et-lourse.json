@@ -1,0 +1,110 @@
+{
+  "recueil": 203,
+  "slug": "la-lionne-et-lourse",
+  "titre": "La Lionne et l’Ourse",
+  "ordre": 204,
+  "type": "fable",
+  "section": "Livre X",
+  "reponse_directe": "Une lionne dont le petit a été pris par un chasseur rugit toute la nuit. L’ourse lui demande pourquoi elle se plaint, elle qui a dévoré tant d’enfants. La lionne accuse le destin. La Fontaine répond aux humains : ceux qui se croient haïs des dieux n’ont qu’à penser à Hécube.",
+  "faits": [
+    [
+      "Forme",
+      "26 vers mêlés (longueurs variées)"
+    ],
+    [
+      "Livre",
+      "Livre X, fable 13"
+    ],
+    [
+      "Date",
+      "Livres VII à XI publiés en 1678-1679"
+    ],
+    [
+      "Recueil",
+      "Fables de La Fontaine, second recueil"
+    ],
+    [
+      "Moralité",
+      "dans les derniers vers, adressée aux humains"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Que raconte La Lionne et l’Ourse ?",
+      "texte": [
+        "Le premier vers présente le deuil : « Mère lionne avait perdu son faon : / Un chasseur l’avait pris. » La douleur est telle que « toute la forêt était importunée ». Même la nuit, qui offre « son obscurité, / Son silence, et ses autres charmes », n’arrête « les vacarmes » de « la reine des bois ». Personne ne dort : « Nul animal n’était du sommeil visité »."
+      ]
+    },
+    {
+      "titre": "Que lui dit l’ourse ?",
+      "texte": [
+        "Un animal ose enfin parler : « L’ourse enfin lui dit : Ma commère, / Un mot sans plus ». Sa question est précise : « tous les enfants / Qui sont passés entre vos dents / N’avaient-ils ni père ni mère ? » La lionne reconnaît : « Ils en avaient. » L’ourse tire la conclusion : « Si tant de mères se sont tues, / Que ne vous taisez-vous aussi ? »",
+        "La lionne ne cède pas : « Moi, me taire ! moi malheureuse ! / Ah ! j’ai perdu mon fils ! » Elle se voit déjà vieille et seule : « il me faudra traîner / Une vieillesse douloureuse ! » L’ourse insiste : « qui vous force à vous y condamner ? » La réponse est un lieu commun : « Hélas ! c’est le Destin qui me hait. »"
+      ]
+    },
+    {
+      "titre": "Que dit La Fontaine aux humains ?",
+      "texte": [
+        "Le narrateur reprend la parole : « Ces paroles / Ont été de tout temps en la bouche de tous. / Misérables humains, ceci s’adresse à vous ! » L’adresse directe fait sortir la fable du monde animal. Il dénonce les « plaintes frivoles » de ceux qui se jugent persécutés.",
+        "Le dernier couple de vers propose un remède : « Quiconque, en pareil cas, se croit haï des cieux, / Qu’il considère Hécube, il rendra grâce aux dieux. » Hécube est, dans la mythologie grecque, l’épouse de Priam, qui voit mourir ses enfants et tomber Troie. Comparer son malheur au nôtre relativise nos plaintes : la lionne, qui a déchiré tant de petits, se plaint pourtant comme si elle était la seule victime du sort. L’ourse l’a bien vu, et La Fontaine donne raison à l’ourse."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Hyperbole sonore",
+      "citation": "Poussait un tel rugissement",
+      "effet": "Le cri de la lionne remplit la forêt."
+    },
+    {
+      "procede": "Périphrase",
+      "citation": "De la reine des bois",
+      "effet": "La lionne est désignée par un titre royal."
+    },
+    {
+      "procede": "Dialogue",
+      "citation": "Ma commère, / Un mot sans plus",
+      "effet": "L’ourse prend la parole avec familiarité et franchise."
+    },
+    {
+      "procede": "Question rhétorique",
+      "citation": "Que ne vous taisez-vous aussi ?",
+      "effet": "La question renvoie la lionne à ses propres victimes."
+    },
+    {
+      "procede": "Plainte",
+      "citation": "Moi, me taire ! moi malheureuse !",
+      "effet": "La répétition du pronom marque l’égocentrisme de la douleur."
+    },
+    {
+      "procede": "Lieu commun",
+      "citation": "c’est le Destin qui me hait",
+      "effet": "La lionne accuse le sort au lieu de se juger."
+    },
+    {
+      "procede": "Apostrophe",
+      "citation": "Misérables humains, ceci s’adresse à vous !",
+      "effet": "Le narrateur élargit la leçon à tous."
+    },
+    {
+      "procede": "Comparaison mythologique",
+      "citation": "Qu’il considère Hécube",
+      "effet": "La reine malheureuse sert d’exemple pour relativiser nos peines."
+    }
+  ],
+  "morale": "« Quiconque, en pareil cas, se croit haï des cieux, / Qu’il considère Hécube, il rendra grâce aux dieux. »",
+  "faq": [
+    {
+      "q": "Quelle est la morale de La Lionne et l’Ourse ?",
+      "r": "Celui qui se croit haï des cieux doit songer à Hécube, dont le malheur fut plus grand : « il rendra grâce aux dieux ». La fable moque aussi ceux qui pleurent leur malheur sans voir les maux qu’ils ont causés."
+    },
+    {
+      "q": "Que reproche l’ourse à la lionne ?",
+      "r": "Elle lui rappelle que tous les petits qu’elle a dévorés avaient un père et une mère. Ces mères se sont tues : pourquoi la lionne ne se tairait-elle pas aussi ?"
+    },
+    {
+      "q": "Qui est Hécube dans cette fable ?",
+      "r": "Hécube est une figure de la mythologie grecque, épouse de Priam, roi de Troie. Elle a vu mourir ses enfants et tomber sa cité. La Fontaine la donne comme exemple d’un malheur plus grand."
+    }
+  ]
+}

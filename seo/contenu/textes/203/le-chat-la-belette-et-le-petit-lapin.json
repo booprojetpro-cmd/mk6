@@ -1,0 +1,59 @@
+{
+  "recueil": 203,
+  "slug": "le-chat-la-belette-et-le-petit-lapin",
+  "titre": "Le Chat, la Belette, et le petit Lapin",
+  "ordre": 143,
+  "type": "fable",
+  "section": "Livre VII",
+  "reponse_directe": "Une belette s’installe dans le terrier de Jeannot lapin en son absence. Les deux se disputent le logis, puis s’en remettent à Raminagrobis, un chat à l’allure de saint homme. Il feint d’être sourd, les fait approcher et les croque tous les deux. La morale vise les petits souverains qui s’en remettent aux rois.",
+  "faits": [
+    ["Forme", "47 vers mêlés (alexandrins, octosyllabes), rimes irrégulières"],
+    ["Livre", "Livre VII, fable 16"],
+    ["Date", "Livre VII publié en 1678"],
+    ["Morale", "explicite, à la fin (deux derniers vers)"],
+    ["Personnages", "la belette, Jean lapin, Raminagrobis (aussi nommé Grippeminaud)"]
+  ],
+  "explication": [
+    {
+      "titre": "Quel est le sujet du Chat, la Belette, et le petit Lapin ?",
+      "texte": [
+        "La fable raconte un litige de propriété qui se règle de la pire façon. Deux plaideurs, une belette et un lapin, ne parviennent pas à s’entendre et s’en remettent à un arbitre qui ne cherche que son repas. Le récit comporte quatre temps : l’usurpation, la querelle, le choix du juge, le dénouement. La Fontaine termine par une application politique."
+      ]
+    },
+    {
+      "titre": "Qui a droit au logis, la belette ou le lapin ?",
+      "texte": [
+        "La belette agit par ruse : elle s’empare du « palais » du lapin, « c’est une rusée », et la chose est « aisée » parce que « Le maître étant absent ». Quand Jeannot lapin revient, il est choqué : « Ô dieux hospitaliers ! que vois-je ici paraître ? ». Il menace : « Holà ! madame la belette, / Que l’on déloge sans trompette, / Ou je vais avertir tous les rats du pays ». La belette, « La dame au nez pointu », réplique que « la terre / Était au premier occupant ». Le narrateur se moque : « C’était un beau sujet de guerre, / Qu’un logis où lui-même il n’entrait qu’en rampant ! ».",
+        "Les deux ont chacun un argument de droit. La belette demande : « quelle loi / En a pour toujours fait l’octroi / À Jean, fils ou neveu de Pierre ou de Guillaume, / Plutôt qu’à Paul, plutôt qu’à moi ». Le lapin répond par « la coutume et l’usage » : ces lois l’ont rendu « maître et seigneur », et le logis est passé « de père en fils ». Il ajoute : « Le premier occupant, est-ce une loi plus sage ? ». Le texte oppose ainsi droit de premier occupant et droit héréditaire sans trancher."
+      ]
+    },
+    {
+      "titre": "Pourquoi Raminagrobis est-il un mauvais juge ?",
+      "texte": [
+        "Pour sortir de l’impasse, la belette propose : « Rapportons-nous, dit-elle, à Raminagrobis ». Le portrait du juge est ironique : « C’était un chat vivant comme un dévot ermite, / Un chat faisant la chattemite, / Un saint homme de chat, bien fourré, gros et gras ». Son rôle est celui d’un « Arbitre expert sur tous les cas ». Le lapin l’accepte (« Jean lapin pour juge l’agrée »), et tous deux se présentent devant « sa majesté fourrée ». Le chat, appelé aussi Grippeminaud, joue la vieillesse : « Mes enfants, approchez, / Approchez : je suis sourd, les ans en sont la cause ». Le piège est refermé : « L’un et l’autre approcha, ne craignant nulle chose ». Le dénouement tient en deux vers : « Jetant des deux côtés la griffe en même temps, / Mit les plaideurs d’accord en croquant l’un et l’autre »."
+      ]
+    },
+    {
+      "titre": "Que signifie la morale de la fable ?",
+      "texte": [
+        "La Fontaine conclut sur un parallèle : « Ceci ressemble fort aux débats qu’ont parfois / Les petits souverains se rapportant aux rois ». Les petits souverains sont les plaideurs, les rois sont le chat. Ce n’est pas la justice qui règle le différend, c’est la force du plus puissant, qui prend les deux. Le mot « d’accord », qui désigne ici une paix, prend un sens cruel : l’arbitre supprime les deux parties."
+      ]
+    }
+  ],
+  "procedes": [
+    {"procede": "Ironie lexicale", "citation": "Du palais d’un jeune lapin", "effet": "Le terrier est nommé palais, ce qui prépare le ton du procès."},
+    {"procede": "Portrait en vers courts", "citation": "La dame au nez pointu", "effet": "La belette est caractérisée par un détail physique qui la rend comique."},
+    {"procede": "Ironie narrative", "citation": "C’était un beau sujet de guerre", "effet": "Le narrateur souligne la disproportion entre l’enjeu et la dispute."},
+    {"procede": "Argument juridique", "citation": "quelle loi / En a pour toujours fait l’octroi", "effet": "Les plaideurs parlent le langage du droit, ce qui parodie un procès."},
+    {"procede": "Accumulation de noms", "citation": "De Pierre à Simon, puis à moi Jean", "effet": "La liste des noms rappelle les actes de succession."},
+    {"procede": "Triple caractérisation", "citation": "Un saint homme de chat, bien fourré, gros et gras", "effet": "Le chat est présenté comme un faux dévot, plus intéressé par son repas que par la justice."},
+    {"procede": "Mensonge du juge", "citation": "je suis sourd, les ans en sont la cause", "effet": "Le chat fait approcher les plaideurs en feignant un handicap."},
+    {"procede": "Chute", "citation": "Mit les plaideurs d’accord en croquant l’un et l’autre", "effet": "Le mot « accord » est détourné, et l’arbitrage devient un repas."}
+  ],
+  "morale": "Explicite, à la fin : « Ceci ressemble fort aux débats qu’ont parfois / Les petits souverains se rapportant aux rois. » Les petits souverains qui s’en remettent aux rois risquent d’y perdre leurs biens.",
+  "faq": [
+    {"q": "Quelle est la morale du Chat, la Belette et le petit Lapin ?", "r": "La morale vise les « petits souverains » qui, dans leurs débats, s’en remettent aux « rois ». Comme le lapin et la belette, ils risquent d’être dévorés par l’arbitre, plus puissant qu’eux, au lieu d’obtenir justice."},
+    {"q": "Quel est le résumé de la fable ?", "r": "Une belette occupe le terrier d’un lapin en son absence. Le lapin revient, une dispute éclate, et tous deux choisissent comme juge Raminagrobis, un chat. Celui-ci les fait approcher en feignant d’être sourd et les croque l’un et l’autre."},
+    {"q": "Qui est Raminagrobis dans la fable ?", "r": "C’est le chat choisi comme arbitre. La Fontaine le décrit comme un « saint homme de chat, bien fourré, gros et gras », qui vit « comme un dévot ermite ». Le texte l’appelle aussi Grippeminaud, « le bon apôtre »."}
+  ]
+}

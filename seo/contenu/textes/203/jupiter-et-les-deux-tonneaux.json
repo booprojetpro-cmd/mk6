@@ -1,0 +1,100 @@
+{
+  "recueil": 203,
+  "slug": "jupiter-et-les-deux-tonneaux",
+  "titre": "Jupiter et les Deux Tonneaux",
+  "ordre": 244,
+  "type": "fable",
+  "section": "Livre XII, fable 28",
+  "reponse_directe": "La Fontaine raconte que Jupiter a placé dans deux tonneaux les maux et les biens de la vie. Les hommes se plaignent, et Jupiter, qui écoute Momus, leur répond que c’est leur impatience qui rend le partage inégal. Les dieux leur ont donné deux vertus, la constance aux douleurs et la sobriété, mais ils les fuient.",
+  "faits": [
+    [
+      "Forme",
+      "56 vers mêlés (alexandrins en grande majorité, quelques vers plus courts)"
+    ],
+    [
+      "Livre",
+      "Livre XII, fable 28"
+    ],
+    [
+      "Date",
+      "livre XII publié en 1694"
+    ],
+    [
+      "Morale",
+      "explicite, dans la seconde partie : les hommes se plaignent à tort"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Que raconte Jupiter et les Deux Tonneaux ?",
+      "texte": [
+        "La fable commence par un état du monde : « l’enfance du monde, / Simple, sans passions, en désirs inféconde, / Vivant de peu, sans luxe, évitait les douleurs ». C’est Pandore qui a enseigné les dieux aux hommes, mais « Sa boîte se trouva de poisons trop remplie ». Jupiter place donc le bien et le mal dans « deux tonneaux à part », à son seuil. Ses amis y puisent « Un mélange des deux par portions égales » ; « le reste des humains abonde dans les maux »."
+      ]
+    },
+    {
+      "titre": "Pourquoi les hommes se plaignent-ils ?",
+      "texte": [
+        "À cause de l’inégalité du partage : « Ce ne fut ici-bas que plainte et que murmure ». Le dieu, « Fatigué de nos cris », descend en personne, après le message de la Renommée. Les hommes lui envoient « deux harangueurs, / De tout le genre humain le couple le moins sage », avec « un discours ampoulé / Exagérant nos maladies ». Le tableau est si noir que Jupiter incline à « réformer le tout »."
+      ]
+    },
+    {
+      "titre": "Que répond Momus ?",
+      "texte": [
+        "Il intervient : « N’écoutez point […] ces diseurs de paroles ; / Qu’ils imputent leurs maux à leur dérèglement, / Et non point aux auteurs de leur tempérament ». Jupiter le croit, fronce les sourcils, et dit aux orateurs : « Va, malheureuse engeance, / C’est toi seule qui rends ce partage inégal : / En abusant du bien tu fais qu’il devient mal ». Le dieu renverse l’accusation : les hommes sont les artisans de leur malheur."
+      ]
+    },
+    {
+      "titre": "Quelle leçon La Fontaine en tire-t-il ?",
+      "texte": [
+        "Il parle en son nom : « Jupiter eut raison, nous nous plaignons à tort : / La faute vient de nous aussi bien que du sort. » Les dieux ont envoyé « deux vertus », « La constance aux douleurs et la sobriété ». Mais « Nous fuyons leur commerce ; elles n’habitent guères / Qu’en des lieux que nous méprisons ». La conclusion est que l’homme est « Aveugle jusqu’au point de mettre entre les maux / Les conseils de la tempérance »."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Mythe",
+      "citation": "Sa boîte se trouva de poisons trop remplie",
+      "effet": "La boîte de Pandore sert de point de départ."
+    },
+    {
+      "procede": "Image",
+      "citation": "En deux tonneaux à part l’un et l’autre fut mis",
+      "effet": "Les biens et les maux sont répartis comme des marchandises."
+    },
+    {
+      "procede": "Personnification",
+      "citation": "La Renommée en fit aussitôt le message",
+      "effet": "L’abstraction devient messagère des dieux."
+    },
+    {
+      "procede": "Antithèse",
+      "citation": "En abusant du bien tu fais qu’il devient mal",
+      "effet": "Jupiter renverse la responsabilité."
+    },
+    {
+      "procede": "Personnification",
+      "citation": "Ces deux filles du ciel, ces sages conseillères",
+      "effet": "La constance et la sobriété sont des sœurs que l’homme repousse."
+    },
+    {
+      "procede": "Constat final",
+      "citation": "Aveugle jusqu’au point de mettre entre les maux",
+      "effet": "La dernière phrase accuse l’homme d’ignorer ce qui le guérirait."
+    }
+  ],
+  "morale": "La morale est explicite : « nous nous plaignons à tort : / La faute vient de nous aussi bien que du sort. » Les dieux ont donné aux hommes deux remèdes, la constance et la sobriété, mais l’homme les fuit.",
+  "faq": [
+    {
+      "q": "Quelle est la morale de Jupiter et les Deux Tonneaux ?",
+      "r": "La Fontaine écrit : « Jupiter eut raison, nous nous plaignons à tort : / La faute vient de nous aussi bien que du sort. » Les hommes se plaignent de leurs maux sans pratiquer la constance et la sobriété que les dieux leur ont données."
+    },
+    {
+      "q": "Qui est Momus dans la fable ?",
+      "r": "Momus est le dieu qui, présent à l’Olympe, reprend les discours des deux envoyés. Il demande à Jupiter de ne pas les écouter et de constater que les hommes imputent leurs maux à leur propre dérèglement."
+    },
+    {
+      "q": "Que contiennent les deux tonneaux ?",
+      "r": "Les maux et les biens de la vie, mis « en deux tonneaux à part ». Jupiter les pose au seuil de son palais, et ses amis y puisent un mélange égal des deux."
+    }
+  ]
+}

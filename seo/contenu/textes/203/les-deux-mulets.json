@@ -1,0 +1,79 @@
+{
+  "recueil": 203,
+  "slug": "les-deux-mulets",
+  "titre": "Les deux Mulets",
+  "ordre": 4,
+  "type": "fable",
+  "section": "Livre I",
+  "reponse_directe": "Dans Les deux Mulets, l’un porte de l’avoine, l’autre l’argent de la gabelle. Des voleurs attaquent le second, qui porte l’argent, et le blessent gravement. Son camarade tire la leçon : il n’est pas toujours bon d’avoir un haut emploi. Mieux vaut une charge modeste qu’une charge enviée mais dangereuse.",
+  "faits": [
+    ["Forme", "19 vers mêlés (alexandrins et octosyllabes)"],
+    ["Recueil", "Fables, livre I, fable 4"],
+    ["Date", "1668 (livres I à VI des Fables)"],
+    ["Morale", "explicite, à la fin, dite par le mulet à l’avoine"]
+  ],
+  "explication": [
+    {
+      "titre": "Que se passe-t-il dans Les deux Mulets ?",
+      "texte": [
+        "Deux mulets marchent côte à côte : « l’un d’avoine chargé, / L’autre portant l’argent de la gabelle ». La gabelle est l’impôt sur le sel : le second mulet transporte donc l’argent de l’impôt. Il en est fier et « faisait sonner sa sonnette ». Mais des voleurs, « l’ennemi », se jettent sur lui. Le mulet à l’argent est blessé, tandis que l’autre s’en tire. C’est alors que le mulet blessé se plaint et que son compagnon lui répond."
+      ]
+    },
+    {
+      "titre": "Pourquoi le premier mulet est-il orgueilleux ?",
+      "texte": [
+        "La Fontaine insiste sur sa fierté avant le malheur. Le mulet à l’argent est « glorieux d’une charge si belle » et « N’eût voulu pour beaucoup en être soulagé ». Il avance « d’un pas relevé » et fait tinter sa clochette, comme pour se faire remarquer. Ces détails préparent la chute : plus il se montre, plus il attire les voleurs. L’auteur oppose cette parade à la discrétion de l’autre mulet, qui porte une simple charge d’avoine.",
+        "Le mot « glorieux » est ironique : le mulet tire gloire d’un fardeau qu’il ne fait que porter pour autrui."
+      ]
+    },
+    {
+      "titre": "Quelle est la morale des Deux Mulets ?",
+      "texte": [
+        "Le mulet blessé gémit et se plaint : « Est-ce donc là, dit-il, ce qu’on m’avait promis ? » Il compare son sort à celui de son compagnon : « Ce mulet qui me suit du danger se retire, / Et moi j’y tombe et je péris ! » Le camarade lui répond calmement : « Il n’est pas toujours bon d’avoir un haut emploi ».",
+        "La leçon se poursuit sur une comparaison domestique : « Si tu n’avais servi qu’un meunier comme moi, / Tu ne serais pas si malade ». Le mot « malade » est un euphémisme pour un mulet qui se sent « percer de coups ». La Fontaine s’adresse à ceux qui envient les charges brillantes sans mesurer leurs risques : une fonction qui expose au regard expose aussi au danger."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Antithèse",
+      "citation": "l’un d’avoine chargé, / L’autre portant l’argent de la gabelle",
+      "effet": "Les deux charges, humble et précieuse, annoncent des destins opposés."
+    },
+    {
+      "procede": "Ironie",
+      "citation": "glorieux d’une charge si belle",
+      "effet": "La fierté du mulet est tournée en dérision."
+    },
+    {
+      "procede": "Détails sonores",
+      "citation": "faisait sonner sa sonnette",
+      "effet": "Le bruit de la clochette annonce le mulet aux voleurs."
+    },
+    {
+      "procede": "Plainte au discours direct",
+      "citation": "Est-ce donc là, dit-il, ce qu’on m’avait promis ?",
+      "effet": "La question montre la déception du mulet qui croyait sa charge enviable."
+    },
+    {
+      "procede": "Euphémisme",
+      "citation": "Tu ne serais pas si malade",
+      "effet": "Le mot minimise l’état du mulet blessé, ce qui accentue la distance moqueuse du camarade."
+    }
+  ],
+  "morale": "Elle est explicite et prononcée par le mulet à l’avoine : « Il n’est pas toujours bon d’avoir un haut emploi ».",
+  "faq": [
+    {
+      "q": "Quelle est la morale des Deux Mulets ?",
+      "r": "Le mulet qui porte l’avoine l’énonce : « Il n’est pas toujours bon d’avoir un haut emploi ». Une charge prestigieuse expose à des dangers que n’a pas celui qui sert modestement, « un meunier » par exemple."
+    },
+    {
+      "q": "Que portent les deux mulets ?",
+      "r": "L’un porte de l’avoine, l’autre « l’argent de la gabelle », c’est-à-dire le produit de l’impôt sur le sel. Ce second mulet est attaqué par des voleurs, tandis que l’autre n’est pas inquiété."
+    },
+    {
+      "q": "Résumé des Deux Mulets",
+      "r": "Deux mulets cheminent, l’un avec de l’avoine, l’autre avec l’argent de l’impôt. Une troupe attaque le second, qui gémit. Le premier lui dit qu’un haut emploi n’est pas toujours souhaitable : avec un meunier, il ne serait pas blessé."
+    }
+  ]
+}

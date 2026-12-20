@@ -1,0 +1,106 @@
+{
+  "recueil": 203,
+  "slug": "le-renard-et-la-cigogne",
+  "titre": "Le Renard et la Cigogne",
+  "ordre": 18,
+  "type": "fable",
+  "section": "Livre I",
+  "reponse_directe": "Dans Le Renard et la Cigogne, un renard sert à la cigogne un brouet clair sur une assiette : elle ne peut rien manger avec son long bec. Elle se venge en servant le repas dans un vase à long col. La morale s’adresse aux trompeurs : « Attendez-vous à la pareille. »",
+  "faits": [
+    [
+      "Forme",
+      "28 vers mêlés (surtout des alexandrins et des octosyllabes)"
+    ],
+    [
+      "Recueil",
+      "Fables, livre I, fable 18"
+    ],
+    [
+      "Date",
+      "1668 (livres I à VI des Fables)"
+    ],
+    [
+      "Personnages",
+      "« Compère le renard », « commère la cigogne »"
+    ],
+    [
+      "Morale",
+      "explicite, dans les deux derniers vers, adressée aux trompeurs"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Que raconte Le Renard et la Cigogne ?",
+      "texte": [
+        "La fable raconte deux dîners. Au premier, chez le renard, la cigogne reste à jeun. Au second, chez la cigogne, c’est au tour du renard de rentrer chez lui sans avoir mangé. Le récit se partage en deux parties presque égales, et la seconde reprend à l’identique la situation de la première en la renversant. La Fontaine appelle les deux animaux « compère » et « commère », des titres familiers qui donnent à l’histoire un ton de voisinage."
+      ]
+    },
+    {
+      "titre": "Quelle est la ruse du renard ?",
+      "texte": [
+        "Le renard « se mit un jour en frais » et « retint à dîner commère la cigogne ». Mais « Le régal fut petit et sans beaucoup d’apprêts : / Le galant, pour toute besogne, / Avait un brouet clair ; il vivait chichement. » Il sert son brouet « sur une assiette ». Le résultat est prévisible : « La cigogne au long bec n’en put attraper miette ; / Et le drôle eut lapé le tout en un moment. » Le mot « drôle » est péjoratif : c’est un fripon. La Fontaine signale qu’il y a « tromperie » : l’assiette est choisie pour que la cigogne ne puisse pas manger.",
+        "Le premier dîner est ainsi bâclé : peu de nourriture, un plat pour l’hôte inadapté. Le narrateur insiste sur la mesquinerie du renard par des termes comme « petit », « chichement »."
+      ]
+    },
+    {
+      "titre": "Comment la cigogne se venge-t-elle ?",
+      "texte": [
+        "« Pour se venger de cette tromperie, / À quelque temps de là la cigogne le prie. » Le renard accepte avec désinvolture : « Volontiers, lui dit-il ; car avec mes amis / Je ne fais point cérémonie. » Il s’y rend, « Loua très-fort sa politesse » et se réjouit à l’idée de manger : « Bon appétit surtout ; renards n’en manquent point. » Le plat sent bon, la viande est « Mise en menus morceaux, et qu’il croyait friande ».",
+        "La cigogne a prévu l’obstacle : « On servit, pour l’embarrasser, / En un vase à long col et d’étroite embouchure. » Un parallélisme précis suit : « Le bec de la cigogne y pouvait bien passer ; / Mais le museau du sire était d’autre mesure. » Le renard repart « à jeun », « Honteux comme un renard qu’une poule aurait pris, / Serrant la queue, et portant bas l’oreille ». La comparaison est comique : un renard pris par une poule, c’est le monde à l’envers."
+      ]
+    },
+    {
+      "titre": "Quelle est la morale du Renard et de la Cigogne ?",
+      "texte": [
+        "La Fontaine s’adresse directement aux coupables : « Trompeurs, c’est pour vous que j’écris : / Attendez-vous à la pareille. » L’expression « à la pareille » annonce que le tort reçu sera rendu de la même manière, comme le fait la cigogne qui réplique avec le même procédé que le renard. La morale s’appuie sur la justice du talion, sans violence : seul le repas change de place."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Titres familiers",
+      "citation": "Compère le renard se mit un jour en frais",
+      "effet": "L’appellation « compère » installe une relation de voisinage que la ruse va trahir."
+    },
+    {
+      "procede": "Mot péjoratif",
+      "citation": "Et le drôle eut lapé le tout en un moment.",
+      "effet": "Le renard est qualifié de fripon avant même la cigogne de se plaindre."
+    },
+    {
+      "procede": "Retournement symétrique",
+      "citation": "En un vase à long col et d’étroite embouchure.",
+      "effet": "La cigogne imite la ruse du renard en l’adaptant à son bec."
+    },
+    {
+      "procede": "Parallélisme",
+      "citation": "Le bec de la cigogne y pouvait bien passer ; / Mais le museau du sire était d’autre mesure.",
+      "effet": "Deux vers opposent les deux animaux et annoncent l’échec du renard."
+    },
+    {
+      "procede": "Comparaison comique",
+      "citation": "Honteux comme un renard qu’une poule aurait pris",
+      "effet": "Un renard pris par une poule : l’image renverse les rôles habituels."
+    },
+    {
+      "procede": "Adresse au lecteur",
+      "citation": "Trompeurs, c’est pour vous que j’écris",
+      "effet": "Le narrateur s’adresse aux coupables potentiels, avec un avertissement direct."
+    }
+  ],
+  "morale": "Elle est explicite et placée à la fin : « Trompeurs, c’est pour vous que j’écris : / Attendez-vous à la pareille. »",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Renard et de la Cigogne ?",
+      "r": "La Fontaine la formule à la fin : « Trompeurs, c’est pour vous que j’écris : / Attendez-vous à la pareille. » Celui qui trompe peut être trompé de la même façon : la cigogne rend au renard exactement la tromperie qu’elle a subie."
+    },
+    {
+      "q": "Pourquoi la cigogne ne peut-elle pas manger chez le renard ?",
+      "r": "Le renard sert un « brouet clair » sur une assiette. Avec son long bec, la cigogne « n’en put attraper miette », tandis que le renard lape tout en un moment. Il l’a fait exprès : le texte parle de « tromperie »."
+    },
+    {
+      "q": "Résumé du Renard et de la Cigogne",
+      "r": "Le renard invite la cigogne et lui sert un brouet sur une assiette. Elle ne peut rien manger. Pour se venger, elle l’invite à son tour et sert le repas dans un vase à long col. Le museau du renard n’y entre pas : il repart à jeun."
+    }
+  ]
+}

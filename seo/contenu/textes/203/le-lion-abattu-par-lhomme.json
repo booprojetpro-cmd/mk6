@@ -1,0 +1,103 @@
+{
+  "recueil": 203,
+  "slug": "le-lion-abattu-par-lhomme",
+  "titre": "Le Lion abattu par l’Homme",
+  "ordre": 52,
+  "type": "fable",
+  "section": "Livre III",
+  "reponse_directe": "Devant un tableau où un homme terrasse un lion, les spectateurs se glorifient. Un lion qui passe leur rabat le caquet : le peintre était libre de feindre. Si les lions savaient peindre, ce seraient eux qui l’emporteraient. La fable montre que l’image de la victoire dépend de qui tient le pinceau.",
+  "faits": [
+    [
+      "Forme",
+      "12 vers mêlés (alexandrins et octosyllabes), en trois quatrains : rimes croisées, embrassées, croisées"
+    ],
+    [
+      "Livre",
+      "Livre III, fable 10"
+    ],
+    [
+      "Publication",
+      "1668 (livres I à VI du premier recueil)"
+    ],
+    [
+      "Morale",
+      "implicite, dans la réplique du lion (derniers vers)"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Que montre le tableau ?",
+      "texte": [
+        "La fable commence par une exposition : « On exposait une peinture / Où l’artisan avait tracé / Un lion d’immense stature / Par un seul homme terrassé. » Les deux derniers mots de ce quatrain contiennent le contraste : le lion est « d’immense stature », l’homme est « seul ». Le tableau flatte le public, qui s’en réjouit : « Les regardants en tiraient gloire ». Le mot « regardants » suggère un public qui se contente de regarder, sans douter de ce qu’il voit."
+      ]
+    },
+    {
+      "titre": "Que répond le lion qui passe ?",
+      "texte": [
+        "Le lion intervient en une phrase : « Je vois bien, dit-il, qu’en effet / On vous donne ici la victoire ». Il ne conteste pas que le tableau soit beau, mais son autorité : « l’ouvrier vous a déçus ; / Il avait liberté de feindre. » « Feindre » signifie ici inventer, imaginer. Le peintre pouvait montrer ce qu’il voulait, et il a choisi de flatter l’homme. Le verbe « déçus » ajoute que ceux qui ont cru à ce tableau se sont trompés eux-mêmes. Le lion, lui, parle en rival qui n’a pas été entendu. Remarquons aussi les mots : le narrateur disait « l’artisan », le lion dit « l’ouvrier ». Ni l’un ni l’autre ne parle d’artiste : le peintre est un simple faiseur, qui travaille pour plaire à ses clients et non pour dire vrai. Le lion le traite d’ailleurs sans hostilité, comme un homme qui fait son métier."
+      ]
+    },
+    {
+      "titre": "Que signifie le dernier vers ?",
+      "texte": [
+        "La conclusion est ironique : « Avec plus de raison nous aurions le dessus, / Si mes confrères savaient peindre. » Le mot « confrères » parodie une assemblée de gens de lettres ou d’artistes ; l’hypothèse (« si ») est un conditionnel d’impossibilité : les lions ne peignent pas, donc les hommes gagnent toujours dans les tableaux. La Fontaine ne donne pas de maxime, mais la leçon est claire : une victoire racontée dépend du narrateur. On peut aussi y voir un clin d’œil sur la fable elle-même : le fabuliste, lui aussi, a « liberté de feindre » en prêtant la parole à un lion."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Contraste de taille",
+      "citation": "Un lion d’immense stature",
+      "effet": "L’immensité du lion fait ressortir la victoire de l’homme seul."
+    },
+    {
+      "procede": "Rimes croisées",
+      "citation": "Par un seul homme terrassé.",
+      "effet": "Le dernier vers du quatrain fait ressortir la domination de l’homme."
+    },
+    {
+      "procede": "Expression familière",
+      "citation": "rabattit leur caquet",
+      "effet": "Le lion remet à sa place un public qui se vantait."
+    },
+    {
+      "procede": "Discours direct",
+      "citation": "Je vois bien, dit-il, qu’en effet",
+      "effet": "Le lion s’exprime avec le ton d’un observateur critique."
+    },
+    {
+      "procede": "Mot-clé",
+      "citation": "Il avait liberté de feindre.",
+      "effet": "« Feindre » dit que l’art invente, ce qui nuance la valeur de tout récit."
+    },
+    {
+      "procede": "Conditionnel d’impossibilité",
+      "citation": "Si mes confrères savaient peindre.",
+      "effet": "Le « si » révèle qu’on ne peut renverser la scène : seul le peintre décide."
+    },
+    {
+      "procede": "Ironie",
+      "citation": "Avec plus de raison nous aurions le dessus",
+      "effet": "Le lion revendique une victoire que personne ne verra."
+    }
+  ],
+  "morale": "Pas de maxime formulée : la leçon est implicite et placée dans la réplique du lion. « Avec plus de raison nous aurions le dessus, / Si mes confrères savaient peindre. »",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Lion abattu par l’Homme ?",
+      "r": "La fable ne la formule pas. Le lion dit que le peintre avait « liberté de feindre » : une image ou un récit de victoire reflète le point de vue de celui qui le fait. Les lions ne peignent pas, donc les hommes gagnent."
+    },
+    {
+      "q": "Que signifie « liberté de feindre » ?",
+      "r": "Le peintre peut inventer ce qu’il veut : « Il avait liberté de feindre ». Le tableau ne prouve donc pas que l’homme l’emporte réellement sur le lion."
+    },
+    {
+      "q": "Que veut dire rabattre le caquet ?",
+      "r": "C’est faire taire quelqu’un qui parle trop de lui. Le texte dit que le lion « rabattit leur caquet » aux spectateurs fiers du tableau."
+    },
+    {
+      "q": "Quel est le résumé de la fable ?",
+      "r": "Des spectateurs admirent un tableau où un homme a terrassé un lion. Un vrai lion passe et leur dit que le peintre a pu feindre : si les lions savaient peindre, le résultat serait inverse."
+    }
+  ]
+}

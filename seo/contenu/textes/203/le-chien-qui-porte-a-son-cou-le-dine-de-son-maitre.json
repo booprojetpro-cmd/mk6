@@ -1,0 +1,114 @@
+{
+  "recueil": 203,
+  "slug": "le-chien-qui-porte-a-son-cou-le-dine-de-son-maitre",
+  "titre": "Le Chien qui porte à son cou le dîné de son Maître",
+  "ordre": 152,
+  "type": "fable",
+  "section": "Livre VIII",
+  "reponse_directe": "Un chien chargé du dîner de son maître est attaqué par un mâtin, puis par d’autres chiens. Trop faible, il prend sa part, et tous partagent. La Fontaine y voit l’image d’une ville où échevins et prévôt des marchands se servent dans les deniers publics, et où le scrupuleux cède vite.",
+  "faits": [
+    [
+      "Forme",
+      "40 vers mêlés (alexandrins, octosyllabes), rimes irrégulières"
+    ],
+    [
+      "Livre",
+      "Livre VIII, fable 7"
+    ],
+    [
+      "Date",
+      "Livre VIII publié en 1678"
+    ],
+    [
+      "Morale",
+      "explicite : un préambule (vers 1 à 4), une réflexion (vers 9 à 12), puis une application politique (vers 30 à 40)"
+    ],
+    [
+      "Personnages",
+      "le chien, le mâtin, d’autres chiens ; les échevins et le prévôt des marchands"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle la fable du Chien qui porte à son cou le dîné de son Maître ?",
+      "texte": [
+        "La fable raconte un détournement de dîner devenu partage général. Le chien porte la nourriture de son maître, résiste à la tentation, puis cède quand la défense devient impossible. La Fontaine rapproche ensuite cette anecdote d’une pratique des municipalités : les magistrats d’une ville profitent des deniers publics."
+      ]
+    },
+    {
+      "titre": "Pourquoi le chien porte-t-il le dîné de son maître ?",
+      "texte": [
+        "Le texte ouvre sur une maxime : « Nous n’avons pas les yeux à l’épreuve des belles, / Ni les mains à celle de l’or : / Peu de gens gardent un trésor / Avec des soins assez fidèles ». Le chien, lui, « portait la pitance au logis » et « S’était fait un collier du dîné de son maître ». Le narrateur note sa vertu : « Il était tempérant, plus qu’il n’eût voulu l’être / Quand il voyait un mets exquis ». Il en tire une remarque : « Chose étrange ! on apprend la tempérance aux chiens, / Et l’on ne peut l’apprendre aux hommes ! »."
+      ]
+    },
+    {
+      "titre": "Que se passe-t-il lorsque les autres chiens arrivent ?",
+      "texte": [
+        "Un mâtin passe et « veut lui prendre le dîné ». Le chien « mit bas la proie / Pour la défendre mieux, n’en étant plus chargé ». D’autres chiens arrivent, « de ceux-là qui vivent / Sur le public, et craignent peu les coups ». Le chien, « se voyant trop faible contre eux tous », décide de sauver ce qu’il peut : « Voulut avoir sa part ; et, lui sage, il leur dit : / Point de courroux, messieurs ; mon lopin me suffit ». Il saisit un morceau le premier, et « chacun de tirer » : « ils firent tous ripaille ; / Chacun d’eux eut une part au gâteau »."
+      ]
+    },
+    {
+      "titre": "À quelle ville La Fontaine pense-t-il ?",
+      "texte": [
+        "Le narrateur fait le rapprochement : « Je crois voir en ceci l’image d’une ville / Où l’on met les deniers à la merci des gens ». Il nomme les acteurs : « Échevins, prévôt des marchands, / Tout fait sa main : le plus habile / Donne aux autres l’exemple ». Il trouve même un plaisir à les voir « nettoyer un monceau de pistoles ». Quant à l’honnête homme : « Si quelque scrupuleux, par des raisons frivoles, / Veut défendre l’argent et dit le moindre mot, / On lui fait voir qu’il est un sot ». Il cède vite : « C’est bientôt le premier à prendre ». Le dernier vers boucle l’histoire du chien, qui prend le premier morceau."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Maxime d’ouverture",
+      "citation": "Nous n’avons pas les yeux à l’épreuve des belles",
+      "effet": "Le poète annonce la faiblesse humaine devant la tentation."
+    },
+    {
+      "procede": "Parallélisme",
+      "citation": "Ni les mains à celle de l’or",
+      "effet": "L’or et les belles forment un même danger."
+    },
+    {
+      "procede": "Paradoxe",
+      "citation": "on apprend la tempérance aux chiens, / Et l’on ne peut l’apprendre aux hommes",
+      "effet": "Le chien est plus sage que l’homme, ce qui renverse la hiérarchie habituelle."
+    },
+    {
+      "procede": "Périphrase",
+      "citation": "S’était fait un collier du dîné de son maître",
+      "effet": "L’image du collier donne une allure comique au repas porté."
+    },
+    {
+      "procede": "Discours direct",
+      "citation": "Point de courroux, messieurs ; mon lopin me suffit",
+      "effet": "Le chien négocie comme un courtisan prudent."
+    },
+    {
+      "procede": "Verbe expressif",
+      "citation": "ils firent tous ripaille",
+      "effet": "Le partage tourne en festin, comme une corruption générale."
+    },
+    {
+      "procede": "Transposition politique",
+      "citation": "Échevins, prévôt des marchands",
+      "effet": "La fable passe des animaux aux administrateurs de la ville."
+    },
+    {
+      "procede": "Chute",
+      "citation": "C’est bientôt le premier à prendre",
+      "effet": "Le scrupuleux devient complice et reproduit le geste du chien."
+    }
+  ],
+  "morale": "Explicite : « Je crois voir en ceci l’image d’une ville / Où l’on met les deniers à la merci des gens […] Si quelque scrupuleux […] Veut défendre l’argent et dit le moindre mot, / On lui fait voir qu’il est un sot. / Il n’a pas de peine à se rendre : / C’est bientôt le premier à prendre. »",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Chien qui porte à son cou le dîné de son Maître ?",
+      "r": "La fable dénonce la corruption des gestionnaires de deniers publics : dans une ville où l’on remet l’argent « à la merci des gens », échevins et prévôt des marchands se servent, et le scrupuleux finit par se joindre à eux, « le premier à prendre »."
+    },
+    {
+      "q": "Quel est le résumé de la fable ?",
+      "r": "Un chien porte le dîner de son maître à son cou. Un mâtin l’attaque, d’autres chiens arrivent, et le chien, trop faible, prend sa part de la viande. Tous se partagent le dîner. La Fontaine rapproche la scène des magistrats d’une ville qui se servent dans la caisse."
+    },
+    {
+      "q": "Pourquoi La Fontaine parle-t-il d’échevins et de prévôt des marchands ?",
+      "r": "Ces titres désignent des magistrats d’une ville, chargés de gérer ses deniers. Le poète dit que, comme les chiens, ils se servent : « Tout fait sa main » et que celui qui proteste est traité de sot, puis cède. La leçon porte sur l’honnêteté dans l’administration."
+    }
+  ]
+}

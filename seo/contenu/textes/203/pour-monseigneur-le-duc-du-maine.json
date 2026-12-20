@@ -1,0 +1,110 @@
+{
+  "recueil": 203,
+  "slug": "pour-monseigneur-le-duc-du-maine",
+  "titre": "Pour Monseigneur le Duc du Maine",
+  "ordre": 209,
+  "type": "fable",
+  "section": "Livre XI",
+  "reponse_directe": "Cette fable mythologique raconte l’enfance du fils de Jupiter, un jeune dieu doué qui aime d’abord Flore. Jupiter veut le faire instruire : Mars, Apollon et Hercule proposent de lui enseigner la guerre, la lyre et la vertu. L’Amour assure qu’il lui apprendra tout, et le texte lui donne raison.",
+  "faits": [
+    [
+      "Forme",
+      "48 vers mêlés (longueurs variées)"
+    ],
+    [
+      "Livre",
+      "Livre XI, fable 2"
+    ],
+    [
+      "Date",
+      "Livres VII à XI publiés en 1678-1679"
+    ],
+    [
+      "Recueil",
+      "Fables de La Fontaine, second recueil"
+    ],
+    [
+      "Dédicace",
+      "fable adressée au duc du Maine d’après son titre"
+    ],
+    [
+      "Moralité",
+      "dans la dernière phrase du texte"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle cette fable ?",
+      "texte": [
+        "Ce texte, adressé à un prince d’après son titre, ne met aucun animal en scène : il raconte une histoire de dieux. Il commence par « Jupiter eut un fils », qui, « se sentant du lieu / Dont il tirait son origine, / Avait l’âme toute divine ». Le jeune dieu, qui reste sans nom dans le texte, a un caractère précoce : « En lui l’amour et la raison / Devancèrent le temps ». Il tombe amoureux de Flore, « aux regards riants, aux charmantes manières »."
+      ]
+    },
+    {
+      "titre": "Que fait le jeune dieu auprès de Flore ?",
+      "texte": [
+        "La Fontaine détaille la conduite du jeune amoureux : « Sentiments délicats et remplis de tendresse, / Pleurs, soupirs, tout en fut : bref, il n’oublia rien. » La liste des signes de l’amour est complétée par une plaisanterie : « Il semblait qu’il n’agît que par réminiscence, / Et qu’il eût autrefois fait le métier d’amant, / Tant il le fit parfaitement ! » L’enfant paraît connaître déjà ce qu’il fait.",
+        "Jupiter décide alors de lui donner une éducation. Il réunit les dieux et dit : « J’ai su conduire, / Seul et sans compagnon, jusqu’ici l’univers ; / Mais il est des emplois divers / Qu’aux nouveaux dieux je distribue ». Son fils doit apprendre tout pour « mériter le rang des immortels »."
+      ]
+    },
+    {
+      "titre": "Qui enseignera quoi ?",
+      "texte": [
+        "Le dieu de la guerre propose son art, « Par qui maints héros ont eu part / Aux honneurs de l’Olympe ». Apollon dit : « Je serai son maître de lyre ». Hercule, « à la peau de lion », veut lui apprendre à « surmonter les vices, / À dompter les transports, monstres empoisonneurs, / Comme hydres renaissants sans cesse dans les cœurs ». Il promet « les sentiers peu battus / Qui mènent aux honneurs sur les pas des vertus ».",
+        "Vient enfin le tour du « dieu de Cythère » : « il lui montrerait tout ». Le texte laisse la dernière parole au narrateur : « L’Amour avait raison. De quoi ne vient à bout / L’esprit joint au désir de plaire ? » Ainsi, l’éducation par le désir de plaire dépasse celle de la guerre, de la musique et de la vertu."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Récit mythologique",
+      "citation": "Jupiter eut un fils",
+      "effet": "Le texte s’ouvre comme un conte mythologique."
+    },
+    {
+      "procede": "Personnification",
+      "citation": "les ailes légères",
+      "effet": "Le temps est représenté avec des ailes."
+    },
+    {
+      "procede": "Énumération",
+      "citation": "Pleurs, soupirs, tout en fut",
+      "effet": "Les signes de l’amour sont rassemblés."
+    },
+    {
+      "procede": "Plaisanterie du narrateur",
+      "citation": "Il semblait qu’il n’agît que par réminiscence",
+      "effet": "Le poète suggère que le jeune dieu connaissait déjà l’amour."
+    },
+    {
+      "procede": "Discours direct",
+      "citation": "J’ai su conduire, / Seul et sans compagnon, jusqu’ici l’univers",
+      "effet": "Jupiter parle comme un souverain à ses dieux."
+    },
+    {
+      "procede": "Périphrase",
+      "citation": "Hercule à la peau de lion",
+      "effet": "Le héros est désigné par son attribut."
+    },
+    {
+      "procede": "Métaphore",
+      "citation": "Comme hydres renaissants sans cesse dans les cœurs",
+      "effet": "Les passions sont comparées aux têtes de l’hydre."
+    },
+    {
+      "procede": "Question finale",
+      "citation": "De quoi ne vient à bout / L’esprit joint au désir de plaire ?",
+      "effet": "La phrase finale exprime la leçon sous forme de question."
+    }
+  ],
+  "morale": "« L’Amour avait raison. De quoi ne vient à bout / L’esprit joint au désir de plaire ? »",
+  "faq": [
+    {
+      "q": "Quelle est la morale de Pour Monseigneur le Duc du Maine ?",
+      "r": "La fable se termine par une question : « De quoi ne vient à bout / L’esprit joint au désir de plaire ? » L’Amour avait raison de promettre de tout enseigner : l’esprit joint au désir de plaire peut tout accomplir."
+    },
+    {
+      "q": "Quels dieux apparaissent dans cette fable ?",
+      "r": "Jupiter et son fils, Flore, le dieu de la guerre, Apollon, Hercule et le dieu de Cythère, c’est-à-dire l’Amour. Chacun propose d’instruire le jeune dieu à sa façon."
+    }
+  ]
+}

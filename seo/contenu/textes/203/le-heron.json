@@ -1,0 +1,125 @@
+{
+  "recueil": 203,
+  "slug": "le-heron",
+  "titre": "Le Héron",
+  "ordre": 131,
+  "type": "fable",
+  "section": "Livre VII",
+  "reponse_directe": "Un héron longe une rivière où les poissons s’offrent à lui, mais il attend d’avoir faim. Il refuse ensuite les tanches, puis le goujon, jugés indignes de lui. Quand il a faim, plus de poissons : il se contente d’un limaçon. La morale : ne soyons pas trop difficiles et ne dédaignons rien.",
+  "faits": [
+    [
+      "Forme",
+      "34 vers mêlés (alexandrins et octosyllabes), rimes irrégulières"
+    ],
+    [
+      "Livre",
+      "Livre VII, fable 4"
+    ],
+    [
+      "Date",
+      "Livre VII publié en 1678"
+    ],
+    [
+      "Morale",
+      "explicite, à la fin (vers 27 à 34)"
+    ],
+    [
+      "Référence",
+      "mention du rat « du bon Horace »"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Quel est le sujet de la fable Le Héron ?",
+      "texte": [
+        "Le Héron est un récit en trois étapes : un oiseau qui pourrait manger, un oiseau qui refuse, un oiseau qui ne trouve plus rien. Chaque tentative de choisir plus fin ramène à un choix plus pauvre. La Fontaine dessine en trente-quatre vers le portrait d’un dédaigneux puni par son propre orgueil, puis il élargit le propos à ses lecteurs."
+      ]
+    },
+    {
+      "titre": "Comment le héron est-il présenté au début ?",
+      "texte": [
+        "Le portrait est physique avant d’être moral : « Un jour, sur ses longs pieds, allait je ne sais où / Le héron au long bec emmanché d’un long cou ». Le triple « long » étire le vers, comme l’oiseau. Le narrateur feint d’ignorer sa destination : « je ne sais où ». La rivière est transparente et les poissons sont appelés avec familiarité : « Ma commère la carpe » et « le brochet son compère ». Ils font « mille tours » : la table est mise. « Le héron en eût fait aisément son profit : / Tous approchaient du bord ; l’oiseau n’avait qu’à prendre »."
+      ]
+    },
+    {
+      "titre": "Pourquoi le héron refuse-t-il les tanches puis le goujon ?",
+      "texte": [
+        "Le héron préfère attendre : « Il vivait de régime, et mangeait à ses heures ». Lorsque l’appétit vient, il voit des tanches et en fait fi : « Le mets ne lui plut pas, il s’attendait à mieux ». La Fontaine rapproche le héron du « rat du bon Horace », qui est une allusion à la fable d’Horace sur le rat de ville et le rat des champs. Puis le héron prend la parole : « Moi, des tanches ! dit-il ; moi, héron, que je fasse / Une si pauvre chère ! Et pour qui me prend-on ? ». Les exclamations et la répétition de « moi » traduisent la vanité.",
+        "Le héron passe au goujon : « Du goujon ! c’est bien là le dîner d’un héron ! ». Il se vante : « J’ouvrirais pour si peu le bec ! aux dieux ne plaise ! ». Le narrateur souligne l’écart entre la parole et les actes : « Il l’ouvrit pour bien moins ». Le vers suivant dit tout : « Qu’il ne vit plus aucun poisson »."
+      ]
+    },
+    {
+      "titre": "Quelle est la morale du Héron ?",
+      "texte": [
+        "La chute est brève : « La faim le prit : il fut tout heureux et tout aise / De rencontrer un limaçon ». Le héron finit avec un animal que l’on n’attendait pas dans le menu, et le narrateur se trouve en position de donner sa leçon. Les vers 27 à 34 forment un discours : « Ne soyons pas si difficiles : / Les plus accommodants, ce sont les plus habiles ». Le conseil est précis : « On hasarde de perdre en voulant trop gagner ». Il est valable « Surtout quand vous avez à peu près votre compte ». La Fontaine reconnaît pour finir que la leçon vise les hommes : « Ce n’est pas aux hérons / Que je parle ». Il termine en dévoilant son procédé : « chez vous j’ai puisé ces leçons »."
+      ]
+    },
+    {
+      "titre": "La leçon vaut-elle pour le héron seul ?",
+      "texte": [
+        "La Fontaine ne laisse pas l’oiseau seul coupable. Les derniers vers retournent la fable vers le lecteur : « Bien des gens y sont pris. Ce n’est pas aux hérons / Que je parle : écoutez, humains, un autre conte : / Vous verrez que chez vous j’ai puisé ces leçons ». Le conte annoncé est celui qui suit dans le Livre VII, La Fille, qui applique la même morale à une jeune femme trop exigeante."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Répétition et portrait",
+      "citation": "Le héron au long bec emmanché d’un long cou",
+      "effet": "La répétition de « long » allonge le vers à l’image de l’oiseau."
+    },
+    {
+      "procede": "Appellation familière",
+      "citation": "Ma commère la carpe",
+      "effet": "Les poissons sont traités comme des voisins : le héron est leur prédateur, le conteur leur ami."
+    },
+    {
+      "procede": "Allusion littéraire",
+      "citation": "Comme le rat du bon Horace",
+      "effet": "La Fontaine rattache le héron à un modèle de dédaigneux déjà connu."
+    },
+    {
+      "procede": "Discours direct exclamatif",
+      "citation": "Moi, des tanches ! dit-il ; moi, héron",
+      "effet": "La répétition de « moi » rend perceptible la vanité du personnage."
+    },
+    {
+      "procede": "Litote ironique",
+      "citation": "Il l’ouvrit pour bien moins",
+      "effet": "Le narrateur contredit le héron : il a fini par ouvrir le bec pour moins que le goujon."
+    },
+    {
+      "procede": "Chute comique",
+      "citation": "De rencontrer un limaçon",
+      "effet": "Le héron finit par un repas bien inférieur à ceux qu’il a refusés."
+    },
+    {
+      "procede": "Maxime",
+      "citation": "Les plus accommodants, ce sont les plus habiles",
+      "effet": "La leçon est généralisée sous forme de proverbe."
+    },
+    {
+      "procede": "Adresse au lecteur",
+      "citation": "écoutez, humains, un autre conte",
+      "effet": "L’auteur passe du héron à ses lecteurs, destinataires véritables de la leçon."
+    }
+  ],
+  "morale": "Explicite, à la fin : « Ne soyons pas si difficiles : / Les plus accommodants, ce sont les plus habiles ; / On hasarde de perdre en voulant trop gagner. / Gardez-vous de rien dédaigner, / Surtout quand vous avez à peu près votre compte. »",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Héron de La Fontaine ?",
+      "r": "La morale est énoncée à la fin : « Ne soyons pas si difficiles : / Les plus accommodants, ce sont les plus habiles ». Elle conseille de ne rien dédaigner quand on a « à peu près votre compte », car on risque de perdre en voulant trop gagner."
+    },
+    {
+      "q": "Quel est le résumé du Héron ?",
+      "r": "Un héron longe une rivière pleine de poissons mais attend d’avoir plus faim. Il refuse ensuite les tanches, puis le goujon. Quand la faim le prend, il ne reste plus un poisson, et il s’estime heureux de trouver un limaçon."
+    },
+    {
+      "q": "Qu’est-ce que « le rat du bon Horace » ?",
+      "r": "La Fontaine compare le héron dédaigneux au rat d’Horace, auteur latin. L’allusion renvoie au rat qui fait le difficile devant un repas. Le texte ne développe pas la référence : il suppose que le lecteur connaît ce modèle."
+    },
+    {
+      "q": "Quelle est la forme de la fable Le Héron ?",
+      "r": "Le Héron compte 34 vers mêlés, c’est-à-dire de longueurs variées, avec des rimes irrégulières. C’est la fable 4 du Livre VII, publié en 1678. Le récit occupe 26 vers et la leçon les huit derniers."
+    }
+  ]
+}

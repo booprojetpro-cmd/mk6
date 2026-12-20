@@ -1,0 +1,81 @@
+{
+  "recueil": 203,
+  "slug": "le-dragon-a-plusieurs-tetes-et-le-dragon-a-plusieurs-queues",
+  "titre": "Le Dragon à plusieurs têtes, et le Dragon à plusieurs queues",
+  "ordre": 12,
+  "type": "fable",
+  "section": "Livre I",
+  "reponse_directe": "Dans cette fable, un envoyé du sultan compare la puissance de son maître à celle de l’empereur. Il raconte avoir vu une hydre à cent têtes arrêtée par une haie, puis un dragon à une seule tête qui passe avec tout son corps. Les têtes divisées sont faibles : un chef unique est plus fort.",
+  "faits": [
+    ["Forme", "28 vers mêlés (alexandrins et octosyllabes)"],
+    ["Recueil", "Fables, livre I, fable 12"],
+    ["Date", "1668 (livres I à VI des Fables)"],
+    ["Personnages", "un envoyé du Grand Seigneur (le « chiaoux »), un Allemand"],
+    ["Morale", "implicite, formulée par l’envoyé à la fin du récit"]
+  ],
+  "explication": [
+    {
+      "titre": "Qui parle dans cette fable et à quel sujet ?",
+      "texte": [
+        "L’histoire se passe à la cour d’un empereur. Un envoyé du Grand Seigneur, titre du sultan ottoman, y vante « Les forces de son maître » en les préférant à « celles de l’empire ». Un Allemand répond que les princes de l’empire sont si puissants que « chacun d’eux pourrait soudoyer une armée ». Le « chiaoux », « homme de sens », lui répond par un récit : une fable dans la fable, qui illustre la comparaison entre un État divisé et un État unifié."
+      ]
+    },
+    {
+      "titre": "Que voit l’envoyé turc ?",
+      "texte": [
+        "Il raconte avoir été « en un lieu sûr » quand il vit passer « Les cent têtes d’une hydre au travers d’une haie ». Il en eut peur : « Mon sang commence à se glacer ». Mais l’animal ne put se glisser tout entier : « Jamais le corps de l’animal / Ne put venir vers moi ni trouver d’ouverture. » Beaucoup de têtes ne servent à rien si le corps reste coincé.",
+        "Peu après, un autre dragon se présente : il n’a « qu’un seul chef » mais « bien plus d’une queue ». L’envoyé est de nouveau « saisi derechef / D’étonnement et d’épouvante ». Cette fois, l’animal avance sans difficulté : « Ce chef passe, et le corps, et chaque queue aussi : / Rien ne les empêcha ; l’un fit chemin à l’autre. » Si la tête passe, le reste suit."
+      ]
+    },
+    {
+      "titre": "Quelle est la leçon de cette fable ?",
+      "texte": [
+        "L’envoyé la tire en une phrase : « Je soutiens qu’il en est ainsi / De votre empereur et du nôtre. » L’hydre à cent têtes représente l’empire allemand, composé de nombreux électeurs ; le dragon à une seule tête, l’empire du sultan, dirigé par un chef unique. Un pouvoir partagé entre beaucoup de chefs se bloque, tandis qu’un pouvoir unique avance.",
+        "La Fontaine confie cette comparaison à un étranger et la présente comme une anecdote vraie : « D’une aventure étrange, et qui pourtant est vraie ». Le choix est habile : le jugement vient d’un interlocuteur, non du narrateur. La fable reste une leçon politique implicite, sans morale rédigée."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Récit enchâssé",
+      "citation": "Ce que chaque électeur peut de monde fournir ; / Et cela me fait souvenir / D’une aventure étrange, et qui pourtant est vraie.",
+      "effet": "L’envoyé raconte une histoire dans l’histoire pour répondre à l’Allemand."
+    },
+    {
+      "procede": "Hyperbole",
+      "citation": "Les cent têtes d’une hydre au travers d’une haie",
+      "effet": "Le grand nombre de têtes impressionne, mais l’obstacle d’une simple haie annonce l’échec."
+    },
+    {
+      "procede": "Sentiment de peur",
+      "citation": "Mon sang commence à se glacer",
+      "effet": "L’envoyé exprime physiquement la peur éprouvée devant le monstre."
+    },
+    {
+      "procede": "Antithèse",
+      "citation": "Quand un autre dragon, qui n’avait qu’un seul chef",
+      "effet": "Un seul chef s’oppose aux cent têtes."
+    },
+    {
+      "procede": "Parallélisme",
+      "citation": "Ce chef passe, et le corps, et chaque queue aussi",
+      "effet": "La polysyndète décompose le passage et montre que tout suit la tête."
+    },
+    {
+      "procede": "Comparaison politique",
+      "citation": "Je soutiens qu’il en est ainsi / De votre empereur et du nôtre.",
+      "effet": "Le dernier vers transpose l’image animale à la politique."
+    }
+  ],
+  "morale": "Aucune morale générale n’est écrite. Elle est implicite et donnée par l’envoyé : un pouvoir à plusieurs têtes est bloqué, un pouvoir à un seul chef passe tout entier.",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Dragon à plusieurs têtes et du Dragon à plusieurs queues ?",
+      "r": "La fable ne l’écrit pas, mais l’envoyé la fait comprendre : « Je soutiens qu’il en est ainsi / De votre empereur et du nôtre ». Un pouvoir divisé en plusieurs chefs est paralysé, alors qu’un seul chef entraîne tout derrière lui."
+    },
+    {
+      "q": "Qui est le Grand Seigneur dans cette fable ?",
+      "r": "Le « Grand Seigneur » désigne le sultan ottoman. L’envoyé est appelé « chiaoux », un messager turc. Il compare la puissance de son maître à celle de l’empereur et de ses électeurs."
+    }
+  ]
+}

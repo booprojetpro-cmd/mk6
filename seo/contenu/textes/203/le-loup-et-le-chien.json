@@ -1,0 +1,96 @@
+{
+  "recueil": 203,
+  "slug": "le-loup-et-le-chien",
+  "titre": "Le Loup et le Chien",
+  "ordre": 5,
+  "type": "fable",
+  "section": "Livre I",
+  "reponse_directe": "Dans Le Loup et le Chien, un loup affamé rencontre un chien bien nourri qui lui promet une vie facile s’il le suit. Mais le loup aperçoit le cou pelé du chien, marqué par le collier, et apprend qu’il est attaché. Il refuse alors tout prix et s’enfuit : la liberté vaut mieux que le confort.",
+  "faits": [
+    ["Forme", "41 vers mêlés (octosyllabes, alexandrins et vers courts)"],
+    ["Recueil", "Fables, livre I, fable 5"],
+    ["Date", "1668 (livres I à VI des Fables)"],
+    ["Personnages", "un loup (« maître loup »), un chien (dogue, mâtin)"],
+    ["Morale", "implicite : le texte se termine par la fuite du loup"]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle Le Loup et le Chien ?",
+      "texte": [
+        "Un loup maigre, qui « n’avait que les os et la peau », croise un dogue « gras, poli » qui s’est « fourvoyé par mégarde ». Le loup voudrait l’attaquer mais il lui faudrait « livrer bataille ». Il choisit la flatterie, puis écoute le chien lui proposer une vie plus sûre. Au dernier moment, un détail l’arrête : le chien est attaché. Le loup s’enfuit et, dit le dernier vers, « court encor ». La fable de 41 vers repose sur un renversement : l’envie devient dégoût."
+      ]
+    },
+    {
+      "titre": "Pourquoi le loup abandonne-t-il d’abord l’idée d’attaquer ?",
+      "texte": [
+        "Le loup est affamé, « Tant les chiens faisaient bonne garde ». La raison de sa maigreur est dite dès le premier vers. Il a pourtant en face de lui une proie : « L’attaquer, le mettre en quartiers, / Sire loup l’eût fait volontiers ». Mais le chien est « de taille / À se défendre hardiment ». La force empêche donc la violence. Le loup passe alors à l’humilité : il « l’aborde humblement, / Entre en propos, et lui fait compliment / Sur son embonpoint, qu’il admire ». Le verbe « admire » est intéressé, car le loup envie surtout la nourriture du chien."
+      ]
+    },
+    {
+      "titre": "Quel marché le chien propose-t-il au loup ?",
+      "texte": [
+        "Le chien présente le monde sauvage comme un lieu de misère : les loups y sont « misérables, / Cancres, hères et pauvres diables », sans rien d’« assuré », ni « franche lippée », car « Tout à la pointe de l’épée ». Il propose en échange un travail qu’il juge facile : « donner la chasse aux gens / Portants bâtons, et mendiants ; / Flatter ceux du logis, à son maître complaire ». L’expression « Presque rien » minimise les devoirs, mais ce sont des devoirs de servilité. En retour, le loup aurait « force reliefs », des « Os de poulets, os de pigeons » et « mainte caresse ».",
+        "Le loup se laisse emporter : il « se forge une félicité / Qui le fait pleurer de tendresse ». Le verbe « se forge » montre qu’il s’invente seul son bonheur."
+      ]
+    },
+    {
+      "titre": "Que révèle le collier du chien ?",
+      "texte": [
+        "La chute vient d’une observation du loup : « Chemin faisant il vit le cou du chien pelé. » Le dialogue qui suit, haché de reprises (« Rien. — Quoi ! rien ! — Peu de chose. »), révèle peu à peu la vérité. Le chien finit par admettre : « Le collier dont je suis attaché / De ce que vous voyez est peut-être la cause ». Le loup réagit par une exclamation : « Attaché ! » et pose la question qui compte : « vous ne courez donc pas / Où vous voulez ? » Le chien répond « Pas toujours ; mais qu’importe ? »",
+        "La réplique du loup est un refus net : « Il importe si bien, que de tous vos repas / Je ne veux en aucune sorte, / Et ne voudrais pas même à ce prix d’un trésor ». Il préfère la liberté, même dans la faim, à la sécurité de l’esclave bien nourri. La Fontaine ne commente pas : la fuite du loup tient lieu de morale."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Portrait antithétique",
+      "citation": "Un loup n’avait que les os et la peau",
+      "effet": "Le loup maigre s’oppose d’emblée au chien « gras, poli »."
+    },
+    {
+      "procede": "Flatterie intéressée",
+      "citation": "Entre en propos, et lui fait compliment",
+      "effet": "Le loup abandonne la force pour la ruse."
+    },
+    {
+      "procede": "Énumération péjorative",
+      "citation": "Cancres, hères et pauvres diables",
+      "effet": "Le chien noircit la vie sauvage pour vendre la sienne."
+    },
+    {
+      "procede": "Euphémisme",
+      "citation": "Presque rien, dit le chien",
+      "effet": "Le chien minimise ses obligations, qui sont celles d’un serviteur."
+    },
+    {
+      "procede": "Dialogue en reprises",
+      "citation": "Qu’est-ce là ? lui dit-il. — Rien. — Quoi ! rien ! — Peu de chose.",
+      "effet": "Le dialogue haché imite l’hésitation du chien, qui avoue à contrecœur."
+    },
+    {
+      "procede": "Exclamation",
+      "citation": "Attaché ! dit le loup",
+      "effet": "Le mot est répété comme un choc : il fait basculer la fable."
+    },
+    {
+      "procede": "Chute rapide",
+      "citation": "Cela dit, maître loup s’enfuit, et court encor.",
+      "effet": "Le dernier vers, court et vif, prolonge la fuite jusqu’au présent."
+    }
+  ],
+  "morale": "Aucune morale n’est écrite. Elle est implicite : le loup refuse la nourriture au prix du collier et s’enfuit, ce qui donne la préférence à la liberté, même au prix de la faim.",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Loup et du Chien ?",
+      "r": "La fable ne l’énonce pas. Elle s’exprime dans la conduite du loup, qui découvre que le chien est « attaché » et déclare qu’il ne voudrait pas de ses repas « même à ce prix d’un trésor ». La liberté vaut mieux que le confort obtenu par la servitude."
+    },
+    {
+      "q": "Quelle est la date du Loup et du Chien de La Fontaine ?",
+      "r": "La fable est publiée en 1668, dans le livre I des Fables, avec les cinq autres premiers livres. Elle compte 41 vers mêlés."
+    },
+    {
+      "q": "Pourquoi le loup s’enfuit-il ?",
+      "r": "Il aperçoit le cou « pelé » du chien et apprend qu’un collier l’attache. Le chien ne court donc pas « Où vous voulez ». Le loup refuse cette vie de servitude et s’enfuit, au dernier vers, en courant « encor »."
+    }
+  ]
+}

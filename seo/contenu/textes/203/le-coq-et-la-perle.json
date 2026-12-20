@@ -1,0 +1,100 @@
+{
+  "recueil": 203,
+  "slug": "le-coq-et-la-perle",
+  "titre": "Le Coq et la Perle",
+  "ordre": 20,
+  "type": "fable",
+  "section": "Livre I",
+  "reponse_directe": "Dans Le Coq et la Perle, un coq s’empare d’une perle et la remet à un lapidaire en disant qu’un grain de mil lui serait plus utile. Dans la seconde partie, un ignorant hérite d’un manuscrit et le porte au libraire en déclarant qu’un ducaton lui serait plus utile. Chacun préfère ce qu’il comprend.",
+  "faits": [
+    [
+      "Forme",
+      "12 vers courts, en deux sizains de rimes semblables"
+    ],
+    [
+      "Recueil",
+      "Fables, livre I, fable 20"
+    ],
+    [
+      "Date",
+      "1668 (livres I à VI des Fables)"
+    ],
+    [
+      "Structure",
+      "deux histoires parallèles : le coq et la perle, l’ignorant et le manuscrit"
+    ],
+    [
+      "Morale",
+      "implicite : le parallélisme des deux scènes suffit"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Quel est le sujet du Coq et de la Perle ?",
+      "texte": [
+        "C’est l’une des fables les plus courtes du livre I : douze vers courts, répartis en deux sizains. Le premier raconte un geste de coq : « Un jour un coq détourna / Une perle, qu’il donna / Au beau premier lapidaire. » Le « lapidaire » est l’artisan qui travaille les pierres précieuses. Le coq s’est emparé de la perle et la remet à cet artisan, mais il garde sa préférence : « Je la crois fine, dit-il ; / Mais le moindre grain de mil / Serait bien mieux mon affaire. »"
+      ]
+    },
+    {
+      "titre": "Comment les deux sizains se répondent-ils ?",
+      "texte": [
+        "La seconde partie fait écho à la première, presque mot pour mot. « Un ignorant hérita / D’un manuscrit qu’il porta / Chez son voisin le libraire. » Même rythme, mêmes rimes en -a, même rime finale en -aire. La réplique de l’ignorant reprend la forme de celle du coq : « Je crois, dit-il, qu’il est bon ; / Mais le moindre ducaton / Serait bien mieux mon affaire. » Le dernier vers est repris à l’identique.",
+        "Le procédé est celui de la reprise : au lieu d’expliquer, La Fontaine met deux scènes côte à côte. Dans la première, l’animal ne reconnaît pas la valeur de la perle, dans la seconde l’homme ne reconnaît pas celle du livre.",
+        "Cette symétrie rend le texte facile à retenir, un peu comme une comptine. Chaque sizain suit le même plan : un geste, un destinataire, une réplique, un refus de la valeur."
+      ]
+    },
+    {
+      "titre": "Quelle leçon tirer de ce parallèle ?",
+      "texte": [
+        "La fable ne comporte pas de morale rédigée. Elle laisse voir que l’on juge les choses selon ses besoins : le coq veut du grain, l’ignorant veut de l’argent. Le « ducaton », monnaie, remplace le « grain de mil ». L’ignorant qui hérite d’un manuscrit ne le lit pas, il pense en argent. Le rapprochement est sévère : l’homme sans culture est mis au même rang qu’un coq de basse-cour. La Fontaine laisse au lecteur le soin de conclure."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Vers courts",
+      "citation": "Un jour un coq détourna",
+      "effet": "Le rythme vif convient à une anecdote en quelques mots."
+    },
+    {
+      "procede": "Ton désinvolte",
+      "citation": "Au beau premier lapidaire",
+      "effet": "Le coq s’adresse au premier venu, sans discernement."
+    },
+    {
+      "procede": "Discours direct",
+      "citation": "Je la crois fine, dit-il",
+      "effet": "La parole du coq prête à l’animal un jugement humain."
+    },
+    {
+      "procede": "Refrain",
+      "citation": "Serait bien mieux mon affaire.",
+      "effet": "Le même vers termine les deux scènes et les relie."
+    },
+    {
+      "procede": "Parallélisme",
+      "citation": "Un ignorant hérita / D’un manuscrit qu’il porta",
+      "effet": "La seconde scène reprend le rythme de la première pour montrer que les deux cas sont semblables."
+    },
+    {
+      "procede": "Opposition concret/précieux",
+      "citation": "le moindre grain de mil",
+      "effet": "L’objet le plus humble est préféré à la perle : il répond à un besoin immédiat."
+    }
+  ],
+  "morale": "Aucune morale n’est écrite. Elle est implicite : chacun préfère ce qu’il comprend et dont il a besoin à ce qui a de la valeur à d’autres yeux.",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Coq et de la Perle ?",
+      "r": "La fable n’a pas de morale écrite. Elle se lit dans le parallèle entre le coq, qui préfère « le moindre grain de mil » à une perle, et l’ignorant, qui préfère « le moindre ducaton » à un manuscrit : on juge selon ce qu’on sait apprécier."
+    },
+    {
+      "q": "Qu’est-ce qu’un lapidaire dans Le Coq et la Perle ?",
+      "r": "Un lapidaire est un artisan ou un marchand qui travaille et estime les pierres précieuses. Le coq lui remet la perle qu’il a trouvée, mais lui dit qu’un grain de mil lui serait plus utile."
+    },
+    {
+      "q": "Pourquoi la fable compare-t-elle un coq et un ignorant ?",
+      "r": "Le texte fait deux scènes parallèles : le coq donne la perle au lapidaire, l’ignorant porte le manuscrit au libraire, et chacun répète que quelque chose d’autre serait « bien mieux mon affaire »."
+    }
+  ]
+}

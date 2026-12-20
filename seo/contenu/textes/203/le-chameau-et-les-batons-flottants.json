@@ -1,0 +1,105 @@
+{
+  "recueil": 203,
+  "slug": "le-chameau-et-les-batons-flottants",
+  "titre": "Le Chameau et les Bâtons flottants",
+  "ordre": 70,
+  "type": "fable",
+  "section": "Livre IV",
+  "reponse_directe": "Dans Le Chameau et les Bâtons flottants, La Fontaine part d’une remarque sur l’habitude : on s’effraie d’un chameau la première fois, puis on l’apprivoise. Il raconte ensuite des guetteurs qui prennent un objet lointain pour un navire, puis un brûlot, une nacelle, un ballot, enfin des bâtons. La morale vise ceux qui paraissent grands de loin.",
+  "faits": [
+    [
+      "Forme",
+      "19 vers mêlés (octosyllabes et alexandrins), rimes suivies"
+    ],
+    [
+      "Livre",
+      "Livre IV, fable 10"
+    ],
+    [
+      "Publication",
+      "1668, premier recueil (livres I à VI)"
+    ],
+    [
+      "Morale",
+      "explicite, au dernier vers : « De loin, c’est quelque chose ; et de près, ce n’est rien »"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle Le Chameau et les Bâtons flottants ?",
+      "texte": [
+        "La fable est faite de deux scènes sans lien d’action, rapprochées par une idée. La première est une courte anecdote sur le chameau : « Le premier qui vit un chameau / S’enfuit à cet objet nouveau ». La seconde est celle des guetteurs et de l’objet qui flotte. Ce que le poète a en tête est la connaissance par la distance : l’effroi comme l’admiration reposent sur la difficulté de voir."
+      ]
+    },
+    {
+      "titre": "Que montre l’histoire du chameau ?",
+      "texte": [
+        "La gradation est nette : le premier fuit, « le second approcha ; le troisième osa faire / Un licou pour le dromadaire ». Chaque personnage fait un pas de plus vers l’animal, jusqu’à lui passer une corde au cou. La Fontaine en tire une règle générale : « L’accoutumance ainsi nous rend tout familier. » Il précise : « Ce qui nous paraissait terrible et singulier / S’apprivoise avec notre vue / Quand ce vient à la continue. » La peur recule avec la répétition, et l’étrange devient banal. Ce raisonnement est annoncé avec naturel : « Et puisque nous voici tombés sur ce sujet ». Le poète glisse d’une idée à l’autre en conversant."
+      ]
+    },
+    {
+      "titre": "Pourquoi les guetteurs se trompent-ils ?",
+      "texte": [
+        "Le second exemple reprend l’idée sous un autre angle. Des hommes sont « au guet » et voient « de loin certain objet » sur les eaux. Ils concluent d’abord qu’il s’agit d’« un puissant navire ». À mesure que l’objet approche, son identité se rétrécit : « brûlot, / Et puis nacelle, et puis ballot, / Enfin bâtons flottant sur l’onde ». Les deux « et puis » donnent à la lecture le rythme d’une vue qui se précise. Le comique naît du contraste entre l’alerte et la banalité du résultat. L’imagination grossit ce que l’œil distingue mal."
+      ]
+    },
+    {
+      "titre": "Quelle est la morale ?",
+      "texte": [
+        "Le dernier vers sert de maxime : « De loin, c’est quelque chose ; et de près, ce n’est rien. » La structure du vers repose sur l’opposition « de loin » / « de près », avec une asymétrie : « quelque chose » devient « rien ». Le poète l’applique à des personnes : « J’en sais beaucoup de par le monde / À qui ceci conviendrait bien ». Il désigne ceux dont la réputation repose sur l’éloignement ou le mystère, et qui déçoivent quand on les approche. La première partie de la fable apporte l’autre moitié de la leçon : l’habitude dissipe aussi la peur."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Gradation en trois temps",
+      "citation": "Le premier qui vit un chameau / S’enfuit […] ; le troisième osa faire",
+      "effet": "Le passage de la fuite à la hardiesse montre l’accoutumance."
+    },
+    {
+      "procede": "Maxime générale",
+      "citation": "L’accoutumance ainsi nous rend tout familier",
+      "effet": "La phrase au présent généralise l’anecdote."
+    },
+    {
+      "procede": "Parallélisme",
+      "citation": "Ce qui nous paraissait terrible et singulier / S’apprivoise avec notre vue",
+      "effet": "Le verbe « s’apprivoise » fait du regard un dressage."
+    },
+    {
+      "procede": "Transition conversationnelle",
+      "citation": "Et puisque nous voici tombés sur ce sujet",
+      "effet": "Le ton de causerie lie les deux exemples."
+    },
+    {
+      "procede": "Polysyndète",
+      "citation": "Et puis nacelle, et puis ballot",
+      "effet": "Chaque « et puis » rapetisse l’objet un peu plus."
+    },
+    {
+      "procede": "Gradation descendante",
+      "citation": "Enfin bâtons flottant sur l’onde",
+      "effet": "Le dernier mot est le plus modeste après le navire."
+    },
+    {
+      "procede": "Antithèse",
+      "citation": "De loin, c’est quelque chose ; et de près, ce n’est rien",
+      "effet": "Le dernier vers retourne le prestige en vide."
+    }
+  ],
+  "morale": "Morale explicite, au dernier vers : « De loin, c’est quelque chose ; et de près, ce n’est rien. »",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Chameau et des Bâtons flottants ?",
+      "r": "Elle tient au dernier vers : « De loin, c’est quelque chose ; et de près, ce n’est rien. » Les apparences grossissent les objets et les gens que l’on voit mal ; l’approche et l’habitude les ramènent à leur taille."
+    },
+    {
+      "q": "Que sont les bâtons flottants ?",
+      "r": "Ce sont ce que les guetteurs prennent d’abord pour un navire, puis pour un brûlot, une nacelle, un ballot. En approchant, l’objet se révèle n’être que des bâtons qui flottent sur l’onde."
+    },
+    {
+      "q": "Quel rapport entre le chameau et les bâtons ?",
+      "r": "Les deux scènes illustrent le même mécanisme : ce qu’on voit mal ou pour la première fois paraît grand ou terrible. Le chameau devient familier avec l’habitude ; l’objet lointain devient dérisoire avec l’approche."
+    }
+  ]
+}

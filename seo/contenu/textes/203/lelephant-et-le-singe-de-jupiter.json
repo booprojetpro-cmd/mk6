@@ -1,0 +1,96 @@
+{
+  "recueil": 203,
+  "slug": "lelephant-et-le-singe-de-jupiter",
+  "titre": "L’Éléphant, et le Singe de Jupiter",
+  "ordre": 238,
+  "type": "fable",
+  "section": "Livre XII, fable 22",
+  "reponse_directe": "L’éléphant et le rhinocéros vont se battre pour la préséance quand arrive le singe de Jupiter. L’éléphant croit à un ambassadeur, mais maître Gille ne sait rien de leur querelle. Il parle de fourmis à partager et déclare que, pour les dieux, les petits et les grands sont égaux.",
+  "faits": [
+    [
+      "Forme",
+      "39 vers mêlés (alexandrins, octosyllabes et vers plus courts)"
+    ],
+    [
+      "Livre",
+      "Livre XII, fable 22"
+    ],
+    [
+      "Date",
+      "livre XII publié en 1694"
+    ],
+    [
+      "Morale",
+      "explicite, dans les deux derniers vers : devant les dieux, petits et grands sont égaux"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi se disputent l’éléphant et le rhinocéros ?",
+      "texte": [
+        "La fable s’ouvre sur un conflit de rang : « Autrefois l’éléphant et le rhinocéros, / En dispute du pas et des droits de l’empire, / Voulurent terminer la querelle en champ clos. » Le jour du combat est fixé quand survient la nouvelle : « le singe de Jupiter, / Portant un caducée, avait paru dans l’air ». Le singe s’appelle Gille, « à ce que dit l’histoire »."
+      ]
+    },
+    {
+      "titre": "Pourquoi l’éléphant se trompe-t-il sur Gille ?",
+      "texte": [
+        "Il y voit un ambassadeur : « Aussitôt l’éléphant de croire / Qu’en qualité d’ambassadeur / Il venait trouver sa grandeur. » Il se prépare à sa visite : « L’autre était préparé sur la légation ». Mais Gille passe sans un mot, « Va saluer son excellence » en passant, et l’éléphant doit parler le premier. Le narrateur commente : « Qu’importe à ceux du firmament / Qu’on soit mouche ou bien éléphant ? »"
+      ]
+    },
+    {
+      "titre": "Que répond le singe de Jupiter ?",
+      "texte": [
+        "L’éléphant lui annonce « Un assez beau combat » dont « Toute sa cour verra beau jeu ». Gille demande, « avec un front sévère » : « Quel combat ? » L’éléphant doit expliquer : « Qu’Éléphantide a guerre avecque Rhinocère ». Le singe, « ravi d’en apprendre le nom », reconnaît qu’on ne parle pas de ces sujets « dans nos vastes lambris ». Pris de honte, l’éléphant demande ce que fait le singe chez eux. La réponse est un trait comique : « Partager un brin d’herbe entre quelques fourmis »."
+      ]
+    },
+    {
+      "titre": "Quelle est la morale ?",
+      "texte": [
+        "Les deux derniers vers la donnent : « On n’en dit rien encor dans le conseil des dieux : / Les petits et les grands sont égaux à leurs yeux. » Les dieux ne distinguent pas les grandeurs. L’éléphant se croit important, mais les dieux ne s’occupent ni de lui ni du rhinocéros, tout comme ils s’occupent des fourmis. La fable réduit l’orgueil des puissants à la mesure des dieux."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Opposition",
+      "citation": "Qu’on soit mouche ou bien éléphant",
+      "effet": "Les deux extrêmes de la taille sont ramenés à la même indifférence."
+    },
+    {
+      "procede": "Vocabulaire diplomatique",
+      "citation": "ambassadeur",
+      "effet": "L’éléphant imagine un protocole d’État."
+    },
+    {
+      "procede": "Dialogue ironique",
+      "citation": "Quel combat ? dit le singe, avec un front sévère",
+      "effet": "La naïveté feinte du singe humilie l’éléphant."
+    },
+    {
+      "procede": "Chute comique",
+      "citation": "Partager un brin d’herbe entre quelques fourmis",
+      "effet": "La tâche du singe est minuscule, et c’est un contrepoint à l’orgueil de l’éléphant."
+    },
+    {
+      "procede": "Nom moqueur",
+      "citation": "Qu’Éléphantide a guerre avecque Rhinocère",
+      "effet": "Les pays portent des noms forgés, ce qui rend la querelle ridicule."
+    },
+    {
+      "procede": "Sentence",
+      "citation": "Les petits et les grands sont égaux à leurs yeux",
+      "effet": "La morale ramène la fable à l’égalité devant les dieux."
+    }
+  ],
+  "morale": "La morale est explicite, dans les deux derniers vers : « Les petits et les grands sont égaux à leurs yeux. » Pour les dieux, la querelle des deux géants ne pèse pas plus que le partage d’un brin d’herbe entre fourmis.",
+  "faq": [
+    {
+      "q": "Quelle est la morale de L’Éléphant, et le Singe de Jupiter ?",
+      "r": "« Les petits et les grands sont égaux à leurs yeux », c’est-à-dire aux yeux des dieux. L’éléphant s’imagine que sa querelle intéresse l’Olympe, mais le singe de Jupiter n’en sait rien."
+    },
+    {
+      "q": "Qui est maître Gille ?",
+      "r": "C’est le nom du singe de Jupiter. Il porte un caducée, ce qui fait croire à l’éléphant qu’il est un ambassadeur, mais il est occupé à partager un brin d’herbe entre fourmis."
+    }
+  ]
+}

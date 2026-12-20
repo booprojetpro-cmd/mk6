@@ -1,0 +1,104 @@
+{
+  "recueil": 203,
+  "slug": "le-milan-le-roi-et-le-chasseur",
+  "titre": "Le Milan, le Roi, et le Chasseur",
+  "ordre": 229,
+  "type": "fable",
+  "section": "Livre XII, fable 13",
+  "reponse_directe": "Un chasseur offre un milan au roi, mais l’oiseau lui plante ses griffes sur le nez. Le roi affranchit l’oiseau et le chasseur. La Fontaine donne ensuite une seconde version, où seul le chasseur est griffé. Sa conclusion : on voit plus de sots fauconniers que de rois indulgents.",
+  "faits": [
+    [
+      "Forme",
+      "120 vers mêlés (alexandrins, octosyllabes et vers plus courts)"
+    ],
+    [
+      "Livre",
+      "Livre XII, fable 13"
+    ],
+    [
+      "Dédicataire",
+      "le prince de Conti, à qui s’adresse l’épître placée avant le récit"
+    ],
+    [
+      "Date",
+      "livre XII publié en 1694"
+    ],
+    [
+      "Morale",
+      "explicite, dans les deux derniers vers"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "À qui La Fontaine adresse-t-il cette fable ?",
+      "texte": [
+        "L’en-tête désigne « MONSEIGNEUR LE PRINCE DE CONTI ». La fable commence par un éloge de la clémence : « Comme les dieux sont bons, ils veulent que les rois / Le soient aussi : c’est l’indulgence / Qui fait le plus beau de leurs droits, / Non les douceurs de la vengeance. » Le poète dit que le prince a ce goût, et que « Achille, qui du sien ne put se rendre maître, / Fut par là moins héros que vous »."
+      ]
+    },
+    {
+      "titre": "Que raconte la première version ?",
+      "texte": [
+        "Un milan, « pris vif par un chasseur », est destiné au roi comme un cadeau rare. Mais l’oiseau « Va tout droit imprimer sa griffe / Sur le nez de sa majesté ». Le narrateur anticipe l’étonnement : « Quoi ! sur le nez du roi ? — Du roi même en personne. » Il précise : « Le nez royal fut pris comme un nez du commun ». Le roi « n’éclata point », car « les cris sont indécents / À la majesté souveraine ». Il ordonne finalement : « Laissez aller / Ce milan, et celui qui m’a cru régaler »."
+      ]
+    },
+    {
+      "titre": "Pourquoi La Fontaine donne-t-il une seconde version ?",
+      "texte": [
+        "Il l’annonce lui-même : « Comme l’on conte en deux façons / L’accident du chasseur, voici l’autre manière ». Dans cette variante, le milan « Prend le nez du chasseur, happe le pauvre sire ». Le chasseur crie, et tout le monde rit : « Monarque et courtisans ». Le poète en profite pour faire l’éloge du rire des rois : « C’est le plaisir des dieux ». Il évoque Jupiter qui rit « Quand Vulcain, clopinant, lui vint donner à boire »."
+      ]
+    },
+    {
+      "titre": "Quel est l’enseignement ?",
+      "texte": [
+        "La Fontaine justifie son changement de sujet : « puisqu’il s’agit de morale, / Que nous eût du chasseur l’aventure fatale / Enseigné de nouveau ? » Il conclut par un constat qui retourne l’éloge du début : « L’on a vu de tout temps / Plus de sots fauconniers que de rois indulgents. » La clémence des rois est rare, la maladresse de ceux qui les approchent est commune. Entre-temps, le texte évoque aussi Pilpay et le Gange, où nul ne touche aux animaux."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Éloge hyperbolique",
+      "citation": "Achille, qui du sien ne put se rendre maître, / Fut par là moins héros que vous",
+      "effet": "Le prince est préféré à un héros de l’Iliade."
+    },
+    {
+      "procede": "Dialogue du narrateur",
+      "citation": "Quoi ! sur le nez du roi ? — Du roi même en personne",
+      "effet": "Le narrateur imite la surprise d’un auditeur pour souligner l’incongruité."
+    },
+    {
+      "procede": "Ironie",
+      "citation": "Le nez royal fut pris comme un nez du commun",
+      "effet": "L’oiseau ignore la majesté, ce qui est comique."
+    },
+    {
+      "procede": "Maxime royale",
+      "citation": "les cris sont indécents / À la majesté souveraine",
+      "effet": "Le roi maîtrise sa réaction."
+    },
+    {
+      "procede": "Double version",
+      "citation": "Comme l’on conte en deux façons",
+      "effet": "Le récit se corrige lui-même et change de ton."
+    },
+    {
+      "procede": "Chute",
+      "citation": "Plus de sots fauconniers que de rois indulgents",
+      "effet": "Le dernier vers retourne l’éloge initial en constat désabusé."
+    }
+  ],
+  "morale": "La morale est explicite et tient dans les deux derniers vers : « L’on a vu de tout temps / Plus de sots fauconniers que de rois indulgents. » Les rois indulgents sont rares, et ceux qui les approchent maladroitement sont nombreux.",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Milan, le Roi, et le Chasseur ?",
+      "r": "« L’on a vu de tout temps / Plus de sots fauconniers que de rois indulgents. » La Fontaine y reprend le thème de la clémence royale du début : l’indulgence des rois est rare, la sottise de ceux qui les approchent est répandue."
+    },
+    {
+      "q": "Pourquoi y a-t-il deux versions ?",
+      "r": "La Fontaine déclare qu’on « conte en deux façons » l’accident. Dans la seconde, le milan s’en prend au nez du chasseur, et le roi rit avec ses courtisans. Il ajoute que le rire est « le plaisir des dieux »."
+    },
+    {
+      "q": "À qui la fable est-elle dédiée ?",
+      "r": "Au prince de Conti, comme l’indique l’en-tête. Le début de la fable célèbre la clémence du prince, qui sera ensuite mise en regard de celle du roi."
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "recueil": 203,
+  "slug": "la-mort-et-le-malheureux",
+  "titre": "La Mort et le Malheureux",
+  "ordre": 15,
+  "type": "fable",
+  "section": "Livre I",
+  "reponse_directe": "Dans La Mort et le Malheureux, un homme accablé appelle la mort chaque jour. Quand elle vient, il la trouve hideuse et la supplie de s’éloigner. La Fontaine cite alors un mot de Mécénas qui préfère vivre infirme plutôt que mourir. La fable est suivie d’une note de l’auteur sur Ésope.",
+  "faits": [
+    [
+      "Forme",
+      "15 vers mêlés (alexandrins et octosyllabes), suivis d’une note en prose"
+    ],
+    [
+      "Recueil",
+      "Fables, livre I, fable 15"
+    ],
+    [
+      "Date",
+      "1668 (livres I à VI des Fables)"
+    ],
+    [
+      "Personnages",
+      "un malheureux, la Mort, Mécénas (cité)"
+    ],
+    [
+      "Morale",
+      "explicite, dans le dernier vers"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Que raconte La Mort et le Malheureux ?",
+      "texte": [
+        "L’histoire est brève. Un homme malheureux « appelait tous les jours / La mort à son secours ». Il l’interpelle : « Ô Mort ! lui disait-il, que tu me sembles belle ! / Viens vite, viens finir ma fortune cruelle ! » La Mort l’entend. Elle croit lui rendre service : « La Mort crut, en venant, l’obliger en effet. » Mais l’homme, à sa vue, change d’avis : « Que vois-je ? cria-t-il ; ôtez-moi cet objet ! » Il s’en prend à son apparence : « Qu’il est hideux ! »"
+      ]
+    },
+    {
+      "titre": "Comment passe-t-on du désir à l’horreur de la mort ?",
+      "texte": [
+        "Le premier appel est une prière enthousiaste : « Ô Mort » est employé comme un cri d’amour, avec l’adjectif « belle ». Dans la seconde réaction, les phrases sont brèves et exclamatives. La Mort « frappe à sa porte, elle entre, elle se montre » : trois verbes de la même longueur imitent sa progression inexorable. Le malheureux appelle la Mort « cet objet », ce qui réduit la Mort à une chose répugnante.",
+        "Le malheureux doit ensuite supplier : « N’approche pas, ô Mort ! ô Mort, retire-toi ! » Le même vocatif, « ô Mort », ouvre et ferme sa prière, mais le sens est opposé. Cet effet de symétrie souligne le renversement.",
+        "Le changement d’avis est total et rapide : en quelques vers, la Mort passe de « belle » à « hideux », et le malheureux, qui parlait de « finir » sa fortune, ne veut plus que l’éloigner."
+      ]
+    },
+    {
+      "titre": "Que vient faire Mécénas dans cette fable ?",
+      "texte": [
+        "Le narrateur cite une phrase de Mécénas, « galant homme » : « Qu’on me rende impotent, / Cul-de-jatte, goutteux, manchot », pourvu qu’il vive : « Je vive, c’est assez, je suis plus que content ». Cette énumération d’infirmités, sans pitié, montre que l’amour de la vie l’emporte sur tout. Le dernier vers adresse la morale à la Mort elle-même : « Ne viens jamais, ô Mort ! on t’en dit tout autant. » Les hommes l’appellent dans la détresse mais la repoussent quand elle vient.",
+        "Une note en prose suit la fable. La Fontaine dit que le sujet « a été traité d’une autre façon par Ésope » et renvoie à la fable suivante. Il explique qu’il a joint cette version à cause « du mot de Mécénas ».",
+        "La note finale est inhabituelle dans le recueil. La Fontaine y avoue qu’il avait d’abord donné à sa fable un tour très général, puis qu’on lui a fait remarquer qu’il aurait « beaucoup mieux fait de suivre mon original » : il s’agit de la version d’Ésope, qu’il place à la suite. Il en profite pour dire une réserve de modestie : « Nous ne saurions aller plus avant que les anciens ». Il garde sa version pour un seul motif, le mot de Mécénas, qu’il juge « si beau et si à propos » qu’il ne voulait pas l’omettre."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Apostrophe",
+      "citation": "Ô Mort ! lui disait-il, que tu me sembles belle !",
+      "effet": "Le malheureux s’adresse à la Mort comme à une amie."
+    },
+    {
+      "procede": "Gradation",
+      "citation": "Elle frappe à sa porte, elle entre, elle se montre.",
+      "effet": "Trois actions brèves marquent l’arrivée inéluctable de la Mort."
+    },
+    {
+      "procede": "Retournement",
+      "citation": "Que vois-je ? cria-t-il ; ôtez-moi cet objet !",
+      "effet": "La mort espérée devient un « objet » qu’on veut écarter."
+    },
+    {
+      "procede": "Énumération",
+      "citation": "Cul-de-jatte, goutteux, manchot",
+      "effet": "La liste des infirmités illustre le goût de vivre quoi qu’il arrive."
+    },
+    {
+      "procede": "Répétition",
+      "citation": "N’approche pas, ô Mort ! ô Mort, retire-toi !",
+      "effet": "L’appel du début est repris à l’envers, comme un refus."
+    },
+    {
+      "procede": "Maxime finale",
+      "citation": "Ne viens jamais, ô Mort ! on t’en dit tout autant.",
+      "effet": "Le dernier vers généralise l’aventure du malheureux."
+    }
+  ],
+  "morale": "Elle est explicite et placée à la fin : « Ne viens jamais, ô Mort ! on t’en dit tout autant ». Même les plus malheureux repoussent la Mort quand elle se présente.",
+  "faq": [
+    {
+      "q": "Quelle est la morale de La Mort et le Malheureux ?",
+      "r": "Le dernier vers la donne : « Ne viens jamais, ô Mort ! on t’en dit tout autant. » L’homme qui appelait la Mort la repousse quand elle vient, comme Mécénas qui préférait rester infirme plutôt que mourir."
+    },
+    {
+      "q": "Quel est le résumé de La Mort et le Malheureux ?",
+      "r": "Un malheureux appelle chaque jour la mort. Quand elle vient, il la trouve hideuse et crie « ôtez-moi cet objet ». La Fontaine cite Mécénas, qui préférait vivre infirme. Il ajoute que la Mort n’est jamais la bienvenue."
+    },
+    {
+      "q": "Quel rapport entre La Mort et le Malheureux et La Mort et le Bûcheron ?",
+      "r": "La Fontaine dit que le sujet a été traité autrement par Ésope et renvoie à « la fable suivante », La Mort et le Bûcheron. Dans les deux cas, un homme appelle la Mort puis la repousse."
+    }
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "recueil": 203,
+  "slug": "le-renard-le-loup-et-le-cheval",
+  "titre": "Le Renard, le Loup, et le Cheval",
+  "ordre": 234,
+  "type": "fable",
+  "section": "Livre XII, fable 18",
+  "reponse_directe": "Un jeune renard, qui n’a jamais vu de cheval, appelle un loup pour le voir. Le cheval leur dit de lire son nom, écrit sous sa semelle. Le renard s’excuse sur son manque d’instruction ; le loup, flatté, s’approche et reçoit un coup qui lui coûte quatre dents. La leçon : le sage se méfie de tout inconnu.",
+  "faits": [
+    [
+      "Forme",
+      "33 vers mêlés (alexandrins et octosyllabes)"
+    ],
+    [
+      "Livre",
+      "Livre XII, fable 18"
+    ],
+    [
+      "Date",
+      "livre XII publié en 1694"
+    ],
+    [
+      "Morale",
+      "explicite, dans les quatre derniers vers : le sage se méfie de tout inconnu"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Comment la fable commence-t-elle ?",
+      "texte": [
+        "Un jeune renard « quoique des plus madrés » voit « le premier cheval qu’il eût vu de sa vie » et il en a « la vue encor toute ravie ». Il appelle un loup, « franc novice », avec ce qui ressemble à un appât : « Accourez, / Un animal paît dans nos prés ». Le loup demande en riant s’il est « plus fort que nous ». Le renard répond qu’il n’est pas un peintre, mais que « peut-être est-ce une proie / Que la fortune nous envoie »."
+      ]
+    },
+    {
+      "titre": "Que répond le cheval ?",
+      "texte": [
+        "Les deux compères s’approchent, et le renard fait le poli : « Seigneur, […] vos humbles serviteurs / Apprendraient volontiers comment on vous appelle. » Le cheval, qui « n’était dépourvu de cervelle », leur dit : « Lisez mon nom, vous le pouvez, messieurs ; / Mon cordonnier l’a mis autour de ma semelle. » Le cheval se dit chaussé par un « cordonnier » : pour lire son nom, il faut passer derrière lui, à portée de sabot. La réplique est une plaisanterie."
+      ]
+    },
+    {
+      "titre": "Pourquoi le renard est-il plus rusé que le loup ?",
+      "texte": [
+        "Le renard se garde bien de lire : il s’excuse sur son « peu de savoir », parle de parents pauvres, qui « n’ont qu’un trou pour tout avoir », alors que ceux du loup, « gros messieurs, l’ont fait apprendre à lire ». La flatterie fonctionne : « Le loup, par ce discours flatté / S’approcha. » La phrase suivante dit tout : « Mais sa vanité / Lui coûta quatre dents ». Le cheval lui « desserre / Un coup », et le loup reste « sanglant et gâté »."
+      ]
+    },
+    {
+      "titre": "Quelle est la morale ?",
+      "texte": [
+        "Le renard, resté à distance, en tire la leçon : « Cet animal vous a sur la mâchoire écrit / Que de tout inconnu le sage se méfie. » La morale tient dans cette image : le cheval a écrit son nom sur la mâchoire du loup, à coups de sabot. La vanité est la cause de la blessure ; la prudence est ce qui permet au renard de s’en tirer."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Portrait",
+      "citation": "Un renard jeune encor, quoique des plus madrés",
+      "effet": "L’adjectif « madrés » installe la ruse du renard."
+    },
+    {
+      "procede": "Humour",
+      "citation": "Mon cordonnier l’a mis autour de ma semelle",
+      "effet": "Le cheval répond à la ruse par une plaisanterie."
+    },
+    {
+      "procede": "Fausse humilité",
+      "citation": "Mes parents, reprit-il, ne m’ont point fait instruire",
+      "effet": "Le renard flatte le loup par un aveu d’ignorance."
+    },
+    {
+      "procede": "Cause et effet",
+      "citation": "Mais sa vanité / Lui coûta quatre dents",
+      "effet": "Le compte précis des dents rend la conséquence plaisante."
+    },
+    {
+      "procede": "Familiarité",
+      "citation": "Voilà mon loup par terre",
+      "effet": "Le ton oral du narrateur accentue la chute."
+    },
+    {
+      "procede": "Image finale",
+      "citation": "Cet animal vous a sur la mâchoire écrit",
+      "effet": "La blessure du loup est lue comme une inscription."
+    }
+  ],
+  "morale": "La morale est explicite, dans le dernier discours du renard : « Cet animal vous a sur la mâchoire écrit / Que de tout inconnu le sage se méfie. » Le loup a perdu quatre dents pour avoir cru qu’on le flattait.",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Renard, le Loup, et le Cheval ?",
+      "r": "« De tout inconnu le sage se méfie. » Le loup, flatté d’être lettré, s’approche du cheval et y laisse quatre dents. Le renard, qui a fait l’ignorant, s’en tire sans dommage."
+    },
+    {
+      "q": "Pourquoi le loup perd-il quatre dents ?",
+      "r": "Le renard le flatte en disant que ses parents l’ont fait lire. Le loup s’approche pour lire le nom du cheval, qui est écrit sous sa semelle, et reçoit un coup de sabot."
+    },
+    {
+      "q": "Que signifie « lisez mon nom » ?",
+      "r": "Le cheval répond à la ruse du renard par une plaisanterie : son nom est écrit sur le fer de son sabot, autour de la semelle, et le seul moyen de le lire est d’approcher assez pour recevoir le coup."
+    }
+  ]
+}

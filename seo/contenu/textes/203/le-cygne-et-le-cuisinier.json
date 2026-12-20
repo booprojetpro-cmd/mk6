@@ -1,0 +1,103 @@
+{
+  "recueil": 203,
+  "slug": "le-cygne-et-le-cuisinier",
+  "titre": "Le Cygne et le Cuisinier",
+  "ordre": 54,
+  "type": "fable",
+  "section": "Livre III",
+  "reponse_directe": "Dans une ménagerie vivent un cygne et un oison. Un jour, un cuisinier ivre prend le cygne pour l’oison et s’apprête à l’égorger. Le cygne se met à chanter, le cuisinier reconnaît son erreur et l’épargne. La morale tient dans les deux derniers vers : dans les dangers, le doux parler ne nuit de rien.",
+  "faits": [
+    [
+      "Forme",
+      "21 vers mêlés (alexandrins et octosyllabes)"
+    ],
+    [
+      "Livre",
+      "Livre III, fable 12"
+    ],
+    [
+      "Publication",
+      "1668 (livres I à VI du premier recueil)"
+    ],
+    [
+      "Morale",
+      "explicite, dans les deux derniers vers"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Qui sont le cygne et l’oison ?",
+      "texte": [
+        "La fable s’ouvre sur un décor : « Dans une ménagerie / De volatiles remplie / Vivaient le cygne et l’oison ». Leurs destins sont opposés. Le premier est « destiné pour les regards du maître », le second « pour son goût ». L’un se pique « d’être / Commensal du jardin », l’autre « de la maison ». Autrement dit, l’un est un animal d’ornement et l’autre une nourriture, même si les deux nagent « côte à côte » dans « Des fossés du château » et semblent vivre sans différence. Le texte ajoute que leurs « vaines envies » restent insatisfaites : enfermés tous deux, ils jouent côte à côte comme si rien ne les séparait."
+      ]
+    },
+    {
+      "titre": "Que se passe-t-il quand le cuisinier se trompe ?",
+      "texte": [
+        "Le basculement tient en trois vers : « Un jour le cuisinier, ayant trop bu d’un coup, / Prit pour oison le cygne ; et, le tenant au cou, / Il allait l’égorger, puis le mettre en potage. » Ivre, l’homme se trompe d’oiseau. Le cygne, « prêt à mourir, se plaint en son ramage » : il chante. Le cuisinier « fut fort surpris, / Et vit bien qu’il s’était mépris ». Il réagit avec un rire d’homme soulagé : « Quoi ! je mettrais, dit-il, un tel chanteur en soupe ! / Non, non, ne plaise aux dieux que jamais ma main coupe / La gorge à qui s’en sert si bien ! »"
+      ]
+    },
+    {
+      "titre": "Quelle est la morale du Cygne et du Cuisinier ?",
+      "texte": [
+        "La leçon est dite dans les deux derniers vers : « Ainsi dans les dangers qui nous suivent en croupe / Le doux parler ne nuit de rien. » L’image des dangers « en croupe » les montre comme un cavalier invisible, assis derrière nous. Le « doux parler » est ici un chant plus qu’un discours : le cygne ne dit rien, il se plaint avec sa voix, et cela suffit. La morale s’applique à ceux qui savent parler avec douceur quand ils sont menacés. L’ironie de l’histoire est que le cygne, destiné au regard, est sauvé par ce que l’oison n’a pas : sa voix."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Symétrie",
+      "citation": "Celui-là destiné pour les regards du maître ; / Celui-ci, pour son goût",
+      "effet": "Les deux destins sont opposés en deux vers parallèles."
+    },
+    {
+      "procede": "Quiproquo",
+      "citation": "Prit pour oison le cygne",
+      "effet": "La confusion de l’ivrogne déclenche le drame."
+    },
+    {
+      "procede": "Périphrase",
+      "citation": "se plaint en son ramage",
+      "effet": "Le chant du cygne est désigné par un mot poétique qui rend le danger plus tendre."
+    },
+    {
+      "procede": "Contraste de registre",
+      "citation": "Un tel chanteur en soupe",
+      "effet": "Le cuisinier passe de l’appétit à la déférence : « chanteur » et « soupe » s’opposent."
+    },
+    {
+      "procede": "Exclamation pieuse",
+      "citation": "ne plaise aux dieux",
+      "effet": "Le cuisinier jure de ne jamais tuer un tel chanteur."
+    },
+    {
+      "procede": "Image",
+      "citation": "dans les dangers qui nous suivent en croupe",
+      "effet": "Le danger est un cavalier derrière nous."
+    },
+    {
+      "procede": "Maxime",
+      "citation": "Le doux parler ne nuit de rien.",
+      "effet": "La leçon est brève et générale."
+    }
+  ],
+  "morale": "« Ainsi dans les dangers qui nous suivent en croupe / Le doux parler ne nuit de rien. » Morale explicite, dans les deux derniers vers.",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Cygne et du Cuisinier ?",
+      "r": "Elle tient dans les derniers vers : « Ainsi dans les dangers qui nous suivent en croupe / Le doux parler ne nuit de rien. » Parler avec douceur ne fait jamais de mal, et peut même sauver."
+    },
+    {
+      "q": "Comment le cygne échappe-t-il au cuisinier ?",
+      "r": "Il se met à chanter. Le cuisinier, qui l’avait pris pour un oison, comprend son erreur : « Quoi ! je mettrais, dit-il, un tel chanteur en soupe ! »"
+    },
+    {
+      "q": "Pourquoi le cuisinier se trompe-t-il ?",
+      "r": "Il avait « trop bu d’un coup » : il confond deux oiseaux que seul le chant distingue."
+    },
+    {
+      "q": "Quelle différence y a-t-il entre le cygne et l’oison ?",
+      "r": "Le cygne est « destiné pour les regards du maître », l’oison « pour son goût ». Le premier est un oiseau d’ornement, le second une nourriture."
+    }
+  ]
+}

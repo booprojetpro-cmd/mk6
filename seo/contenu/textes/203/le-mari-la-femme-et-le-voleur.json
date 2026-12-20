@@ -1,0 +1,101 @@
+{
+  "recueil": 203,
+  "slug": "le-mari-la-femme-et-le-voleur",
+  "titre": "Le Mari, la Femme, et le Voleur",
+  "ordre": 187,
+  "type": "fable",
+  "section": "Livre IX",
+  "reponse_directe": "Dans cette fable, un mari très amoureux se croit malheureux : sa femme ne lui montre aucune tendresse. Une nuit, un voleur entre ; la peur jette l’épouse dans les bras de son époux. Le mari remercie le voleur et lui abandonne ses biens. La Fontaine en conclut que la peur est la plus forte des passions.",
+  "faits": [
+    [
+      "Forme",
+      "39 vers mêlés (longueurs variées)"
+    ],
+    [
+      "Livre",
+      "Livre IX, fable 15"
+    ],
+    [
+      "Date",
+      "Livres VII à XI publiés en 1678-1679"
+    ],
+    [
+      "Recueil",
+      "Fables de La Fontaine, second recueil"
+    ],
+    [
+      "Moralité",
+      "placée à la fin, introduite par « J’infère de ce conte »"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle Le Mari, la Femme, et le Voleur ?",
+      "texte": [
+        "Le texte est un conte plus qu’une fable : aucun animal n’y paraît, seulement un couple et un cambrioleur. Les neuf premiers vers installent le personnage principal, « Un mari fort amoureux », qui, bien que « jouissant » de sa femme, « se croyait malheureux ». Sa femme ne lui accorde ni « œillade », ni « Mot d’amitié », ni « doux sourire ». Le narrateur coupe court d’un trait ironique : « Je le crois ; c’était un mari »."
+      ]
+    },
+    {
+      "titre": "Comment l’histoire bascule-t-elle ?",
+      "texte": [
+        "Au vers 18, le mari se plaint la nuit à sa femme, et « Un voleur / Interrompit la doléance ». L’enjambement jette l’intrus au milieu de la phrase, comme il surgit dans la chambre. La peur fait ce que la tendresse n’avait pas fait : « La pauvre femme eut si grand’peur / Qu’elle chercha quelque assurance / Entre les bras de son époux ». Le mari, ravi, s’adresse au voleur avec une politesse comique : « Ami voleur, dit-il, sans toi ce bien si doux / Me serait inconnu ! »",
+        "La générosité du mari est démesurée : il offre « Tout ce qui peut chez nous être à ta bienséance », puis « le logis aussi ». Le narrateur ajoute que les voleurs « ne sont pas / Gens honteux, ni fort délicats », et la chute du récit tient en quatre mots : « Celui-ci fit sa main. » Le voleur ne se fait pas prier."
+      ]
+    },
+    {
+      "titre": "Quelle est la leçon du conteur ?",
+      "texte": [
+        "La Fontaine prend la parole à la première personne : « J’infère de ce conte / Que la plus forte passion / C’est la peur ». La peur « fait vaincre l’aversion, / Et l’amour quelquefois ». Il appuie sa thèse sur un autre exemple, celui d’un amant « Qui brûla sa maison pour embrasser sa dame », et se montre indulgent pour cet « emportement » à l’espagnole : l’âme est « plus grande encore que folle »."
+      ]
+    },
+    {
+      "titre": "Pourquoi cette fable est-elle drôle ?",
+      "texte": [
+        "Le comique vient du décalage entre le ton noble et la situation. Le vocabulaire de l’« hyménée » et des « dieux » s’applique à une chambre où l’on cambriole. Le mari « fort amoureux » est aussi naïf que généreux, et le lecteur comprend avant lui que l’épouse ne cède qu’à la frayeur. Les vers courts et longs se mêlent : le rythme accélère quand le voleur entre, puis se détend dans la réflexion finale."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Ironie",
+      "citation": "Je le crois ; c’était un mari.",
+      "effet": "Le narrateur approuve en apparence et se moque du mari malchanceux."
+    },
+    {
+      "procede": "Enjambement",
+      "citation": "Un voleur / Interrompit la doléance.",
+      "effet": "Le rejet du mot « Interrompit » reproduit l’irruption du voleur."
+    },
+    {
+      "procede": "Apostrophe plaisante",
+      "citation": "Ami voleur, dit-il, sans toi ce bien si doux",
+      "effet": "Le mari remercie son cambrioleur, ce qui produit un effet comique."
+    },
+    {
+      "procede": "Litote",
+      "citation": "Gens honteux, ni fort délicats",
+      "effet": "Le narrateur dit moins pour suggérer que les voleurs n’ont aucun scrupule."
+    },
+    {
+      "procede": "Chute brève",
+      "citation": "Celui-ci fit sa main.",
+      "effet": "Une phrase très courte et concrète clôt l’épisode."
+    },
+    {
+      "procede": "Exemple complémentaire",
+      "citation": "Qui brûla sa maison pour embrasser sa dame",
+      "effet": "Un second cas illustre la force de la passion avant la conclusion."
+    }
+  ],
+  "morale": "Pas de morale à proprement parler, mais une conclusion au narrateur : « J’infère de ce conte / Que la plus forte passion / C’est la peur ».",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Mari, la Femme, et le Voleur ?",
+      "r": "La Fontaine tire lui-même la leçon : « la plus forte passion / C’est la peur ». Elle pousse la femme dans les bras de son mari, ce que l’amour de celui-ci n’avait pu obtenir. Il ajoute que la peur vainc l’aversion, et que l’amour la dompte parfois."
+    },
+    {
+      "q": "Quelle est la forme du poème ?",
+      "r": "Le texte compte 39 vers mêlés, c’est-à-dire de longueurs différentes. C’est un conte plutôt qu’une fable : il met en scène des humains et la conclusion est une réflexion personnelle du narrateur."
+    }
+  ]
+}

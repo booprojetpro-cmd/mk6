@@ -1,0 +1,119 @@
+{
+  "recueil": 203,
+  "slug": "le-renard-et-les-raisins",
+  "titre": "Le Renard et les Raisins",
+  "ordre": 53,
+  "type": "fable",
+  "section": "Livre III",
+  "reponse_directe": "Un renard mourant de faim voit des raisins hors de sa portée. Ne pouvant les atteindre, il déclare qu’ils sont trop verts et bons pour des goujats. La fable, huit vers seulement, montre comment on déprécie ce qu’on ne peut avoir, et la question finale, « Fit-il pas mieux que de se plaindre ? », laisse le lecteur juger.",
+  "faits": [
+    [
+      "Forme",
+      "8 vers : alexandrins et octosyllabes, rimes croisées (ABAB CDCD)"
+    ],
+    [
+      "Livre",
+      "Livre III, fable 11"
+    ],
+    [
+      "Publication",
+      "1668 (livres I à VI du premier recueil)"
+    ],
+    [
+      "Morale",
+      "implicite, formulée comme une question dans le dernier vers"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Que raconte Le Renard et les Raisins ?",
+      "texte": [
+        "Un « renard gascon, d’autres disent normand », est « Mourant presque de faim ». Il aperçoit « au haut d’une treille / Des raisins, mûrs apparemment, / Et couverts d’une peau vermeille ». Le renard « en eût fait volontiers un repas », mais il ne peut pas atteindre ces grappes. Le narrateur a pris soin de les rendre séduisantes : la « peau vermeille » est la seule chose que le renard voit, et elle excite son envie sans la satisfaire. Sa réponse tient en une phrase : « Ils sont trop verts, dit-il, et bons pour des goujats. » La scène est si brève que l’on voit presque le renard tourner le dos."
+      ]
+    },
+    {
+      "titre": "Pourquoi le renard dit-il que les raisins sont trop verts ?",
+      "texte": [
+        "Le texte laisse deviner le mécanisme. Le renard a faim, il désire les raisins, il ne peut pas les avoir. Il change alors son jugement : ce qu’il ne peut obtenir devient méprisable. L’adverbe « apparemment » (« mûrs apparemment ») laisse d’ailleurs le doute : le narrateur ne garantit pas que les raisins soient mûrs, ce qui donne à la déclaration du renard un air de mauvaise foi plausible. Le mot « goujats » ajoute le mépris social : si les raisins ne sont bons que pour des gens grossiers, un renard bien né ne les mérite pas. Cette formule de dépit est entrée dans la langue sous la forme « ils sont trop verts »."
+      ]
+    },
+    {
+      "titre": "Pourquoi « gascon, d’autres disent normand » ?",
+      "texte": [
+        "Le premier vers est un petit jeu du conteur : il hésite sur l’origine de son héros. On prête volontiers aux Gascons de la vantardise et aux Normands de la ruse ; le renard réunit les deux, car il se vante en même temps qu’il a recours à une ruse pour sauver la face. Le narrateur ne tranche pas (« d’autres disent »), ce qui donne au texte la tournure d’un récit rapporté et ajoute une pointe de malice."
+      ]
+    },
+    {
+      "titre": "Que signifie la question finale ?",
+      "texte": [
+        "La fable se termine par une question : « Fit-il pas mieux que de se plaindre ? » Elle peut se lire de deux façons. Soit le fabuliste approuve le renard, qui sauve sa dignité et renonce sans gémir. Soit il se moque de lui, en lui prêtant une sagesse de circonstance. La Fontaine ne choisit pas : la question oratoire invite le lecteur à décider. Le dernier vers, octosyllabe rapide, referme l’histoire sans développement."
+      ]
+    },
+    {
+      "titre": "Comment le texte est-il construit ?",
+      "texte": [
+        "Les huit vers forment deux quatrains. Le premier installe la situation (le renard, la faim, la treille, les raisins) en alternant alexandrins et octosyllabes. Le second contient le désir, l’échec et la réplique, dans une phrase qui se tend jusqu’aux deux points de « atteindre : ». Les rimes sont croisées dans chaque quatrain (normand avec apparemment, treille avec vermeille, repas avec goujats, atteindre avec plaindre). La brièveté rend la formule du renard plus frappante : tout le récit converge vers la phrase du vers 7, qui est la seule parole rapportée, et le vers 8 y répond sans transition."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Désignation ironique",
+      "citation": "Certain renard gascon, d’autres disent normand",
+      "effet": "Le conteur hésite sur l’origine du renard, avec l’air de rapporter une rumeur."
+    },
+    {
+      "procede": "Hyperbole",
+      "citation": "Mourant presque de faim",
+      "effet": "La faim est exagérée pour mieux faire sentir la force du désir."
+    },
+    {
+      "procede": "Adverbe de doute",
+      "citation": "Des raisins, mûrs apparemment",
+      "effet": "Le narrateur ne garantit pas la maturité des fruits."
+    },
+    {
+      "procede": "Personnification du désir",
+      "citation": "Le galant en eût fait volontiers un repas",
+      "effet": "Le renard est appelé « galant » comme un séducteur éconduit."
+    },
+    {
+      "procede": "Discours direct",
+      "citation": "Ils sont trop verts, dit-il, et bons pour des goujats.",
+      "effet": "La phrase de dépit est devenue proverbiale."
+    },
+    {
+      "procede": "Vocabulaire méprisant",
+      "citation": "bons pour des goujats",
+      "effet": "Le renard rabaisse les raisins en les réservant à des gens grossiers."
+    },
+    {
+      "procede": "Question oratoire",
+      "citation": "Fit-il pas mieux que de se plaindre ?",
+      "effet": "La morale prend la forme d’une question ouverte."
+    }
+  ],
+  "morale": "Morale implicite, formulée comme une question : « Fit-il pas mieux que de se plaindre ? » On peut y lire une approbation (mieux vaut renoncer sans gémir) ou une ironie (on méprise ce qu’on ne peut avoir).",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Renard et des Raisins ?",
+      "r": "La fable ne la formule pas : elle se termine par la question « Fit-il pas mieux que de se plaindre ? ». On y lit que l’on déprécie ce qu’on ne peut atteindre, mais aussi que mieux vaut renoncer sans se lamenter."
+    },
+    {
+      "q": "Que signifie « ils sont trop verts » ?",
+      "r": "C’est la phrase du renard qui n’arrive pas à atteindre les raisins : « Ils sont trop verts, dit-il, et bons pour des goujats. » Elle est devenue une formule pour désigner le dépit de celui qui méprise ce qu’il ne peut obtenir."
+    },
+    {
+      "q": "Pourquoi le renard est-il dit « gascon, d’autres disent normand » ?",
+      "r": "Le conteur joue avec l’origine de son héros. La réputation des Gascons est de se vanter, celle des Normands d’être rusés : le renard cumule les deux."
+    },
+    {
+      "q": "Quelle est la forme du Renard et des Raisins ?",
+      "r": "La fable compte huit vers, deux quatrains en rimes croisées, qui mêlent alexandrins et octosyllabes. C’est l’une des plus courtes du livre III."
+    },
+    {
+      "q": "Que veut dire « mûrs apparemment » ?",
+      "r": "L’adverbe signifie en apparence. Le narrateur ne garantit pas que les raisins soient vraiment mûrs : le doute prépare la phrase de dépit du renard."
+    }
+  ]
+}

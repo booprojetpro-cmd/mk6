@@ -1,0 +1,105 @@
+{
+  "recueil": 203,
+  "slug": "loracle-et-limpie",
+  "titre": "L’Oracle et l’Impie",
+  "ordre": 79,
+  "type": "fable",
+  "section": "Livre IV",
+  "reponse_directe": "Dans L’Oracle et l’Impie, un homme qui croit en Dieu « par bénéfice d’inventaire » tente de piéger Apollon : il tient un moineau et demande s’il est vivant ou mort. Le dieu déjoue la ruse. La fable pose qu’on ne trompe pas le ciel.",
+  "faits": [
+    [
+      "Forme",
+      "21 vers mêlés (alexandrins, octosyllabes et vers courts)"
+    ],
+    [
+      "Livre",
+      "Livre IV, fable 19"
+    ],
+    [
+      "Publication",
+      "1668, premier recueil (livres I à VI)"
+    ],
+    [
+      "Morale",
+      "explicite, en ouverture : « Vouloir tromper le ciel, c’est folie à la terre »"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle L’Oracle et l’Impie ?",
+      "texte": [
+        "La fable commence par sa morale : « Vouloir tromper le ciel, c’est folie à la terre. » Les vers 2 à 5 la développent : « Le dédale des cœurs en ses détours n’enserre / Rien qui ne soit d’abord éclairé par les dieux ». Tout ce que fait l’homme, « il le fait à leurs yeux, / Même les actions que dans l’ombre il croit faire ». Le récit est l’illustration de ce principe : un homme essaie de piéger l’oracle d’Apollon, et il échoue."
+      ]
+    },
+    {
+      "titre": "Qui est l’impie ?",
+      "texte": [
+        "Le texte présente un « païen, qui sentait quelque peu le fagot ». L’expression populaire désigne un hérétique, voué au bûcher. Il « croyait en Dieu, pour user de ce mot, / Par bénéfice d’inventaire » : formule juridique, qui signifie qu’il accepte l’héritage de la croyance sous réserve de vérification. Le narrateur se moque de sa foi à moitié. Il va consulter Apollon, non pour savoir, mais pour éprouver le dieu."
+      ]
+    },
+    {
+      "titre": "Comment le piège est-il tendu ?",
+      "texte": [
+        "Le consultant pose une question : « Ce que je tiens, dit-il, est-il en vie ou non ? » Il tient « un moineau, dit-on ». La ruse est simple : s’il répond qu’il est vivant, il étouffe l’oiseau ; s’il répond qu’il est mort, il le lâche. Le narrateur le précise avec un rythme heurté : « Prêt d’étouffer la pauvre bête, / Ou de la lâcher aussitôt, / Pour mettre Apollon en défaut. » L’expression « dit-on » garde la distance d’un récit rapporté."
+      ]
+    },
+    {
+      "titre": "Que répond Apollon ?",
+      "texte": [
+        "Le dieu « reconnut ce qu’il avait en tête » : il lit dans la pensée du consultant avant qu’il agisse. Sa réponse est directe : « Mort ou vif, lui dit-il, montre-nous ton moineau, / Et ne me tends plus de panneau ». Il le menace : « Tu te trouverais mal d’un pareil stratagème. » Le dernier vers est un énoncé double : « Je vois de loin ; j’atteins de même. » La vue et l’action sont les deux pouvoirs du dieu, qui ne laisse aucune ruse sans réponse. La fable ne raconte pas de châtiment : la menace suffit."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Maxime d’ouverture",
+      "citation": "Vouloir tromper le ciel, c’est folie à la terre",
+      "effet": "La morale ouvre la fable et la place sous le signe de la sentence."
+    },
+    {
+      "procede": "Image",
+      "citation": "Le dédale des cœurs en ses détours",
+      "effet": "Le cœur est comparé à un labyrinthe que les dieux voient d’en haut."
+    },
+    {
+      "procede": "Expression familière",
+      "citation": "qui sentait quelque peu le fagot",
+      "effet": "Le tour populaire dit la suspicion d’hérésie."
+    },
+    {
+      "procede": "Formule juridique",
+      "citation": "Par bénéfice d’inventaire",
+      "effet": "Le narrateur se moque de la foi sous condition."
+    },
+    {
+      "procede": "Question piège",
+      "citation": "Ce que je tiens, dit-il, est-il en vie ou non ?",
+      "effet": "Le dilemme repose sur deux réponses possibles."
+    },
+    {
+      "procede": "Apostrophe du dieu",
+      "citation": "Mort ou vif, lui dit-il, montre-nous ton moineau",
+      "effet": "Apollon répond sans se laisser prendre."
+    },
+    {
+      "procede": "Parallélisme",
+      "citation": "Je vois de loin ; j’atteins de même",
+      "effet": "Les deux verbes symétriques disent la puissance du dieu."
+    }
+  ],
+  "morale": "Morale explicite, en ouverture : « Vouloir tromper le ciel, c’est folie à la terre. »",
+  "faq": [
+    {
+      "q": "Quelle est la morale de L’Oracle et l’Impie ?",
+      "r": "Elle ouvre la fable : « Vouloir tromper le ciel, c’est folie à la terre. » Les actions les plus cachées sont connues des dieux, et tenter de les piéger se retourne contre soi."
+    },
+    {
+      "q": "Que veut faire l’impie avec le moineau ?",
+      "r": "Il tient un moineau et demande à Apollon s’il est vivant ou mort. Selon la réponse, il comptait l’étouffer ou le lâcher pour mettre le dieu en défaut."
+    },
+    {
+      "q": "Que répond Apollon à l’impie ?",
+      "r": "Il lui dit de montrer son moineau mort ou vif, de ne plus lui tendre de panneau, et que ce stratagème le ferait mal tourner : « Je vois de loin ; j’atteins de même. »"
+    }
+  ]
+}

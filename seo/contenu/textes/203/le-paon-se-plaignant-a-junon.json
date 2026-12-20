@@ -1,0 +1,101 @@
+{
+  "recueil": 203,
+  "slug": "le-paon-se-plaignant-a-junon",
+  "titre": "Le Paon se plaignant à Junon",
+  "ordre": 39,
+  "type": "fable",
+  "section": "Livre II",
+  "reponse_directe": "Un paon reproche à la déesse Junon de lui avoir donné une voix déplaisante, alors que le rossignol chante merveilleusement. Junon répond en énumérant les beautés du paon et les dons accordés à chaque oiseau : chacun doit se contenter du sien, sous peine de perdre son plumage.",
+  "faits": [
+    [
+      "Forme",
+      "27 vers mêlés (alexandrins et octosyllabes)"
+    ],
+    [
+      "Livre",
+      "Livre II, fable 17"
+    ],
+    [
+      "Publication",
+      "1668 (livres I à VI du premier recueil)"
+    ],
+    [
+      "Morale",
+      "dans le discours de Junon, vers 19 à 25"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle Le Paon se plaignant à Junon ?",
+      "texte": [
+        "La fable s’ouvre sur le seul vers de récit : « Le paon se plaignait à Junon ». Le reste est un échange de paroles. Le paon rend visite à la déesse pour dénoncer l’injustice dont il s’estime victime : « Le chant dont vous m’avez fait don / Déplaît à toute la nature ». Il compare sa voix à celle du « rossignol, chétive créature » qui « Est lui seul l’honneur du printemps ». Junon répond avec colère. La fable se réduit à une plainte et à sa réfutation."
+      ]
+    },
+    {
+      "titre": "Comment Junon répond-elle au paon ?",
+      "texte": [
+        "La déesse commence par un reproche cinglant : « Oiseau jaloux, et qui devrais te taire ». Puis elle décrit le paon : il porte « Un arc-en-ciel nué de cent sortes de soies », il « déploies / Une si riche queue » qui semble « La boutique d’un lapidaire ». La dernière comparaison est savoureuse : le plumage éclate comme la vitrine d’un joaillier. Le portrait se termine par une question qui confond le plaignant : « Est-il quelque oiseau sous les cieux / Plus que toi capable de plaire ? »",
+        "Le paon avait réclamé une qualité de plus ; Junon lui montre qu’il en a déjà beaucoup, et que son défaut de voix est le prix de ses autres atouts, ce qui rend sa plainte injuste."
+      ]
+    },
+    {
+      "titre": "Quelle leçon donne la déesse ?",
+      "texte": [
+        "Le cœur du discours est un principe : « Tout animal n’a pas toutes propriétés. » Chaque oiseau a reçu un don différent : « la grandeur et la force », la légèreté pour le faucon, le courage pour l’aigle, le présage pour le corbeau, l’avertissement des malheurs pour la corneille. Le résultat est que « Tous sont contents de leur ramage ». Le mot « ramage » signifie ici le chant : le paon est le seul à se plaindre.",
+        "La fin est une menace qui renverse la plainte : « Cesse donc de te plaindre ; ou bien, pour te punir / Je t’ôterai ton plumage. » Le paon risque de perdre ce qui fait sa beauté, parce qu’il ne sait pas l’apprécier."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Discours direct",
+      "citation": "Déesse, disait-il, ce n’est pas sans raison",
+      "effet": "La fable est presque entièrement un dialogue : le paon plaide, Junon répond."
+    },
+    {
+      "procede": "Antithèse",
+      "citation": "Au lieu qu’un rossignol, chétive créature",
+      "effet": "Le paon rabaisse le rossignol en même temps qu’il l’admire, ce qui trahit sa jalousie."
+    },
+    {
+      "procede": "Métaphore",
+      "citation": "Un arc-en-ciel nué de cent sortes de soies",
+      "effet": "Le plumage du paon devient un arc-en-ciel : l’image dit la splendeur de ses couleurs."
+    },
+    {
+      "procede": "Comparaison",
+      "citation": "La boutique d’un lapidaire",
+      "effet": "Le plumage évoque la vitrine d’un bijoutier, riche de pierres brillantes."
+    },
+    {
+      "procede": "Question oratoire",
+      "citation": "Plus que toi capable de plaire ?",
+      "effet": "La déesse oblige le paon à reconnaître sa beauté."
+    },
+    {
+      "procede": "Énumération",
+      "citation": "Le faucon est léger, l’aigle plein de courage",
+      "effet": "Les qualités des oiseaux sont répertoriées pour illustrer la variété des dons."
+    },
+    {
+      "procede": "Menace finale",
+      "citation": "Je t’ôterai ton plumage.",
+      "effet": "La punition annoncée porte sur ce que le paon a de plus précieux."
+    }
+  ],
+  "morale": "« Tout animal n’a pas toutes propriétés. » La leçon est dite par Junon, dans le discours, avant la menace finale : chacun doit se contenter de ce qu’il a reçu.",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Paon se plaignant à Junon ?",
+      "r": "Chacun a ses qualités et ses défauts : « Tout animal n’a pas toutes propriétés ». Le paon doit se contenter de sa beauté au lieu d’envier la voix du rossignol. Les oiseaux sont « contents de leur ramage »."
+    },
+    {
+      "q": "Pourquoi le paon se plaint-il ?",
+      "r": "Il trouve que sa voix, don de Junon, « Déplaît à toute la nature », alors que le rossignol « Forme des sons aussi doux qu’éclatants »."
+    },
+    {
+      "q": "Que lui répond Junon ?",
+      "r": "Elle lui rappelle ses atouts : un plumage comme « un arc-en-ciel » et une « riche queue ». Elle ajoute que chaque oiseau a reçu des qualités différentes, puis le menace de lui retirer son plumage s’il continue de se plaindre."
+    }
+  ]
+}

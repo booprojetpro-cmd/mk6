@@ -1,0 +1,101 @@
+{
+  "recueil": 203,
+  "slug": "le-faucon-et-le-chapon",
+  "titre": "Le Faucon et le Chapon",
+  "ordre": 166,
+  "type": "fable",
+  "section": "Livre VIII",
+  "reponse_directe": "Dans Le Faucon et le Chapon, un chapon du Mans, appelé à comparaître « au pied d’un tribunal que nous nommons foyer », refuse de revenir malgré les appels. Le faucon le traite de sot, mais le chapon lui répond qu’il voit le cuisinier armé d’un couteau. Le texte conseille de se méfier de la voix qui appelle.",
+  "faits": [
+    [
+      "Forme",
+      "37 vers mêlés (alexandrins, octosyllabes et vers courts)"
+    ],
+    [
+      "Livre",
+      "Livre VIII, fable 21"
+    ],
+    [
+      "Recueil",
+      "Fables de La Fontaine, second recueil (livres VII à XI, publiés en 1678-1679)"
+    ],
+    [
+      "Morale",
+      "explicite, au début (vers 1-2) ; le dernier argument est dans la réplique du chapon"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Quelle est la situation de départ ?",
+      "texte": [
+        "La fable s’ouvre sur un avertissement : « Une traîtresse voix bien souvent vous appelle ; / Ne vous pressez donc nullement ». Le chapon, « citoyen du Mans », « chapon de son métier », est « sommé de comparaître / Par devant les lares du maître », c’est-à-dire d’être mis à la broche. La Fontaine utilise un langage de justice : « sommé », « comparaître », « tribunal », pour décrire la cuisine. Cette parodie judiciaire est la source du comique."
+      ]
+    },
+    {
+      "titre": "Comment le chapon résiste-t-il ?",
+      "texte": [
+        "Tous les gens lui crient, « pour déguiser la chose » : « Petit, petit, petit ! » Mais lui, « Le Normand et demi », se méfie : « Serviteur, disait-il ; votre appât est grossier ». Le texte précise qu’il fut « attrapé » avec peine et devait « le lendemain, être d’un grand soupé, / Fort à l’aise en un plat : honneur dont la volaille / Se serait passée aisément ». L’humour est constant : l’honneur d’être servi sur la table n’en est pas un pour qui sera mangé. Le chapon résiste par méfiance, sans théorie."
+      ]
+    },
+    {
+      "titre": "Que lui reproche le faucon ?",
+      "texte": [
+        "Un faucon observe la scène « sur sa perche ». Il trouve le chapon stupide : « Ton peu d’entendement / Me rend tout étonné ». Il se vante : « Pour moi, je sais chasser, et revenir au maître. » Il croit à l’appel : « Le vois-tu pas à la fenêtre ? / Il t’attend : es-tu sourd ? » Pour lui, revenir est signe d’intelligence. Cette confiance tient à sa condition : un faucon est un oiseau de chasse que le maître traite bien et ne mange pas."
+      ]
+    },
+    {
+      "titre": "Que répond le chapon ?",
+      "texte": [
+        "La réplique fait mouche : « Je n’entends que trop bien, / Repartit le chapon : mais que me veut-il dire ! / Et ce beau cuisinier armé d’un grand couteau ? » Il ajoute : « Reviendrais-tu pour cet appeau ? » La fable se termine sur un argument imparable : « Si tu voyais mettre à la broche / Tous les jours autant de faucons / Que j’y vois mettre de chapons, / Tu ne me ferais pas un semblable reproche. » Chacun juge selon sa position. Le faucon raisonne pour lui-même, comme s’il était à la place du chapon. La Fontaine donne raison à celui qui voit le danger là où on ne lui offre que des mots doux."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Maxime d’ouverture",
+      "citation": "Une traîtresse voix bien souvent vous appelle",
+      "effet": "Le premier vers fixe la leçon avant le récit."
+    },
+    {
+      "procede": "Parodie judiciaire",
+      "citation": "Était sommé de comparaître",
+      "effet": "Le vocabulaire du procès donne un air solennel à la cuisine."
+    },
+    {
+      "procede": "Périphrase",
+      "citation": "Au pied d’un tribunal que nous nommons foyer",
+      "effet": "Le foyer est transformé en tribunal : l’humour vient de l’écart."
+    },
+    {
+      "procede": "Appel trompeur",
+      "citation": "Petit, petit, petit !",
+      "effet": "L’appel des gens montre le piège dont se méfie le chapon."
+    },
+    {
+      "procede": "Litote ironique",
+      "citation": "honneur dont la volaille / Se serait passée aisément",
+      "effet": "Le narrateur refuse d’appeler honneur le destin du chapon."
+    },
+    {
+      "procede": "Question rhétorique",
+      "citation": "Et ce beau cuisinier armé d’un grand couteau ?",
+      "effet": "Le chapon désigne la cause réelle du danger."
+    },
+    {
+      "procede": "Argument par inversion",
+      "citation": "Si tu voyais mettre à la broche / Tous les jours autant de faucons",
+      "effet": "Le chapon demande au faucon de se mettre à sa place."
+    }
+  ],
+  "morale": "Morale explicite au début : « Une traîtresse voix bien souvent vous appelle ; / Ne vous pressez donc nullement ».",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Faucon et du Chapon ?",
+      "r": "La fable commence par la leçon : une voix traîtresse nous appelle souvent, donc il ne faut pas se presser de répondre. Le chapon refuse de revenir parce qu’il voit le cuisinier armé d’un couteau."
+    },
+    {
+      "q": "Pourquoi le chapon refuse-t-il de revenir ?",
+      "r": "Il sait qu’on l’appelle pour le tuer : il doit être servi en grand soupé « Fort à l’aise en un plat ». Les cris « Petit, petit, petit ! » sont un appât qu’il juge grossier."
+    }
+  ]
+}

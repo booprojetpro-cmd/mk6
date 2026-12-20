@@ -1,0 +1,106 @@
+{
+  "recueil": 203,
+  "slug": "les-souris-et-le-chat-huant",
+  "titre": "Les Souris et le Chat-huant",
+  "ordre": 216,
+  "type": "fable",
+  "section": "Livre XI",
+  "reponse_directe": "Un hibou habite un pin abattu avec des souris. Pour pouvoir les manger à sa commodité, il leur a coupé les pattes et les nourrit de blé. La Fontaine y voit la preuve que les bêtes raisonnent et s’en prend aux cartésiens. Une note en prose précise que l’histoire est vraie, mais peut-être exagérée.",
+  "faits": [
+    [
+      "Forme",
+      "49 vers mêlés (longueurs variées)"
+    ],
+    [
+      "Livre",
+      "Livre XI, fable 9"
+    ],
+    [
+      "Date",
+      "Livres VII à XI publiés en 1678-1679"
+    ],
+    [
+      "Recueil",
+      "Fables de La Fontaine, second recueil"
+    ],
+    [
+      "Structure",
+      "43 vers suivis d’une note en prose"
+    ],
+    [
+      "Moralité",
+      "pas de moralité finale : une démonstration contre la bête-machine"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Que raconte Les Souris et le Chat-huant ?",
+      "texte": [
+        "La fable commence par un avertissement : « Il ne faut jamais dire aux gens : / Écoutez un bon mot, oyez une merveille. » Mais le poète fait une exception : « Voici pourtant un cas qui peut être excepté : / Je le maintiens prodige, et tel que d’une fable / Il a l’air et les traits, encor que véritable. » Il raconte alors qu’on a abattu un pin, « Vieux palais d’un hibou », où logeaient « Force souris sans pieds, toutes rondes de graisse »."
+      ]
+    },
+    {
+      "titre": "Que fait le hibou ?",
+      "texte": [
+        "L’oiseau nourrissait les souris « parmi des tas de blé » après avoir « mutilé » leur troupeau. Le texte explique son raisonnement : « Les premières qu’il prit du logis échappées, / Pour y remédier, le drôle estropia / Tout ce qu’il prit ensuite ». Ainsi leurs « jambes coupées / Firent qu’il les mangeait à sa commodité, / Aujourd’hui l’une, et demain l’autre ». Il ne pouvait pas tout manger « à la fois », et il gardait « le soin de sa santé ». Sa prévoyance « allait jusqu’à leur porter / Vivres et grains pour subsister ».",
+        "Le comique est noir : la cruauté de l’oiseau est organisée avec méthode, et le narrateur lui prête un langage d’économie domestique."
+      ]
+    },
+    {
+      "titre": "Pourquoi cette histoire sert-elle contre les cartésiens ?",
+      "texte": [
+        "Le poète interpelle ceux qui traitent le hibou « de monstre et de machine » : « Quel ressort lui pouvait donner / Le conseil de tronquer un peuple mis en mue ? » Il pose un défi : « Si ce n’est pas là raisonner, / La raison m’est chose inconnue. » Le hibou raisonne comme un logicien : « Quand ce peuple est pris, il s’enfuit ; / Donc il faut le croquer aussitôt qu’on le happe. » Puis : « Ôtons-lui les pieds. » La Fontaine demande : « Quel autre art de penser Aristote et sa suite / Enseignent-ils, par votre foi ? »",
+        "La note finale en prose affirme : « Ceci n’est point une fable ; et la chose quoique merveilleuse et presque incroyable, est véritablement arrivée. » Mais il ajoute : « J’ai peut-être porté trop loin la prévoyance de ce hibou ». Il reconnaît que ces « exagérations sont permises à la poésie »."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Avertissement",
+      "citation": "Il ne faut jamais dire aux gens",
+      "effet": "Le narrateur commence par une règle de bon sens avant de la contredire."
+    },
+    {
+      "procede": "Mise en garde du narrateur",
+      "citation": "Je le maintiens prodige",
+      "effet": "Le poète affirme la vérité du cas qu’il va raconter."
+    },
+    {
+      "procede": "Périphrase mythologique",
+      "citation": "L’oiseau qu’Atropos prend pour son interprète",
+      "effet": "Le hibou est lié à la mort par la mention de la Parque."
+    },
+    {
+      "procede": "Image comique",
+      "citation": "Force souris sans pieds, toutes rondes de graisse",
+      "effet": "L’épithète « sans pieds » surprend et amuse."
+    },
+    {
+      "procede": "Logique du hibou",
+      "citation": "Quand ce peuple est pris, il s’enfuit",
+      "effet": "Le raisonnement de l’oiseau est restitué en syllogisme."
+    },
+    {
+      "procede": "Défi",
+      "citation": "Si ce n’est pas là raisonner, / La raison m’est chose inconnue.",
+      "effet": "Le poète défie les cartésiens avec un argument d’évidence."
+    },
+    {
+      "procede": "Référence philosophique",
+      "citation": "Quel autre art de penser Aristote et sa suite",
+      "effet": "La comparaison avec Aristote donne une dignité comique au hibou."
+    },
+    {
+      "procede": "Note en prose",
+      "citation": "ces exagérations sont permises à la poésie",
+      "effet": "La Fontaine prévient le lecteur d’une licence poétique."
+    }
+  ],
+  "morale": "Pas de morale finale : la démonstration vise à prouver que les bêtes raisonnent, contre ceux qui les prennent pour des machines.",
+  "faq": [
+    {
+      "q": "Que raconte Les Souris et le Chat-huant ?",
+      "r": "Un hibou vit dans un vieux pin avec des souris. Il leur coupe les pattes pour qu’elles ne s’échappent pas et les nourrit de grains afin de les manger l’une après l’autre. La Fontaine y voit la preuve d’un raisonnement chez l’animal."
+    }
+  ]
+}

@@ -14,8 +14,43 @@ def strip_title(txt, titre):
         blocks.pop(0)
     return "\n\n".join(blocks).strip()
 
+def _k(s):
+    return re.sub(r"[^a-z0-9]", "", slugify(s))
+
+def nettoyer(txt, titre, autres):
+    """Retire les scories Wikisource : avertissements de clé de tri, titre en capitales collé à son numéro
+    (« ILA CIGALE ET LA FOURMI », « LXXXVIPAYSAGE »), renvois vers d'autres textes insérés entre deux vers,
+    lignes réduites à un point, « FIN DES FABLES »."""
+    out, premier = [], True
+    for l in txt.split("\n"):
+        s = l.strip()
+        if not s: out.append(""); continue
+        kk = _k(s)
+        if "clé de tri par défaut" in s or s in (".", "FIN DES FABLES", "FIN DES FABLES."): continue
+        if premier and s.upper() == s and (kk == _k(titre) or ( kk.endswith(_k(titre)) and len(kk) - len(_k(titre)) <= 8)):
+            premier = False; continue
+        if len(kk) > 5 and kk in autres and kk != _k(titre): continue
+        premier = False
+        out.append(s)
+    return re.sub(r"\n{3,}", "\n\n", "\n".join(out)).strip()
+
+def nettoyer_dossier(rid):
+    d = os.path.join(ROOT, "seo", "sources", "textes", rid)
+    idx = json.load(open(os.path.join(d, "index.json"), encoding="utf-8"))
+    autres = {_k(x["titre"]) for x in idx}
+    n = 0
+    for x in idx:
+        f = os.path.join(d, x["slug"] + ".txt")
+        a = open(f, encoding="utf-8").read()
+        b = nettoyer(a, x["titre"], autres) + "\n"
+        if a != b: open(f, "w", encoding="utf-8").write(b); n += 1
+    print(rid, n, "fichiers nettoyés")
+
 FABLE = False
 def main():
+    if sys.argv[1] == "--nettoyer":
+        for rid in sys.argv[2:]: nettoyer_dossier(rid)
+        return
     global FABLE
     rid, page = sys.argv[1], sys.argv[2]
     FABLE = "Fables" in page
@@ -51,6 +86,7 @@ def main():
                     "source": "https://fr.wikisource.org/wiki/" + st.replace(" ", "_")})
         time.sleep(0.35)
     json.dump(idx, open(os.path.join(out, "index.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    nettoyer_dossier(rid)
     print(len(idx), "textes ->", out)
 
 if __name__ == "__main__":

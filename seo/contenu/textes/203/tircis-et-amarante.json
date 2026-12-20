@@ -1,0 +1,92 @@
+{
+  "recueil": 203,
+  "slug": "tircis-et-amarante",
+  "titre": "Tircis et Amarante",
+  "ordre": 158,
+  "type": "fable",
+  "section": "Livre VIII",
+  "reponse_directe": "Tircis et Amarante est une fable dialoguée où un berger tente de faire découvrir l’amour à une jeune bergère. Il en décrit les symptômes, mais Amarante reconnaît ce mal et déclare le ressentir pour Clidamant, ce qui humilie Tircis. La Fontaine voit là l’image de ceux qui travaillent pour autrui sans le vouloir.",
+  "faits": [
+    [
+      "Forme",
+      "fable de 63 vers mêlés, précédée d’un prologue d’adresse « Pour Mademoiselle de Sillery »"
+    ],
+    [
+      "Livre",
+      "Livre VIII, fable 13"
+    ],
+    [
+      "Recueil",
+      "Fables de La Fontaine, second recueil (livres VII à XI, publiés en 1678-1679)"
+    ],
+    [
+      "Morale",
+      "explicite, dans les 3 derniers vers"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Qui sont Tircis et Amarante ?",
+      "texte": [
+        "La fable s’ouvre sur un long prologue adressé à Mademoiselle de Sillery. La Fontaine y dit qu’il avait quitté Ésope pour « Boccace », mais que Sillery veut que « Sire loup, sire corbeau » se parlent de nouveau « en rime ». Comme ses contes sont jugés obscurs, il propose des récits plus simples, avec des bergers. Le récit proprement dit commence au vers 31 : « Tircis disait un jour à la jeune Amarante ». Tircis tente de séduire. Amarante, elle, écoute avec curiosité et pose des questions."
+      ]
+    },
+    {
+      "titre": "Comment Tircis décrit-il l’amour ?",
+      "texte": [
+        "Il le présente comme « certain mal / Qui nous plaît et qui nous enchante », sans le nommer. Quand Amarante demande « quel est son nom ? », il répond en un mot : « L’amour ». Elle trouve le mot « beau » et réclame des « marques » pour le reconnaître. Tircis dresse alors la liste des signes : on s’oublie, on se mire sans se voir (« on ne voit qu’une image »), on rougit au nom d’un berger, on soupire sans savoir pourquoi, et « On a peur de le voir, encor qu’on le désire ». La description joue sur les contradictions du sentiment, et sa justesse sert de piège à celui qui la fait."
+      ]
+    },
+    {
+      "titre": "Pourquoi Tircis est-il humilié ?",
+      "texte": [
+        "Tircis croit toucher au but : « Tircis à son but croyait être ». Mais Amarante s’exclame : « Oh ! oh ! c’est là ce mal que vous me prêchez tant ! » et ajoute : « Voilà tout justement / Ce que je sens pour Clidamant. » Le berger a mis tant de précision à décrire l’amour qu’il a fait reconnaître à la bergère ce qu’elle éprouvait pour un autre. Il « pensa mourir de dépit et de honte ». Le comique vient de l’effet retourné : l’éloquence de Tircis a profité à son rival."
+      ]
+    },
+    {
+      "titre": "Quelle est la morale ?",
+      "texte": [
+        "La Fontaine élargit l’anecdote en trois vers : « Il est force gens comme lui, / Qui prétendent n’agir que pour leur propre compte, / Et qui font le marché d’autrui. » La morale vise ceux qui croient travailler pour eux-mêmes et qui servent en réalité les intérêts d’un autre. Elle est annoncée sur un ton léger, sans insister, ce qui convient à une histoire de bergers."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Dialogue vif",
+      "citation": "Comment l’appelez-vous, ce mal ? quel est son nom ?",
+      "effet": "Les questions d’Amarante relancent l’échange et montrent sa curiosité."
+    },
+    {
+      "procede": "Périphrase",
+      "citation": "certain mal / Qui nous plaît et qui nous enchante",
+      "effet": "Tircis évite le mot amour pour intriguer sa compagne."
+    },
+    {
+      "procede": "Antithèse",
+      "citation": "On a peur de le voir, encor qu’on le désire",
+      "effet": "Le vers résume les contradictions du sentiment amoureux."
+    },
+    {
+      "procede": "Métaphore de l’image",
+      "citation": "on ne voit qu’une image / Qui sans cesse revient",
+      "effet": "L’amoureux ne voit plus que la figure de l’être aimé, même dans l’eau d’un rivage."
+    },
+    {
+      "procede": "Chute par renversement",
+      "citation": "Voilà tout justement / Ce que je sens pour Clidamant.",
+      "effet": "Le portrait de l’amour fait penser à un autre : la déclaration est retournée contre Tircis."
+    },
+    {
+      "procede": "Maxime",
+      "citation": "Et qui font le marché d’autrui.",
+      "effet": "La dernière formule étend la leçon à tous ceux qui agissent pour un tiers sans le savoir."
+    }
+  ],
+  "morale": "Morale explicite, à la fin : « Il est force gens comme lui, / Qui prétendent n’agir que pour leur propre compte, / Et qui font le marché d’autrui. »",
+  "faq": [
+    {
+      "q": "Quelle est la morale de Tircis et Amarante ?",
+      "r": "Beaucoup de gens, comme Tircis, croient agir pour leur propre compte alors qu’ils font le marché d’autrui. Le berger décrit l’amour avec tant d’art qu’Amarante reconnaît ce qu’elle sent pour Clidamant, un autre que lui."
+    }
+  ]
+}

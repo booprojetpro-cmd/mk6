@@ -1,0 +1,110 @@
+{
+  "recueil": 203,
+  "slug": "phebus-et-boree",
+  "titre": "Phébus et Borée",
+  "ordre": 106,
+  "type": "fable",
+  "section": "Livre VI",
+  "reponse_directe": "Dans Phébus et Borée, le Vent et le Soleil parient à qui fera ôter son manteau à un voyageur. Le vent souffle en tempête et le cavalier serre son manteau. Le Soleil le réchauffe et l’homme s’en dépouille. La morale finale dit que la douceur fait plus que la violence.",
+  "faits": [
+    [
+      "Forme",
+      "40 vers mêlés"
+    ],
+    [
+      "Livre",
+      "Livre VI, fable 3"
+    ],
+    [
+      "Date",
+      "1668 (livres I à VI du premier recueil)"
+    ],
+    [
+      "Morale",
+      "à la fin : « Plus fait douceur que violence. »"
+    ],
+    [
+      "Personnages",
+      "Borée (le Vent), Phébus (le Soleil), le voyageur ou cavalier"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle Phébus et Borée ?",
+      "texte": [
+        "Le Vent et le Soleil observent un voyageur bien équipé contre l’automne. Borée le juge trop sûr de lui et propose un pari : « À qui plus tôt aura dégarni les épaules / Du cavalier ». Le vent commence, échoue, puis le Soleil l’emporte. La fable en quarante vers est un concours qui oppose deux méthodes."
+      ]
+    },
+    {
+      "titre": "Pourquoi le voyageur porte-t-il un manteau ?",
+      "texte": [
+        "La fable s’ouvre avec le voyageur « muni par bonheur / Contre le mauvais temps ». Le narrateur explique la saison : « On entrait dans l’automne ». Il décrit une météo changeante, où « Il pleut, le soleil luit », et ajoute que les Latins appelaient ces mois « douteux ». L’homme s’était donc « à la pluie attendu » : « Bon manteau bien doublé, bonne étoffe bien forte ».",
+        "Cette longue entrée en matière donne à l’épreuve une base solide : le manteau est justifié, et le vent a un obstacle sérieux."
+      ]
+    },
+    {
+      "titre": "Comment Borée tente-t-il de gagner ?",
+      "texte": [
+        "Il se vante : « Il n’est bouton qui tienne ». Il veut obliger le manteau à « s’en aille au diable ». Le portrait est comique : « Notre souffleur à gage / Se gorge de vapeurs, s’enfle comme un ballon, / Fait un vacarme de démon ». Il « brise en son passage / Maint toit qui n’en peut mais, fait périr maint bateau », tout cela « au sujet d’un manteau ». Le dégât est disproportionné à l’enjeu. Pourtant, « Plus il se tourmentait, plus l’autre tenait ferme » : la violence resserre la résistance."
+      ]
+    },
+    {
+      "titre": "Comment le Soleil gagne-t-il ?",
+      "texte": [
+        "Phébus laisse d’abord la parole au vent : « Commencez : je vous laisse obscurcir mes rayons. » Puis il agit : « Le Soleil dissipe la nue, / Récrée et puis pénètre enfin le cavalier, / Sous son balandras fait qu’il sue, / Le contraint de s’en dépouiller ». Les verbes s’enchaînent doucement, de « dissipe » à « pénètre ». La dernière précision, « Encor n’usa-t-il pas de toute sa puissance », montre sa maîtrise. La morale tient en une phrase symétrique : « Plus fait douceur que violence. »"
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Précaution",
+      "citation": "Il pleut, le soleil luit ; et l’écharpe d’Iris",
+      "effet": "La description de la saison justifie le manteau du voyageur."
+    },
+    {
+      "procede": "Défi",
+      "citation": "Il n’est bouton qui tienne",
+      "effet": "Borée annonce sa force avec une expression familière."
+    },
+    {
+      "procede": "Pari",
+      "citation": "Vous plaît-il de l’avoir ? Eh bien ! gageons nous deux",
+      "effet": "Le pari met face à face les deux forces."
+    },
+    {
+      "procede": "Comparaison",
+      "citation": "s’enfle comme un ballon",
+      "effet": "Le vent est ridiculisé par une image comique."
+    },
+    {
+      "procede": "Hyperbole",
+      "citation": "Fait un vacarme de démon",
+      "effet": "L’exagération montre la violence inutile du vent."
+    },
+    {
+      "procede": "Disproportion",
+      "citation": "Le tout au sujet d’un manteau.",
+      "effet": "Le vers souligne l’écart entre les dégâts et l’enjeu."
+    },
+    {
+      "procede": "Maxime",
+      "citation": "Plus fait douceur que violence.",
+      "effet": "La fable se termine sur une sentence symétrique."
+    }
+  ],
+  "morale": "La morale est explicite, en fin de fable : « Plus fait douceur que violence. »",
+  "faq": [
+    {
+      "q": "Quelle est la morale de Phébus et Borée ?",
+      "r": "Elle est donnée par le dernier vers : « Plus fait douceur que violence. » Le vent, par la force, n’obtient pas que le voyageur ôte son manteau ; le Soleil, par la chaleur, y parvient."
+    },
+    {
+      "q": "Qui gagne le pari dans Phébus et Borée ?",
+      "r": "Le Soleil gagne. Borée a eu beau souffler et briser des toits, le cavalier a serré son manteau. Phébus, lui, a dissipé les nuages et réchauffé le cavalier, qui s’est dépouillé."
+    },
+    {
+      "q": "Qui est Phébus ?",
+      "r": "Phébus est le nom donné au Soleil dans la fable. Il s’oppose à Borée, le Vent : la Fontaine met en scène deux forces de la nature qui s’affrontent dans un pari."
+    }
+  ]
+}

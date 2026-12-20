@@ -1,0 +1,114 @@
+{
+  "recueil": 203,
+  "slug": "laigle-et-le-hibou",
+  "titre": "L’Aigle et le Hibou",
+  "ordre": 100,
+  "type": "fable",
+  "section": "Livre V",
+  "reponse_directe": "L’aigle et le hibou font la paix et jurent de ne pas manger leurs petits. Le hibou décrit les siens comme beaux et mignons ; l’aigle, qui ne les connaît pas, trouve dans un trou de petits monstres hideux et les dévore. La leçon est que chacun voit ses enfants plus beaux qu’ils ne sont.",
+  "faits": [
+    [
+      "Forme",
+      "41 vers mêlés"
+    ],
+    [
+      "Livre",
+      "Livre V, fable 18"
+    ],
+    [
+      "Date",
+      "1668 (livres I à VI du premier recueil)"
+    ],
+    [
+      "Morale",
+      "à la fin, dite par « Quelqu’un » : la loi commune qui fait trouver « son semblable / Beau, bien fait »"
+    ],
+    [
+      "Personnages",
+      "l’aigle, le hibou (« oiseau de Minerve ») et Quelqu’un"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle L’Aigle et le Hibou ?",
+      "texte": [
+        "La fable s’ouvre sur une réconciliation : « L’aigle et le chat-huant leurs querelles cessèrent ». Les deux oiseaux jurent de ne pas se manger leurs petits : l’aigle « foi de roi », l’autre « foi de hibou ». Mais l’aigle ne connaît pas les petits du hibou. Le récit en quarante et un vers montre comment ce serment est rompu, non par mauvaise foi, mais par un malentendu sur la beauté."
+      ]
+    },
+    {
+      "titre": "Comment le hibou décrit-il ses petits ?",
+      "texte": [
+        "Le hibou s’inquiète : « Connaissez-vous les miens ? » L’aigle répond « Non ». « Tant pis », dit l’autre, « Je crains en ce cas pour leur peau ». Il pense que les rois, comme les dieux, « mettent, quoi qu’on leur die, / Tout en même catégorie ». L’aigle propose : « Peignez-les moi, dit l’aigle, ou bien me les montrez ».",
+        "Le hibou fait alors un portrait flatteur : « Mes petits sont mignons, / Beaux, bien faits, et jolis sur tous leurs compagnons ». Il pense qu’une telle description suffit comme signe de reconnaissance : « Vous les reconnaîtrez sans peine à cette marque. » La menace, « la maudite Parque », est dite en toutes lettres."
+      ]
+    },
+    {
+      "titre": "Que découvre l’aigle ?",
+      "texte": [
+        "Quand le hibou a des petits, l’aigle les repère « Dans les coins d’une roche dure, / Ou dans les trous d’une masure ». Le narrateur ajoute entre parenthèses « Je ne sais pas lequel des deux » et décrit « De petits monstres fort hideux, / Rechignés, un air triste, une voix de Mégère ». Ce portrait contredit en tout point celui du hibou. L’aigle conclut : « Ces enfants ne sont pas, dit l’aigle, à notre ami : / Croquons-les. » Il ne trahit pas son serment, il croit n’en être pas lié."
+      ]
+    },
+    {
+      "titre": "Quelle leçon tire-t-on de ce malheur ?",
+      "texte": [
+        "Le hibou, de retour, « ne trouve que les pieds / De ses chers nourrissons » et supplie les dieux de punir « le brigand ». Quelqu’un lui répond : « N’en accuse que toi, / Ou plutôt la commune loi / Qui veut qu’on trouve son semblable / Beau, bien fait, et sur tous aimable. » La responsabilité se déplace : le coupable est l’amour-propre, qui fait trouver beau ce qui nous ressemble. La fable se clôt sur deux vers incisifs : « Tu fis de tes enfants à l’aigle ce portrait : / En avaient-ils le moindre trait ? » La question appelle la réponse que le lecteur donne seul."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Serment symétrique",
+      "citation": "L’un jura foi de roi, l’autre foi de hibou",
+      "effet": "Le parallélisme met les deux oiseaux sur un pied d’égalité."
+    },
+    {
+      "procede": "Périphrase",
+      "citation": "dit l’oiseau de Minerve",
+      "effet": "Le hibou est désigné par l’oiseau associé à la déesse de la sagesse."
+    },
+    {
+      "procede": "Portrait flatteur",
+      "citation": "Beaux, bien faits, et jolis sur tous leurs compagnons",
+      "effet": "L’énumération d’adjectifs montre la partialité d’un père."
+    },
+    {
+      "procede": "Portrait réaliste",
+      "citation": "De petits monstres fort hideux",
+      "effet": "Le contraste avec les adjectifs du père fait comprendre le piège."
+    },
+    {
+      "procede": "Euphémisme",
+      "citation": "Ses repas ne sont point repas à la légère.",
+      "effet": "La litote suggère que l’aigle dévore tout, avec appétit."
+    },
+    {
+      "procede": "Pathétique",
+      "citation": "Le hibou, de retour, ne trouve que les pieds",
+      "effet": "Le récit du drame est bref et laisse deviner la mort des petits."
+    },
+    {
+      "procede": "Question finale",
+      "citation": "En avaient-ils le moindre trait ?",
+      "effet": "Le dernier vers force le hibou à reconnaître son erreur."
+    }
+  ],
+  "morale": "La morale, énoncée à la fin par « Quelqu’un », est explicite : on trouve son semblable « Beau, bien fait, et sur tous aimable ». Le hibou doit s’en prendre à son propre portrait.",
+  "faq": [
+    {
+      "q": "Quelle est la morale de L’Aigle et le Hibou ?",
+      "r": "Elle est dite par Quelqu’un à la fin : tous les parents trouvent leurs enfants beaux et bien faits, et ce jugement partial les trompe. Le hibou aurait dû se douter que sa description ne correspondait pas à la réalité."
+    },
+    {
+      "q": "Pourquoi l’aigle mange-t-il les petits du hibou ?",
+      "r": "Il ne les reconnaît pas. Le hibou lui avait décrit des petits mignons et jolis ; l’aigle trouve de petits monstres hideux et pense qu’ils ne sont pas ceux de son ami. Il respecte donc, à son avis, sa promesse."
+    },
+    {
+      "q": "Qui est « l’oiseau de Minerve » ?",
+      "r": "C’est le hibou. L’expression le désigne par la déesse Minerve, à laquelle il est associé, et lui donne une dignité qui contraste avec la naïveté de son jugement sur ses petits."
+    },
+    {
+      "q": "Combien de vers compte L’Aigle et le Hibou ?",
+      "r": "La fable compte quarante et un vers mêlés. Elle comprend le pacte entre les deux oiseaux, le dialogue sur les petits, le drame, puis le commentaire final de Quelqu’un."
+    }
+  ]
+}

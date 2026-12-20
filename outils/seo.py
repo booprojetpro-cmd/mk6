@@ -44,6 +44,10 @@ def thumb(b):
     w = os.path.splitext(b["cover"])[0] + ".webp"
     return f"livres/img/{w}" if os.path.exists(os.path.join(OUT, "img", w)) else f"couverture/{b['cover']}"
 
+FICTION = {"Roman", "Classiques", "Drame", "Aventure", "Historique", "Comédie", "Fantastique", "Policier", "Romance", "Ados",
+           "Contes", "Science-fiction", "Thriller", "Jeunesse", "Contemporain", "Famille", "Humour", "Erotique", "Fantasy",
+           "Horreur", "Dystopie", "Anticipation"}
+
 def facts(b, d, pct, contenu):
     rows = [("Auteur", E(b["author"])), ("Catégorie", E(b["category"]))]
     if contenu.get("date"): rows.append(("Date", E(contenu["date"])))
@@ -58,10 +62,8 @@ def facts(b, d, pct, contenu):
         if d["indice"] == "Kandel-Moles" and pct is not None:
             rows.append(("Lisibilité", f'{d["lisibilite"]}/100 (Kandel-Moles, {d["niveau"]}) — plus facile à lire que {pct} % des œuvres françaises du catalogue'))
         rows.append(("Phrases", f'{nb(d["mots_par_phrase"])} mots par phrase en moyenne'))
-        n = noms(d)
-        if n: rows.append(("Noms propres les plus cités", E(", ".join(n))))
-        r = rares(d)
-        if r: rows.append(("Mots rares du texte", E(", ".join(r))))
+        n = noms(d) if b["category"] in FICTION else []
+        if n: rows.append(("Personnages et lieux les plus cités", E(", ".join(n))))
     body = "".join(f"<tr><th scope=\"row\">{k}</th><td>{v}</td></tr>" for k, v in rows)
     return f'<table class="faits"><caption>{E(b["title"])} en chiffres (édition Promet)</caption>{body}</table>\n'
 

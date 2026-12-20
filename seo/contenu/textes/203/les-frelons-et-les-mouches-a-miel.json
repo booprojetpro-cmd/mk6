@@ -1,0 +1,81 @@
+{
+  "recueil": 203,
+  "slug": "les-frelons-et-les-mouches-a-miel",
+  "titre": "Les Frelons et les Mouches à miel",
+  "ordre": 21,
+  "type": "fable",
+  "section": "Livre I",
+  "reponse_directe": "Dans cette fable, des frelons et des abeilles se disputent des rayons de miel devant une guêpe qui fait durer le procès six mois sans trancher. Une abeille propose de les départager par le travail : les frelons refusent. La guêpe donne alors raison aux abeilles, et La Fontaine regrette que les procès humains ne se règlent pas de même.",
+  "faits": [
+    ["Forme", "38 vers mêlés (alexandrins, octosyllabes et vers plus courts)"],
+    ["Recueil", "Fables, livre I, fable 21"],
+    ["Date", "1668 (livres I à VI des Fables)"],
+    ["Cadre", "un procès devant une guêpe, juge, avec témoins et enquête"],
+    ["Morale", "explicite, dans les derniers vers : la critique de la justice et de ses frais"]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle Les Frelons et les Mouches à miel ?",
+      "texte": [
+        "La fable s’ouvre sur un proverbe : « À l’œuvre on connaît l’artisan ». Des rayons de miel se trouvent « sans maître ». Les frelons les réclament, les abeilles s’y opposent. On porte l’affaire « Devant certaine guêpe ». Les témoins ont vu des animaux « ailés, bourdonnants, un peu longs » près des rayons, mais cette description convient autant aux frelons qu’aux abeilles : « Ces enseignes étaient pareilles »."
+      ]
+    },
+    {
+      "titre": "Pourquoi le procès s’éternise-t-il ?",
+      "texte": [
+        "La guêpe, « ne sachant que dire », fait « enquête nouvelle » et « Entendit une fourmilière ». Rien n’y fait : « Le point n’en put être éclairci. » Une abeille « fort prudente » lui rappelle que l’affaire est « pendante » depuis « tantôt six mois » et que « Pendant cela le miel se gâte ». Elle moque le juge qui ne se hâte pas : « N’a-t-il point assez léché l’ours ? » Elle énumère le langage de la procédure : « contredits », « interlocutoires », « fatras », « grimoires ».",
+        "Le vocabulaire judiciaire, volontairement lourd, s’oppose à l’urgence du miel qui se gâte."
+      ]
+    },
+    {
+      "titre": "Comment l’abeille propose-t-elle de trancher ?",
+      "texte": [
+        "L’abeille propose une épreuve pratique : « Travaillons, les frelons et nous : / On verra qui sait faire, avec un suc si doux, / Des cellules si bien bâties. » Il s’agit de juger l’artisan à son œuvre, ce qui répond au proverbe d’ouverture. Les frelons refusent : « Le refus des frelons fit voir / Que cet art passait leur savoir ». La guêpe attribue alors le miel aux abeilles, qui sont leurs « parties » adverses.",
+        "La Fontaine conclut sur un souhait : « Plût à Dieu qu’on réglât ainsi tous les procès ! » Il veut que « Le simple sens commun nous tiendrait lieu de code ». Il cite en exemple « des Turcs » et leur « méthode ». Il critique les longueurs et les frais de la justice : « on nous mange, on nous gruge ; / On nous mine par des longueurs ». La dernière image est célèbre : « l’huître est pour le juge, / Les écailles pour les plaideurs ». Le juge prend le contenu, les plaideurs gardent les coquilles."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Proverbe d’ouverture",
+      "citation": "À l’œuvre on connaît l’artisan.",
+      "effet": "Le proverbe annonce la solution du procès : juger par le travail."
+    },
+    {
+      "procede": "Description ambiguë",
+      "citation": "Des animaux ailés, bourdonnants, un peu longs",
+      "effet": "Le portrait vague convient aux deux camps et rend impossible toute identification."
+    },
+    {
+      "procede": "Accumulation",
+      "citation": "Et de fatras, et de grimoires",
+      "effet": "Les termes de la procédure sont énumérés avec mépris."
+    },
+    {
+      "procede": "Urgence",
+      "citation": "Pendant cela le miel se gâte.",
+      "effet": "Le vers court rappelle que la lenteur de la justice a un coût."
+    },
+    {
+      "procede": "Épreuve",
+      "citation": "On verra qui sait faire, avec un suc si doux",
+      "effet": "Le procès est remplacé par une preuve par l’œuvre."
+    },
+    {
+      "procede": "Image finale",
+      "citation": "l’huître est pour le juge, / Les écailles pour les plaideurs",
+      "effet": "L’image résume la critique : la justice s’empare de ce qui est en jeu."
+    }
+  ],
+  "morale": "Elle est explicite et placée à la fin : « Plût à Dieu qu’on réglât ainsi tous les procès ! » La Fontaine dénonce les longueurs et les frais de la justice : « l’huître est pour le juge, / Les écailles pour les plaideurs ».",
+  "faq": [
+    {
+      "q": "Quelle est la morale des Frelons et des Mouches à miel ?",
+      "r": "La fable s’ouvre sur « À l’œuvre on connaît l’artisan » et se termine par une critique de la justice : « Plût à Dieu qu’on réglât ainsi tous les procès ! » Le juge garde l’huître, les plaideurs gardent les écailles."
+    },
+    {
+      "q": "Pourquoi la guêpe donne-t-elle raison aux abeilles ?",
+      "r": "Parce que les frelons refusent l’épreuve proposée par l’abeille : fabriquer ensemble des cellules de miel. Leur refus montre que cet art passe leur savoir, et la guêpe adjuge le miel à leurs adversaires."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "recueil": 203,
+  "slug": "les-voleurs-et-lane",
+  "titre": "Les Voleurs et l’Âne",
+  "ordre": 13,
+  "type": "fable",
+  "section": "Livre I",
+  "reponse_directe": "Dans Les Voleurs et l’Âne, deux voleurs se battent pour un âne enlevé : l’un veut le garder, l’autre le vendre. Un troisième larron en profite et s’en empare. La Fontaine explique que l’âne figure une pauvre province, et les voleurs des princes qui se la disputent, tandis qu’un autre la prend.",
+  "faits": [
+    ["Forme", "14 vers mêlés (alexandrins et vers courts)"],
+    ["Recueil", "Fables, livre I, fable 13"],
+    ["Date", "1668 (livres I à VI des Fables)"],
+    ["Morale", "explicite, dans la seconde partie : l’âne est une province, les voleurs des princes"]
+  ],
+  "explication": [
+    {
+      "titre": "Que se passe-t-il dans Les Voleurs et l’Âne ?",
+      "texte": [
+        "La fable tient en deux temps. Dans la première partie, « Pour un âne enlevé deux voleurs se battaient : / L’un voulait le garder, l’autre le voulait vendre. » Les deux hommes se frappent, et l’anecdote est vive : « coups de poing trottaient ». Mais « Arrive un troisième larron, / Qui saisit maître aliboron ». « Maître aliboron » est une désignation moqueuse de l’âne, que le troisième voleur emmène sans avoir rien fait pour l’obtenir."
+      ]
+    },
+    {
+      "titre": "Comment La Fontaine rend-il la dispute des voleurs comique ?",
+      "texte": [
+        "Il les appelle « nos champions », comme si ces voleurs menaient un combat noble. Le contraste est ironique : ils « songeaient à se défendre » l’un contre l’autre alors que le véritable danger vient d’ailleurs. Le rythme est rapide : trois vers suffisent à les montrer, puis à introduire le larron. La disproportion entre le grand mot « champions » et leur sort fait sourire.",
+        "Les deux voleurs ont chacun un projet différent, « garder » ou « vendre », et cette divergence suffit à les faire s’affronter. Le troisième, lui, n’a pas de plan : il profite."
+      ]
+    },
+    {
+      "titre": "Que signifie la comparaison avec les princes ?",
+      "texte": [
+        "La seconde partie donne la clé : « L’âne, c’est quelquefois une pauvre province : / Les voleurs sont tel et tel prince, / Comme le Transylvain, le Turc et le Hongrois. » La Fontaine cite des princes réels : le Transylvain, le Turc, le Hongrois. Il ajoute : « Au lieu de deux, j’en ai rencontré trois : / Il est assez de cette marchandise. » Le mot « marchandise » assimile les voleurs-princes à une espèce courante.",
+        "La conclusion est dite en deux vers : « De nul d’eux n’est souvent la province conquise : / Un quart voleur survient, qui les accorde net / En se saisissant du baudet. » Un quatrième voleur arrive et « les accorde net », en prenant la province. La leçon n’est pas écrite sous forme de maxime, mais elle est claire : ceux qui se disputent une proie finissent par la perdre au profit d’un autre."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Ironie",
+      "citation": "nos champions",
+      "effet": "Le mot noble moque deux voleurs occupés à se battre pour un âne."
+    },
+    {
+      "procede": "Désignation familière",
+      "citation": "Qui saisit maître aliboron",
+      "effet": "L’âne est désigné par un nom comique qui le réduit à un objet à voler."
+    },
+    {
+      "procede": "Allégorie",
+      "citation": "L’âne, c’est quelquefois une pauvre province",
+      "effet": "Le narrateur explique que l’âne représente un territoire convoité."
+    },
+    {
+      "procede": "Énumération",
+      "citation": "Comme le Transylvain, le Turc et le Hongrois",
+      "effet": "Les princes visés sont nommés, ce qui donne un ancrage politique réel."
+    },
+    {
+      "procede": "Métaphore commerciale",
+      "citation": "Il est assez de cette marchandise",
+      "effet": "Le mot « marchandise » ravale les princes à de simples voleurs."
+    },
+    {
+      "procede": "Chute répétée",
+      "citation": "Un quart voleur survient, qui les accorde net",
+      "effet": "Le récit se répète à un niveau plus large et fait entrevoir un schéma sans fin."
+    }
+  ],
+  "morale": "Elle est explicite et suit le récit : l’âne figure une pauvre province, les voleurs des princes qui se la disputent. Un troisième, puis un « quart voleur », la prennent à leur place.",
+  "faq": [
+    {
+      "q": "Quelle est la morale des Voleurs et de l’Âne ?",
+      "r": "La Fontaine explique que « L’âne, c’est quelquefois une pauvre province » et que les voleurs sont des princes. Quand deux puissants se disputent un territoire, un troisième peut s’en emparer sans combat."
+    },
+    {
+      "q": "Résumé des Voleurs et de l’Âne",
+      "r": "Deux voleurs se battent pour un âne, l’un voulant le garder, l’autre le vendre. Un troisième larron arrive et saisit l’âne pendant qu’ils se battent. La Fontaine applique ensuite l’histoire à des princes qui se disputent des provinces."
+    }
+  ]
+}

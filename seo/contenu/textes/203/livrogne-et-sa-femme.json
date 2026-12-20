@@ -1,0 +1,103 @@
+{
+  "recueil": 203,
+  "slug": "livrogne-et-sa-femme",
+  "titre": "L’Ivrogne et sa femme",
+  "ordre": 49,
+  "type": "fable",
+  "section": "Livre III",
+  "reponse_directe": "Une femme enferme son mari ivre dans un tombeau, puis se déguise en démon pour lui apporter à manger. Persuadé d’être en enfer, l’ivrogne ne trouve à lui demander qu’une chose : pourquoi elle n’apporte pas à boire. La fable illustre ce que dit son premier vers : chacun revient toujours à son défaut.",
+  "faits": [
+    [
+      "Forme",
+      "28 vers mêlés (alexandrins et octosyllabes)"
+    ],
+    [
+      "Livre",
+      "Livre III, fable 7"
+    ],
+    [
+      "Publication",
+      "1668 (livres I à VI du premier recueil)"
+    ],
+    [
+      "Morale",
+      "au début, dans les deux premiers vers, puis illustrée par un exemple"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Quelle est la morale annoncée au début ?",
+      "texte": [
+        "La Fontaine commence par la leçon : « Chacun a son défaut, où toujours il revient : / Honte ni peur n’y remédie. » Le narrateur prévient ensuite qu’il s’appuie sur un exemple : « Je ne dis rien que je n’appuie / De quelque exemple ». Le conte qui suit est donc la preuve d’une thèse. Il met en scène un buveur décrit par une périphrase mythologique, « Un suppôt de Bacchus », qui « Altérait sa santé, son esprit et sa bourse ». Les trois compléments, du plus intime au plus matériel, résument la ruine d’un ivrogne."
+      ]
+    },
+    {
+      "titre": "Comment la femme met-elle son plan en scène ?",
+      "texte": [
+        "Un jour que son mari « Avait laissé ses sens au fond d’une bouteille », elle « l’enferma dans un certain tombeau ». À son réveil, le malheureux « treuve / L’attirail de la mort à l’entour de son corps, / Un luminaire, un drap des morts ». Sa première réaction est comique : « Qu’est ceci ? Ma femme est-elle veuve ? » La femme revient « en habit d’Alecton, / Masquée », en changeant sa voix, et lui offre « un chaudeau propre pour Lucifer ». L’époux « ne doute en aucune manière / Qu’il ne soit citoyen d’enfer ». Alecton est le nom d’une Furie : l’accoutrement est celui d’un démon féminin."
+      ]
+    },
+    {
+      "titre": "Pourquoi la chute est-elle si drôle ?",
+      "texte": [
+        "Le dialogue final suit la logique d’un mort. L’ivrogne demande : « Quelle personne es-tu ? » Elle répond avec un titre de couvent détourné : « La cellérière du royaume / De Satan ». Une cellérière est la religieuse chargée des provisions ; ici, elle porte à manger « À ceux qu’enclôt la tombe noire ». La réponse du mari est immédiate et irréfléchie, comme le dit le texte : « sans songer ». Elle tient en une question : « Tu ne leur portes point à boire ? » La peur de l’enfer ne guérit pas l’ivrogne : même au fond du tombeau, il pense au vin. Le piège de la femme se retourne : elle voulait le guérir par l’épouvante, et sa mise en scène ne fait que révéler, une fois de plus, l’idée fixe de son mari."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Thèse puis exemple",
+      "citation": "Honte ni peur n’y remédie.",
+      "effet": "La morale ouvre la fable, et l’histoire en est la preuve."
+    },
+    {
+      "procede": "Périphrase",
+      "citation": "Un suppôt de Bacchus",
+      "effet": "L’ivrogne est désigné par le dieu du vin."
+    },
+    {
+      "procede": "Gradation",
+      "citation": "Altérait sa santé, son esprit et sa bourse",
+      "effet": "Trois pertes successives montrent la ruine du buveur."
+    },
+    {
+      "procede": "Énumération macabre",
+      "citation": "Un luminaire, un drap des morts.",
+      "effet": "Les accessoires funèbres rendent la mise en scène crédible."
+    },
+    {
+      "procede": "Allusion mythologique",
+      "citation": "en habit d’Alecton",
+      "effet": "La femme se déguise en démon pour faire peur."
+    },
+    {
+      "procede": "Détournement de vocabulaire",
+      "citation": "La cellérière du royaume",
+      "effet": "Un mot de couvent est appliqué à l’enfer : le décalage est comique."
+    },
+    {
+      "procede": "Chute",
+      "citation": "Tu ne leur portes point à boire ?",
+      "effet": "La dernière question prouve que le défaut survit à la peur."
+    }
+  ],
+  "morale": "« Chacun a son défaut, où toujours il revient : / Honte ni peur n’y remédie. » Morale explicite, placée au début.",
+  "faq": [
+    {
+      "q": "Quelle est la morale de L’Ivrogne et sa femme ?",
+      "r": "On ne se défait pas de son défaut : « Chacun a son défaut, où toujours il revient : / Honte ni peur n’y remédie. » L’ivrogne, convaincu d’être mort, ne pense qu’à boire."
+    },
+    {
+      "q": "Que fait la femme pour guérir son mari ?",
+      "r": "Elle l’enferme dans un tombeau et se déguise en démon pour lui apporter à manger. Elle espère lui faire assez peur pour le corriger, mais le mari ne change pas."
+    },
+    {
+      "q": "Que répond l’ivrogne à la fin ?",
+      "r": "Quand elle dit qu’elle porte à manger aux morts, il demande : « Tu ne leur portes point à boire ? » La chute prouve que le vin occupe toujours ses pensées."
+    },
+    {
+      "q": "Que veut dire « suppôt de Bacchus » ?",
+      "r": "Un suppôt est un partisan, un serviteur. Bacchus est le dieu du vin. L’expression désigne donc l’ivrogne en lui donnant un air mythologique, ce qui rend le portrait plus plaisant."
+    }
+  ]
+}

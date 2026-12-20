@@ -1,0 +1,92 @@
+{
+  "recueil": 203,
+  "slug": "le-tresor-et-les-deux-hommes",
+  "titre": "Le Trésor et les deux Hommes",
+  "ordre": 188,
+  "type": "fable",
+  "section": "Livre IX",
+  "reponse_directe": "Un homme ruiné veut se pendre dans une masure. Le mur s’écroule et révèle un trésor : il l’emporte et laisse sa corde. Le propriétaire de l’or revient, trouve la cachette vide et se pend avec la corde laissée là. La Fontaine raille l’avare et les tours bizarres de la Fortune.",
+  "faits": [
+    [
+      "Forme",
+      "40 vers mêlés (longueurs variées)"
+    ],
+    [
+      "Livre",
+      "Livre IX, fable 16"
+    ],
+    [
+      "Date",
+      "Livres VII à XI publiés en 1678-1679"
+    ],
+    [
+      "Recueil",
+      "Fables de La Fontaine, second recueil"
+    ],
+    [
+      "Moralité",
+      "à la fin : réflexion sur l’avare puis sur la Fortune"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle Le Trésor et les deux Hommes ?",
+      "texte": [
+        "Deux hommes ne se rencontrent jamais dans cette fable, et pourtant leurs destins s’échangent. Le premier, sans « crédit ni ressource », « logeant le diable en sa bourse », décide de se pendre. Le narrateur plaisante sur cette bourse vide : « C’est-à-dire n’y logeant rien ». Il choisit « une vieille masure » et veut attacher son « licou » au haut d’un mur avec un clou."
+      ]
+    },
+    {
+      "titre": "Quel est le coup de théâtre ?",
+      "texte": [
+        "Le mur « S’ébranle aux premiers coups, tombe avec un trésor ». Le désespéré le ramasse et « Laisse là le licou, s’en retourne avec l’or ». Le récit passe d’un registre tragique à un registre comique : l’homme ne compte même pas sa trouvaille, car « ronde ou non, la somme plut au sire ».",
+        "Le second homme, propriétaire de l’or caché, arrive. Le vers 20 se réduit à un mot : « Absent. » Le rejet détache cette absence comme un coup. Sa réaction est violente : « Quoi ! dit-il, sans mourir je perdrai cette somme ! » Il décide de se pendre à son tour, et le texte note froidement : « Le lacs était tout prêt ; il n’y manquait qu’un homme »."
+      ]
+    },
+    {
+      "titre": "Que veut dire La Fontaine à la fin ?",
+      "texte": [
+        "Le narrateur se montre cynique : « Aussi bien que l’argent le licou trouva maître. » Cette phrase résume l’échange, l’argent passant à l’un et la corde à l’autre. Puis vient une leçon sur l’avare, qui « a le moins de part au trésor qu’il enserre, / Thésaurisant pour les voleurs, / Pour ses parents, ou pour la terre ».",
+        "Les huit derniers vers changent de cible et raillent la Fortune, « déesse inconstante » qui « s’en divertit » : plus le tour est « bizarre », plus elle est contente. L’homme qui se pend « S’y devait le moins attendre ». La Fontaine suggère que le sort joue avec les hommes, sans justice."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Hyperbole comique",
+      "citation": "Et logeant le diable en sa bourse",
+      "effet": "L’image du diable logé dans la bourse vide annonce un récit plaisant sur un sujet sombre."
+    },
+    {
+      "procede": "Rejet",
+      "citation": "trouve son argent / Absent.",
+      "effet": "Le mot isolé au vers 20 marque la stupeur du propriétaire."
+    },
+    {
+      "procede": "Antithèse",
+      "citation": "Je ne me pendrai pas ! Et vraiment si ferai",
+      "effet": "Le revirement du vers 22 montre le désespoir ridicule du second homme."
+    },
+    {
+      "procede": "Euphémisme ironique",
+      "citation": "se pend bien et beau",
+      "effet": "L’expression familière dédramatise la mort et accentue la cruauté de la scène."
+    },
+    {
+      "procede": "Personnification",
+      "citation": "Cette déesse inconstante",
+      "effet": "La Fortune est une divinité capricieuse qui se divertit du sort des hommes."
+    },
+    {
+      "procede": "Généralisation",
+      "citation": "L’avare rarement finit ses jours sans pleurs",
+      "effet": "Le narrateur passe de l’anecdote à une vérité générale."
+    }
+  ],
+  "morale": "« L’avare rarement finit ses jours sans pleurs ; / Il a le moins de part au trésor qu’il enserre, / Thésaurisant pour les voleurs, / Pour ses parents, ou pour la terre. »",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Trésor et les deux Hommes ?",
+      "r": "La fable dit que l’avare profite le moins de son trésor : il thésaurise « pour les voleurs, / Pour ses parents, ou pour la terre ». La seconde partie ajoute que la Fortune se plaît à jouer des tours bizarres aux hommes."
+    }
+  ]
+}

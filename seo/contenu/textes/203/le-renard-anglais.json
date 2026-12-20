@@ -1,0 +1,101 @@
+{
+  "recueil": 203,
+  "slug": "le-renard-anglais",
+  "titre": "Le Renard Anglais",
+  "ordre": 240,
+  "type": "fable",
+  "section": "Livre XII, fable 24",
+  "reponse_directe": "Un renard anglais, poursuivi par des chiens, se cache parmi des animaux pendus au gibet. Le maître de la meute ne soupçonne pas la ruse et s’éloigne, mais le renard recommence plus tard et en meurt. La Fontaine conclut qu’il faut changer de stratagème. L’épître à Madame Harvey ouvre et prolonge la fable.",
+  "faits": [
+    [
+      "Forme",
+      "75 vers mêlés (alexandrins, octosyllabes et vers plus courts)"
+    ],
+    [
+      "Livre",
+      "Livre XII, fable 24"
+    ],
+    [
+      "Dédicataire",
+      "Madame Harvey, à qui s’adresse l’épître en tête du texte"
+    ],
+    [
+      "Date",
+      "livre XII publié en 1694"
+    ],
+    [
+      "Morale",
+      "explicite, dans le passage « Tant il est vrai qu’il faut changer de stratagème ! »"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "À qui s’adresse l’épître de cette fable ?",
+      "texte": [
+        "L’en-tête désigne « madame harvey ». La Fontaine commence par un éloge : « Le bon cœur est chez vous compagnon du bon sens ». Il ajoute qu’elle déteste la pompe : « La pompe vous déplaît, l’éloge vous ennuie ». Il fait donc « celui-ci court et simple » et vante l’esprit de sa patrie : « Les Anglais pensent profondément ». Il soutient que leurs chiens ont meilleur nez et que leurs renards « sont plus fins »."
+      ]
+    },
+    {
+      "titre": "Quel est le stratagème du renard ?",
+      "texte": [
+        "Le renard est « réduit en un péril extrême » par « ces chiens au bon nez ». Il passe près d’un gibet, où pendent « Blaireaux, renards, hiboux, race encline à mal faire ». Il s’y glisse : « Leur confrère, aux abois, entre ces morts s’arrange ». Le poète le compare à Annibal, qui « Met leur chef en défaut ». Les chiens perdent la trace, et le maître s’en va, convaincu qu’un terrier a sauvé son « galant »."
+      ]
+    },
+    {
+      "titre": "Pourquoi la ruse échoue-t-elle la seconde fois ?",
+      "texte": [
+        "Le maître, intrigué, dit : « Mes chiens n’appellent point au delà des colonnes / Où sont tant d’honnêtes personnes. » Il y revient et le renard s’y retrouve : « Voilà notre renard au charnier se guindant. » Le pendu comptait sur la même chance, « Mais le pauvret, ce coup, y laissa ses houseaux » : cette fois, la ruse tourne mal pour lui. Le poète en tire : « Tant il est vrai qu’il faut changer de stratagème ! »"
+      ]
+    },
+    {
+      "titre": "Que dit La Fontaine à la fin ?",
+      "texte": [
+        "Il revient à Madame Harvey et dit qu’il s’était promis un éloge court : « Tout long éloge est un projet / Peu favorable pour ma lyre ». Il rappelle que son prince lui avait dit « qu’il aimait mieux un trait d’amour / Que quatre pages de louanges ». Il termine en nommant « Mazarin, des Amours déesse tutélaire ».",
+        "Les premiers vers sont une épître sans lien direct avec le renard. La Fontaine la rattache au récit par une transition : « Vos renards sont plus fins ; je m’en vais le prouver ». Cette phrase donne à l’ensemble la forme d’une démonstration."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Éloge indirect",
+      "citation": "La pompe vous déplaît, l’éloge vous ennuie",
+      "effet": "La Fontaine loue en promettant de ne pas louer."
+    },
+    {
+      "procede": "Comparaison antique",
+      "citation": "Je crois voir Annibal, qui, pressé des Romains",
+      "effet": "Le renard est comparé à un général qui échappe à ses ennemis."
+    },
+    {
+      "procede": "Registre de la chasse",
+      "citation": "Les clefs de meute, parvenues",
+      "effet": "Le vocabulaire de la vénerie donne de la précision à la scène."
+    },
+    {
+      "procede": "Résolution",
+      "citation": "Il y viendra, le drôle !",
+      "effet": "Le maître répond à la ruse par un pari familier."
+    },
+    {
+      "procede": "Antithèse morale",
+      "citation": "Le chasseur, pour trouver sa propre sûreté, / N’aurait pas cependant un tel tour inventé",
+      "effet": "La Fontaine reconnaît l’ingéniosité du renard avant de sévir."
+    },
+    {
+      "procede": "Sentence",
+      "citation": "Tant il est vrai qu’il faut changer de stratagème",
+      "effet": "La conclusion tire une règle du second échec."
+    }
+  ],
+  "morale": "La morale est explicite : « Tant il est vrai qu’il faut changer de stratagème ! » Le renard réussit une première fois en faisant le mort au gibet, mais la ruse répétée devient un piège.",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Renard Anglais ?",
+      "r": "« Tant il est vrai qu’il faut changer de stratagème ! » Le renard se cache une première fois parmi les pendus et se sauve, mais le maître de meute comprend la ruse et le prend quand il recommence."
+    },
+    {
+      "q": "Pourquoi la fable est-elle dédiée à Madame Harvey ?",
+      "r": "L’en-tête la désigne, et le texte commence par son éloge. La Fontaine loue son bon cœur et son bon sens, puis annonce qu’il ajoute un mot en faveur de son pays, l’Angleterre."
+    }
+  ]
+}

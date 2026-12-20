@@ -1,0 +1,101 @@
+{
+  "recueil": 203,
+  "slug": "laigle-et-la-pie",
+  "titre": "L’Aigle et la Pie",
+  "ordre": 228,
+  "type": "fable",
+  "section": "Livre XII, fable 12",
+  "reponse_directe": "L’aigle, reine des airs, rencontre la pie Margot. Elle la rassure et lui demande de la distraire. La pie jase sans fin et offre d’espionner, ce qui déplaît à l’aigle, qui la congédie. La morale vise les courtisans rediseurs et espions : à la cour des dieux, mieux vaut ne pas porter « habit de deux paroisses ».",
+  "faits": [
+    [
+      "Forme",
+      "30 vers mêlés (alexandrins, octosyllabes, quelques vers courts)"
+    ],
+    [
+      "Livre",
+      "Livre XII, fable 12"
+    ],
+    [
+      "Date",
+      "livre XII publié en 1694"
+    ],
+    [
+      "Morale",
+      "explicite, dans les derniers vers, après le récit"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Qui sont l’aigle et la pie ?",
+      "texte": [
+        "L’aigle est « reine des airs », la pie se nomme « Margot ». La Fontaine dit qu’elles sont « Différentes d’humeur, de langage et d’esprit, / Et d’habit ». Au détour d’une prairie, la pie prend peur, mais l’aigle, qui a « fort bien dîné », la rassure et lui demande de l’entretenir, « sans cérémonie ». Le détail de l’aigle repue explique pourquoi la rencontre commence sans violence."
+      ]
+    },
+    {
+      "titre": "Pourquoi l’aigle renvoie-t-elle la pie ?",
+      "texte": [
+        "La pie est surnommée « Caquet-bon-bec ». Elle jase « au plus dru, / Sur ceci, sur cela, sur tout ». L’aigle l’écoute, puis la pie « offre d’avertir de tout ce qui se passe », en « Sautant, allant de place en place ». Le narrateur la juge « Bon espion, Dieu sait ». L’aigle se fâche, congédie l’importune par un « adieu » et juge sans appel : « C’est un fort méchant caractère ». La pie, elle, n’en demandait pas plus : « Margot ne demandait pas mieux »."
+      ]
+    },
+    {
+      "titre": "À qui s’adresse la morale ?",
+      "texte": [
+        "La fable se tourne vers la cour. Le narrateur proclame : « Ce n’est pas ce qu’on croit que d’entrer chez les dieux : / Cet honneur a souvent de mortelles angoisses. » Les cibles sont énumérées : « Rediseurs, espions, gens à l’air gracieux, / Au cœur tout différent », qui « s’y rendent odieux ». Les dieux représentent ici les puissants, et le séjour auprès d’eux est dangereux pour ceux qui répètent."
+      ]
+    },
+    {
+      "titre": "Que veut dire « habit de deux paroisses » ?",
+      "texte": [
+        "La dernière image est un trait de plume : « il faille dans ces lieux / Porter habit de deux paroisses ». L’image désigne celui qui, pour se faire bien voir, doit s’habiller selon deux paroisses à la fois. La pie, qui rapporte d’un côté à l’autre, devient le symbole du courtisan double.",
+        "Le rythme suit celui de la conversation : un vers court (« Et d’habit, ») coupe la première phrase, les vers de la pie qui jase s’allongent, et l’aigle répond par des formules sèches."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Portrait par oppositions",
+      "citation": "Différentes d’humeur, de langage et d’esprit, / Et d’habit",
+      "effet": "L’énumération des différences prépare la méfiance de l’aigle."
+    },
+    {
+      "procede": "Surnom",
+      "citation": "Caquet-bon-bec",
+      "effet": "Le nom de la pie résume son défaut : parler trop."
+    },
+    {
+      "procede": "Discours de l’aigle",
+      "citation": "Allons de compagnie",
+      "effet": "L’aigle invite la pie d’égale à égale, sans autorité apparente."
+    },
+    {
+      "procede": "Jugement sec",
+      "citation": "C’est un fort méchant caractère",
+      "effet": "L’aigle conclut en une phrase."
+    },
+    {
+      "procede": "Généralisation",
+      "citation": "Rediseurs, espions, gens à l’air gracieux",
+      "effet": "La fable passe de l’oiseau aux courtisans par une énumération."
+    },
+    {
+      "procede": "Image finale",
+      "citation": "Porter habit de deux paroisses",
+      "effet": "Le vêtement mi-parti sert de symbole à la duplicité."
+    }
+  ],
+  "morale": "La morale est explicite : elle vise les « Rediseurs, espions, gens à l’air gracieux » qui fréquentent les puissants. La Fontaine dit que l’honneur d’entrer chez les dieux « a souvent de mortelles angoisses ». Le texte les compare à la pie qui porte « habit de deux paroisses ».",
+  "faq": [
+    {
+      "q": "Quelle est la morale de L’Aigle et la Pie ?",
+      "r": "Elle vise les courtisans qui rapportent et qui espionnent. La Fontaine dit que l’honneur d’entrer chez les dieux a souvent de mortelles angoisses, et que ces gens finissent par se rendre odieux."
+    },
+    {
+      "q": "Pourquoi l’aigle renvoie-t-elle Margot ?",
+      "r": "Parce que la pie jase sans fin et propose d’espionner. L’aigle, qui avait voulu un entretien sans cérémonie, juge ce caractère « méchant » et la renvoie."
+    },
+    {
+      "q": "Que signifie « habit de deux paroisses » ?",
+      "r": "L’image est celle d’un habit qui appartient à deux paroisses à la fois. Elle désigne le courtisan qui se plie à deux camps pour plaire, comme la pie qui rapporte de l’un à l’autre."
+    }
+  ]
+}

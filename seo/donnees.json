@@ -18498,70 +18498,31 @@
 "source": "pdf-promet"
 },
 "316": {
-"mots": 37919,
-"pages": 152,
-"lecture_min": 165,
+"mots": 13298,
+"pages": 53,
+"lecture_min": 58,
 "ecoute_min": 62,
 "ecoute_reelle": true,
-"chapitres": 3,
-"phrases": 881,
-"mots_par_phrase": 43.0,
+"chapitres": 1,
+"phrases": 249,
+"mots_par_phrase": 53.4,
 "indice": "Kandel-Moles",
-"lisibilite": 57,
-"niveau": "standard",
+"lisibilite": 49,
+"niveau": "assez difficile",
 "vocabulaire_rare": [
-"meshui",
 "populas",
-"eslation",
 "entreconnaître",
 "entraiment",
-"entrecraignent",
-"avisement",
-"cuider",
-"cuideront",
-"baillées",
-"éjoui"
+"entrecraignent"
 ],
 "noms": [
 [
-"Roi",
-65
-],
-[
 "Dieu",
-51
-],
-[
-"France",
-19
-],
-[
-"Mon",
-12
-],
-[
-"Allemagne",
-11
-],
-[
-"Luther",
 9
 ],
 [
-"État",
+"Grecs",
 7
-],
-[
-"Monsieur",
-7
-],
-[
-"Madamoiselle",
-7
-],
-[
-"Calvin",
-6
 ]
 ],
 "langue": "fr",
@@ -39970,6 +39931,7 @@
 "niveau": "facile",
 "vocabulaire_rare": [
 "préludai",
+"use-t-on",
 "ressouviendrait",
 "retrò",
 "apage",

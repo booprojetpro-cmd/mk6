@@ -1,0 +1,109 @@
+{
+  "recueil": 203,
+  "slug": "le-singe-et-le-chat",
+  "titre": "Le Singe et le Chat",
+  "ordre": 189,
+  "type": "fable",
+  "section": "Livre IX",
+  "reponse_directe": "Bertrand le singe et Raton le chat vivent chez le même maître et volent ensemble. Devant des marrons qui rôtissent, Bertrand pousse Raton à les tirer du feu. Raton se brûle la patte pendant que Bertrand croque les marrons. La Fontaine compare ensuite Raton aux princes qui servent les intérêts d’un roi.",
+  "faits": [
+    [
+      "Forme",
+      "30 vers mêlés (longueurs variées)"
+    ],
+    [
+      "Livre",
+      "Livre IX, fable 17"
+    ],
+    [
+      "Date",
+      "Livres VII à XI publiés en 1678-1679"
+    ],
+    [
+      "Recueil",
+      "Fables de La Fontaine, second recueil"
+    ],
+    [
+      "Personnages",
+      "Bertrand le singe, Raton le chat"
+    ],
+    [
+      "Moralité",
+      "à la fin, appliquée aux princes"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Quel est le sujet du Singe et le Chat ?",
+      "texte": [
+        "Deux animaux partagent « un commun maître », et la fable les présente comme deux voleurs. Le texte nomme d’emblée « Bertrand avec Raton, l’un singe et l’autre chat », puis établit leur point commun : « D’animaux malfaisants c’était un très-bon plat ». Quand quelque chose manque au logis, on ne soupçonne pas le voisinage : « Bertrand dérobait tout ; Raton, de son côté, / Était moins attentif aux souris qu’au fromage »."
+      ]
+    },
+    {
+      "titre": "Comment Bertrand manipule-t-il Raton ?",
+      "texte": [
+        "Un jour, devant le feu, « nos deux maîtres fripons / Regardaient rôtir des marrons ». Le narrateur parle de « double profit » : voler les marrons et nuire à autrui. Bertrand flatte son compagnon : « il faut aujourd’hui / Que tu fasses un coup de maître ». Il avoue ensuite pourquoi il n’y va pas lui-même : « Si Dieu m’avait fait naître / Propre à tirer marrons du feu, / Certes, marrons verraient beau jeu ».",
+        "Le récit s’accélère avec « Aussitôt fait que dit ». Les gestes de Raton sont décrits avec précision : il « Écarte un peu la cendre, et retire les doigts ; / Puis les reporte à plusieurs fois ». Le compte monte : « un marron, puis deux, et puis trois ». Mais le dernier vers de la scène tranche : « Et cependant Bertrand les croque »."
+      ]
+    },
+    {
+      "titre": "Comment la fable se termine-t-elle ?",
+      "texte": [
+        "La chute est rapide : « Une servante vient : adieu mes gens. » Les deux voleurs disparaissent, et le narrateur glisse que « Raton / N’était pas content, ce dit-on ». L’euphémisme est ironique, car Raton n’a rien mangé.",
+        "La Fontaine élargit alors le propos aux « princes » qui, « flattés d’un pareil emploi », vont « s’échauder en des provinces / Pour le profit de quelque roi ». Le verbe « s’échauder » reprend l’image de la patte brûlée. Raton représente ceux qui font le travail dangereux pour un autre."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Noms propres de personnages",
+      "citation": "Bertrand avec Raton, l’un singe et l’autre chat",
+      "effet": "Les prénoms humanisent les animaux et ouvrent la fable."
+    },
+    {
+      "procede": "Discours direct sans guillemets",
+      "citation": "Bertrand dit à Raton : Frère, il faut aujourd’hui",
+      "effet": "Le dialogue donne vie à la scène ; Bertrand emploie un ton fraternel pour tromper."
+    },
+    {
+      "procede": "Flatterie",
+      "citation": "Que tu fasses un coup de maître",
+      "effet": "Bertrand valorise Raton pour le pousser à agir."
+    },
+    {
+      "procede": "Rythme rapide",
+      "citation": "Aussitôt fait que dit",
+      "effet": "La formule accélère le récit et enchaîne la décision et l’action."
+    },
+    {
+      "procede": "Énumération",
+      "citation": "Tire un marron, puis deux, et puis trois en escroque",
+      "effet": "La gradation rend visible la progression du vol."
+    },
+    {
+      "procede": "Chute",
+      "citation": "Et cependant Bertrand les croque.",
+      "effet": "Le rejet du rôle de Bertrand en fin de vers fait ressortir l’injustice."
+    },
+    {
+      "procede": "Euphémisme ironique",
+      "citation": "N’était pas content, ce dit-on.",
+      "effet": "La litote atténue la déconvenue de Raton avec humour."
+    }
+  ],
+  "morale": "« Aussi ne le sont pas la plupart de ces princes / Qui, flattés d’un pareil emploi, / Vont s’échauder en des provinces / Pour le profit de quelque roi. »",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Singe et le Chat ?",
+      "r": "La Fontaine compare Raton aux princes qui, flattés d’une mission, vont « s’échauder en des provinces / Pour le profit de quelque roi ». Celui qui prend les risques ne reçoit rien ; celui qui l’a envoyé profite du résultat."
+    },
+    {
+      "q": "Qui sont Bertrand et Raton ?",
+      "r": "Bertrand est le singe, Raton le chat. Ils vivent chez le même maître et volent ensemble. Bertrand, rusé, laisse Raton tirer les marrons du feu et les mange pendant que le chat se brûle."
+    },
+    {
+      "q": "Que signifie la fin du Singe et le Chat ?",
+      "r": "La fin applique la scène aux « princes » qui servent les ambitions d’« un roi ». Le verbe « s’échauder » rappelle la patte brûlée de Raton : l’exécutant paie le risque, un autre en tire le profit."
+    }
+  ]
+}

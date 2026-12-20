@@ -1,0 +1,114 @@
+{
+  "recueil": 203,
+  "slug": "la-montagne-qui-accouche",
+  "titre": "La Montagne qui accouche",
+  "ordre": 92,
+  "type": "fable",
+  "section": "Livre V",
+  "reponse_directe": "Dans La Montagne qui accouche, une montagne pousse de tels cris que tout le monde croit qu’elle va mettre au monde une cité plus grosse que Paris. Elle accouche d’une souris. Le poète en tire une comparaison : les auteurs qui promettent beaucoup, comme celui qui veut chanter la guerre des Titans, ne produisent souvent que du vent.",
+  "faits": [
+    [
+      "Forme",
+      "14 vers mêlés (surtout des heptasyllabes, avec deux alexandrins et un dernier vers de deux syllabes)"
+    ],
+    [
+      "Livre",
+      "Livre V, fable 10"
+    ],
+    [
+      "Publication",
+      "1668, premier recueil (livres I à VI)"
+    ],
+    [
+      "Morale",
+      "explicite, aux derniers vers : « C’est promettre beaucoup ; mais qu’en sort-il souvent ? / Du vent. »"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle La Montagne qui accouche ?",
+      "texte": [
+        "La fable est l’une des plus brèves du livre V. Elle tient en deux parties inégales : le récit en six vers, puis son commentaire en huit. Le récit est le suivant : « Une montagne en mal d’enfant / Jetait une clameur si haute / Que chacun, au bruit accourant, / Crut qu’elle accoucherait sans faute / D’une cité plus grosse que Paris : / Elle accoucha d’une souris. » Le dernier vers du récit est la chute."
+      ]
+    },
+    {
+      "titre": "Pourquoi la chute est-elle comique ?",
+      "texte": [
+        "Le comique vient du contraste entre l’attente et le résultat. Le bruit est énorme (« une clameur si haute »), l’attente aussi (« une cité plus grosse que Paris »), le résultat ridicule (« une souris »). La Fontaine place la cité à l’avant-dernier vers et la souris au dernier. Le verbe « accoucha » reprend « accoucherait » : le mot reste le même et change de portée. La comparaison avec Paris donne une échelle que les lecteurs connaissent bien."
+      ]
+    },
+    {
+      "titre": "Que signifie le commentaire du poète ?",
+      "texte": [
+        "Le poète rapporte la fable à son métier : « Quand je songe à cette fable, / Dont le récit est menteur / Et le sens est véritable, / Je me figure un auteur / Qui dit : Je chanterai la guerre / Que firent les Titans au maître du tonnerre. » Le récit est « menteur » parce qu’une montagne n’accouche pas ; le sens est « véritable » parce qu’il décrit une réalité humaine. L’auteur annonce un sujet grandiose, la guerre des Titans contre Jupiter, avec des mots à la hauteur. Puis le poète demande ce qui en sort."
+      ]
+    },
+    {
+      "titre": "Quelle est la morale ?",
+      "texte": [
+        "La réponse est la fin de la fable : « C’est promettre beaucoup ; mais qu’en sort-il souvent ? / Du vent. » Le dernier vers est réduit à deux syllabes, ce qui produit un effet de retombée. La métaphore du « vent » désigne un discours creux : le mot s’oppose à la montagne et à la cité. La fable vise donc les auteurs ambitieux, mais elle vaut pour toute annonce démesurée."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Personnification",
+      "citation": "Une montagne en mal d’enfant",
+      "effet": "La montagne souffre comme une femme en couches."
+    },
+    {
+      "procede": "Hyperbole",
+      "citation": "Jetait une clameur si haute",
+      "effet": "Le bruit énorme prépare l’attente."
+    },
+    {
+      "procede": "Comparaison",
+      "citation": "D’une cité plus grosse que Paris",
+      "effet": "La mesure parisienne rend l’attente concrète."
+    },
+    {
+      "procede": "Chute",
+      "citation": "Elle accoucha d’une souris",
+      "effet": "Le retournement est comique."
+    },
+    {
+      "procede": "Paradoxe",
+      "citation": "Dont le récit est menteur / Et le sens est véritable",
+      "effet": "Le poète joue sur la différence entre fiction et vérité."
+    },
+    {
+      "procede": "Parodie épique",
+      "citation": "Je chanterai la guerre / Que firent les Titans au maître du tonnerre",
+      "effet": "Le vers imite le ton de l’épopée."
+    },
+    {
+      "procede": "Question rhétorique",
+      "citation": "mais qu’en sort-il souvent ?",
+      "effet": "La question prépare la réponse brève."
+    },
+    {
+      "procede": "Vers court",
+      "citation": "Du vent.",
+      "effet": "Le vers de deux syllabes produit un effet de retombée."
+    }
+  ],
+  "morale": "Morale explicite, à la fin : « C’est promettre beaucoup ; mais qu’en sort-il souvent ? / Du vent. »",
+  "faq": [
+    {
+      "q": "Quelle est la morale de La Montagne qui accouche ?",
+      "r": "La fable moque les promesses grandioses qui n’aboutissent à rien : « C’est promettre beaucoup ; mais qu’en sort-il souvent ? / Du vent. »"
+    },
+    {
+      "q": "Que signifie l’expression la montagne qui accouche d’une souris ?",
+      "r": "L’expression s’emploie pour une grande entreprise ou un grand discours qui aboutit à un résultat dérisoire. Elle vient de la fable : tout le monde attendait une cité, il en est sorti une souris."
+    },
+    {
+      "q": "Quel auteur La Fontaine critique-t-il ?",
+      "r": "Il imagine un auteur qui annonce « Je chanterai la guerre / Que firent les Titans au maître du tonnerre ». Son projet est ambitieux ; ce qui en sort est souvent du vent."
+    },
+    {
+      "q": "Combien de vers compte cette fable ?",
+      "r": "Elle compte 14 vers mêlés. Le dernier, « Du vent », n’a que deux syllabes."
+    }
+  ]
+}

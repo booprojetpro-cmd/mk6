@@ -1,0 +1,101 @@
+{
+  "recueil": 203,
+  "slug": "le-renard-les-mouches-et-le-herisson",
+  "titre": "Le Renard, les Mouches, et le Hérisson",
+  "ordre": 230,
+  "type": "fable",
+  "section": "Livre XII, fable 14",
+  "reponse_directe": "Un vieux renard blessé, couvert de mouches, refuse que le hérisson le débarrasse d’elles. Les mouches sont déjà soûles : une troupe nouvelle serait plus cruelle. La Fontaine en tire une leçon sur les courtisans et les magistrats, qui sont moins importuns quand ils sont pleins.",
+  "faits": [
+    [
+      "Forme",
+      "30 vers mêlés (alexandrins, octosyllabes et vers plus courts)"
+    ],
+    [
+      "Livre",
+      "Livre XII, fable 14"
+    ],
+    [
+      "Date",
+      "livre XII publié en 1694"
+    ],
+    [
+      "Morale",
+      "explicite, dans les derniers vers : plus les gens sont pleins, moins ils sont importuns"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "Que raconte Le Renard, les Mouches, et le Hérisson ?",
+      "texte": [
+        "Un « Renard fin, subtil, et matois », « Blessé par des chasseurs, et tombé dans la fange », attire les mouches par les traces de son sang. Il proteste devant les dieux : « Quoi ! se jeter sur moi, sur moi le plus habile / De tous les hôtes des forêts ! » Son ironie porte sur sa propre dignité : « Depuis quand les renards sont-ils un si bon mets ? » Il s’en prend à l’« animal importun » qu’est la mouche."
+      ]
+    },
+    {
+      "titre": "Pourquoi le renard refuse-t-il l’aide du hérisson ?",
+      "texte": [
+        "Le voisin se propose : « Je les vais de mes dards enfiler par centaines, / Voisin renard, dit-il, et terminer tes peines. » Le renard répond : « Garde-t’en bien […] ami, ne le fais pas : / Laisse-les, je te prie, achever leur repas. » Les mouches sont rassasiées : « Ces animaux sont soûls ; une troupe nouvelle / Viendrait fondre sur moi, plus âpre et plus cruelle. » Il vaut mieux subir des assaillants repus que des affamés."
+      ]
+    },
+    {
+      "titre": "Quel rapport avec les courtisans et les magistrats ?",
+      "texte": [
+        "Le renard généralise : « Nous ne trouvons que trop de mangeurs ici-bas : / Ceux-ci sont courtisans, ceux-là sont magistrats. » Le poète ajoute que « Aristote appliquait cet apologue aux hommes » et que les exemples « sont communs, / Surtout au pays où nous sommes ». Il fait des mouches des profiteurs qui vivent aux frais d’autrui."
+      ]
+    },
+    {
+      "titre": "Que veut dire la dernière phrase ?",
+      "texte": [
+        "Elle est une sentence : « Plus telles gens sont pleins, moins ils sont importuns. » Plus ces mangeurs ont déjà pris, moins ils réclament. Le mot « pleins » joue avec l’idée de rassasiement. La morale est donc d’une ironie amère : mieux vaut laisser les profiteurs gorgés que d’en appeler de nouveaux.",
+        "Le renard n’est pas seulement une victime. Il commence par accuser « les dieux » et par vanter son habileté, puis fait la leçon au hérisson. Cette alternance de plainte et de sagesse donne au personnage une épaisseur : la lucidité lui vient après l’orgueil."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Portrait du renard",
+      "citation": "Renard fin, subtil, et matois",
+      "effet": "Trois adjectifs soulignent que le héros est habile, ce qui rend son malheur comique."
+    },
+    {
+      "procede": "Exclamation indignée",
+      "citation": "Quoi ! se jeter sur moi, sur moi le plus habile",
+      "effet": "La répétition de « sur moi » exprime l’amour-propre blessé."
+    },
+    {
+      "procede": "Question rhétorique",
+      "citation": "Depuis quand les renards sont-ils un si bon mets ?",
+      "effet": "Le renard feint de s’étonner d’être mangé."
+    },
+    {
+      "procede": "Dialogue",
+      "citation": "Garde-t’en bien, dit l’autre",
+      "effet": "Le renard retient le hérisson, ce qui retourne la scène."
+    },
+    {
+      "procede": "Antithèse",
+      "citation": "Ceux-ci sont courtisans, ceux-là sont magistrats",
+      "effet": "La fable passe des mouches aux hommes en deux hémistiches."
+    },
+    {
+      "procede": "Sentence finale",
+      "citation": "Plus telles gens sont pleins, moins ils sont importuns",
+      "effet": "Le jeu sur « pleins » donne la leçon."
+    }
+  ],
+  "morale": "La morale est explicite, à la fin : « Plus telles gens sont pleins, moins ils sont importuns. » Les mouches sont les courtisans et les magistrats qui vivent de ceux qu’ils piquent : une fois repus, ils sont moins dangereux.",
+  "faq": [
+    {
+      "q": "Quelle est la morale du Renard, les Mouches, et le Hérisson ?",
+      "r": "« Plus telles gens sont pleins, moins ils sont importuns. » Les mangeurs déjà rassasiés réclament moins que ceux qui arrivent. La Fontaine vise les courtisans et les magistrats."
+    },
+    {
+      "q": "Pourquoi le renard ne veut-il pas qu’on le débarrasse des mouches ?",
+      "r": "Parce que ces mouches sont déjà « soûles ». Une troupe nouvelle serait « plus âpre et plus cruelle ». Il préfère garder des assaillants repus."
+    },
+    {
+      "q": "Qui est Aristote dans cette fable ?",
+      "r": "Le texte écrit que « Aristote appliquait cet apologue aux hommes ». La Fontaine invoque cette autorité pour dire que le sens est le même pour les hommes que pour les animaux."
+    }
+  ]
+}

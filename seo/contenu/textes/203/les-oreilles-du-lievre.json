@@ -1,0 +1,110 @@
+{
+  "recueil": 203,
+  "slug": "les-oreilles-du-lievre",
+  "titre": "Les Oreilles du Lièvre",
+  "ordre": 86,
+  "type": "fable",
+  "section": "Livre V",
+  "reponse_directe": "Dans Les Oreilles du Lièvre, un lion blessé par un animal cornu bannit toutes les bêtes à cornes. Un lièvre, qui voit l’ombre de ses longues oreilles, craint qu’on les prenne pour des cornes et s’enfuit malgré les assurances d’un grillon. La fable moque la peur de l’injustice et l’impossibilité de se défendre devant un pouvoir arbitraire.",
+  "faits": [
+    [
+      "Forme",
+      "22 vers mêlés (alexandrins, octosyllabes et vers courts)"
+    ],
+    [
+      "Livre",
+      "Livre V, fable 4"
+    ],
+    [
+      "Publication",
+      "1668, premier recueil (livres I à VI)"
+    ],
+    [
+      "Morale",
+      "implicite : la peur du lièvre et sa conclusion sur les « Petites-Maisons »"
+    ]
+  ],
+  "explication": [
+    {
+      "titre": "De quoi parle Les Oreilles du Lièvre ?",
+      "texte": [
+        "La fable présente un décret absurde. « Un animal cornu blessa de quelques coups / Le lion » ; plein de courroux, le roi des animaux, « pour ne plus tomber en la peine », « Bannit des lieux de son domaine / Toute bête portant des cornes à son front ». La punition est collective : le coupable n’est pas désigné, tous les cornus sont chassés. Le résultat est un exode : « Chèvres, béliers, taureaux, aussitôt délogèrent ; / Daims et cerfs de climat changèrent : / Chacun à s’en aller fut prompt. »"
+      ]
+    },
+    {
+      "titre": "Pourquoi le lièvre a-t-il peur ?",
+      "texte": [
+        "Le lièvre n’a pas de cornes, mais il voit « l’ombre de ses oreilles ». Il imagine un malentendu : « quelque inquisiteur / N’allât interpréter à cornes leur longueur ». Le mot « inquisiteur » évoque un juge qui cherche l’hérésie et déforme les faits. Le lièvre n’a pas peur du lion, mais de ceux qui appliqueront la loi. Il en conclut : « Adieu, voisin grillon, dit-il ; je pars d’ici : / Mes oreilles enfin seraient cornes aussi ». Sa crainte n’a pas de limite : « Et quand je les aurais plus courtes qu’une autruche, / Je craindrais même encor. »"
+      ]
+    },
+    {
+      "titre": "Que répond le grillon ?",
+      "texte": [
+        "Le grillon, plus calme, proteste : « Cornes cela ! Vous me prenez pour cruche ! / Ce sont oreilles que Dieu fit. » Son raisonnement est le bon sens même : des oreilles restent des oreilles. Mais le lièvre répond que cela ne suffira pas : « On les fera passer pour cornes, / Dit l’animal craintif, et cornes de licornes. » La licorne, animal imaginaire, montre que toute explication peut être détournée. Le dernier trait résume l’impuissance du lièvre : « J’aurai beau protester ; mon dire et mes raisons / Iront aux Petites-Maisons. »"
+      ]
+    },
+    {
+      "titre": "Quelle est la morale ?",
+      "texte": [
+        "La Fontaine ne formule pas la leçon. Elle est portée par le lièvre lui-même, dans son dernier vers. Les Petites-Maisons étaient un hôpital parisien où l’on enfermait les fous : le lièvre craint que ses raisons, même vraies, soient prises pour des folies. La fable décrit un pouvoir qui rend la défense inutile et dresse chacun contre soi-même. Elle peut se lire comme une moquerie de la peur excessive, ou comme une satire des lois qui frappent au hasard : le lecteur choisit."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Prologue narratif",
+      "citation": "Un animal cornu blessa de quelques coups / Le lion",
+      "effet": "La cause de l’édit est donnée en un vers."
+    },
+    {
+      "procede": "Énumération",
+      "citation": "Chèvres, béliers, taureaux […] Daims et cerfs",
+      "effet": "La liste dit l’ampleur de la mesure."
+    },
+    {
+      "procede": "Métaphore de l’ombre",
+      "citation": "Un lièvre, apercevant l’ombre de ses oreilles",
+      "effet": "L’ombre grandit l’objet de sa peur."
+    },
+    {
+      "procede": "Hypothèse paranoïaque",
+      "citation": "quelque inquisiteur / N’allât interpréter à cornes leur longueur",
+      "effet": "Le lièvre voit un juge hostile derrière tout regard."
+    },
+    {
+      "procede": "Comparaison absurde",
+      "citation": "plus courtes qu’une autruche",
+      "effet": "L’exagération montre que la peur dépasse toute mesure."
+    },
+    {
+      "procede": "Dialogue de bon sens",
+      "citation": "Ce sont oreilles que Dieu fit",
+      "effet": "Le grillon énonce l’évidence."
+    },
+    {
+      "procede": "Hyperbole",
+      "citation": "cornes de licornes",
+      "effet": "Le lièvre imagine l’interprétation la plus délirante."
+    },
+    {
+      "procede": "Chute allusive",
+      "citation": "Iront aux Petites-Maisons",
+      "effet": "La fin renvoie à l’asile des fous."
+    }
+  ],
+  "morale": "Morale implicite : le lièvre conclut lui-même que ses raisons « Iront aux Petites-Maisons ».",
+  "faq": [
+    {
+      "q": "Quelle est la morale des Oreilles du Lièvre ?",
+      "r": "La fable ne la dit pas ; elle montre un lièvre qui craint qu’on prenne ses oreilles pour des cornes et qui conclut : « mon dire et mes raisons / Iront aux Petites-Maisons ». Elle moque la peur d’une injustice qu’on ne peut pas combattre."
+    },
+    {
+      "q": "Pourquoi le lièvre s’enfuit-il ?",
+      "r": "Le lion a banni toutes les bêtes à cornes. Le lièvre, voyant l’ombre de ses oreilles, craint qu’on les prenne pour des cornes et préfère quitter les lieux."
+    },
+    {
+      "q": "Que sont les Petites-Maisons dans cette fable ?",
+      "r": "C’est l’asile où l’on enfermait les fous. Le lièvre craint que ses raisons soient jugées folles, et qu’on l’y envoie."
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "recueil": 203,
+  "slug": "les-deux-taureaux-et-une-grenouille",
+  "titre": "Les deux Taureaux et une Grenouille",
+  "ordre": 26,
+  "type": "fable",
+  "section": "Livre II",
+  "reponse_directe": "Dans cette fable, deux taureaux se battent pour une génisse et pour le pouvoir. Une grenouille s’en inquiète : le vaincu, chassé de son pré, viendra régner dans leur marais. C’est ce qui arrive, et il en écrase vingt par heure. La morale tient dans le dernier vers : « Les petits ont pâti des sottises des grands. »",
+  "faits": [
+    ["Forme", "20 vers mêlés (alexandrins et octosyllabes)"],
+    ["Recueil", "Fables, livre II, fable 4"],
+    ["Date", "1668 (livres I à VI des Fables)"],
+    ["Personnages", "deux taureaux, une génisse, une grenouille et d’autres grenouilles « du peuple coassant »"],
+    ["Morale", "explicite, dans les deux derniers vers"]
+  ],
+  "explication": [
+    {
+      "titre": "Pourquoi les deux taureaux se battent-ils ?",
+      "texte": [
+        "Le combat a un enjeu double : la possession d’une génisse et du pouvoir. Les taureaux se battent « à qui posséderait / Une génisse avec l’empire ». Le mot « empire » donne une dimension politique à une querelle amoureuse. Les taureaux sont comparés à deux rois qui se disputent un royaume. La génisse est traitée avec ironie : plus loin, elle devient « madame la génisse », responsable sans l’avoir voulu du combat."
+      ]
+    },
+    {
+      "titre": "Que redoute la grenouille ?",
+      "texte": [
+        "Une grenouille « en soupirait ». Une autre, « Quelqu’un du peuple coassant », lui demande ce qu’elle a, et elle explique : « Eh ! ne voyez-vous pas, dit-elle, / Que la fin de cette querelle / Sera l’exil de l’un ». Le vaincu perdra les « campagnes fleuries » : « Il ne régnera plus sur l’herbe des prairies, / Viendra dans nos marais régner sur les roseaux ». Le résultat sera pour elles une catastrophe : « nous foulant aux pieds jusques au fond des eaux, / Tantôt l’une, et puis l’autre, il faudra qu’on pâtisse / Du combat qu’a causé madame la génisse. »",
+        "Le raisonnement de la grenouille est précis, il suit une chaîne de conséquences. Sa peur est aussi la plus raisonnable du texte : « Cette crainte était de bon sens », constate le narrateur."
+      ]
+    },
+    {
+      "titre": "Comment la fable se termine-t-elle ?",
+      "texte": [
+        "La réalité confirme la prédiction : « L’un des taureaux en leur demeure / S’alla cacher, à leurs dépens : / Il en écrasait vingt par heure. » La chute est un chiffre, concret, qui tient en un vers. Le narrateur tire ensuite la leçon : « Hélas ! on voit que de tout temps / Les petits ont pâti des sottises des grands. » L’interjection « Hélas ! » exprime une plainte, non une colère. La Fontaine rappelle que les querelles des puissants ont des conséquences sur ceux qui n’ont aucun pouvoir, sans que ces derniers puissent intervenir."
+      ]
+    }
+  ],
+  "procedes": [
+    {
+      "procede": "Enjeu politique",
+      "citation": "Une génisse avec l’empire",
+      "effet": "Le pouvoir est mis à égalité avec une femelle dans l’enjeu du combat."
+    },
+    {
+      "procede": "Dialogue entre petits",
+      "citation": "Qu’avez-vous ? se mit à lui dire",
+      "effet": "Les grenouilles discutent entre elles, comme un peuple qui s’inquiète."
+    },
+    {
+      "procede": "Conséquences en chaîne",
+      "citation": "Viendra dans nos marais régner sur les roseaux",
+      "effet": "La grenouille anticipe la suite et rend la menace précise."
+    },
+    {
+      "procede": "Ironie",
+      "citation": "Du combat qu’a causé madame la génisse",
+      "effet": "Le titre de « madame » moque l’origine futile de la querelle."
+    },
+    {
+      "procede": "Chiffre concret",
+      "citation": "Il en écrasait vingt par heure.",
+      "effet": "Le nombre rend la catastrophe visible."
+    },
+    {
+      "procede": "Maxime finale",
+      "citation": "Les petits ont pâti des sottises des grands.",
+      "effet": "Le dernier vers généralise la leçon et exprime une plainte."
+    }
+  ],
+  "morale": "Elle est explicite et placée à la fin : « Hélas ! on voit que de tout temps / Les petits ont pâti des sottises des grands. »",
+  "faq": [
+    {
+      "q": "Quelle est la morale des Deux Taureaux et d’une Grenouille ?",
+      "r": "Elle est dite dans les deux derniers vers : « Hélas ! on voit que de tout temps / Les petits ont pâti des sottises des grands. » Les conflits des puissants retombent sur ceux qui n’y sont pour rien."
+    },
+    {
+      "q": "Pourquoi la grenouille a-t-elle peur du combat des taureaux ?",
+      "r": "Parce que le taureau vaincu devra s’exiler et viendra « régner sur les roseaux » dans les marais. Il y foulera les grenouilles aux pieds. Le narrateur lui donne raison : « Cette crainte était de bon sens »."
+    },
+    {
+      "q": "Résumé des Deux Taureaux et d’une Grenouille",
+      "r": "Deux taureaux se battent pour une génisse et pour l’empire. Une grenouille prédit que le vaincu viendra dans les marais. C’est ce qui se produit : le taureau chassé se réfugie chez elles et en écrase vingt par heure."
+    }
+  ]
+}
