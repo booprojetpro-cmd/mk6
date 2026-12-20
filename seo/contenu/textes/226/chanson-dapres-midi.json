@@ -1,0 +1,56 @@
+{
+ "recueil": 226,
+ "slug": "chanson-dapres-midi",
+ "titre": "Chanson d’après-midi",
+ "ordre": 59,
+ "type": "poème",
+ "section": "Spleen et Idéal",
+ "reponse_directe": "Chanson d’après-midi est un poème de Baudelaire en dix quatrains où le poète avoue adorer une femme au regard méchant, qu’il nomme « Sorcière » et « ma brune ». Il dit son amour comme une dévotion, mêle morsure et baiser, puis lui abandonne « mon génie et mon destin ». Elle est sa « lumière » dans sa « noire Sibérie ».",
+ "faits": [
+  ["Forme", "10 quatrains, soit 40 vers, rimes embrassées (ABBA)"],
+  ["Mètre", "Heptasyllabes (vers de sept syllabes)"],
+  ["Section", "Spleen et Idéal, n° 58"],
+  ["Recueil", "Les Fleurs du mal, édition de 1861"]
+ ],
+ "explication": [
+  {
+   "titre": "De quoi parle Chanson d’après-midi ?",
+   "texte": [
+    "Le titre promet une chanson légère, et le rythme court des vers de sept syllabes le confirme. Mais la femme décrite a des « sourcils méchants » et l’air d’une « Sorcière ». Le poète ne cherche pas à l’adoucir : il l’aime pour ce qu’elle a de dangereux. Chaque quatrain ajoute un trait de son corps ou de son caractère, jusqu’à ce que le poète s’offre tout entier."
+   ]
+  },
+  {
+   "titre": "Comment la femme est-elle à la fois sorcière et idole ?",
+   "texte": [
+    "La première phrase est concessive et dure huit vers : « Quoique tes sourcils méchants / Te donnent un air étrange / Qui n’est pas celui d’un ange », puis seulement « Je t’adore, ô ma frivole, / Ma terrible passion ! ». Le verbe attendu est repoussé au vers 5, ce qui crée une attente. Les qualités opposées de « frivole » et de « terrible » disent le paradoxe de cet amour. La comparaison suivante : « Avec la dévotion / Du prêtre pour son idole », donne à la passion un ton de culte.",
+    "Les vers 9 à 16 déplacent l’image vers l’exotisme et le parfum : « Le désert et la forêt / Embaument tes tresses rudes », « Sur ta chair le parfum rôde / Comme autour d’un encensoir ». La femme est « Nymphe ténébreuse et chaude », lieu de mystère plus que personne. Aux vers 17 à 20, sa « paresse » vaut plus que les « philtres les plus forts », et sa caresse « fait revivre les morts »."
+   ]
+  },
+  {
+   "titre": "Que veut dire la fin du poème, de la morsure à la Sibérie ?",
+   "texte": [
+    "Les vers 25 à 32 montrent l’alternance : « Tu prodigues, sérieuse, / La morsure et le baiser ; / Tu me déchires, ma brune, / Avec un rire moqueur, / Et puis tu mets sur mon cœur / Ton œil doux comme la lune ». La violence est suivie de douceur, et l’œil « doux comme la lune » apaise ce que le rire a déchiré.",
+    "Les deux derniers quatrains (vers 33 à 40) sont ceux de l’abandon : le poète met « Sous tes souliers de satin » sa « grande joie », « Mon génie et mon destin ». Le poème se termine sur deux exclamations sans verbe : « Explosion de chaleur / Dans ma noire Sibérie ! ». La femme est lumière et couleur au milieu d’un monde glacé et sombre, et le participe « guérie » (vers 37) fait d’elle un remède."
+   ]
+  }
+ ],
+ "procedes": [
+  {"procede": "Concession", "citation": "Quoique tes sourcils méchants / Te donnent un air étrange", "effet": "La phrase retarde l’aveu « Je t’adore » jusqu’au vers 5, et fait de l’amour un défi à l’apparence."},
+  {"procede": "Comparaison", "citation": "Avec la dévotion / Du prêtre pour son idole", "effet": "La passion est assimilée à un culte : la femme est adorée comme une divinité."},
+  {"procede": "Comparaison", "citation": "Sur ta chair le parfum rôde / Comme autour d’un encensoir", "effet": "Le parfum entoure le corps comme la fumée d’un rituel et lui donne une aura sacrée."},
+  {"procede": "Antithèse", "citation": "La morsure et le baiser", "effet": "Le même couple de gestes oppose violence et tendresse dans une seule amante."},
+  {"procede": "Métaphore", "citation": "Nymphe ténébreuse et chaude", "effet": "La femme est une créature mythique, sombre et ardente à la fois."},
+  {"procede": "Hyperbole", "citation": "Mon génie et mon destin", "effet": "Le poète offre ce qu’il a de plus précieux : l’hommage devient un abandon total."},
+  {"procede": "Métaphore", "citation": "Explosion de chaleur / Dans ma noire Sibérie !", "effet": "La femme éclaire un monde de froid et d’obscurité : la dernière image est celle d’un dégel."}
+ ],
+ "faq": [
+  {
+   "q": "Quel est le mètre de Chanson d’après-midi ?",
+   "r": "Le poème est écrit en heptasyllabes, des vers de sept syllabes, plus courts que l’alexandrin. Ce rythme léger convient à une chanson. Les rimes sont embrassées (ABBA) dans chacun des dix quatrains, ce qui donne au poème 40 vers."
+  },
+  {
+   "q": "À qui s’adresse le poème ?",
+   "r": "Le texte ne nomme pas la femme : elle est « ma frivole », « ma brune », « Nymphe ». On rattache souvent ce poème au cycle de Jeanne Duval, mais c’est une tradition critique, que le texte ne confirme pas."
+  }
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "recueil": 226,
+ "slug": "lalbatros",
+ "titre": "L’Albatros",
+ "ordre": 3,
+ "type": "poème",
+ "section": "Spleen et Idéal",
+ "reponse_directe": "L’Albatros compare le poète à un grand oiseau de mer capturé par des marins. Majestueux dans le ciel, l’animal devient « gauche et veule » sur le pont, moqué par l’équipage. La dernière strophe applique l’image au poète : exilé parmi les hommes, il ne sait pas marcher car ses « ailes de géant » l’en empêchent.",
+ "faits": [
+  [
+   "Forme",
+   "4 quatrains d’alexandrins, soit 16 vers"
+  ],
+  [
+   "Rimes",
+   "Croisées (ABAB)"
+  ],
+  [
+   "Section",
+   "Spleen et Idéal, poème n° 2 de la section"
+  ],
+  [
+   "Structure",
+   "Trois strophes de récit (v. 1-12), puis une strophe de comparaison (v. 13-16)"
+  ],
+  [
+   "Recueil",
+   "Les Fleurs du mal, édition de 1861"
+  ]
+ ],
+ "explication": [
+  {
+   "titre": "De quoi parle L’Albatros de Baudelaire ?",
+   "texte": [
+    "Le poème met en scène un divertissement cruel : des marins attrapent un albatros pour passer le temps. Les trois premières strophes décrivent l’oiseau, d’abord libre autour du navire, puis ridiculisé sur le pont. La dernière strophe, introduite par « Le Poëte est semblable au prince des nuées », explique l’allégorie : le poète est grand dans son élément mais maladroit et moqué parmi les hommes. La comparaison, annoncée seulement au vers 13, change le sens de tout ce qui précède."
+   ]
+  },
+  {
+   "titre": "Comment la première strophe présente-t-elle l’albatros ?",
+   "texte": [
+    "La première strophe (v. 1-4) insiste sur la liberté de l’oiseau. Les « hommes d’équipage » le prennent « pour s’amuser » : le mot « Souvent » ouvre le texte sur un geste habituel. Les albatros sont de « vastes oiseaux des mers », « indolents compagnons de voyage » qui suivent « le navire glissant sur les gouffres amers ». L’oiseau accompagne les marins sans leur appartenir ; les gouffres « amers » rappellent la mer, mais aussi une amertume plus générale.",
+    "Les verbes sont au présent d’habitude (« Prennent », « suivent »). Les marins sont appelés par leur fonction, pas par leur nom : c’est un groupe sans visage face à une créature qui, elle, est qualifiée."
+   ]
+  },
+  {
+   "titre": "Pourquoi l’oiseau devient-il ridicule sur le pont ?",
+   "texte": [
+    "Le deuxième quatrain (v. 5-8) montre la chute. À peine les marins les ont-ils « déposés sur les planches », ces « rois de l’azur » deviennent « maladroits et honteux ». Les « grandes ailes blanches » ne servent plus : elles traînent « comme des avirons ». La comparaison est précise : les ailes ressemblent à des rames inutiles sur le sol. Le roi est dépossédé de son domaine, d’où l’adverbe « piteusement ».",
+    "Le troisième quatrain (v. 9-12) passe au discours exclamatif, qui reproduit le regard moqueur de l’équipage : « Ce voyageur ailé, comme il est gauche et veule ! », « Lui, naguère si beau, qu’il est comique et laid ! ». Les marins le torturent pour rire : l’un « agace son bec avec un brûle-gueule » (une pipe courte), l’autre « mime, en boitant, l’infirme qui volait ! ». La cruauté est dans le détail d’un geste précis."
+   ]
+  },
+  {
+   "titre": "Quel est le sens de la dernière strophe ?",
+   "texte": [
+    "Le vers 13 ouvre une comparaison qui explicite l’allégorie. Le poète est « semblable au prince des nuées / Qui hante la tempête et se rit de l’archer » : dans l’orage, il est intouchable, les flèches ne l’atteignent pas. Au vers 15, il est « Exilé sur le sol au milieu des huées », terme qui réunit les cris de la foule et les moqueries du pont. Le dernier vers décrit la contradiction : « Ses ailes de géant l’empêchent de marcher ». La grandeur qui le rend sublime en haut le rend inapte à la vie ordinaire.",
+    "Le texte ne dit pas qui est l’archer, ni qui sont les marins. Cette ouverture invite à y voir la société qui se moque de l’artiste, mais aussi les lecteurs qui ne comprennent pas la poésie."
+   ]
+  }
+ ],
+ "procedes": [
+  {
+   "procede": "Allégorie",
+   "citation": "Le Poëte est semblable au prince des nuées",
+   "effet": "L’oiseau représente le poète ; la comparaison rend explicite le sens des trois premières strophes."
+  },
+  {
+   "procede": "Métaphore",
+   "citation": "ces rois de l’azur",
+   "effet": "L’albatros est royal par sa place dans le ciel ; le mot « azur » évoque aussi l’Idéal."
+  },
+  {
+   "procede": "Comparaison",
+   "citation": "Laissent piteusement leurs grandes ailes blanches / Comme des avirons traîner à côté d’eux",
+   "effet": "L’oiseau perd sa légèreté : ses ailes deviennent des rames inutiles."
+  },
+  {
+   "procede": "Antithèse",
+   "citation": "Lui, naguère si beau, qu’il est comique et laid !",
+   "effet": "Le contraste entre l’avant et l’après condense la chute de l’oiseau."
+  },
+  {
+   "procede": "Exclamation",
+   "citation": "Ce voyageur ailé, comme il est gauche et veule !",
+   "effet": "Le ton exclamatif imite la moquerie des marins."
+  },
+  {
+   "procede": "Énumération",
+   "citation": "L’un agace son bec avec un brûle-gueule, / L’autre mime, en boitant, l’infirme qui volait !",
+   "effet": "Deux gestes cruels montrent l’acharnement ; la seconde phrase est le sommet de la dérision."
+  },
+  {
+   "procede": "Antithèse",
+   "citation": "Exilé sur le sol au milieu des huées, / Ses ailes de géant l’empêchent de marcher.",
+   "effet": "La grandeur du poète est la cause même de son inadaptation."
+  },
+  {
+   "procede": "Champ lexical du ciel",
+   "citation": "Qui hante la tempête et se rit de l’archer",
+   "effet": "L’albatros-poète domine l’orage ; il est insaisissable tant qu’il est dans son élément."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Que signifie le poème L’Albatros de Baudelaire ?",
+   "r": "L’albatros symbolise le poète : majestueux quand il vole, il est ridicule quand les hommes le capturent. Baudelaire décrit le décalage entre le génie du poète et la vie sociale, qui l’exile et le moque. La grandeur de ses ailes l’empêche de marcher."
+  },
+  {
+   "q": "Quelle est la structure de L’Albatros ?",
+   "r": "Le poème compte 4 quatrains. Les trois premiers racontent la capture et la moquerie de l’oiseau ; le dernier, aux vers 13 à 16, établit la comparaison avec le poète. Cette progression suit le chemin du récit à l’allégorie."
+  },
+  {
+   "q": "Quelles sont les figures de style de L’Albatros ?",
+   "r": "On y trouve une allégorie (le poète-oiseau), des métaphores (« rois de l’azur », « prince des nuées »), une comparaison (les ailes « comme des avirons »), des antithèses entre beauté et laideur, et des exclamations qui reproduisent le regard moqueur des marins."
+  },
+  {
+   "q": "Pourquoi l’albatros est-il moqué dans le poème ?",
+   "r": "Parce qu’il est sorti de son élément : sur le pont, ses « grandes ailes blanches » traînent et l’empêchent d’avancer. Les marins s’amusent de sa maladresse, l’un le taquine avec une pipe, l’autre imite sa boiterie (v. 11-12). Leur cruauté est un jeu."
+  }
+ ]
+}

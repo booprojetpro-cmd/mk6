@@ -31967,21 +31967,20 @@
 "source": "pdf-promet"
 },
 "521": {
-"mots": 38070,
-"pages": 152,
-"lecture_min": 166,
-"ecoute_min": 254,
+"mots": 14179,
+"pages": 57,
+"lecture_min": 62,
+"ecoute_min": 95,
 "ecoute_reelle": false,
-"chapitres": 12,
-"phrases": 2314,
-"mots_par_phrase": 16.5,
+"chapitres": 1,
+"phrases": 725,
+"mots_par_phrase": 19.6,
 "indice": "Kandel-Moles",
-"lisibilite": 79,
+"lisibilite": 72,
 "niveau": "facile",
 "vocabulaire_rare": [
 "démoc",
-"tescentre",
-"gracious"
+"tescentre"
 ],
 "noms": [
 [
@@ -31997,32 +31996,32 @@
 36
 ],
 [
-"Mme",
-36
-],
-[
 "Cornudet",
 30
 ],
 [
-"Oui",
-29
-],
-[
-"Vous",
-26
-],
-[
-"Padoie",
+"Mme",
 19
 ],
 [
-"Non",
-17
+"Dieu",
+7
 ],
 [
-"Dieu",
-16
+"Rouen",
+6
+],
+[
+"Oui",
+6
+],
+[
+"Bréville",
+6
+],
+[
+"Vous",
+6
 ]
 ],
 "langue": "fr",
@@ -39795,6 +39794,7 @@
 "sauternes",
 "sanglotés",
 "rancoeurs",
+"phylloxera",
 "castelet",
 "demi-rupture",
 "denraie",

@@ -1,0 +1,126 @@
+{
+ "recueil": 226,
+ "slug": "une-charogne",
+ "titre": "Une charogne",
+ "ordre": 30,
+ "type": "poème",
+ "section": "Spleen et Idéal",
+ "reponse_directe": "Une charogne est un poème de Baudelaire en douze quatrains. Lors d’une promenade, le poète décrit sans détour le cadavre pourrissant d’un animal, puis l’adresse à la femme aimée : elle deviendra elle aussi une pourriture, mais ses vers garderont « la forme et l’essence divine » de leurs amours.",
+ "faits": [
+  [
+   "Forme",
+   "12 quatrains, soit 48 vers"
+  ],
+  [
+   "Mètre",
+   "Alternance d’alexandrins et d’octosyllabes (vers 1 : alexandrin ; vers 2 : octosyllabe)"
+  ],
+  [
+   "Rimes",
+   "Croisées (ABAB) dans chaque strophe"
+  ],
+  [
+   "Section",
+   "Spleen et Idéal, n° 29"
+  ],
+  [
+   "Recueil",
+   "Les Fleurs du mal, édition de 1861"
+  ]
+ ],
+ "explication": [
+  {
+   "titre": "De quoi parle Une charogne ?",
+   "texte": [
+    "Le poème raconte un souvenir de promenade. Le poète rappelle à son aimée, qu’il appelle « mon âme », l’objet qu’ils ont vu « Au détour d’un sentier » : une charogne. Les neuf premiers quatrains décrivent la scène (v. 1 à 36). À partir du vers 37, le ton change : le poète se tourne vers la femme et lui annonce sa propre décomposition. Le dernier quatrain est une réponse de l’art à la mort. Cette progression, du spectacle à la leçon, rappelle la tradition de la vanité et du memento mori, mais Baudelaire la détourne en y mêlant le désir."
+   ]
+  },
+  {
+   "titre": "Pourquoi Baudelaire compare-t-il la charogne à une femme ?",
+   "texte": [
+    "Dès le premier quatrain, le cadavre est érotisé : « Les jambes en l’air, comme une femme lubrique, / Brûlante et suant les poisons, / Ouvrait d’une façon nonchalante et cynique / Son ventre plein d’exhalaisons ». Le scandale tient à la comparaison avec le corps féminin et à l’adjectif « cynique », qui prête une attitude à l’animal mort.",
+    "Le deuxième mouvement renverse encore les valeurs. Le soleil « rayonnait sur cette pourriture, / Comme afin de la cuire à point » : la nature cuisine son cadavre. Le ciel regarde « la carcasse superbe / Comme une fleur s’épanouir ». Le mot « superbe » et la fleur transforment l’horreur en beauté. Le vers 15 rappelle pourtant la réalité : « La puanteur était si forte, que sur l’herbe / Vous crûtes vous évanouir »."
+   ]
+  },
+  {
+   "titre": "Comment le poète fait-il vivre la pourriture ?",
+   "texte": [
+    "Les strophes 5 à 7 accumulent les verbes de mouvement. Les mouches « bourdonnaient », les larves forment de « noirs bataillons » et « coulaient comme un épais liquide ». « Tout cela descendait, montait comme une vague » : la mort devient mer. Le corps, « enflé d’un souffle vague », « Vivait en se multipliant ». Cadavre et vie ne s’opposent plus, ils se confondent.",
+    "Le vers 25 va plus loin : « Et ce monde rendait une étrange musique ». Les larves sont une musique de l’eau et du vent, ou du grain qu’un vanneur agite. La strophe 8 explique le sens : « Les formes s’effaçaient et n’étaient plus qu’un rêve, / Une ébauche lente à venir, / Sur la toile oubliée, et que l’artiste achève / Seulement par le souvenir. » Le peintre, c’est le poète : il achève dans la mémoire ce que la matière efface."
+   ]
+  },
+  {
+   "titre": "Quel est l’effet de la chienne et du revirement du vers 37 ?",
+   "texte": [
+    "Le quatrain 9 introduit un animal vivant : « Derrière les rochers une chienne inquiète / Nous regardait d’un œil fâché, / Épiant le moment de reprendre au squelette / Le morceau qu’elle avait lâché. » La nature prend ce qu’elle donne, et le couple est regardé comme un intrus.",
+    "Le tiret du vers 37 marque la rupture : « — Et pourtant vous serez semblable à cette ordure ». Les vers 39-40 reprennent en une apposition les mots d’amour : « Étoile de mes yeux, soleil de ma nature, / Vous, mon ange et ma passion ! ». Le contraste entre ces tendresses et la « horrible infection » du vers 38 est le cœur du poème. Le quatrain 11 achève la leçon : la femme ira « Moisir parmi les ossements »."
+   ]
+  },
+  {
+   "titre": "Que veut dire la dernière strophe ?",
+   "texte": [
+    "« Alors, ô ma beauté ! dites à la vermine / Qui vous mangera de baisers, / Que j’ai gardé la forme et l’essence divine / De mes amours décomposés ! » Le baiser des vers se substitue à celui de l’amant : la vermine dévore, mais le poète conserve. La poésie fixe ce qui a pourri, comme l’artiste du vers 31 qui « achève » la toile. Le texte ne promet pas l’immortalité de la femme, il affirme celle de l’amour transformé en œuvre."
+   ]
+  }
+ ],
+ "procedes": [
+  {
+   "procede": "Comparaison",
+   "citation": "Comme une femme lubrique",
+   "effet": "Le cadavre est assimilé à un corps féminin offert : choc entre désir et dégoût."
+  },
+  {
+   "procede": "Antithèse",
+   "citation": "la carcasse superbe",
+   "effet": "Le mot « superbe » appliqué à une charogne provoque le lecteur et sert l’esthétique du laid transfiguré."
+  },
+  {
+   "procede": "Métaphore",
+   "citation": "De noirs bataillons",
+   "effet": "Les larves forment une armée : la putréfaction est une marche en avant."
+  },
+  {
+   "procede": "Comparaison",
+   "citation": "Comme un épais liquide",
+   "effet": "La masse des larves s’écoule comme une eau, signe d’une vie qui grouille."
+  },
+  {
+   "procede": "Synesthésie",
+   "citation": "Et ce monde rendait une étrange musique",
+   "effet": "L’horreur se mue en son : le spectacle devient une harmonie."
+  },
+  {
+   "procede": "Métaphore filée",
+   "citation": "Sur la toile oubliée, et que l’artiste achève",
+   "effet": "Le poète est un peintre qui parachève par le souvenir ce que la mort efface."
+  },
+  {
+   "procede": "Apostrophe",
+   "citation": "Étoile de mes yeux, soleil de ma nature",
+   "effet": "Les termes d’adoration contrastent avec la « horrible infection » qui les précède."
+  },
+  {
+   "procede": "Chute",
+   "citation": "De mes amours décomposés !",
+   "effet": "Le dernier mot rappelle la décomposition et la ramène au souvenir : l’amour transformé en poème."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Quel est le mouvement littéraire d’Une charogne ?",
+   "r": "Baudelaire est le plus souvent situé entre le romantisme et le symbolisme, avec une place à part. Une charogne appartient à une esthétique du laid transfiguré : le poète puise dans le dégoût une matière de beauté, ce qui bouscule le romantisme et annonce la modernité poétique."
+  },
+  {
+   "q": "Pourquoi Baudelaire écrit-il sur une charogne ?",
+   "r": "Le poème ne cherche pas la provocation seule. Il fait passer la femme aimée par le spectacle de la décomposition pour affirmer que la poésie peut garder la « forme » et l’« essence divine » de l’amour. La charogne est le point de départ d’une réflexion sur la mort et l’art."
+  },
+  {
+   "q": "Quelle est la structure d’Une charogne ?",
+   "r": "Le poème compte douze quatrains. Les neuf premiers racontent et décrivent la promenade (v. 1 à 36), les trois derniers s’adressent à la femme (v. 37 à 48). Les vers alternent alexandrins et octosyllabes, avec des rimes croisées."
+  },
+  {
+   "q": "Quelle est la leçon du poème ?",
+   "r": "Le poème reprend la leçon des vanités : la beauté pourrira. Il y ajoute une réponse : le poète a gardé l’essence de l’amour, qu’il dit avoir fixée dans ses vers, au-delà de la mort."
+  }
+ ]
+}

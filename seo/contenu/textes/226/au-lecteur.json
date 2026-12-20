@@ -1,0 +1,112 @@
+{
+ "recueil": 226,
+ "slug": "au-lecteur",
+ "titre": "Au lecteur",
+ "ordre": 1,
+ "type": "poème",
+ "section": "Au lecteur",
+ "reponse_directe": "Au lecteur ouvre Les Fleurs du mal par un réquisitoire : Baudelaire accuse tous les hommes, lui compris, de se complaire dans le vice, mené par Satan et par l’Ennui. Le dernier vers, « Hypocrite lecteur, — mon semblable, — mon frère ! », retourne l’accusation contre celui qui lit.",
+ "faits": [
+  [
+   "Forme",
+   "10 quatrains d’alexandrins, soit 40 vers"
+  ],
+  [
+   "Rimes",
+   "Embrassées (ABBA) dans chaque quatrain, avec alternance des rimes féminines et masculines"
+  ],
+  [
+   "Section",
+   "Poème liminaire, placé avant toute section du recueil"
+  ],
+  [
+   "Recueil",
+   "Les Fleurs du mal, édition de 1861"
+  ]
+ ],
+ "explication": [
+  {
+   "titre": "De quoi parle Au lecteur de Baudelaire ?",
+   "texte": [
+    "Le poème sert de préface en vers. Le poète s’y adresse directement à son lecteur, mais ne lui promet ni consolation ni beau paysage : il dresse la liste des fautes communes à tous. Le « nous » des premiers vers englobe l’auteur et celui qui le lit. Le texte descend de la généralité (les péchés, les remords) vers une figure unique, l’Ennui, qui occupe les vers 33 à 40 et sert de chute."
+   ]
+  },
+  {
+   "titre": "Comment Baudelaire décrit-il le vice dans les quatre premières strophes ?",
+   "texte": [
+    "Le vers 1 aligne quatre noms sans verbe : « La sottise, l’erreur, le péché, la lésine ». Le dernier, la lésine (l’avarice mesquine), rabaisse la liste : on attendait des crimes, on trouve des petitesses. Le vers 4 compare les remords à de la vermine que « les mendiants nourrissent » : nous gardons nos regrets comme un pauvre garde ses poux, par habitude.",
+    "Dans la deuxième strophe, la contrition est une affaire de commerce : « Nous nous faisons payer grassement nos aveux ». Les « vils pleurs » du vers 8 ne lavent rien, puisqu’on rentre « gaiement dans le chemin bourbeux ». La troisième strophe donne un maître à cette faiblesse : « Satan Trismégiste » (surnom qui signifie trois fois très grand et renvoie à l’alchimie) berce l’esprit, puis transforme en vapeur le « riche métal » de la volonté. La quatrième confirme que nous sommes des marionnettes : « C’est le Diable qui tient les fils qui nous remuent ! » (v. 13)."
+   ]
+  },
+  {
+   "titre": "Pourquoi Baudelaire compare-t-il le plaisir à une vieille orange ?",
+   "texte": [
+    "Aux vers 17 à 20, le plaisir clandestin est volé « au passage » et « que nous pressons bien fort comme une vieille orange ». L’image vient d’une scène sordide : un débauché pauvre qui « baise et mange / Le sein martyrisé d’une antique catin ». On presse un fruit déjà sec pour en tirer un reste de jus : le plaisir est dérisoire, et on s’y acharne.",
+    "La strophe suivante (v. 21-24) passe de la société au corps : un « peuple de Démons » ribote dans nos cerveaux, « serré, fourmillant, comme un million d’helminthes » (des vers parasites), et la Mort descend dans les poumons « fleuve invisible ». Le mal n’est plus un jugement moral, c’est une infestation."
+   ]
+  },
+  {
+   "titre": "Qui est l’Ennui et pourquoi le poème s’achève-t-il sur « hypocrite lecteur » ?",
+   "texte": [
+    "Les vers 25 à 28 posent une hypothèse : si nos vies ne sont pas brodées de « le viol, le poison, le poignard, l’incendie », ce n’est pas par vertu, c’est que « notre âme, hélas ! n’est pas assez hardie ». Le poème retire donc au lecteur l’excuse de l’innocence.",
+    "Les vers 29 à 32 énumèrent une « ménagerie infâme » de chacals, panthères, singes, scorpions, vautours, serpents. Puis un monstre dépasse les autres : il ne fait ni grands gestes ni grands cris, mais « dans un bâillement avalerait le monde » (v. 36). Son nom tombe seul au vers 37 : « C’est l’Ennui ! ». Son portrait est presque tendre — un « pleur involontaire », un houka — et c’est ce qui trouble. Les trois derniers mots, « mon semblable, — mon frère », ferment le piège : le lecteur, reconnu comme complice, n’a plus de position de surplomb."
+   ]
+  }
+ ],
+ "procedes": [
+  {
+   "procede": "Énumération",
+   "citation": "La sottise, l’erreur, le péché, la lésine",
+   "effet": "Une liste de quatre noms, sans verbe, qui fait tomber la faute de la grandeur (péché) à la petitesse (lésine)."
+  },
+  {
+   "procede": "Comparaison",
+   "citation": "Comme les mendiants nourrissent leur vermine",
+   "effet": "Le remords devient une habitude que l’on entretient ; l’image est volontairement répugnante."
+  },
+  {
+   "procede": "Personnification",
+   "citation": "C’est le Diable qui tient les fils qui nous remuent !",
+   "effet": "L’homme est un pantin ; la responsabilité semble passer au Diable, mais le poème montre que nous consentons."
+  },
+  {
+   "procede": "Antithèse",
+   "citation": "Aux objets répugnants nous trouvons des appas",
+   "effet": "Le mot « appas » (charmes) heurte « répugnants » : le goût du mal renverse les valeurs."
+  },
+  {
+   "procede": "Comparaison",
+   "citation": "Que nous pressons bien fort comme une vieille orange",
+   "effet": "Le plaisir est un fruit sec dont on exprime les dernières gouttes."
+  },
+  {
+   "procede": "Métaphore",
+   "citation": "Le canevas banal de nos piteux destins",
+   "effet": "Les crimes seraient une broderie sur la toile grise de nos vies : le vice est ici un ornement manqué."
+  },
+  {
+   "procede": "Accumulation",
+   "citation": "Les monstres glapissants, hurlants, grognants, rampants",
+   "effet": "Quatre participes présents font entendre la ménagerie des vices avant l’apparition de l’Ennui."
+  },
+  {
+   "procede": "Apostrophe",
+   "citation": "Hypocrite lecteur, — mon semblable, — mon frère !",
+   "effet": "Les tirets isolent trois appellations qui enferment le lecteur dans la complicité avec le poète."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Quelle est la date de Au lecteur de Baudelaire ?",
+   "r": "Le poème ouvre Les Fleurs du mal dès la première édition de 1857. Le texte étudié ici est celui de l’édition de 1861 ; aucune date de composition n’y est donnée, et on s’en tient à ces deux éditions."
+  },
+  {
+   "q": "Quelle est la problématique de Au lecteur ?",
+   "r": "On peut demander comment Baudelaire fait du lecteur le complice de ses vices. Le poème procède par un « nous » accusateur, puis par l’Ennui, monstre commun à tous, avant l’apostrophe finale qui nomme le lecteur « mon semblable, — mon frère »."
+  },
+  {
+   "q": "Quelle est la forme de Au lecteur ?",
+   "r": "C’est un poème de 40 vers en dix quatrains d’alexandrins, aux rimes embrassées (ABBA) : le premier et le dernier vers de chaque strophe riment ensemble, les deux vers du centre aussi."
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+{
+ "recueil": 226,
+ "slug": "la-muse-venale",
+ "titre": "La Muse vénale",
+ "ordre": 9,
+ "type": "sonnet",
+ "section": "Spleen et Idéal",
+ "reponse_directe": "La Muse vénale montre un poète qui interpelle sa Muse : sans argent, elle devra gagner son pain. Pour cela, elle sera enfant de chœur, chantant des Te Deum auxquels elle ne croit pas, ou saltimbanque qui fait rire le public en cachant ses larmes. La poésie y apparaît comme un métier contraint.",
+ "faits": [
+  [
+   "Forme",
+   "Sonnet en alexandrins : deux quatrains, deux tercets, soit 14 vers"
+  ],
+  [
+   "Rimes",
+   "Octave ABBC BCAB (le mot « palais » rime avec lui-même aux vers 1 et 7), puis tercets DDE FFE"
+  ],
+  [
+   "Section",
+   "Spleen et Idéal, poème n° 8 de la section"
+  ],
+  [
+   "Recueil",
+   "Les Fleurs du mal, édition de 1861"
+  ]
+ ],
+ "explication": [
+  {
+   "titre": "De quoi parle La Muse vénale de Baudelaire ?",
+   "texte": [
+    "Le poème s’ouvre sur une apostrophe : « Ô muse de mon cœur, amante des palais ». La Muse est ici une femme que séduisent les lieux riches, mais qui n’a plus d’argent. Elle aura froid en janvier, et il faudra qu’elle travaille. Le sonnet décrit en deux temps cette dépendance : d’abord la pauvreté (v. 1-8), ensuite les métiers qu’elle devra exercer (v. 9-14)."
+   ]
+  },
+  {
+   "titre": "Pourquoi la Muse a-t-elle froid et faim au début du sonnet ?",
+   "texte": [
+    "Les huit premiers vers sont une suite de questions. « Auras-tu, quand Janvier lâchera ses Borées, / Durant les noirs ennuis des neigeuses soirées, / Un tison pour chauffer tes deux pieds violets ? » : le froid d’hiver rend les pieds violets, la Muse est loin de la chaleur de l’inspiration. Les vers 5-6 reprennent avec un deuxième verbe interrogatif : « Ranimeras-tu donc tes épaules marbrées / Aux nocturnes rayons qui percent les volets ? » : le seul feu est la lumière nocturne.",
+    "Le vers 7 reprend une rime sur un homonyme : « Sentant ta bourse à sec autant que ton palais », où le mot « palais » désigne cette fois la bouche, après le « palais » du vers 1 qui désignait les demeures des riches. Le même mot, deux sens, deux niveaux sociaux : la Muse aime le luxe, mais elle a faim. Le vers 8 mêle le ciel d’azur et l’or des plafonds dans l’expression « l’or des voûtes azurées » : la question est ironique, car aucun or ne tombe du ciel."
+   ]
+  },
+  {
+   "titre": "Quels métiers la Muse devra-t-elle exercer ?",
+   "texte": [
+    "Les tercets énoncent la solution, avec le tour nécessaire : « Il te faut, pour gagner ton pain de chaque soir, / Comme un enfant de chœur, jouer de l’encensoir, / Chanter des Te Deum auxquels tu ne crois guère ». La poésie devient flatterie religieuse, chantée sans foi. Le verbe « jouer » et la comparaison avec l’enfant de chœur donnent à la scène un air de mise en scène.",
+    "La seconde possibilité est le cirque : « Ou, saltimbanque à jeun, étaler tes appas / Et ton rire trempé de pleurs qu’on ne voit pas, / Pour faire épanouir la rate du vulgaire ». La Muse se prostitue presque : « étaler tes appas » est l’expression de la scène de foire. La chute, avec « la rate du vulgaire », rabaisse le public autant que la Muse, tout en laissant percer un « rire trempé de pleurs » : derrière le divertissement se cache la souffrance de celui qui fait rire.",
+    "Le ton est celui d’un conseil cynique plus que d’un reproche. Le tutoiement, les questions qui se suivent et le « donc » du vers 5 (« Ranimeras-tu donc tes épaules marbrées ») donnent à la voix du poète une ironie complice : il connaît la condition de la Muse parce que c’est la sienne. Le sonnet ne dit pas qu’elle doit refuser ces métiers ; il constate qu’elle ne peut pas."
+   ]
+  }
+ ],
+ "procedes": [
+  {
+   "procede": "Apostrophe",
+   "citation": "Ô muse de mon cœur, amante des palais",
+   "effet": "Le poète parle à la Muse comme à une maîtresse un peu fautive."
+  },
+  {
+   "procede": "Interrogation",
+   "citation": "Auras-tu, quand Janvier lâchera ses Borées",
+   "effet": "Les trois questions des quatrains insistent sur le dénuement."
+  },
+  {
+   "procede": "Rime sur un homonyme",
+   "citation": "Sentant ta bourse à sec autant que ton palais",
+   "effet": "Le même mot « palais » rime aux vers 1 et 7, avec deux sens : le luxe, puis la bouche."
+  },
+  {
+   "procede": "Périphrase",
+   "citation": "Aux nocturnes rayons qui percent les volets",
+   "effet": "La lumière de la nuit remplace tout feu et tout soleil."
+  },
+  {
+   "procede": "Comparaison",
+   "citation": "Comme un enfant de chœur, jouer de l’encensoir",
+   "effet": "La Muse sert la religion sans conviction."
+  },
+  {
+   "procede": "Antithèse",
+   "citation": "Ton rire trempé de pleurs qu’on ne voit pas",
+   "effet": "Le rire public cache la douleur privée."
+  },
+  {
+   "procede": "Registre familier",
+   "citation": "Pour faire épanouir la rate du vulgaire",
+   "effet": "L’expression populaire, avec « rate » pour faire rire, rabaisse le public."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Que signifie le titre La Muse vénale ?",
+   "r": "Vénale veut dire qui se vend contre de l’argent. Le titre annonce une Muse qui monnaie son talent : faute de ressources, elle doit flatter par des chants religieux auxquels elle ne croit pas ou amuser la foule comme une saltimbanque."
+  },
+  {
+   "q": "Quelle est la forme de La Muse vénale ?",
+   "r": "C’est un sonnet d’alexandrins de 14 vers. L’octave ne reprend que trois rimes (-ais, -ées, -ets) en reprenant « palais » deux fois ; les tercets suivent la disposition DDE FFE."
+  },
+  {
+   "q": "Quelle image de la poésie donne La Muse vénale ?",
+   "r": "Elle montre le poète dépendant d’un public et d’un revenu : la Muse doit « gagner ton pain de chaque soir » en pratiquant des métiers qui la rabaissent. Le sonnet dénonce cette condition avec ironie et mélancolie."
+  }
+ ]
+}

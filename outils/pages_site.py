@@ -61,8 +61,7 @@ def generate(books, data, pct, contenus, textes, cats, auths, cat_slug, auth_slu
                 if isinstance(ref, int) and ref in byid:
                     b, d = byid[ref], data.get(ref, {})
                     cell = f'{nb(d["mots"])} mots · {duree(d["lecture_min"])}' if d else "—"
-                    if ref == 316: cell += " (volume complet ; le Discours seul ≈ 12 700 mots, 55 min)"
-                    tot += d.get("lecture_min", 0) if ref != 316 else 55
+                    tot += d.get("lecture_min", 0)
                     sur = f'<a href="{p.rel("livres/" + b["slug"] + ".html")}">Fiche, texte intégral' + (" et livre audio" if b["audio"] else "") + "</a>"
                 elif isinstance(ref, str):
                     cell, sur = "—", (f'<a href="{p.rel(ref)}">Fiches et texte (Wikisource)</a>' if os.path.exists(os.path.join(ROOT, ref)) else "fiches en préparation")
@@ -216,6 +215,52 @@ def generate(books, data, pct, contenus, textes, cats, auths, cat_slug, auth_slu
                 '<section><h2>6. Signature</h2><p>Les fiches sont signées « Rédaction Éditions Promet ». Les livres audio sont lus par des voix de synthèse et contrôlés par transcription automatique.</p></section>\n')
     simple_page("charte-editoriale.html", "Charte éditoriale : comment nous rédigeons nos fiches",
                 "Comment les fiches des Éditions Promet sont rédigées : texte original, IA assistée, citations vérifiées mot pour mot, relecture, sources.", "Charte éditoriale", charte, reg)
+    ressources(books, reg)
+
+# ---------- ressources pour les enseignants et les CDI : lecteur audio intégrable ----------
+def embed_html(b):
+    """Petit lecteur à intégrer en iframe (hors sitemap, noindex, canonical vers la fiche du livre)."""
+    hub = f"{SITE}/livres/{b['slug']}.html"
+    return f'''<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{E(b["title"])} : livre audio (Éditions Promet)</title><meta name="robots" content="noindex, follow"><link rel="canonical" href="{hub}">
+<style>body{{margin:0;font:15px/1.4 system-ui,-apple-system,Segoe UI,sans-serif;background:#0b0b0b;color:#f2f2f2}}.w{{display:flex;gap:12px;align-items:center;padding:12px}}
+img{{width:54px;height:81px;object-fit:cover;border-radius:4px;flex:none}}.t{{flex:1;min-width:0}}b{{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+span{{color:#aaa;font-size:13px}}audio{{width:100%;margin-top:8px;height:36px}}a{{color:#f2f2f2}}.s{{font-size:12px;color:#999;margin-top:4px}}</style></head>
+<body><div class="w"><img src="{SITE}/livres/img/{b["slug"]}.webp" alt="" width="54" height="81"><div class="t"><b>{E(b["title"])}</b><span>{E(b["author"])}</span>
+<audio controls preload="none" src="{E(b["audio_url"])}"></audio>
+<div class="s">Livre audio gratuit · <a href="{hub}?src=embed" target="_blank" rel="noopener">Éditions Promet</a></div></div></div></body></html>
+'''
+
+def ressources(books, reg):
+    al = sorted([b for b in books if b["audio"] and b.get("audio_url")], key=lambda b: b["title"])
+    os.makedirs(os.path.join(ROOT, "embed"), exist_ok=True)
+    for b in al:
+        open(os.path.join(ROOT, "embed", f"audio-{b['slug']}.html"), "w", encoding="utf-8").write(embed_html(b))
+    def body(p):
+        h = ('<p class="reponse">Professeurs, professeurs documentalistes et bibliothécaires : nos livres audio de classiques du domaine public sont gratuits '
+             f'et peuvent être intégrés dans un ENT, un blog de classe, un Padlet ou le portail du CDI. Il suffit de copier le code du lecteur ci-dessous. {len(al)} titres sont disponibles.</p>\n'
+             '<section><h2>Comment intégrer un livre audio ?</h2><ol class="puces"><li>Choisissez le titre dans la liste.</li>'
+             '<li>Copiez le code (une balise <code>iframe</code>) et collez-le dans votre page, en mode HTML.</li>'
+             '<li>Le lecteur affiche la couverture, le titre et un bouton lecture. Il ne contient ni publicité ni cookie.</li></ol>'
+             '<p>Les textes intégraux de ces œuvres se lisent aussi en ligne, et chaque œuvre a une fiche gratuite (résumé, chiffres, et pour les œuvres du bac : analyses, citations vérifiées et quiz).</p></section>\n'
+             '<section><h2>Les livres audio à intégrer</h2>\n')
+        for b in al:
+            code = f'<iframe src="{SITE}/embed/audio-{b["slug"]}.html" width="100%" height="110" style="border:0;max-width:560px" title="{E(b["title"])}, livre audio" loading="lazy"></iframe>'
+            h += (f'<details class="integrer"><summary>{E(b["title"])} · {E(b["author"])}</summary>'
+                  f'<p><a href="{p.rel("livres/" + b["slug"] + ".html")}">Fiche du livre</a></p>'
+                  f'<pre><code>{E(code)}</code></pre></details>\n')
+        h += '</section>\n'
+        h += ('<section><h2>Autres ressources gratuites pour la classe</h2><ul class="puces">'
+              f'<li><a href="{p.rel("bac-francais-2027.html")}">Les œuvres du bac de français 2027</a>, avec fiches, explications linéaires et quiz.</li>'
+              f'<li><a href="{p.rel("etudes/index.html")}">Nos études de données</a> (longueur, temps de lecture, lisibilité des classiques), réutilisables sous licence CC BY 4.0.</li>'
+              f'<li><a href="{p.rel("listes/index.html")}">Des listes de lecture</a> : livres courts, classiques de moins de 100 pages, philosophie pour débuter.</li>'
+              f'<li><a href="{p.rel("defi-lecture-2027.html")}">Le Défi lecture 2027</a>.</li></ul>'
+              f'<p>Une question, un besoin pour votre classe ? Écrivez-nous via le <a href="{p.rel("nous-contacter.html")}">formulaire de contact</a>.</p></section>\n')
+        return h
+    simple_page("ressources-enseignants.html", "Livres audio gratuits à intégrer : ressources pour profs et CDI",
+                f"{len(al)} livres audio de classiques, gratuits et sans publicité, à intégrer dans un ENT, un blog de classe ou le portail du CDI : copiez le code du lecteur.",
+                "Ressources pour les enseignants et les CDI", body, reg)
 
 # ---------- sitemaps, robots, llms ----------
 GROUPES = [("livres", r"^livres/[^/]+\.html$"), ("fiches", r"^(livres|oeuvres)/[^/]+/.+\.html$"), ("oeuvres", r"^oeuvres/[^/]+\.html$"),

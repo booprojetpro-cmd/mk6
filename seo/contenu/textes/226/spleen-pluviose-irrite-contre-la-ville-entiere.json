@@ -1,0 +1,57 @@
+{
+ "recueil": 226,
+ "slug": "spleen-pluviose-irrite-contre-la-ville-entiere",
+ "titre": "Spleen (« Pluviôse, irrité contre la ville entière »)",
+ "ordre": 76,
+ "type": "sonnet",
+ "section": "Spleen et Idéal",
+ "reponse_directe": "Ce Spleen de Baudelaire est un sonnet qui s’ouvre sur « Pluviôse, irrité contre la ville entière ». Le mois verse froid et mortalité sur les faubourgs. Dans la chambre, un chat agité, le bourdon qui se lamente, une pendule « enrhumée » et des cartes qui « Causent sinistrement de leurs amours défunts » traduisent l’ennui du poète.",
+ "faits": [
+  ["Forme", "Sonnet : deux quatrains puis deux tercets, soit 14 alexandrins"],
+  ["Rimes", "ABAB ABAB dans les quatrains (rimes en -ière et en -eux), puis CCD EED dans les tercets"],
+  ["Série", "L’un des quatre poèmes intitulés Spleen de la section Spleen et Idéal"],
+  ["Section", "Spleen et Idéal, n° 75"],
+  ["Recueil", "Les Fleurs du mal, édition de 1861"]
+ ],
+ "explication": [
+  {
+   "titre": "De quoi parle ce poème intitulé Spleen ?",
+   "texte": [
+    "Le mot Spleen désigne une mélancolie sombre. Le sonnet la rend sensible sans la nommer : un mois pluvieux, une ville, un cimetière, puis l’intérieur d’une chambre où chaque objet semble souffrir. Aucun sentiment n’est énoncé, et le « je » du poète n’apparaît que dans « Mon chat » au vers 5. Le texte avance par accumulation de signes."
+   ]
+  },
+  {
+   "titre": "Comment Pluviôse, le mois, devient-il un personnage ?",
+   "texte": [
+    "Dès le vers 1, « Pluviôse, irrité contre la ville entière » est une figure. Pluviôse est le mois de la pluie dans le calendrier de la Révolution. Il tient une urne, comme une divinité des eaux : « De son urne à grands flots verse un froid ténébreux / Aux pâles habitants du voisin cimetière ». Les morts, voisins de la ville, reçoivent le froid ; les vivants reçoivent « la mortalité sur les faubourgs brumeux ». Les deux compléments sont reliés par « et », alors qu’ils sont de nature différente : un froid, puis la mort. La ville est à égalité avec le cimetière.",
+    "Le second quatrain entre dans la maison. « Mon chat sur le carreau cherchant une litière / Agite sans repos son corps maigre et galeux » : l’animal domestique est maigre, malade, agité. Le poète lui adjoint un autre être, invisible : « L’âme d’un vieux poëte erre dans la gouttière / Avec la triste voix d’un fantôme frileux ». Le vent ou l’eau dans la gouttière devient la plainte d’un mort."
+   ]
+  },
+  {
+   "titre": "Que racontent la pendule et les cartes ?",
+   "texte": [
+    "Les tercets passent aux sons de la maison. « Le bourdon se lamente, et la bûche enfumée / Accompagne en fausset la pendule enrhumée » : la grosse cloche (le bourdon), le feu et l’horloge forment un petit orchestre malade. La pendule est « enrhumée », la bûche chante « en fausset », c’est-à-dire d’une voix aiguë et forcée. Le temps lui-même est enroué.",
+    "Le dernier tercet descend dans un jeu de cartes « plein de sales parfums », hérité d’une « vieille hydropique ». Les figures, « Le beau valet de cœur et la dame de pique », se mettent à parler. Ces deux cartes « Causent sinistrement de leurs amours défunts ». La chute est dans l’adverbe « sinistrement » : même les jouets de l’ennui sont en deuil. Le spleen est ici un monde où tout, des humains aux objets, a perdu son élan."
+   ]
+  }
+ ],
+ "procedes": [
+  {"procede": "Personnification", "citation": "Pluviôse, irrité contre la ville entière", "effet": "Le mois devient un dieu en colère : le temps qu’il fait prend une dimension fatale."},
+  {"procede": "Zeugme", "citation": "verse un froid ténébreux / Aux pâles habitants du voisin cimetière / Et la mortalité sur les faubourgs brumeux", "effet": "Un même verbe verse le froid aux morts et la mortalité aux vivants : la frontière s’efface."},
+  {"procede": "Description", "citation": "Agite sans repos son corps maigre et galeux", "effet": "Le chat habituellement paisible est maigre et agité : la maison partage le malaise."},
+  {"procede": "Métaphore", "citation": "Avec la triste voix d’un fantôme frileux", "effet": "Le bruit de la gouttière devient une voix de mort : l’intérieur est hanté."},
+  {"procede": "Personnification", "citation": "Accompagne en fausset la pendule enrhumée", "effet": "Les objets chantent faux et s’enrouent : le temps de la maison est malade."},
+  {"procede": "Personnification", "citation": "Le beau valet de cœur et la dame de pique", "effet": "Les cartes sont des personnages : ils racontent un amour mort, dans le décor du jeu."},
+  {"procede": "Adverbe", "citation": "Causent sinistrement de leurs amours défunts", "effet": "L’adverbe « sinistrement » rend le ton de la conversation : la dernière note est lugubre."}
+ ],
+ "faq": [
+  {
+   "q": "Que veut dire Spleen chez Baudelaire ?",
+   "r": "Spleen vient de l’anglais et désigne une mélancolie profonde, mêlée d’ennui et d’angoisse. Baudelaire en fait le titre de quatre poèmes de la section Spleen et Idéal. Celui-ci ne nomme jamais le sentiment : il le montre par la pluie, le froid, des objets malades et des cartes qui parlent de morts."
+  },
+  {
+   "q": "Qui est Pluviôse dans le poème ?",
+   "r": "Pluviôse est le nom d’un mois du calendrier de la Révolution française, celui de la pluie, en hiver. Baudelaire le transforme en personnage irrité qui répand le froid et la mort sur la ville. Il ouvre le poème au vers 1 : « Pluviôse, irrité contre la ville entière »."
+  }
+ ]
+}

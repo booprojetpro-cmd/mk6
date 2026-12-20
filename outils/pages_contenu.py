@@ -212,7 +212,7 @@ def render_sub(b, c, d, reg, kind, x=None, base="livres"):
             f'<tr><td><a href="#{slugify(pp["nom"])}">{E(pp["nom"])}</a></td><td>{E(pp["role"])}</td></tr>' for pp in c["personnages"]) + '</table>\n'
         for pp in c["personnages"]:
             body += f'<section id="{slugify(pp["nom"])}"><h2>{E(qui_est(pp["nom"]))}</h2>{paras(pp["description"])}'
-            if pp.get("citation"): body += f'<blockquote><p>{E(pp["citation"])}</p></blockquote>'
+            if pp.get("citation"): body += f'<figure class="citation"><blockquote><p>{E(pp["citation"])}</p></blockquote>' + (f'<figcaption>{E(pp["citation_source"])}</figcaption>' if pp.get("citation_source") else "") + '</figure>'
             body += '</section>\n'
     elif kind == "themes-et-analyse":
         intro = c.get("analyse_intro", "")
@@ -279,7 +279,7 @@ def render_sub(b, c, d, reg, kind, x=None, base="livres"):
     elif kind == "livre-audio":
         intro = f"Écoutez {tc} {de(a)} en livre audio, lu en français" + (f" ({duree(d['ecoute_min'])})" if d.get("ecoute_reelle") else "") + ". Le texte se suit en parallèle dans PROMET."
         body += f'<audio controls preload="none" src="{E(b["audio_url"])}" class="lecteur"></audio>\n'
-        body += f'<p class="note">Lecture par voix de synthèse (chaîne Qwen3-TTS des Éditions Promet), relue et contrôlée. <a href="{p.rel("charte-editoriale.html")}">Notre méthode</a>.</p>\n'
+        body += f'<p class="note">Lecture par voix de synthèse (chaîne Qwen3-TTS des Éditions Promet), relue et contrôlée. <a href="{p.rel("charte-editoriale.html")}">Notre méthode</a>. Enseignant ou CDI ? <a href="{p.rel("ressources-enseignants.html")}">Intégrez ce lecteur</a> dans votre ENT ou votre blog.</p>\n'
         lds.append({"@context": "https://schema.org", "@type": "AudioObject", "name": f"{t} (livre audio)", "contentUrl": b["audio_url"],
                     "encodingFormat": "audio/mpeg", "inLanguage": b["lang"], "publisher": {"@id": ORG_ID},
                     **({"duration": iso_duree(d["ecoute_min"])} if d.get("ecoute_reelle") else {})})
@@ -411,6 +411,8 @@ def render_texte(b, x, prev, nxt, items, reg, base="livres"):
     for st in re.split(r"\n\s*\n", x["texte"]):
         vs = []
         for v in st.split("\n"):
+            if re.fullmatch(r"\s*([IVXL]+\.?|[.…\s]+|\*+)\s*", v) or (v.upper() == v and re.search(r"[A-ZÀ-Ý]{3}", v)):
+                vs.append(f'<span class="hors">{E(v)}</span>'); continue   # numéro de partie, dédicace ou sous-titre en capitales : pas un vers
             nv += 1
             vs.append(f'<span class="v" data-n="{nv}">{E(v)}</span>' if nv % 5 == 0 else E(v))
         strophes.append("<p>" + "<br>".join(vs) + "</p>")

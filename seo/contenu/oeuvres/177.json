@@ -1,0 +1,836 @@
+{
+ "id": 177,
+ "titre_court": "Le Cid",
+ "genre": "tragi-comédie en cinq actes et en vers (appelée tragédie à partir de 1648)",
+ "date": "1637",
+ "reponse_directe": "Le Cid est une pièce de Pierre Corneille publiée en 1637. À Séville, Rodrigue tue en duel le comte de Gormas, père de Chimène, pour venger l’honneur de son propre père. Chimène, qui l’aime, réclame sa mort au roi. Rodrigue sauve la ville des Maures, devient le Cid, et le roi diffère leur mariage d’un an.",
+ "resume_court": "Un soufflet de don Gomès à don Diègue force Rodrigue, fils de l’offensé, à choisir entre son amour pour Chimène et l’honneur de sa famille. Il tue le comte. Chimène, déchirée, poursuit le meurtrier qu’elle adore. Pendant la nuit, Rodrigue repousse une flotte maure et reçoit des rois vaincus le nom de Cid. Un duel contre don Sanche, où Chimène est l’enjeu, précède le délai que le roi impose avant leur union.",
+ "resume": [
+  "L’action se déroule à Séville, en moins de vingt-quatre heures. Chimène, fille du comte de Gormas (don Gomès), est aimée de deux jeunes nobles, don Rodrigue et don Sanche. Son père approuve son penchant pour Rodrigue, fils de don Diègue. L’Infante, fille du roi, aime en secret Rodrigue, mais son rang lui interdit d’épouser un simple gentilhomme : elle a elle-même rapproché les amants pour étouffer sa propre passion. Tout bascule quand le roi, don Fernand, nomme don Diègue gouverneur de son fils. Le comte, jaloux, se dispute avec lui et le gifle. Don Diègue, trop vieux pour se battre, confie sa vengeance à Rodrigue.",
+  "Rodrigue hésite dans des stances célèbres : venger son père, c’est perdre Chimène ; épargner le comte, c’est vivre dans la honte. Il choisit l’honneur. Il provoque le comte, qui d’abord tente de le dissuader par pitié, puis accepte le duel. Rodrigue le tue. Chimène et don Diègue viennent plaider devant le roi : elle exige la mort du meurtrier, lui défend son fils. Le roi remet sa décision à plus tard.",
+  "Au début de l’acte III, Rodrigue se présente chez Chimène et lui offre son épée pour qu’elle le tue. Elle refuse de frapper elle-même : elle poursuivra sa mort devant la justice, tout en avouant qu’elle ne peut pas le haïr. Don Diègue retrouve ensuite son fils et lui apprend qu’une flotte maure remonte le fleuve : Rodrigue doit mener cinq cents gentilshommes au combat. Il le fait, cache ses hommes dans les vaisseaux du port, attend l’ennemi et le surprend. Les deux rois maures se rendent à lui. Ils l’appellent leur Cid, c’est-à-dire seigneur, et le roi lui donne ce nom.",
+  "Au retour du héros, Chimène reste fidèle à son devoir. L’Infante lui conseille de renoncer à la poursuite au nom du bien public, mais elle refuse. Devant le roi, qui a fait croire à la mort de Rodrigue pour la mettre à l’épreuve, elle s’évanouit, puis affirme que cet évanouissement est de douleur. Elle réclame ensuite un duel : celui qui vaincra Rodrigue l’épousera. Don Sanche se propose. Le roi accepte à regret et décide que le vainqueur, quel qu’il soit, épousera Chimène.",
+  "Dans l’acte V, Rodrigue annonce à Chimène qu’il ne se défendra pas, car il préfère mourir de la main d’un homme qui combat pour elle. Elle lui répond de se battre et de revenir vainqueur, puis rougit de cet aveu. L’Infante renonce définitivement à Rodrigue et le laisse à son amie. Don Sanche revient avec son épée : Chimène le croit vainqueur et laisse éclater son désespoir devant le roi. Mais Rodrigue a épargné son rival et l’a chargé de porter l’épée. Chimène, qui s’est trahie, demande à se retirer dans un cloître.",
+  "Le roi lui apprend que Rodrigue est vivant. Rodrigue se jette aux pieds de Chimène et offre sa tête une dernière fois. Elle admet qu’elle ne peut le haïr, mais s’interroge sur la justice d’un mariage qui la livre au meurtrier de son père. Le roi tranche : le temps rendra légitime ce qui paraît impossible. Il accorde un an à Chimène pour sécher ses larmes et envoie Rodrigue faire la guerre aux Maures, en lui laissant l’espoir de mériter sa maîtresse. La pièce s’arrête sur cette promesse, sans mariage ni rupture."
+ ],
+ "chapitres": [
+  {
+   "titre": "Acte I, scène 1 — Chimène et Elvire",
+   "resume": "Chimène demande à sa gouvernante Elvire de répéter ce que son père, le comte de Gormas, a dit de Rodrigue et de don Sanche, qui la courtisent tous deux. Elvire rapporte que le comte estime Rodrigue et le juge digne de sa fille. Elle ajoute que le roi doit choisir un gouverneur pour son fils et que ce choix devrait revenir au comte. Chimène se réjouit mais garde une inquiétude : elle craint que ce grand bonheur ne soit suivi d’un grand revers.",
+   "citation": "Et dans ce grand bonheur je crains un grand revers."
+  },
+  {
+   "titre": "Acte I, scène 2 — L’Infante et Léonor",
+   "resume": "L’Infante, fille du roi, fait attendre Chimène et confie à sa gouvernante Léonor la cause de sa tristesse : elle aime Rodrigue. Son rang lui interdit d’épouser un simple chevalier. Elle a donc uni Chimène et Rodrigue pour éteindre sa propre flamme, et attend leur mariage pour guérir. Léonor la blâme d’abord, puis la plaint. Quand le page annonce Chimène, l’Infante demande un moment pour recomposer son visage et reste seule pour implorer le ciel.",
+   "citation": "Et j’allumai leurs feux pour éteindre les miens."
+  },
+  {
+   "titre": "Acte I, scène 3 — Le Comte et don Diègue : le soufflet",
+   "resume": "Le comte est furieux que le roi ait nommé don Diègue gouverneur du prince. Don Diègue propose d’unir leurs familles par le mariage de Rodrigue et de Chimène. Le comte refuse avec mépris et lui rappelle que son temps de gloire est passé. L’échange s’envenime en réponses brèves, vers contre vers. Le comte finit par le traiter de « téméraire vieillard » et le frappe d’un soufflet. Don Diègue tire l’épée mais sa force l’abandonne. Le comte lui laisse son arme et s’en va.",
+   "citation": "Ô Dieu ! ma force usée en ce besoin me laisse !"
+  },
+  {
+   "titre": "Acte I, scène 4 — Don Diègue seul",
+   "resume": "Resté seul, don Diègue exprime sa douleur et sa rage. Il a servi le roi toute sa vie, et cette gloire s’efface en un jour à cause d’une gifle. Il s’adresse à son épée, devenue inutile entre ses mains, et lui demande de passer en de meilleures mains pour le venger. Ce monologue lance l’idée de la vengeance par le fils : le vieil homme ne peut plus se défendre, mais il peut encore transmettre sa querelle.",
+   "citation": "Ô rage ! ô désespoir ! ô vieillesse ennemie !"
+  },
+  {
+   "titre": "Acte I, scène 5 — Don Diègue et Rodrigue",
+   "resume": "Don Diègue demande à son fils s’il a du cœur. Rodrigue répond que tout autre que son père en ferait la preuve sur l’heure. Don Diègue lui apprend qu’il a reçu un soufflet et lui ordonne de le venger. Il ne nomme l’offenseur qu’à la fin : c’est le père de Chimène. Rodrigue hésite, mais son père répond que celui qui peut vivre dans l’infamie est indigne de vivre. Il le laisse seul avec ce choix.",
+   "citation": "Rodrigue, as-tu du cœur ?"
+  },
+  {
+   "titre": "Acte I, scène 6 — Les stances de Rodrigue",
+   "resume": "Seul, Rodrigue exprime son déchirement dans des stances, c’est-à-dire des strophes de vers de longueurs différentes. Son père est l’offensé, l’offenseur est le père de Chimène. Il pèse les deux choix : venger son père en perdant sa maîtresse, ou garder sa maîtresse en vivant dans la honte. Il pense d’abord mourir sans offenser Chimène, puis se reprend : il doit tout à son père avant de devoir quoi que ce soit à celle qu’il aime. Il part venger l’affront.",
+   "citation": "Je dois tout à mon père avant qu’à ma maîtresse"
+  },
+  {
+   "titre": "Acte II, scène 1 — Don Arias et le Comte",
+   "resume": "Peu après l’affront, don Arias vient de la part du roi convaincre le comte de demander pardon à don Diègue. Le comte reconnaît que son sang s’est trop échauffé, mais refuse de céder : il a trop rendu de services au roi pour s’excuser. Arias lui rappelle qu’un sujet ne peut jamais rien exiger de son souverain. Le comte reste ferme, convaincu que le royaume dépend de lui. Resté seul, il affirme qu’il vivrait sans bonheur, mais jamais sans honneur.",
+   "citation": "Mais non pas me résoudre à vivre sans honneur."
+  },
+  {
+   "titre": "Acte II, scène 2 — Rodrigue provoque le Comte",
+   "resume": "Rodrigue aborde le comte et lui demande s’il connaît don Diègue, puis s’il sait que cette ardeur qu’il lit dans ses yeux est le sang de ce vieillard. Le comte le trouve bien jeune pour se mesurer à lui. Rodrigue répond que la valeur n’attend pas les années. Le comte avoue alors qu’il l’avait destiné à sa fille, et tente de le dissuader par pitié : il n’aurait aucune gloire à battre un si jeune adversaire. Rodrigue refuse cette pitié, et les deux hommes sortent pour se battre.",
+   "citation": "Je suis jeune, il est vrai ; mais aux âmes bien nées / La valeur n’attend point le nombre des années."
+  },
+  {
+   "titre": "Acte II, scène 3 — L’Infante console Chimène",
+   "resume": "L’Infante tente de calmer Chimène, qui pressent un malheur : elle voit la querelle des pères menacer son amour. L’Infante la rassure en disant que le roi cherche déjà à réconcilier les deux hommes et qu’un mariage dissipera la haine. Chimène doute : l’honneur a ses lois que rien n’apaise. Elle redoute que Rodrigue lui désobéisse, ou qu’il lui obéisse et passe pour lâche. L’Infante propose de garder Rodrigue auprès d’elle jusqu’à l’accord, et Chimène accepte.",
+   "citation": "Mon cœur outré d’ennuis n’ose rien espérer."
+  },
+  {
+   "titre": "Acte II, scène 4 — Le Page apporte une nouvelle inquiétante",
+   "resume": "Sur l’ordre de l’Infante, le Page cherche Rodrigue. Il revient annoncer que le comte et Rodrigue sont sortis ensemble du palais, seuls, et qu’ils semblaient se quereller à voix basse. Chimène tremble : elle conclut qu’ils sont aux mains et demande pardon à l’Infante pour sa précipitation. Cette scène très courte accélère le rythme : l’attente d’un malheur remplace la discussion.",
+   "citation": "Sans doute ils sont aux mains, il n’en faut plus parler."
+  },
+  {
+   "titre": "Acte II, scène 5 — L’Infante et Léonor",
+   "resume": "L’Infante avoue à Léonor que la querelle réveille son espoir : si Rodrigue est séparé de Chimène, elle pourrait l’aimer. Léonor lui reproche de perdre la raison. L’Infante répond qu’on ne guérit pas à volonté d’un charme aussi doux. Elle imagine ensuite Rodrigue vainqueur du comte, puis maître de Grenade, de l’Aragon et du Portugal. Léonor lui fait observer que le combat n’a peut-être pas eu lieu. L’Infante reconnaît qu’elle est folle et demande à sa gouvernante de rester auprès d’elle.",
+   "citation": "Que veux-tu ? je suis folle, et mon esprit s’égare :"
+  },
+  {
+   "titre": "Acte II, scène 6 — Le roi apprend le refus du Comte",
+   "resume": "Don Fernand apprend de don Arias que le comte refuse de se soumettre. Furieux, il ordonne de l’arrêter. Don Sanche plaide pour le comte et propose de le laisser réparer son injure par les armes, mais le roi lui impose silence : il doit agir en roi, non en soldat. Il évoque ensuite l’alerte sur dix vaisseaux ennemis aperçus à l’embouchure du fleuve. Il refuse de semer la panique et se contente de faire doubler la garde sur les murs et le port. Cette menace prépare l’arrivée des Maures à l’acte suivant.",
+   "citation": "Vous parlez en soldat ; je dois agir en roi ;"
+  },
+  {
+   "titre": "Acte II, scène 7 — La mort du Comte",
+   "resume": "Don Alonse entre et annonce au roi que le comte est mort, tué par Rodrigue pour venger don Diègue. Le roi répond qu’il avait prévu cette vengeance dès qu’il avait su l’affront. Il apprend que Chimène vient demander justice. S’il juge que le comte a mérité ce châtiment, il regrette de perdre un tel capitaine : la mort du comte affaiblit l’État et l’afflige personnellement.",
+   "citation": "Sa perte m’affaiblit, et son trépas m’afflige."
+  },
+  {
+   "titre": "Acte II, scène 8 — Chimène et don Diègue devant le roi",
+   "resume": "Chimène et don Diègue entrent ensemble et se jettent aux pieds du roi, chacun réclamant justice. Chimène décrit son père baigné de sang et réclame la mort de Rodrigue au nom de l’intérêt du roi. Don Diègue répond que son fils lui a rendu l’honneur et propose de mourir à sa place : il est la tête, Rodrigue n’est que le bras. Le roi remet l’affaire au conseil, garde don Diègue sous sa parole et ordonne de chercher Rodrigue. Chimène reste sans repos.",
+   "citation": "Il est juste, grand roi, qu’un meurtrier périsse."
+  },
+  {
+   "titre": "Acte III, scène 1 — Rodrigue chez Chimène",
+   "resume": "Rodrigue vient dans la maison de Chimène, où Elvire s’étonne de son audace : on ne se réfugie pas chez la victime. Rodrigue explique qu’il ne cherche pas un asile mais un juge. Il vient offrir sa vie à Chimène et recevoir sa mort de sa main. Elvire le supplie de fuir car Chimène va rentrer, accompagnée. Elle lui demande de se cacher pour sauver au moins l’honneur de la jeune fille.",
+   "citation": "Je cherche le trépas après l’avoir donné."
+  },
+  {
+   "titre": "Acte III, scène 2 — Don Sanche offre son bras",
+   "resume": "Don Sanche, qui aime Chimène, accompagne la jeune fille et lui propose de punir Rodrigue. Il veut combattre pour elle, car la justice du roi est lente. Chimène refuse d’abord : elle offenserait le roi, qui lui a promis justice. Mais elle consent à lui confier sa vengeance si la justice royale échoue. Don Sanche se retire heureux d’avoir cet espoir, et on devine déjà son rôle de combattant.",
+   "citation": "J’offenserais le roi, qui m’a promis justice."
+  },
+  {
+   "titre": "Acte III, scène 3 — Chimène et Elvire",
+   "resume": "Restée seule avec Elvire, Chimène laisse libre cours à sa douleur : la première épée de Rodrigue a coupé la vie de son père. Elle se reproche de ne pas pouvoir haïr celui qui l’a causée. Elvire s’étonne qu’elle aime encore le meurtrier. Chimène avoue qu’elle l’adore, mais que son devoir exige de le poursuivre. Elle sait qu’elle demande sa tête et craint de l’obtenir : elle poursuivra Rodrigue, le perdra et mourra après lui.",
+   "citation": "Le poursuivre, le perdre, et mourir après lui."
+  },
+  {
+   "titre": "Acte III, scène 4 — La rencontre de Rodrigue et de Chimène",
+   "resume": "Rodrigue paraît, offre son épée encore sanglante et demande la mort. Chimène la repousse avec horreur. Il explique qu’il ne regrette rien : un soufflet touche un homme de cœur, et un homme sans honneur ne mérite pas d’être aimé. Chimène admet qu’il n’a fait que son devoir et que ce devoir lui impose de le poursuivre. Elle refuse pourtant de le tuer elle-même, puis lui demande de fuir pendant la nuit. Ils se séparent dans les larmes. Chimène veut venger son père et souhaite en secret ne rien pouvoir.",
+   "citation": "Va, je ne te hais point."
+  },
+  {
+   "titre": "Acte III, scène 5 — Don Diègue cherche Rodrigue",
+   "resume": "Don Diègue parcourt la ville en pleine nuit pour retrouver son fils. Il se réjouit de la mort de l’ennemi mais craint que Rodrigue ne soit mort ou prisonnier : il redoute les amis du comte, nombreux et puissants. Il croit étreindre son fils et n’embrasse qu’une ombre. Il l’aperçoit enfin et s’écrie que ses vœux sont exaucés.",
+   "citation": "Je nage dans la joie, et je tremble de crainte."
+  },
+  {
+   "titre": "Acte III, scène 6 — Don Diègue envoie Rodrigue au combat",
+   "resume": "Don Diègue félicite Rodrigue, dont le premier coup d’épée égale tous les siens, et lui demande de baiser la joue où fut l’affront. Rodrigue répond qu’il ne regrette rien mais que ce coup lui a pris son âme, c’est-à-dire Chimène. Son père lui conseille d’oublier une maîtresse : l’honneur passe avant l’amour. Il lui apprend que les Maures arrivent avec la marée et lui ordonne de prendre la tête de cinq cents amis rassemblés chez lui. Il lui demande de gagner le pardon du roi et le silence de Chimène par un exploit.",
+   "citation": "L’amour n’est qu’un plaisir, l’honneur est un devoir."
+  },
+  {
+   "titre": "Acte IV, scène 1 — Chimène apprend la victoire",
+   "resume": "Elvire raconte à Chimène la victoire de Rodrigue sur les Maures : trois heures de combat, une victoire entière et deux rois prisonniers. Le peuple le nomme son libérateur. Chimène s’inquiète de sa santé, puis se reprend et se reproche sa faiblesse. Elle regarde ses vêtements de deuil, qui lui rappellent son devoir, et demande à ses voiles et à ses crêpes de soutenir sa colère. L’arrivée de l’Infante interrompt ce monologue.",
+   "citation": "S’il a vaincu deux rois, il a tué mon père ;"
+  },
+  {
+   "titre": "Acte IV, scène 2 — L’Infante conseille Chimène",
+   "resume": "L’Infante vient plaindre Chimène et la prier de renoncer à poursuivre Rodrigue, devenu l’appui de la Castille. Elle lui propose d’ôter à Rodrigue son amour mais de lui laisser la vie, au nom du bien public. Chimène répond que son devoir ne connaît pas de limite : elle ira poursuivre le vainqueur, même environné de lauriers. L’Infante insiste, puis la quitte en lui demandant de réfléchir. Chimène lui répond qu’après la mort de son père, elle n’a plus à choisir.",
+   "citation": "J’irai sous mes cyprès accabler ses lauriers."
+  },
+  {
+   "titre": "Acte IV, scène 3 — Rodrigue devient le Cid",
+   "resume": "Devant le roi, don Fernand dit qu’il est trop petit pour récompenser Rodrigue. Il note que deux rois maures l’ont appelé leur Cid et lui donne ce titre. Rodrigue répond avec modestie qu’il n’a fait que son devoir. Le roi veut entendre le récit de la bataille. Rodrigue raconte comment, avec cinq cents hommes devenus trois mille, il a caché sa troupe, laissé les vaisseaux maures remonter jusqu’au port et lancé l’attaque à la faveur de l’obscurité. Il a fait prisonniers les deux rois ennemis, qui se sont rendus à lui.",
+   "citation": "Sois désormais le Cid : qu’à ce grand nom tout cède ;"
+  },
+  {
+   "titre": "Acte IV, scène 4 — Le roi prépare une épreuve",
+   "resume": "Don Alonse annonce que Chimène vient demander justice. Le roi trouve cette nouvelle fâcheuse. Il renvoie Rodrigue, mais l’embrasse avant qu’il parte. Don Diègue remarque que Chimène le poursuit pourtant en voulant le sauver. Le roi a entendu dire qu’elle aime Rodrigue et décide de le vérifier. Il demande à ses courtisans de prendre un air triste.",
+   "citation": "On m’a dit qu’elle l’aime, et je vais l’éprouver."
+  },
+  {
+   "titre": "Acte IV, scène 5 — Le piège du roi et le duel promis",
+   "resume": "Le roi annonce à Chimène que Rodrigue est mort des coups reçus. Elle s’évanouit, et don Diègue en tire la preuve de son amour. Le roi dément sa mort. Chimène explique alors son malaise par la douleur de voir son ennemi échapper à sa poursuite. Elle réclame un combat : elle épousera le vainqueur de Rodrigue. Le roi s’y oppose, puis cède quand don Diègue défend la coutume. Don Sanche s’offre, et le roi décide que le vainqueur épousera Chimène.",
+   "citation": "Sire, on pâme de joie, ainsi que de tristesse :"
+  },
+  {
+   "titre": "Acte V, scène 1 — Les adieux de Rodrigue",
+   "resume": "Rodrigue vient dire adieu à Chimène avant le duel : il ne compte pas se défendre, puisque c’est elle qui demande sa mort. Elle s’indigne qu’il veuille mourir sans combattre : sa gloire est en jeu : mort sans combat, il passera pour vaincu. Rodrigue explique qu’il peut perdre la vie par amour sans perdre l’honneur. Elle lui demande alors de vaincre pour lui échapper, puis rougit de cet aveu.",
+   "citation": "Sors vainqueur d’un combat dont Chimène est le prix."
+  },
+  {
+   "titre": "Acte V, scène 2 — Les stances de l’Infante",
+   "resume": "L’Infante, seule, s’interroge dans des stances : doit-elle écouter son rang ou son amour ? Elle envisage que Rodrigue, vainqueur de deux rois, pourrait mériter une couronne et se dit prête à vivre sous ses lois. Elle revient aussitôt à la raison : il est le bien de Chimène, et c’est elle qui l’a donné. La mort d’un père n’a pas fait naître de haine entre les amants. Elle conclut que l’amour peut durer même entre deux ennemis.",
+   "citation": "Il est digne de moi, mais il est à Chimène ;"
+  },
+  {
+   "titre": "Acte V, scène 3 — L’Infante renonce",
+   "resume": "Léonor croit que le duel va guérir l’Infante, puisque Rodrigue y mourra ou épousera Chimène. L’Infante répond que son espoir n’est pas mort et qu’elle a mille inventions pour rompre l’effet du duel. Léonor lui fait remarquer que Chimène a choisi don Sanche, un adversaire inexpérimenté, et qu’elle favorise ainsi Rodrigue. L’Infante reconnaît que l’amour de Chimène est évident. Elle décide de se vaincre : elle n’aime plus le simple gentilhomme mais le Cid, et ne reprendra pas ce qu’elle a donné.",
+   "citation": "Je ne veux point reprendre un bien que j’ai donné."
+  },
+  {
+   "titre": "Acte V, scène 4 — Chimène et Elvire avant le duel",
+   "resume": "Chimène confie à Elvire qu’elle ne sait pas quoi espérer : quel que soit le vainqueur du duel, elle perdra son père sans vengeance ou son amant sans retour. Elvire lui fait observer que, d’un côté comme de l’autre, elle sera soulagée. Chimène répond qu’elle ne peut pas épouser celui qui a le sang de l’un ou de l’autre sur les mains. Elle souhaite que le combat s’achève sans vainqueur, puis avoue que, faute de mieux, elle veut Rodrigue vainqueur pour ne pas être à don Sanche. Elvire lui reproche son obstination. Chimène aperçoit alors don Sanche.",
+   "citation": "Sans faire aucun des deux ni vaincu ni vainqueur."
+  },
+  {
+   "titre": "Acte V, scène 5 — Don Sanche revient avec l’épée",
+   "resume": "Don Sanche arrive et dit qu’il vient apporter à Chimène une épée. Chimène l’interrompt aussitôt : elle croit que cette épée est teinte du sang de Rodrigue et lui reproche de l’avoir pris en traître. Don Sanche tente d’expliquer, mais elle refuse de l’écouter. Elle dit que sa gloire est en sûreté, son âme au désespoir et sa flamme libre.",
+   "citation": "Mon père est satisfait, cesse de te contraindre."
+  },
+  {
+   "titre": "Acte V, scène 6 — Chimène avoue son amour",
+   "resume": "Chimène déclare au roi qu’elle a aimé Rodrigue et ne peut plus le cacher. Elle lui demande de la dispenser d’épouser don Sanche et de la laisser vivre dans un cloître. Le roi lui apprend que Rodrigue est vivant. Don Sanche raconte qu’il a été désarmé par Rodrigue, qui l’a chargé de porter l’épée au roi. Le roi invite Chimène à ne plus rougir de son amour et à obéir à son ordre.",
+   "citation": "Chimène, sors d’erreur, ton amant n’est pas mort,"
+  },
+  {
+   "titre": "Acte V, scène 7 — Le roi diffère le mariage",
+   "resume": "L’Infante amène Rodrigue à Chimène. Il s’agenouille devant elle et offre sa tête une dernière fois. Chimène lui demande de se relever et avoue qu’elle ne peut pas le haïr, mais s’interroge sur la justice d’un mariage qui la livre au meurtrier de son père. Le roi décide qu’elle prendra un an pour sécher ses larmes. Rodrigue partira porter la guerre chez les Maures et reviendra plus digne d’elle.",
+   "citation": "Laisse faire le temps, ta vaillance et ton roi."
+  }
+ ],
+ "personnages_intro": "Les personnages du Cid sont des nobles de la cour de Castille, réunis à Séville. Trois rôles portent l’action : Rodrigue, Chimène et le roi. Autour d’eux, le comte et don Diègue lancent la querelle, l’Infante et don Sanche compliquent l’intrigue amoureuse, et les confidentes et les seigneurs font circuler les nouvelles.",
+ "personnages": [
+  {
+   "nom": "Don Rodrigue",
+   "role": "amant de Chimène, fils de don Diègue, futur Cid",
+   "description": "Rodrigue est un jeune noble qui n’a encore jamais combattu au début de la pièce. Il aime Chimène et en est aimé, jusqu’à ce que le soufflet reçu par son père le force à choisir entre elle et l’honneur de sa famille. Ses stances de l’acte I, scène 6, montrent un homme qui pèse chaque terme du dilemme avant de trancher : il doit tout à son père avant de le devoir à sa maîtresse. Il tue le comte, offre ensuite sa tête à Chimène, puis sauve la ville des Maures et reçoit le nom de Cid. Sa grandeur tient à une double fidélité : à son père et à celle qu’il aime, au point d’être prêt à mourir sans se défendre. Il apparaît à la fois comme un fils obéissant, un amant sincère et un chef de guerre habile.",
+   "citation": "Je dois tout à mon père avant qu’à ma maîtresse"
+  },
+  {
+   "nom": "Chimène",
+   "role": "fille du comte, amante de Rodrigue",
+   "description": "Chimène est la fille de don Gomès. Elle aime Rodrigue et espère l’épouser avec la bénédiction de son père, mais la querelle des deux hommes brise cet espoir. Après la mort du comte, elle poursuit Rodrigue devant le roi, tout en avouant à Elvire qu’elle l’adore. Elle sait que son devoir exige la mort du meurtrier, et que cette mort lui coûterait la vie. Elle repousse l’offre de Rodrigue, refuse de le punir de sa main, écarte le conseil de l’Infante qui lui demande de renoncer, puis réclame un duel. Quand elle croit Rodrigue mort, son désespoir éclate devant le roi. Son personnage montre que le devoir peut être plus fort que l’amour sans le détruire : elle garde son honneur jusqu’au bout et ne cède qu’à l’ordre du roi.",
+   "citation": "Va, je ne te hais point."
+  },
+  {
+   "nom": "Le Comte, don Gomès",
+   "role": "comte de Gormas, père de Chimène",
+   "description": "Le comte est le plus grand guerrier de Castille. Il se vante d’être le rempart de la Castille, et c’est son orgueil qui déclenche la tragédie : quand le roi choisit don Diègue comme gouverneur du prince, il se sent humilié et gifle son rival. Il approuve pourtant l’amour de Chimène et de Rodrigue, et admire le courage du jeune homme au moment de se battre contre lui. Il refuse de s’excuser devant don Arias parce qu’un tel acte lui paraît contraire à son honneur. Sa mort dans le duel de l’acte II, qui a lieu hors scène, rend Rodrigue meurtrier et fait de Chimène la fille d’un mort à venger. Le comte incarne un honneur féodal arrogant, qui se place au-dessus du roi.",
+   "citation": "Qui ne craint point la mort ne craint point les menaces."
+  },
+  {
+   "nom": "Don Diègue",
+   "role": "père de Rodrigue, gouverneur du prince",
+   "description": "Don Diègue est un vieux chef de guerre à qui le roi accorde la charge de gouverneur du prince de Castille. Il ne peut défendre lui-même son honneur après le soufflet du comte, car son bras est trop faible, et il confie sa vengeance à son fils. Il lui demande s’il a du cœur et n’indique le nom de l’offenseur qu’à la fin, comme pour mesurer son courage. Il l’encourage ensuite à faire passer l’honneur avant l’amour, puis à diriger la troupe qui sauve Séville. Devant le roi, il propose de mourir à la place de son fils. Son rôle montre que la transmission de l’honneur entre générations est une valeur centrale, mais elle exige un sacrifice du fils.",
+   "citation": "Rodrigue, as-tu du cœur ?"
+  },
+  {
+   "nom": "Don Fernand",
+   "role": "premier roi de Castille",
+   "description": "Don Fernand est le roi de Castille, installé à Séville pour surveiller les Maures. Il apparaît d’abord comme l’arbitre de la querelle : il envoie don Arias au comte, puis ordonne son arrestation. Il affirme qu’un roi doit veiller sur le sang de ses sujets et agir en roi plutôt qu’en soldat. Il rend ensuite hommage à Rodrigue en lui donnant le titre de Cid. Il met aussi Chimène à l’épreuve en annonçant la mort de Rodrigue pour vérifier son amour. À la fin, il ne tranche pas la question du mariage : il laisse le temps d’un an et la guerre contre les Maures arranger les choses. Il représente un pouvoir sage et prudent, mais qui compte sur la valeur de ses sujets.",
+   "citation": "Vous parlez en soldat ; je dois agir en roi ;"
+  },
+  {
+   "nom": "L’Infante, doña Urraque",
+   "role": "fille du roi",
+   "description": "L’Infante est la fille du roi. Elle aime Rodrigue en secret mais ne peut pas l’épouser, car son rang lui interdit de s’unir à un simple gentilhomme. Pour étouffer cet amour, elle a poussé Chimène vers lui. Chacune de ses apparitions révèle son conflit intérieur entre amour et rang. Elle se réjouit un instant de la querelle des pères parce qu’elle sépare Rodrigue de Chimène, puis se reprend. À l’acte IV, elle tente de convaincre Chimène d’épargner la vie de Rodrigue au nom du bien public. À l’acte V, elle renonce enfin et conduit elle-même Rodrigue à Chimène. Son personnage est le contrepoint des deux héros : elle aussi sacrifie son amour à son devoir, mais elle y met moins d’éclat.",
+   "citation": "Ma plus douce espérance est de perdre l’espoir."
+  },
+  {
+   "nom": "Don Sanche",
+   "role": "amoureux de Chimène",
+   "description": "Don Sanche est un jeune gentilhomme qui aime Chimène, rival de Rodrigue. Il plaide pour le comte devant le roi, puis offre son épée à Chimène pour punir le meurtrier. Il devient son champion dans le duel de l’acte V, où il est vaincu. Rodrigue l’épargne et le charge de porter son épée à Chimène, ce qui provoque un malentendu : elle croit que Rodrigue est mort. Don Sanche accepte sa défaite avec élégance et dit qu’il aime encore sa défaite parce qu’elle sert l’amour de Chimène et de Rodrigue. Il joue le rôle du rival loyal, qui permet au dénouement de se faire sans violence.",
+   "citation": "Perdant infiniment, j’aime encor ma défaite,"
+  },
+  {
+   "nom": "Don Arias",
+   "role": "gentilhomme castillan, messager du roi",
+   "description": "Don Arias est un seigneur de la cour qui sert le roi comme messager et conseiller. À l’acte II, il essaie de convaincre le comte de se soumettre et de présenter des excuses à don Diègue. Il lui rappelle qu’un sujet ne peut jamais rien exiger de son souverain et que le roi veut être obéi. Après l’échec de cette médiation, il rend compte au roi. Il participe ensuite aux scènes de justice des actes IV et V et reçoit la mission d’arbitrer le duel de don Sanche et de Rodrigue. Son rôle est celui d’un porte-parole de l’autorité royale, de sang-froid, qui s’oppose à l’emportement du comte.",
+   "citation": "Que qui sert bien son roi ne fait que son devoir."
+  },
+  {
+   "nom": "Don Alonse",
+   "role": "gentilhomme castillan",
+   "description": "Don Alonse est un gentilhomme de la cour, qui joue surtout un rôle de messager. À la scène 7 de l’acte II, il annonce au roi que le comte est mort et que Chimène vient demander justice. À l’acte IV, il annonce de nouveau l’arrivée de Chimène, juste avant que le roi renvoie Rodrigue. Il apparaît aussi dans les grandes scènes d’audience devant le roi, aux côtés de don Arias et de don Sanche. Il ne prend pas parti : il fait avancer l’action en apportant les nouvelles à point nommé.",
+   "citation": "Sire, le comte est mort :"
+  },
+  {
+   "nom": "Léonor",
+   "role": "gouvernante de l’Infante",
+   "description": "Léonor est la gouvernante de l’Infante et sa confidente. Elle l’écoute lui avouer son amour pour Rodrigue à l’acte I, puis lui rappelle de quel sang elle est née : une princesse ne peut aimer un simple cavalier. Elle blâme d’abord la passion de sa maîtresse, puis la plaint. Aux actes II et V, elle est le témoin des hésitations de l’Infante et lui apporte des remarques lucides, par exemple quand elle observe que Chimène choisit un adversaire peu redoutable pour Rodrigue. Elle représente la voix de la raison et du rang, que l’Infante entend sans toujours suivre.",
+   "citation": "Vous souvient-il encor de qui vous êtes fille ?"
+  },
+  {
+   "nom": "Elvire",
+   "role": "gouvernante de Chimène",
+   "description": "Elvire est la gouvernante de Chimène et sa confidente. Elle ouvre la pièce en rapportant les paroles du comte sur Rodrigue, et c’est elle qui accueille Rodrigue chez Chimène à l’acte III. Elle lui conseille de fuir, puis le cache. Elle écoute ensuite les confidences de Chimène, s’étonne qu’elle aime encore le meurtrier de son père, et lui conseille de renoncer à le poursuivre. Au dernier acte, elle lui reproche son obstination et lui prédit que le ciel finira par donner don Sanche pour époux à celle qui refuse le bonheur. Elle apporte aussi à Chimène les nouvelles de la victoire de Rodrigue. Elle joue le rôle d’une voix de bon sens, qui oppose le devoir à l’amour sans y croire.",
+   "citation": "Il vous prive d’un père, et vous l’aimez encore !"
+  },
+  {
+   "nom": "Le Page",
+   "role": "serviteur de l’Infante",
+   "description": "Le Page est un jeune serviteur de l’Infante. Il apparaît à l’acte I, scène 2, où elle l’envoie chercher Chimène, puis annonce son arrivée. À l’acte II, scène 4, il est envoyé chercher Rodrigue et revient avec la nouvelle que Rodrigue et le comte sont sortis seuls du palais en se querellant à voix basse. Cette annonce suffit à faire comprendre à Chimène qu’un duel se prépare. Le personnage n’a que quelques vers, mais il fait avancer l’action sans interrompre le rythme.",
+   "citation": "Seuls, et qui semblaient tout bas se quereller."
+  }
+ ],
+ "analyse_intro": "Corneille construit Le Cid sur un conflit : chaque héros doit choisir entre ce que lui demande son sang et ce que lui dit son cœur. Les questions ci-dessous suivent celles que posent le plus souvent les élèves, et chaque réponse s’appuie sur des vers précis.",
+ "themes": [
+  {
+   "titre": "Comment Corneille oppose-t-il l’honneur et l’amour dans Le Cid ?",
+   "texte": [
+    "L’honneur est ce qui rend un noble digne de son rang : on le gagne par la valeur et on le perd par un affront non vengé. Dans Le Cid, ce principe l’emporte sur l’amour dès le début. Don Diègue le résume à son fils : « L’amour n’est qu’un plaisir, l’honneur est un devoir. » (acte III, scène 6). Rodrigue en tire la conséquence dans ses stances : il choisit de venger son père et de perdre Chimène, car il ne peut pas aimer en étant indigne.",
+    "Mais Corneille ne fait pas de l’amour un sentiment faible. Chimène et Rodrigue aiment d’autant plus qu’ils agissent selon leur honneur. Rodrigue explique à Chimène qu’« un homme sans honneur ne te méritait pas », et Chimène répond que sa vengeance doit répondre à celle de Rodrigue : « Tu t’es, en m’offensant, montré digne de moi ; / Je me dois, par ta mort, montrer digne de toi. » (acte III, scène 4). Chacun aime l’autre pour le courage avec lequel il suit son devoir, et ce devoir les sépare. Cette logique crée une tension qui anime toute la pièce : l’honneur n’est pas un obstacle venu de l’extérieur, il fait partie de ce qu’ils aiment l’un chez l’autre."
+   ],
+   "citations": [
+    "L’amour n’est qu’un plaisir, l’honneur est un devoir.",
+    "Tu t’es, en m’offensant, montré digne de moi ; / Je me dois, par ta mort, montrer digne de toi."
+   ]
+  },
+  {
+   "titre": "Qu’est-ce que le dilemme cornélien dans Le Cid ?",
+   "texte": [
+    "On appelle dilemme cornélien un choix entre deux devoirs ou deux sentiments qui s’opposent, et dont aucun ne peut être sacrifié sans douleur. Le Cid en offre l’exemple le plus connu. Rodrigue le formule dès la scène 6 de l’acte I : « Il faut venger un père, et perdre une maîtresse : / L’un m’anime le cœur, l’autre retient mon bras. » Les stances montrent l’hésitation par l’alternance de questions et de constats, puis la décision se prend dans les derniers vers.",
+    "Chimène connaît le même déchirement. Elle ne peut pas laisser sans vengeance la mort de son père, mais elle ne peut pas souhaiter la mort de celui qu’elle aime. Elle avoue à Elvire : « Je demande sa tête, et crains de l’obtenir. » (acte III, scène 3). Le dilemme est donc double et symétrique : chacun des deux héros perd quoi qu’il fasse. Il se résout non par un choix de l’amour contre l’honneur, mais par un choix de l’honneur qui préserve l’amour : Rodrigue venge son père, puis offre sa vie à Chimène ; Chimène poursuit Rodrigue, mais souhaite ne rien pouvoir contre lui.",
+    "Le dénouement garde cette ambiguïté : le roi ne supprime pas le dilemme, il le repousse d’un an."
+   ],
+   "citations": [
+    "Il faut venger un père, et perdre une maîtresse : / L’un m’anime le cœur, l’autre retient mon bras.",
+    "Je demande sa tête, et crains de l’obtenir :"
+   ]
+  },
+  {
+   "titre": "Quel rôle joue le roi dans Le Cid ?",
+   "texte": [
+    "Le roi don Fernand est le garant de la justice et de l’ordre. Quand le comte refuse de s’excuser, il ordonne son arrestation en affirmant : « Vous parlez en soldat ; je dois agir en roi ; » (acte II, scène 6). Il rappelle qu’un roi doit ménager le sang de ses sujets, et non en juger en simple soldat. Dans la même scène, il tient compte d’une menace plus grave, celle des Maures, et ordonne de doubler la garde.",
+    "Pourtant, le roi n’arrive pas à empêcher les événements. Le duel a lieu avant qu’il agisse, et c’est un jeune soldat, Rodrigue, qui sauve la ville alors que le roi s’est contenté de faire doubler la garde. Il rachète cette faiblesse en récompensant Rodrigue et en donnant au Cid sa place dans l’État. À l’acte V, il impose un délai plutôt qu’un verdict. Il affirme que « le temps assez souvent a rendu légitime / Ce qui semblait d’abord ne se pouvoir sans crime ». Le roi reconnaît ainsi que certains conflits dépassent ce que la loi peut résoudre. Son pouvoir passe par la patience et par l’usage habile des talents de ses sujets : il envoie Rodrigue combattre les Maures pour mériter Chimène.",
+    "Corneille, dans l’Examen, reconnaît que le roi agit « plus mollement » qu’on ne le ferait de son temps, et il le justifie par le fait que don Fernand, premier roi de Castille, n’était peut-être pas encore assez absolu sur les grands seigneurs de son royaume."
+   ],
+   "citations": [
+    "Vous parlez en soldat ; je dois agir en roi ;",
+    "Le temps assez souvent a rendu légitime / Ce qui semblait d’abord ne se pouvoir sans crime :"
+   ]
+  },
+  {
+   "titre": "Que dit Le Cid de la jeunesse et de la vieillesse ?",
+   "texte": [
+    "La pièce oppose deux générations. Les vieillards, don Diègue et le comte, vivent de leur gloire passée. Les jeunes, Rodrigue et Chimène, doivent faire leurs preuves. Dans la dispute de l’acte I, le comte moque l’âge de son rival : « Qu’a fait après tout ce grand nombre d’années / Que ne puisse égaler une de mes journées ? » Don Diègue, après le soufflet, déplore sa faiblesse : « Ô rage ! ô désespoir ! ô vieillesse ennemie ! ». Son bras ne peut plus le défendre. Il transmet donc son honneur à son fils.",
+    "Rodrigue montre que la valeur ne dépend pas de l’âge : « Je suis jeune, il est vrai ; mais aux âmes bien nées / La valeur n’attend point le nombre des années. » (acte II, scène 2). Le comte reconnaît lui-même cette valeur, car il voulait faire de lui son gendre, mais il refuse de se battre à armes inégales. Après le duel, don Diègue constate que son fils a fait mieux que lui : « Ton premier coup d’épée égale tous les miens ». Le roi le confirme en l’appelant « généreux héritier d’une illustre famille ».",
+    "La pièce célèbre donc un passage de témoin : les vieillards donnent un nom et un honneur, les jeunes les prolongent par leurs actes."
+   ],
+   "citations": [
+    "Qu’a fait après tout ce grand nombre d’années / Que ne puisse égaler une de mes journées ?",
+    "Ton premier coup d’épée égale tous les miens ;",
+    "Je suis jeune, il est vrai ; mais aux âmes bien nées / La valeur n’attend point le nombre des années."
+   ]
+  },
+  {
+   "titre": "Quel est le style du Cid : vers, stances, récit ?",
+   "texte": [
+    "Le Cid est écrit en alexandrins, le plus souvent à rimes plates, comme la plupart des tragédies classiques. Corneille y introduit pourtant des moments de lyrisme, les stances, c’est-à-dire des strophes de vers de longueurs différentes. Celles de Rodrigue à l’acte I, scène 6, expriment son déchirement. Celles de l’Infante à l’acte V, scène 2, disent son tourment. Dans les deux cas, la forme change pour marquer un temps d’intériorité.",
+    "Corneille alterne aussi les registres. Les scènes de querelle se construisent en répliques d’un seul vers qui se répondent, comme dans l’affrontement de l’acte I, scène 3 : « Qui l’a gagné sur vous l’avait mieux mérité. » Cette technique, la stichomythie, donne un effet de duel verbal avant le duel réel. Le récit de Rodrigue à l’acte IV, scène 3, est au contraire une longue tirade qui rapporte la bataille hors scène, avec des phrases rythmées : « Nous partîmes cinq cents ; mais par un prompt renfort / Nous nous vîmes trois mille en arrivant au port ».",
+    "Enfin, le style joue beaucoup sur les antithèses et sur les formules frappantes : « Ton bras est invaincu, mais non pas invincible. » Ces vers condensent une idée en une image et se retiennent facilement."
+   ],
+   "citations": [
+    "Qui l’a gagné sur vous l’avait mieux mérité.",
+    "Nous partîmes cinq cents ; mais par un prompt renfort / Nous nous vîmes trois mille en arrivant au port,",
+    "Ton bras est invaincu, mais non pas invincible."
+   ]
+  },
+  {
+   "titre": "Le Cid a-t-il une morale ?",
+   "texte": [
+    "La pièce ne se termine pas par une leçon explicite, mais elle propose une idée de la noblesse. Un homme de valeur doit accepter le coût de son honneur, même quand il lui enlève ce qu’il aime. Rodrigue paie ce coût en perdant Chimène, au moins pour un temps. Chimène, elle, accepte de poursuivre un homme qu’elle adore. Leur grandeur vient de cette fidélité qui ne choisit pas la facilité.",
+    "Le roi propose à la fin une autre leçon : le temps répare ce que la loi ne peut pas régler. Il invite Rodrigue à se rendre digne de Chimène par ses exploits, et Chimène à ne plus se reprocher d’aimer. Le dernier vers, « Laisse faire le temps, ta vaillance et ton roi. », résume cette idée : l’action courageuse et la patience valent mieux que la vengeance sans fin.",
+    "Il faut aussi noter que la pièce critique en creux la vengeance par les armes. Le roi dit à l’acte IV que la coutume du duel judiciaire « des meilleurs combattants affaiblit un État ». Corneille montre donc un monde où l’honneur est essentiel, mais où l’intérêt de la patrie peut le dépasser."
+   ],
+   "citations": [
+    "Laisse faire le temps, ta vaillance et ton roi.",
+    "Des meilleurs combattants affaiblit un État ;"
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "texte": "Rodrigue, as-tu du cœur ?",
+   "chapitre": "Acte I, scène 5, Don Diègue",
+   "contexte": "Don Diègue vient d’être giflé par le comte. Il interroge son fils avant de lui nommer l’offenseur. La question teste le courage de Rodrigue, qui répond aussitôt que « tout autre que mon père » l’éprouverait sur l’heure. Elle ouvre le dilemme du héros."
+  },
+  {
+   "texte": "Il faut venger un père, et perdre une maîtresse :",
+   "chapitre": "Acte I, scène 6, Don Rodrigue",
+   "contexte": "Dans ses stances, Rodrigue formule le dilemme : l’honneur exige de tuer le père de Chimène, et cette action lui fera perdre celle qu’il aime. Le vers est tout en antithèses et en symétries, et il résume le conflit de la pièce."
+  },
+  {
+   "texte": "Je suis jeune, il est vrai ; mais aux âmes bien nées / La valeur n’attend point le nombre des années.",
+   "chapitre": "Acte II, scène 2, Don Rodrigue",
+   "contexte": "Rodrigue répond au comte qui doute qu’un si jeune homme puisse l’affronter. La maxime affirme que le courage ne dépend pas de l’âge, et elle est devenue l’une des citations les plus connues de la pièce."
+  },
+  {
+   "texte": "À vaincre sans péril, on triomphe sans gloire.",
+   "chapitre": "Acte II, scène 2, Le Comte",
+   "contexte": "Le comte tente de dissuader Rodrigue en lui disant qu’il gagnerait sans honneur contre un adversaire si jeune. La phrase, sous forme de maxime, reflète un idéal où la gloire se mesure à la difficulté du combat."
+  },
+  {
+   "texte": "Va, je ne te hais point.",
+   "chapitre": "Acte III, scène 4, Chimène",
+   "contexte": "Rodrigue vient de demander à Chimène de le punir. Elle lui répond qu’elle ne peut pas le haïr, malgré ce qu’elle doit à son père. L’aveu est le plus célèbre de la pièce : Rodrigue répond « Tu le dois », et elle réplique « Je ne puis »."
+  },
+  {
+   "texte": "Mon unique souhait est de ne rien pouvoir.",
+   "chapitre": "Acte III, scène 4, Chimène",
+   "contexte": "À la fin de la rencontre, Chimène dit qu’elle fera son possible pour venger son père. Elle souhaite en même temps que cette poursuite échoue. La phrase résume le dilemme de Chimène : elle suit son devoir contre sa volonté."
+  },
+  {
+   "texte": "L’amour n’est qu’un plaisir, l’honneur est un devoir.",
+   "chapitre": "Acte III, scène 6, Don Diègue",
+   "contexte": "Don Diègue console son fils de la perte de Chimène en lui rappelant qu’il y a beaucoup de maîtresses mais un seul honneur. La formule oppose un plaisir changeant à une obligation durable."
+  },
+  {
+   "texte": "Nous partîmes cinq cents ; mais par un prompt renfort / Nous nous vîmes trois mille en arrivant au port,",
+   "chapitre": "Acte IV, scène 3, Don Rodrigue",
+   "contexte": "Rodrigue raconte au roi son combat contre les Maures. Le premier vers frappe par l’opposition entre « cinq cents » et « trois mille » : la troupe grossit à mesure qu’elle avance, entraînée par l’exemple du chef."
+  },
+  {
+   "texte": "Sois désormais le Cid : qu’à ce grand nom tout cède ;",
+   "chapitre": "Acte IV, scène 3, Don Fernand",
+   "contexte": "Le roi donne à Rodrigue le titre que lui ont donné les deux rois maures prisonniers. Le roi précise que Cid veut dire seigneur en leur langue. Le héros devient un nom, presque un symbole."
+  },
+  {
+   "texte": "J’irai sous mes cyprès accabler ses lauriers.",
+   "chapitre": "Acte IV, scène 2, Chimène",
+   "contexte": "Chimène répond à l’Infante qui lui conseille de renoncer à poursuivre le vainqueur des Maures. Le cyprès est l’arbre du deuil et le laurier celui de la victoire : elle compte opposer son deuil à la gloire de Rodrigue."
+  },
+  {
+   "texte": "Sors vainqueur d’un combat dont Chimène est le prix.",
+   "chapitre": "Acte V, scène 1, Chimène",
+   "contexte": "Chimène se laisse échapper cet encouragement quand Rodrigue lui dit qu’il ne compte pas se défendre. Elle rougit aussitôt de cet aveu : elle montre ainsi que son amour reste plus fort que sa colère."
+  },
+  {
+   "texte": "Laisse faire le temps, ta vaillance et ton roi.",
+   "chapitre": "Acte V, scène 7, Don Fernand",
+   "contexte": "Dernier vers de la pièce. Le roi résume la solution qu’il propose à Rodrigue : attendre, combattre, et se fier à lui. Le dénouement reste ouvert, et c’est le temps qui doit trancher le conflit entre l’honneur et l’amour."
+  }
+ ],
+ "explications": [
+  {
+   "slug": "acte-1-scene-6",
+   "titre": "Acte I, scène 6 : les stances de Rodrigue",
+   "extrait": "Don Rodrigue\nPercé jusques au fond du cœur\nD’une atteinte imprévue aussi bien que mortelle,\nMisérable vengeur d’une juste querelle,\nEt malheureux objet d’une injuste rigueur,\nJe demeure immobile, et mon âme abattue\nCède au coup qui me tue.\nSi près de voir mon feu récompensé,\nÔ Dieu, l’étrange peine !\nEn cet affront mon père est l’offensé,\nEt l’offenseur le père de Chimène !\nQue je sens de rudes combats !\nContre mon propre honneur mon amour s’intéresse :\nIl faut venger un père, et perdre une maîtresse :\nL’un m’anime le cœur, l’autre retient mon bras.\nRéduit au triste choix ou de trahir ma flamme,\nOu de vivre en infâme,\nDes deux côtés mon mal est infini.\nÔ Dieu, l’étrange peine !\nFaut-il laisser un affront impuni ?\nFaut-il punir le père de Chimène ?\nPère, maîtresse, honneur, amour,\nNoble et dure contrainte, aimable tyrannie,\nTous mes plaisirs sont morts, ou ma gloire ternie.\nL’un me rend malheureux, l’autre indigne du jour.\nCher et cruel espoir d’une âme généreuse,\nMais ensemble amoureuse,\nDigne ennemi de mon plus grand bonheur,\nFer qui causes ma peine,\nM’es-tu donné pour venger mon honneur ?\nM’es-tu donné pour perdre ma Chimène ?",
+   "situation": "Rodrigue est seul sur scène. Son père vient de lui apprendre que l’homme qui l’a giflé est le père de Chimène. L’extrait comprend les deux premières strophes de ses stances : il y expose le dilemme qui l’écrase, puis interpelle l’épée que son père lui a remise.",
+   "problematique": "Comment la forme des stances traduit-elle le déchirement de Rodrigue entre l’amour et l’honneur ?",
+   "mouvements": [
+    {
+     "titre": "Un coup qui laisse Rodrigue immobile",
+     "lignes": "l. 1 à 10",
+     "analyse": [
+      "La première strophe commence par une phrase suspendue. Pendant quatre vers, le sujet ne dit rien de ce qu’il fait : « Percé jusques au fond du cœur », « Misérable vengeur », « malheureux objet ». Le verbe n’arrive qu’au vers 5, avec « Je demeure immobile ». Cette attente reproduit l’effet du choc : Rodrigue est comme paralysé, et la syntaxe aussi. Les adjectifs montrent la même contradiction. Il est « vengeur d’une juste querelle » mais « objet d’une injuste rigueur » : l’antithèse entre juste et injuste dit que la cause est légitime et que son effet est cruel.",
+      "Le vers 6, « Cède au coup qui me tue », est l’un des vers courts qui rompent le rythme de l’alexandrin. Il ramasse le sens en quelques mots : « coup » désigne le choc moral, et « tue » le fait ressentir comme mortel. Les vers 7 à 10 déroulent ensuite l’histoire : « Si près de voir mon feu récompensé » rappelle que le bonheur était tout proche, et l’exclamation « Ô Dieu, l’étrange peine ! » arrête le récit sur un cri. Les deux derniers vers sont construits en miroir : « mon père est l’offensé » répond à « l’offenseur le père de Chimène ». Les deux pères, le mot « père » revenant deux fois, s’opposent à égalité, et le nom de Chimène vient clore la strophe en position de rime avec « peine »."
+     ]
+    },
+    {
+     "titre": "Le dilemme posé en antithèses",
+     "lignes": "l. 11 à 20",
+     "analyse": [
+      "Au vers 11, Rodrigue passe de la description à l’analyse. « Que je sens de rudes combats ! » compare le conflit intérieur à une bataille, ce qui annonce que le vrai combat de la pièce se livrera d’abord dans le cœur du héros. Les vers suivants énoncent le dilemme avec une rigueur de logicien. « Contre mon propre honneur mon amour s’intéresse » : l’amour prend parti contre l’honneur, comme une personne. Puis la nécessité s’impose avec « Il faut venger un père, et perdre une maîtresse » : la tournure impersonnelle supprime la liberté de choisir, et les deux infinitifs, côte à côte, annoncent que l’un entraîne l’autre.",
+      "Le vers 14, « L’un m’anime le cœur, l’autre retient mon bras », répartit les forces : l’honneur ou l’amour pousse le cœur, l’autre arrête l’action. Les vers 15 à 17 enferment le héros dans une alternative à deux issues, « ou de trahir ma flamme, / Ou de vivre en infâme », et concluent qu’aucune n’est acceptable : « Des deux côtés mon mal est infini. » Enfin deux questions symétriques, « Faut-il laisser un affront impuni ? / Faut-il punir le père de Chimène ? », reprennent la forme de l’interrogation répétée. La seconde, qui nomme Chimène, frappe plus fort que la première. Le refrain « Ô Dieu, l’étrange peine ! », déjà entendu au vers 8, revient au vers 18 : la strophe tourne en rond comme la pensée de Rodrigue."
+     ]
+    },
+    {
+     "titre": "L’apostrophe au fer : une question sans réponse",
+     "lignes": "l. 21 à 30",
+     "analyse": [
+      "La deuxième strophe démarre sur une énumération sans verbe, « Père, maîtresse, honneur, amour », qui rassemble les quatre termes du conflit : les deux premiers mots désignent des personnes, les deux derniers des valeurs, et ils se répondent deux à deux, père et honneur d’un côté, maîtresse et amour de l’autre. Le vers suivant accumule des oxymores : « Noble et dure contrainte, aimable tyrannie ». Ce qui est noble est aussi dur, ce qui est aimable est une tyrannie. Rodrigue ne rejette ni l’un ni l’autre de ses devoirs, il les aime et en souffre. Le vers 24, « L’un me rend malheureux, l’autre indigne du jour », reprend le schéma l’un… l’autre du vers 14 en l’aggravant : choisir l’amour le rendrait indigne de vivre.",
+      "À partir du vers 25, il s’adresse à son épée. L’apostrophe « Cher et cruel espoir d’une âme généreuse, / Mais ensemble amoureuse » rappelle que cette âme est noble (« généreuse ») et pourtant amoureuse, le mot « ensemble » indiquant que les deux qualités coexistent. L’épée est un « digne ennemi de mon plus grand bonheur » : cet autre oxymore montre que l’arme de l’honneur menace Chimène. Les deux derniers vers répètent la même construction, « M’es-tu donné pour venger mon honneur ? / M’es-tu donné pour perdre ma Chimène ? ». Le « ma » possessif ajoute une tendresse que « mon honneur » ne contient pas. L’extrait s’achève donc sur une question à laquelle Rodrigue ne répond pas encore : la forme lyrique permet de dire le trouble avant l’action."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Analysez la phrase « M’es-tu donné pour venger mon honneur ? ». C’est une phrase interrogative totale, construite par inversion du sujet : le pronom « tu », sujet, suit le verbe, avec un trait d’union. Le verbe est à la voix passive, au présent de l’indicatif : es donné associe le verbe être et le participe passé de donner. Le pronom « m’ » est un complément d’attribution (donné à moi). Le sujet « tu » désigne l’épée, à laquelle Rodrigue s’adresse en l’apostrophant : « Fer qui causes ma peine ». Le groupe « pour venger mon honneur » est un groupe infinitif complément circonstanciel de but : il répond à la question : dans quel but ?. Le vers suivant reprend la même structure avec « pour perdre ma Chimène »."
+   ],
+   "conclusion": [
+    "Ces stances font de la forme un moyen d’expression. Les vers courts répètent le choc, les antithèses (juste et injuste, noble et dure, vengeur et objet) montrent un conflit sans issue facile, et les questions parallèles laissent le héros face à son épée, sans réponse. Le nom de Chimène revient à la rime, en écho à « peine », aux vers 10, 20 et 30 : à chaque fois, l’amour reprend la dernière place dans la phrase. La suite de la scène conduit Rodrigue à la décision, mais ce passage est le lieu de l’hésitation, et c’est cette hésitation qui donne du prix à son choix."
+   ],
+   "ouverture": [
+    "Corneille emploie de nouveau des stances dans Polyeucte, où le héros s’adresse aux plaisirs du monde pour s’en détacher. Dans les deux pièces, la strophe lyrique isole un personnage qui parle à lui-même au moment d’une décision grave. Chez Polyeucte, la parole mène à une conversion ; chez Rodrigue, elle montre un homme qui lutte contre ses sentiments avant de trancher."
+   ]
+  },
+  {
+   "slug": "acte-1-scene-3",
+   "titre": "Acte I, scène 3 : la querelle et le soufflet",
+   "extrait": "Le Comte\nCe que je méritais, vous l’avez emporté.\nDon Diègue\nQui l’a gagné sur vous l’avait mieux mérité.\nLe Comte\nQui peut mieux l’exercer en est bien le plus digne.\nDon Diègue\nEn être refusé n’en est pas un bon signe.\nLe Comte\nVous l’avez eu par brigue, étant vieux courtisan.\nDon Diègue\nL’éclat de mes hauts faits fut mon seul partisan.\nLe Comte\nParlons-en mieux, le roi fait honneur à votre âge.\nDon Diègue\nLe roi, quand il en fait, le mesure au courage.\nLe Comte\nEt par là cet honneur n’était dû qu’à mon bras.\nDon Diègue\nQui n’a pu l’obtenir ne le méritait pas.\nLe Comte\nNe le méritait pas ! Moi ?\nDon Diègue\nVous.\nLe Comte\nTon impudence,\nTéméraire vieillard, aura sa récompense.\n(Il lui donne un soufflet.)\nDon Diègue, mettant l’épée à la main\nAchève, et prends ma vie après un tel affront,\nLe premier dont ma race ait vu rougir le front.\nLe Comte\nEt que penses-tu faire avec tant de faiblesse ?\nDon Diègue\nÔ Dieu ! ma force usée en ce besoin me laisse !\nLe Comte\nTon épée est à moi ; mais tu serais trop vain,\nSi ce honteux trophée avait chargé ma main.\nAdieu : fais lire au prince, en dépit de l’envie,\nPour son instruction, l’histoire de ta vie :\nD’un insolent discours ce juste châtiment\nNe lui servira pas d’un petit ornement.",
+   "situation": "Le roi vient de nommer don Diègue gouverneur du prince de Castille, charge que le comte espérait pour lui-même. L’extrait contient la fin de la dispute entre les deux hommes : les répliques s’enchaînent vers par vers, puis le comte donne un soufflet à don Diègue et s’éloigne en le raillant.",
+   "problematique": "Comment Corneille fait-il passer, en quelques vers, d’une querelle de mots à un acte qui rend la vengeance inévitable ?",
+   "mouvements": [
+    {
+     "titre": "Un duel verbal en répliques d’un vers",
+     "lignes": "l. 1 à 12",
+     "analyse": [
+      "L’échange est construit en stichomythie : chaque personnage dispose d’un seul vers, et la réponse prolonge le vers précédent en le retournant. Le comte lance « Ce que je méritais, vous l’avez emporté » et don Diègue renvoie « Qui l’a gagné sur vous l’avait mieux mérité ». Le verbe « mériter » circule d’une bouche à l’autre, mais il change de sens : le comte dit qu’il méritait cette charge, don Diègue que le gagnant la méritait davantage. À la ligne 3, le comte pose une règle (« Qui peut mieux l’exercer en est bien le plus digne ») et don Diègue la retourne en pointant le fait qu’il a été refusé : « En être refusé n’en est pas un bon signe ». La rime digne et signe renforce ce jeu de miroir.",
+      "Puis le ton monte. « Vous l’avez eu par brigue, étant vieux courtisan » accuse don Diègue d’avoir gagné par intrigue. La réponse « L’éclat de mes hauts faits fut mon seul partisan » rejette l’accusation en faisant de ses exploits son seul soutien. À la ligne 7, le comte met en avant l’âge : « le roi fait honneur à votre âge ». Don Diègue lui oppose le courage : le roi « le mesure au courage ». À partir de la ligne 9, les arguments prennent la forme de maximes : « Et par là cet honneur n’était dû qu’à mon bras », puis « Qui n’a pu l’obtenir ne le méritait pas ». Cette dernière phrase, énoncée en termes généraux, vise le comte sans le nommer. L’échange s’achève sur deux mots : « Ne le méritait pas ! Moi ? » et « Vous. ». Le vers coupé en deux voix et le monosyllabe final donnent un effet de claque verbale avant la claque réelle."
+     ]
+    },
+    {
+     "titre": "Le soufflet : de la parole au geste",
+     "lignes": "l. 13 à 18",
+     "analyse": [
+      "À la ligne 13, le comte quitte le « vous » pour le « tu » : « Ton impudence, / Téméraire vieillard, aura sa récompense. » Ce changement marque le mépris, car le tutoiement traite don Diègue en inférieur. L’expression « téméraire vieillard » accole deux mots qui ne vont pas ensemble, puisque la témérité est d’ordinaire celle d’un jeune homme, ce qui accentue l’insulte. Le mot « récompense », au sens de punition, est ironique. La phrase s’étale sur deux vers avec un rejet, « Téméraire vieillard » en début de vers, qui retarde le sujet de la menace et la rend plus violente quand elle tombe.",
+      "La didascalie « (Il lui donne un soufflet.) », à la ligne 15, est le moment d’action central de l’extrait. Corneille choisit de montrer le geste sur scène, alors qu’il cache plus tard la mort du comte : il explique, dans l’Examen, que l’indignité d’un affront fait à un vieillard jette les spectateurs dans le parti de l’offensé. La didascalie « Don Diègue, mettant l’épée à la main » montre qu’il tire son arme. Sa réaction se lit aux lignes 17 et 18. L’impératif « Achève » demande au comte de le tuer plutôt que de le laisser humilié. Les mots « un tel affront » désignent la honte reçue, et l’image « rougir le front » évoque le sang qui monte au visage. L’affront n’est pas seulement personnel : il touche « ma race », c’est-à-dire toute la famille, et c’est pourquoi Rodrigue devra le laver."
+     ]
+    },
+    {
+     "titre": "Le vieillard désarmé et la leçon cruelle du comte",
+     "lignes": "l. 19 à 26",
+     "analyse": [
+      "À la ligne 19, le comte pose une question qui humilie : « Et que penses-tu faire avec tant de faiblesse ? » La structure, interrogation et complément « avec tant de faiblesse », fait de l’âge un défaut. La réplique de don Diègue, « Ô Dieu ! ma force usée en ce besoin me laisse ! », est une plainte où le complément « ma force usée en ce besoin » précède le verbe : le verbe « me laisse » arrive à la fin, comme l’abandon qu’il décrit. Le mot « besoin » désigne l’instant où il aurait fallu être fort. Le héros vaincu n’a plus que des exclamations.",
+      "Les dernières lignes sont les plus cruelles. Le comte annonce qu’il garde l’épée mais sans l’emporter : « Ton épée est à moi ; mais tu serais trop vain, / Si ce honteux trophée avait chargé ma main. » Il dit qu’un tel objet serait honteux, c’est une façon de dire que son adversaire ne vaut pas la peine d’un trophée. Puis il reprend les paroles mêmes de don Diègue, prononcées plus haut dans la scène : « fais lire au prince, en dépit de l’envie, / Pour son instruction, l’histoire de ta vie ». Don Diègue avait proposé de faire lire au prince l’histoire de sa vie pour l’instruire ; le comte lui renvoie l’idée en ajoutant que cet épisode fera partie de l’histoire. Les deux derniers vers, avec la litote « Ne lui servira pas d’un petit ornement », annoncent ironiquement que la leçon sera grande."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Analysez la phrase « Qui n’a pu l’obtenir ne le méritait pas ». Le groupe « Qui n’a pu l’obtenir » est une proposition subordonnée relative sans antécédent : le pronom « qui » est le sujet de « a pu », et toute la proposition est le sujet du verbe principal « ne le méritait pas ». Dans cette relative, le verbe « a pu » est nié par « ne » seul, usage classique où « pas » peut manquer avec « pouvoir ». L’infinitif « obtenir » a pour complément d’objet le pronom « l’ », qui renvoie à « cet honneur » du vers précédent. Dans la principale, la négation ne… pas entoure le verbe, et « le » reprend le même nom. L’imparfait « méritait » donne à la sentence une valeur générale : c’est un jugement qui vaut pour tous les cas."
+   ],
+   "conclusion": [
+    "En vingt-six lignes, la scène fait basculer la pièce. La stichomythie montre deux hommes qui se renvoient les mêmes mots jusqu’à ce que les mots ne suffisent plus ; le soufflet transforme un désaccord politique en affront de famille. Le comte, en reprenant les paroles de don Diègue, ajoute une humiliation à la violence. Le public retient surtout l’image du vieux guerrier sans force, ce qui explique que Rodrigue, au début de la scène suivante, n’ait plus à débattre : la vengeance devient une obligation."
+   ],
+   "ouverture": [
+    "Une querelle entre deux hommes qui sépare leurs enfants amoureux se retrouve dans Roméo et Juliette de Shakespeare, où la haine de deux familles rend impossible l’union des deux jeunes gens. Chez Corneille, l’affront est lavé par un duel, qui fait du fils un héros ; chez Shakespeare, la querelle s’achève par la mort des deux amants. La même situation de départ conduit donc à deux issues très différentes."
+   ]
+  },
+  {
+   "slug": "acte-3-scene-4",
+   "titre": "Acte III, scène 4 : Rodrigue et Chimène face à face",
+   "extrait": "Chimène\nVa, je suis ta partie, et non pas ton bourreau.\nSi tu m’offres ta tête, est-ce à moi de la prendre ?\nJe la dois attaquer, mais tu dois la défendre ;\nC’est d’un autre que toi qu’il me faut l’obtenir,\nEt je dois te poursuivre, et non pas te punir.\nDon Rodrigue\nDe quoi qu’en ma faveur notre amour t’entretienne,\nTa générosité doit répondre à la mienne ;\nEt pour venger un père emprunter d’autres bras,\nMa Chimène, crois-moi, c’est n’y répondre pas :\nMa main seule du mien a su venger l’offense,\nTa main seule du tien doit prendre la vengeance.\nChimène\nCruel ! à quel propos sur ce point t’obstiner ?\nTu t’es vengé sans aide, et tu m’en veux donner !\nJe suivrai ton exemple, et j’ai trop de courage\nPour souffrir qu’avec toi ma gloire se partage.\nMon père et mon honneur ne veulent rien devoir\nAux traits de ton amour ni de ton désespoir.\nDon Rodrigue\nRigoureux point d’honneur ! hélas ! quoi que je fasse,\nNe pourrai-je à la fin obtenir cette grâce ?\nAu nom d’un père mort, ou de notre amitié,\nPunis-moi par vengeance, ou du moins par pitié.\nTon malheureux amant aura bien moins de peine\nÀ mourir par ta main qu’à vivre avec ta haine.\nChimène\nVa, je ne te hais point.\nDon Rodrigue\nTu le dois.\nChimène\nJe ne puis.",
+   "situation": "Rodrigue a tué le comte, père de Chimène. Il vient chez elle lui offrir sa vie. L’extrait montre Chimène, qui se dit sa partie et non son bourreau, puis un échange où chacun refuse de laisser l’autre manquer à son honneur, et enfin la supplication de Rodrigue suivie de l’aveu de Chimène.",
+   "problematique": "Comment Corneille transforme-t-il la rencontre de deux amants que l’honneur sépare en une rivalité de grandeur d’âme ?",
+   "mouvements": [
+    {
+     "titre": "Chimène se définit comme partie, non comme bourreau",
+     "lignes": "l. 1 à 5",
+     "analyse": [
+      "Chimène répond à l’offre de Rodrigue en employant le vocabulaire de la justice : elle est sa « partie », c’est-à-dire celle qui poursuit, et non son « bourreau », celui qui exécute. Cette antithèse définit son rôle. Elle fera tout pour obtenir la condamnation du meurtrier de son père, mais elle ne lèvera pas elle-même l’épée. Le vers 2 est une question rhétorique : « Si tu m’offres ta tête, est-ce à moi de la prendre ? » La réponse attendue est non. Le vers 3, « Je la dois attaquer, mais tu dois la défendre », repose sur un parallélisme : chacun a un devoir (dois… dois) qui contredit l’autre, le sien étant d’accuser, celui de Rodrigue de se protéger.",
+      "Les vers 4 et 5 précisent la procédure : elle compte obtenir sa mort d’un autre que lui, par le roi ou par un champion, et elle redit le verbe « poursuivre », employé au sens judiciaire, puis le nie par « non pas te punir ». Le champ lexical du devoir (« dois », « il me faut ») revient dans chaque vers. Il montre que Chimène se retranche derrière une règle pour ne pas céder à son sentiment. Elle parle en juriste, mais l’on devine qu’elle cherche à retarder une exécution qu’elle ne souhaite pas. L’interjection « Va » qui ouvre le premier vers adoucit déjà l’accusation, avant de revenir au vers 24."
+     ]
+    },
+    {
+     "titre": "Une surenchère de générosité",
+     "lignes": "l. 6 à 17",
+     "analyse": [
+      "Rodrigue répond en reprenant les mots mêmes de Chimène. Un peu plus haut dans la scène, elle avait dit « De quoi qu’en ta faveur notre amour m’entretienne, / Ma générosité doit répondre à la tienne ». Il lui renvoie ce couple de vers en échangeant les pronoms : « De quoi qu’en ma faveur notre amour t’entretienne, / Ta générosité doit répondre à la mienne ». Le mot « générosité » désigne ici la grandeur d’âme qui pousse à ne jamais déchoir. Le miroir entre les deux répliques souligne que les deux amants parlent le même langage de l’honneur. Rodrigue ajoute que prendre « d’autres bras » pour venger son père serait trahir cette générosité. Les vers 10 et 11 sont construits en parallèle : « Ma main seule du mien a su venger l’offense, / Ta main seule du tien doit prendre la vengeance. » Les possessifs « ma » et « ta », « du mien » et « du tien », placent les deux pères face à face.",
+      "Chimène réagit par une exclamation, « Cruel ! », puis retourne l’argument : « Tu t’es vengé sans aide, et tu m’en veux donner ! » Elle s’étonne qu’il lui offre une aide, sa propre tête, alors qu’il a agi seul. Elle affirme qu’elle suivra son exemple, parce que partager sa gloire serait indigne. Les vers 16 et 17 personnifient son « père » et son « honneur », qui « ne veulent rien devoir / Aux traits de ton amour ni de ton désespoir ». Le mot « devoir » est pris dans un sens nouveau : être redevable. Les « traits » sont ceux de l’amour, flèches de la tradition poétique. Chimène refuse que son amour pour Rodrigue lui serve de prétexte pour manquer à son devoir."
+     ]
+    },
+    {
+     "titre": "La supplication de Rodrigue et l’aveu de Chimène",
+     "lignes": "l. 18 à 26",
+     "analyse": [
+      "Rodrigue change de ton. « Rigoureux point d’honneur ! hélas ! » exprime à la fois la révolte contre le code qui les accable et la lassitude. L’antithèse du vers 21, « Punis-moi par vengeance, ou du moins par pitié », propose une alternative où la vengeance est à peine meilleure que la pitié. Rodrigue supplie, lui qui n’a pas flanché devant le comte. Le vers 22 le désigne comme « ton malheureux amant », ce qui rappelle l’amour au moment où l’on parle de mort. Le vers 23, « À mourir par ta main qu’à vivre avec ta haine », oppose les deux infinitifs « mourir » et « vivre » : mourir par la main de Chimène est une douceur à côté de vivre haï d’elle.",
+      "Le dernier mouvement est le plus célèbre. Un seul alexandrin est partagé entre deux voix : « Va, je ne te hais point. […] Tu le dois. […] Je ne puis. » Chimène emploie une litote : « je ne te hais point » dit moins que je t’aime, ce qui lui permet d’avouer sans quitter son rôle. Rodrigue lui répond « Tu le dois », comme si c’était lui qui rappelait les règles de l’honneur. La réplique finale, « Je ne puis », oppose le verbe pouvoir au verbe devoir. Toute la pièce tient dans ces deux mots : ce que l’on doit faire et ce que l’on peut faire ne coïncident plus. L’aveu est d’autant plus fort qu’il est arraché dans la brièveté, après de longues tirades."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Analysez la phrase « Si tu m’offres ta tête, est-ce à moi de la prendre ? ». Elle se compose de deux propositions. « Si tu m’offres ta tête » est une proposition subordonnée conjonctive circonstancielle de condition, introduite par « si » et au présent de l’indicatif. La principale est « est-ce à moi de la prendre ? » : c’est une interrogative totale, formée avec la tournure c’est à… de suivie d’un infinitif. Le pronom « la » reprend « ta tête », et il est le complément d’objet de l’infinitif « prendre ». Dans la subordonnée, « m’ » est complément d’attribution et « ta tête » complément d’objet direct. La phrase pose une condition réelle et en tire une question rhétorique dont la réponse est non."
+   ],
+   "conclusion": [
+    "Cette scène est célèbre parce que les deux héros s’opposent sans jamais devenir ennemis. Chacun refuse de laisser l’autre manquer à son honneur, ce qui crée une rivalité dont l’amour sort grandi. La scène alterne tirades et répliques brèves : les premières donnent à chacun le temps d’argumenter, les secondes rendent visibles l’émotion. L’aveu « Va, je ne te hais point » ne règle rien, puisque Chimène continue de poursuivre Rodrigue, mais il garantit que la poursuite ne sera pas une haine."
+   ],
+   "ouverture": [
+    "Dans Horace, composé quelques années plus tard, Corneille reprend le conflit entre l’amour et le devoir : Curiace, fiancé de Camille, doit combattre son beau-frère Horace, frère de Camille, pour décider d’une guerre entre deux cités. Comme Chimène et Rodrigue, ces personnages doivent choisir leur camp contre leur affection. La différence tient à l’enjeu : la patrie remplace ici la querelle de familles."
+   ]
+  },
+  {
+   "slug": "acte-4-scene-3",
+   "titre": "Acte IV, scène 3 : le récit du combat contre les Maures",
+   "extrait": "Don Rodrigue\nSous moi donc cette troupe s’avance,\nEt porte sur le front une mâle assurance.\nNous partîmes cinq cents ; mais par un prompt renfort\nNous nous vîmes trois mille en arrivant au port,\nTant, à nous voir marcher avec un tel visage,\nLes plus épouvantés reprenaient de courage !\nJ’en cache les deux tiers, aussitôt qu’arrivés,\nDans le fond des vaisseaux qui lors furent trouvés ;\nLe reste, dont le nombre augmentait à toute heure,\nBrûlant d’impatience autour de moi demeure,\nSe couche contre terre, et sans faire aucun bruit,\nPasse une bonne part d’une si belle nuit.\nPar mon commandement la garde en fait de même,\nEt se tenant cachée, aide à mon stratagème ;\nEt je feins hardiment d’avoir reçu de vous\nL’ordre qu’on me voit suivre et que je donne à tous.\nCette obscure clarté qui tombe des étoiles\nEnfin avec le flux nous fait voir trente voiles ;\nL’onde s’enfle dessous, et d’un commun effort\nLes Mores et la mer montent jusques au port.\nOn les laisse passer ; tout leur paraît tranquille ;\nPoint de soldats au port, point aux murs de la ville.\nNotre profond silence abusant leurs esprits,\nIls n’osent plus douter de nous avoir surpris ;\nIls abordent sans peur, ils ancrent, ils descendent,\nEt courent se livrer aux mains qui les attendent.\nNous nous levons alors, et tous en même temps\nPoussons jusques au ciel mille cris éclatants.\nLes nôtres, à ces cris, de nos vaisseaux répondent ;\nIls paraissent armés, les Mores se confondent,",
+   "situation": "Rodrigue vient de recevoir du roi le nom de Cid. Le roi lui demande de raconter la bataille qui a sauvé la ville. L’extrait est le début du récit : Rodrigue rassemble sa troupe, la cache près du port, laisse entrer les vaisseaux ennemis, puis donne le signal de l’attaque.",
+   "problematique": "Comment le récit de Rodrigue fait-il d’une ruse militaire la preuve de son courage et de son sens de l’initiative ?",
+   "mouvements": [
+    {
+     "titre": "Une troupe qui grossit et se cache",
+     "lignes": "l. 1 à 16",
+     "analyse": [
+      "Les deux premières lignes annoncent la marche de la troupe : « Sous moi donc cette troupe s’avance, / Et porte sur le front une mâle assurance. » L’assurance est visible sur les visages. Les lignes 3 et 4 donnent les chiffres : « Nous partîmes cinq cents ; mais par un prompt renfort / Nous nous vîmes trois mille en arrivant au port, » L’opposition entre « cinq cents » et « trois mille » donne l’impression d’une troupe qui grandit à mesure qu’elle avance. Corneille ne détaille pas ce renfort, il le rattache à l’effet produit par la troupe elle-même : « à nous voir marcher avec un tel visage, / Les plus épouvantés reprenaient de courage ». Le courage se communique par l’exemple. Les temps verbaux marquent un changement : le passé simple (« partîmes », « vîmes ») résume l’événement, puis l’imparfait (« reprenaient ») décrit un état.",
+      "À partir de la ligne 7, le récit passe au présent : « J’en cache les deux tiers », « Le reste […] demeure », « Se couche », « Passe ». Ce présent de narration fait revivre la scène au roi comme si elle se déroulait sous ses yeux. Le pronom « je » apparaît pour la première fois dans l’extrait : Rodrigue explique que c’est lui qui organise le piège. Les lignes 11 et 12, « Se couche contre terre, et sans faire aucun bruit, / Passe une bonne part d’une si belle nuit », mettent en valeur le silence, et le complément « si belle nuit » donne à l’obscurité un air de complicité. À la ligne 14, le mot « stratagème » nomme la ruse. À la ligne 15, Rodrigue avoue : « je feins hardiment d’avoir reçu de vous / L’ordre qu’on me voit suivre ». Franchise et audace se mêlent : il reconnaît devant le roi qu’il a prétendu agir en son nom."
+     ]
+    },
+    {
+     "titre": "L’attente et le piège",
+     "lignes": "l. 17 à 24",
+     "analyse": [
+      "La ligne 17, « Cette obscure clarté qui tombe des étoiles », est l’une des formules les plus connues du Cid. L’oxymore « obscure clarté » décrit la lumière faible des étoiles, qui éclaire sans éclairer vraiment et suffit à voir arriver l’ennemi. Au vers suivant, « le flux » désigne la marée montante, et « trente voiles » est une synecdoque : les voiles représentent les vaisseaux. La ligne 20 associe deux sujets très différents dans une seule phrase : « Les Mores et la mer montent jusques au port ». La mer apparaît comme l’alliée des assaillants, elle les porte vers le piège, et la construction rapproche l’élément naturel de l’armée.",
+      "Les lignes 21 et 22 adoptent le point de vue des Maures : « On les laisse passer ; tout leur paraît tranquille ; / Point de soldats au port, point aux murs de la ville. » Les deux négations parallèles forment une phrase sans verbe, comme si le décor lui-même était vide. Le contraste entre ce que voient les Maures et la réalité fait la force du récit. Les lignes 23 et 24 poussent l’ironie : « Notre profond silence abusant leurs esprits, / Ils n’osent plus douter de nous avoir surpris ». Les assaillants se croient auteurs d’une surprise, alors qu’ils sont les victimes d’une autre. Le silence, qui paraissait un vide, est en réalité l’arme principale."
+     ]
+    },
+    {
+     "titre": "Le retournement",
+     "lignes": "l. 25 à 30",
+     "analyse": [
+      "La ligne 25, « Ils abordent sans peur, ils ancrent, ils descendent », accumule trois verbes sans conjonction (asyndète), avec le même sujet « ils » : les gestes se suivent, chacun un peu plus engagé que le précédent. La ligne 26, « Et courent se livrer aux mains qui les attendent », annonce le piège en jouant sur le sens de « se livrer » : ils croient piller, mais ils se rendent à leurs adversaires sans le savoir. « Mains » désigne par métonymie les soldats cachés.",
+      "Le basculement se fait à la ligne 27, avec le changement de sujet : on passe de « ils » à « nous » et l’adverbe « alors » marque le moment décisif. « Nous nous levons alors, et tous en même temps / Poussons jusques au ciel mille cris éclatants » insiste sur la simultanéité (« tous en même temps ») et sur l’éclat sonore, puisque le silence qui précède donne tout son poids au cri. L’hyperbole « jusques au ciel » donne au bruit une dimension immense. Les lignes 29 et 30 font entendre l’écho : « Les nôtres, à ces cris, de nos vaisseaux répondent ; / Ils paraissent armés, les Mores se confondent ». Les propositions deviennent plus courtes et plus rapides, et le verbe « se confondent » dit la désorganisation des Maures. Le combat n’est pas montré sur la scène, mais le récit le fait voir : ce récit remplace une action impossible à représenter."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Analysez la phrase « Nous nous vîmes trois mille en arrivant au port ». Le verbe « vîmes » est au passé simple de l’indicatif, à la première personne du pluriel ; c’est le verbe pronominal « se voir », employé au sens réfléchi. Le premier « nous » est le sujet, le second « nous » est le complément d’objet direct. Le groupe « trois mille » est un attribut du complément d’objet : il indique ce qu’on voit être. Enfin « en arrivant au port » est un gérondif, qui exprime une action simultanée à celle du verbe principal : il joue le rôle de complément circonstanciel de temps. La phrase dit donc qu’au moment où ils arrivent, ils se découvrent plus nombreux qu’au départ."
+   ],
+   "conclusion": [
+    "Ce récit transforme un exploit militaire en démonstration d’intelligence. Rodrigue ne gagne ni par la force brute ni par la chance : il utilise la nuit, le silence et l’arrivée de la marée. Le style accompagne cette ruse, avec des phrases calmes pendant l’attente, qui se resserrent au moment de l’attaque. Il fait passer le lecteur de l’ombre au tumulte. Ce passage justifie le titre de Cid que le roi vient de donner, car on voit que le héros mérite son nom par le jugement autant que par le courage."
+   ],
+   "ouverture": [
+    "Dans Phèdre, Racine confie à Théramène le récit de la mort d’Hippolyte, qu’il raconte au roi Thésée. Comme chez Corneille, un événement violent, impossible à montrer sur scène, est rapporté par un témoin. Mais le récit de Racine annonce une catastrophe, alors que celui du Cid célèbre une victoire. Dans les deux cas, la parole remplace l’action et doit la faire voir."
+   ]
+  }
+ ],
+ "fiche_bac": {
+  "intro": "Le Cid est une pièce de théâtre classique souvent étudiée au collège et au lycée. Les sujets portent sur le dilemme entre amour et honneur, le rôle du roi, la construction de l’héroïsme et la tension entre tragédie et comédie.",
+  "parcours": "",
+  "problematiques": [
+   "En quoi le conflit entre l’honneur et l’amour structure-t-il toute l’intrigue du Cid ?",
+   "Rodrigue et Chimène sont-ils libres de leurs choix ou prisonniers de leur devoir ?",
+   "Comment Corneille construit-il un héros à partir d’un meurtrier ?",
+   "Le roi résout-il le conflit ou se contente-t-il de le différer ?"
+  ],
+  "axes": [
+   {
+    "titre": "Axe 1 : un conflit entre l’honneur et l’amour",
+    "arguments": [
+     "Dès le premier acte, le soufflet impose un devoir à Rodrigue. Ses stances (I, 6) opposent « venger un père » et « perdre une maîtresse », puis il tranche : « Je dois tout à mon père avant qu’à ma maîtresse ».",
+     "Chimène vit le même conflit à l’envers. Elle avoue en III, 3 qu’elle adore Rodrigue, mais déclare qu’elle ne peut manquer à son devoir : « Je demande sa tête, et crains de l’obtenir. »",
+     "Leurs deux entretiens (III, 4 et V, 1) montrent que l’honneur n’abolit pas l’amour mais l’empêche de s’exprimer : l’aveu de III, 4 se fait par une litote et en un seul vers, « Va, je ne te hais point »."
+    ]
+   },
+   {
+    "titre": "Axe 2 : la construction du héros",
+    "arguments": [
+     "Rodrigue gagne sa valeur par l’épreuve : il n’avait jamais combattu avant le duel de II, 2, et son « coup d’essai » est un coup de maître. Le comte reconnaît ce courage avant même de le combattre.",
+     "Le récit de IV, 3 fait de lui un chef : il organise la troupe, utilise la nuit et la marée, et prend deux rois vivants. Le roi lui donne le nom de Cid, du mot arabe pour seigneur.",
+     "Corneille n’idéalise pas sans nuance : Rodrigue avoue au roi qu’il a feint un ordre, et le roi accepte de fermer les yeux parce que « l’État défendu » plaide pour lui."
+    ]
+   },
+   {
+    "titre": "Axe 3 : le pouvoir du roi et les limites de la justice",
+    "arguments": [
+     "Le roi est à la fois juge et chef de guerre. En II, 6, il affirme : « Vous parlez en soldat ; je dois agir en roi ». Il réagit mollement au soufflet, ce que Corneille justifie dans l’Examen par le caractère encore peu absolu du premier roi de Castille.",
+     "Il teste Chimène en annonçant la mort de Rodrigue (IV, 5), puis organise un duel dont il dit lui-même qu’il lui déplaît. La justice royale passe par des moyens indirects.",
+     "Le dénouement donne un an à Chimène et envoie Rodrigue combattre : le temps et l’action doivent régler ce que la loi ne peut pas résoudre."
+    ]
+   }
+  ],
+  "sujets": [
+   "Dans Le Cid, l’honneur l’emporte-t-il sur l’amour ? Vous répondrez en vous appuyant sur la pièce.",
+   "Rodrigue est-il un héros parce qu’il obéit à son devoir ou parce qu’il le dépasse ?",
+   "Peut-on dire que Chimène est aussi héroïque que Rodrigue ?"
+  ],
+  "oeuvres_en_echo": [
+   "Horace de Corneille : le conflit entre l’amour et le devoir y met en jeu la patrie, et non plus seulement l’honneur d’une famille.",
+   "Polyeucte de Corneille : les stances du héros rappellent la forme lyrique employée pour les stances de Rodrigue.",
+   "Roméo et Juliette de Shakespeare : la querelle de deux familles sépare deux jeunes gens qui s’aiment, comme celle des pères sépare Rodrigue et Chimène.",
+   "Phèdre de Racine : le récit de Théramène est un autre exemple de grand récit qui fait voir hors scène un événement violent."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Qui est l’auteur du Cid ?",
+   "choix": [
+    "Molière",
+    "Pierre Corneille",
+    "Jean Racine",
+    "Voltaire"
+   ],
+   "bonne": 1,
+   "explication": "Le Cid est une pièce de Pierre Corneille publiée en 1637. Corneille y parle lui-même de « mes ouvrages » dans l’Examen qui suit le texte."
+  },
+  {
+   "q": "Dans quelle ville se passe l’action ?",
+   "choix": [
+    "Tolède",
+    "Burgos",
+    "Séville",
+    "Grenade"
+   ],
+   "bonne": 2,
+   "explication": "La liste des personnages précise : « La scène est à Séville ». Dans l’Examen, Corneille reconnaît d’ailleurs avoir placé la cour du roi à Séville pour rendre vraisemblable l’arrivée des Maures par le fleuve."
+  },
+  {
+   "q": "Qui donne un soufflet à don Diègue ?",
+   "choix": [
+    "Don Sanche",
+    "Le comte de Gormas",
+    "Don Arias",
+    "Le roi don Fernand"
+   ],
+   "bonne": 1,
+   "explication": "À l’acte I, scène 3, le comte, furieux que don Diègue soit nommé gouverneur du prince, le frappe après une dispute."
+  },
+  {
+   "q": "Pourquoi le comte est-il jaloux de don Diègue ?",
+   "choix": [
+    "Don Diègue a plus de richesses que lui",
+    "Don Diègue épouse la fille du roi",
+    "Le roi a nommé don Diègue gouverneur de son fils",
+    "Rodrigue a refusé d’épouser Chimène"
+   ],
+   "bonne": 2,
+   "explication": "Le comte déclare, I, 3 : « Il vous fait gouverneur du prince de Castille ». Cette charge, que le comte attendait, est donnée à don Diègue."
+  },
+  {
+   "q": "Quelle question don Diègue pose-t-il d’abord à son fils ?",
+   "choix": [
+    "Rodrigue, aimes-tu Chimène ?",
+    "Rodrigue, veux-tu la guerre ?",
+    "Rodrigue, sais-tu qui je suis ?",
+    "Rodrigue, as-tu du cœur ?"
+   ],
+   "bonne": 3,
+   "explication": "À l’acte I, scène 5, don Diègue ouvre la scène par « Rodrigue, as-tu du cœur ? » avant d’annoncer l’affront et de nommer le comte, père de Chimène."
+  },
+  {
+   "q": "Qui aime Rodrigue en secret, sans pouvoir l’épouser ?",
+   "choix": [
+    "Elvire",
+    "Léonor",
+    "Chimène",
+    "L’Infante"
+   ],
+   "bonne": 3,
+   "explication": "À l’acte I, scène 2, l’Infante avoue à Léonor qu’elle aime Rodrigue. Son rang lui interdit d’épouser un simple gentilhomme."
+  },
+  {
+   "q": "Quel nom les rois maures donnent-ils à Rodrigue ?",
+   "choix": [
+    "Le Conquérant",
+    "Le Cid",
+    "Le Seigneur de Séville",
+    "Le Comte"
+   ],
+   "bonne": 1,
+   "explication": "À l’acte IV, scène 3, le roi explique : « Ils t’ont nommé tous deux leur Cid en ma présence : Puisque Cid en leur langue est autant que seigneur »."
+  },
+  {
+   "q": "Avec combien d’hommes Rodrigue part-il combattre les Maures ?",
+   "choix": [
+    "Cent",
+    "Trois cents",
+    "Cinq cents",
+    "Trois mille"
+   ],
+   "bonne": 2,
+   "explication": "Il dit au roi : « Nous partîmes cinq cents ; mais par un prompt renfort / Nous nous vîmes trois mille en arrivant au port »."
+  },
+  {
+   "q": "Quelle ruse emploie Rodrigue contre les Maures ?",
+   "choix": [
+    "Il cache ses hommes et laisse les vaisseaux ennemis entrer au port",
+    "Il incendie la flotte maure avant son arrivée",
+    "Il négocie une trêve avec les rois maures",
+    "Il attaque la nuit sur la frontière"
+   ],
+   "bonne": 0,
+   "explication": "Rodrigue cache les deux tiers de sa troupe dans les vaisseaux et laisse les autres couchés contre terre. Quand les Maures ont débarqué, ils se lèvent avec des cris (acte IV, scène 3)."
+  },
+  {
+   "q": "Qui devient le champion de Chimène dans le duel contre Rodrigue ?",
+   "choix": [
+    "Don Arias",
+    "Don Alonse",
+    "Don Diègue",
+    "Don Sanche"
+   ],
+   "bonne": 3,
+   "explication": "À l’acte IV, scène 5, don Sanche se présente : « Faites ouvrir le champ : vous voyez l’assaillant ». Chimène lui confie sa querelle."
+  },
+  {
+   "q": "Pourquoi Chimène s’évanouit-elle à l’acte IV ?",
+   "choix": [
+    "Elle apprend la mort de son père",
+    "Le roi lui annonce faussement que Rodrigue est mort",
+    "Don Sanche vient de la menacer",
+    "Elle voit Rodrigue blessé"
+   ],
+   "bonne": 1,
+   "explication": "Le roi, qui veut éprouver son amour, déclare que Rodrigue est mort des coups reçus. Chimène « pâme », et don Diègue y voit la preuve de son amour."
+  },
+  {
+   "q": "Que décide le roi à la fin de la pièce ?",
+   "choix": [
+    "Il marie Chimène et Rodrigue le jour même",
+    "Il exile Rodrigue en Aragon",
+    "Il accorde un an à Chimène et envoie Rodrigue combattre les Maures",
+    "Il condamne Rodrigue à mort"
+   ],
+   "bonne": 2,
+   "explication": "À l’acte V, scène 7, le roi dit à Chimène : « Prends un an, si tu veux, pour essuyer tes larmes. » Rodrigue, lui, doit « Commander mon armée »."
+  },
+  {
+   "q": "Que signifie la réplique « Va, je ne te hais point » ?",
+   "choix": [
+    "Chimène pardonne le meurtre de son père",
+    "Chimène laisse entendre qu’elle aime encore Rodrigue",
+    "Chimène refuse de parler à Rodrigue",
+    "Chimène se réconcilie avec le roi"
+   ],
+   "bonne": 1,
+   "explication": "C’est une litote : Chimène dit moins pour laisser entendre plus. Rodrigue répond « Tu le dois », et elle réplique « Je ne puis » : elle ne peut se contraindre à le haïr."
+  }
+ ],
+ "contexte": {
+  "intro": "Le Cid paraît en 1637, sous le règne de Louis XIII, à une époque où le théâtre français se donne des règles et où l’Académie française, créée en 1635, commence à jouer un rôle dans la vie littéraire.",
+  "auteur": [
+   "Pierre Corneille naît à Rouen en 1606 et meurt à Paris en 1684. Il est l’un des trois grands auteurs de théâtre du XVIIe siècle français, avec Molière et Racine. Le Cid est la pièce qui le fait connaître du grand public.",
+   "Il s’inspire d’une pièce espagnole, que le texte attribue à don Guillen de Castro et qui traitait déjà du jeune Rodrigue. Corneille reprend l’histoire, la resserre et applique à son sujet les règles françaises du théâtre, en particulier celle des vingt-quatre heures, dont il parle dans l’Examen."
+  ],
+  "epoque": [
+   "L’action est située au Moyen Âge, dans l’Espagne chrétienne qui lutte contre les Maures. Le personnage de Rodrigue renvoie à un chef de guerre castillan réel du XIe siècle, Rodrigo Díaz de Vivar, que ses ennemis ont appelé le Cid. Le roi don Fernand, premier roi de Castille, appartient à la même époque.",
+   "Au XVIIe siècle, les spectateurs sont sensibles aux questions d’honneur et de duel. La pièce met en scène cette morale de l’honneur nobiliaire et la confronte au pouvoir royal, qui cherche à contrôler les querelles entre nobles."
+  ],
+  "reception": [
+   "Le Cid rencontre un très grand succès auprès du public. Il provoque aussi une dispute célèbre, la querelle du Cid : plusieurs auteurs et critiques reprochent à Corneille d’avoir enfreint les règles et les convenances, notamment en faisant de Chimène l’épouse possible du meurtrier de son père.",
+   "Dans l’Examen de la pièce, Corneille répond en partie à ces critiques. Il y reconnaît des défauts de construction, mais soutient que le plaisir du public prouve la force de l’œuvre : il écrit que la plupart des auditeurs « ont laissé enlever leurs suffrages au plaisir que leur a donné sa représentation »."
+  ]
+ },
+ "faq_pages": {
+  "resume": [
+   {
+    "q": "Quel est le résumé du Cid en quelques lignes ?",
+    "r": "Rodrigue aime Chimène, mais son père, don Diègue, est giflé par le comte de Gormas, père de Chimène. Rodrigue le venge en le tuant. Chimène réclame sa mort au roi, tout en l’aimant. Après la victoire de Rodrigue sur les Maures, un duel contre don Sanche lève l’obstacle, et le roi accorde un an avant le mariage."
+   },
+   {
+    "q": "Comment se termine Le Cid ?",
+    "r": "Le roi ne marie pas tout de suite les amants. Chimène avoue qu’elle ne peut haïr Rodrigue et obtient un an pour sécher ses larmes. Rodrigue doit partir combattre les Maures pour se rendre digne d’elle. La pièce se termine sur cet espoir : « Laisse faire le temps, ta vaillance et ton roi »."
+   },
+   {
+    "q": "Que se passe-t-il dans l’acte 1 du Cid ?",
+    "r": "L’acte I présente l’amour de Chimène et de Rodrigue, puis celui, secret, de l’Infante pour ce dernier. Le roi nomme don Diègue gouverneur du prince : le comte, jaloux, le gifle. Don Diègue demande à son fils de le venger. Rodrigue, dans ses stances, choisit l’honneur alors qu’il doit affronter le père de celle qu’il aime."
+   },
+   {
+    "q": "Que se passe-t-il dans l’acte 2 du Cid ?",
+    "r": "Le comte refuse de s’excuser auprès de don Diègue. Rodrigue le provoque en duel et le tue hors scène. L’Infante et Chimène attendent des nouvelles, puis le roi apprend la mort du comte. Chimène et don Diègue plaident devant lui, l’une pour punir Rodrigue, l’autre pour l’innocenter. Le roi ne tranche pas."
+   },
+   {
+    "q": "Que se passe-t-il dans l’acte 3 du Cid ?",
+    "r": "Rodrigue vient chez Chimène lui offrir sa vie. Elle refuse de le tuer elle-même et lui demande de fuir, mais promet de le poursuivre en justice. Don Diègue retrouve son fils et lui apprend que les Maures arrivent : Rodrigue doit prendre la tête de ses amis pour défendre la ville cette nuit-là."
+   },
+   {
+    "q": "Que se passe-t-il dans l’acte 4 du Cid ?",
+    "r": "On apprend la victoire de Rodrigue : il a fait deux rois maures prisonniers et reçoit le titre de Cid. Chimène refuse pourtant de renoncer à sa poursuite. Le roi lui annonce faussement que Rodrigue est mort et la voit s’évanouir. Elle demande alors un duel, et don Sanche accepte de combattre Rodrigue."
+   },
+   {
+    "q": "Que se passe-t-il dans l’acte 5 du Cid ?",
+    "r": "Rodrigue va combattre sans espoir de se défendre. Chimène lui demande de vaincre. Don Sanche revient avec l’épée de Rodrigue, qui l’a épargné : Chimène croit son amant mort et révèle son amour devant le roi. Le roi la détrompe, lui donne un an et envoie Rodrigue combattre les Maures."
+   }
+  ],
+  "personnages": [
+   {
+    "q": "Qui sont les personnages principaux et secondaires du Cid ?",
+    "r": "Les personnages principaux sont Rodrigue, Chimène, don Diègue, le comte de Gormas et le roi don Fernand. Les secondaires sont l’Infante, don Sanche, don Arias, don Alonse, les gouvernantes Léonor et Elvire, et le Page. Chacun joue un rôle dans la querelle des pères, les amours ou le jugement royal."
+   },
+   {
+    "q": "Qui est l’Infante dans Le Cid ?",
+    "r": "L’Infante, doña Urraque, est la fille du roi. Elle aime Rodrigue en secret, mais son rang lui interdit de l’épouser. Elle pousse Chimène vers lui pour éteindre son propre amour. À la fin, elle renonce à lui et le conduit à Chimène. Elle montre un autre visage du conflit entre devoir et passion."
+   },
+   {
+    "q": "Le Cid est-il un personnage historique ?",
+    "r": "Oui, en partie. Le personnage de Rodrigue renvoie à un chef de guerre castillan du XIe siècle, Rodrigo Díaz de Vivar, que ses ennemis ont appelé le Cid. Corneille ne raconte pas sa vie réelle : il s’inspire d’un épisode de sa jeunesse déjà traité par un auteur espagnol, et modifie des détails, comme le lieu de l’action."
+   },
+   {
+    "q": "Quel est le personnage féminin principal du Cid ?",
+    "r": "C’est Chimène, fille du comte de Gormas. Elle aime Rodrigue, mais celui-ci tue son père. Elle poursuit alors le meurtrier pour obéir à son devoir, tout en continuant à l’aimer. Elle est l’un des grands rôles féminins du théâtre classique, parce qu’elle défend son honneur avec autant de force que Rodrigue."
+   }
+  ],
+  "themes-et-analyse": [
+   {
+    "q": "Quels sont les thèmes principaux du Cid ?",
+    "r": "Les thèmes principaux sont le conflit entre honneur et amour, le devoir envers la famille, la gloire du héros, et le rôle du roi comme juge. S’y ajoutent la jeunesse face à la vieillesse, ainsi que la guerre contre les Maures. Ces thèmes se croisent dans les choix de Rodrigue et de Chimène."
+   },
+   {
+    "q": "Quelles sont les citations les plus connues du Cid ?",
+    "r": "On retient souvent « Rodrigue, as-tu du cœur ? » (I, 5), « Je suis jeune, il est vrai ; mais aux âmes bien nées / La valeur n’attend point le nombre des années » (II, 2), « Va, je ne te hais point » (III, 4) et « Nous partîmes cinq cents » (IV, 3). Elles résument le conflit, le courage et l’amour de Chimène."
+   },
+   {
+    "q": "Que signifie le mot Cid dans la pièce ?",
+    "r": "Le mot Cid vient de la langue des Maures, où il signifie seigneur. À l’acte IV, le roi explique que les deux rois maures prisonniers ont appelé Rodrigue ainsi et qu’il lui donne ce titre : « Sois désormais le Cid ». Le nom devient celui du héros, qui remplace son prénom dans le titre de la pièce."
+   },
+   {
+    "q": "Le Cid est-il écrit en vers ou en prose ?",
+    "r": "Le Cid est écrit en vers, principalement des alexandrins, avec des passages en strophes appelées stances. Les stances de Rodrigue (I, 6) et celles de l’Infante (V, 2) alternent des vers longs et courts. Cette forme convient aux moments où un personnage s’interroge seul."
+   }
+  ]
+ }
+}

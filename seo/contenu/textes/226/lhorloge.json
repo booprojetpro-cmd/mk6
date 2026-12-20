@@ -1,0 +1,112 @@
+{
+ "recueil": 226,
+ "slug": "lhorloge",
+ "titre": "L’Horloge",
+ "ordre": 86,
+ "type": "poème",
+ "section": "Spleen et Idéal",
+ "reponse_directe": "Dans L’Horloge, le poète s’adresse à l’horloge et lui prête la parole. Elle lui répète « Souviens-toi ! » : le plaisir fuit, chaque seconde dévore la vie, le Temps est un joueur qui gagne toujours. Le poème s’achève par le cri « Meurs, vieux lâche ! il est trop tard ! ».",
+ "faits": [
+  [
+   "Forme",
+   "24 vers en 6 quatrains, tous des alexandrins"
+  ],
+  [
+   "Rimes",
+   "Embrassées (ABBA) dans chaque quatrain"
+  ],
+  [
+   "Section",
+   "Spleen et Idéal (poème n° 85), qui précède Tableaux parisiens"
+  ],
+  [
+   "Recueil",
+   "Les Fleurs du mal, édition de 1861"
+  ]
+ ],
+ "explication": [
+  {
+   "titre": "De quoi parle L’Horloge de Baudelaire ?",
+   "texte": [
+    "Le poème est un long discours de l’horloge, introduit au vers 2 par « nous dit » et fermé au vers 24 par un guillemet. Le Temps y parle aux hommes comme un maître menaçant. Le poème fait de la mort une échéance qui avance seconde après seconde, et ses six quatrains avancent de l’avertissement à la chute finale en passant par la voix des secondes et l’image du jeu."
+   ]
+  },
+  {
+   "titre": "Pourquoi l’horloge est-elle un « dieu sinistre » (vers 1 à 8) ?",
+   "texte": [
+    "Le poème s’ouvre sur une apostrophe qui divinise l’objet : « Horloge ! dieu sinistre, effrayant, impassible ». Trois adjectifs de crainte décrivent un dieu qui ne s’émeut pas. Son « doigt » désigne l’aiguille et fait de l’objet un juge. Le quatrain 1 prédit que « les vibrantes Douleurs » se planteront dans le cœur « comme dans une cible ».",
+    "Le second quatrain oppose le plaisir à cette menace : il fuira « vers l’horizon / Ainsi qu’une sylphide au fond de la coulisse ». Le verbe « dévore » du vers 7 transforme chaque instant en bouche qui prélève un « morceau du délice » sur la saison accordée à chaque homme."
+   ]
+  },
+  {
+   "titre": "Que dit la Seconde, au vers 9 et suivants ?",
+   "texte": [
+    "Les secondes prennent la parole avec précision : « Trois mille six cents fois par heure, la Seconde / Chuchote : Souviens-toi ! ». Le chiffre fait entendre le tic-tac. Le Temps change ensuite d’image : « Maintenant dit : Je suis Autrefois ». Le présent se change en passé à l’instant où il est prononcé. L’insecte à la « trompe immonde » vide le sang de l’homme.",
+    "Le vers 13 mêle trois langues : « Remember ! Souviens-toi, prodigue ! Esto memor ! », et la parenthèse du vers 14 s’en explique : « Mon gosier de métal parle toutes les langues ». Le conseil du vers 16 est de tirer parti de chaque minute : elles sont « des gangues » dont il faut « extraire l’or »."
+   ]
+  },
+  {
+   "titre": "Quelle est la chute de L’Horloge (vers 17 à 24) ?",
+   "texte": [
+    "Le cinquième quatrain compare le Temps à un joueur : « Qui gagne sans tricher, à tout coup ! c’est la loi ». Le jeu est honnête et la partie perdue d’avance. Le vers 19 oppose « Le jour décroît ; la nuit augmente », le vers 20 oppose le gouffre assoiffé à la « clepsydre » qui « se vide ».",
+    "Le dernier quatrain accumule quatre propositions en « Où » : le « divin Hasard », « l’auguste Vertu », « le Repentir même ». Tous seront trop tardifs. Le vers 23 jette une parenthèse, « (oh ! la dernière auberge !) », puis le vers 24 conclut avec la formule « Meurs, vieux lâche ! il est trop tard ! ». L’avertissement s’achève en insulte : le poème passe de la menace au mépris, et le « vieux lâche » du dernier vers désigne le lecteur autant que le poète."
+   ]
+  }
+ ],
+ "procedes": [
+  {
+   "procede": "Apostrophe",
+   "citation": "Horloge ! dieu sinistre, effrayant, impassible",
+   "effet": "L’objet est interpellé comme une divinité cruelle, ce qui donne au poème un ton solennel."
+  },
+  {
+   "procede": "Comparaison",
+   "citation": "Se planteront bientôt comme dans une cible",
+   "effet": "Les douleurs sont des flèches : le cœur est une cible immobile."
+  },
+  {
+   "procede": "Personnification",
+   "citation": "Chaque instant te dévore un morceau du délice",
+   "effet": "L’instant devient une bouche qui mange la joie."
+  },
+  {
+   "procede": "Répétition",
+   "citation": "Chuchote : Souviens-toi !",
+   "effet": "L’ordre revient aux vers 2, 10, 13, 17 et 19 : il fait entendre le battement obsédant de l’horloge."
+  },
+  {
+   "procede": "Métaphore",
+   "citation": "Et j’ai pompé ta vie avec ma trompe immonde !",
+   "effet": "Le temps est un insecte parasite qui suce le sang de l’homme."
+  },
+  {
+   "procede": "Plurilinguisme",
+   "citation": "Remember ! Souviens-toi, prodigue ! Esto memor !",
+   "effet": "Le même ordre est répété en anglais, en français et en latin : le Temps parle toutes les langues."
+  },
+  {
+   "procede": "Métaphore",
+   "citation": "Qui gagne sans tricher, à tout coup ! c’est la loi.",
+   "effet": "Le Temps est un joueur qui ne triche pas et gagne toujours."
+  },
+  {
+   "procede": "Anaphore",
+   "citation": "Où l’auguste Vertu, ton épouse encor vierge",
+   "effet": "Quatre « Où » énumèrent les ressources du poète, qui deviendront inutiles quand il sera trop tard."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Qui parle dans L’Horloge ?",
+   "r": "C’est l’horloge elle-même. Le poète l’interpelle au vers 1, puis lui donne la parole du vers 2 au vers 24. Les secondes et le mot « Maintenant » parlent à leur tour à l’intérieur de ce discours."
+  },
+  {
+   "q": "Quelle est la forme de L’Horloge ?",
+   "r": "Le poème compte vingt-quatre alexandrins en six quatrains aux rimes embrassées (ABBA). Il se situe en dernière position de la section Spleen et Idéal, juste avant Tableaux parisiens. Le texte ne porte aucune date."
+  },
+  {
+   "q": "Pourquoi Baudelaire emploie-t-il l’anglais et le latin ?",
+   "r": "Au vers 13, « Remember ! » et « Esto memor ! » traduisent « Souviens-toi ». Le vers 14 en donne la raison : « Mon gosier de métal parle toutes les langues ». L’avertissement du Temps vaut pour tous les hommes."
+  }
+ ]
+}

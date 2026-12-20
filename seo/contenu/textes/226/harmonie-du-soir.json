@@ -1,0 +1,110 @@
+{
+ "recueil": 226,
+ "slug": "harmonie-du-soir",
+ "titre": "Harmonie du soir",
+ "ordre": 48,
+ "type": "poème",
+ "section": "Spleen et Idéal",
+ "reponse_directe": "Harmonie du soir est un poème de Baudelaire en quatre quatrains où des vers sont répétés d’une strophe à l’autre. Au crépuscule, les fleurs, les sons et les parfums « tournent dans l’air du soir », le violon frémit, le soleil se noie. Le dernier vers fait du souvenir de l’aimée « un ostensoir ».",
+ "faits": [
+  [
+   "Forme",
+   "4 quatrains, soit 16 vers, avec reprise de vers d’une strophe à l’autre (forme du pantoum)"
+  ],
+  [
+   "Mètre",
+   "Alexandrins"
+  ],
+  [
+   "Rimes",
+   "Deux sonorités, -ige et -oir, entrelacées dans toutes les strophes"
+  ],
+  [
+   "Section",
+   "Spleen et Idéal, n° 47"
+  ],
+  [
+   "Recueil",
+   "Les Fleurs du mal, édition de 1861"
+  ]
+ ],
+ "explication": [
+  {
+   "titre": "De quoi parle Harmonie du soir ?",
+   "texte": [
+    "Le poème décrit un soir où tout se mêle : fleurs, sons, parfums, violon, ciel, soleil. Le moment est celui du crépuscule : « Voici venir les temps où vibrant sur sa tige / Chaque fleur s’évapore ainsi qu’un encensoir ». À partir de cette scène, le poète glisse vers l’intime : un « cœur tendre » qui « hait le néant vaste et noir » cherche dans le « passé lumineux » un « vestige ». La dernière phrase fait apparaître le souvenir d’un être aimé, qui luit dans le soir."
+   ]
+  },
+  {
+   "titre": "Qu’est-ce qui fait la forme particulière d’Harmonie du soir ?",
+   "texte": [
+    "La forme est celle du pantoum, un poème où certains vers reviennent d’une strophe à l’autre. Le vers 2, « Chaque fleur s’évapore ainsi qu’un encensoir », devient le vers 5. Le vers 4, « Valse mélancolique et langoureux vertige ! », est repris au vers 7. Le vers 6 sur le violon revient au vers 9, le vers 8 sur le ciel au vers 11, le vers 10 sur le « cœur tendre » au vers 13, et le vers 12 sur le soleil au vers 15.",
+    "Le poème avance donc en tournant sur lui-même, comme la valse qu’il évoque. Chaque reprise est légèrement modifiée par la ponctuation et par ce qui l’entoure. Le dernier vers, « Ton souvenir en moi luit comme un ostensoir ! », est entièrement neuf : il referme le cercle par une image que rien n’annonçait."
+   ]
+  },
+  {
+   "titre": "Pourquoi tant d’images religieuses ?",
+   "texte": [
+    "Les trois objets de la liturgie sont des comparaisons. La fleur s’évapore « ainsi qu’un encensoir », vase où l’on brûle l’encens. Le ciel est « triste et beau comme un grand reposoir », autel provisoire dressé lors des processions. Le souvenir « luit comme un ostensoir », pièce d’orfèvrerie où l’on expose l’hostie. Le soir devient une cérémonie : les parfums sont de l’encens, le ciel un autel, la mémoire un objet sacré.",
+    "La synesthésie renforce cette atmosphère : « Les sons et les parfums tournent dans l’air du soir ». Le violon est personnifié : il « frémit comme un cœur qu’on afflige ». Les sens se répondent : l’ouïe, l’odorat, la vue composent une seule harmonie, comme l’annonce le titre."
+   ]
+  },
+  {
+   "titre": "Quelle est la place du souvenir ?",
+   "texte": [
+    "Le dernier quatrain concentre le basculement. Face au « néant vaste et noir » et au « soleil » qui « s’est noyé dans son sang qui se fige », le cœur « Du passé lumineux recueille tout vestige ». Le soleil couchant est comparé à une victime exsangue, mais la lumière du passé persiste. Le dernier vers l’adresse à une personne par le tutoiement : « Ton souvenir en moi luit comme un ostensoir ! ». L’aimée devient l’objet exposé et adoré, dans le soir qui s’éteint."
+   ]
+  }
+ ],
+ "procedes": [
+  {
+   "procede": "Pantoum",
+   "citation": "Le violon frémit comme un cœur qu’on afflige",
+   "effet": "Les vers repris d’une strophe à l’autre donnent au poème un mouvement de valse."
+  },
+  {
+   "procede": "Comparaison",
+   "citation": "Chaque fleur s’évapore ainsi qu’un encensoir",
+   "effet": "La fleur diffuse son parfum comme l’encens d’un rite."
+  },
+  {
+   "procede": "Synesthésie",
+   "citation": "Les sons et les parfums tournent dans l’air du soir",
+   "effet": "Les sensations se mêlent dans une même harmonie."
+  },
+  {
+   "procede": "Comparaison",
+   "citation": "Le ciel est triste et beau comme un grand reposoir",
+   "effet": "Le ciel prend l’allure d’un autel provisoire : solennité et tristesse."
+  },
+  {
+   "procede": "Métaphore",
+   "citation": "Le soleil s’est noyé dans son sang qui se fige",
+   "effet": "Le coucher du soleil devient une agonie."
+  },
+  {
+   "procede": "Antithèse",
+   "citation": "Du passé lumineux recueille tout vestige",
+   "effet": "La lumière du passé s’oppose au « néant vaste et noir »."
+  },
+  {
+   "procede": "Comparaison",
+   "citation": "Ton souvenir en moi luit comme un ostensoir",
+   "effet": "La mémoire de l’aimée est un objet sacré qui rayonne dans l’obscurité."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Qu’est-ce qu’un pantoum ?",
+   "r": "Le pantoum est une forme poétique d’origine malaise où certains vers d’une strophe sont repris dans la strophe suivante. Dans Harmonie du soir, les vers 2, 4, 6, 8, 10 et 12 reviennent aux vers 5, 7, 9, 11, 13 et 15."
+  },
+  {
+   "q": "Quel est le thème d’Harmonie du soir ?",
+   "r": "Le poème évoque un coucher de soleil qui se transforme en cérémonie : fleurs et sons montent comme l’encens. Un cœur tendre refuse le néant et se tourne vers le passé. Le thème est la mémoire, qui garde l’être aimé comme un objet sacré."
+  },
+  {
+   "q": "Que signifie le mot « ostensoir » dans le dernier vers ?",
+   "r": "L’ostensoir est le vase sacré où l’on expose l’hostie lors d’une cérémonie religieuse. En disant que le souvenir « luit comme un ostensoir », Baudelaire fait de l’aimée un objet de dévotion, qui brille au cœur de l’obscurité."
+  }
+ ]
+}

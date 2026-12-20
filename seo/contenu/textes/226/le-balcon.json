@@ -1,0 +1,111 @@
+{
+ "recueil": 226,
+ "slug": "le-balcon",
+ "titre": "Le Balcon",
+ "ordre": 37,
+ "type": "poème",
+ "section": "Spleen et Idéal",
+ "reponse_directe": "Le Balcon est un poème de Baudelaire en six strophes de cinq vers, où le poète évoque à une femme les soirs passés sur un balcon. Le premier vers de chaque strophe est repris en dernier. Le poème se demande si ces souvenirs peuvent renaître comme les soleils qui montent au ciel.",
+ "faits": [
+  [
+   "Forme",
+   "6 strophes de 5 vers, soit 30 vers (quintils)"
+  ],
+  [
+   "Mètre",
+   "Alexandrins"
+  ],
+  [
+   "Rimes",
+   "ABABA dans chaque strophe : le dernier vers répète le premier, avec une variante de ponctuation"
+  ],
+  [
+   "Section",
+   "Spleen et Idéal, n° 36"
+  ],
+  [
+   "Recueil",
+   "Les Fleurs du mal, édition de 1861"
+  ]
+ ],
+ "explication": [
+  {
+   "titre": "De quoi parle Le Balcon ?",
+   "texte": [
+    "Le poème est un hommage à une femme que le poète appelle « Mère des souvenirs, maîtresse des maîtresses ». Il lui rappelle les soirs passés auprès d’elle : au coin du feu, puis « au balcon, voilés de vapeurs roses ». Les temps verbaux dessinent un parcours : un futur d’adresse (« Tu te rappelleras », v. 3), un passé d’intimité (v. 6 à 20), un présent de mémoire (« Je sais l’art d’évoquer les minutes heureuses », v. 21), puis une question tournée vers l’avenir (v. 26 à 29). Le texte ne nomme personne."
+   ]
+  },
+  {
+   "titre": "Pourquoi chaque strophe reprend-elle son premier vers à la fin ?",
+   "texte": [
+    "Le premier vers de la strophe revient en dernier : « Mère des souvenirs, maîtresse des maîtresses » aux vers 1 et 5, « Les soirs illuminés par l’ardeur du charbon » aux vers 6 et 10. La forme imite le mouvement de la mémoire, qui revient à son point de départ. Le refrain fait aussi tourner le poème sur lui-même, comme une berceuse.",
+    "La dernière strophe modifie le refrain. Le vers 26 est une énumération : « Ces serments, ces parfums, ces baisers infinis ». Le vers 30 la reprend sous forme d’exclamation, précédée d’un tiret : « — Ô serments ! ô parfums ! ô baisers infinis ! ». Le souvenir cède la place au regret."
+   ]
+  },
+  {
+   "titre": "Quels souvenirs le poète évoque-t-il ?",
+   "texte": [
+    "Les strophes 2 à 4 montrent l’intimité des amants. « Que ton sein m’était doux ! que ton cœur m’était bon ! » (v. 8) : l’imparfait fait vivre le passé. Le ciel les enveloppe : « Que les soleils sont beaux dans les chaudes soirées ! / Que l’espace est profond ! que le cœur est puissant ! ». Les exclamations prolongent l’enthousiasme.",
+    "Puis le soir tombe : « La nuit s’épaississait ainsi qu’une cloison, / Et mes yeux dans le noir devinaient tes prunelles ». Les sens remplacent la vue : « Et je buvais ton souffle, ô douceur ! ô poison ! ». L’opposition « douceur » et « poison » inquiète : le bonheur contenait déjà une menace. Tout se termine en gestes tendres : « Et tes pieds s’endormaient dans mes mains fraternelles »."
+   ]
+  },
+  {
+   "titre": "Le souvenir peut-il faire renaître l’amour ?",
+   "texte": [
+    "La dernière partie raisonne. « Je sais l’art d’évoquer les minutes heureuses, / Et revis mon passé blotti dans tes genoux. » Le poète affirme son pouvoir de revivre le passé, mais il s’interroge sur la possibilité de faire renaître l’amour lui-même : « Car à quoi bon chercher tes beautés langoureuses / Ailleurs qu’en ton cher corps et qu’en ton cœur si doux ? »",
+    "Le dernier quintil devient une question sans réponse : « Ces serments, ces parfums, ces baisers infinis, / Renaîtront-ils d’un gouffre interdit à nos sondes, / Comme montent au ciel les soleils rajeunis / Après s’être lavés au fond des mers profondes ? ». Les soleils couchants sont plongés dans la mer, puis reviennent. Rien n’assure que l’amour suive ce cycle : le poème se termine par un cri."
+   ]
+  }
+ ],
+ "procedes": [
+  {
+   "procede": "Refrain",
+   "citation": "Mère des souvenirs, maîtresse des maîtresses",
+   "effet": "Le premier vers revient à la fin de la strophe : la mémoire boucle sur elle-même."
+  },
+  {
+   "procede": "Apostrophe",
+   "citation": "Ô toi, tous mes plaisirs ! ô toi, tous mes devoirs !",
+   "effet": "L’adresse totale à l’être aimé réunit plaisir et devoir."
+  },
+  {
+   "procede": "Exclamation",
+   "citation": "Que ton sein m’était doux ! que ton cœur m’était bon !",
+   "effet": "L’imparfait exclamatif fait revivre le passé avec émotion."
+  },
+  {
+   "procede": "Comparaison",
+   "citation": "La nuit s’épaississait ainsi qu’une cloison",
+   "effet": "La nuit devient un mur : elle isole les amants et resserre l’intimité."
+  },
+  {
+   "procede": "Oxymore",
+   "citation": "Et je buvais ton souffle, ô douceur ! ô poison !",
+   "effet": "Douceur et poison s’opposent : le bonheur contient déjà sa menace."
+  },
+  {
+   "procede": "Comparaison",
+   "citation": "Comme montent au ciel les soleils rajeunis",
+   "effet": "L’amour renaîtra-t-il comme le soleil après la mer ? La question reste ouverte."
+  },
+  {
+   "procede": "Interrogation",
+   "citation": "Renaîtront-ils d’un gouffre interdit à nos sondes",
+   "effet": "La fin du poème pose la question de la mémoire sans y répondre."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Quelle est la forme du Balcon ?",
+   "r": "Le poème compte six quintils d’alexandrins, soit trente vers. Dans chaque strophe, le dernier vers répète le premier : cette forme de refrain donne à la mémoire un mouvement circulaire. Les rimes suivent le schéma ABABA."
+  },
+  {
+   "q": "À qui s’adresse le poète ?",
+   "r": "Le poème ne nomme pas son destinataire. Il s’adresse à une femme appelée « Mère des souvenirs, maîtresse des maîtresses ». Elle est tutoyée tout au long du texte, ce qui renforce l’intimité du souvenir."
+  },
+  {
+   "q": "Que veut dire la dernière strophe ?",
+   "r": "La dernière strophe pose une question : les serments, les parfums et les baisers peuvent-ils renaître ? L’image est celle du soleil qui plonge dans la mer et remonte au ciel. Le poème ne répond pas et se clôt sur une exclamation de regret."
+  }
+ ]
+}

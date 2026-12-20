@@ -1,0 +1,120 @@
+{
+ "recueil": 226,
+ "slug": "lennemi",
+ "titre": "L’Ennemi",
+ "ordre": 11,
+ "type": "sonnet",
+ "section": "Spleen et Idéal",
+ "reponse_directe": "L’Ennemi est un sonnet où le poète compare sa jeunesse à un orage et son esprit à un jardin ravagé. Arrivé à « l’automne des idées », il doute de pouvoir faire pousser de nouvelles fleurs. Il termine en nommant le Temps, qui mange la vie, et « l’obscur Ennemi » qui ronge le cœur.",
+ "faits": [
+  [
+   "Forme",
+   "Sonnet en alexandrins : deux quatrains, deux tercets, soit 14 vers"
+  ],
+  [
+   "Rimes",
+   "ABAB CDCD EEF GFG"
+  ],
+  [
+   "Section",
+   "Spleen et Idéal, poème n° 10 de la section"
+  ],
+  [
+   "Plan",
+   "Bilan de la jeunesse (v. 1-4), reconstruction (v. 5-8), doute (v. 9-11), cri final (v. 12-14)"
+  ],
+  [
+   "Recueil",
+   "Les Fleurs du mal, édition de 1861"
+  ]
+ ],
+ "explication": [
+  {
+   "titre": "De quoi parle L’Ennemi de Baudelaire ?",
+   "texte": [
+    "Le sonnet file une métaphore agricole : la vie est un jardin, la jeunesse un orage, l’âge mûr un automne. Les deux quatrains dressent un bilan : peu de fruits, un sol dévasté. Les tercets passent à l’avenir : de nouvelles fleurs pourront-elles pousser ? La réponse est négative : le Temps et un « obscur Ennemi » détruisent le cœur."
+   ]
+  },
+  {
+   "titre": "Comment le premier quatrain évoque-t-il la jeunesse ?",
+   "texte": [
+    "Le premier vers donne la métaphore centrale : « Ma jeunesse ne fut qu’un ténébreux orage ». Le verbe est au passé simple et la restriction « ne fut qu’un » donne au constat une dureté de bilan. Le vers suivant tempère : l’orage fut « traversé çà et là par de brillants soleils » (v. 2), ce qui laisse des moments heureux, mais les pluies ont « fait un tel ravage / Qu’il reste en mon jardin bien peu de fruits vermeils » (v. 3-4). L’adjectif « vermeils » (rouges, brillants) ravive une beauté déjà perdue."
+   ]
+  },
+  {
+   "titre": "Que signifie « l’automne des idées » ?",
+   "texte": [
+    "Le deuxième quatrain commence par « Voilà que j’ai touché l’automne des idées » : l’automne est la saison des bilans et du travail. Le poète doit « employer la pelle et les râteaux / Pour rassembler à neuf les terres inondées » : l’écriture est un travail agricole, patient et physique. L’eau « creuse des trous grands comme des tombeaux » (v. 8) : la mort est déjà dans le sol.",
+    "Le premier tercet pose la question centrale : « Et qui sait si les fleurs nouvelles que je rêve / Trouveront dans ce sol lavé comme une grève / Le mystique aliment qui ferait leur vigueur ? ». Les « fleurs nouvelles » désignent, dans la lecture habituelle, les poèmes à venir, et le « sol lavé comme une grève » est un terrain épuisé. Le titre du recueil, Les Fleurs du mal, invite à lire la fleur comme une image de la poésie."
+   ]
+  },
+  {
+   "titre": "Qui est l’Ennemi de ce sonnet ?",
+   "texte": [
+    "Le deuxième tercet est une exclamation : « Ô douleur ! ô douleur ! Le Temps mange la vie, / Et l’obscur Ennemi qui nous ronge le cœur / Du sang que nous perdons croît et se fortifie ! ». Le texte nomme le Temps, qui « mange » la vie, puis un « Ennemi » obscur, avec une majuscule, qui se nourrit du sang des hommes. Le texte ne tranche pas : l’Ennemi peut être le Temps lui-même ou une force intérieure qui s’en nourrit.",
+    "La structure du dernier vers est précise : le sujet « l’obscur Ennemi » est séparé de son verbe « croît et se fortifie » par une longue relative (« qui nous ronge le cœur / Du sang que nous perdons »), et cette longue attente fait ressentir l’emprise du mal.",
+    "L’ordre des images suit la logique d’un travail agricole. L’orage (v. 1-4) est la cause, la remise en état du sol (v. 5-8) le remède, la question sur les fleurs (v. 9-11) l’incertitude, et le cri final (v. 12-14) la réponse. À chaque étape, le jardinier du poème perd un peu de terrain."
+   ]
+  }
+ ],
+ "procedes": [
+  {
+   "procede": "Métaphore filée",
+   "citation": "Ma jeunesse ne fut qu’un ténébreux orage",
+   "effet": "La jeunesse est un orage, la vie un jardin ; l’image est reprise jusqu’à la fin."
+  },
+  {
+   "procede": "Antithèse",
+   "citation": "Traversé çà et là par de brillants soleils",
+   "effet": "Quelques éclaircies contrastent avec l’orage."
+  },
+  {
+   "procede": "Hyperbole",
+   "citation": "Où l’eau creuse des trous grands comme des tombeaux",
+   "effet": "La dévastation est démesurée ; le mot « tombeaux » annonce la mort."
+  },
+  {
+   "procede": "Métaphore",
+   "citation": "Voilà que j’ai touché l’automne des idées",
+   "effet": "La maturité est une saison déclinante."
+  },
+  {
+   "procede": "Interrogation",
+   "citation": "Et qui sait si les fleurs nouvelles que je rêve",
+   "effet": "Le doute remplace l’espoir ; l’avenir est incertain."
+  },
+  {
+   "procede": "Comparaison",
+   "citation": "Dans ce sol lavé comme une grève",
+   "effet": "Le sol est épuisé comme une plage sans végétation."
+  },
+  {
+   "procede": "Personnification",
+   "citation": "Le Temps mange la vie",
+   "effet": "Le temps est un prédateur qui dévore."
+  },
+  {
+   "procede": "Allégorie",
+   "citation": "Et l’obscur Ennemi qui nous ronge le cœur",
+   "effet": "L’Ennemi, nommé avec une majuscule, est une force sombre qui parasite l’homme."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Qui est l’Ennemi dans le poème de Baudelaire ?",
+   "r": "Le poème nomme d’abord « le Temps » qui « mange la vie », puis « l’obscur Ennemi qui nous ronge le cœur ». Le texte ne dit pas explicitement que l’Ennemi est le Temps ; il laisse deviner une force intérieure qui se nourrit de la vie perdue."
+  },
+  {
+   "q": "Quelle métaphore est filée dans L’Ennemi ?",
+   "r": "C’est celle du jardin : la jeunesse est un orage, les « fruits vermeils » sont devenus rares, l’âge mûr est « l’automne », et le poète doit reprendre « la pelle et les râteaux » pour que des « fleurs nouvelles » poussent."
+  },
+  {
+   "q": "Quelle est la forme de L’Ennemi ?",
+   "r": "C’est un sonnet en alexandrins : deux quatrains aux rimes croisées (ABAB CDCD), puis deux tercets (EEF GFG). La rupture est au vers 9 : l’interrogation « Et qui sait si les fleurs nouvelles que je rêve » ouvre le doute."
+  },
+  {
+   "q": "Pourquoi L’Ennemi est-il un poème sur le temps ?",
+   "r": "Parce que tous les temps y sont : une jeunesse passée (« ne fut »), un présent d’automne (« j’ai touché »), un avenir incertain (« Trouveront ») et un temps destructeur (« Le Temps mange la vie »). Le poème est une réflexion sur ce qu’il reste après la perte."
+  }
+ ]
+}

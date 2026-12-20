@@ -1,0 +1,112 @@
+{
+ "recueil": 226,
+ "slug": "le-soleil",
+ "titre": "Le Soleil",
+ "ordre": 88,
+ "type": "poème",
+ "section": "Tableaux parisiens",
+ "reponse_directe": "Dans Le Soleil, Baudelaire sort dans un faubourg pour s’exercer à la poésie comme à l’escrime, en trébuchant sur les mots. Il célèbre ensuite le soleil, « père nourricier » qui éveille les vers comme les roses, rajeunit les vieux et, tel un poète, « ennoblit le sort des choses les plus viles ».",
+ "faits": [
+  [
+   "Forme",
+   "20 alexandrins en trois strophes : 8 vers, 8 vers, puis 4 vers"
+  ],
+  [
+   "Rimes",
+   "Plates (AABB…), de la première à la dernière strophe"
+  ],
+  [
+   "Section",
+   "Tableaux parisiens (poème n° 2)"
+  ],
+  [
+   "Recueil",
+   "Les Fleurs du mal, édition de 1861"
+  ]
+ ],
+ "explication": [
+  {
+   "titre": "De quoi parle Le Soleil de Baudelaire ?",
+   "texte": [
+    "Le poème commence dans la rue et finit par un éloge. Dans la première strophe, un poète marche à la recherche de rimes. Dans les deux autres, le soleil devient le sujet : il agit sur les champs, les corps et les villes. Le lien est donné au vers 17 : le soleil descend dans les villes « ainsi qu’un poëte ». La fin du poème pose donc une équivalence : la poésie et le soleil transforment ce qu’ils touchent."
+   ]
+  },
+  {
+   "titre": "Que fait le poète dans le faubourg (vers 1 à 8) ?",
+   "texte": [
+    "Le décor est un faubourg aux « masures » dont les persiennes sont l’« abri des secrètes luxures ». Le soleil y est « cruel » : il « frappe à traits redoublés » sur la ville et les champs. Ces coups trouvent un écho dans le vers 5 : « Je vais m’exercer seul à ma fantasque escrime ». Le poète est un escrimeur, qui se bat contre les mots.",
+    "La suite de la strophe prolonge l’image. Il va « Flairant dans tous les coins les hasards de la rime » : le mot ne se trouve pas, il se rencontre. La comparaison du vers 7, « Trébuchant sur les mots comme sur les pavés », rapproche l’écriture de la marche dans la ville, et le vers 8 conclut avec « Heurtant parfois des vers depuis longtemps rêvés »."
+   ]
+  },
+  {
+   "titre": "Pourquoi le soleil est-il un père nourricier (vers 9 à 16) ?",
+   "texte": [
+    "Le soleil change de nature : « cruel » au vers 3, il devient « père nourricier, ennemi des chloroses ». Il « Éveille dans les champs les vers comme les roses » : les vers de poésie poussent comme des fleurs. Il fait « s’évaporer les soucis vers le ciel » et remplit « les cerveaux et les ruches de miel ». Le miel unit le cerveau et la ruche : penser est une récolte.",
+    "Les vers 13 et 14 montrent son effet sur les corps : il « rajeunit les porteurs de béquilles / Et les rend gais et doux comme des jeunes filles ». La strophe se termine sur un cri : il « commande aux moissons de croître et de mûrir / Dans le cœur immortel qui toujours veut fleurir ! »."
+   ]
+  },
+  {
+   "titre": "Pourquoi le soleil est-il comparé à un poète (vers 17 à 20) ?",
+   "texte": [
+    "La dernière strophe est la plus courte et la plus nette : « Quand, ainsi qu’un poëte, il descend dans les villes, / Il ennoblit le sort des choses les plus viles ». L’astre passe de la nature à la ville, où il agit comme la poésie : il élève ce qui est bas.",
+    "Le dernier couple de vers montre son pouvoir sur les deux extrémités sociales : il s’introduit « en roi, sans bruit et sans valets, / Dans tous les hôpitaux et dans tous les palais ». Le vers 20 réunit l’hôpital et le palais, la misère et le pouvoir. La lumière ne choisit pas, et la poésie non plus."
+   ]
+  }
+ ],
+ "procedes": [
+  {
+   "procede": "Métaphore filée",
+   "citation": "Je vais m’exercer seul à ma fantasque escrime",
+   "effet": "L’écriture est un duel : le poète lutte contre les mots comme un escrimeur."
+  },
+  {
+   "procede": "Comparaison",
+   "citation": "Trébuchant sur les mots comme sur les pavés",
+   "effet": "La recherche des mots prend la forme d’une promenade difficile sur le pavé."
+  },
+  {
+   "procede": "Personnification",
+   "citation": "Quand le soleil cruel frappe à traits redoublés",
+   "effet": "Le soleil est un combattant : ses coups renvoient à l’escrime du vers 5."
+  },
+  {
+   "procede": "Métaphore",
+   "citation": "Ce père nourricier, ennemi des chloroses",
+   "effet": "Le soleil est un père qui nourrit et un médecin qui chasse l’anémie."
+  },
+  {
+   "procede": "Jeu sur les mots",
+   "citation": "Éveille dans les champs les vers comme les roses",
+   "effet": "Les vers poétiques sont mis sur le même plan que les fleurs : même éclosion."
+  },
+  {
+   "procede": "Comparaison",
+   "citation": "Quand, ainsi qu’un poëte, il descend dans les villes",
+   "effet": "Le soleil est assimilé au poète : l’un et l’autre transfigurent le réel."
+  },
+  {
+   "procede": "Parallélisme",
+   "citation": "Dans tous les hôpitaux et dans tous les palais",
+   "effet": "Les deux extrêmes sociaux sont réunis ; la reprise de « tous » donne une portée universelle."
+  },
+  {
+   "procede": "Métaphore",
+   "citation": "Il ennoblit le sort des choses les plus viles",
+   "effet": "Le soleil anoblit : le poème nomme sa propre fonction."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Quelle est la date du Soleil de Baudelaire ?",
+   "r": "Le texte ne donne aucune date. Le poème appartient à l’édition de 1861 des Fleurs du mal et ouvre la série des Tableaux parisiens, juste après Paysage."
+  },
+  {
+   "q": "Quel est le rapport entre le soleil et le poète ?",
+   "r": "Le vers 17 les rapproche : le soleil descend dans les villes « ainsi qu’un poëte » et ennoblit ce qu’il touche. Le poète, lui, cherche des rimes dans les rues du faubourg. Les deux transforment la matière ordinaire."
+  },
+  {
+   "q": "Que veut dire la fantasque escrime ?",
+   "r": "L’escrime est la comparaison du poète avec un combattant : il lutte, seul, contre les mots et les rimes. L’adjectif « fantasque » signale son caractère imprévisible : il n’y a pas de règle, seulement des hasards."
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "recueil": 226,
+ "slug": "le-mauvais-moine",
+ "titre": "Le Mauvais Moine",
+ "ordre": 10,
+ "type": "sonnet",
+ "section": "Spleen et Idéal",
+ "reponse_directe": "Le Mauvais Moine oppose les anciens moines, qui peignaient la sainte Vérité sur les murs des cloîtres et célébraient la Mort avec simplicité, au moine moderne qu’est le poète. Son âme est un tombeau sans décor, et il se reproche son inaction : il voudrait faire de sa misère un travail et un spectacle.",
+ "faits": [
+  [
+   "Forme",
+   "Sonnet en alexandrins : deux quatrains, deux tercets, soit 14 vers"
+  ],
+  [
+   "Rimes",
+   "ABAB ABAB, puis CCD EED"
+  ],
+  [
+   "Section",
+   "Spleen et Idéal, poème n° 9 de la section"
+  ],
+  [
+   "Recueil",
+   "Les Fleurs du mal, édition de 1861"
+  ]
+ ],
+ "explication": [
+  {
+   "titre": "De quoi parle Le Mauvais Moine ?",
+   "texte": [
+    "Le sonnet oppose deux temps. Les huit premiers vers évoquent un passé exemplaire où les cloîtres étalaient « en tableaux la sainte Vérité ». Les six derniers donnent la parole au moine d’aujourd’hui, qui se reconnaît « mauvais cénobite ». Le titre annonce donc un contraste : les moines d’autrefois étaient bons parce qu’ils transformaient la mort en art ; le moine du présent est « fainéant » parce qu’il laisse sa mélancolie stérile."
+   ]
+  },
+  {
+   "titre": "Comment les anciens moines transformaient-ils la mort en art ?",
+   "texte": [
+    "Dans les deux quatrains, les cloîtres sont des lieux accueillants. Leurs murailles « étalaient en tableaux la sainte Vérité », dont l’effet « réchauffant les pieuses entrailles, / Tempérait la froideur de leur austérité » (v. 3-4). La peinture réchauffe la pierre froide. Dans le second quatrain, « plus d’un illustre moine, aujourd’hui peu cité » prend « pour atelier le champ des funérailles » (v. 6-7) : le cimetière devient un lieu de travail. Il « glorifiait la Mort avec simplicité » (v. 8).",
+    "On remarque la symétrie des rimes en -ailles et en -é qui répondent d’un quatrain à l’autre (« murailles », « entrailles », « semailles », « funérailles »). Le vers 5 évoque l’époque « où du Christ florissaient les semailles » : l’art fleurit sur la mort."
+   ]
+  },
+  {
+   "titre": "Pourquoi le moine moderne est-il mauvais ?",
+   "texte": [
+    "Le tiret du vers 9 marque le changement de voix : « Mon âme est un tombeau que, mauvais cénobite, / Depuis l’éternité je parcours et j’habite ». Le moine est à la fois le gardien et le prisonnier de sa propre tombe. « Rien n’embellit les murs de ce cloître odieux » (v. 11) : aucune peinture, contrairement aux cloîtres anciens.",
+    "Les trois derniers vers sont une exclamation à soi-même : « Ô moine fainéant ! quand saurai-je donc faire / Du spectacle vivant de ma triste misère / Le travail de mes mains et l’amour de mes yeux ? ». Le poète sait ce qu’il devrait faire : transformer sa souffrance en œuvre. Le sonnet s’achève sur une question sans réponse, qui est aussi une définition de la poésie."
+   ]
+  }
+ ],
+ "procedes": [
+  {
+   "procede": "Image",
+   "citation": "Les cloîtres anciens sur leurs grandes murailles / Étalaient en tableaux la sainte Vérité",
+   "effet": "Les fresques réchauffent la pierre ; l’art est un chauffage spirituel."
+  },
+  {
+   "procede": "Antithèse",
+   "citation": "Tempérait la froideur de leur austérité",
+   "effet": "Les couleurs adoucissent la rigueur du cloître."
+  },
+  {
+   "procede": "Métaphore",
+   "citation": "Prenant pour atelier le champ des funérailles",
+   "effet": "Le cimetière devient un atelier de peintre."
+  },
+  {
+   "procede": "Métaphore",
+   "citation": "Mon âme est un tombeau",
+   "effet": "L’âme du moine est un lieu de mort, sans décor."
+  },
+  {
+   "procede": "Antithèse",
+   "citation": "Du spectacle vivant de ma triste misère",
+   "effet": "L’expression unit le vivant et le triste : la souffrance est une matière à voir."
+  },
+  {
+   "procede": "Apostrophe",
+   "citation": "Ô moine fainéant !",
+   "effet": "Le poète se reproche son inaction."
+  },
+  {
+   "procede": "Interrogation",
+   "citation": "quand saurai-je donc faire",
+   "effet": "La question finale reste sans réponse : elle exprime le désir de créer."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Que signifie Le Mauvais Moine de Baudelaire ?",
+   "r": "Le poème compare le moine d’autrefois, qui peignait la mort pour la glorifier, au moine du présent, qui habite une âme-tombeau sans décor. Le poète se reproche de ne pas savoir faire de sa misère un travail artistique."
+  },
+  {
+   "q": "Qui parle dans Le Mauvais Moine ?",
+   "r": "Les huit premiers vers sont écrits sans « je ». À partir du vers 9, annoncé par un tiret, le moine moderne parle de lui à la première personne : « Mon âme est un tombeau ». Le « moine » est une figure du poète."
+  },
+  {
+   "q": "Quelle est la forme du Mauvais Moine ?",
+   "r": "C’est un sonnet de 14 vers en alexandrins. Les quatrains riment ABAB ABAB, les tercets CCD EED. Les deux premières strophes décrivent le passé, les deux dernières le présent."
+  }
+ ]
+}

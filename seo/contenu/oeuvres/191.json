@@ -1,0 +1,915 @@
+{
+  "id": 191,
+  "titre_court": "Dom Juan",
+  "genre": "comédie en cinq actes et en prose",
+  "date": "1665",
+  "reponse_directe": "Dom Juan ou le Festin de pierre est une comédie en cinq actes et en prose de Molière, créée en 1665. Don Juan, grand seigneur qui ne croit « ni ciel, ni saint, ni Dieu », séduit sans cesse, défie un mort, puis joue l’hypocrite. Sa statue du Commandeur l’entraîne en enfer.",
+  "resume_court": "En Sicile, Don Juan abandonne Done Elvire, courtise deux paysannes en même temps, esquive son créancier M. Dimanche et insulte son père, sous les plaintes de son valet Sganarelle. Il invite à souper la statue d’un homme qu’il a tué. Devant ses proches, il feint ensuite de se convertir, puis avoue que ce n’est qu’un masque. La statue vient le chercher et la foudre le jette dans l’abîme.",
+  "resume": [
+    "La pièce se passe en Sicile. À l’acte I, dans un palais, le valet Sganarelle vante le tabac, puis confie à Gusman, écuyer de Done Elvire, que son maître Don Juan est « le plus grand scélérat que la terre ait jamais porté ». Don Juan a enlevé Elvire d’un couvent, l’a épousée, puis l’a quittée. Il avoue à Sganarelle qu’« un autre objet a chassé Elvire de ma pensée » et défend l’inconstance en amour. Il prépare l’enlèvement d’une jeune fiancée pendant une promenade en mer. Elvire arrive en personne et lui demande des raisons. Don Juan répond par de prétendus scrupules religieux : leur mariage lui paraît « un adultère déguisé ». Elvire lui promet la vengeance du ciel.",
+    "À l’acte II, au bord de la mer, la barque de Don Juan a chaviré dans la tempête. Les paysans Pierrot et Lucas ont sauvé le maître et son valet. À peine rhabillé, Don Juan séduit Charlotte, la fiancée de Pierrot, et lui promet le mariage. Pierrot proteste et reçoit des soufflets. Arrive Mathurine, à qui Don Juan a fait la même promesse : il les trompe l’une et l’autre à voix basse, en prétendant à chacune que l’autre est folle, puis s’éclipse. Sganarelle essaie de les prévenir. La Ramée annonce alors que douze hommes à cheval cherchent Don Juan, et celui-ci décide d’échanger ses habits avec ceux de son valet.",
+    "À l’acte III, dans une forêt, Don Juan est en habit de campagne et Sganarelle en médecin. Le valet cherche à convaincre son maître : celui-ci ne croit ni au ciel, ni à l’enfer, ni à la médecine, et affirme seulement que deux et deux sont quatre. Un pauvre ermite refuse de jurer, même pour un louis d’or, et reçoit la pièce « pour l’amour de l’humanité ». Don Juan sauve ensuite Don Carlos, attaqué par des voleurs. Don Carlos cherche le séducteur de sa sœur, qui est Elvire, sans savoir que c’est lui. Son frère Don Alonse reconnaît Don Juan et veut le tuer ; Don Carlos s’y oppose par reconnaissance et reporte la vengeance. Don Juan découvre alors le tombeau du Commandeur qu’il a tué, invite sa statue à souper et la voit baisser la tête.",
+    "À l’acte IV, dans l’appartement de Don Juan, le séducteur refuse d’y voir un miracle. Il reçoit son créancier, M. Dimanche, et l’étourdit de compliments jusqu’à le renvoyer sans un sou. Son père, Don Louis, lui reproche sa vie : « la vertu est le premier titre de noblesse ». Dès qu’il est sorti, Don Juan lui souhaite de mourir. Done Elvire, voilée, vient ensuite l’avertir que le ciel est prêt à le frapper et qu’elle se retire du monde. Il en est ému un instant, puis demande à souper. La statue du Commandeur entre, partage le repas et l’invite à venir souper chez elle le lendemain. Don Juan accepte.",
+    "À l’acte V, en pleine campagne, Don Juan annonce à son père une soudaine conversion, et Don Louis pleure de joie. Resté seul avec Sganarelle, Don Juan avoue que c’est une « grimace nécessaire » et fait l’éloge de l’hypocrisie, « vice à la mode », qui permet tout sans risque. Don Carlos réclame réparation pour sa sœur ; Don Juan se retranche derrière la volonté du ciel. Un spectre en femme voilée l’exhorte à se repentir, puis prend la figure du Temps avec sa faux ; Don Juan veut le frapper et le spectre s’envole. La statue du Commandeur arrive, lui tend la main, l’avertit que « l’endurcissement au péché traîne une mort funeste ». Don Juan se sent brûler, le tonnerre tombe, la terre s’ouvre et l’engloutit. Sganarelle, resté seul, ne pense qu’à ses gages : tout le monde est content, dit-il, sauf lui."
+  ],
+  "chapitres": [
+    {
+      "titre": "Acte I, scène 1 — Sganarelle et Gusman (palais)",
+      "resume": "Sganarelle, tabatière en main, fait l’éloge du tabac, puis répond aux questions de Gusman, écuyer de Done Elvire, venue chercher Don Juan. Il l’avertit que son maître, qui a épousé Elvire, est « le plus grand scélérat que la terre ait jamais porté » et qu’il épouse toutes les femmes qu’il rencontre. Sganarelle le sert par peur, pas par zèle. Dès qu’il voit venir Don Juan, il se sépare de Gusman et le supplie de nier tout ce qu’il vient de dire.",
+      "citation": "Mais un grand seigneur méchant homme est une terrible chose"
+    },
+    {
+      "titre": "Acte I, scène 2 — Don Juan et Sganarelle",
+      "resume": "Don Juan reconnaît que « un autre objet » a chassé Elvire de sa pensée. Sganarelle lui reproche timidement cette vie. Don Juan répond par la tirade de l’inconstance, comparant ses conquêtes à celles d’Alexandre. Il refuse ensuite toute remontrance sur le ciel et revient sur sa dernière cible, une fiancée qu’il veut enlever en mer. Il évoque aussi le Commandeur qu’il a tué six mois plus tôt et dont il a eu sa grâce. Elvire paraît ; Don Juan la trouve fâcheuse.",
+      "citation": "tout le plaisir de l’amour est dans le changement"
+    },
+    {
+      "titre": "Acte I, scène 3 — Done Elvire, Don Juan, Sganarelle",
+      "resume": "Done Elvire demande à Don Juan de s’expliquer. Il renvoie la question à Sganarelle, qui répond par une phrase absurde sur Alexandre et les autres mondes. Elvire, qui avait inventé mille excuses pour son amant, lui montre comment il aurait dû se défendre. Don Juan prétend alors être parti par scrupule de conscience, car leur mariage serait un adultère déguisé. Elvire comprend qu’il se moque d’elle et lui annonce que le ciel le punira, à défaut de pouvoir le haïr en paroles."
+    },
+    {
+      "titre": "Acte I, scène 4 — Don Juan, Sganarelle",
+      "resume": "La scène est très brève. Sganarelle espère que le remords prendra Don Juan, qui reste froid après le départ d’Elvire. Il ne pense qu’à l’« entreprise amoureuse » qu’il prépare, l’enlèvement de la fiancée en mer. Le valet, resté seul, s’exclame sur l’« abominable maître » qu’il est obligé de servir. Cette fin d’acte résume la situation : le maître sourd au ciel, le serviteur qui critique en silence et obéit quand même."
+    },
+    {
+      "titre": "Acte II, scène 1 — Charlotte et Pierrot (bord de mer)",
+      "resume": "Pierrot raconte à Charlotte, dans un patois fait de « queuque », « bian » et « vlà », comment il a sauvé deux hommes de la noyade avec Lucas après le naufrage de la barque. Il décrit avec étonnement les vêtements de cour, les cheveux postiches et les rubans du maître. Puis il reproche à Charlotte de ne pas l’aimer : elle ne lui fait jamais de petites singeries comme les autres filles du village. Charlotte promet de s’y essayer, puis s’émerveille devant le gentilhomme qu’on a sauvé."
+    },
+    {
+      "titre": "Acte II, scène 2 — Don Juan, Sganarelle, Charlotte",
+      "resume": "Don Juan, sorti de l’eau, passe aussitôt à une autre conquête. Sganarelle ose lui dire qu’il devrait remercier le ciel d’avoir échappé à la mort ; son maître le menace. Don Juan aborde Charlotte avec des compliments en rafale, lui fait montrer ses dents et ses mains, puis lui jure qu’il veut l’épouser. Charlotte, qui se méfie des « monsieux », finit par accepter, « pourvu que ma tante le veuille ». Don Juan lui prend la main."
+    },
+    {
+      "titre": "Acte II, scène 3 — Pierrot, Don Juan, Charlotte, Sganarelle",
+      "resume": "Pierrot surprend Don Juan en train de baiser la main de Charlotte et proteste. Don Juan le repousse puis le frappe de quatre soufflets. Charlotte, loin de défendre son fiancé, lui explique qu’elle va devenir « madame ». Pierrot, furieux, regrette d’avoir sauvé le maître. Don Juan veut le frapper encore, mais Pierrot se baisse et c’est Sganarelle qui reçoit le coup. Pierrot menace d’aller tout raconter à la tante de Charlotte."
+    },
+    {
+      "titre": "Acte II, scène 4 — Don Juan, Charlotte, Sganarelle",
+      "resume": "Cette courte scène montre Don Juan qui, débarrassé de Pierrot, se croit déjà le plus heureux des hommes et se prépare à promettre mille plaisirs à Charlotte. Mais il n’a pas le temps d’achever sa phrase. Le discours reste en suspens : c’est l’arrivée de la seconde paysanne qui l’interrompt, et qui lance la scène suivante, celle de la double séduction."
+    },
+    {
+      "titre": "Acte II, scène 5 — Don Juan, Mathurine, Charlotte, Sganarelle",
+      "resume": "Mathurine, elle aussi courtisée par Don Juan, le surprend avec Charlotte. À voix basse, il dit à chacune que l’autre est jalouse, obstinée et un peu folle. Les deux paysannes se disputent à qui il a promis le mariage et lui demandent de les départager. Don Juan refuse de choisir : « Il faut faire, et non pas dire », répond-il, puis il renouvelle à chacune ses serments en secret et s’en va, sous prétexte d’un petit ordre à donner.",
+      "citation": "Il faut faire, et non pas dire ; et les effets décident mieux que les paroles."
+    },
+    {
+      "titre": "Acte II, scène 6 — Charlotte, Mathurine, Sganarelle",
+      "resume": "Restées seules avec Sganarelle, les deux paysannes se disputent encore : chacune se croit la préférée. Sganarelle, par un reste de conscience, les arrête et leur conseille de ne pas se fier aux contes qu’on leur fait. Il les invite à rester dans leur village. C’est la première fois qu’il intervient pour protéger les victimes de son maître, bien que Don Juan ne l’entende pas encore."
+    },
+    {
+      "titre": "Acte II, scène 7 — Don Juan, Charlotte, Mathurine, Sganarelle",
+      "resume": "Sganarelle va plus loin et traite son maître de fourbe, d’« épouseur du genre humain ». Au même instant Don Juan reparaît, et Sganarelle se rétracte dans un numéro comique : il affirme que c’est faux et que quiconque le répète en a menti. Don Juan le regarde de travers. Sganarelle prétend qu’il défendait son honneur contre les médisants, et dit que son maître est un homme d’honneur."
+    },
+    {
+      "titre": "Acte II, scène 8 — La Ramée, Don Juan",
+      "resume": "Le spadassin La Ramée prévient Don Juan, à voix basse, que douze hommes à cheval le cherchent et arriveront bientôt. Ils ont interrogé un paysan sur lui et l’ont fait dépeindre. L’affaire presse : le plus tôt qu’il quittera le lieu sera le mieux. La scène relance l’intrigue après l’épisode champêtre et rappelle que Don Juan est poursuivi pour ses méfaits, l’enlèvement d’Elvire et la mort du Commandeur."
+    },
+    {
+      "titre": "Acte II, scène 9 — Don Juan, Charlotte, Mathurine, Sganarelle",
+      "resume": "Don Juan, pressé de partir, rassure Charlotte et Mathurine. Il leur demande de se souvenir de la parole donnée et leur promet des nouvelles avant le lendemain soir. Il quitte les deux paysannes sans rien avoir tenu de ses promesses. La brièveté de la scène souligne la facilité avec laquelle le séducteur passe d’une promesse à l’autre, d’un lieu à un autre, sous la menace d’un danger."
+    },
+    {
+      "titre": "Acte II, scène 10 — Don Juan, Sganarelle",
+      "resume": "Resté seul avec son valet, Don Juan veut échapper à ses poursuivants par un stratagème : Sganarelle doit se vêtir des habits de son maître et le remplacer. Sganarelle proteste qu’il ne veut pas se faire tuer à sa place, mais Don Juan lui dit que c’est trop d’honneur et que le valet est heureux de mourir pour son maître. Sganarelle, seul, prie le ciel de ne pas le faire prendre pour un autre."
+    },
+    {
+      "titre": "Acte III, scène 1 — Don Juan, Sganarelle (forêt)",
+      "resume": "Don Juan et Sganarelle, déguisés (le valet en médecin), discutent d’abord de médecine. Sganarelle a prescrit au hasard à des paysans, et Don Juan l’en félicite : tout l’art médical est « pure grimace », dit-il. Puis le valet l’interroge sur le ciel, l’enfer et le diable : Don Juan se dérobe. Il avoue enfin ne croire qu’à l’arithmétique, « deux et deux sont quatre ». Sganarelle répond par un éloge de la création, puis tombe en tournant sur lui-même. Don Juan se moque du « raisonnement qui a le nez cassé ».",
+      "citation": "Je crois que deux et deux sont quatre, Sganarelle, et que quatre et quatre sont huit."
+    },
+    {
+      "titre": "Acte III, scène 2 — Don Juan, Sganarelle, Le Pauvre",
+      "resume": "Pour retrouver le chemin de la ville, Sganarelle interroge un pauvre homme qui vit dans la forêt depuis dix ans. Celui-ci prie pour ceux qui l’aident, mais n’a pas de pain. Don Juan lui propose un louis d’or s’il veut jurer. Le Pauvre refuse : « j’aime mieux mourir de faim ». Don Juan lui donne finalement la pièce « pour l’amour de l’humanité ». Il part aussitôt au secours d’un homme attaqué par trois autres.",
+      "citation": "Non, monsieur, j’aime mieux mourir de faim."
+    },
+    {
+      "titre": "Acte III, scène 3 — Sganarelle seul",
+      "resume": "Sganarelle, resté seul, commente en une phrase ce qu’il voit de loin : son maître est « un vrai enragé » d’aller se jeter dans un péril qui ne le cherche pas. Mais le secours a servi, et les deux combattants ont fait fuir les trois agresseurs. Cette scène d’une ligne montre le courage physique de Don Juan, qui contraste avec sa conduite de séducteur. Elle prépare la rencontre avec Don Carlos."
+    },
+    {
+      "titre": "Acte III, scène 4 — Don Juan, Don Carlos, Sganarelle",
+      "resume": "Don Carlos remercie Don Juan de l’avoir sauvé des voleurs. Il lui explique qu’il court la campagne avec son frère pour venger une sœur « séduite et enlevée d’un convent » par un don Juan Tenorio, qu’il ne connaît pas de vue. Don Juan défend ce don Juan, se dit son ami et s’engage à le faire trouver. Don Carlos est déchiré : il doit la vie à celui dont il a promis de venger l’honneur."
+    },
+    {
+      "titre": "Acte III, scène 5 — Don Alonse, Don Carlos, Don Juan, Sganarelle",
+      "resume": "Don Alonse revient, voit son frère avec le séducteur et reconnaît en lui « notre ennemi mortel ». Don Juan se nomme. Alonse veut le tuer sur-le-champ ; Don Carlos s’interpose et rappelle qu’il lui doit la vie. Les deux frères s’affrontent sur ce que commande l’honneur : la reconnaissance ou la vengeance immédiate. Carlos obtient un délai d’un jour et avertit Don Juan qu’après cela, il ne devra plus qu’à son honneur."
+    },
+    {
+      "titre": "Acte III, scène 6 — Don Juan, Sganarelle",
+      "resume": "Don Juan reproche à Sganarelle de s’être enfui. Il déclare que sa passion pour Elvire est usée et qu’il aime la liberté en amour. En cherchant son chemin, il découvre le tombeau du Commandeur et décide d’aller le voir. Sganarelle l’en dissuade en vain. Don Juan se moque de la statue, l’invite à souper et ordonne à Sganarelle de le lui demander. La statue baisse la tête. Le valet crie au miracle ; Don Juan pose lui-même la question, et la statue baisse encore la tête.",
+      "citation": "Mon cœur est à toutes les belles, et c’est à elles à le prendre tour à tour, et à le garder tant qu’elles le pourront."
+    },
+    {
+      "titre": "Acte IV, scène 1 — Don Juan, Sganarelle, Ragotin (appartement)",
+      "resume": "Don Juan veut faire de la statue qui a baissé la tête une illusion due à un faux jour ou à une vapeur. Sganarelle maintient qu’il s’agit d’un miracle destiné à le ramener à la raison. Don Juan lui répond par la menace d’un nerf de bœuf s’il continue ses sermons. Le valet, prudent, loue la netteté de son maître. Puis Don Juan fait demander son souper. Le doute, déjà, plane sur l’intrigue : le héros nie ce qu’il a vu."
+    },
+    {
+      "titre": "Acte IV, scène 2 — La Violette, Don Juan, Sganarelle",
+      "resume": "La Violette annonce M. Dimanche, marchand, qui attend depuis trois quarts d’heure. Sganarelle voudrait qu’on le renvoie : un créancier, voilà ce qu’il leur faut. Don Juan fait au contraire entrer le visiteur : c’est une mauvaise politique de se faire celer aux créanciers, dit-il, et il a le secret de les renvoyer satisfaits sans leur donner un double. La scène lance le morceau de comédie pure qui va suivre."
+    },
+    {
+      "titre": "Acte IV, scène 3 — Don Juan, M. Dimanche",
+      "resume": "Don Juan accueille M. Dimanche avec des politesses de plus en plus écrasantes : un fauteuil, des nouvelles de toute la famille (sa femme, la petite Claudine, le petit Colin, le chien Brusquet), des serments d’amitié, une escorte armée. Chaque fois que le marchand tente de parler de sa dette, Don Juan lui coupe la parole. Dimanche, qui dit « Monsieur, je suis bien comme cela » puis cède, est finalement raccompagné sans avoir obtenu un seul mot sur son argent."
+    },
+    {
+      "titre": "Acte IV, scène 4 — M. Dimanche, Sganarelle",
+      "resume": "Sganarelle reste avec M. Dimanche et l’assure que toute la maison périrait pour lui. Le marchand avoue que les civilités de Don Juan l’empêchent de réclamer son argent. Il demande à Sganarelle de glisser un mot en sa faveur et lui rappelle que lui aussi lui doit quelque chose. Sganarelle le pousse alors vers la porte en coupant chacune de ses phrases par des « Fi ! » jusqu’à le mettre dehors."
+    },
+    {
+      "titre": "Acte IV, scène 5 — La Violette, Don Juan, Sganarelle",
+      "resume": "La Violette annonce la visite de Don Louis, père de Don Juan. Celui-ci ne cache pas son agacement : il lui fallait cette visite, dit-il, pour le faire enrager. La scène très brève ne contient qu’un mot d’annonce et une réaction, mais elle lance l’une des confrontations les plus dures de la pièce : celle d’un fils sans scrupules et d’un père qui a placé tout son espoir dans la naissance d’un héritier."
+    },
+    {
+      "titre": "Acte IV, scène 6 — Don Louis, Don Juan, Sganarelle",
+      "resume": "Don Louis fait à son fils une longue tirade : il avait demandé un fils au ciel avec ferveur, et ce fils fait le tourment de sa vie. Il lui rappelle que la naissance ne vaut que par la vertu : « la vertu est le premier titre de noblesse ». Don Juan répond d’un trait ironique, en lui proposant de s’asseoir. Don Louis, furieux, annonce qu’il saura bientôt mettre une borne à ses dérèglements et prévenir le courroux du ciel.",
+      "citation": "la vertu est le premier titre de noblesse"
+    },
+    {
+      "titre": "Acte IV, scène 7 — Don Juan, Sganarelle",
+      "resume": "À peine son père sorti, Don Juan lui lance encore : « mourez le plus tôt que vous pourrez ». Sganarelle lui reproche de n’avoir pas mis son père dehors, en approuvant par lâcheté ce qu’il croit que son maître veut entendre. Mais il glisse dans un aparté qu’il déteste cette complaisance. Don Juan, impassible, demande si on le fera souper bientôt. Ce passage montre la dureté du héros envers sa famille et la servilité du valet.",
+      "citation": "Eh ! mourez le plus tôt que vous pourrez, c’est le mieux que vous puissiez faire."
+    },
+    {
+      "titre": "Acte IV, scène 8 — Ragotin, Don Juan, Sganarelle",
+      "resume": "Ragotin annonce qu’une dame voilée demande à parler à Don Juan. Celui-ci s’interroge sur l’identité de cette visiteuse. Sganarelle propose d’aller voir. Cette scène ne dure que quelques répliques, mais elle ménage l’entrée de Done Elvire, dont le visage et le ton vont changer par rapport à l’acte I : l’amante trahie revient en messagère du ciel."
+    },
+    {
+      "titre": "Acte IV, scène 9 — Done Elvire, Don Juan, Sganarelle",
+      "resume": "Done Elvire, voilée, vient de nuit trouver Don Juan. Elle n’a plus de colère : le ciel lui a touché le cœur, et elle veut sauver celui qu’elle a aimé. Elle l’avertit que ses offenses ont épuisé la miséricorde divine et lui demande de se repentir. Elle annonce qu’elle se retire du monde pour expier. Sganarelle, ému, dit « Pauvre femme ! » puis « Cœur de tigre ! » en regardant son maître. Elvire refuse de rester pour la nuit et s’en va."
+    },
+    {
+      "titre": "Acte IV, scène 10 — Don Juan, Sganarelle",
+      "resume": "Don Juan avoue à Sganarelle qu’il a ressenti « quelque peu d’émotion » devant Elvire, que son habit négligé, son air languissant et ses larmes ont réveillé en lui des restes de feu. Sganarelle conclut que ses paroles n’ont donc fait aucun effet. Don Juan ne répond que par ces mots : « Vite à souper ». La brève émotion du séducteur n’a duré que le temps d’un regard : il redevient aussitôt l’homme que rien n’arrête."
+    },
+    {
+      "titre": "Acte IV, scène 11 — Don Juan, Sganarelle, La Violette, Ragotin",
+      "resume": "Don Juan se met à table. Il déclare qu’il faut songer à s’amender, mais dans vingt ou trente ans. Il remarque la joue enflée de Sganarelle, qui cache un morceau volé dans les plats, et le taquine en proposant de percer l’abcès. Sganarelle mange à son tour, avec des laquais qui lui retirent son assiette. Soudain, on frappe. Sganarelle va ouvrir et revient effrayé, baissant la tête comme la statue. Don Juan va voir lui-même."
+    },
+    {
+      "titre": "Acte IV, scène 12 — Don Juan, La Statue, Sganarelle, La Violette, Ragotin",
+      "resume": "La statue du Commandeur entre et s’attable. Don Juan fait servir une chaise et un couvert, lui porte une santé et demande à Sganarelle de chanter. La statue l’interrompt : « Don Juan, c’est assez ». Elle invite Don Juan à venir souper avec elle le lendemain. Il accepte, accompagné du seul Sganarelle, qui se dérobe en invoquant un jeûne. À Don Juan qui demande un flambeau, la statue répond qu’on n’a pas besoin de lumière quand on est conduit par le ciel.",
+      "citation": "On n’a pas besoin de lumière quand on est conduit par le ciel."
+    },
+    {
+      "titre": "Acte V, scène 1 — Don Louis, Don Juan, Sganarelle (campagne)",
+      "resume": "Don Louis demande à son fils si sa conversion est vraie. Don Juan lui dit qu’il est revenu de toutes ses erreurs et que le ciel a touché son âme. Il demande l’aide de son père pour choisir un directeur de conscience. Don Louis, bouleversé de joie, l’embrasse, dit qu’il oublie déjà tous ses déplaisirs et court porter la bonne nouvelle à la mère de Don Juan. Le spectateur, qui connaît le héros, sait que tout cela est faux."
+    },
+    {
+      "titre": "Acte V, scène 2 — Don Juan, Sganarelle",
+      "resume": "Sganarelle se réjouit de la conversion de son maître. Don Juan l’appelle « benêt » et avoue que ses paroles n’étaient qu’une « grimace nécessaire » pour ménager son père et se mettre à couvert. Il fait l’éloge de l’hypocrisie, « vice à la mode », qui permet de tout se permettre sans risque, et annonce qu’il se fera censeur des autres. Sganarelle, horrifié, répond par une suite de proverbes absurdes qui s’enchaînent jusqu’à : « vous serez damné à tous les diables ».",
+      "citation": "l’hypocrisie est un vice à la mode, et tous les vices à la mode passent pour vertus"
+    },
+    {
+      "titre": "Acte V, scène 3 — Don Carlos, Don Juan, Sganarelle",
+      "resume": "Don Carlos demande à Don Juan de reconnaître publiquement sa sœur comme sa femme. Don Juan, « d’un ton hypocrite », répond que le ciel lui inspire de changer de vie et que la retraite d’Elvire est décidée en même temps que la sienne. À chaque objection, il répète que « le ciel » le veut. Don Carlos finit par lancer : « Hé quoi ! toujours le ciel ! », puis annonce qu’il ira le chercher bientôt. Don Juan se dit prêt à se défendre.",
+      "citation": "Hé quoi ! toujours le ciel !"
+    },
+    {
+      "titre": "Acte V, scène 4 — Don Juan, Sganarelle",
+      "resume": "Sganarelle trouve que Don Juan prend un « diable de style » et que cette dernière horreur est pire que tout. Il n’espère plus rien de son salut. Don Juan veut lui répondre que le ciel n’est pas si exact qu’on le croit, mais il est interrompu. Cette scène très courte clôt la série des prétextes religieux utilisés par Don Juan, et prépare l’apparition du spectre."
+    },
+    {
+      "titre": "Acte V, scène 5 — Don Juan, Sganarelle, un Spectre",
+      "resume": "Un spectre en femme voilée avertit Don Juan qu’il n’a plus qu’un moment pour profiter de la miséricorde du ciel. Sganarelle le reconnaît à son marcher. Le spectre change de figure et représente le Temps, la faux à la main. Don Juan, que rien ne terrifie, veut éprouver avec son épée si c’est un corps ou un esprit. Le spectre s’envole. Sganarelle le supplie de se repentir, mais Don Juan refuse : il ne sera pas dit qu’il s’est repenti.",
+      "citation": "Non, non, il ne sera pas dit, quoi qu’il arrive, que je sois capable de me repentir."
+    },
+    {
+      "titre": "Acte V, scène 6 — La Statue, Don Juan, Sganarelle",
+      "resume": "La statue arrête Don Juan, lui rappelle sa promesse de venir manger avec elle et lui demande la main. Don Juan la lui donne sans trembler. La statue l’avertit que « l’endurcissement au péché traîne une mort funeste ». Don Juan sent alors un feu invisible le brûler. Le tonnerre tombe, la terre s’ouvre, de grands feux sortent de l’endroit où il est tombé.",
+      "citation": "l’endurcissement au péché traîne une mort funeste"
+    },
+    {
+      "titre": "Acte V, scène 7 — Sganarelle seul",
+      "resume": "Sganarelle, seul devant l’abîme, ne pleure pas son maître. Il fait la liste de ce que sa mort rétablit : le ciel offensé, les lois violées, les filles séduites, les familles déshonorées, les parents outragés, les femmes mises à mal, les maris poussés à bout. Tout le monde est content. Lui seul est malheureux, car il perd ses gages. La pièce s’achève sur ce cri comique : « Mes gages, Mes gages, Mes gages ! ».",
+      "citation": "Ah ! mes gages ! mes gages !"
+    }
+  ],
+  "personnages_intro": "La pièce réunit un grand seigneur sicilien et son valet, face à un cercle de victimes, de parents et de créanciers. Chacun représente une manière de réagir à Don Juan : l’aimer, le servir, le craindre, le venger, le supplier ou le punir.",
+  "personnages": [
+    {
+      "nom": "Don Juan",
+      "role": "grand seigneur sicilien, fils de Don Louis, séducteur et libertin",
+      "description": "Don Juan est le héros de la pièce, et son moteur : toute l’action naît de ses désirs. Il a enlevé Done Elvire d’un couvent, tué un Commandeur, et il veut maintenant ravir une fiancée en mer. Il défend l’inconstance comme une philosophie : « tout le plaisir de l’amour est dans le changement » (acte I, scène 2). Il ne croit ni au ciel, ni à l’enfer, ni à la médecine ; sa seule foi est que « deux et deux sont quatre » (acte III, scène 1). Mais il n’est pas lâche : il sauve Don Carlos des voleurs et défie la statue sans trembler. Il parle avec esprit, ment avec aisance, et domine presque toujours ses interlocuteurs. À l’acte V, il ajoute l’hypocrisie à ses vices, par calcul, et c’est ce dernier masque que le ciel ne lui pardonne pas. Il meurt sans s’être repenti.",
+      "citation": "Je crois que deux et deux sont quatre, Sganarelle, et que quatre et quatre sont huit."
+    },
+    {
+      "nom": "Sganarelle",
+      "role": "valet de Don Juan",
+      "description": "Sganarelle est le valet de Don Juan et le spectateur choisi de la pièce. Il ouvre l’action en faisant l’éloge du tabac, puis brosse à Gusman un portrait accablant de son maître : « un chien, un diable, un Turc, un hérétique » (acte I, scène 1). Il sert pourtant, car « un grand seigneur méchant homme est une terrible chose ». Il est poltron : il se cache quand Don Alonse veut tuer Don Juan, et mange en cachette pendant le souper. Mais il est aussi le seul à dire la vérité, même mal : il défend la religion avec des raisonnements maladroits, comme sa chaîne de proverbes de l’acte V. Il passe tour à tour de la peur à la complicité. À la fin, ce n’est ni le ciel ni la morale qui l’occupe, mais ses gages.",
+      "citation": "Ah ! mes gages ! mes gages !"
+    },
+    {
+      "nom": "Done Elvire",
+      "role": "épouse abandonnée de Don Juan",
+      "description": "Done Elvire est la femme que Don Juan a enlevée à un couvent, épousée puis laissée. Elle apparaît deux fois, et toujours dans un registre différent. À l’acte I, elle arrive à sa recherche, comprend vite qu’il la trahit et lui annonce une vengeance qu’elle laisse au ciel. À l’acte IV, elle revient voilée, de nuit, sans colère : elle vient lui offrir sa dernière chance, au nom d’un « amour détaché de tout ». Elle se retire du monde et le supplie, avec larmes, de se repentir. Son avertissement ne l’émeut qu’un instant : Don Juan avoue à Sganarelle que « quelque peu d’émotion » l’a traversé. Elvire est la victime que l’on voit changer : de l’amante blessée à la messagère du ciel.",
+      "citation": "Ah ! scélérat, c’est maintenant que je te connais tout entier"
+    },
+    {
+      "nom": "Gusman",
+      "role": "écuyer de Done Elvire",
+      "description": "Gusman est l’écuyer d’Elvire. Il n’apparaît que dans la première scène, mais sa fonction est essentielle : il pose les questions que le spectateur se pose. Il ne comprend pas que Don Juan ait pu abandonner une épouse après tant de lettres, de soupirs et de larmes, jusqu’à briser « l’obstacle sacré d’un couvent ». Naïf, plein de respect pour la noblesse (« Un homme de sa qualité ferait une action si lâche ? »), il sert de contrepoint à Sganarelle, qui lui explique sans ménagement qui est son maître. Il change de couleur à ce portrait. Sa scène, qui s’appuie sur l’exposition par le dialogue, permet de présenter Don Juan avant qu’il paraisse.",
+      "citation": "Un homme de sa qualité ferait une action si lâche ?"
+    },
+    {
+      "nom": "Don Carlos",
+      "role": "frère de Done Elvire",
+      "description": "Don Carlos est l’un des deux frères d’Elvire. Il apparaît d’abord comme un gentilhomme que Don Juan sauve de trois voleurs, sans savoir qu’il est devant le séducteur de sa sœur. Il se dit lié par « les lois de l’honneur » à venger l’offense, mais refuse de tuer celui à qui il doit la vie. Entre son frère Don Alonse, qui veut tuer sur-le-champ, et sa dette de reconnaissance, il choisit la modération : il obtient un délai d’un jour. À l’acte V, il demande à Don Juan de réparer, publiquement, en reconnaissant Elvire comme sa femme, et se heurte aux excuses religieuses du séducteur. Sa phrase « Hé quoi ! toujours le ciel ! » résume sa lassitude. Il est un homme d’honneur, mais ouvert à la délibération.",
+      "citation": "Hé quoi ! toujours le ciel !"
+    },
+    {
+      "nom": "Don Alonse",
+      "role": "frère de Done Elvire",
+      "description": "Don Alonse est l’autre frère d’Elvire. Il n’apparaît qu’à l’acte III, scène 5, mais son rôle est important : il est le visage violent de l’honneur. Dès qu’il reconnaît Don Juan, il tire l’épée et déclare qu’il « faut qu’il meure ». Pour lui, la reconnaissance n’a aucune valeur face à l’offense : « l’honneur est infiniment plus précieux que la vie ». Il accuse son frère de faiblesse quand celui-ci le retient. Ses raisonnements sont rigides et sa vengeance immédiate, mais il cède à la volonté de Don Carlos et accepte un délai. Don Alonse, par contraste avec Carlos, montre deux conceptions de l’honneur nobiliaire : la vengeance à tout prix ou la maîtrise de soi.",
+      "citation": "Tous ces discours sont superflus : il faut qu’il meure."
+    },
+    {
+      "nom": "Don Louis",
+      "role": "père de Don Juan",
+      "description": "Don Louis est le père de Don Juan, un vieux gentilhomme qui défend une noblesse fondée sur le mérite. À l’acte IV, il lui adresse une longue tirade où il avoue que ce fils tant désiré fait le « chagrin et le supplice » de sa vie, et rappelle que « la naissance n’est rien où la vertu n’est pas ». Don Juan répond par l’ironie, puis par un souhait de mort dès qu’il est sorti. À l’acte V, Don Louis est la dupe de la fausse conversion : il pleure de joie, embrasse son fils et court l’annoncer à sa mère. C’est un père sincère et un peu naïf, qui pardonne au premier mot de repentir et sert d’instrument à l’hypocrisie de son fils.",
+      "citation": "Apprenez enfin qu’un gentilhomme qui vit mal est un monstre dans la nature"
+    },
+    {
+      "nom": "Le Pauvre",
+      "role": "Francisque, ermite pauvre retiré dans la forêt",
+      "description": "Le Pauvre, nommé Francisque dans la liste des personnages, apparaît une seule fois, à l’acte III, scène 2. C’est un homme qui vit dans la forêt depuis dix ans et prie pour ceux qui l’aident, tout en manquant de pain. Don Juan lui propose un louis d’or s’il accepte de jurer, de blasphémer. Le Pauvre refuse : « j’aime mieux mourir de faim ». Il est la seule personne de la pièce qui résiste à Don Juan par fidélité à ses principes, et qui n’a pas besoin de raisonner pour cela. Don Juan lui donne finalement l’argent « pour l’amour de l’humanité ». La notice de l’édition signale que cette scène fut retranchée dès la deuxième représentation, tant elle parut hardie.",
+      "citation": "Non, monsieur, j’aime mieux mourir de faim."
+    },
+    {
+      "nom": "Charlotte",
+      "role": "paysanne, fiancée de Pierrot",
+      "description": "Charlotte est une paysanne sur le point d’épouser Pierrot, qui la trouve trop froide. Quand Don Juan la courtise, elle hésite : on lui a toujours dit qu’il ne faut jamais croire les « monsieux », qui ne songent qu’à abuser les filles, et elle tient à son honneur. Mais la flatterie opère, et le rêve de devenir « madame » l’emporte : elle accepte la promesse de mariage, au grand dépit de Pierrot. Elle comprend trop tard, à l’arrivée de Mathurine, qu’elle n’est pas la seule. Son parler paysan, ses « Mon Dieu, ne jurez point ! je vous crois », ses simplicités montrent l’innocence d’une victime qui voudrait croire à un conte. Elle disparaît de la pièce après l’acte II.",
+      "citation": "Mon Dieu, ne jurez point ! je vous crois."
+    },
+    {
+      "nom": "Mathurine",
+      "role": "paysanne, seconde promise de Don Juan",
+      "description": "Mathurine est l’autre paysanne que Don Juan a séduite. Elle arrive au moment où il parle à Charlotte, et se montre plus décidée : elle lui demande, d’emblée, s’il parle d’amour à Charlotte aussi. Don Juan lui répond à voix basse que c’est Charlotte qui le poursuit et qu’il lui a répondu être engagé avec elle. Elle entre alors en querelle avec Charlotte, chacune croyant être la préférée : « C’est moi que monsieu a vue la première. » Don Juan les laisse se disputer, puis tient à chacune le même discours à l’oreille. La scène est un modèle de comédie : Mathurine y sert de double à Charlotte, et la répétition rend le mensonge de Don Juan visible.",
+      "citation": "C’est moi que monsieu a vue la première."
+    },
+    {
+      "nom": "Pierrot",
+      "role": "paysan, fiancé de Charlotte",
+      "description": "Pierrot est le paysan qui a sauvé Don Juan de la noyade, avec Lucas. Il en parle à Charlotte avec une admiration naïve pour les habits de cour, puis lui reproche de ne pas l’aimer assez. Quand il voit Don Juan baiser la main de sa fiancée, il proteste en défenseur de ses droits : « vous viendrez caresser nos femmes à note barbe ? ». Il reçoit des soufflets, menace d’aller tout dire à la tante de Charlotte, et regrette d’avoir sauvé son agresseur. Il est le premier à tenir tête à Don Juan sur son propre terrain, celui du droit du plus faible. Sa scène mêle la farce, avec ses coups et ses esquives, et la dénonciation du pouvoir qu’un noble exerce sur ceux qu’il a obligés.",
+      "citation": "ça n’est pas bian de battre les gens, et ce n’est pas là la récompense de v’s avoir sauvé d’être nayé"
+    },
+    {
+      "nom": "La Statue",
+      "role": "statue du Commandeur tué par Don Juan",
+      "description": "La Statue est celle du Commandeur, que Don Juan a tué six mois avant la pièce. Elle n’apparaît que par fragments : on la découvre dans son tombeau à l’acte III, où elle baisse la tête quand Don Juan l’invite à souper. À l’acte IV, elle vient s’asseoir à sa table, et l’invite à venir souper chez elle le lendemain. À l’acte V, elle arrête Don Juan, lui prend la main et l’avertit que « l’endurcissement au péché traîne une mort funeste ». Elle est l’instrument de la justice divine, mais aussi un personnage de théâtre, un coup de théâtre plus qu’un caractère : elle parle peu, et chaque mot est précis. C’est elle qui annonce la foudre à Don Juan.",
+      "citation": "On n’a pas besoin de lumière quand on est conduit par le ciel."
+    },
+    {
+      "nom": "La Violette",
+      "role": "valet de Don Juan",
+      "description": "La Violette est l’un des deux laquais de Don Juan, avec Ragotin. Il apparaît aux actes IV et V pour annoncer les visites : M. Dimanche, puis Don Louis. Il explique qu’il a répondu trois quarts d’heure durant que son maître n’était pas là, sans convaincre le marchand de partir. Il fait partie, avec Ragotin, du décor domestique de la pièce : ils servent à table, retirent l’assiette de Sganarelle à chaque bouchée et suivent la scène du souper avec la statue. Leur présence rappelle que Don Juan vit en grand seigneur, entouré de gens qui obéissent. Leur rôle est surtout comique, mais ils montrent aussi un monde qui sert celui qu’il ne respecte pas.",
+      "citation": "Monsieur, voilà monsieur votre père."
+    },
+    {
+      "nom": "Ragotin",
+      "role": "valet de Don Juan",
+      "description": "Ragotin est le second laquais de Don Juan. Il paraît aux actes IV et V, toujours avec La Violette. C’est lui qui annonce, à l’acte IV, la venue d’une dame voilée, Done Elvire. Pendant le souper, il retire l’assiette de Sganarelle à mesure que celui-ci la remplit, ce qui donne une scène de pure farce : Sganarelle le félicite avec ironie d’être si « habile à donner des assiettes nettes ». Avec La Violette, il forme la suite de Don Juan, et assiste, muet, à l’arrivée de la statue. Il n’a pas de caractère propre, mais il aide à peindre l’intérieur d’un grand seigneur au moment où celui-ci reçoit son créancier, son père, son ancienne épouse et une statue.",
+      "citation": "Monsieur, voici une dame voilée qui vient vous parler."
+    },
+    {
+      "nom": "Monsieur Dimanche",
+      "role": "marchand, créancier de Don Juan",
+      "description": "Monsieur Dimanche est le marchand à qui Don Juan doit de l’argent. Il vient à l’acte IV réclamer son dû et n’a pas le temps de parler : Don Juan l’accable de politesses, l’assoit de force, s’informe de sa femme, de sa fille Claudine, de son fils Colin et du chien Brusquet, puis le fait raccompagner par une escorte. M. Dimanche répète « Monsieur, je… » sans pouvoir finir une phrase et repart sans un sou. Sganarelle achève de le pousser dehors. Il est un personnage de farce, mais son rôle est social : il représente le bourgeois qui n’ose pas dire ses droits à un noble. Son nom est resté proverbial pour désigner un créancier qu’on étourdit.",
+      "citation": "il me fait tant de civilités et tant de compliments, que je ne saurais jamais lui demander de l’argent"
+    },
+    {
+      "nom": "La Ramée",
+      "role": "spadassin au service de Don Juan",
+      "description": "La Ramée est un spadassin, c’est-à-dire un homme d’épée à gages, qui travaille pour Don Juan. Il n’intervient qu’une fois, à l’acte II, scène 8, mais son message change le cours de l’action. Il prévient Don Juan, à voix basse, que douze hommes à cheval le cherchent et arriveront bientôt, et qu’ils ont interrogé un paysan qui l’a décrit. Don Juan doit quitter la région au plus vite, et abandonne Charlotte et Mathurine. La Ramée sert donc à rappeler que le héros est un homme recherché, entouré de gens de main, et que ses plaisirs ont un coût. Son entrée coupe net l’épisode paysan et ouvre le quiproquo des habits échangés.",
+      "citation": "Monsieur, je viens vous avertir qu’il ne fait pas bon ici pour vous."
+    },
+    {
+      "nom": "Le Spectre",
+      "role": "apparition en femme voilée, qui devient le Temps",
+      "description": "Le Spectre apparaît à l’acte V, scène 5, juste avant la statue. Il prend d’abord la forme d’une femme voilée, puis celle du Temps, avec sa faux à la main. Il avertit Don Juan qu’il « n’a plus qu’un moment à pouvoir profiter de la miséricorde du ciel » et que, s’il ne se repent pas, « sa perte est résolue ». Sganarelle y voit un signe du ciel. Don Juan veut éprouver avec son épée si c’est un corps ou un esprit, et le spectre s’envole. C’est la dernière chance que la pièce offre à Don Juan, après Elvire et la statue. Son refus montre que l’orgueil du héros l’emporte sur la peur et que sa chute est une décision.",
+      "citation": "Don Juan n’a plus qu’un moment à pouvoir profiter de la miséricorde du ciel, et s’il ne se repent ici, sa perte est résolue."
+    }
+  ],
+  "analyse_intro": "Molière mêle dans Dom Juan la farce, la satire sociale et le débat d’idées sur la religion, avant de finir sur un coup de théâtre tragique. Cinq questions reviennent le plus souvent quand on étudie la pièce.",
+  "themes": [
+    {
+      "titre": "Comment Molière dénonce-t-il l’hypocrisie dans Dom Juan ?",
+      "texte": [
+        "L’hypocrisie est le sujet de l’acte V, et Don Juan en fait l’éloge. Après avoir trompé son père par une fausse conversion, il explique à Sganarelle que « l’hypocrisie est un vice à la mode, et tous les vices à la mode passent pour vertus » (acte V, scène 2). Le calcul est précis : l’hypocrite est « privilégié », car personne n’ose l’attaquer, et ceux qui le font se heurtent à toute « la cabale », c’est-à-dire le parti des faux dévots. Sous le manteau de la religion, on peut tout faire en toute impunité.",
+        "Molière ne dénonce pas seulement cette hypocrisie religieuse, qui renvoie à Tartuffe et aux attaques que cette pièce lui avait values. Il montre qu’elle est partout : Don Juan lui-même joue la comédie à Charlotte et Mathurine, en promettant à chacune le mariage, et à M. Dimanche, qu’il comble de compliments pour ne pas le payer. Il parle d’honneur à Don Carlos (« Je suis ami de don Juan »), alors qu’il est le séducteur d’Elvire. Chaque scène est un masque de plus.",
+        "La dénonciation passe par la technique théâtrale : l’hypocrite, ici, dévoile son jeu au spectateur. La confidence à Sganarelle (acte V, scène 2) rend le public complice et juge. Quand Don Juan répond à Don Carlos : « C’est le ciel qui le veut ainsi », nous savons que c’est faux, et nous voyons la formule fonctionner sur les autres. La pièce montre l’hypocrisie à l’œuvre plutôt qu’elle ne la condamne en discours."
+      ],
+      "citations": [
+        "l’hypocrisie est un vice à la mode, et tous les vices à la mode passent pour vertus",
+        "l’hypocrisie est un vice privilégié",
+        "Hé quoi ! toujours le ciel !"
+      ]
+    },
+    {
+      "titre": "Dom Juan est-il athée, et à quoi croit-il vraiment ?",
+      "texte": [
+        "Don Juan refuse de répondre à Sganarelle sur le ciel, l’enfer et le diable : il se dérobe, ou rit. Quand son valet le presse de dire en quoi il croit, il répond : « Je crois que deux et deux sont quatre, Sganarelle, et que quatre et quatre sont huit » (acte III, scène 1). La seule certitude qu’il admet est mathématique, c’est-à-dire vérifiable. Il refuse même la médecine, qu’il juge « pure grimace ».",
+        "C’est ce refus de croire qui rend la pièce scandaleuse en 1665 : un libertin désigne alors un esprit libre en matière de religion, souvent un incrédule qui raille les dévots. Mais Molière n’en fait pas un penseur isolé. Sganarelle, son contradicteur, est un valet qui défend Dieu avec de mauvais arguments, comme la chaîne absurde de proverbes de l’acte V. Cette faiblesse du défenseur nourrit les critiques de l’époque : la notice de l’édition cite le prince de Conti, qui reproche à Molière de confier la cause de Dieu à un valet.",
+        "Don Juan a pourtant des limites. Il est incrédule, mais courageux : il sauve Don Carlos, il donne un louis d’or au Pauvre, il offre sa main à la statue. Surtout, les signes surnaturels le laissent froid : face au spectre, il refuse de se repentir, car « il ne sera pas dit, quoi qu’il arrive, que je sois capable de me repentir » (acte V, scène 5). Plus qu’athée, il est orgueilleux : il ne veut plier devant rien."
+      ],
+      "citations": [
+        "Je crois que deux et deux sont quatre, Sganarelle, et que quatre et quatre sont huit.",
+        "Non, non, il ne sera pas dit, quoi qu’il arrive, que je sois capable de me repentir."
+      ]
+    },
+    {
+      "titre": "Que dit Dom Juan de l’amour et de la fidélité ?",
+      "texte": [
+        "Pour Don Juan, la fidélité est un « faux honneur ». Il le dit à Sganarelle dès l’acte I : « la constance n’est bonne que pour des ridicules ». Il aime la conquête, pas la possession : « tout le plaisir de l’amour est dans le changement ». La tirade où il se compare à Alexandre, qui voulait d’autres mondes à conquérir, fait de la séduction une guerre sans fin.",
+        "La pièce montre ce que ce principe coûte aux autres. Done Elvire, enlevée d’un couvent, est abandonnée après le mariage. Charlotte et Mathurine, deux paysannes sans défense, reçoivent des promesses identiques et n’ont aucun moyen de les faire respecter. Don Juan sait manier la rhétorique de la séduction : il flatte, il multiplie les compliments, il joue sur la jalousie. À Mathurine il dit « Je vous adore », à Charlotte « Je suis tout à vous », dans la même scène (acte II, scène 5).",
+        "Molière laisse pourtant à Don Juan une forme de cohérence. Il ne ment pas sur sa nature : « J’aime la liberté en amour, tu le sais » (acte III, scène 6), dit-il. Il ne prétend l’inverse qu’à ses victimes. La pièce n’a pas de scène d’amour sincère, sauf peut-être celle d’Elvire à l’acte IV, qui parle d’un amour « détaché de tout ». Le contraste entre ces deux paroles, l’une de possession et l’autre de don, structure la pièce."
+      ],
+      "citations": [
+        "Non, non, la constance n’est bonne que pour des ridicules",
+        "tout le plaisir de l’amour est dans le changement",
+        "J’aime la liberté en amour, tu le sais",
+        "Il faut faire, et non pas dire ; et les effets décident mieux que les paroles."
+      ]
+    },
+    {
+      "titre": "Que reproche la pièce à la noblesse de Don Juan ?",
+      "texte": [
+        "Don Juan est un grand seigneur, et il compte sur son rang pour échapper aux conséquences. Il a tué un commandeur et déclare : « J’ai eu ma grâce de cette affaire » ; il rencontre des créanciers comme M. Dimanche et les paye de politesses ; il frappe un paysan pour avoir protesté. Sganarelle le résume dès l’acte I : « un grand seigneur méchant homme est une terrible chose ». Le privilège de la naissance sert ici de couverture au vice.",
+        "La critique la plus nette vient de Don Louis, son père. À l’acte IV, il lui demande : « qu’avez-vous fait dans le monde pour être gentilhomme ? ». Sa réponse est une doctrine : « la naissance n’est rien où la vertu n’est pas », « la vertu est le premier titre de noblesse ». Il va jusqu’à dire qu’il ferait « plus d’état du fils d’un crocheteur, qui serait honnête homme, que du fils d’un monarque qui vivrait comme vous ». Cette tirade est le centre moral de la pièce.",
+        "Les deux frères d’Elvire montrent l’autre face de la noblesse : l’honneur comme code de vengeance. Don Alonse veut tuer sur-le-champ, Don Carlos veut respecter sa dette de reconnaissance. Les deux sont liés par ce que Don Carlos appelle « les lois de l’honneur », qui peuvent dépendre « de la fantaisie du premier téméraire ». Molière montre ainsi une aristocratie prise entre le libertinage de Don Juan et la rigidité d’un honneur qui coûte des vies."
+      ],
+      "citations": [
+        "Et qu’avez-vous fait dans le monde pour être gentilhomme ?",
+        "la naissance n’est rien où la vertu n’est pas",
+        "que la vertu est le premier titre de noblesse",
+        "un grand seigneur méchant homme est une terrible chose"
+      ]
+    },
+    {
+      "titre": "Dom Juan est-il une comédie ou une tragédie ?",
+      "texte": [
+        "Molière appelle Dom Juan une comédie, et la pièce en contient tous les ressorts. Il y a un valet poltron qui parle trop, des coups de bâton (quatre soufflets à Pierrot), un créancier étourdi de compliments (M. Dimanche), un faux médecin qui prescrit au hasard, des quiproquos de paysans en patois. Sganarelle en est le principal moteur comique : il ouvre la pièce sur l’éloge du tabac et la ferme sur « Mes gages ! ».",
+        "Mais la pièce bascule. Dès l’acte III, la statue du Commandeur baisse la tête, et le surnaturel entre en scène. À l’acte IV, un souper tourne à l’épouvante quand la statue s’attable. À l’acte V, un spectre, la faux du Temps, la main brûlante, le tonnerre, la terre qui s’ouvre : la mise en scène est d’opéra plus que de comédie. La notice de l’édition note d’ailleurs que cette fin a été jugée artificielle, car elle passe « du monde réel et prosaïque, dans le domaine de l’imagination et de la poésie ».",
+        "Cette alliance est voulue. Le même Don Juan qui fait rire avec M. Dimanche fait peur avec l’hypocrisie ; le même Sganarelle qui fuit devant le danger pleure sur Elvire. Molière écrit la pièce en prose, plus proche de la conversation que des vers, ce qui laisse passer sans heurt le comique du valet et la gravité du père. Le dernier mot, « Mes gages », ramène la comédie sur la dernière scène, mais personne ne rit tout à fait."
+      ],
+      "citations": [
+        "du monde réel et prosaïque, dans le domaine de l’imagination et de la poésie",
+        "Mes gages, Mes gages, Mes gages !"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "texte": "le plus grand scélérat que la terre ait jamais porté",
+      "chapitre": "Acte I, scène 1, Sganarelle",
+      "contexte": "Sganarelle brosse le portrait de son maître à Gusman, avant que Don Juan n’entre en scène. La phrase annonce l’excès : Don Juan n’est pas un libertin ordinaire, mais un homme qui ne croit ni ciel, ni saint, ni Dieu."
+    },
+    {
+      "texte": "Mais un grand seigneur méchant homme est une terrible chose",
+      "chapitre": "Acte I, scène 1, Sganarelle",
+      "contexte": "Le valet explique pourquoi il continue de servir un maître qu’il juge odieux. Le rang protège le vice, et la peur remplace chez lui le zèle : il obéit en détestant ce qu’il fait."
+    },
+    {
+      "texte": "Non, non, la constance n’est bonne que pour des ridicules",
+      "chapitre": "Acte I, scène 2, Don Juan",
+      "contexte": "Don Juan répond à Sganarelle qui le reprend sur ses nombreux mariages. Il fait de l’infidélité une règle de vie : la fidélité serait un faux honneur, pour ceux qui n’ont pas le courage de désirer."
+    },
+    {
+      "texte": "tout le plaisir de l’amour est dans le changement",
+      "chapitre": "Acte I, scène 2, Don Juan",
+      "contexte": "Au cœur de la tirade de l’inconstance, Don Juan résume son principe : on aime pour conquérir, non pour posséder. Une fois la résistance vaincue, « tout le beau de la passion est fini »."
+    },
+    {
+      "texte": "je me sens un cœur à aimer toute la terre",
+      "chapitre": "Acte I, scène 2, Don Juan",
+      "contexte": "Don Juan se compare à Alexandre, qui voulait d’autres mondes à conquérir. Sa passion n’a pas de borne, et c’est ce qui le rend à la fois séduisant et dangereux."
+    },
+    {
+      "texte": "Il faut faire, et non pas dire ; et les effets décident mieux que les paroles.",
+      "chapitre": "Acte II, scène 5, Don Juan",
+      "contexte": "Face à Charlotte et Mathurine qui lui demandent laquelle il a promis d’épouser, Don Juan esquive. La maxime est ironique : il n’accomplit jamais ses promesses, mais prétend remettre la preuve aux actes."
+    },
+    {
+      "texte": "Je crois que deux et deux sont quatre, Sganarelle, et que quatre et quatre sont huit.",
+      "chapitre": "Acte III, scène 1, Don Juan",
+      "contexte": "Sganarelle lui demande en quoi il croit, puisqu’il rejette le ciel, l’enfer, le diable. Cette réponse fait de l’arithmétique sa seule religion. Le valet, exaspéré, en tire une phrase célèbre : « La belle croyance et les beaux articles de foi que voici ! »"
+    },
+    {
+      "texte": "Va, va, je te le donne pour l’amour de l’humanité.",
+      "chapitre": "Acte III, scène 2, Don Juan",
+      "contexte": "Le Pauvre a refusé de jurer pour un louis d’or. Don Juan lui donne finalement la pièce, au nom d’une valeur sans lien avec Dieu. Une note de l’édition remarque que le mot humanité n’était pas d’un usage populaire à l’époque."
+    },
+    {
+      "texte": "Mon cœur est à toutes les belles, et c’est à elles à le prendre tour à tour, et à le garder tant qu’elles le pourront.",
+      "chapitre": "Acte III, scène 6, Don Juan",
+      "contexte": "Don Juan explique à Sganarelle qu’il n’aime plus Elvire. La phrase renverse la logique du mariage : le cœur ne se donne pas, il appartient à celles qui savent le retenir un moment."
+    },
+    {
+      "texte": "la naissance n’est rien où la vertu n’est pas",
+      "chapitre": "Acte IV, scène 6, Don Louis",
+      "contexte": "Don Louis rappelle à son fils qu’on ne tient pas sa noblesse de ses ancêtres seulement : elle se mérite par la conduite. C’est la leçon morale la plus directe de la pièce."
+    },
+    {
+      "texte": "Eh ! mourez le plus tôt que vous pourrez, c’est le mieux que vous puissiez faire.",
+      "chapitre": "Acte IV, scène 7, Don Juan",
+      "contexte": "Don Juan lance cette phrase à son père, alors que celui-ci vient de sortir et ne peut plus l’entendre. C’est l’un des moments où le héros cesse de séduire et de plaisanter pour montrer toute sa dureté envers sa famille."
+    },
+    {
+      "texte": "On n’a pas besoin de lumière quand on est conduit par le ciel.",
+      "chapitre": "Acte IV, scène 12, La Statue",
+      "contexte": "Don Juan demande un flambeau pour éclairer le départ de la statue. Sa réponse est la plus calme et la plus menaçante : elle annonce que la scène suivante n’aura plus rien d’humain."
+    },
+    {
+      "texte": "l’hypocrisie est un vice à la mode, et tous les vices à la mode passent pour vertus",
+      "chapitre": "Acte V, scène 2, Don Juan",
+      "contexte": "Don Juan vient de feindre sa conversion devant son père. Seul avec Sganarelle, il avoue la ruse et fait l’éloge de l’hypocrisie, qui permet d’être considéré en continuant de mal vivre."
+    },
+    {
+      "texte": "l’hypocrisie est un vice privilégié",
+      "chapitre": "Acte V, scène 2, Don Juan",
+      "contexte": "Dans la même tirade, Don Juan explique pourquoi l’hypocrite est intouchable : tous les autres vices des hommes peuvent être attaqués librement, mais celui-là se protège par la solidarité de tout un parti, qui prend sa défense."
+    },
+    {
+      "texte": "tant va la cruche à l’eau, qu’enfin elle se brise",
+      "chapitre": "Acte V, scène 2, Sganarelle",
+      "contexte": "Le valet, qui ne sait plus comment arrêter son maître, lance un proverbe, puis une chaîne de phrases sans suite qui aboutit à « vous serez damné à tous les diables ». Le ridicule du raisonnement n’enlève rien à l’inquiétude."
+    },
+    {
+      "texte": "Hé quoi ! toujours le ciel !",
+      "chapitre": "Acte V, scène 3, Don Carlos",
+      "contexte": "À chaque exigence de Don Carlos, Don Juan répond que le ciel s’y oppose ou le veut ainsi. Cette exclamation de lassitude montre que l’hypocrisie religieuse ne trompe plus l’un des frères d’Elvire."
+    },
+    {
+      "texte": "Non, non, il ne sera pas dit, quoi qu’il arrive, que je sois capable de me repentir.",
+      "chapitre": "Acte V, scène 5, Don Juan",
+      "contexte": "Le spectre vient de lui rappeler qu’il n’a plus qu’un moment pour se repentir. Don Juan refuse, non par conviction, mais par défi : il préfère périr que de céder."
+    },
+    {
+      "texte": "l’endurcissement au péché traîne une mort funeste",
+      "chapitre": "Acte V, scène 6, La Statue",
+      "contexte": "La statue, la main de Don Juan dans la sienne, annonce la sentence juste avant que la foudre ne tombe. Ce sont les derniers mots qu’elle prononce dans la pièce."
+    },
+    {
+      "texte": "Ah ! mes gages ! mes gages !",
+      "chapitre": "Acte V, scène 7, Sganarelle",
+      "contexte": "Resté seul après la mort de son maître, Sganarelle énumère ce que sa mort répare, puis se plaint de perdre ses gages. Ce dernier cri ramène la pièce à la comédie."
+    }
+  ],
+  "explications": [
+    {
+      "slug": "acte-1-scene-2",
+      "titre": "Acte I, scène 2 : la tirade de l’inconstance",
+      "extrait": "Don Juan\nQuoi ! tu veux qu’on se lie à demeurer au premier objet qui nous prend, qu’on renonce au monde pour lui, et qu’on n’ait plus d’yeux pour personne ?\nLa belle chose de vouloir se piquer d’un faux honneur d’être fidèle, de s’ensevelir pour toujours dans une passion, et d’être mort dès sa jeunesse à toutes les autres beautés qui nous peuvent frapper les yeux !\nNon, non, la constance n’est bonne que pour des ridicules ; toutes les belles ont droit de nous charmer, et l’avantage d’être rencontrée la première ne doit point dérober aux autres les justes prétentions qu’elles ont toutes sur nos cœurs.\nPour moi, la beauté me ravit partout où je la trouve, et je cède facilement à cette douce violence dont elle nous entraîne.\nJ’ai beau être engagé, l’amour que j’ai pour une belle n’engage point mon âme à faire injustice aux autres ; je conserve des yeux pour voir le mérite de toutes, et rends à chacune les hommages et les tributs où la nature nous oblige.\nQuoi qu’il en soit, je ne puis refuser mon cœur à tout ce que je vois d’aimable ; et, dès qu’un beau visage me le demande, si j’en avais dix mille, je les donnerais tous.\nLes inclinations naissantes, après tout, ont des charmes inexplicables, et tout le plaisir de l’amour est dans le changement.\nOn goûte une douceur extrême à réduire, par cent hommages, le cœur d’une jeune beauté, à voir de jour en jour les petits progrès qu’on y fait, à combattre, par des transports, par des larmes et des soupirs, l’innocente pudeur d’une âme qui a peine à rendre les armes, à forcer pied à pied toutes les petites résistances qu’elle nous oppose, à vaincre les scrupules dont elle se fait un honneur, et la mener doucement où nous avons envie de la faire venir.\nMais lorsqu’on en est maître une fois, il n’y a plus rien à dire ni plus rien à souhaiter ; tout le beau de la passion est fini, et nous nous endormons dans la tranquillité d’un tel amour, si quelque objet nouveau ne vient réveiller nos désirs, et présenter à notre cœur les charmes attrayants d’une conquête à faire.\nEnfin il n’est rien de si doux que de triompher de la résistance d’une belle personne ; et j’ai, sur ce sujet, l’ambition des conquérants, qui volent perpétuellement de victoire en victoire, et ne peuvent se résoudre à borner leurs souhaits.\nIl n’est rien qui puisse arrêter l’impétuosité de mes désirs : je me sens un cœur à aimer toute la terre ; et, comme Alexandre, je souhaiterais qu’il y eût d’autres mondes pour y pouvoir étendre mes conquêtes amoureuses.\nSganarelle\nVertu de ma vie, comme vous débitez ! Il semble que vous ayez appris cela par cœur, et vous parlez tout comme un livre.\nDon Juan\nQu’as-tu à dire là-dessus ?\nSganarelle\nMa foi ! j’ai à dire, et je ne sais que dire ; car vous tournez les choses d’une manière, qu’il semble que vous avez raison ; et cependant il est vrai que vous ne l’avez pas.\nJ’avais les plus belles pensées du monde, et vos discours m’ont brouillé tout cela.",
+      "situation": "Dans la scène 2 de l’acte I, Don Juan répond à son valet Sganarelle, qui n’approuve pas sa manière d’aimer de tous côtés. L’extrait contient la longue tirade où il défend l’inconstance et se compare aux conquérants (l. 1 à 11), puis la réaction de Sganarelle, qui se dit étourdi par un tel discours (l. 12 à 15).",
+      "problematique": "Comment Don Juan transforme-t-il l’inconstance en art de vivre, et pourquoi le spectateur peut-il en rire tout en s’en inquiéter ?",
+      "mouvements": [
+        {
+          "titre": "Le refus de la fidélité",
+          "lignes": "l. 1 à 3",
+          "analyse": [
+            "Don Juan répond à Sganarelle par une interrogation indignée : « Quoi ! tu veux qu’on se lie à demeurer au premier objet qui nous prend, qu’on renonce au monde pour lui, et qu’on n’ait plus d’yeux pour personne ? ». La phrase présente la fidélité comme une série de renoncements : se lier, renoncer au monde, ne plus voir personne. La gradation est volontairement caricaturale. Le mot « objet », employé dans le langage galant, ravale en outre la femme aimée au rang de chose qui « prend » l’homme.",
+            "À la ligne 2, l’exclamation « La belle chose de vouloir se piquer d’un faux honneur d’être fidèle » est une antiphrase : Don Juan déclare admirable ce qu’il juge absurde, et dénie à la fidélité toute valeur morale en la qualifiant de « faux honneur ». Il utilise le champ lexical de la mort pour la décrire : « s’ensevelir », « être mort dès sa jeunesse ». La constance est une tombe.",
+            "La ligne 3 prend la forme d’une maxime : « la constance n’est bonne que pour des ridicules ». La restriction ne… que et le nom « ridicules » rejettent les fidèles hors du monde de l’esprit. Don Juan reprend ensuite le vocabulaire du droit : les belles ont « droit de nous charmer », les autres ont des « justes prétentions ». Il retourne la morale commune : l’injustice, selon lui, serait de se limiter à une seule femme. Il argumente en avocat, avec une logique sûre de soi, et cette habileté est déjà un danger."
+          ]
+        },
+        {
+          "titre": "L’éloge du désir et du changement",
+          "lignes": "l. 4 à 8",
+          "analyse": [
+            "Dans ce deuxième mouvement, Don Juan passe de la polémique à la confession de sa nature. À la ligne 4, il se présente comme victime d’une « douce violence » : l’oxymore dit qu’il cède à une force aimable. Le sujet de la phrase est « la beauté » et lui n’est que celui qui est « ravi » : il se déresponsabilise. À la ligne 5, « J’ai beau être engagé » avoue l’infidélité en la présentant comme un fait ; le vocabulaire féodal des « hommages » et des « tributs » fait de lui un seigneur qui rend à chacune ce qu’il lui doit, par « justice ».",
+            "La ligne 6 est une hyperbole : « si j’en avais dix mille, je les donnerais tous ». Le conditionnel irréel traduit à la fois sa générosité affichée et son excès. La ligne 7 donne le principe, en phrase de vérité générale : « tout le plaisir de l’amour est dans le changement ». L’amour est une conquête, non un état.",
+            "La ligne 8 est la plus longue du passage et la plus révélatrice. Une série d’infinitifs introduits par « à » (réduire, voir, combattre, forcer, vaincre, mener) mime la patience du chasseur. Le lexique est militaire : « rendre les armes », « forcer pied à pied », « résistances ». La femme est une place forte, dont la « pudeur » est « innocente » : Don Juan sait qu’il trompe quelqu’un qui ne se défend pas à armes égales. L’adverbe « doucement » donne à la phrase une cruauté tranquille : il la mène « où nous avons envie de la faire venir »."
+          ]
+        },
+        {
+          "titre": "La logique de la conquête sans fin et la réaction du valet",
+          "lignes": "l. 9 à 15",
+          "analyse": [
+            "À la ligne 9, « Mais lorsqu’on en est maître une fois » renverse le tableau : la victoire marque la fin du plaisir. « tout le beau de la passion est fini », et l’amour stable est présenté comme un sommeil : « nous nous endormons dans la tranquillité d’un tel amour ». Seul un « objet nouveau » peut « réveiller » les désirs. Le cycle qui s’en dégage, désir, conquête, ennui, nouveau désir, explique l’inconstance mieux que n’importe quel principe moral.",
+            "Aux lignes 10 et 11, Don Juan se compare aux « conquérants » qui « volent perpétuellement de victoire en victoire », puis à Alexandre. La comparaison est flatteuse, mais elle montre aussi une démesure : « je me sens un cœur à aimer toute la terre ». L’hyperbole et l’expression « conquêtes amoureuses », qui accole le politique et l’amoureux, dessinent un être insatiable. La phrase se termine sur une image d’expansion, « d’autres mondes », qui ouvre sur l’infini et donc sur la perte de mesure.",
+            "Les lignes 12 à 15 rendent la parole à Sganarelle, et la tonalité change. Son verbe « débitez » désigne à la fois la récitation et la vente : il sent que le discours est rodé : « appris cela par cœur », dit-il, et prononcé « tout comme un livre ». Puis il avoue son impuissance : « j’ai à dire, et je ne sais que dire ». Il perçoit le sophisme : « vous tournez les choses d’une manière, qu’il semble que vous avez raison ; et cependant il est vrai que vous ne l’avez pas ». Le valet n’a pas d’arguments, seulement une intuition. Le comique naît de ce décalage, mais la scène laisse un malaise : le raisonnement séduit sans convaincre."
+          ]
+        }
+      ],
+      "grammaire": [
+        "Question : analysez la phrase de la ligne 1, « Quoi ! tu veux qu’on se lie à demeurer au premier objet qui nous prend, qu’on renonce au monde pour lui, et qu’on n’ait plus d’yeux pour personne ? ». Réponse : la proposition principale est « tu veux ». Elle est suivie de trois subordonnées conjonctives complétives, compléments d’objet direct de « veux » : « qu’on se lie… », « qu’on renonce… » et « qu’on n’ait plus d’yeux… ». Leurs verbes (se lie, renonce, ait) sont au subjonctif présent, mode imposé par le verbe de volonté « vouloir ». Dans la première complétive, « qui nous prend » est une subordonnée relative qui complète l’antécédent « objet ». L’accumulation de ces trois subordonnées donne à la fidélité l’allure d’un long programme de renoncements, ce que Don Juan veut montrer."
+      ],
+      "conclusion": [
+        "La tirade donne à Don Juan sa philosophie : le désir ne dure que dans la conquête. Elle est construite comme un plaidoyer, avec questions rhétoriques, maximes, comparaisons flatteuses et lexique militaire. Elle fait rire par son éloquence et par la déconfiture de Sganarelle, mais elle inquiète parce qu’elle annonce la suite : Elvire abandonnée, les paysannes trompées. Dès l’acte I, la pièce révèle que le séducteur parle mieux qu’il n’a raison."
+      ],
+      "ouverture": [
+        "Cette virtuosité verbale se retrouve à l’acte V, scène 2, où Don Juan met la même éloquence au service de l’hypocrisie. Hors de la pièce, on peut rapprocher cette tirade de Valmont dans Les Liaisons dangereuses de Laclos (1782), autre libertin qui traite la séduction comme une campagne militaire et en fait un jeu d’intelligence."
+      ]
+    },
+    {
+      "slug": "acte-2-scene-5",
+      "titre": "Acte II, scène 5 : la double séduction de Charlotte et de Mathurine",
+      "extrait": "Mathurine\nQuoi ! Charlotte…\nDon Juan, bas, à Mathurine.\nTout ce que vous lui direz sera inutile ; elle s’est mis cela dans la tête.\nCharlotte\nQuement donc ! Mathurine…\nDon Juan, bas, à Charlotte.\nC’est en vain que vous lui parlerez ; vous ne lui ôterez point cette fantaisie.\nMathurine\nEst-ce que… ?\nDon Juan, bas, à Mathurine.\nIl n’y a pas moyen de lui faire entendre raison.\nCharlotte\nJe voudrais…\nDon Juan, bas, à Charlotte.\nElle est obstinée comme tous les diables.\nMathurine\nVrament…\nDon Juan, bas, à Mathurine.\nNe lui dites rien, c’est une folle.\nCharlotte\nJe pense…\nDon Juan, bas, à Charlotte.\nLaissez-la là, c’est une extravagante.\n[…]\nDon Juan\nQue voulez-vous que je dise ? Vous soutenez également toutes deux que je vous ai promis de vous prendre pour femmes.\nEst-ce que chacune de vous ne sait pas ce qui en est, sans qu’il soit nécessaire que je m’explique davantage ? Pourquoi m’obliger là-dessus à des redites ?\nCelle à qui j’ai promis effectivement n’a-t-elle pas, en elle-même, de quoi se moquer des discours de l’autre ; et doit-elle se mettre en peine, pourvu que j’accomplisse ma promesse ?\nTous les discours n’avancent point les choses. Il faut faire, et non pas dire ; et les effets décident mieux que les paroles.\nAussi n’est-ce rien que par là que je vous veux mettre d’accord, et l’on verra, quand je me marierai, laquelle des deux a mon cœur.\n(bas, à Mathurine.) Laissez-lui croire ce qu’elle voudra. (bas, à Charlotte.) Laissez-la se flatter dans son imagination.\n(bas, à Mathurine.) Je vous adore. (bas, à Charlotte.) Je suis tout à vous.\n(bas, à Mathurine.) Tous les visages sont laids auprès du vôtre. (bas, à Charlotte.) On ne peut plus souffrir les autres quand on vous a vue.\n(haut.) J’ai un petit ordre à donner, je viens vous retrouver dans un quart d’heure.",
+      "situation": "Cette scène est numérotée scène 5 de l’acte II dans le texte étudié ; plusieurs éditions modernes la numérotent 4. Mathurine et Charlotte, deux paysannes à qui Don Juan a promis le mariage, se découvrent rivales devant lui. L’extrait montre d’abord les apartés croisés par lesquels il leur ment à chacune (l. 1 à 12), puis sa réponse quand elles lui demandent de trancher (l. 14 à 22).",
+      "problematique": "Comment la scène transforme-t-elle une querelle de paysannes en démonstration de l’art du mensonge de Don Juan ?",
+      "mouvements": [
+        {
+          "titre": "Le jeu des apartés en miroir",
+          "lignes": "l. 1 à 12",
+          "analyse": [
+            "Le premier mouvement repose sur une construction symétrique : à chaque réplique d’une paysanne, Don Juan répond à voix basse à l’autre, et tour à tour. Mathurine commence (« Quoi ! Charlotte… »), il répond à Mathurine ; Charlotte enchaîne (« Quement donc ! Mathurine… »), il répond à Charlotte. Le public voit la mécanique : chacune reçoit le même discours, dans le même ordre, avec les mots de l’autre.",
+            "Les répliques des paysannes sont inachevées : « Quoi ! Charlotte… », « Est-ce que… ? », « Je voudrais… », « Vrament… », « Je pense… ». Ces points de suspension indiquent qu’elles ne peuvent pas finir leurs phrases : Don Juan les interrompt avec son aparté, ce qui les empêche de se parler directement. La scène est un exercice de metteur en scène : il se place entre elles, passe de l’une à l’autre, et dirige leur dialogue sans qu’elles s’en rendent compte.",
+            "Le contenu de ses mensonges est aussi symétrique : chacune est accusée d’être « obstinée comme tous les diables », « une folle », « une extravagante ». Le champ lexical de la folie suffit à discréditer l’adversaire sans qu’il ait à se justifier. Les mots de Don Juan sont brefs, impératifs (« Laissez-la là », « Ne lui dites rien ») : il commande. La comédie vient de la répétition, qui est un procédé de farce, mais le spectateur comprend aussi que le séducteur sait parfaitement ce qu’il fait."
+          ]
+        },
+        {
+          "titre": "La réponse publique : refus de trancher",
+          "lignes": "l. 14 à 18",
+          "analyse": [
+            "Lorsqu’elles lui demandent de départager, Don Juan répond d’abord par une question rhétorique : « Que voulez-vous que je dise ? ». Cette question renvoie la responsabilité aux paysannes. Il reformule ensuite leur situation avec une neutralité feinte : « Vous soutenez également toutes deux que je vous ai promis de vous prendre pour femmes ». L’adverbe « également » place les deux femmes sur le même plan et évite de désavouer l’une.",
+            "À la ligne 15, il pose deux nouvelles questions : « Est-ce que chacune de vous ne sait pas ce qui en est […] ? » et « Pourquoi m’obliger là-dessus à des redites ? ». Le raisonnement est sophistique : puisque chacune sait ce qui s’est passé, elle n’a pas besoin d’explications. À la ligne 16, il va plus loin : celle à qui il a « promis effectivement » peut se moquer de l’autre. Chacune est donc invitée à se croire la préférée.",
+            "La ligne 17 contient la maxime : « Il faut faire, et non pas dire ; et les effets décident mieux que les paroles ». L’antithèse entre faire et dire est ironique, car Don Juan ne fait jamais rien de ce qu’il dit, et ses actes sont des paroles vides. Ligne 18, le futur « l’on verra, quand je me marierai » renvoie la décision à un moment indéterminé. Il feint de demander aux deux femmes d’attendre pour vérifier sa parole, alors qu’il sait qu’il n’y aura pas de mariage."
+          ]
+        },
+        {
+          "titre": "Les secrets contradictoires et la fuite",
+          "lignes": "l. 19 à 22",
+          "analyse": [
+            "Le dernier mouvement revient aux apartés, mais cette fois à l’intérieur de la même réplique. Les didascalies alternent : « (bas, à Mathurine.) », « (bas, à Charlotte.) », puis « (haut.) ». Don Juan se tourne vers l’une, puis vers l’autre, dans la même phrase. Le comédien doit changer de ton et de direction en une demi-seconde, ce qui produit un effet de vitesse et de virtuosité.",
+            "Les flatteries sont à la fois symétriques et contradictoires. À Mathurine : « Je vous adore » ; à Charlotte : « Je suis tout à vous ». À Mathurine : « Tous les visages sont laids auprès du vôtre » ; à Charlotte : « On ne peut plus souffrir les autres quand on vous a vue ». Dans les deux cas, « les autres » inclut l’autre paysanne : le spectateur voit la contradiction que les deux femmes ne peuvent pas voir. Les hyperboles (« adore », « tout à vous », « laids ») sont aussi excessives que celles de la scène 2, où Don Juan flattait Charlotte.",
+            "La dernière phrase, « (haut.) J’ai un petit ordre à donner, je viens vous retrouver dans un quart d’heure », est un prétexte banal, presque ridicule, qui lui sert à s’échapper. Le « quart d’heure » est un faux délai : à la scène 9, il quittera les deux femmes pour de bon, sans rien avoir tenu. Cette sortie prouve que la séduction chez Don Juan n’est qu’une suite d’effets de parole : il s’en va aussi facilement qu’il est venu, laissant deux jeunes filles à leurs illusions."
+          ]
+        }
+      ],
+      "grammaire": [
+        "Question : analysez la phrase de la ligne 17, « Il faut faire, et non pas dire ; et les effets décident mieux que les paroles ». Réponse : la phrase se compose de deux propositions coordonnées par « et ». La première, « Il faut faire, et non pas dire », contient le verbe impersonnel « falloir » : « il » est un sujet apparent, et les infinitifs « faire » et « dire » en sont le sujet réel. « Non pas » oppose les deux infinitifs en excluant le second. La seconde proposition a pour sujet « les effets », pour verbe « décident » et pour complément du comparatif « mieux » le groupe « que les paroles » ; « mieux » est le comparatif de supériorité de « bien ». Le présent est de vérité générale : la phrase prend l’allure d’un proverbe."
+      ],
+      "conclusion": [
+        "La scène est conçue comme un numéro de comique de farce, avec ses répliques interrompues et ses mouvements symétriques, mais elle a une portée plus sombre. Elle montre un homme qui domine la parole des autres, qui peut dire à chacune ce qu’elle veut entendre, et pour qui la promesse de mariage n’est qu’un moyen. La complicité avec le spectateur, qui entend les apartés, fait de nous les seuls témoins d’une tromperie que les victimes ne peuvent pas voir."
+      ],
+      "ouverture": [
+        "Le même art de la parole revient à l’acte IV, scène 3 : devant M. Dimanche, Don Juan noie la dette sous les compliments comme il noie ici la promesse. On peut aussi comparer avec Tartuffe, autre comédie de Molière où un personnage parle pour cacher son but ; mais Tartuffe finit démasqué, alors que Don Juan n’est puni que par le ciel."
+      ]
+    },
+    {
+      "slug": "acte-5-scene-2",
+      "titre": "Acte V, scène 2 : l’éloge de l’hypocrisie",
+      "extrait": "Sganarelle\nQuoi ! vous ne croyez rien du tout, et vous voulez cependant vous ériger en homme de bien ?\nDon Juan\nEt pourquoi non ? il y en a tant d’autres comme moi, qui se mêlent de ce métier, et qui se servent du même masque, pour abuser le monde !\nSganarelle\nAh ! quel homme ! quel homme !\nDon Juan\nIl n’y a plus de honte maintenant à cela ; l’hypocrisie est un vice à la mode, et tous les vices à la mode passent pour vertus.\nLe personnage d’homme de bien est le meilleur de tous les personnages qu’on puisse jouer.\nAujourd’hui, la profession d’hypocrite a de merveilleux avantages.\nC’est un art de qui l’imposture est toujours respectée ; et, quoiqu’on la découvre, on n’ose rien dire contre elle.\nTous les autres vices des hommes sont exposés à la censure, et chacun a la liberté de les attaquer hautement ; mais l’hypocrisie est un vice privilégié qui, de sa main, ferme la bouche à tout le monde, et jouit en repos d’une impunité souveraine.\nOn lie, à force de grimaces, une société étroite avec tous les gens du parti. Qui en choque un, se les attire tous sur les bras ; et ceux que l’on sait même agir de bonne foi là-dessus, et que chacun connaît pour être véritablement touchés, ceux-là, dis-je, sont toujours les dupes des autres ; ils donnent bonnement dans le panneau des grimaciers, et appuient aveuglément les singes de leurs actions. […]\nC’est sous cet abri favorable que je veux me sauver, et mettre en sûreté mes affaires. Je ne quitterai point mes douces habitudes ; mais j’aurai soin de me cacher, et me divertirai à petit bruit.\nQue si je viens à être découvert, je verrai, sans me remuer, prendre mes intérêts à toute la cabale, et je serai défendu par elle envers et contre tous. […]\nJe ferai le vengeur des intérêts du ciel ; et, sous ce prétexte commode, je pousserai mes ennemis, je les accuserai d’impiété, et saurai déchaîner contre eux des zélés indiscrets, qui, sans connaissance de cause, crieront en public contre eux, qui les accableront d’injures, et les damneront hautement de leur autorité privée.\nC’est ainsi qu’il faut profiter des faiblesses des hommes, et qu’un sage esprit s’accommode aux vices de son siècle.",
+      "situation": "À la scène 2 de l’acte V, Sganarelle, qui croyait son maître converti, s’étonne de le voir se faire passer pour un homme de bien. L’extrait contient l’échange d’ouverture (l. 1 à 3), puis la tirade où Don Juan fait l’éloge de l’hypocrisie (l. 4 à 8) et expose comment il compte s’en servir (l. 9 à 13).",
+      "problematique": "Comment Don Juan fait-il de l’hypocrisie un art de vivre, et que la pièce dit-elle par là de la société de son temps ?",
+      "mouvements": [
+        {
+          "titre": "L’aveu d’un masque",
+          "lignes": "l. 1 à 3",
+          "analyse": [
+            "Le passage s’ouvre sur une phrase de Sganarelle qui va droit à la contradiction : « vous ne croyez rien du tout, et vous voulez cependant vous ériger en homme de bien ? ». La conjonction « cependant » marque l’opposition. Le verbe « ériger » désigne l’acte de se placer en statue : il suggère une mise en scène, un personnage que l’on construit pour les autres.",
+            "La réponse de Don Juan tient en deux phrases brèves, « Et pourquoi non ? » puis « il y en a tant d’autres comme moi ». La question qui nie l’évidence et le « tant d’autres » transforment l’aveu en généralité : il ne se sent pas coupable, puisqu’il n’est pas seul. Les mots qu’il emploie parlent le langage du théâtre et du travail : « métier », « masque », « abuser le monde ». L’hypocrite exerce une profession, il porte un masque, il trompe un public.",
+            "La ligne 3, « Ah ! quel homme ! quel homme ! », est une exclamation de Sganarelle, redoublée et sans mots. Le valet, qui sait d’habitude répondre à son maître, n’a plus de paroles. Cette brève exclamation joue le rôle d’un chœur : elle prépare le discours à venir et invite le public à ressentir le choc que Don Juan, lui, ne ressent pas."
+          ]
+        },
+        {
+          "titre": "L’hypocrisie érigée en vertu sociale",
+          "lignes": "l. 4 à 8",
+          "analyse": [
+            "La tirade proprement dite commence par une maxime : « l’hypocrisie est un vice à la mode, et tous les vices à la mode passent pour vertus ». La structure reprend deux fois « à la mode », qui sert de pivot : ce qui est à la mode est admis, et ce qui est admis devient vertu. Le raisonnement est un syllogisme faux, mais efficace, qui juge la morale d’après l’opinion. Le présent de vérité générale lui donne l’allure d’une constatation sociale.",
+            "Les lignes 5 et 6 filent la métaphore théâtrale : « le personnage d’homme de bien est le meilleur de tous les personnages qu’on puisse jouer » ; « la profession d’hypocrite a de merveilleux avantages ». Don Juan se voit en comédien, et la religion lui offre un rôle. L’adjectif « merveilleux » et le superlatif « le meilleur » traduisent un enthousiasme presque commercial : l’hypocrisie est un bon placement.",
+            "À la ligne 7, « un art de qui l’imposture est toujours respectée » associe deux mots qui devraient s’exclure, l’imposture et le respect. Ligne 8, l’opposition entre « tous les autres vices » et « l’hypocrisie » est celle de l’attaque et de l’abri : les premiers sont « exposés à la censure », la seconde est « un vice privilégié ». Le vocabulaire est juridique et politique : « privilégié », « impunité souveraine ». L’image de la main qui « ferme la bouche à tout le monde » personnifie le vice en pouvoir qui impose le silence. Molière fait dire à son héros ce que ses adversaires, les faux dévots, lui reprochaient de dire."
+          ]
+        },
+        {
+          "titre": "La stratégie du faux dévot",
+          "lignes": "l. 9 à 13",
+          "analyse": [
+            "La ligne 9 décrit un système de solidarité : « on lie, à force de grimaces, une société étroite avec tous les gens du parti ». Les mots « grimaces » et « grimaciers » appartiennent au registre de la comédie, du faux-semblant ; « parti » suggère un groupe organisé, que, d’après une note de l’édition, la « cabale » désigne ici le parti des faux dévots. L’image des « dupes » et des « singes » est cruelle : même les sincères sont instrumentalisés, et ceux qui croient sont les premiers trompés.",
+            "Les lignes 10 et 11 passent à la première personne : « je veux me sauver », « j’aurai soin de me cacher », « me divertirai à petit bruit ». Le verbe « me sauver » est un jeu de mots grinçant : Don Juan emploie le vocabulaire du salut religieux pour parler de sa sécurité personnelle. Le futur dessine un plan : il garde « mes douces habitudes » et ajoute la protection du groupe en cas d’ennui. Le « parti », « toute la cabale », le défendra « envers et contre tous ».",
+            "La ligne 12 est la plus sombre : « Je ferai le vengeur des intérêts du ciel ». Don Juan se prépare à faire du ciel une arme contre ses ennemis, qu’il accusera « d’impiété » en lançant des « zélés indiscrets » qui les « damneront hautement ». Il renverse la situation de la pièce : lui, l’impie, se posera en juge. La ligne 13, « un sage esprit s’accommode aux vices de son siècle », est une conclusion ironique : l’adjectif « sage » est une antiphrase. Cette tirade a choqué les contemporains, puisque l’hypocrisie religieuse était justement le sujet de Tartuffe, interdit en 1664, et la notice, citant Bazin, juge que la pièce « aggrava ce qu’il semblait vouloir réparer » : les dévots y virent un nouvel outrage."
+          ]
+        }
+      ],
+      "grammaire": [
+        "Question : analysez la phrase de la ligne 5, « Le personnage d’homme de bien est le meilleur de tous les personnages qu’on puisse jouer ». Réponse : c’est une proposition principale, avec pour sujet « le personnage d’homme de bien », verbe d’état « est » et attribut « le meilleur de tous les personnages qu’on puisse jouer ». « Le meilleur » est un superlatif relatif de supériorité, formé du comparatif « meilleur » (de « bon ») précédé de l’article défini. Le complément « de tous les personnages » en précise le groupe de comparaison. La subordonnée relative « qu’on puisse jouer » complète « personnages ». Son verbe est au subjonctif présent, comme souvent après un superlatif, pour exprimer un jugement personnel : Don Juan présente ce qu’il pense comme un fait. Le verbe « jouer » appartient au vocabulaire du théâtre."
+      ],
+      "conclusion": [
+        "Cette tirade est le sommet de la pièce du point de vue idéologique. Don Juan y montre que l’hypocrisie est une organisation, avec ses règles, son vocabulaire et son public, bien plus qu’un défaut individuel. Il rend visibles les mécanismes de la dévotion de façade, et cette lucidité nourrit le scandale. Elle prépare aussi la fin : c’est cet ultime masque qui précipite le châtiment, car le ciel ne répond plus aux grâces refusées."
+      ],
+      "ouverture": [
+        "Une note de l’édition appelle Don Juan « le précurseur de Tartufe ». Les trois premiers actes de Tartuffe, joués à Versailles, avaient attiré sur Molière la colère des dévots, d’après la notice, peu avant la création de Dom Juan. La pièce rejoue donc, avec un héros libertin et non un dévot, le même débat sur l’hypocrisie."
+      ]
+    },
+    {
+      "slug": "acte-5-scene-6",
+      "titre": "Acte V, scènes 6 et 7 : la mort de Don Juan et les gages de Sganarelle",
+      "extrait": "La Statue\nArrêtez, don Juan. Vous m’avez hier donné parole de venir manger avec moi.\nDon Juan\nOui. Où faut-il aller ?\nLa Statue\nDonnez-moi la main.\nDon Juan\nLa voilà.\nLa Statue\nDon Juan, l’endurcissement au péché traîne une mort funeste ; et les grâces du ciel que l’on renvoie ouvrent un chemin à sa foudre.\nDon Juan\nÔ ciel ! que sens-je ? un feu invisible me brûle, je n’en puis plus, et tout mon corps devient un brasier ardent. Ah !\n(Le tonnerre tombe avec un grand bruit et de grands éclairs sur don Juan ; la terre s’ouvre et l’abîme ; et il sort de grands feux de l’endroit où il est tombé.) […]\nSganarelle, seul.\nAh ! mes gages ! mes gages ! Voilà, par sa mort, un chacun satisfait. Ciel offensé, lois violées, filles séduites, familles déshonorées, parents outragés, femmes mises à mal, maris poussés à bout, tout le monde est content ; il n’y a que moi seul de malheureux. Mes gages, Mes gages, Mes gages !",
+      "situation": "Le passage réunit la fin de l’acte V : la statue du Commandeur arrête Don Juan et lui prend la main (l. 1 à 5), le tonnerre l’engloutit (l. 6 et 7), puis Sganarelle, resté seul, commente cette mort (l. 8 et 9).",
+      "problematique": "Comment le dénouement mêle-t-il la gravité du châtiment surnaturel et le retour de la comédie ?",
+      "mouvements": [
+        {
+          "titre": "La statue et le rendez-vous tenu",
+          "lignes": "l. 1 à 5",
+          "analyse": [
+            "Le passage s’ouvre sur un impératif : « Arrêtez, don Juan ». La statue interrompt la marche du héros et exerce un pouvoir que personne dans la pièce n’avait eu : elle le force à s’arrêter. L’expression « Vous m’avez hier donné parole » ramène à l’invitation de l’acte IV, scène 12. Dans une pièce où Don Juan ne tient aucune de ses promesses, c’est la première qu’il honore, et sa fidélité est celle d’un homme d’honneur qui ne veut pas reculer.",
+            "Les répliques qui suivent sont brèves, presque stichomythiques : « Oui. Où faut-il aller ? » ; « Donnez-moi la main. » ; « La voilà. ». Le dialogue est réduit à l’essentiel, sans phrases d’esprit. Don Juan reste calme, poli, et courageux : il tend la main sans trembler. Ce courage est ce qui rend le dénouement tragique plutôt que simplement moral : le héros ne cède pas, il est vaincu.",
+            "La ligne 5 contient la sentence, sous forme d’apostrophe et de maxime : « Don Juan, l’endurcissement au péché traîne une mort funeste ; et les grâces du ciel que l’on renvoie ouvrent un chemin à sa foudre ». La phrase, au présent de vérité générale, a la solennité d’un verdict. Le lexique religieux (« péché », « grâces », « ciel ») répond au vocabulaire qu’a utilisé Don Juan dans ses fausses conversions. La métaphore du « chemin » fait des grâces refusées une route qui conduit à la foudre."
+          ]
+        },
+        {
+          "titre": "Le châtiment",
+          "lignes": "l. 6 et 7",
+          "analyse": [
+            "La réplique de Don Juan, « Ô ciel ! que sens-je ? un feu invisible me brûle, je n’en puis plus, et tout mon corps devient un brasier ardent. Ah ! », est la première fois où il perd la parole maîtrisée qui était la sienne. L’interjection « Ô ciel ! » est paradoxale dans sa bouche : lui qui ne croyait pas au ciel y fait appel malgré lui. La question « que sens-je ? » trahit la surprise et l’impuissance, et les phrases se raccourcissent à mesure que le corps le trahit.",
+            "Le champ lexical du feu (« feu invisible », « brûle », « brasier ardent ») traduit une sensation physique et annonce l’enfer. L’adjectif « invisible » dit que le mal vient d’ailleurs, sans cause que Don Juan puisse combattre, lui qui disait vouloir « éprouver, avec mon épée, si c’est un corps ou un esprit ». Il meurt sans reconnaître la faute : il ne dit pas qu’il se repent.",
+            "La didascalie de la ligne 7 est très précise : « Le tonnerre tombe avec un grand bruit et de grands éclairs sur don Juan ; la terre s’ouvre et l’abîme ; et il sort de grands feux de l’endroit où il est tombé. ». Elle accumule le son, la lumière, le feu et le mouvement, et demande un vrai spectacle. L’adjectif « grand » est répété trois fois, signe d’un effet d’emphase. La phrase, longue et rythmée par les points-virgules, met en scène une disparition, non une mort : le corps de Don Juan est englouti, ce qui laisse sa damnation à l’imagination du public."
+          ]
+        },
+        {
+          "titre": "Le retour de la comédie : les gages de Sganarelle",
+          "lignes": "l. 8 et 9",
+          "analyse": [
+            "La scène suivante est un monologue. La didascalie « Sganarelle, seul. » indique que le valet reste face à l’abîme. On attend un cri de pitié ou d’effroi ; on entend « Ah ! mes gages ! mes gages ! ». L’exclamation, répétée, fait retomber le pathétique. Le mot « gages » ramène à la condition de domestique, que le spectateur avait presque oubliée dans l’horreur.",
+            "Sganarelle énumère ensuite, en participes passés sans verbe : « Ciel offensé, lois violées, filles séduites, familles déshonorées, parents outragés, femmes mises à mal, maris poussés à bout ». La liste, par asyndète, ressemble à un acte d’accusation : elle résume toutes les victimes de la pièce, y compris le ciel. Elle donne ainsi, par la bouche d’un valet comique, la morale que la pièce n’a jamais énoncée en discours.",
+            "La chute est dans la phrase finale : « tout le monde est content ; il n’y a que moi seul de malheureux ». L’expression « il n’y a que » est une restriction dérisoire, qui oppose l’ensemble des victimes à un seul homme qui perd son salaire. Le triple « Mes gages, Mes gages, Mes gages ! » ramène le spectateur à la comédie, mais ce rire est ambigu : Sganarelle est le seul à regretter un maître qui était aussi son bourreau. La pièce se termine donc sur une note à la fois bouffonne et amère."
+          ]
+        }
+      ],
+      "grammaire": [
+        "Question : analysez la phrase de la ligne 5, « Don Juan, l’endurcissement au péché traîne une mort funeste ; et les grâces du ciel que l’on renvoie ouvrent un chemin à sa foudre ». Réponse : « Don Juan » est un nom en apostrophe, détaché par une virgule. La phrase compte deux propositions indépendantes, coordonnées par « et » après le point-virgule. Dans la première, le sujet est « l’endurcissement au péché » et le complément d’objet direct « une mort funeste ». Dans la seconde, le sujet est « les grâces du ciel que l’on renvoie » : « que l’on renvoie » est une subordonnée relative, dont l’antécédent est « grâces » et où « que » est complément d’objet direct. Le possessif « sa » renvoie à « ciel ». Le présent est de vérité générale, ce qui donne au propos la valeur d’une sentence."
+      ],
+      "conclusion": [
+        "Le dénouement combine trois tonalités : la solennité du verdict, la violence du spectacle, la dérision finale. Don Juan meurt fidèle à lui-même, sans repentir, et sa chute vient autant de son orgueil que d’un jugement venu du ciel. La phrase de Sganarelle empêche le spectateur de conclure trop vite : elle ramène un rire grinçant dans un moment grave, et laisse la question de la morale ouverte."
+      ],
+      "ouverture": [
+        "La notice de l’édition rappelle que, chez Tirso de Molina, Don Juan demande en vain un confesseur avant d’être englouti ; chez Molière, il refuse de se repentir. On retrouve la statue qui entraîne le séducteur dans l’opéra Don Giovanni de Mozart (1787), que la notice cite parmi les œuvres nées de Dom Juan."
+      ]
+    }
+  ],
+  "fiche_bac": {
+    "intro": "Dom Juan est l’une des comédies de Molière les plus travaillées en classe, à l’oral comme à l’écrit. Elle permet d’aborder le théâtre du XVIIe siècle, le débat sur la religion et la critique de l’hypocrisie. Vérifiez toujours la liste de votre classe : l’œuvre n’y figure pas forcément.",
+    "problematiques": [
+      "Don Juan est-il un libertin ou un hypocrite ? Quelle image la pièce donne-t-elle de la liberté de pensée ?",
+      "Comment Molière mêle-t-il comédie, satire et surnaturel dans un même spectacle ?",
+      "Pourquoi le dénouement, une mort spectaculaire, laisse-t-il le spectateur partagé ?",
+      "Sganarelle est-il le porte-parole de Molière ou un personnage comique de plus ?"
+    ],
+    "axes": [
+      {
+        "titre": "Axe 1 : un héros qui séduit par la parole",
+        "arguments": [
+          "La tirade de l’inconstance (acte I, scène 2) fait de la séduction une doctrine : « tout le plaisir de l’amour est dans le changement ».",
+          "La double séduction de Charlotte et de Mathurine (acte II, scène 5) montre un art du mensonge fondé sur la symétrie et l’aparté.",
+          "Le compliment sert d’arme contre le créancier : à l’acte IV, scène 3, M. Dimanche est étourdi de politesses et repart sans un sou."
+        ]
+      },
+      {
+        "titre": "Axe 2 : la critique de la religion de façade et de l’honneur",
+        "arguments": [
+          "L’éloge de l’hypocrisie (acte V, scène 2) vise la « cabale » des faux dévots, que Molière connaît depuis les attaques contre Tartuffe.",
+          "Don Louis rappelle que « la vertu est le premier titre de noblesse » : la naissance ne justifie pas la conduite.",
+          "Les frères d’Elvire opposent deux conceptions de l’honneur, la vengeance immédiate (Don Alonse) et la maîtrise de soi (Don Carlos)."
+        ]
+      },
+      {
+        "titre": "Axe 3 : une comédie qui bascule dans le fantastique",
+        "arguments": [
+          "Les scènes de farce, avec les soufflets de Pierrot, le faux médecin et M. Dimanche, alternent avec les avertissements du ciel.",
+          "La statue du Commandeur apparaît à l’acte III, revient à l’acte IV et intervient à l’acte V : le surnaturel prend peu à peu toute la place.",
+          "Le dernier mot est confié à Sganarelle : « Mes gages, Mes gages, Mes gages ! ». La comédie reprend ses droits à l’instant même où le tragique s’achève."
+        ]
+      }
+    ],
+    "sujets": [
+      "Dans Dom Juan, le valet Sganarelle est-il seulement un personnage comique ?",
+      "« L’hypocrisie est un vice à la mode » : en quoi cette phrase résume-t-elle la critique sociale de Molière ?",
+      "Le dénouement de Dom Juan est-il une victoire de la morale ou un simple coup de théâtre ?",
+      "Don Juan est-il un personnage séduisant ou seulement un personnage cruel ? Vous appuierez votre réflexion sur la pièce de Molière."
+    ],
+    "oeuvres_en_echo": [
+      "Tartuffe de Molière : autre comédie sur l’hypocrisie religieuse ; une note de l’édition appelle Don Juan « le précurseur de Tartufe ».",
+      "Les Liaisons dangereuses de Laclos (1782) : le vicomte de Valmont est un séducteur qui traite l’amour comme une conquête.",
+      "Le Mariage de Figaro de Beaumarchais (1784) : un valet intelligent affronte un grand seigneur séducteur.",
+      "Don Giovanni de Mozart (1787) : l’opéra reprend la statue du Commandeur et le dénouement par la damnation."
+    ]
+  },
+  "quiz": [
+    {
+      "q": "Où la pièce est-elle censée se dérouler ?",
+      "choix": [
+        "À Séville",
+        "À Naples",
+        "En Sicile",
+        "À Paris"
+      ],
+      "bonne": 2,
+      "explication": "La liste des personnages se termine par la mention : « La scène est en Sicile. »"
+    },
+    {
+      "q": "En quelle année Dom Juan est-il représenté pour la première fois ?",
+      "choix": [
+        "1659",
+        "1665",
+        "1673",
+        "1682"
+      ],
+      "bonne": 1,
+      "explication": "La notice de l’édition indique que la pièce fut représentée le 15 février 1665, avec peu de succès."
+    },
+    {
+      "q": "Par quoi Sganarelle ouvre-t-il la pièce ?",
+      "choix": [
+        "Un éloge du tabac",
+        "Une chanson",
+        "Une lettre de Done Elvire",
+        "Une prière"
+      ],
+      "bonne": 0,
+      "explication": "Dès la première réplique, tabatière en main, il affirme qu’« il n’est rien d’égal au tabac »."
+    },
+    {
+      "q": "Qui est Done Elvire ?",
+      "choix": [
+        "La sœur de Don Juan",
+        "Une paysanne du village",
+        "La fille du Commandeur",
+        "L’épouse que Don Juan a enlevée d’un couvent puis abandonnée"
+      ],
+      "bonne": 3,
+      "explication": "Gusman rappelle que Don Juan a forcé « l’obstacle sacré d’un couvent » pour mettre Elvire en sa puissance ; Sganarelle précise qu’il l’a épousée."
+    },
+    {
+      "q": "À quoi Don Juan dit-il croire, à l’acte III ?",
+      "choix": [
+        "À Dieu seul",
+        "Que deux et deux sont quatre",
+        "À la médecine",
+        "Au diable"
+      ],
+      "bonne": 1,
+      "explication": "Interrogé par Sganarelle, il répond : « Je crois que deux et deux sont quatre, Sganarelle, et que quatre et quatre sont huit. »"
+    },
+    {
+      "q": "Qui sauve Don Juan et Sganarelle de la noyade au début de l’acte II ?",
+      "choix": [
+        "Don Carlos et Don Alonse",
+        "La Ramée",
+        "Pierrot et Lucas",
+        "Gusman"
+      ],
+      "bonne": 2,
+      "explication": "Pierrot raconte à Charlotte qu’il a repêché les deux hommes avec le gros Lucas, dans une barque."
+    },
+    {
+      "q": "Combien de soufflets Don Juan donne-t-il à Pierrot ?",
+      "choix": [
+        "Quatre",
+        "Un seul",
+        "Deux",
+        "Six"
+      ],
+      "bonne": 0,
+      "explication": "La didascalie signale un soufflet, puis « autre soufflet » à trois reprises. Le coup suivant tombe sur Sganarelle, car Pierrot se baisse."
+    },
+    {
+      "q": "Que refuse de faire le Pauvre malgré l’offre d’un louis d’or ?",
+      "choix": [
+        "Prier",
+        "Indiquer le chemin",
+        "Accepter l’aumône",
+        "Jurer"
+      ],
+      "bonne": 3,
+      "explication": "Don Juan lui offre un louis d’or s’il veut jurer ; le Pauvre répond : « j’aime mieux mourir de faim »."
+    },
+    {
+      "q": "Qui est M. Dimanche ?",
+      "choix": [
+        "Un notaire",
+        "Un marchand, créancier de Don Juan",
+        "Un médecin",
+        "Un ami de Don Louis"
+      ],
+      "bonne": 1,
+      "explication": "Don Juan l’accueille avec des compliments pour ne pas le payer : M. Dimanche repart sans avoir pu parler de son argent."
+    },
+    {
+      "q": "Quelle phrase Don Louis adresse-t-il à son fils ?",
+      "choix": [
+        "Je vous aime, mon fils",
+        "« Il faut faire, et non pas dire »",
+        "« la vertu est le premier titre de noblesse »",
+        "« Eh ! mourez le plus tôt que vous pourrez »"
+      ],
+      "bonne": 2,
+      "explication": "Don Louis, à l’acte IV, scène 6, dit que « la vertu est le premier titre de noblesse ». La dernière réplique citée est celle de Don Juan à son père."
+    },
+    {
+      "q": "Que dit Don Juan de l’hypocrisie à l’acte V ?",
+      "choix": [
+        "Que c’est un vice à la mode, qui passe pour vertu",
+        "Que c’est le pire des péchés",
+        "Qu’elle a disparu du monde",
+        "Que seuls les valets la pratiquent"
+      ],
+      "bonne": 0,
+      "explication": "À la scène 2, il déclare que « l’hypocrisie est un vice à la mode, et tous les vices à la mode passent pour vertus »."
+    },
+    {
+      "q": "Comment Don Juan disparaît-il à la fin ?",
+      "choix": [
+        "Il est tué en duel par Don Carlos",
+        "Il se repent et entre au couvent",
+        "Il s’enfuit en Espagne",
+        "La foudre tombe et la terre s’ouvre sous lui"
+      ],
+      "bonne": 3,
+      "explication": "La didascalie : « Le tonnerre tombe avec un grand bruit et de grands éclairs sur don Juan ; la terre s’ouvre et l’abîme »."
+    },
+    {
+      "q": "Quelles sont les dernières paroles de la pièce ?",
+      "choix": [
+        "Une prière de Sganarelle",
+        "Une plainte de Sganarelle sur ses gages",
+        "Un reproche de Done Elvire",
+        "Un avertissement de la statue"
+      ],
+      "bonne": 1,
+      "explication": "Sganarelle, seul, termine par : « Mes gages, Mes gages, Mes gages ! ». La pièce finit sur une réplique comique."
+    }
+  ],
+  "contexte": {
+    "intro": "Dom Juan est créé en 1665 par la troupe de Molière, à un moment où l’auteur est déjà au cœur d’une querelle sur la religion et le théâtre.",
+    "auteur": [
+      "Molière, de son vrai nom Jean-Baptiste Poquelin, naît à Paris en 1622 et y meurt en 1673. Il est à la fois auteur, comédien et directeur de troupe. Dans Dom Juan, d’après la liste des acteurs donnée dans l’édition, il tenait le rôle de Sganarelle.",
+      "Il revient à Paris à la fin des années 1650, après un long séjour en province, et s’impose avec des comédies comme Les Précieuses ridicules (1659) et L’École des femmes (1662). Parmi ses grandes pièces figurent Tartuffe, Le Misanthrope (1666), L’Avare (1668), Le Bourgeois gentilhomme (1670) et Le Malade imaginaire (1673)."
+    ],
+    "epoque": [
+      "La pièce est écrite sous le règne de Louis XIV. La notice de l’édition rappelle que d’autres troupes, dont celle de l’hôtel de Bourgogne, avaient déjà porté le sujet à la scène, et cite La Harpe : « Molière, pour contenter ses comédiens, fut obligé d’en faire un ». Le sujet vient d’Espagne : la notice rappelle la pièce de Tirso de Molina, qui met en scène don Juan Tenorio et la statue du Commandeur.",
+      "Molière vient d’être attaqué pour Tartuffe : d’après la notice, les trois premiers actes de cette pièce, joués aux fêtes de Versailles, avaient éveillé la colère des faux dévots, mais aussi de personnes sincèrement pieuses. Dom Juan arrive donc dans un climat tendu, ce qui explique sa vive réception."
+    ],
+    "reception": [
+      "La pièce est jouée le 15 février 1665 « avec peu de succès », dit la notice, qui attribue cet échec à la nouveauté d’une grande comédie en prose, au sujet déjà connu du public et à l’hostilité des dévots. Dès la deuxième représentation, il faut retrancher des passages, notamment la scène du Pauvre.",
+      "La pièce est attaquée violemment : la notice cite un certain sieur de Rochemont, qui réclame la punition de Molière, et Saint-Évremond, qui dit qu’il voudrait que l’auteur soit foudroyé comme son athée. Le prince de Conti lui reproche de confier la cause de Dieu à un valet. La pièce quitte la scène sans être imprimée.",
+      "Elle ne cesse pourtant pas d’influencer les arts. La notice cite la mise en vers de Thomas Corneille, l’opéra de Mozart, le poème de Byron, le Lovelace de Richardson et Prosper Mérimée. Don Juan est devenu un personnage mythique, qui a survécu à la pièce qui l’a rendu célèbre en France."
+    ]
+  },
+  "faq_pages": {
+    "resume": [
+      {
+        "q": "Comment se termine Dom Juan ?",
+        "r": "Don Juan fait mine de se convertir devant son père, puis avoue à Sganarelle que c’est un masque. Il refuse de se repentir quand un spectre l’avertit. La statue du Commandeur lui prend la main : le tonnerre tombe, la terre s’ouvre et l’engloutit. Sganarelle, seul, regrette ses gages."
+      },
+      {
+        "q": "Que se passe-t-il à l’acte 1 de Dom Juan ?",
+        "r": "Sganarelle apprend à Gusman que son maître a épousé puis quitté Done Elvire. Don Juan défend l’inconstance et prépare l’enlèvement d’une fiancée en mer. Elvire paraît et lui demande des comptes ; il prétend avoir agi par scrupule religieux. Elle lui annonce que le ciel le punira."
+      },
+      {
+        "q": "Que se passe-t-il à l’acte 2 de Dom Juan ?",
+        "r": "Sauvé de la noyade par Pierrot, Don Juan séduit Charlotte, la fiancée de son sauveur, et frappe Pierrot qui proteste. Mathurine arrive : Don Juan leur promet le mariage à chacune en secret. Averti que douze cavaliers le cherchent, il décide d’échanger ses habits avec Sganarelle."
+      },
+      {
+        "q": "Quel est le résumé court de Dom Juan ?",
+        "r": "Un grand seigneur sicilien libertin trompe les femmes, nie le ciel et se moque des remontrances de son valet. Ses fautes s’accumulent jusqu’à ce que la statue du Commandeur, qu’il a tué et invité à souper, vienne le chercher et l’entraîne dans les flammes."
+      }
+    ],
+    "personnages": [
+      {
+        "q": "Quels sont les personnages principaux de Dom Juan ?",
+        "r": "Don Juan, le grand seigneur séducteur, et Sganarelle, son valet, sont au centre. Autour d’eux : Done Elvire, l’épouse abandonnée ; ses frères Don Carlos et Don Alonse ; Don Louis, le père ; les paysannes Charlotte et Mathurine ; Pierrot ; M. Dimanche, le créancier ; la statue du Commandeur."
+      },
+      {
+        "q": "Quelle est la personnalité de Dom Juan ?",
+        "r": "Don Juan est un séducteur sans scrupules : il rejette la fidélité, nie le ciel et ment avec aisance. Il est aussi courageux, spirituel et dur avec sa famille. Il ne croit qu’à l’arithmétique, joue l’hypocrite par calcul, et refuse jusqu’au bout de se repentir."
+      },
+      {
+        "q": "Qui est Sganarelle dans Dom Juan ?",
+        "r": "Sganarelle est le valet de Don Juan. Poltron, gourmand et bavard, il juge son maître odieux mais le sert par peur. Il défend la religion avec maladresse et fait rire par ses raisonnements absurdes. Il termine la pièce par un cri comique sur ses gages."
+      }
+    ],
+    "themes-et-analyse": [
+      {
+        "q": "Quelle est la morale de Dom Juan ?",
+        "r": "La pièce montre qu’on ne peut pas défier impunément le ciel : Don Juan, qui n’a pas voulu se repentir, est foudroyé. Mais Molière nuance la leçon, car la morale est portée par un valet comique, et le dénouement est jugé spectaculaire. Le propos central est la critique de l’hypocrisie."
+      },
+      {
+        "q": "Quels sont les thèmes principaux de Dom Juan ?",
+        "r": "Les thèmes principaux sont la séduction et l’inconstance, l’incrédulité face à la religion, l’hypocrisie, l’honneur et la noblesse, et le rapport entre maître et valet. Le surnaturel du dénouement et la satire sociale ajoutent un registre fantastique à la comédie."
+      },
+      {
+        "q": "Quel est le style littéraire de Dom Juan ?",
+        "r": "Dom Juan est une comédie en prose, mêlant farce (soufflets, patois, quiproquos), satire sociale et éléments fantastiques. Les paysans parlent patois, Don Juan s’exprime avec l’éloquence du séducteur et Sganarelle avec un franc-parler de valet. L’écriture en prose donne à la pièce un rythme proche de la conversation."
+      }
+    ],
+    "citations": [
+      {
+        "q": "Quelle est la citation la plus célèbre de Dom Juan ?",
+        "r": "La plus connue est sans doute « Je crois que deux et deux sont quatre, Sganarelle, et que quatre et quatre sont huit », dite par Don Juan à l’acte III, scène 1. On cite aussi souvent la dernière réplique de Sganarelle, « Mes gages, Mes gages, Mes gages ! »."
+      },
+      {
+        "q": "Quelle citation de Dom Juan parle de l’hypocrisie ?",
+        "r": "À l’acte V, scène 2, Don Juan déclare : « l’hypocrisie est un vice à la mode, et tous les vices à la mode passent pour vertus ». Il ajoute qu’elle est « un vice privilégié », parce que personne n’ose attaquer l’hypocrite."
+      },
+      {
+        "q": "Quelle citation de Dom Juan parle de l’amour ?",
+        "r": "Dans la tirade de l’inconstance (acte I, scène 2), Don Juan affirme que « tout le plaisir de l’amour est dans le changement » et que « la constance n’est bonne que pour des ridicules ». Il dit aussi : « je me sens un cœur à aimer toute la terre »."
+      }
+    ],
+    "fiche-bac": [
+      {
+        "q": "Comment réviser Dom Juan pour une fiche de lecture ?",
+        "r": "Retenez l’intrigue acte par acte, les personnages clés, les thèmes de l’hypocrisie, de l’athéisme et de l’honneur, et quelques citations précises. Pour l’oral, préparez au moins l’acte I scène 2, l’acte II scène 5, l’acte V scène 2 et le dénouement."
+      }
+    ]
+  }
+}

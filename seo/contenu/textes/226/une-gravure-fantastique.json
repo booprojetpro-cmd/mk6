@@ -1,0 +1,56 @@
+{
+ "recueil": 226,
+ "slug": "une-gravure-fantastique",
+ "titre": "Une gravure fantastique",
+ "ordre": 72,
+ "type": "poème",
+ "section": "Spleen et Idéal",
+ "reponse_directe": "Une gravure fantastique est un poème de Baudelaire qui décrit une image : un spectre au front de squelette, couronné d’un « diadème affreux », chevauche un cheval fantôme à travers l’espace. Il passe en revue un immense cimetière « comme un prince inspectant sa maison », où gisent « Les peuples de l’histoire ancienne et moderne ».",
+ "faits": [
+  ["Forme", "14 alexandrins en rimes plates (AA BB CC DD EE FF GG), sans division en strophes"],
+  ["Sujet", "Description d’une image (une gravure) : un cavalier-spectre et sa monture"],
+  ["Section", "Spleen et Idéal, n° 71"],
+  ["Recueil", "Les Fleurs du mal, édition de 1861"]
+ ],
+ "explication": [
+  {
+   "titre": "De quoi parle Une gravure fantastique ?",
+   "texte": [
+    "Le titre annonce la source : une gravure, c’est-à-dire une image imprimée à partir d’une planche. Le poète la décrit, vers après vers, comme s’il parcourait l’image. Elle montre un cavalier mort sur un cheval mort, et un immense cimetière sous un soleil pâle. Le texte ne nomme pas la Mort ; il la fait reconnaître à ses signes."
+   ]
+  },
+  {
+   "titre": "Comment le poète décrit-il le cavalier et sa monture ?",
+   "texte": [
+    "Les trois premiers vers dressent un portrait comique et effrayant : « Ce spectre singulier n’a pour toute toilette, / Grotesquement campé sur son front de squelette, / Qu’un diadème affreux sentant le carnaval ». Le cavalier ne porte rien d’autre, sur un « front de squelette », qu’une couronne de fête. Les mots « Grotesquement » et « carnaval » installent un humour macabre.",
+    "Le cheval suit au vers 4 : « Sans éperons, sans fouet, il essouffle un cheval ». Le monstre n’a besoin d’aucun outil. La monture est « Fantôme comme lui, rosse apocalyptique, / Qui bave des naseaux comme un épileptique ». Le mot « apocalyptique » évoque le cheval de l’Apocalypse, tandis que la comparaison avec l’épileptique donne une image médicale et brutale. La rime « apocalyptique » / « épileptique » les rapproche."
+   ]
+  },
+  {
+   "titre": "Que représente le cimetière final ?",
+   "texte": [
+    "Les vers 7 et 8 donnent le décor : « Au travers de l’espace ils s’enfoncent tous deux, / Et foulent l’infini d’un sabot hasardeux ». Le cavalier et sa monture avancent dans un vide sans limites, et le « sabot hasardeux » de la rosse suggère une marche incertaine. Ensuite, le cavalier « promène un sabre qui flamboie / Sur les foules sans nom que sa monture broie » : il écrase l’humanité sans la distinguer.",
+    "Le vers 11 compare la Mort à un maître : elle parcourt, « comme un prince inspectant sa maison », « Le cimetière immense et froid, sans horizon ». La tombe est un domaine, et l’inspection un rite de souverain. Les deux derniers vers donnent la lumière : « Où gisent, aux lueurs d’un soleil blanc et terne, / Les peuples de l’histoire ancienne et moderne ». Le soleil terne n’apporte aucune chaleur, et l’énumération des « peuples » de toutes les époques élargit le cimetière au monde entier."
+   ]
+  }
+ ],
+ "procedes": [
+  {"procede": "Hypotypose", "citation": "Ce spectre singulier n’a pour toute toilette", "effet": "Le poète décrit l’image comme une scène vue : le lecteur voit le spectre."},
+  {"procede": "Humour macabre", "citation": "Qu’un diadème affreux sentant le carnaval", "effet": "La couronne du squelette évoque une fête : le grotesque accompagne l’effroi."},
+  {"procede": "Allusion biblique", "citation": "rosse apocalyptique", "effet": "Le cheval fantôme rappelle le cheval de la Mort dans l’Apocalypse : le poème prend une portée de fin du monde."},
+  {"procede": "Comparaison", "citation": "Qui bave des naseaux comme un épileptique", "effet": "Une image brutale donne au cheval un aspect de malade en crise."},
+  {"procede": "Hyperbole", "citation": "Au travers de l’espace ils s’enfoncent tous deux", "effet": "La course se déroule dans l’espace entier : la Mort n’a pas de limite."},
+  {"procede": "Comparaison", "citation": "comme un prince inspectant sa maison", "effet": "La Mort est une souveraine en visite dans son domaine : le cimetière est son palais."},
+  {"procede": "Énumération", "citation": "Les peuples de l’histoire ancienne et moderne", "effet": "La mort concerne tous les peuples de toutes les époques : c’est la dernière image du poème."}
+ ],
+ "faq": [
+  {
+   "q": "Qu’est-ce qu’une gravure dans le titre du poème ?",
+   "r": "Une gravure est une image imprimée à partir d’une plaque ou d’une planche creusée. Baudelaire décrit ici une gravure imaginée ou réelle : le titre annonce un poème d’après image, qui rend visible le spectre, son cheval et le cimetière."
+  },
+  {
+   "q": "Qui est le cavalier d’Une gravure fantastique ?",
+   "r": "Le texte parle de « spectre » et de « Fantôme », sans lui donner d’autre nom. Mais le « front de squelette », la rosse apocalyptique et le « cimetière immense » l’identifient à la Mort, qui règne sur les peuples de l’histoire ancienne et moderne."
+  }
+ ]
+}

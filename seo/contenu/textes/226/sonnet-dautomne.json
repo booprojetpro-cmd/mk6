@@ -1,0 +1,56 @@
+{
+ "recueil": 226,
+ "slug": "sonnet-dautomne",
+ "titre": "Sonnet d’automne",
+ "ordre": 65,
+ "type": "sonnet",
+ "section": "Spleen et Idéal",
+ "reponse_directe": "Sonnet d’automne est un sonnet de Baudelaire où le poète répond au regard interrogateur d’une femme. Il refuse de lui dévoiler son « secret infernal », dit haïr la passion et lui propose de s’aimer « doucement ». Il la compare, dans les derniers vers, à une marguerite et à « un soleil automnal », pâle et froid comme lui.",
+ "faits": [
+  ["Forme", "Sonnet : deux quatrains puis deux tercets, soit 14 alexandrins"],
+  ["Rimes", "ABBA ABBA dans les quatrains, puis BAA BAB dans les tercets : tout le poème repose sur deux seules rimes, en -al et en -ite"],
+  ["Section", "Spleen et Idéal, n° 64"],
+  ["Recueil", "Les Fleurs du mal, édition de 1861"]
+ ],
+ "explication": [
+  {
+   "titre": "De quoi parle Sonnet d’automne ?",
+   "texte": [
+    "Le poème met en scène un dialogue muet. Les yeux de la femme interrogent le poète, qui répond dans les quatrains avec brusquerie, puis s’apaise dans les tercets. Le mot automne n’apparaît qu’au dernier tercet, dans l’adjectif « automnal », mais la saison colore tout le texte : lumière pâle, chaleur faible, amour sans éclat."
+   ]
+  },
+  {
+   "titre": "Comment le poète répond-il aux yeux de la femme ?",
+   "texte": [
+    "Le vers 1 donne la parole aux regards : « Ils me disent, tes yeux, clairs comme le cristal ». Leur question porte entre guillemets au vers 2 : « Pour toi, bizarre amant, quel est donc mon mérite ? ». Le poète répond sèchement, au vers 3 : « Sois charmante et tais-toi ! ». Il s’adresse à une beauté à qui il ne demande que le silence.",
+    "La suite de la phrase explique pourquoi. Son cœur est irrité par tout, à l’exception de « la candeur de l’antique animal ». Le secret du poète est « infernal » et sa « noire légende » est écrite « avec la flamme ». Il se défend de les montrer à celle qui l’endort : elle est « Berceuse ». Le vers 8 est un refus net : « Je hais la passion et l’esprit me fait mal ! »."
+   ]
+  },
+  {
+   "titre": "Que signifie la comparaison avec la marguerite ?",
+   "texte": [
+    "Le tercet 1 (vers 9 à 11) propose un pacte : « Aimons-nous doucement ». L’Amour, personnifié, est un soldat « dans sa guérite », « Ténébreux, embusqué », qui « bande son arc fatal ». Le poète en connaît l’« arsenal » : « Crime, horreur et folie ! ».",
+    "Au vers 12, le ton se retourne par l’apostrophe « Ô pâle marguerite ! ». La fleur est la femme : la marguerite est blanche, et l’adjectif « pâle » la rend fragile. Les deux derniers vers lui donnent un nom propre, avec une majuscule, « Marguerite », et la comparent au poète : « Comme moi n’es-tu pas un soleil automnal, / Ô ma si blanche, ô ma si froide Marguerite ? ». Le poème finit par une question qui n’attend pas de réponse. Deux êtres pâles et froids se reconnaissent, et la douceur promise est celle de l’automne : peu de chaleur, mais une lumière encore là."
+   ]
+  }
+ ],
+ "procedes": [
+  {"procede": "Personnification", "citation": "Ils me disent, tes yeux, clairs comme le cristal", "effet": "Les yeux parlent : le regard de la femme remplace sa voix et pose la question du poème."},
+  {"procede": "Impératif", "citation": "Sois charmante et tais-toi !", "effet": "L’ordre du poète est brusque : il refuse le dialogue et ne veut que sa beauté."},
+  {"procede": "Antithèse", "citation": "Je hais la passion et l’esprit me fait mal !", "effet": "Le poète rejette l’amour passionné autant que l’intelligence : il veut du repos."},
+  {"procede": "Personnification", "citation": "L’Amour dans sa guérite, / Ténébreux, embusqué, bande son arc fatal.", "effet": "L’Amour est un soldat caché qui guette sa victime : l’amour est un danger."},
+  {"procede": "Énumération", "citation": "Crime, horreur et folie !", "effet": "Trois noms brefs résument les dégâts de la passion et leur donnent une gravité sèche."},
+  {"procede": "Apostrophe", "citation": "Ô pâle marguerite !", "effet": "Le poète nomme la femme par une fleur : la douceur apparaît au moment où la tension tombe."},
+  {"procede": "Comparaison", "citation": "Comme moi n’es-tu pas un soleil automnal", "effet": "La femme et le poète se ressemblent : même lumière faible, même fin de saison."}
+ ],
+ "faq": [
+  {
+   "q": "Qui est Marguerite dans Sonnet d’automne ?",
+   "r": "Marguerite désigne à la fois la fleur et le prénom de la femme à qui le poète parle. Le texte ne dit rien d’autre sur elle. On rattache souvent ce sonnet au cycle de Marie Daubrun, mais c’est une tradition critique et non un fait établi par le poème."
+  },
+  {
+   "q": "Pourquoi le poème s’appelle-t-il Sonnet d’automne ?",
+   "r": "Le titre donne la forme (un sonnet) et la saison. L’automne n’est nommé qu’au vers 13, dans « soleil automnal », mais il définit l’amour décrit : faible, pâle, doux. Le poète et la femme y sont comparés à un soleil sans chaleur."
+  }
+ ]
+}

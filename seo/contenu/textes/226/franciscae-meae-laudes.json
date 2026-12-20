@@ -1,0 +1,57 @@
+{
+ "recueil": 226,
+ "slug": "franciscae-meae-laudes",
+ "titre": "Franciscae meae laudes",
+ "ordre": 61,
+ "type": "poème",
+ "section": "Spleen et Idéal",
+ "reponse_directe": "Franciscae meae laudes, qui signifie louanges de ma Françoise, est un poème de Baudelaire écrit en latin. En onze tercets, le poète chante une femme qu’il appelle « Francisca » et la célèbre comme une divinité qui efface ses péchés, le guide dans la nuit et le désaltère : le vocabulaire des hymnes religieux sert à un éloge amoureux.",
+ "faits": [
+  ["Langue", "Latin"],
+  ["Forme", "11 tercets monorimes (trois vers sur la même rime), soit 33 vers"],
+  ["Rimes", "Une seule rime par tercet : chordis / ludis / cordis, puis implicata / delicata / peccata, etc."],
+  ["Section", "Spleen et Idéal, n° 60"],
+  ["Recueil", "Les Fleurs du mal, édition de 1861"]
+ ],
+ "explication": [
+  {
+   "titre": "Que dit Franciscae meae laudes, le poème latin de Baudelaire ?",
+   "texte": [
+    "Le titre se traduit par Louanges de ma Françoise. Le poète s’adresse à une femme dont le nom, « Francisca », n’arrive qu’au dernier vers, et il lui parle en latin, la langue de la liturgie. Chaque tercet de trois vers sur la même rime porte une louange, comme dans un chant d’église. L’éloge est amoureux, mais son vocabulaire est celui du salut : péchés, autels, source, piscine."
+   ]
+  },
+  {
+   "titre": "Comment la femme devient-elle une divinité ?",
+   "texte": [
+    "Dès le vers 1, le poète annonce un chant neuf : « Novis te cantabo chordis » (je te chanterai sur de nouvelles cordes). La femme est « femina delicata » (une femme délicate), celle « Per quam solvuntur peccata » (par qui les péchés sont remis). Le baiser qu’elle donne a l’effet du fleuve de l’oubli : « Sicut beneficum Lethe, / Hauriam oscula de te » (comme le Léthé bienfaisant, je puiserai des baisers en toi).",
+    "Les vers 10 à 15 racontent l’apparition. La tempête des vices troublait les chemins, quand « Apparuisti, Deitas » (tu es apparue, déesse), « Velut stella salutaris » (comme une étoile salutaire) au milieu des naufrages. Le poète promet alors de faire comme un fidèle d’ex-voto : « Suspendam cor tuis aris » (je suspendrai mon cœur à tes autels)."
+   ]
+  },
+  {
+   "titre": "Que lui demande le poète dans les derniers tercets ?",
+   "texte": [
+    "Aux vers 16 à 21, la femme est une « Piscina plena virtutis » (une piscine pleine de vertu), une source de jeunesse éternelle, qui a le pouvoir de purifier : « Quod erat spurcum, cremasti ; / Quod rudius, exæquasti ; / Quod debile, confirmasti » (ce qui était sale, tu l’as brûlé ; ce qui était rude, aplani ; ce qui était faible, affermi). Les trois verbes au parfait avancent au même rythme, comme trois miracles.",
+    "Le vers 22 devient plus intime : « In fame mea taberna, / In nocte mea lucerna » (dans ma faim, mon auberge, dans ma nuit, ma lanterne). La demande est celle de la direction : « Recte me semper guberna » (guide-moi toujours droit). Le poème s’achève sur le bain parfumé et sur des images d’aliment sacré : « Panis salsus, mollis esca, / Divinum vinum, Francisca ! » (pain salé, mets moelleux, vin divin, Françoise). Le nom, longtemps retenu, vient clore le poème sur un mot de la messe, le vin, et il est offert comme une communion."
+   ]
+  }
+ ],
+ "procedes": [
+  {"procede": "Monorime", "citation": "Novis te cantabo chordis, / O novelletum quod ludis / In solitudine cordis.", "effet": "Chaque tercet répète le même son final, comme un chant d’église scandé."},
+  {"procede": "Vocabulaire religieux", "citation": "Per quam solvuntur peccata", "effet": "La femme remplace le prêtre ou le sacrement : le péché est effacé par elle."},
+  {"procede": "Comparaison", "citation": "Velut stella salutaris / In naufragiis amaris", "effet": "Elle est l’étoile qui guide le navigateur dans la tempête."},
+  {"procede": "Métaphore", "citation": "Piscina plena virtutis, / Fons æternae juventutis", "effet": "La femme est une source de pureté et de renouveau."},
+  {"procede": "Parallélisme", "citation": "Quod erat spurcum, cremasti ; / Quod rudius, exæquasti ; / Quod debile, confirmasti.", "effet": "Trois verbes construits de la même façon rythment trois bienfaits successifs."},
+  {"procede": "Anaphore", "citation": "In fame mea taberna, / In nocte mea lucerna", "effet": "La reprise de « In » associe la faim à l’auberge et la nuit à la lanterne : la femme répond à chaque manque."},
+  {"procede": "Apostrophe", "citation": "Divinum vinum, Francisca !", "effet": "Le nom de la femme arrive au dernier vers, sur une image de vin sacré."}
+ ],
+ "faq": [
+  {
+   "q": "Que signifie Franciscae meae laudes ?",
+   "r": "Le titre est latin et se traduit par Louanges de ma Françoise : Franciscae meae est le génitif de ma Françoise, et laudes veut dire éloges. Le prénom de la femme n’apparaît dans le texte qu’au dernier vers, sous la forme « Francisca »."
+  },
+  {
+   "q": "Pourquoi Baudelaire écrit-il ce poème en latin ?",
+   "r": "Le poème ne donne pas d’explication. Sa forme, des tercets monorimes, et son vocabulaire (péchés, autels, source, vin) rappellent les hymnes religieux latins. Écrire dans cette langue donne à l’éloge amoureux un ton de prière et lui prête une solennité qu’une langue vivante n’aurait pas."
+  }
+ ]
+}

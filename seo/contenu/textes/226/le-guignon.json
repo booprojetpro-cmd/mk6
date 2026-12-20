@@ -1,0 +1,112 @@
+{
+ "recueil": 226,
+ "slug": "le-guignon",
+ "titre": "Le Guignon",
+ "ordre": 12,
+ "type": "sonnet",
+ "section": "Spleen et Idéal",
+ "reponse_directe": "Le Guignon est un sonnet en octosyllabes sur la malchance du poète. L’effort le plus courageux échoue devant le temps (« L’Art est long et le Temps est court ») ; le cœur du poète va vers un cimetière isolé, et les œuvres les plus belles, comme des joyaux ou des fleurs, restent ignorées dans l’obscurité.",
+ "faits": [
+  [
+   "Forme",
+   "Sonnet en octosyllabes : deux quatrains, deux tercets, soit 14 vers"
+  ],
+  [
+   "Rimes",
+   "ABBA CDDC EEF GGF"
+  ],
+  [
+   "Section",
+   "Spleen et Idéal, poème n° 11 de la section"
+  ],
+  [
+   "Plan",
+   "Un constat (v. 1-4), une marche funèbre (v. 5-8), deux images d’œuvres perdues (v. 9-14)"
+  ],
+  [
+   "Recueil",
+   "Les Fleurs du mal, édition de 1861"
+  ]
+ ],
+ "explication": [
+  {
+   "titre": "De quoi parle Le Guignon de Baudelaire ?",
+   "texte": [
+    "Le guignon, c’est la malchance acharnée. Baudelaire en fait le sort du poète : même plein de courage, il se heurte au temps qui manque et à l’oubli. Le sonnet suit un mouvement de plus en plus sombre : d’abord un proverbe, puis un cœur qui bat comme pour des funérailles, enfin deux images de beauté enfouie. La forme est courte (octosyllabes) comme pour souligner le peu de temps dont dispose l’artiste."
+   ]
+  },
+  {
+   "titre": "Pourquoi Baudelaire convoque-t-il Sisyphe ?",
+   "texte": [
+    "Le premier vers, « Pour soulever un poids si lourd », annonce une tâche presque impossible, avant même que Sisyphe ne soit nommé au vers 2 : « Sisyphe, il faudrait ton courage ! ». Sisyphe est le héros de la mythologie grecque condamné à rouler un rocher que sa chute oblige à recommencer. L’apostrophe fait du poète un autre Sisyphe : le travail est sans fin.",
+    "Le quatrain se clôt sur une maxime : « Bien qu’on ait du cœur à l’ouvrage, / L’Art est long et le Temps est court ». Les deux vers s’opposent par la symétrie de leur construction. L’Art s’allonge, le Temps se raccourcit : le courage ne peut rien contre ce déséquilibre."
+   ]
+  },
+  {
+   "titre": "Que signifie le tambour voilé du second quatrain ?",
+   "texte": [
+    "Les vers 5 à 8 passent du proverbe à l’image : « Loin des sépultures célèbres, / Vers un cimetière isolé, / Mon cœur, comme un tambour voilé, / Va battant des marches funèbres ». Le « je » apparaît pour la première fois avec « Mon cœur ». Le tambour « voilé » (couvert d’un crêpe) est celui des enterrements : le cœur du poète bat pour son propre deuil. Le cimetière est « isolé », « loin des sépultures célèbres » : l’artiste malchanceux n’aura pas de tombe honorée.",
+    "La construction du quatrain suit le mouvement d’un cortège : on part « loin » de la gloire, on marche « vers » un lieu à l’écart, et le verbe « Va battant » exprime la durée de la marche.",
+    "Le « Mon cœur » du vers 7 introduit la première personne. Jusque-là, le poème parlait de façon générale (« Bien qu’on ait du cœur à l’ouvrage »). Le passage de l’indéfini au « mon » transforme la maxime en confidence."
+   ]
+  },
+  {
+   "titre": "Quelles sont les images des deux tercets ?",
+   "texte": [
+    "Le tiret du vers 9 marque un changement de voix. « Maint joyau dort enseveli / Dans les ténèbres et l’oubli, / Bien loin des pioches et des sondes » : le joyau est un trésor non découvert, que ni la pioche (mine) ni la sonde (exploration) ne trouvent. Le verbe « dort » prolonge l’idée de la tombe.",
+    "La seconde image est celle d’une fleur : « Mainte fleur épanche à regret / Son parfum doux comme un secret / Dans les solitudes profondes ». La fleur donne son parfum « à regret » : elle sait que personne ne le respirera. La comparaison « doux comme un secret » rend la perte plus fine : la beauté est là, mais intime, retenue. Le dernier vers se termine sur « solitudes profondes », qui clôt le poème sur le mot de l’isolement."
+   ]
+  }
+ ],
+ "procedes": [
+  {
+   "procede": "Apostrophe",
+   "citation": "Sisyphe, il faudrait ton courage !",
+   "effet": "Le poète s’adresse à un héros mythologique et se compare à lui."
+  },
+  {
+   "procede": "Maxime",
+   "citation": "L’Art est long et le Temps est court.",
+   "effet": "Un proverbe résume la situation : la tâche dépasse la durée de la vie."
+  },
+  {
+   "procede": "Antithèse",
+   "citation": "L’Art est long et le Temps est court",
+   "effet": "Les deux adjectifs opposés mettent face à face l’œuvre et la durée."
+  },
+  {
+   "procede": "Comparaison",
+   "citation": "Mon cœur, comme un tambour voilé, / Va battant des marches funèbres",
+   "effet": "Le battement du cœur devient une marche d’enterrement."
+  },
+  {
+   "procede": "Métaphore",
+   "citation": "Maint joyau dort enseveli",
+   "effet": "L’œuvre perdue est un trésor enterré, endormi."
+  },
+  {
+   "procede": "Comparaison",
+   "citation": "Son parfum doux comme un secret",
+   "effet": "Le parfum, qui n’est pas respiré, est un secret gardé."
+  },
+  {
+   "procede": "Pluriel d’intensité",
+   "citation": "Dans les solitudes profondes",
+   "effet": "Le pluriel fait de la solitude une étendue sans bornes."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Que signifie le mot guignon dans le poème de Baudelaire ?",
+   "r": "Le guignon est la malchance persistante. Dans le sonnet, il se traduit par l’échec du poète malgré son courage : le « poids » est trop lourd, le temps trop court, et les œuvres les plus précieuses restent enfouies et ignorées."
+  },
+  {
+   "q": "Pourquoi Sisyphe est-il cité dans Le Guignon ?",
+   "r": "Sisyphe symbolise l’effort sans fin. Dès le vers 2, le poète le convoque (« Sisyphe, il faudrait ton courage ! ») pour dire que la tâche de l’artiste est écrasante. Le mythe annonce la maxime des vers 3 et 4."
+  },
+  {
+   "q": "Quelle est la forme du Guignon ?",
+   "r": "C’est un sonnet en octosyllabes (vers de huit syllabes) : deux quatrains (ABBA, CDDC) et deux tercets (EEF, GGF). Les vers courts donnent au poème un rythme de marche funèbre."
+  }
+ ]
+}

@@ -144,7 +144,7 @@ class Page:
             bar = f'<div class="barre-mobile"><a class="bt" href="{E(href)}">{E(label)}</a></div>\n'
         return f'''</main>
 {bar}<footer class="pied"><div class="cadre">
-<nav aria-label="Pied de page"><a href="{r('index.html')}">Accueil</a><a href="{r('livres/index.html')}">Tous les livres</a><a href="{r('bac-francais-2027.html')}">Bac de français 2027</a><a href="{r('livres/livres-audio.html')}">Livres audio</a><a href="{r('listes/index.html')}">Listes de lecture</a><a href="{r('etudes/index.html')}">Études</a><a href="{r('defi-lecture-2027.html')}">Défi lecture 2027</a><a href="{r('tarif.html')}">Tarif</a><a href="{r('a-propos.html')}">À propos</a><a href="{r('charte-editoriale.html')}">Charte éditoriale</a><a href="{r('nous-contacter.html')}">Contact</a><a href="{r('mentions-legales.html')}">Mentions légales</a></nav>
+<nav aria-label="Pied de page"><a href="{r('index.html')}">Accueil</a><a href="{r('livres/index.html')}">Tous les livres</a><a href="{r('bac-francais-2027.html')}">Bac de français 2027</a><a href="{r('livres/livres-audio.html')}">Livres audio</a><a href="{r('listes/index.html')}">Listes de lecture</a><a href="{r('etudes/index.html')}">Études</a><a href="{r('defi-lecture-2027.html')}">Défi lecture 2027</a><a href="{r('ressources-enseignants.html')}">Profs et CDI</a><a href="{r('tarif.html')}">Tarif</a><a href="{r('a-propos.html')}">À propos</a><a href="{r('charte-editoriale.html')}">Charte éditoriale</a><a href="{r('nous-contacter.html')}">Contact</a><a href="{r('mentions-legales.html')}">Mentions légales</a></nav>
 <p>Éditions Promet · textes du domaine public, éditions numériques et livres audio · © 2026 Promet.</p></div></footer>
 </body>
 </html>

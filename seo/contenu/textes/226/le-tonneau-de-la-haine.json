@@ -1,0 +1,56 @@
+{
+ "recueil": 226,
+ "slug": "le-tonneau-de-la-haine",
+ "titre": "Le Tonneau de la haine",
+ "ordre": 74,
+ "type": "sonnet",
+ "section": "Spleen et Idéal",
+ "reponse_directe": "Le Tonneau de la haine est un sonnet de Baudelaire qui compare la Haine au tonneau des Danaïdes, que rien ne remplit, puis à un ivrogne dont la soif renaît à chaque verre. La Vengeance a beau y verser le sang des morts, la Haine n’est jamais rassasiée et reste condamnée à ne « jamais s’endormir sous la table ».",
+ "faits": [
+  ["Forme", "Sonnet : deux quatrains puis deux tercets, soit 14 alexandrins"],
+  ["Rimes", "ABAB CBCB dans les quatrains (la rime en -ors revient aux vers 2, 4, 6 et 8), puis DED EFF dans les tercets"],
+  ["Section", "Spleen et Idéal, n° 73"],
+  ["Recueil", "Les Fleurs du mal, édition de 1861"]
+ ],
+ "explication": [
+  {
+   "titre": "De quoi parle Le Tonneau de la haine ?",
+   "texte": [
+    "Le sonnet fait de la haine une allégorie, avec une majuscule, et lui applique deux images successives. Dans les quatrains, elle est un récipient que l’on ne peut remplir ; dans les tercets, un buveur que rien n’apaise. L’idée est la même des deux côtés : la haine consomme sans jamais être satisfaite."
+   ]
+  },
+  {
+   "titre": "Que signifie le tonneau des Danaïdes ?",
+   "texte": [
+    "Le vers 1 donne l’image : « La Haine est le tonneau des pâles Danaïdes ». Dans la mythologie grecque, les Danaïdes sont condamnées aux Enfers à remplir un tonneau percé. Baudelaire en prend l’idée : la Haine est un vase sans fond. La Vengeance, décrite comme « éperdue aux bras rouges et forts », « A beau précipiter dans ses ténèbres vides / De grands seaux pleins du sang et des larmes des morts ». Le contenu qu’elle verse, du sang et des larmes, n’a pas d’effet.",
+    "Le second quatrain explique pourquoi : « Le Démon fait des trous secrets à ces abîmes ». Même si la Vengeance savait « ranimer ses victimes » et « ressusciter leurs corps » pour les « pressurer », « mille ans de sueurs et d’efforts » s’écouleraient par les trous. Le Démon est le saboteur : il rend vains tous les efforts de la haine."
+   ]
+  },
+  {
+   "titre": "Pourquoi la Haine est-elle comparée à un ivrogne ?",
+   "texte": [
+    "Le premier tercet (vers 9 à 11) change de registre : « La Haine est un ivrogne au fond d’une taverne, / Qui sent toujours la soif naître de la liqueur ». Le même verbe, « est », ouvre les deux comparaisons, ce qui relie les parties. La soif naît de ce qui devrait l’étancher. L’image est complétée par une référence mythologique : sa soif se multiplie « comme l’hydre de Lerne », ce monstre dont chaque tête coupée est remplacée.",
+    "Le dernier tercet s’ouvre sur un tiret et une opposition : « Mais les buveurs heureux connaissent leur vainqueur ». Les buveurs ordinaires finissent par s’effondrer, vaincus par le sommeil. La Haine, elle, « est vouée à ce sort lamentable / De ne pouvoir jamais s’endormir sous la table ». L’ironie est dans la chute : le sort pitoyable est celui de ne jamais pouvoir s’arrêter. Le poème décrit une torture, plus qu’une force."
+   ]
+  }
+ ],
+ "procedes": [
+  {"procede": "Métaphore", "citation": "La Haine est le tonneau des pâles Danaïdes", "effet": "La haine est un vase sans fond qui ne se remplit jamais, comme le supplice des Danaïdes."},
+  {"procede": "Allégorie", "citation": "La Vengeance éperdue aux bras rouges et forts", "effet": "La Vengeance est un personnage aux bras rouges de sang : le lecteur la voit à l’œuvre."},
+  {"procede": "Hyperbole", "citation": "De grands seaux pleins du sang et des larmes des morts", "effet": "Les seaux grossissent l’effort ; leur contenu macabre souligne l’inutilité de la violence."},
+  {"procede": "Allégorie", "citation": "Le Démon fait des trous secrets à ces abîmes", "effet": "Le Démon sabote le récipient : l’échec est voulu par une puissance mauvaise."},
+  {"procede": "Comparaison", "citation": "La Haine est un ivrogne au fond d’une taverne", "effet": "La haine devient un buveur : image plus familière et plus triviale que la mythologie."},
+  {"procede": "Allusion mythologique", "citation": "Et se multiplier comme l’hydre de Lerne", "effet": "La soif de l’ivrogne renaît comme les têtes de l’hydre : l’appétit est impossible à détruire."},
+  {"procede": "Chute", "citation": "De ne pouvoir jamais s’endormir sous la table", "effet": "Le dernier vers retourne la fin attendue : la Haine ne trouvera pas même l’ivresse du sommeil."}
+ ],
+ "faq": [
+  {
+   "q": "Qui sont les Danaïdes dans Le Tonneau de la haine ?",
+   "r": "Les Danaïdes sont, dans la mythologie grecque, des sœurs condamnées dans les Enfers à remplir un tonneau percé : leur tâche ne finit jamais. Baudelaire emprunte cette image pour dire que la haine ne se comble pas. Le texte les appelle « pâles Danaïdes »."
+  },
+  {
+   "q": "Que veut dire l’hydre de Lerne dans le poème ?",
+   "r": "L’hydre de Lerne est un monstre mythologique dont les têtes repoussent quand on les coupe. Dans le sonnet, elle illustre l’ivrogne : sa soif se multiplie comme les têtes de l’hydre et ne s’éteint pas, de même que la haine."
+  }
+ ]
+}

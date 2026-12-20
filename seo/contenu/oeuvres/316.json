@@ -4,7 +4,7 @@
   "genre": "discours argumentatif (essai politique en prose)",
   "date": "rédigé vers 1548 ; publié après la mort de l’auteur, à partir de 1574",
   "reponse_directe": "Le Discours de la servitude volontaire est un essai d’Étienne de La Boétie, écrit vers 1548, à 16 ou 18 ans. Il demande pourquoi des peuples entiers obéissent à un tyran qui n’a que le pouvoir qu’on lui donne. Sa réponse : la servitude est voulue, entretenue par la coutume, les divertissements et une chaîne de complices.",
-  "resume_court": "La Boétie part d’un étonnement : un seul homme, souvent faible et lâche, domine des millions d’hommes qui pourraient le renverser sans combattre, simplement en cessant de le servir. Il montre que la liberté est naturelle, puisque même les bêtes la réclament. Il explique ensuite pourquoi les hommes l’oublient : la coutume, l’abêtissement par les jeux et la religion, et surtout la pyramide des favoris qui tiennent le pays pour le tyran. Il finit sur l’impossible amitié du tyran.",
+  "resume_court": "Le Discours avance en dix mouvements. Le premier pose un étonnement : un tyran seul n’a de puissance que celle qu’on lui donne. Les suivants montrent qu’il suffit de ne plus le soutenir, puisque la liberté est naturelle même chez les bêtes. La Boétie cherche ensuite pourquoi les peuples n’en usent pas : la coutume, les spectacles et les fausses merveilles, puis la pyramide des favoris qui profitent du pouvoir. Il achève sur la solitude du tyran, qui ne connaît ni amis ni confiance, seulement des complices.",
   "resume": [
     "Le Discours s’ouvre sur deux vers qu’Homère prête à Ulysse : mieux vaut un seul maître que plusieurs. La Boétie conteste aussitôt la formule. Être sujet d’un maître est déjà un malheur, puisqu’on ne peut jamais être sûr qu’il restera bon. Il écarte la question du meilleur régime pour en poser une autre, qui sera tout son sujet : comment tant d’hommes, de villes et de nations peuvent-ils endurer un tyran seul, qui n’a de puissance que celle qu’ils lui donnent ? L’ouvrage est adressé à un ami, Longa, que l’auteur interpelle deux fois.",
     "L’auteur cherche d’abord le nom de ce comportement. Ce n’est pas de la lâcheté : deux hommes peuvent craindre un adversaire, mais pas un million. Ce vice que la langue refuse de nommer contredit l’expérience des batailles de Miltiade, de Léonide et de Thémistocle, où une poignée de Grecs libres a vaincu l’immense armée perse. La conclusion tombe : il n’est pas besoin de combattre le tyran. Il suffit de ne plus rien lui donner. Comme un feu privé de bois, il s’éteint seul. Dans une longue apostrophe aux peuples insensés, La Boétie leur montre que le tyran n’a que deux yeux et deux mains, et que tout le reste vient d’eux. Il lance alors son injonction la plus célèbre : soyez résolus de ne plus servir, et vous serez libres.",
@@ -138,6 +138,27 @@
       "role": "gens de bien de l’entourage de Néron",
       "description": "Ces trois noms prouvent que même la vertu ne protège pas celui qui approche le tyran. Sénèque avait élevé Néron, Burre gérait ses affaires ; tous deux étaient estimés et chéris du prince. Trasée, sénateur intègre, complète le trio. Tous trois sont morts cruellement. La Boétie s’en sert pour répondre à une objection : on pourrait croire que seuls les méchants courtisans sont punis ; or les gens de bien périssent aussi. Il en conclut qu’on ne peut espérer aucune amitié d’un homme qui hait son propre royaume. Le passage prépare la réflexion finale sur l’amitié, impossible là où règnent la cruauté et l’injustice.",
       "citation": "Un Sénèque, un Burre, un Trasée, cette terne de gens de bien"
+    },
+    {
+      "nom": "Miltiade, Léonide et Thémistocle",
+      "role": "chefs grecs des batailles contre les Perses",
+      "description": "La Boétie cite ces trois noms dans la deuxième partie pour prouver que la liberté donne du courage. Leurs batailles, données en Grèce « deux mille ans y a » selon lui, restent fraîches dans la mémoire des livres et des hommes. Il s’étonne qu’un si petit nombre de Grecs ait eu, non le pouvoir, mais le cœur de soutenir la force de navires dont la mer était chargée. Pour lui, ceux qui combattent pour leur liberté se battent mieux que ceux qui combattent pour l’ôter aux autres : l’exemple sert d’argument historique à toute la thèse."
+    },
+    {
+      "nom": "Harmode, Aristogiton, Thrasybule, Brute le vieux, Valère et Dion",
+      "role": "libérateurs qui ont réussi à délivrer leur pays",
+      "description": "Dans la septième partie, La Boétie dresse la liste de ceux qui ont voulu libérer leur patrie et y sont parvenus. Il y voit une loi : quand l’intention est bonne, entière et non feinte, la liberté elle-même leur fait épaule. À côté de ces réussites, Brute le jeune et Casse, qui ont ôté la servitude mais sont morts en ramenant la liberté, forment un cas douloureux. Ces noms donnent un espoir au lecteur : la tyrannie n’est pas invincible et des hommes l’ont renversée."
+    },
+    {
+      "nom": "Mithridate",
+      "role": "roi dont La Boétie cite l’accoutumance au poison",
+      "description": "Mithridate sert d’image dans la sixième partie, celle de la coutume. La Boétie rappelle qu’il se fit ordinaire à boire le poison. De même, les hommes qui naissent sous le joug s’habituent à la servitude et ne trouvent plus amer son venin. L’exemple est une comparaison, non un récit : il montre que la coutume agit comme une drogue, par petites doses, et qu’elle rend supportable ce qui devrait révolter. C’est l’une des images les plus fortes de la première cause de la servitude volontaire.",
+      "citation": "comme l’on dit de Mithridate qui se fit ordinaire à boire le poison, pour nous apprendre à avaler et ne trouver point amer le venin de la servitude"
+    },
+    {
+      "nom": "Hyppocras",
+      "role": "médecin, « grand-père de la médecine »",
+      "description": "Dans la huitième partie, La Boétie cite avec reconnaissance Hyppocras, qu’il appelle le grand-père de la médecine, parce qu’il a écrit que les hommes deviennent lâches et efféminés sous les tyrans. L’auteur ajoute que ce savant avait le cœur en bon lieu : quand le Grand Roi voulut l’attirer par de grands présents, il répondit qu’il ferait grand conscience de soigner les Barbares qui voulaient tuer les Grecs. Le médecin illustre ainsi la fidélité à la liberté de sa patrie."
     }
   ],
   "analyse_intro": "Le Discours tient en une idée simple et dérangeante : le pouvoir du tyran vient de ceux qui lui obéissent. Les thèmes ci-dessous suivent les questions que les élèves se posent le plus souvent, avec les citations exactes du texte.",
@@ -227,37 +248,113 @@
     }
   ],
   "citations": [
-    {"texte": "qui n’a puissance que celle qu’ils lui donnent", "chapitre": "Partie 1", "contexte": "Dans l’exorde, La Boétie définit le tyran par ce qui lui manque : une force propre. Toute sa puissance est prêtée par ceux qu’il domine. La phrase contient en germe toute la thèse du Discours et revient souvent en introduction de dissertation."},
-    {"texte": "non pas obéir, mais servir ; non pas être gouvernés, mais tyrannisés", "chapitre": "Partie 2", "contexte": "Le double parallélisme distingue l’obéissance légitime de la servitude. La Boétie ne condamne pas tout gouvernement : il condamne la dépossession totale, celle de peuples qui n’ont plus ni biens, ni famille, ni vie à eux."},
-    {"texte": "Donc quel monstre de vice est ceci qui ne mérite pas encore le titre de couardise, qui ne trouve point de nom assez vilain, que la nature désavoue avoir fait et la langue refuse de nommer ?", "chapitre": "Partie 2", "contexte": "Après avoir montré que la peur ne peut expliquer la soumission d’un million d’hommes, l’auteur cherche un nom et n’en trouve pas. L’hyperbole et la personnification de la nature et de la langue font de la servitude volontaire un scandale presque indicible."},
-    {"texte": "c’est le peuple qui s’asservit, qui se coupe la gorge", "chapitre": "Partie 3", "contexte": "La Boétie renverse la responsabilité : le coupable n’est plus le tyran mais le peuple, qui choisit le joug alors qu’il pourrait choisir la franchise. L’image sanglante du suicide rend l’accusation brutale."},
-    {"texte": "Soyez résolus de ne servir plus, et vous voilà libres.", "chapitre": "Partie 3", "contexte": "Phrase la plus célèbre du Discours, à la fin de l’apostrophe aux peuples. L’impératif et le présentatif vous voilà font de la libération un effet immédiat de la décision. Il ne s’agit pas de combattre, seulement de cesser de servir."},
-    {"texte": "comme un grand colosse à qui on a dérobé sa base, de son poids même fondre en bas et se rompre", "chapitre": "Partie 3", "contexte": "Image finale de l’apostrophe : le tyran est une statue géante qui tient grâce au socle formé par le peuple. Retirer la base suffit ; le colosse s’effondre sous son propre poids. La comparaison illustre la thèse de la non-violence."},
-    {"texte": "Celui qui vous maîtrise tant n’a que deux yeux, n’a que deux mains, n’a qu’un corps", "chapitre": "Partie 3", "contexte": "L’anaphore de n’a que ramène le tyran à la taille d’un homme ordinaire. La Boétie démystifie le pouvoir : les yeux qui épient et les mains qui frappent appartiennent en réalité aux sujets."},
-    {"texte": "il ne faut pas faire doute que nous ne soyons naturellement libres, puisque nous sommes tous compagnons", "chapitre": "Partie 4", "contexte": "Conclusion du raisonnement sur la nature : puisque la nature a fait les hommes égaux, du même moule et doués de parole, aucun n’est né pour servir. La liberté découle de la fraternité naturelle."},
-    {"texte": "Les bêtes, ce maid’ Dieu ! si les hommes ne font trop les sourds, leur crient : Vive liberté !", "chapitre": "Partie 4", "contexte": "La Boétie fait des animaux des professeurs de liberté. Le juron familier et le cri Vive liberté ! donnent une vivacité orale à l’argument a fortiori : si les bêtes résistent, l’homme a encore moins d’excuse."},
-    {"texte": "qu’on dirait, à le voir, qu’il a non pas perdu sa liberté, mais gagné sa servitude", "chapitre": "Partie 6", "contexte": "L’antithèse perdu / gagné décrit le peuple qui sert si volontiers qu’il semble avoir conquis son esclavage. C’est la formule même du paradoxe de la servitude volontaire, au début de la partie sur la coutume."},
-    {"texte": "ainsi la première raison de la servitude volontaire, c’est la coutume", "chapitre": "Partie 6", "contexte": "Phrase-bilan de la longue série d’exemples (Vénitiens, chiens de Lycurgue, Spartiates, Caton). La présentation c’est la coutume isole le mot clé. C’est la citation à retenir sur l’habitude."},
-    {"texte": "les ans ne donnent jamais droit de mal faire, ains agrandissent l’injure", "chapitre": "Partie 6", "contexte": "Réponse à ceux qui justifient leur soumission par l’usage de leurs pères. Le juriste qu’est La Boétie refuse la prescription : la durée d’une injustice l’aggrave au lieu de la légitimer."},
-    {"texte": "les livres et la doctrine donnent, plus que toute autre chose, aux hommes le sens et l’entendement de se reconnaître et d’haïr la tyrannie", "chapitre": "Partie 7", "contexte": "La Boétie explique pourquoi le Grand Turc ne veut pas de savants sur ses terres. La phrase fait de la culture l’arme principale contre la servitude, idée chère aux humanistes de la Renaissance."},
-    {"texte": "Les théâtres, les jeux, les farces, les spectacles, les gladiateurs, les bêtes étranges, les médailles, les tableaux et autres telles drogueries, c’étaient aux peuples anciens les appâts de la servitude, le prix de leur liberté, les outils de la tyrannie.", "chapitre": "Partie 8", "contexte": "L’accumulation des divertissements se termine sur trois métaphores : appât de pêche, prix d’achat, outil. Le mot drogueries suggère que ces plaisirs endorment le peuple. La phrase est souvent rapprochée de l’expression latine du pain et des jeux."},
-    {"texte": "ce sont toujours quatre ou cinq qui maintiennent le tyran, quatre ou cinq qui tiennent tout le pays en servage", "chapitre": "Partie 9", "contexte": "La Boétie dévoile ce qu’il appelle le ressort et le secret de la domination. La répétition de quatre ou cinq insiste sur le petit nombre des vrais soutiens, point de départ de la pyramide des favoris."},
-    {"texte": "pour fendre du bois il fait des coins du bois même", "chapitre": "Partie 9", "contexte": "Proverbe de bûcheron qui résume la mécanique de la tyrannie : le tyran asservit les sujets les uns par les autres. Le coin de bois qui fend la bûche figure le complice issu du peuple qui opprime le peuple."},
-    {"texte": "il ne faut pas seulement qu’ils fassent ce qu’il dit, mais qu’ils pensent ce qu’il veut", "chapitre": "Partie 10", "contexte": "Portrait du courtisan : le paysan, lui, est quitte quand il a obéi, alors que le favori doit aller jusqu’à soumettre sa pensée. La servitude la plus complète est donc celle de ceux qui semblent les mieux placés."},
-    {"texte": "ils ne s’entraiment pas, mais ils s’entrecraignent ; ils ne sont pas amis, mais ils sont complices", "chapitre": "Partie 10", "contexte": "Double antithèse qui oppose l’amitié à la complicité. Entre méchants, il n’y a qu’un complot fondé sur la peur réciproque. Les verbes forgés s’entraimer et s’entrecraindre rendent la symétrie frappante."},
-    {"texte": "ayant toujours le visage riant et le cœur transi, ne pouvoir être joyeux, et n’oser être triste", "chapitre": "Partie 10", "contexte": "Fin de l’exclamation sur le martyre du favori. Les antithèses visage / cœur et joyeux / triste peignent un homme qui ne s’appartient plus, même dans ses émotions."}
+    {
+      "texte": "qui n’a puissance que celle qu’ils lui donnent",
+      "chapitre": "Partie 1",
+      "contexte": "Dans l’exorde, La Boétie définit le tyran par ce qui lui manque : une force propre. Toute sa puissance est prêtée par ceux qu’il domine. La phrase contient en germe toute la thèse du Discours et revient souvent en introduction de dissertation."
+    },
+    {
+      "texte": "non pas obéir, mais servir ; non pas être gouvernés, mais tyrannisés",
+      "chapitre": "Partie 2",
+      "contexte": "Le double parallélisme distingue l’obéissance légitime de la servitude. La Boétie ne condamne pas tout gouvernement : il condamne la dépossession totale, celle de peuples qui n’ont plus ni biens, ni famille, ni vie à eux."
+    },
+    {
+      "texte": "Donc quel monstre de vice est ceci qui ne mérite pas encore le titre de couardise, qui ne trouve point de nom assez vilain, que la nature désavoue avoir fait et la langue refuse de nommer ?",
+      "chapitre": "Partie 2",
+      "contexte": "Après avoir montré que la peur ne peut expliquer la soumission d’un million d’hommes, l’auteur cherche un nom et n’en trouve pas. L’hyperbole et la personnification de la nature et de la langue font de la servitude volontaire un scandale presque indicible."
+    },
+    {
+      "texte": "c’est le peuple qui s’asservit, qui se coupe la gorge",
+      "chapitre": "Partie 3",
+      "contexte": "La Boétie renverse la responsabilité : le coupable n’est plus le tyran mais le peuple, qui choisit le joug alors qu’il pourrait choisir la franchise. L’image sanglante du suicide rend l’accusation brutale."
+    },
+    {
+      "texte": "Soyez résolus de ne servir plus, et vous voilà libres.",
+      "chapitre": "Partie 3",
+      "contexte": "Phrase la plus célèbre du Discours, à la fin de l’apostrophe aux peuples. L’impératif et le présentatif vous voilà font de la libération un effet immédiat de la décision. Il ne s’agit pas de combattre, seulement de cesser de servir."
+    },
+    {
+      "texte": "comme un grand colosse à qui on a dérobé sa base, de son poids même fondre en bas et se rompre",
+      "chapitre": "Partie 3",
+      "contexte": "Image finale de l’apostrophe : le tyran est une statue géante qui tient grâce au socle formé par le peuple. Retirer la base suffit ; le colosse s’effondre sous son propre poids. La comparaison illustre la thèse de la non-violence."
+    },
+    {
+      "texte": "Celui qui vous maîtrise tant n’a que deux yeux, n’a que deux mains, n’a qu’un corps",
+      "chapitre": "Partie 3",
+      "contexte": "L’anaphore de n’a que ramène le tyran à la taille d’un homme ordinaire. La Boétie démystifie le pouvoir : les yeux qui épient et les mains qui frappent appartiennent en réalité aux sujets."
+    },
+    {
+      "texte": "il ne faut pas faire doute que nous ne soyons naturellement libres, puisque nous sommes tous compagnons",
+      "chapitre": "Partie 4",
+      "contexte": "Conclusion du raisonnement sur la nature : puisque la nature a fait les hommes égaux, du même moule et doués de parole, aucun n’est né pour servir. La liberté découle de la fraternité naturelle."
+    },
+    {
+      "texte": "Les bêtes, ce maid’ Dieu ! si les hommes ne font trop les sourds, leur crient : Vive liberté !",
+      "chapitre": "Partie 4",
+      "contexte": "La Boétie fait des animaux des professeurs de liberté. Le juron familier et le cri Vive liberté ! donnent une vivacité orale à l’argument a fortiori : si les bêtes résistent, l’homme a encore moins d’excuse."
+    },
+    {
+      "texte": "qu’on dirait, à le voir, qu’il a non pas perdu sa liberté, mais gagné sa servitude",
+      "chapitre": "Partie 6",
+      "contexte": "L’antithèse perdu / gagné décrit le peuple qui sert si volontiers qu’il semble avoir conquis son esclavage. C’est la formule même du paradoxe de la servitude volontaire, au début de la partie sur la coutume."
+    },
+    {
+      "texte": "ainsi la première raison de la servitude volontaire, c’est la coutume",
+      "chapitre": "Partie 6",
+      "contexte": "Phrase-bilan de la longue série d’exemples (Vénitiens, chiens de Lycurgue, Spartiates, Caton). La présentation c’est la coutume isole le mot clé. C’est la citation à retenir sur l’habitude."
+    },
+    {
+      "texte": "les ans ne donnent jamais droit de mal faire, ains agrandissent l’injure",
+      "chapitre": "Partie 6",
+      "contexte": "Réponse à ceux qui justifient leur soumission par l’usage de leurs pères. Le juriste qu’est La Boétie refuse la prescription : la durée d’une injustice l’aggrave au lieu de la légitimer."
+    },
+    {
+      "texte": "les livres et la doctrine donnent, plus que toute autre chose, aux hommes le sens et l’entendement de se reconnaître et d’haïr la tyrannie",
+      "chapitre": "Partie 7",
+      "contexte": "La Boétie explique pourquoi le Grand Turc ne veut pas de savants sur ses terres. La phrase fait de la culture l’arme principale contre la servitude, idée chère aux humanistes de la Renaissance."
+    },
+    {
+      "texte": "Les théâtres, les jeux, les farces, les spectacles, les gladiateurs, les bêtes étranges, les médailles, les tableaux et autres telles drogueries, c’étaient aux peuples anciens les appâts de la servitude, le prix de leur liberté, les outils de la tyrannie.",
+      "chapitre": "Partie 8",
+      "contexte": "L’accumulation des divertissements se termine sur trois métaphores : appât de pêche, prix d’achat, outil. Le mot drogueries suggère que ces plaisirs endorment le peuple. La phrase est souvent rapprochée de l’expression latine du pain et des jeux."
+    },
+    {
+      "texte": "ce sont toujours quatre ou cinq qui maintiennent le tyran, quatre ou cinq qui tiennent tout le pays en servage",
+      "chapitre": "Partie 9",
+      "contexte": "La Boétie dévoile ce qu’il appelle le ressort et le secret de la domination. La répétition de quatre ou cinq insiste sur le petit nombre des vrais soutiens, point de départ de la pyramide des favoris."
+    },
+    {
+      "texte": "pour fendre du bois il fait des coins du bois même",
+      "chapitre": "Partie 9",
+      "contexte": "Proverbe de bûcheron qui résume la mécanique de la tyrannie : le tyran asservit les sujets les uns par les autres. Le coin de bois qui fend la bûche figure le complice issu du peuple qui opprime le peuple."
+    },
+    {
+      "texte": "il ne faut pas seulement qu’ils fassent ce qu’il dit, mais qu’ils pensent ce qu’il veut",
+      "chapitre": "Partie 10",
+      "contexte": "Portrait du courtisan : le paysan, lui, est quitte quand il a obéi, alors que le favori doit aller jusqu’à soumettre sa pensée. La servitude la plus complète est donc celle de ceux qui semblent les mieux placés."
+    },
+    {
+      "texte": "ils ne s’entraiment pas, mais ils s’entrecraignent ; ils ne sont pas amis, mais ils sont complices",
+      "chapitre": "Partie 10",
+      "contexte": "Double antithèse qui oppose l’amitié à la complicité. Entre méchants, il n’y a qu’un complot fondé sur la peur réciproque. Les verbes forgés s’entraimer et s’entrecraindre rendent la symétrie frappante."
+    },
+    {
+      "texte": "ayant toujours le visage riant et le cœur transi, ne pouvoir être joyeux, et n’oser être triste",
+      "chapitre": "Partie 10",
+      "contexte": "Fin de l’exclamation sur le martyre du favori. Les antithèses visage / cœur et joyeux / triste peignent un homme qui ne s’appartient plus, même dans ses émotions."
+    }
   ],
   "explications": [
     {
       "slug": "exorde",
       "titre": "L’exorde : de la formule d’Ulysse à la question du Discours",
-      "extrait": "D’avoir plusieurs seigneurs aucun bien je n’y voi : Qu’un, sans plus, soit le maître et qu’un seul soit le roi, ce disait Ulysse en Homère, parlant en public. S’il n’eût rien plus dit, sinon D’avoir plusieurs seigneurs aucun bien je n’y voi […] c’était autant bien dit que rien plus ; mais, au lieu que, pour le raisonner, il fallait dire que la domination de plusieurs ne pouvait être bonne, puisque la puissance d’un seul, dès lors qu’il prend ce titre de maître, est dure et déraisonnable, il est allé ajouter, tout au rebours, Qu’un, sans plus, soit le maître, et qu’un seul soit le roi. Il en faudrait, d’aventure, excuser Ulysse, auquel, possible, lors était besoin d’user de ce langage pour apaiser la révolte de l’armée ; conformant, je crois, son propos plus au temps qu’à la vérité. Mais, à parler à bon escient, c’est un extrême malheur d’être sujet à un maître, duquel on ne se peut jamais assurer qu’il soit bon, puisqu’il est toujours en sa puissance d’être mauvais quand il voudra ; et d’avoir plusieurs maîtres, c’est, autant qu’on en a, autant de fois être extrêmement malheureux. Si ne veux-je pas, pour cette heure, débattre cette question tant pourmenée, si les autres façons de république sont meilleures que la monarchie, encore voudrais-je savoir, avant que mettre en doute quel rang la monarchie doit avoir entre les républiques, si elle en y doit avoir aucun, pour ce qu’il est malaisé de croire qu’il y ait rien de public en ce gouvernement, où tout est à un. Mais cette question est réservée pour un autre temps, et demanderait bien son traité à part, ou plutôt amènerait quant et soi toutes les disputes politiques. Pour ce coup, je ne voudrais sinon entendre comme il se peut faire que tant d’hommes, tant de bourgs, tant de villes, tant de nations endurent quelquefois un tyran seul, qui n’a puissance que celle qu’ils lui donnent ; qui n’a pouvoir de leur nuire, sinon qu’ils ont pouvoir de l’endurer ; qui ne saurait leur faire mal aucun, sinon lorsqu’ils aiment mieux le souffrir que lui contredire. Grand’chose certes, et toutefois si commune qu’il s’en faut de tant plus douloir et moins s’ébahir […] voir un million de millions d’hommes servir misérablement, ayant le col sous le joug, non pas contraints par une plus grande force, mais aucunement (ce semble) enchantés et charmés par le nom seul d’un, duquel ils ne doivent ni craindre la puissance, puisqu’il est seul, ni aimer les qualités, puisqu’il est en leur endroit inhumain et sauvage.",
-      "situation": "C’est l’ouverture du Discours, son exorde au sens de la rhétorique antique : le moment où l’orateur capte l’attention et annonce son sujet. La Boétie, jeune humaniste nourri de grec et de latin, part d’une citation d’Homère qu’il réfute, écarte un débat classique sur les régimes politiques, puis formule la question qui organise tout le texte. Le passage précède la recherche d’un nom pour ce vice de la servitude.",
+      "extrait": "D’avoir plusieurs seigneurs aucun bien je n’y voi : Qu’un, sans plus, soit le maître et qu’un seul soit le roi, ce disait Ulysse en Homère, parlant en public.\nS’il n’eût rien plus dit, sinon D’avoir plusieurs seigneurs aucun bien je n’y voi […] c’était autant bien dit que rien plus ; mais, au lieu que, pour le raisonner, il fallait dire que la domination de plusieurs ne pouvait être bonne, puisque la puissance d’un seul, dès lors qu’il prend ce titre de maître, est dure et déraisonnable, il est allé ajouter, tout au rebours, Qu’un, sans plus, soit le maître, et qu’un seul soit le roi.\nIl en faudrait, d’aventure, excuser Ulysse, auquel, possible, lors était besoin d’user de ce langage pour apaiser la révolte de l’armée ; conformant, je crois, son propos plus au temps qu’à la vérité.\nMais, à parler à bon escient, c’est un extrême malheur d’être sujet à un maître, duquel on ne se peut jamais assurer qu’il soit bon, puisqu’il est toujours en sa puissance d’être mauvais quand il voudra ; et d’avoir plusieurs maîtres, c’est, autant qu’on en a, autant de fois être extrêmement malheureux.\nSi ne veux-je pas, pour cette heure, débattre cette question tant pourmenée, si les autres façons de république sont meilleures que la monarchie, encore voudrais-je savoir, avant que mettre en doute quel rang la monarchie doit avoir entre les républiques, si elle en y doit avoir aucun, pour ce qu’il est malaisé de croire qu’il y ait rien de public en ce gouvernement, où tout est à un.\nMais cette question est réservée pour un autre temps, et demanderait bien son traité à part, ou plutôt amènerait quant et soi toutes les disputes politiques.\nPour ce coup, je ne voudrais sinon entendre comme il se peut faire que tant d’hommes, tant de bourgs, tant de villes, tant de nations endurent quelquefois un tyran seul, qui n’a puissance que celle qu’ils lui donnent ; qui n’a pouvoir de leur nuire, sinon qu’ils ont pouvoir de l’endurer ; qui ne saurait leur faire mal aucun, sinon lorsqu’ils aiment mieux le souffrir que lui contredire.\nGrand’chose certes, et toutefois si commune qu’il s’en faut de tant plus douloir et moins s’ébahir […] voir un million de millions d’hommes servir misérablement, ayant le col sous le joug, non pas contraints par une plus grande force, mais aucunement (ce semble) enchantés et charmés par le nom seul d’un, duquel ils ne doivent ni craindre la puissance, puisqu’il est seul, ni aimer les qualités, puisqu’il est en leur endroit inhumain et sauvage.",
+      "situation": "C’est l’ouverture du Discours, son exorde au sens de la rhétorique antique : le moment où l’orateur capte l’attention et annonce son sujet. L’extrait cite deux vers prêtés à Ulysse chez Homère et les réfute, écarte le débat sur le meilleur régime politique, puis formule la question qui organise tout le texte : comment tant d’hommes endurent-ils un seul tyran ?",
       "problematique": "Comment La Boétie transforme-t-il la réfutation d’une citation d’Homère en une question scandaleuse qui fonde tout le Discours ?",
       "mouvements": [
         {
           "titre": "Réfuter Ulysse : un maître est déjà un malheur",
-          "lignes": "Du début à « son propos plus au temps qu’à la vérité »",
+          "lignes": "l. 1 à 3 (du début à « son propos plus au temps qu’à la vérité »)",
           "analyse": [
             "Le Discours commence par la parole d’un autre. La Boétie cite deux vers qu’Homère place dans la bouche d’Ulysse, devant l’armée grecque : « D’avoir plusieurs seigneurs aucun bien je n’y voi ». Commencer par une autorité est un geste d’humaniste, qui dialogue avec les Anciens. Mais l’autorité n’est convoquée que pour être contestée : c’est une stratégie de concession puis de réfutation.",
             "L’auteur coupe la citation en deux. Il approuve la première moitié, contre la domination de plusieurs, et la juge suffisante : « c’était autant bien dit que rien plus ». Il condamne la seconde, qui en tire la conclusion inverse de celle qu’il fallait tirer. La locution « tout au rebours » souligne l’erreur logique : si plusieurs maîtres sont un mal, c’est que le pouvoir d’un maître est en lui-même mauvais, puisqu’il est, dès qu’il prend ce titre, « dure et déraisonnable ». La Boétie raisonne en juriste : il examine la cohérence d’un argument plus que son prestige.",
@@ -266,7 +363,7 @@
         },
         {
           "titre": "Écarter le débat sur le meilleur régime",
-          "lignes": "De « Mais, à parler à bon escient » à « toutes les disputes politiques »",
+          "lignes": "l. 4 à 6 (de « Mais, à parler à bon escient » à « toutes les disputes politiques »)",
           "analyse": [
             "Le connecteur « Mais » et l’expression « à parler à bon escient », c’est-à-dire sérieusement, marquent le passage de l’ironie à la thèse. La Boétie énonce un principe général au présent de vérité générale : « c’est un extrême malheur d’être sujet à un maître ». La justification tient en une opposition entre l’incertitude des sujets, qui ne peuvent jamais être assurés de sa bonté, et le pouvoir du maître, qui peut être mauvais « quand il voudra ». Le danger ne vient pas seulement des méchants rois : il est dans la structure même du pouvoir d’un seul.",
             "La phrase suivante pousse le raisonnement par une progression arithmétique : avoir plusieurs maîtres, c’est être malheureux autant de fois. L’adverbe « extrêmement », répété sous la forme « extrême » puis « extrêmement », traduit l’indignation du jeune auteur.",
@@ -275,7 +372,7 @@
         },
         {
           "titre": "Poser la question scandaleuse : comment des millions servent-ils un seul ?",
-          "lignes": "De « Pour ce coup » à la fin",
+          "lignes": "l. 7 à 8 (de « Pour ce coup » à la fin)",
           "analyse": [
             "La locution « Pour ce coup » annonce enfin le sujet. La phrase est construite comme une interrogation indirecte, ce qui lui donne la forme d’une question de philosophe. L’énumération en gradation « tant d’hommes, tant de bourgs, tant de villes, tant de nations » élargit le cercle jusqu’à l’échelle des peuples, puis s’écrase sur une expression brève : « un tyran seul ». Toute l’argumentation du Discours repose sur ce déséquilibre numérique entre la multitude et l’unité.",
             "Trois propositions relatives caractérisent ce tyran, avec un parallélisme rigoureux. Chacune lui retire un pouvoir pour le rendre au peuple : il n’a que la puissance qu’on lui donne, il ne peut nuire que parce qu’on le supporte, il ne fait mal que parce qu’on préfère souffrir que lui contredire. Les tournures restrictives et les négations transforment le portrait du tyran en portrait d’un être vide, entièrement fabriqué par ses sujets. La thèse du Discours est posée avant même d’être démontrée.",
@@ -286,18 +383,25 @@
       "conclusion": [
         "L’exorde réunit les trois gestes de l’humaniste : il dialogue avec Homère, il raisonne avec rigueur et il s’indigne. En quelques phrases, La Boétie passe de la réfutation d’un vers à une question qui touche toutes les sociétés : le pouvoir d’un seul n’existe que par le consentement du grand nombre.",
         "La suite immédiate du texte cherche un nom pour ce vice et n’en trouve aucun. On peut rapprocher cet exorde du passage où La Boétie lance « Soyez résolus de ne servir plus, et vous voilà libres. » : la réponse pratique y découle directement de la question posée ici."
+      ],
+      "grammaire": [
+        "Question : analysez la proposition qui commence par « il se peut faire que tant d’hommes, tant de bourgs, tant de villes, tant de nations endurent quelquefois un tyran seul, qui n’a puissance que celle qu’ils lui donnent » (l. 7).",
+        "Réponse : la principale est « je ne voudrais sinon entendre », où ne… sinon vaut ne… que ; le conditionnel adoucit l’affirmation. « Comme il se peut faire » est une interrogative indirecte, complément d’objet de « entendre » : « comme » vaut « comment ». La locution impersonnelle « il se peut faire » est suivie d’une proposition complétive au subjonctif, introduite par « que », dont le sujet est l’énumération « tant d’hommes, tant de bourgs, tant de villes, tant de nations ». Enfin, « qui n’a puissance que celle qu’ils lui donnent » est une relative qui complète « un tyran seul » ; « qu’ils lui donnent » est une seconde relative, qui complète « celle »."
+      ],
+      "ouverture": [
+        "Les deux vers cités viennent de l’Iliade, chant II : Ulysse les prononce pour arrêter des soldats qui courent vers les navires, après qu’Agamemnon a feint de proposer le retour. La Boétie lit cette phrase comme un propos de circonstance et la réfute. Le Discours commence ainsi par un procès fait à un chef de guerre, au nom de la raison."
       ]
     },
     {
       "slug": "mais-certes-tous-les-hommes",
       "titre": "« Mais certes tous les hommes » : comment on perd la liberté, et comment on l’oublie",
-      "extrait": "Mais certes tous les hommes, tant qu’ils ont quelque chose d’homme, devant qu’ils se laissent assujétir, il faut l’un des deux, qu’ils soient contraints ou déçus : contraints par des armes étrangères, comme Sparte ou Athènes par les forces d’Alexandre, ou par les factions, ainsi que la seigneurie d’Athènes était devant venue entre les mains de Pisistrate. Par tromperie perdent-ils souvent la liberté, et, en ce, ils ne sont pas si souvent séduits par autrui comme ils sont trompés par eux-mêmes : ainsi le peuple de Syracuse, la maîtresse ville de Sicile (on me dit qu’elle s’appelle aujourd’hui Saragousse), étant pressé par les guerres, inconsidérément ne mettant ordre qu’au danger présent, éleva Denis, le premier tyran, et lui donna la charge de la conduite de l’armée, et ne se donna garde qu’il l’eût fait si grand que cette bonne pièce-là, revenant victorieux, comme s’il n’eût pas vaincu ses ennemis mais ses citoyens, se fit de capitaine roi, et de roi tyran. Il n’est pas croyable comme le peuple, dès lors qu’il est assujetti, tombe si soudain en un tel et si profond oubli de la franchise, qu’il n’est pas possible qu’il se réveille pour la ravoir, servant si franchement et tant volontiers qu’on dirait, à le voir, qu’il a non pas perdu sa liberté, mais gagné sa servitude. Il est vrai qu’au commencement on sert contraint et vaincu par la force ; mais ceux qui viennent après servent sans regret et font volontiers ce que leurs devanciers avaient fait par contrainte. C’est cela, que les hommes naissant sous le joug, et puis nourris et élevés dans le servage, sans regarder plus avant, se contentent de vivre comme ils sont nés, et ne pensent point avoir autre bien ni autre droit que ce qu’ils ont trouvé, ils prennent pour leur naturel l’état de leur naissance. Et toutefois il n’est point d’héritier si prodigue et nonchalant que quelquefois ne passe les yeux sur les registres de son père, pour voir s’il jouit de tous les droits de sa succession, ou si l’on n’a rien entrepris sur lui ou son prédécesseur. Mais certes la coutume, qui a en toutes choses grand pouvoir sur nous, n’a en aucun endroit si grande vertu qu’en ceci, de nous enseigner à servir et, comme l’on dit de Mithridate qui se fit ordinaire à boire le poison, pour nous apprendre à avaler et ne trouver point amer le venin de la servitude.",
+      "extrait": "Mais certes tous les hommes, tant qu’ils ont quelque chose d’homme, devant qu’ils se laissent assujétir, il faut l’un des deux, qu’ils soient contraints ou déçus : contraints par des armes étrangères, comme Sparte ou Athènes par les forces d’Alexandre, ou par les factions, ainsi que la seigneurie d’Athènes était devant venue entre les mains de Pisistrate.\nPar tromperie perdent-ils souvent la liberté, et, en ce, ils ne sont pas si souvent séduits par autrui comme ils sont trompés par eux-mêmes : ainsi le peuple de Syracuse, la maîtresse ville de Sicile (on me dit qu’elle s’appelle aujourd’hui Saragousse), étant pressé par les guerres, inconsidérément ne mettant ordre qu’au danger présent, éleva Denis, le premier tyran, et lui donna la charge de la conduite de l’armée, et ne se donna garde qu’il l’eût fait si grand que cette bonne pièce-là, revenant victorieux, comme s’il n’eût pas vaincu ses ennemis mais ses citoyens, se fit de capitaine roi, et de roi tyran.\nIl n’est pas croyable comme le peuple, dès lors qu’il est assujetti, tombe si soudain en un tel et si profond oubli de la franchise, qu’il n’est pas possible qu’il se réveille pour la ravoir, servant si franchement et tant volontiers qu’on dirait, à le voir, qu’il a non pas perdu sa liberté, mais gagné sa servitude.\nIl est vrai qu’au commencement on sert contraint et vaincu par la force ; mais ceux qui viennent après servent sans regret et font volontiers ce que leurs devanciers avaient fait par contrainte.\nC’est cela, que les hommes naissant sous le joug, et puis nourris et élevés dans le servage, sans regarder plus avant, se contentent de vivre comme ils sont nés, et ne pensent point avoir autre bien ni autre droit que ce qu’ils ont trouvé, ils prennent pour leur naturel l’état de leur naissance.\nEt toutefois il n’est point d’héritier si prodigue et nonchalant que quelquefois ne passe les yeux sur les registres de son père, pour voir s’il jouit de tous les droits de sa succession, ou si l’on n’a rien entrepris sur lui ou son prédécesseur.\nMais certes la coutume, qui a en toutes choses grand pouvoir sur nous, n’a en aucun endroit si grande vertu qu’en ceci, de nous enseigner à servir et, comme l’on dit de Mithridate qui se fit ordinaire à boire le poison, pour nous apprendre à avaler et ne trouver point amer le venin de la servitude.",
       "situation": "Le passage suit la distinction des trois sortes de tyrans et l’exemple du peuple d’Israël. La Boétie vient d’affirmer que des hommes tout neufs choisiraient d’obéir à la raison plutôt que de servir un homme. Il cherche maintenant comment les peuples perdent pourtant leur liberté. L’extrait ouvre la grande partie consacrée à la coutume, première cause de la servitude volontaire, et contient les deux « Mais certes » qui articulent le raisonnement.",
       "problematique": "Comment La Boétie montre-t-il que la servitude, d’abord imposée, devient volontaire par l’effet de l’habitude ?",
       "mouvements": [
         {
           "titre": "Deux manières de perdre la liberté : la force et la tromperie",
-          "lignes": "De « Mais certes tous les hommes » à « de roi tyran »",
+          "lignes": "l. 1 à 2 (de « Mais certes tous les hommes » à « de roi tyran »)",
           "analyse": [
             "Le passage s’ouvre sur une concession qui corrige l’exemple d’Israël : « Mais certes tous les hommes ». La relative « tant qu’ils ont quelque chose d’homme » pose une condition lourde de sens : celui qui accepte la servitude sans y être forcé perd une part de son humanité. La Boétie annonce ensuite une alternative claire, « contraints ou déçus », c’est-à-dire trompés. Cette construction binaire, typique du raisonnement juridique, organise le mouvement.",
             "La contrainte est illustrée par des exemples rapides empruntés à l’histoire grecque : Sparte et Athènes soumises par Alexandre, Athènes livrée à Pisistrate par les factions. L’auteur ne s’y attarde pas : ces peuples n’ont pas choisi leur sort. La tromperie, au contraire, retient son attention. Il ajoute une nuance décisive : les peuples sont moins « séduits par autrui » que « trompés par eux-mêmes ». Le parallélisme fait passer la responsabilité de l’extérieur vers l’intérieur.",
@@ -306,7 +410,7 @@
         },
         {
           "titre": "L’oubli de la liberté : de la contrainte au consentement",
-          "lignes": "De « Il n’est pas croyable » à « l’état de leur naissance »",
+          "lignes": "l. 3 à 5 (de « Il n’est pas croyable » à « l’état de leur naissance »)",
           "analyse": [
             "Ce deuxième mouvement est le cœur du paradoxe. La tournure « Il n’est pas croyable » exprime la stupeur de l’auteur. La consécutive « si soudain en un tel et si profond oubli » insiste sur la rapidité et la profondeur de la chute : à peine assujetti, le peuple oublie ce qu’il a perdu. La métaphore du sommeil, avec le verbe « se réveille », suggère un engourdissement.",
             "La Boétie joue ensuite sur les mots. Le peuple sert « si franchement et tant volontiers » : l’adverbe « franchement » vient de franchise, qui signifie liberté au XVIe siècle. Le peuple met donc sa liberté au service de sa servitude. L’antithèse qui suit est la formule la plus célèbre de l’extrait : on dirait que le peuple « a non pas perdu sa liberté, mais gagné sa servitude ». Les verbes perdre et gagner inversent les valeurs : la servitude devient un bien acquis.",
@@ -315,7 +419,7 @@
         },
         {
           "titre": "La puissance de la coutume : l’héritier et le poison de Mithridate",
-          "lignes": "De « Et toutefois il n’est point d’héritier » à la fin",
+          "lignes": "l. 6 à 7 (de « Et toutefois il n’est point d’héritier » à la fin)",
           "analyse": [
             "Le connecteur « Et toutefois » introduit une objection tirée du droit, domaine que La Boétie, licencié en droit et conseiller au Parlement de Bordeaux, connaît bien. Même l’héritier le plus « prodigue et nonchalant » vérifie un jour les registres de son père pour s’assurer qu’on ne lui a rien pris. La comparaison est implicite mais claire : la liberté est un héritage, un droit naturel transmis par les ancêtres. Les peuples asservis sont plus négligents que le pire des héritiers, puisqu’ils ne vérifient jamais leurs titres. L’argument a la force d’un reproche.",
             "Le second « Mais certes » répond à cette objection et nomme enfin la cause : « la coutume, qui a en toutes choses grand pouvoir sur nous ». La relative généralise, puis la phrase restreint : nulle part la coutume n’a autant de « vertu », c’est-à-dire de force, que pour « nous enseigner à servir ». Le pronom « nous » inclut l’auteur et le lecteur : personne n’échappe à ce mécanisme.",
@@ -326,18 +430,25 @@
       "conclusion": [
         "L’extrait fait passer le lecteur de l’histoire à l’analyse : la force et la tromperie expliquent comment on perd la liberté, la coutume explique pourquoi on ne la reprend pas. La Boétie y forge ses antithèses les plus célèbres et donne à la servitude volontaire une explication rationnelle, sans excuser les peuples.",
         "Pour un sujet du parcours sur la liberté, ce passage montre que défendre la liberté ne suffit pas : il faut aussi l’entretenir, faute de quoi elle s’efface en une génération. On peut le prolonger par l’exemple des Vénitiens, élevés à « entretenir la liberté »."
+      ],
+      "grammaire": [
+        "Question : analysez la structure de la phrase « Il n’est pas croyable comme le peuple, dès lors qu’il est assujetti, tombe si soudain en un tel et si profond oubli de la franchise, qu’il n’est pas possible qu’il se réveille pour la ravoir » (l. 3).",
+        "Réponse : « Il n’est pas croyable comme » exprime la stupeur ; « comme » équivaut à « combien ». Son sujet, « le peuple », est interrompu par « dès lors qu’il est assujetti », subordonnée circonstancielle de temps et de cause à l’indicatif. Les mots « si » et « tel » annoncent une conséquence : la proposition « qu’il n’est pas possible qu’il se réveille pour la ravoir » est une consécutive. Elle contient une complétive au subjonctif, « qu’il se réveille », sujet réel de « n’est pas possible », puis un groupe infinitif de but, « pour la ravoir », où « la » reprend « la franchise », c’est-à-dire la liberté."
+      ],
+      "ouverture": [
+        "Rousseau ouvre Du contrat social (1762) par une phrase célèbre sur l’homme né libre et partout dans les fers. Comme La Boétie, il part d’une liberté naturelle que les sociétés font perdre. Mais Rousseau cherche ce qui peut rendre l’obéissance légitime, alors que La Boétie s’étonne qu’on obéisse volontiers à un maître et s’appuie sur la coutume."
       ]
     },
     {
       "slug": "soyez-resolus-de-ne-servir-plus",
       "titre": "« Pauvres et misérables peuples insensés » : il suffit de ne plus servir pour être libre",
-      "extrait": "Pauvres et misérables peuples insensés, nations opiniâtres en votre mal et aveugles en votre bien, vous vous laissez emporter devant vous le plus beau et le plus clair de votre revenu, piller vos champs, voler vos maisons et les dépouiller des meubles anciens et paternels ! Vous vivez de sorte que vous ne vous pouvez vanter que rien soit à vous ; et semblerait que meshui ce vous serait grand heur de tenir à ferme vos biens, vos familles et vos vies ; et tout ce dégât, ce malheur, cette ruine, vous vient, non pas des ennemis, mais certes oui bien de l’ennemi, et de celui que vous faites si grand qu’il est, pour lequel vous allez si courageusement à la guerre, pour la grandeur duquel vous ne refusez point de présenter à la mort vos personnes. Celui qui vous maîtrise tant n’a que deux yeux, n’a que deux mains, n’a qu’un corps, et n’a autre chose que ce qu’a le moindre homme du grand et infini nombre de nos villes, sinon que l’avantage que vous lui faites pour vous détruire. D’où a-t-il pris tant d’yeux, dont il vous épie, si vous ne les lui baillez ? Comment a-t-il tant de mains pour vous frapper, s’il ne les prend de vous ? Les pieds dont il foule vos cités, d’où les a-t-il, s’ils ne sont des vôtres ? Comment a-t-il aucun pouvoir sur vous, que par vous ? Comment vous oserait-il courir sus, s’il n’avait intelligence avec vous ? Que vous pourrait-il faire, si vous n’étiez recéleurs du larron qui vous pille, complices du meurtrier qui vous tue et traîtres à vous-mêmes ? Vous semez vos fruits, afin qu’il en fasse le dégât ; vous meublez et remplissez vos maisons, afin de fournir à ses pilleries ; vous nourrissez vos filles, afin qu’il ait de quoi soûler sa luxure ; vous nourrissez vos enfants, afin que, pour le mieux qu’il leur saurait faire, il les mène en ses guerres, qu’il les conduise à la boucherie, qu’il les fasse les ministres de ses convoitises, et les exécuteurs de ses vengeances ; vous rompez à la peine vos personnes, afin qu’il se puisse mignarder en ses délices et se vautrer dans les sales et vilains plaisirs ; vous vous affaiblissez, afin de le rendre plus fort et roide à vous tenir plus courte la bride ; et de tant d’indignités, que les bêtes mêmes ou ne les sentiraient point, ou ne l’endureraient point, vous pouvez vous en délivrer, si vous l’essayez, non pas de vous en délivrer, mais seulement de le vouloir faire. Soyez résolus de ne servir plus, et vous voilà libres. Je ne veux pas que vous le poussiez ou l’ébranliez, mais seulement ne le soutenez plus, et vous le verrez, comme un grand colosse à qui on a dérobé sa base, de son poids même fondre en bas et se rompre.",
-      "situation": "Le passage clôt la première partie du Discours. La Boétie a montré que la servitude n’est pas de la lâcheté et que le tyran tombe de lui-même si on cesse de le nourrir, comme un feu privé de bois. Il quitte alors le raisonnement pour l’apostrophe : il s’adresse directement aux peuples. Juste après, il reconnaît que ce peuple ne sent plus son mal, et commence l’enquête sur les causes de la servitude.",
+      "extrait": "Pauvres et misérables peuples insensés, nations opiniâtres en votre mal et aveugles en votre bien, vous vous laissez emporter devant vous le plus beau et le plus clair de votre revenu, piller vos champs, voler vos maisons et les dépouiller des meubles anciens et paternels !\nVous vivez de sorte que vous ne vous pouvez vanter que rien soit à vous ; et semblerait que meshui ce vous serait grand heur de tenir à ferme vos biens, vos familles et vos vies ; et tout ce dégât, ce malheur, cette ruine, vous vient, non pas des ennemis, mais certes oui bien de l’ennemi, et de celui que vous faites si grand qu’il est, pour lequel vous allez si courageusement à la guerre, pour la grandeur duquel vous ne refusez point de présenter à la mort vos personnes.\nCelui qui vous maîtrise tant n’a que deux yeux, n’a que deux mains, n’a qu’un corps, et n’a autre chose que ce qu’a le moindre homme du grand et infini nombre de nos villes, sinon que l’avantage que vous lui faites pour vous détruire.\nD’où a-t-il pris tant d’yeux, dont il vous épie, si vous ne les lui baillez ?\nComment a-t-il tant de mains pour vous frapper, s’il ne les prend de vous ?\nLes pieds dont il foule vos cités, d’où les a-t-il, s’ils ne sont des vôtres ?\nComment a-t-il aucun pouvoir sur vous, que par vous ?\nComment vous oserait-il courir sus, s’il n’avait intelligence avec vous ?\nQue vous pourrait-il faire, si vous n’étiez recéleurs du larron qui vous pille, complices du meurtrier qui vous tue et traîtres à vous-mêmes ?\nVous semez vos fruits, afin qu’il en fasse le dégât ; vous meublez et remplissez vos maisons, afin de fournir à ses pilleries ; vous nourrissez vos filles, afin qu’il ait de quoi soûler sa luxure ; vous nourrissez vos enfants, afin que, pour le mieux qu’il leur saurait faire, il les mène en ses guerres, qu’il les conduise à la boucherie, qu’il les fasse les ministres de ses convoitises, et les exécuteurs de ses vengeances ; vous rompez à la peine vos personnes, afin qu’il se puisse mignarder en ses délices et se vautrer dans les sales et vilains plaisirs ; vous vous affaiblissez, afin de le rendre plus fort et roide à vous tenir plus courte la bride ;\net de tant d’indignités, que les bêtes mêmes ou ne les sentiraient point, ou ne l’endureraient point, vous pouvez vous en délivrer, si vous l’essayez, non pas de vous en délivrer, mais seulement de le vouloir faire.\nSoyez résolus de ne servir plus, et vous voilà libres.\nJe ne veux pas que vous le poussiez ou l’ébranliez, mais seulement ne le soutenez plus, et vous le verrez, comme un grand colosse à qui on a dérobé sa base, de son poids même fondre en bas et se rompre.",
+      "situation": "Le passage clôt la première partie du Discours. La Boétie a montré que la servitude n’est pas de la lâcheté et que le tyran tombe de lui-même si on cesse de le nourrir, comme un feu privé de bois. Il quitte alors le raisonnement pour l’apostrophe : il s’adresse directement aux peuples, démonte la puissance du tyran, puis lance l’ordre de ne plus servir.",
       "problematique": "Comment La Boétie fait-il passer ses lecteurs de l’indignation à la prise de conscience que la liberté dépend d’eux seuls ?",
       "mouvements": [
         {
           "titre": "Une apostrophe indignée : le peuple dépouillé par celui qu’il grandit",
-          "lignes": "De « Pauvres et misérables peuples insensés » à « présenter à la mort vos personnes »",
+          "lignes": "l. 1 à 2 (de « Pauvres et misérables peuples insensés » à « présenter à la mort vos personnes »)",
           "analyse": [
             "L’extrait s’ouvre sur une apostrophe au vocatif, sans verbe introducteur, qui interpelle le lecteur. Les adjectifs « Pauvres et misérables » relèvent du registre pathétique et appellent la pitié ; le troisième, « insensés », bascule dans le reproche. Le parallélisme « opiniâtres en votre mal et aveugles en votre bien » résume le paradoxe du Discours : les peuples s’obstinent dans ce qui les détruit et ne voient pas ce qui les sauverait.",
             "Suit une énumération de verbes de spoliation, « emporter », « piller », « voler », « dépouiller », qui décrit le pillage comme une scène de guerre. Les possessifs de deuxième personne, « votre revenu », « vos champs », « vos maisons », insistent sur ce qui est pris, jusqu’aux « meubles anciens et paternels », c’est-à-dire l’héritage. La phrase suivante pousse l’ironie : les peuples s’estimeraient heureux de tenir en simple location, « à ferme », leurs propres biens et leurs propres vies.",
@@ -346,7 +457,7 @@
         },
         {
           "titre": "Démystifier le tyran : tout son pouvoir est prêté",
-          "lignes": "De « Celui qui vous maîtrise tant » à « plus courte la bride »",
+          "lignes": "l. 3 à 10 (de « Celui qui vous maîtrise tant » à « plus courte la bride »)",
           "analyse": [
             "Le deuxième mouvement ramène le tyran à son corps. L’anaphore « n’a que deux yeux, n’a que deux mains, n’a qu’un corps » le réduit à la taille du « moindre homme » de nos villes. La seule différence est « l’avantage que vous lui faites pour vous détruire » : la tournure restrictive fait du peuple l’unique source de la puissance du maître, et le complément de but « pour vous détruire » souligne l’absurdité de ce don.",
             "Une série de six questions rhétoriques développe l’idée. Elles reprennent les parties du corps, yeux, mains, pieds, comme si le tyran était un monstre aux membres multipliés, composé du corps du peuple. Chaque question contient sa réponse dans une subordonnée : « si vous ne les lui baillez », « s’il ne les prend de vous ». La plus brève est la plus forte : « Comment a-t-il aucun pouvoir sur vous, que par vous ? ». Le pronom « vous », placé en fin de phrase, devient la réponse à tout. La dernière question accuse : les sujets sont « recéleurs du larron », « complices du meurtrier », « traîtres à vous-mêmes ». Le vocabulaire judiciaire, familier au magistrat La Boétie, fait des victimes des coupables.",
@@ -355,7 +466,7 @@
         },
         {
           "titre": "La solution : vouloir ne plus servir",
-          "lignes": "De « et de tant d’indignités » à la fin",
+          "lignes": "l. 11 à 13 (de « et de tant d’indignités » à la fin)",
           "analyse": [
             "La phrase change brusquement de direction. Après la liste des indignités, que même les bêtes refuseraient, La Boétie annonce que les peuples peuvent s’en délivrer. Mais il se corrige aussitôt : il ne s’agit pas d’essayer de se délivrer, il suffit d’essayer « seulement de le vouloir faire ». Cette épanorthose, ou correction, réduit l’effort nécessaire au minimum : un acte de volonté. La libération est à la portée de tous, ce qui rend la servitude encore plus incompréhensible.",
             "L’injonction tombe alors en une phrase courte, détachée : « Soyez résolus de ne servir plus, et vous voilà libres. ». L’impératif « Soyez » s’adresse à tous ; le présentatif « vous voilà » rend la liberté immédiate, sans délai entre la décision et son effet. La coordination « et » relie la cause et la conséquence comme si elles se confondaient. C’est la phrase la plus citée du Discours, et la réponse à la question posée dans l’exorde.",
@@ -366,6 +477,13 @@
       "conclusion": [
         "Ce passage est le sommet oratoire du Discours. Par l’apostrophe, les questions rhétoriques, les anaphores et l’image du colosse, La Boétie fait éprouver au lecteur la honte de sa complicité, puis lui montre qu’une simple résolution suffirait à le libérer. Il invente une théorie de la résistance sans violence, fondée sur le retrait du consentement.",
         "L’auteur reconnaît aussitôt les limites de cet appel : « Mais certes les médecins conseillent bien de ne mettre pas la main aux plaies incurables ». Le peuple ne sent plus son mal. C’est pourquoi la suite du Discours cherche les causes de cette maladie, à commencer par la coutume."
+      ],
+      "grammaire": [
+        "Question : analysez la phrase « Que vous pourrait-il faire, si vous n’étiez recéleurs du larron qui vous pille, complices du meurtrier qui vous tue et traîtres à vous-mêmes ? » (l. 9).",
+        "Réponse : c’est une interrogation partielle : « Que » est un pronom interrogatif complément d’objet direct de « faire », et le sujet « il » est inversé après « pourrait ». Le conditionnel présent est lié à la subordonnée d’hypothèse « si vous n’étiez… », à l’imparfait de l’indicatif : le système si plus imparfait, conditionnel présent exprime une hypothèse irréelle du présent. Les trois groupes « recéleurs… », « complices… » et « traîtres à vous-mêmes » sont attributs de « vous » et coordonnés. Les relatives « qui vous pille » et « qui vous tue » complètent « larron » et « meurtrier ». La question est rhétorique : sa réponse implicite est « rien ». Elle rend le peuple responsable de son malheur."
+      ],
+      "ouverture": [
+        "En 1852, dans Napoléon le Petit, pamphlet écrit en exil après le coup d’État du 2 décembre 1851, Hugo attaque lui aussi un pouvoir personnel et en dénonce les complices. Mais Hugo accuse surtout un homme, quand La Boétie s’adresse au peuple, qu’il juge capable de défaire le tyran en cessant de le soutenir."
       ]
     }
   ],
@@ -420,18 +538,138 @@
     ]
   },
   "quiz": [
-    {"q": "Par quelle citation s’ouvre le Discours de la servitude volontaire ?", "choix": ["Une phrase de Cicéron sur la république", "Deux vers d’Homère prononcés par Ulysse", "Un verset de la Bible sur le peuple d’Israël", "Une maxime de Montaigne"], "bonne": 1, "explication": "Le Discours commence par les vers où Ulysse, chez Homère, recommande qu’un seul soit le maître. La Boétie en approuve la première moitié et réfute la seconde."},
-    {"q": "Selon l’exorde, quelle puissance a le tyran ?", "choix": ["Celle que lui donne Dieu", "Celle de son armée", "Celle que ses sujets lui donnent", "Celle que lui transmet son père"], "bonne": 2, "explication": "Le tyran est défini comme celui « qui n’a puissance que celle qu’ils lui donnent ». C’est la thèse de tout le Discours."},
-    {"q": "Pourquoi La Boétie refuse-t-il d’appeler la servitude volontaire de la lâcheté ?", "choix": ["Parce que la peur a une borne : un million d’hommes ne peut craindre un seul", "Parce que les peuples sont naturellement courageux", "Parce que le tyran est toujours très fort", "Parce que la lâcheté n’existe pas"], "bonne": 0, "explication": "Deux peuvent craindre un, et peut-être dix, mais mille villes qui ne se défendent pas d’un seul, ce n’est plus de la couardise : c’est un vice qui n’a pas de nom."},
-    {"q": "Quelle image La Boétie utilise-t-il pour montrer que le tyran tombe si on cesse de l’alimenter ?", "choix": ["Une rivière à sec", "Un navire sans voile", "Un feu privé de bois", "Un arbre déraciné par le vent"], "bonne": 2, "explication": "Le feu s’éteint sans eau, seulement parce qu’on n’y met plus de bois. De même, si on ne donne rien aux tyrans, ils demeurent nus et défaits."},
-    {"q": "Quelle phrase termine l’apostrophe aux peuples insensés, juste avant l’image du colosse ?", "choix": ["« Vive liberté ! »", "« Soyez résolus de ne servir plus, et vous voilà libres. »", "« Toutefois, dit-il, si sont-ils frères »", "« Ce beau col sera tantôt coupé, si je le commande. »"], "bonne": 1, "explication": "L’injonction précède la comparaison du tyran avec un grand colosse qui, privé de sa base, s’effondre de son propre poids."},
-    {"q": "Quel animal brise ses dents contre les arbres pour payer sa liberté ?", "choix": ["Le cheval", "Le bœuf", "Le lion", "L’éléphant"], "bonne": 3, "explication": "L’éléphant sur le point d’être pris casse ses défenses, comme pour marchander avec les chasseurs et donner son ivoire en rançon de sa liberté."},
-    {"q": "Quelles sont les trois sortes de tyrans selon La Boétie ?", "choix": ["Les élus, les conquérants et les héritiers", "Les rois, les empereurs et les papes", "Les jeunes, les vieux et les étrangers", "Les riches, les savants et les guerriers"], "bonne": 0, "explication": "Les uns ont le royaume par élection du peuple, les autres par la force des armes, les autres par succession. Leur façon de régner est presque la même."},
-    {"q": "Quelle est, selon le texte, la première raison de la servitude volontaire ?", "choix": ["La peur de la mort", "La pauvreté", "La coutume", "La religion"], "bonne": 2, "explication": "La Boétie l’écrit en toutes lettres : « la première raison de la servitude volontaire, c’est la coutume ». Les hommes nés sous le joug prennent cet état pour naturel."},
-    {"q": "Que prouve l’expérience des deux chiens de Lycurgue ?", "choix": ["Que les chiens sont plus fidèles que les hommes", "Que les hommes sont tels que leur éducation les fait", "Que Sparte aimait la chasse", "Que les frères se ressemblent toujours"], "bonne": 1, "explication": "Les deux chiens, frères nourris du même lait, se conduisent différemment selon leur dressage : l’un court à la soupe, l’autre au lièvre. La nourriture, au sens d’éducation, l’emporte sur la nature."},
-    {"q": "Comment Cyrus soumet-il les Lydiens révoltés de Sardes ?", "choix": ["En massacrant les habitants", "En y laissant une forte garnison", "En y établissant tavernes, bordels et jeux publics", "En leur donnant une constitution"], "bonne": 2, "explication": "Cyrus ne veut ni piller la ville ni y entretenir une armée : il y installe des divertissements, et n’a plus jamais à tirer l’épée contre les Lydiens."},
-    {"q": "Qu’est-ce que La Boétie appelle le ressort et le secret de la domination ?", "choix": ["Les gardes et les hallebardes du palais", "La chaîne des favoris : quatre ou cinq, puis six cents, six mille, des millions", "Le trésor du tyran", "Le soutien des pays étrangers"], "bonne": 1, "explication": "Ce ne sont pas les armes qui défendent le tyran mais quatre ou cinq complices, qui en tiennent d’autres, jusqu’à des millions d’hommes liés à lui par l’intérêt."},
-    {"q": "Pourquoi le tyran ne peut-il pas avoir d’ami ?", "choix": ["Parce qu’il voyage sans cesse", "Parce que l’amitié suppose l’égalité, et qu’il est au-dessus de tous", "Parce que ses favoris sont étrangers", "Parce qu’il est toujours jeune"], "bonne": 1, "explication": "L’amitié a son vrai gibier en l’égalité. Le tyran, sans compagnon, est au-delà des bornes de l’amitié : autour de lui, il n’y a que des complices qui s’entrecraignent."}
+    {
+      "q": "Par quelle citation s’ouvre le Discours de la servitude volontaire ?",
+      "choix": [
+        "Une phrase de Cicéron sur la république",
+        "Deux vers d’Homère prononcés par Ulysse",
+        "Un verset de la Bible sur le peuple d’Israël",
+        "Une maxime de Montaigne"
+      ],
+      "bonne": 1,
+      "explication": "Le Discours commence par les vers où Ulysse, chez Homère, recommande qu’un seul soit le maître. La Boétie en approuve la première moitié et réfute la seconde."
+    },
+    {
+      "q": "Selon l’exorde, quelle puissance a le tyran ?",
+      "choix": [
+        "Celle que lui donne Dieu",
+        "Celle de son armée",
+        "Celle que ses sujets lui donnent",
+        "Celle que lui transmet son père"
+      ],
+      "bonne": 2,
+      "explication": "Le tyran est défini comme celui « qui n’a puissance que celle qu’ils lui donnent ». C’est la thèse de tout le Discours."
+    },
+    {
+      "q": "Pourquoi La Boétie refuse-t-il d’appeler la servitude volontaire de la lâcheté ?",
+      "choix": [
+        "Parce que la peur a une borne : un million d’hommes ne peut craindre un seul",
+        "Parce que les peuples sont naturellement courageux",
+        "Parce que le tyran est toujours très fort",
+        "Parce que la lâcheté n’existe pas"
+      ],
+      "bonne": 0,
+      "explication": "Deux peuvent craindre un, et peut-être dix, mais mille villes qui ne se défendent pas d’un seul, ce n’est plus de la couardise : c’est un vice qui n’a pas de nom."
+    },
+    {
+      "q": "Quelle image La Boétie utilise-t-il pour montrer que le tyran tombe si on cesse de l’alimenter ?",
+      "choix": [
+        "Une rivière à sec",
+        "Un navire sans voile",
+        "Un feu privé de bois",
+        "Un arbre déraciné par le vent"
+      ],
+      "bonne": 2,
+      "explication": "Le feu s’éteint sans eau, seulement parce qu’on n’y met plus de bois. De même, si on ne donne rien aux tyrans, ils demeurent nus et défaits."
+    },
+    {
+      "q": "Quelle phrase termine l’apostrophe aux peuples insensés, juste avant l’image du colosse ?",
+      "choix": [
+        "« Vive liberté ! »",
+        "« Soyez résolus de ne servir plus, et vous voilà libres. »",
+        "« Toutefois, dit-il, si sont-ils frères »",
+        "« Ce beau col sera tantôt coupé, si je le commande. »"
+      ],
+      "bonne": 1,
+      "explication": "L’injonction précède la comparaison du tyran avec un grand colosse qui, privé de sa base, s’effondre de son propre poids."
+    },
+    {
+      "q": "Quel animal brise ses dents contre les arbres pour payer sa liberté ?",
+      "choix": [
+        "Le cheval",
+        "Le bœuf",
+        "Le lion",
+        "L’éléphant"
+      ],
+      "bonne": 3,
+      "explication": "L’éléphant sur le point d’être pris casse ses défenses, comme pour marchander avec les chasseurs et donner son ivoire en rançon de sa liberté."
+    },
+    {
+      "q": "Quelles sont les trois sortes de tyrans selon La Boétie ?",
+      "choix": [
+        "Les élus, les conquérants et les héritiers",
+        "Les rois, les empereurs et les papes",
+        "Les jeunes, les vieux et les étrangers",
+        "Les riches, les savants et les guerriers"
+      ],
+      "bonne": 0,
+      "explication": "Les uns ont le royaume par élection du peuple, les autres par la force des armes, les autres par succession. Leur façon de régner est presque la même."
+    },
+    {
+      "q": "Quelle est, selon le texte, la première raison de la servitude volontaire ?",
+      "choix": [
+        "La peur de la mort",
+        "La pauvreté",
+        "La coutume",
+        "La religion"
+      ],
+      "bonne": 2,
+      "explication": "La Boétie l’écrit en toutes lettres : « la première raison de la servitude volontaire, c’est la coutume ». Les hommes nés sous le joug prennent cet état pour naturel."
+    },
+    {
+      "q": "Que prouve l’expérience des deux chiens de Lycurgue ?",
+      "choix": [
+        "Que les chiens sont plus fidèles que les hommes",
+        "Que les hommes sont tels que leur éducation les fait",
+        "Que Sparte aimait la chasse",
+        "Que les frères se ressemblent toujours"
+      ],
+      "bonne": 1,
+      "explication": "Les deux chiens, frères nourris du même lait, se conduisent différemment selon leur dressage : l’un court à la soupe, l’autre au lièvre. La nourriture, au sens d’éducation, l’emporte sur la nature."
+    },
+    {
+      "q": "Comment Cyrus soumet-il les Lydiens révoltés de Sardes ?",
+      "choix": [
+        "En massacrant les habitants",
+        "En y laissant une forte garnison",
+        "En y établissant tavernes, bordels et jeux publics",
+        "En leur donnant une constitution"
+      ],
+      "bonne": 2,
+      "explication": "Cyrus ne veut ni piller la ville ni y entretenir une armée : il y installe des divertissements, et n’a plus jamais à tirer l’épée contre les Lydiens."
+    },
+    {
+      "q": "Qu’est-ce que La Boétie appelle le ressort et le secret de la domination ?",
+      "choix": [
+        "Les gardes et les hallebardes du palais",
+        "La chaîne des favoris : quatre ou cinq, puis six cents, six mille, des millions",
+        "Le trésor du tyran",
+        "Le soutien des pays étrangers"
+      ],
+      "bonne": 1,
+      "explication": "Ce ne sont pas les armes qui défendent le tyran mais quatre ou cinq complices, qui en tiennent d’autres, jusqu’à des millions d’hommes liés à lui par l’intérêt."
+    },
+    {
+      "q": "Pourquoi le tyran ne peut-il pas avoir d’ami ?",
+      "choix": [
+        "Parce qu’il voyage sans cesse",
+        "Parce que l’amitié suppose l’égalité, et qu’il est au-dessus de tous",
+        "Parce que ses favoris sont étrangers",
+        "Parce qu’il est toujours jeune"
+      ],
+      "bonne": 1,
+      "explication": "L’amitié a son vrai gibier en l’égalité. Le tyran, sans compagnon, est au-delà des bornes de l’amitié : autour de lui, il n’y a que des complices qui s’entrecraignent."
+    }
   ],
   "contexte": {
     "intro": "Le Discours est une œuvre de jeunesse d’un humaniste de la Renaissance, restée manuscrite de son vivant et publiée après sa mort dans le contexte des guerres de religion.",
@@ -453,22 +691,64 @@
   },
   "faq_pages": {
     "resume": [
-      {"q": "Quel est le résumé du Discours de la servitude volontaire ?", "r": "La Boétie s’étonne que des millions d’hommes obéissent à un seul tyran, qui n’a de force que celle qu’ils lui donnent. Il conclut qu’il suffirait de cesser de le servir pour être libre. Il prouve que la liberté est naturelle, puis explique la servitude par la coutume, l’abêtissement par les jeux et la religion, et la chaîne des favoris qui soutiennent le tyran."},
-      {"q": "Comment se termine le Discours de la servitude volontaire ?", "r": "La fin décrit la misère des favoris du tyran, qui doivent deviner ses pensées et finissent souvent tués par lui. La Boétie affirme que le tyran n’est jamais aimé ni n’aime, car l’amitié suppose l’égalité. Le peuple maudit les favoris, la postérité noircit leur nom, et le texte se clôt sur une prière : Dieu réserve aux tyrans et à leurs complices une peine particulière."},
-      {"q": "Combien de pages fait le Discours de la servitude volontaire ?", "r": "Le texte compte environ 12 600 mots. Selon les éditions et la taille des notes, cela représente de 40 à 60 pages en format poche. Il se lit en une heure et demie environ. Il n’a pas de chapitres : on le découpe en une dizaine d’étapes, de l’exorde sur Ulysse à la conclusion sur l’amitié."},
-      {"q": "Quelle est la morale du Discours de la servitude volontaire ?", "r": "La morale tient dans la phrase « Soyez résolus de ne servir plus, et vous voilà libres. » : la tyrannie dure parce que les hommes la soutiennent. La Boétie ajoute une leçon morale : se faire complice du tyran ne rapporte rien, car le tyran n’a pas d’amis, seulement des complices qui le craignent et finissent souvent ruinés."}
+      {
+        "q": "Quel est le résumé du Discours de la servitude volontaire ?",
+        "r": "La Boétie s’étonne que des millions d’hommes obéissent à un seul tyran, qui n’a de force que celle qu’ils lui donnent. Il conclut qu’il suffirait de cesser de le servir pour être libre. Il prouve que la liberté est naturelle, puis explique la servitude par la coutume, l’abêtissement par les jeux et la religion, et la chaîne des favoris qui soutiennent le tyran."
+      },
+      {
+        "q": "Comment se termine le Discours de la servitude volontaire ?",
+        "r": "La fin décrit la misère des favoris du tyran, qui doivent deviner ses pensées et finissent souvent tués par lui. La Boétie affirme que le tyran n’est jamais aimé ni n’aime, car l’amitié suppose l’égalité. Le peuple maudit les favoris, la postérité noircit leur nom, et le texte se clôt sur une prière : Dieu réserve aux tyrans et à leurs complices une peine particulière."
+      },
+      {
+        "q": "Combien de pages fait le Discours de la servitude volontaire ?",
+        "r": "Le texte compte environ 12 600 mots. Selon les éditions et la taille des notes, cela représente de 40 à 60 pages en format poche. Il se lit en une heure et demie environ. Il n’a pas de chapitres : on le découpe en une dizaine d’étapes, de l’exorde sur Ulysse à la conclusion sur l’amitié."
+      },
+      {
+        "q": "Quelle est la morale du Discours de la servitude volontaire ?",
+        "r": "La morale tient dans la phrase « Soyez résolus de ne servir plus, et vous voilà libres. » : la tyrannie dure parce que les hommes la soutiennent. La Boétie ajoute une leçon morale : se faire complice du tyran ne rapporte rien, car le tyran n’a pas d’amis, seulement des complices qui le craignent et finissent souvent ruinés."
+      }
     ],
     "personnages": [
-      {"q": "Quels sont les personnages du Discours de la servitude volontaire ?", "r": "Le Discours n’a pas de personnages de fiction. Il mobilise des figures historiques : Ulysse dans l’exorde, Denis de Syracuse, Lycurgue et ses deux chiens, les Spartiates Sperte et Bulis, le jeune Caton chez Sylla, Cyrus et les Lydiens, Néron, Jules César, Brute et Casse. Le texte est adressé à un ami, Longa."},
-      {"q": "Qui est Longa dans le Discours de la servitude volontaire ?", "r": "Longa est l’ami à qui La Boétie adresse son texte et qu’il interpelle deux fois. D’après l’introduction de l’édition, il s’agit de Guillaume de Lur, sieur de Longa, conseiller au Parlement de Bordeaux, qui céda son office à La Boétie en 1553."}
+      {
+        "q": "Quels sont les personnages du Discours de la servitude volontaire ?",
+        "r": "Le Discours n’a pas de personnages de fiction. Il mobilise des figures historiques : Ulysse dans l’exorde, Denis de Syracuse, Lycurgue et ses deux chiens, les Spartiates Sperte et Bulis, le jeune Caton chez Sylla, Cyrus et les Lydiens, Néron, Jules César, Brute et Casse. Le texte est adressé à un ami, Longa."
+      },
+      {
+        "q": "Qui est Longa dans le Discours de la servitude volontaire ?",
+        "r": "Longa est l’ami à qui La Boétie adresse son texte et qu’il interpelle deux fois. D’après l’introduction de l’édition, il s’agit de Guillaume de Lur, sieur de Longa, conseiller au Parlement de Bordeaux, qui céda son office à La Boétie en 1553."
+      }
     ],
     "themes-et-analyse": [
-      {"q": "Quels sont les thèmes principaux du Discours de la servitude volontaire ?", "r": "Les thèmes principaux sont le consentement à la domination, la liberté naturelle de l’homme, le pouvoir de la coutume, les ruses des tyrans pour abêtir le peuple (jeux, festins, religion), la chaîne des complices qui soutient le pouvoir et l’opposition entre amitié et complicité."},
-      {"q": "Quelles sont les idées principales du Discours de la servitude volontaire ?", "r": "Première idée : le tyran n’a que le pouvoir qu’on lui donne. Deuxième idée : il suffit de cesser de le soutenir pour qu’il tombe, sans violence. Troisième idée : la liberté est naturelle. Quatrième idée : la servitude s’explique par la coutume, l’abêtissement et la pyramide des favoris."},
-      {"q": "Quel est le contexte historique du Discours de la servitude volontaire ?", "r": "La Boétie l’écrit jeune, vers 1548, sous le règne d’Henri II, en humaniste nourri d’auteurs antiques. Il meurt en 1563 sans l’avoir publié. Le texte paraît en 1574, sans nom d’auteur, dans des recueils protestants hostiles à la monarchie, pendant les guerres de religion. Montaigne refuse alors de l’insérer dans les Essais."},
-      {"q": "Quelles figures de style trouve-t-on dans le Discours de la servitude volontaire ?", "r": "On relève surtout des questions rhétoriques (« Comment a-t-il aucun pouvoir sur vous, que par vous ? »), des anaphores, des gradations opposant un seul homme à des millions, des antithèses (perdu sa liberté, gagné sa servitude), une apostrophe aux peuples et des images comme le feu, le colosse ou le venin."},
-      {"q": "Quelle citation du Discours de la servitude volontaire retenir sur la liberté ?", "r": "La plus célèbre est « Soyez résolus de ne servir plus, et vous voilà libres. ». Sur la liberté naturelle, on peut citer « nous ne soyons naturellement libres, puisque nous sommes tous compagnons ». Sur l’habitude : « la première raison de la servitude volontaire, c’est la coutume »."},
-      {"q": "Quelle citation du Discours de la servitude volontaire utiliser sur les animaux ?", "r": "La Boétie écrit : « Les bêtes, ce maid’ Dieu ! si les hommes ne font trop les sourds, leur crient : Vive liberté ! ». Il cite aussi ses propres vers : « Même les bœufs sous le poids du joug geignent, / Et les oiseaux dans la cage se plaignent ». L’argument montre que même les bêtes refusent la servitude."}
+      {
+        "q": "Quels sont les thèmes principaux du Discours de la servitude volontaire ?",
+        "r": "Les thèmes principaux sont le consentement à la domination, la liberté naturelle de l’homme, le pouvoir de la coutume, les ruses des tyrans pour abêtir le peuple (jeux, festins, religion), la chaîne des complices qui soutient le pouvoir et l’opposition entre amitié et complicité."
+      },
+      {
+        "q": "Quelles sont les idées principales du Discours de la servitude volontaire ?",
+        "r": "Première idée : le tyran n’a que le pouvoir qu’on lui donne. Deuxième idée : il suffit de cesser de le soutenir pour qu’il tombe, sans violence. Troisième idée : la liberté est naturelle. Quatrième idée : la servitude s’explique par la coutume, l’abêtissement et la pyramide des favoris."
+      },
+      {
+        "q": "Quel est le contexte historique du Discours de la servitude volontaire ?",
+        "r": "La Boétie l’écrit jeune, vers 1548, sous le règne d’Henri II, en humaniste nourri d’auteurs antiques. Il meurt en 1563 sans l’avoir publié. Le texte paraît en 1574, sans nom d’auteur, dans des recueils protestants hostiles à la monarchie, pendant les guerres de religion. Montaigne refuse alors de l’insérer dans les Essais."
+      },
+      {
+        "q": "Quelles figures de style trouve-t-on dans le Discours de la servitude volontaire ?",
+        "r": "On relève surtout des questions rhétoriques (« Comment a-t-il aucun pouvoir sur vous, que par vous ? »), des anaphores, des gradations opposant un seul homme à des millions, des antithèses (perdu sa liberté, gagné sa servitude), une apostrophe aux peuples et des images comme le feu, le colosse ou le venin."
+      },
+      {
+        "q": "Quelle citation du Discours de la servitude volontaire retenir sur la liberté ?",
+        "r": "La plus célèbre est « Soyez résolus de ne servir plus, et vous voilà libres. ». Sur la liberté naturelle, on peut citer « nous ne soyons naturellement libres, puisque nous sommes tous compagnons ». Sur l’habitude : « la première raison de la servitude volontaire, c’est la coutume »."
+      },
+      {
+        "q": "Quelle citation du Discours de la servitude volontaire utiliser sur les animaux ?",
+        "r": "La Boétie écrit : « Les bêtes, ce maid’ Dieu ! si les hommes ne font trop les sourds, leur crient : Vive liberté ! ». Il cite aussi ses propres vers : « Même les bœufs sous le poids du joug geignent, / Et les oiseaux dans la cage se plaignent ». L’argument montre que même les bêtes refusent la servitude."
+      }
     ]
-  }
+  },
+  "these_plan": [
+    "Thèse. Un tyran seul n’a de puissance que celle que les peuples lui donnent : la servitude n’est donc pas subie mais consentie, d’où le titre de servitude volontaire. Il suffit pour s’en délivrer de cesser de servir, car la liberté est naturelle ; seule la coutume la fait oublier.",
+    "Premier mouvement (parties 1 à 3) : La Boétie pose la question en réfutant la formule d’Ulysse, cherche un nom au vice de ceux qui servent un seul homme, puis montre que le tyran, privé de soutien, s’effondre de lui-même (« Soyez résolus de ne servir plus, et vous voilà libres. »).",
+    "Deuxième mouvement (parties 4 et 5) : il fonde la liberté sur la nature, avec les bêtes comme preuve, puis distingue trois sortes de tyrans (élus, conquérants, héritiers) qui règnent de la même manière. Troisième mouvement (parties 6 à 8) : il expose les causes de l’oubli de la liberté : « la première raison de la servitude volontaire, c’est la coutume » ; quelques esprits mieux nés s’en souviennent, mais le tyran endort les autres par les spectacles, les jeux et la religion.",
+    "Quatrième mouvement (parties 9 et 10) : le vrai soutien du tyran est une pyramide de complices, de quatre ou cinq favoris jusqu’aux millions qui en profitent ; ces favoris sont les plus esclaves de tous, et le tyran ne peut avoir d’amis (« ils ne sont pas amis, mais ils sont complices »). Le Discours s’achève sur un appel à lever les yeux vers Dieu, qui réserve aux tyrans une peine particulière."
+  ]
 }

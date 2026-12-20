@@ -8,13 +8,34 @@
   "source": "https://fr.wikisource.org/wiki/Lettres_d’une_Péruvienne",
   "source_nom": "Wikisource",
   "faits": [
-    ["Nombre de lettres", "38 lettres, précédées d’un Avertissement (texte de la première édition, 1747)"],
-    ["Narratrice", "Zilia, jeune Vierge du Soleil, promise à l’héritier de l’empire inca"],
-    ["Destinataires", "Aza (lettres 1 à 33), puis le Chevalier Déterville (lettres 34 à 38)"],
-    ["Écriture", "lettres 1 à 17 nouées sur des quipos ; à partir de la lettre 18, écrites en français"],
-    ["Lieux", "le Temple du Soleil, un vaisseau, Paris, une maison de Vierges, la campagne, la maison de Zilia"],
-    ["Longueur", "environ 34 000 mots"],
-    ["Parcours du bac 2027", "« Un nouvel univers s’est offert à mes yeux » (phrase de la lettre 18)"]
+    [
+      "Nombre de lettres",
+      "38 lettres, précédées d’un Avertissement (texte de la première édition, 1747)"
+    ],
+    [
+      "Narratrice",
+      "Zilia, jeune Vierge du Soleil, promise à l’héritier de l’empire inca"
+    ],
+    [
+      "Destinataires",
+      "Aza (lettres 1 à 33), puis le Chevalier Déterville (lettres 34 à 38)"
+    ],
+    [
+      "Écriture",
+      "lettres 1 à 17 nouées sur des quipos ; à partir de la lettre 18, écrites en français"
+    ],
+    [
+      "Lieux",
+      "le Temple du Soleil, un vaisseau, Paris, une maison de Vierges, la campagne, la maison de Zilia"
+    ],
+    [
+      "Longueur",
+      "environ 34 000 mots"
+    ],
+    [
+      "Parcours du bac 2027",
+      "« Un nouvel univers s’est offert à mes yeux » (phrase de la lettre 18)"
+    ]
   ],
   "reponse_directe": "Lettres d’une Péruvienne est un roman épistolaire de Françoise de Graffigny publié en 1747. Zilia, Vierge du Soleil enlevée par les Espagnols le jour de son mariage avec l’Inca Aza, est conduite en France par Déterville. Dans 38 lettres, elle apprend le français, critique la société parisienne, perd Aza et choisit une vie libre et indépendante.",
   "resume_court": "Arrachée au Temple du Soleil pendant la conquête du Pérou, Zilia écrit à son fiancé Aza sur des quipos, puis en français. Recueillie par le Chevalier Déterville, elle découvre Paris, ses salons, son argent, sa religion et le sort fait aux femmes. Déterville l’aime sans retour. Quand Aza arrive enfin, il annonce qu’il épouse une Espagnole. Zilia refuse un nouvel amour, garde l’amitié de Déterville et de Céline, et vit seule dans sa maison, au milieu de ses livres.",
@@ -26,124 +47,550 @@
     "Les cinq dernières lettres sont adressées à Déterville, parti pour Malte au moment où Aza arrive. Aza est froid, il fait l’éloge des Espagnols et visite Paris en curieux (lettre 34). Converti, il refuse d’épouser une parente et s’apprête à se marier avec une jeune Espagnole (lettre 35). Il repart. Zilia tombe malade, puis se retire dans sa maison, lit et goûte la liberté (lettre 37). Dans la dernière lettre, Déterville revenu à Paris lui parle encore d’amour. Zilia refuse : elle restera fidèle à elle-même, lui offre une amitié sans bornes et l’invite à partager le plaisir d’être, sans mariage."
   ],
   "chapitres": [
-    {"titre": "Avertissement", "resume": "L’Éditeur présente les lettres comme authentiques et craint qu’on les prenne pour une fiction, à cause du préjugé des Européens contre les Indiens. Il rappelle les Lettres persanes par la formule « Comment peut-on être Persan ». Il précise que Zilia a traduit elle-même ses premières lettres dans sa retraite, qu’elle les a confiées au Chevalier Déterville, et qu’on a seulement supprimé quelques comparaisons orientales. Cette préface installe le jeu de l’authenticité propre au roman épistolaire.", "citation": "nous n’accordons du mérite aux autres nations, non seulement qu’autant que leurs mœurs imitent les nôtres, mais qu’autant que leur langue se raproche de notre idiome"},
-    {"titre": "Lettre 1 — L’enlèvement du Temple du Soleil", "resume": "Zilia appelle Aza à son secours. Le jour où ils devaient être unis, elle nouait des quipos pour raconter leur amour quand des soldats ont envahi le Temple, massacré les Vierges et les Mamas, arraché l’or des murs. Cachée derrière l’autel, elle a été saisie et traînée dehors. Enfermée, sans comprendre la langue de ses ravisseurs, elle n’a conservé que ses quipos, qui doivent porter son message à Aza.", "citation": "je n’éprouve que les effets du malheur, sans pouvoir en découvrir la cause"},
-    {"titre": "Lettre 2 — La réponse d’Aza", "resume": "Un citoyen fidèle a transmis les quipos et rapporté la réponse : Aza est vivant. Zilia déborde de joie et rappelle qu’il l’a fait instruire, au lieu de la borner à son rôle d’épouse. Mais elle s’inquiète : Aza, honoré par les Espagnols, n’est pas libre. Elle lui conseille d’abandonner son empire pour vivre avec elle dans une cabane, puis raconte leur première rencontre dans le Temple.", "citation": "Je vois autant de signes d’esclavage dans les honneurs qu’ils te rendent, que dans la captivité où ils me retiennent."},
-    {"titre": "Lettre 3 — La maison flottante", "resume": "Enlevée de nuit, Zilia est enfermée dans une maison suspendue qui se balance sans cesse : un navire, qu’elle ne sait pas nommer. Le mal de mer la terrasse. Un matin, un fracas terrible éclate, des hommes ensanglantés entrent dans sa chambre et elle s’évanouit. Elle se réveille parmi des inconnus qui ne sont plus les Espagnols. Lasse de vivre, elle refuse les soins, puis l’amour d’Aza la ramène à la vie.", "citation": "Peux-tu te représenter ma surprise, en me trouvant dans une demeure nouvelle, parmi des hommes nouveaux"},
-    {"titre": "Lettre 4 — Des tyrans nouveaux", "resume": "Zilia ne comprend rien à la langue de ses nouveaux maîtres, qui parlent trop vite. Elle compare les Espagnols, durs comme des métaux, à ces hommes rieurs faits d’air et de feu. Deux d’entre eux restent près d’elle : le Cacique, respectueux, et un autre qui lui prend la main plusieurs fois par jour, cérémonie qu’elle prend pour une superstition. Nouer ses quipos lui donne l’illusion de parler à Aza.", "citation": "ces nœuds qui frappent mes sens, semblent donner plus de réalité à mes pensées"},
-    {"titre": "Lettre 5 — Le Cacique à genoux", "resume": "On a privé Zilia de ses quipos, puis on les lui a rendus. Elle ne sait que penser de ses gardiens : ils la retiennent au lit et lui refusent la nourriture, mais ils la saluent avec respect. Le Cacique s’agenouille près d’elle, baise sa main et prononce des mots doux. Zilia se demande si ce peuple n’adore pas les femmes, puis rejette l’idée : s’ils l’adoraient, ils la rendraient libre.", "citation": "peut-être prennent-ils les femmes pour l’objet de leur culte"},
-    {"titre": "Lettre 6 — La mer et la tentation de mourir", "resume": "Autorisée à se lever, Zilia ouvre une fenêtre et ne voit que la mer. Elle comprend qu’elle est sur un de ces vaisseaux qui ont amené les Espagnols et qu’on l’éloigne d’Aza. Persuadée qu’il ne saura jamais ce qu’elle est devenue, elle décide de se jeter dans les flots. La lettre s’achève sur des adieux brisés par des points de suspension.", "citation": "Que la Mer abîme à jamais dans ses flots ma tendresse malheureuse, ma vie & mon désespoir."},
-    {"titre": "Lettre 7 — La honte après le désespoir", "resume": "Ses surveillants l’ont empêchée de mourir. Zilia a honte de ce qu’elle juge un crime contre Aza et réfléchit sur la fausse bravoure du désespoir. Sur le navire, on danse et on boit pour une fête qu’elle croit consacrée au Soleil. Seul le Cacique ne s’y mêle pas : il écarte sa suite et veille sur elle. Dans ses yeux, Zilia retrouve parfois le feu de ceux d’Aza.", "citation": "Dans l’horreur du désespoir on prend la férocité pour du courage, & la crainte des souffrances pour de la fermeté."},
-    {"titre": "Lettre 8 — La terre en vue", "resume": "Le Cacique conduit Zilia à la fenêtre et lui fait regarder à travers une espèce de canne percée, une lunette : elle aperçoit une terre lointaine. Il lui fait comprendre par signes que le navire s’y rend et que les réjouissances saluaient cette vue. Comme le Soleil éclaire cette terre, Zilia conclut qu’elle appartient à l’empire d’Aza. L’espoir remplace le désespoir.", "citation": "l’espérance, comme un trait de lumiere, a porté sa clarté jusqu’au fond de mon cœur"},
-    {"titre": "Lettre 9 — Les premiers mots", "resume": "Avec l’espoir, la pensée revient. Zilia comprend ses premiers mots : le Cacique s’appelle Déterville, la maison flottante est un vaisseau, et la terre où l’on va se nomme France. Le nom l’inquiète, mais elle se rassure. Elle répète les phrases que Déterville lui apprend, comme je vous promets d’être à vous, sans en saisir le sens, et voit sa joie. Elle commence à douter des sens et des langues.", "citation": "L’intelligence des Langues seroit-elle celle de l’ame ?"},
-    {"titre": "Lettre 10 — L’arrivée en France et le miroir", "resume": "Débarquée dans une ville au bord de la mer, Zilia ne voit rien qui annonce le bonheur promis. Dans sa chambre, elle court vers une jeune fille vêtue en Vierge du Soleil et se heurte à une surface dure : c’est un miroir, et la figure est la sienne. Ce prodige l’humilie : les plus ignorants de ce pays en savent plus que les sages incas. Déterville lui donne une servante, sa China.", "citation": "tout ce qui s’offre à mes yeux me frappe, me surprend, m’étonne"},
-    {"titre": "Lettre 11 — Le premier salon", "resume": "Zilia apprend des mots avec sa China et communique avec Déterville par signes. Il la conduit dans une assemblée où des jeunes filles rient de ses habits. Elle reste par politesse. Les hommes répètent des compliments qu’elle ne comprend pas encore. Elle décrit des gens qui parlent avec tout leur corps et s’embrassent sans cesse, et devine qu’ils jugeraient la gravité inca comme de la stupidité.", "citation": "ils prendroient notre air sérieux & modeste pour de la stupidité"},
-    {"titre": "Lettre 12 — La robe française et le voyage", "resume": "Habillée à la française, Zilia répète à Déterville les mots qu’il aime ; bouleversé, il s’arrête au moment de l’embrasser en parlant de respect et de vertu. Ils partent dans une petite maison roulante tirée par des animaux inconnus : un carrosse. Pendant quatre jours, Zilia découvre la campagne, les couleurs du ciel et la fraîcheur des bois, qu’elle décrit avec émerveillement.", "citation": "Renfermée dans le Temple dès ma plus tendre enfance, je ne connoissois pas les beautés de l’univers"},
-    {"titre": "Lettre 13 — Paris et la famille de Déterville", "resume": "Arrivée à Paris, ville immense aux maisons très hautes, Zilia est présentée à la mère de Déterville, qui la regarde avec dédain. Une jeune fille l’emmène près d’une fenêtre, puis la repousse sur un mot de sa mère. On enferme Zilia dans une chambre sous les toits. Le soir, Déterville et la jeune fille viennent la consoler : elle se nomme Céline et c’est la sœur du Cacique.", "citation": "je n’aurois pas reconnu les sentimens de la nature dans les caresses de cette mere"},
-    {"titre": "Lettre 14 — L’affront", "resume": "Rhabillée en Vierge, Zilia doit rester toute la journée dans une chambre remplie de visiteurs. Une femme richement vêtue la fait lever, la tourne et la retourne en riant, puis appelle un jeune homme couvert d’or qui ose lui toucher la gorge. Zilia le repousse. Déterville intervient et chasse l’insolent. Elle oppose cette familiarité méprisante au respect qui régnait entre elle et Aza.", "citation": "Les femmes sur-tout me paroissent avoir une bonté méprisante qui révolte l’humanité"},
-    {"titre": "Lettre 15 — Céline, Déterville et Madame", "resume": "Céline et son frère semblent seuls connaître la vertu. Déterville offre chaque jour des présents : miroirs, pierres brillantes, ciseaux. Zilia croit qu’il paie un tribut à la future épouse de l’Inca, donc qu’il est soumis à Aza. Madame, leur mère, la traite avec froideur mais exige qu’elle reste toujours dans sa chambre. Le frère et la sœur ne parlent librement que la nuit, chez Zilia.", "citation": "Il s’en faut beaucoup que l’humeur de Madame (c’est le nom de la mère de Déterville) ne soit aussi aimable que celle de ses enfans."},
-    {"titre": "Lettre 16 — La fin des quipos et la tragédie", "resume": "Il reste peu de quipos à Zilia. Un maître vient lui apprendre à tracer des lettres sur du papier ; les progrès sont lents. Elle juge les Français affectés. On l’emmène à un spectacle où des acteurs crient et où l’un se tue : une tragédie. Elle s’étonne qu’un peuple aimable se plaise à voir des crimes, alors que les Incas ne représentent que des modèles de vertu.", "citation": "je soupçonne cette nation de n’être point telle qu’elle paroît ; l’affectation me paroît son caractère dominant"},
-    {"titre": "Lettre 17 — L’opéra et les derniers nœuds", "resume": "Un second spectacle, tout en chants et en danses, plaît à Zilia : la musique parle à tous sans traduction, car les sons sont plus universels que les mots. À la sortie, un jeune homme remet un billet à Céline, qui tremble. Zilia devine un amour secret. Elle noue ses derniers fils : les quipos finis, elle a l’impression d’être séparée d’Aza une seconde fois.", "citation": "je vois la fin de mes cordons, j’en touche les derniers fils, j’en noue les derniers nœuds"},
-    {"titre": "Lettre 18 — Un nouvel univers", "resume": "Après une longue interruption, Zilia écrit pour la première fois en français. Cette langue lui a ouvert les yeux, mais chaque découverte a été un malheur : le Soleil éclaire le monde entier, l’empire d’Aza n’en est qu’une partie, et la France est à une distance prodigieuse du Pérou. Elle décide pourtant de rejoindre Aza, comme les Espagnols ont traversé les mers pour l’or.", "citation": "À mesure que j’en ai acquis l’intelligence, un nouvel univers s’est offert à mes yeux."},
-    {"titre": "Lettre 19 — Le couvent", "resume": "Déterville est parti à la guerre depuis six mois. Sa mère a fait enfermer Zilia et Céline dans une maison de Vierges, où Zilia prend des leçons d’écriture au parloir. Céline aime un jeune homme, mais sa mère veut la forcer à prendre le voile pour enrichir le fils aîné ; elle a déjà engagé Déterville dans un Ordre. Céline, aigrie, se moque des sentiments de Zilia pour Aza.", "citation": "cette mere glorieuse & dénaturée, profite d’un usage barbare, établi parmi les Grands Seigneurs de ce pays"},
-    {"titre": "Lettre 20 — L’or, la pauvreté et les livres", "resume": "Zilia critique le gouvernement français : le souverain vit du travail de ses sujets, le peuple manque de tout, on ne peut avoir de terre sans or, et la pauvreté est une honte. Elle se découvre pauvre et dépendante. Les meubles qu’elle croyait d’or sont en bois doré, comme la politesse imite la vertu. Elle découvre les livres et rêve d’en connaître les auteurs.", "citation": "leurs vertus, mon cher Aza, n’ont pas plus de réalité que leurs richesses"},
-    {"titre": "Lettre 21 — Le religieux", "resume": "Un religieux, que Zilia nomme Cusipata, vient l’instruire de la religion de France. Elle trouve ses principes acceptables, mais il méprise le culte du Soleil. Il lui apprend comment les Espagnols ont conquis le Pérou par soif de l’or, et comment Déterville a pris le vaisseau qui la transportait. Il lui conseille d’attendre Déterville, dont un oncle est puissant à la cour d’Espagne.", "citation": "toute partialité détruit la confiance"},
-    {"titre": "Lettre 22 — L’amour jugé criminel", "resume": "À sa seconde visite, le religieux se moque de Zilia quand elle demande quels honneurs on rend aux auteurs de livres : ils vendent leurs pensées. Puis il déclare que son amour pour Aza est incompatible avec la vertu. Indignée, Zilia le quitte. Elle relève la contradiction d’une morale qui loue la reconnaissance et lui ordonne l’ingratitude envers Aza.", "citation": "il faut être ingrate pour avoir de la vertu"},
-    {"titre": "Lettre 23 — La déclaration de Déterville", "resume": "Déterville revient. Au parloir, Zilia, qui parle maintenant français, lui dit qu’elle l’aime ; il s’agenouille, transporté. Elle précise : elle lui doit amitié et reconnaissance, mais son amour est pour Aza. Déterville avoue une passion longtemps tue, puis promet de découvrir le sort d’Aza, tout en affirmant que des obstacles invincibles les séparent. Céline accable Zilia de reproches.", "citation": "je ne sçais, ajoutai-je, si vos Loix vous permettent d’aimer deux objets de la même maniere, mais nos usages & mon cœur nous le défendent"},
-    {"titre": "Lettre 24 — Fièvre et mort de Madame Déterville", "resume": "Zilia tombe malade de la fièvre. Céline la soigne avec froideur et lui reproche le malheur de son frère. Madame Déterville meurt après avoir laissé tous ses biens à son fils aîné ; Déterville se démène pour que Céline obtienne justice. Il écrit chaque jour à sa sœur des lettres destinées à être lues à Zilia. Celle-ci souffre de rendre malheureux ceux qui l’ont sauvée.", "citation": "Ma tendresse pour toi triomphe de mes remords."},
-    {"titre": "Lettre 25 — Aza est vivant", "resume": "Au parloir, Déterville lit à Zilia la lettre d’un parent : Aza est vivant, libre et sans danger à la cour d’Espagne. Zilia annonce qu’elle veut partir. Déterville s’emporte, puis se reprend et accepte de préparer le voyage. Restée seule, Zilia s’étonne qu’Aza ne lui ait envoyé aucun gage d’amour et apprend qu’il a embrassé la religion des Espagnols.", "citation": "Elle m’apprend que tes jours sont conservés, que tu es libre, que tu vis sans péril à la Cour d’Espagne."},
-    {"titre": "Lettre 26 — Attendre Aza en France", "resume": "Déterville montre à Zilia qu’Aza peut venir plus vite qu’elle n’irait en Espagne. Elle choisit d’attendre, pour une raison secrète : en France, on fait payer le repas et même le repos aux voyageurs, et elle refuse de dépendre de l’argent de Déterville. Celui-ci écrit au ministre d’Espagne pour faire venir Aza et promet de lui transmettre les nœuds et les lettres de Zilia.", "citation": "J’ai appris qu’en France, non-seulement on fait payer la nourriture aux voyageurs, mais même le repos."},
-    {"titre": "Lettre 27 — Les trésors du Temple", "resume": "Les juges ont rendu son héritage à Céline, qui va épouser son amant. Zilia refuse les parures que Céline veut lui offrir, car les dons l’humilient. Puis arrivent des coffres : les ornements du Temple du Soleil, trouvés sur le vaisseau, que Déterville lui rend. Zilia veut d’abord les renvoyer, Céline la blâme, et elle découvre le plaisir de donner. Elle installe chez elle la chaise d’or et la figure du Soleil.", "citation": "Que les vices sont près des vertus !"},
-    {"titre": "Lettre 28 — Les noces de Céline", "resume": "Contrainte de quitter le couvent, Zilia suit Céline à la campagne, où le mariage est célébré. Elle juge les divertissements aussi affectés que les mœurs : rires forcés, jeux d’argent, conversations comparées au gazouillis des oiseaux. Les jeunes gens l’oublient en deux jours. Déterville tient sa promesse de silence au point de l’éviter, ce qui la frustre, car elle voudrait des nouvelles d’Aza.", "citation": "Le penchant des François les porte si naturellement aux extrêmes"},
-    {"titre": "Lettre 29 — La scène du jardin", "resume": "Au fond du jardin, Déterville trouve Zilia en larmes. Elle lui dit son amitié et sa reconnaissance ; il répond que la reconnaissance est l’alliée de l’indifférence. Elle lui déclare l’aimer presque autant qu’Aza, mais jamais comme lui. Avant de partir, il souhaite qu’Aza soit digne d’elle. Zilia soupçonne pour la première fois l’infidélité d’Aza, puis accuse Déterville d’avoir parlé par intérêt.", "citation": "je vous aime presqu’autant que j’aime Aza, mais je ne puis jamais vous aimer comme lui"},
-    {"titre": "Lettre 30 — Les visites et la médisance", "resume": "De retour à Paris, Zilia vit chez Céline et son mari. Les journées se passent à s’habiller et à rendre des visites où l’on échange des compliments, puis où l’on dénigre les absents. Elle analyse la médisance comme le trait dominant des Français. Mais elle les juge sensibles à la vertu : leurs vices viennent de la coutume et de la peur du ridicule, comme des jouets peints, sans valeur réelle.", "citation": "La censure est le goût dominant des François, comme l’inconséquence est le caractère de la nation."},
-    {"titre": "Lettre 31 — La condition des femmes", "resume": "Zilia dénonce la contradiction la plus honteuse des Français : ils respectent et méprisent les femmes à la fois. La politesse oblige à des égards, mais un homme peut tromper une femme et ruiner sa réputation sans punition. Un duel raconté dans les salons lui fait comprendre que les hommes ne craignent que la vengeance physique, interdite aux femmes. Elle accuse l’éducation, qui ne cultive chez elles que des vertus passives.", "citation": "Ils les respectent, mon cher Aza, & en même-temps ils les méprisent avec un égal excès."},
-    {"titre": "Lettre 32 — Le palais enchanté", "resume": "Céline, son mari et Déterville emmènent Zilia dans une maison de campagne déserte, où on lui fait signer un papier. Des villageois lui remettent des clés : la maison est à elle. Déterville l’a achetée avec la chaise d’or du Temple et lui a gardé une cassette de pièces. Zilia découvre une bibliothèque et un cabinet décoré des cérémonies de la ville du Soleil, qu’ils nomment le Temple du Soleil. Elle remarque la tristesse de ses amis.", "citation": "ne pourriez-vous nous pardonner de vous avoir procuré (à tout événement) une demeure telle que vous avez paru l’aimer, & de vous avoir assuré une vie indépendante ?"},
-    {"titre": "Lettre 33 — L’attente", "resume": "Inquiète de la tristesse de Déterville et de Céline, Zilia apprend la raison : Aza peut arriver d’un moment à l’autre, et Déterville voulait lui faire la surprise. Il a préparé un appartement pour Aza. Zilia cache une partie de sa joie pour ne pas blesser Déterville. Elle écrit en courant à la fenêtre à chaque bruit, et s’interrompt : on l’appelle, ce n’est pas Aza.", "citation": "encore un moment, & je te verrai ; mais ce moment n’existe point"},
-    {"titre": "Lettre 34 — À Déterville, à Malte", "resume": "Première lettre adressée au Chevalier Déterville. Il est parti pour Malte au moment même où Céline présentait Aza à Zilia avec une lettre d’adieu. Zilia lui reproche ce départ, qui jette le deuil dans sa famille, et le supplie de revenir. Elle avoue ses craintes : Aza est froid, fait l’éloge des Espagnols et préfère visiter les raretés de Paris plutôt que de l’écouter.", "citation": "Elle m’a présenté Aza d’une main, & de l’autre votre cruelle Lettre."},
-    {"titre": "Lettre 35 — Aza infidèle", "resume": "Zilia annonce la vérité à Déterville : Aza est infidèle. Devenu chrétien, il ne peut épouser une parente et s’apprête à s’unir à une jeune Espagnole. Il n’est venu en France que pour se dégager de sa promesse. Zilia accuse la religion des Espagnols, qu’elle aurait embrassée pour le garder. Elle reconnaît que Déterville avait tenté de la prévenir et lui demande pardon.", "citation": "c’est la bonne foi violée, c’est l’amour méprisé qui déchire mon ame. Aza est infidéle."},
-    {"titre": "Lettre 36 — Le départ d’Aza", "resume": "Sortie d’un long évanouissement, Zilia écrit à Déterville qu’Aza est parti pour l’Espagne épouser une autre femme. Elle l’a supplié à genoux en vain. Elle oppose la franchise brutale d’Aza, fidèle à la sincérité inca, aux mensonges de l’honneur européen, qui ménagent au moins les femmes trahies. Désespérée, elle demande à Déterville de ne pas revenir de Malte.", "citation": "puisque le fantastique honneur de l’Europe a des charmes pour toi"},
-    {"titre": "Lettre 37 — La retraite et la liberté", "resume": "Zilia rassure Déterville : elle vit. Elle s’est retirée dans la maison qu’il lui a offerte, loin des objets qui lui rappelaient Aza. Elle lit, et les livres apaisent sa douleur. Elle découvre les douceurs de la liberté et de la propriété. Céline lui reproche de vivre seule à son âge ; Zilia répond que la décence véritable est dans le cœur et consacre sa vie à la vertu.", "citation": "la véritable décence est dans mon cœur"},
-    {"titre": "Lettre 38 et dernière — L’amitié et le plaisir d’être", "resume": "Déterville, revenu de Malte à Paris, lui écrit à nouveau son amour. Zilia refuse fermement : trahie, elle ne sera pas parjure et ne prendra pas de nouvelles chaînes. Elle lui offre une amitié totale, un échange de savoirs et de vertus, avec Céline pour compagnie. Elle défend sa solitude occupée et célèbre le simple plaisir d’exister, qu’elle l’invite à venir partager à la place de l’amour.", "citation": "je suis, je vis, j’existe"}
+    {
+      "titre": "Avertissement",
+      "resume": "L’Éditeur présente les lettres comme authentiques et craint qu’on les prenne pour une fiction, à cause du préjugé des Européens contre les Indiens. Il rappelle les Lettres persanes par la formule « Comment peut-on être Persan ». Il précise que Zilia a traduit elle-même ses premières lettres dans sa retraite, qu’elle les a confiées au Chevalier Déterville, et qu’on a seulement supprimé quelques comparaisons orientales. Cette préface installe le jeu de l’authenticité propre au roman épistolaire.",
+      "citation": "nous n’accordons du mérite aux autres nations, non seulement qu’autant que leurs mœurs imitent les nôtres, mais qu’autant que leur langue se raproche de notre idiome"
+    },
+    {
+      "titre": "Lettre 1 — L’enlèvement du Temple du Soleil",
+      "resume": "Zilia appelle Aza à son secours. Le jour où ils devaient être unis, elle nouait des quipos pour raconter leur amour quand des soldats ont envahi le Temple, massacré les Vierges et les Mamas, arraché l’or des murs. Cachée derrière l’autel, elle a été saisie et traînée dehors. Enfermée, sans comprendre la langue de ses ravisseurs, elle n’a conservé que ses quipos, qui doivent porter son message à Aza.",
+      "citation": "je n’éprouve que les effets du malheur, sans pouvoir en découvrir la cause"
+    },
+    {
+      "titre": "Lettre 2 — La réponse d’Aza",
+      "resume": "Un citoyen fidèle a transmis les quipos et rapporté la réponse : Aza est vivant. Zilia déborde de joie et rappelle qu’il l’a fait instruire, au lieu de la borner à son rôle d’épouse. Mais elle s’inquiète : Aza, honoré par les Espagnols, n’est pas libre. Elle lui conseille d’abandonner son empire pour vivre avec elle dans une cabane, puis raconte leur première rencontre dans le Temple.",
+      "citation": "Je vois autant de signes d’esclavage dans les honneurs qu’ils te rendent, que dans la captivité où ils me retiennent."
+    },
+    {
+      "titre": "Lettre 3 — La maison flottante",
+      "resume": "Enlevée de nuit, Zilia est enfermée dans une maison suspendue qui se balance sans cesse : un navire, qu’elle ne sait pas nommer. Le mal de mer la terrasse. Un matin, un fracas terrible éclate, des hommes ensanglantés entrent dans sa chambre et elle s’évanouit. Elle se réveille parmi des inconnus qui ne sont plus les Espagnols. Lasse de vivre, elle refuse les soins, puis l’amour d’Aza la ramène à la vie.",
+      "citation": "Peux-tu te représenter ma surprise, en me trouvant dans une demeure nouvelle, parmi des hommes nouveaux"
+    },
+    {
+      "titre": "Lettre 4 — Des tyrans nouveaux",
+      "resume": "Zilia ne comprend rien à la langue de ses nouveaux maîtres, qui parlent trop vite. Elle compare les Espagnols, durs comme des métaux, à ces hommes rieurs faits d’air et de feu. Deux d’entre eux restent près d’elle : le Cacique, respectueux, et un autre qui lui prend la main plusieurs fois par jour, cérémonie qu’elle prend pour une superstition. Nouer ses quipos lui donne l’illusion de parler à Aza.",
+      "citation": "ces nœuds qui frappent mes sens, semblent donner plus de réalité à mes pensées"
+    },
+    {
+      "titre": "Lettre 5 — Le Cacique à genoux",
+      "resume": "On a privé Zilia de ses quipos, puis on les lui a rendus. Elle ne sait que penser de ses gardiens : ils la retiennent au lit et lui refusent la nourriture, mais ils la saluent avec respect. Le Cacique s’agenouille près d’elle, baise sa main et prononce des mots doux. Zilia se demande si ce peuple n’adore pas les femmes, puis rejette l’idée : s’ils l’adoraient, ils la rendraient libre.",
+      "citation": "peut-être prennent-ils les femmes pour l’objet de leur culte"
+    },
+    {
+      "titre": "Lettre 6 — La mer et la tentation de mourir",
+      "resume": "Autorisée à se lever, Zilia ouvre une fenêtre et ne voit que la mer. Elle comprend qu’elle est sur un de ces vaisseaux qui ont amené les Espagnols et qu’on l’éloigne d’Aza. Persuadée qu’il ne saura jamais ce qu’elle est devenue, elle décide de se jeter dans les flots. La lettre s’achève sur des adieux brisés par des points de suspension.",
+      "citation": "Que la Mer abîme à jamais dans ses flots ma tendresse malheureuse, ma vie & mon désespoir."
+    },
+    {
+      "titre": "Lettre 7 — La honte après le désespoir",
+      "resume": "Ses surveillants l’ont empêchée de mourir. Zilia a honte de ce qu’elle juge un crime contre Aza et réfléchit sur la fausse bravoure du désespoir. Sur le navire, on danse et on boit pour une fête qu’elle croit consacrée au Soleil. Seul le Cacique ne s’y mêle pas : il écarte sa suite et veille sur elle. Dans ses yeux, Zilia retrouve parfois le feu de ceux d’Aza.",
+      "citation": "Dans l’horreur du désespoir on prend la férocité pour du courage, & la crainte des souffrances pour de la fermeté."
+    },
+    {
+      "titre": "Lettre 8 — La terre en vue",
+      "resume": "Le Cacique conduit Zilia à la fenêtre et lui fait regarder à travers une espèce de canne percée, une lunette : elle aperçoit une terre lointaine. Il lui fait comprendre par signes que le navire s’y rend et que les réjouissances saluaient cette vue. Comme le Soleil éclaire cette terre, Zilia conclut qu’elle appartient à l’empire d’Aza. L’espoir remplace le désespoir.",
+      "citation": "l’espérance, comme un trait de lumiere, a porté sa clarté jusqu’au fond de mon cœur"
+    },
+    {
+      "titre": "Lettre 9 — Les premiers mots",
+      "resume": "Avec l’espoir, la pensée revient. Zilia comprend ses premiers mots : le Cacique s’appelle Déterville, la maison flottante est un vaisseau, et la terre où l’on va se nomme France. Le nom l’inquiète, mais elle se rassure. Elle répète les phrases que Déterville lui apprend, comme je vous promets d’être à vous, sans en saisir le sens, et voit sa joie. Elle commence à douter des sens et des langues.",
+      "citation": "L’intelligence des Langues seroit-elle celle de l’ame ?"
+    },
+    {
+      "titre": "Lettre 10 — L’arrivée en France et le miroir",
+      "resume": "Débarquée dans une ville au bord de la mer, Zilia ne voit rien qui annonce le bonheur promis. Dans sa chambre, elle court vers une jeune fille vêtue en Vierge du Soleil et se heurte à une surface dure : c’est un miroir, et la figure est la sienne. Ce prodige l’humilie : les plus ignorants de ce pays en savent plus que les sages incas. Déterville lui donne une servante, sa China.",
+      "citation": "tout ce qui s’offre à mes yeux me frappe, me surprend, m’étonne"
+    },
+    {
+      "titre": "Lettre 11 — Le premier salon",
+      "resume": "Zilia apprend des mots avec sa China et communique avec Déterville par signes. Il la conduit dans une assemblée où des jeunes filles rient de ses habits. Elle reste par politesse. Les hommes répètent des compliments qu’elle ne comprend pas encore. Elle décrit des gens qui parlent avec tout leur corps et s’embrassent sans cesse, et devine qu’ils jugeraient la gravité inca comme de la stupidité.",
+      "citation": "ils prendroient notre air sérieux & modeste pour de la stupidité"
+    },
+    {
+      "titre": "Lettre 12 — La robe française et le voyage",
+      "resume": "Habillée à la française, Zilia répète à Déterville les mots qu’il aime ; bouleversé, il s’arrête au moment de l’embrasser en parlant de respect et de vertu. Ils partent dans une petite maison roulante tirée par des animaux inconnus : un carrosse. Pendant quatre jours, Zilia découvre la campagne, les couleurs du ciel et la fraîcheur des bois, qu’elle décrit avec émerveillement.",
+      "citation": "Renfermée dans le Temple dès ma plus tendre enfance, je ne connoissois pas les beautés de l’univers"
+    },
+    {
+      "titre": "Lettre 13 — Paris et la famille de Déterville",
+      "resume": "Arrivée à Paris, ville immense aux maisons très hautes, Zilia est présentée à la mère de Déterville, qui la regarde avec dédain. Une jeune fille l’emmène près d’une fenêtre, puis la repousse sur un mot de sa mère. On enferme Zilia dans une chambre sous les toits. Le soir, Déterville et la jeune fille viennent la consoler : elle se nomme Céline et c’est la sœur du Cacique.",
+      "citation": "je n’aurois pas reconnu les sentimens de la nature dans les caresses de cette mere"
+    },
+    {
+      "titre": "Lettre 14 — L’affront",
+      "resume": "Rhabillée en Vierge, Zilia doit rester toute la journée dans une chambre remplie de visiteurs. Une femme richement vêtue la fait lever, la tourne et la retourne en riant, puis appelle un jeune homme couvert d’or qui ose lui toucher la gorge. Zilia le repousse. Déterville intervient et chasse l’insolent. Elle oppose cette familiarité méprisante au respect qui régnait entre elle et Aza.",
+      "citation": "Les femmes sur-tout me paroissent avoir une bonté méprisante qui révolte l’humanité"
+    },
+    {
+      "titre": "Lettre 15 — Céline, Déterville et Madame",
+      "resume": "Céline et son frère semblent seuls connaître la vertu. Déterville offre chaque jour des présents : miroirs, pierres brillantes, ciseaux. Zilia croit qu’il paie un tribut à la future épouse de l’Inca, donc qu’il est soumis à Aza. Madame, leur mère, la traite avec froideur mais exige qu’elle reste toujours dans sa chambre. Le frère et la sœur ne parlent librement que la nuit, chez Zilia.",
+      "citation": "Il s’en faut beaucoup que l’humeur de Madame (c’est le nom de la mère de Déterville) ne soit aussi aimable que celle de ses enfans."
+    },
+    {
+      "titre": "Lettre 16 — La fin des quipos et la tragédie",
+      "resume": "Il reste peu de quipos à Zilia. Un maître vient lui apprendre à tracer des lettres sur du papier ; les progrès sont lents. Elle juge les Français affectés. On l’emmène à un spectacle où des acteurs crient et où l’un se tue : une tragédie. Elle s’étonne qu’un peuple aimable se plaise à voir des crimes, alors que les Incas ne représentent que des modèles de vertu.",
+      "citation": "je soupçonne cette nation de n’être point telle qu’elle paroît ; l’affectation me paroît son caractère dominant"
+    },
+    {
+      "titre": "Lettre 17 — L’opéra et les derniers nœuds",
+      "resume": "Un second spectacle, tout en chants et en danses, plaît à Zilia : la musique parle à tous sans traduction, car les sons sont plus universels que les mots. À la sortie, un jeune homme remet un billet à Céline, qui tremble. Zilia devine un amour secret. Elle noue ses derniers fils : les quipos finis, elle a l’impression d’être séparée d’Aza une seconde fois.",
+      "citation": "je vois la fin de mes cordons, j’en touche les derniers fils, j’en noue les derniers nœuds"
+    },
+    {
+      "titre": "Lettre 18 — Un nouvel univers",
+      "resume": "Après une longue interruption, Zilia écrit pour la première fois en français. Cette langue lui a ouvert les yeux, mais chaque découverte a été un malheur : le Soleil éclaire le monde entier, l’empire d’Aza n’en est qu’une partie, et la France est à une distance prodigieuse du Pérou. Elle décide pourtant de rejoindre Aza, comme les Espagnols ont traversé les mers pour l’or.",
+      "citation": "À mesure que j’en ai acquis l’intelligence, un nouvel univers s’est offert à mes yeux."
+    },
+    {
+      "titre": "Lettre 19 — Le couvent",
+      "resume": "Déterville est parti à la guerre depuis six mois. Sa mère a fait enfermer Zilia et Céline dans une maison de Vierges, où Zilia prend des leçons d’écriture au parloir. Céline aime un jeune homme, mais sa mère veut la forcer à prendre le voile pour enrichir le fils aîné ; elle a déjà engagé Déterville dans un Ordre. Céline, aigrie, se moque des sentiments de Zilia pour Aza.",
+      "citation": "cette mere glorieuse & dénaturée, profite d’un usage barbare, établi parmi les Grands Seigneurs de ce pays"
+    },
+    {
+      "titre": "Lettre 20 — L’or, la pauvreté et les livres",
+      "resume": "Zilia critique le gouvernement français : le souverain vit du travail de ses sujets, le peuple manque de tout, on ne peut avoir de terre sans or, et la pauvreté est une honte. Elle se découvre pauvre et dépendante. Les meubles qu’elle croyait d’or sont en bois doré, comme la politesse imite la vertu. Elle découvre les livres et rêve d’en connaître les auteurs.",
+      "citation": "leurs vertus, mon cher Aza, n’ont pas plus de réalité que leurs richesses"
+    },
+    {
+      "titre": "Lettre 21 — Le religieux",
+      "resume": "Un religieux, que Zilia nomme Cusipata, vient l’instruire de la religion de France. Elle trouve ses principes acceptables, mais il méprise le culte du Soleil. Il lui apprend comment les Espagnols ont conquis le Pérou par soif de l’or, et comment Déterville a pris le vaisseau qui la transportait. Il lui conseille d’attendre Déterville, dont un oncle est puissant à la cour d’Espagne.",
+      "citation": "toute partialité détruit la confiance"
+    },
+    {
+      "titre": "Lettre 22 — L’amour jugé criminel",
+      "resume": "À sa seconde visite, le religieux se moque de Zilia quand elle demande quels honneurs on rend aux auteurs de livres : ils vendent leurs pensées. Puis il déclare que son amour pour Aza est incompatible avec la vertu. Indignée, Zilia le quitte. Elle relève la contradiction d’une morale qui loue la reconnaissance et lui ordonne l’ingratitude envers Aza.",
+      "citation": "il faut être ingrate pour avoir de la vertu"
+    },
+    {
+      "titre": "Lettre 23 — La déclaration de Déterville",
+      "resume": "Déterville revient. Au parloir, Zilia, qui parle maintenant français, lui dit qu’elle l’aime ; il s’agenouille, transporté. Elle précise : elle lui doit amitié et reconnaissance, mais son amour est pour Aza. Déterville avoue une passion longtemps tue, puis promet de découvrir le sort d’Aza, tout en affirmant que des obstacles invincibles les séparent. Céline accable Zilia de reproches.",
+      "citation": "je ne sçais, ajoutai-je, si vos Loix vous permettent d’aimer deux objets de la même maniere, mais nos usages & mon cœur nous le défendent"
+    },
+    {
+      "titre": "Lettre 24 — Fièvre et mort de Madame Déterville",
+      "resume": "Zilia tombe malade de la fièvre. Céline la soigne avec froideur et lui reproche le malheur de son frère. Madame Déterville meurt après avoir laissé tous ses biens à son fils aîné ; Déterville se démène pour que Céline obtienne justice. Il écrit chaque jour à sa sœur des lettres destinées à être lues à Zilia. Celle-ci souffre de rendre malheureux ceux qui l’ont sauvée.",
+      "citation": "Ma tendresse pour toi triomphe de mes remords."
+    },
+    {
+      "titre": "Lettre 25 — Aza est vivant",
+      "resume": "Au parloir, Déterville lit à Zilia la lettre d’un parent : Aza est vivant, libre et sans danger à la cour d’Espagne. Zilia annonce qu’elle veut partir. Déterville s’emporte, puis se reprend et accepte de préparer le voyage. Restée seule, Zilia s’étonne qu’Aza ne lui ait envoyé aucun gage d’amour et apprend qu’il a embrassé la religion des Espagnols.",
+      "citation": "Elle m’apprend que tes jours sont conservés, que tu es libre, que tu vis sans péril à la Cour d’Espagne."
+    },
+    {
+      "titre": "Lettre 26 — Attendre Aza en France",
+      "resume": "Déterville montre à Zilia qu’Aza peut venir plus vite qu’elle n’irait en Espagne. Elle choisit d’attendre, pour une raison secrète : en France, on fait payer le repas et même le repos aux voyageurs, et elle refuse de dépendre de l’argent de Déterville. Celui-ci écrit au ministre d’Espagne pour faire venir Aza et promet de lui transmettre les nœuds et les lettres de Zilia.",
+      "citation": "J’ai appris qu’en France, non-seulement on fait payer la nourriture aux voyageurs, mais même le repos."
+    },
+    {
+      "titre": "Lettre 27 — Les trésors du Temple",
+      "resume": "Les juges ont rendu son héritage à Céline, qui va épouser son amant. Zilia refuse les parures que Céline veut lui offrir, car les dons l’humilient. Puis arrivent des coffres : les ornements du Temple du Soleil, trouvés sur le vaisseau, que Déterville lui rend. Zilia veut d’abord les renvoyer, Céline la blâme, et elle découvre le plaisir de donner. Elle installe chez elle la chaise d’or et la figure du Soleil.",
+      "citation": "Que les vices sont près des vertus !"
+    },
+    {
+      "titre": "Lettre 28 — Les noces de Céline",
+      "resume": "Contrainte de quitter le couvent, Zilia suit Céline à la campagne, où le mariage est célébré. Elle juge les divertissements aussi affectés que les mœurs : rires forcés, jeux d’argent, conversations comparées au gazouillis des oiseaux. Les jeunes gens l’oublient en deux jours. Déterville tient sa promesse de silence au point de l’éviter, ce qui la frustre, car elle voudrait des nouvelles d’Aza.",
+      "citation": "Le penchant des François les porte si naturellement aux extrêmes"
+    },
+    {
+      "titre": "Lettre 29 — La scène du jardin",
+      "resume": "Au fond du jardin, Déterville trouve Zilia en larmes. Elle lui dit son amitié et sa reconnaissance ; il répond que la reconnaissance est l’alliée de l’indifférence. Elle lui déclare l’aimer presque autant qu’Aza, mais jamais comme lui. Avant de partir, il souhaite qu’Aza soit digne d’elle. Zilia soupçonne pour la première fois l’infidélité d’Aza, puis accuse Déterville d’avoir parlé par intérêt.",
+      "citation": "je vous aime presqu’autant que j’aime Aza, mais je ne puis jamais vous aimer comme lui"
+    },
+    {
+      "titre": "Lettre 30 — Les visites et la médisance",
+      "resume": "De retour à Paris, Zilia vit chez Céline et son mari. Les journées se passent à s’habiller et à rendre des visites où l’on échange des compliments, puis où l’on dénigre les absents. Elle analyse la médisance comme le trait dominant des Français. Mais elle les juge sensibles à la vertu : leurs vices viennent de la coutume et de la peur du ridicule, comme des jouets peints, sans valeur réelle.",
+      "citation": "La censure est le goût dominant des François, comme l’inconséquence est le caractère de la nation."
+    },
+    {
+      "titre": "Lettre 31 — La condition des femmes",
+      "resume": "Zilia dénonce la contradiction la plus honteuse des Français : ils respectent et méprisent les femmes à la fois. La politesse oblige à des égards, mais un homme peut tromper une femme et ruiner sa réputation sans punition. Un duel raconté dans les salons lui fait comprendre que les hommes ne craignent que la vengeance physique, interdite aux femmes. Elle accuse l’éducation, qui ne cultive chez elles que des vertus passives.",
+      "citation": "Ils les respectent, mon cher Aza, & en même-temps ils les méprisent avec un égal excès."
+    },
+    {
+      "titre": "Lettre 32 — Le palais enchanté",
+      "resume": "Céline, son mari et Déterville emmènent Zilia dans une maison de campagne déserte, où on lui fait signer un papier. Des villageois lui remettent des clés : la maison est à elle. Déterville l’a achetée avec la chaise d’or du Temple et lui a gardé une cassette de pièces. Zilia découvre une bibliothèque et un cabinet décoré des cérémonies de la ville du Soleil, qu’ils nomment le Temple du Soleil. Elle remarque la tristesse de ses amis.",
+      "citation": "ne pourriez-vous nous pardonner de vous avoir procuré (à tout événement) une demeure telle que vous avez paru l’aimer, & de vous avoir assuré une vie indépendante ?"
+    },
+    {
+      "titre": "Lettre 33 — L’attente",
+      "resume": "Inquiète de la tristesse de Déterville et de Céline, Zilia apprend la raison : Aza peut arriver d’un moment à l’autre, et Déterville voulait lui faire la surprise. Il a préparé un appartement pour Aza. Zilia cache une partie de sa joie pour ne pas blesser Déterville. Elle écrit en courant à la fenêtre à chaque bruit, et s’interrompt : on l’appelle, ce n’est pas Aza.",
+      "citation": "encore un moment, & je te verrai ; mais ce moment n’existe point"
+    },
+    {
+      "titre": "Lettre 34 — À Déterville, à Malte",
+      "resume": "Première lettre adressée au Chevalier Déterville. Il est parti pour Malte au moment même où Céline présentait Aza à Zilia avec une lettre d’adieu. Zilia lui reproche ce départ, qui jette le deuil dans sa famille, et le supplie de revenir. Elle avoue ses craintes : Aza est froid, fait l’éloge des Espagnols et préfère visiter les raretés de Paris plutôt que de l’écouter.",
+      "citation": "Elle m’a présenté Aza d’une main, & de l’autre votre cruelle Lettre."
+    },
+    {
+      "titre": "Lettre 35 — Aza infidèle",
+      "resume": "Zilia annonce la vérité à Déterville : Aza est infidèle. Devenu chrétien, il ne peut épouser une parente et s’apprête à s’unir à une jeune Espagnole. Il n’est venu en France que pour se dégager de sa promesse. Zilia accuse la religion des Espagnols, qu’elle aurait embrassée pour le garder. Elle reconnaît que Déterville avait tenté de la prévenir et lui demande pardon.",
+      "citation": "c’est la bonne foi violée, c’est l’amour méprisé qui déchire mon ame. Aza est infidéle."
+    },
+    {
+      "titre": "Lettre 36 — Le départ d’Aza",
+      "resume": "Sortie d’un long évanouissement, Zilia écrit à Déterville qu’Aza est parti pour l’Espagne épouser une autre femme. Elle l’a supplié à genoux en vain. Elle oppose la franchise brutale d’Aza, fidèle à la sincérité inca, aux mensonges de l’honneur européen, qui ménagent au moins les femmes trahies. Désespérée, elle demande à Déterville de ne pas revenir de Malte.",
+      "citation": "puisque le fantastique honneur de l’Europe a des charmes pour toi"
+    },
+    {
+      "titre": "Lettre 37 — La retraite et la liberté",
+      "resume": "Zilia rassure Déterville : elle vit. Elle s’est retirée dans la maison qu’il lui a offerte, loin des objets qui lui rappelaient Aza. Elle lit, et les livres apaisent sa douleur. Elle découvre les douceurs de la liberté et de la propriété. Céline lui reproche de vivre seule à son âge ; Zilia répond que la décence véritable est dans le cœur et consacre sa vie à la vertu.",
+      "citation": "la véritable décence est dans mon cœur"
+    },
+    {
+      "titre": "Lettre 38 et dernière — L’amitié et le plaisir d’être",
+      "resume": "Déterville, revenu de Malte à Paris, lui écrit à nouveau son amour. Zilia refuse fermement : trahie, elle ne sera pas parjure et ne prendra pas de nouvelles chaînes. Elle lui offre une amitié totale, un échange de savoirs et de vertus, avec Céline pour compagnie. Elle défend sa solitude occupée et célèbre le simple plaisir d’exister, qu’elle l’invite à venir partager à la place de l’amour.",
+      "citation": "je suis, je vis, j’existe"
+    }
   ],
   "personnages_intro": "Le roman repose sur peu de personnages, tous vus par les yeux de Zilia. Les Français sont nommés par elle d’après les réalités incas qu’elle connaît : Déterville est d’abord le Cacique, sa mère la Pallas, le religieux un Cusipata.",
   "personnages": [
-    {"nom": "Zilia", "role": "narratrice, Vierge du Soleil, princesse inca", "description": "Zilia écrit les 38 lettres. Élevée dans le Temple du Soleil, instruite par les Amutas à la demande d’Aza, elle devait l’épouser le jour où les Espagnols l’ont enlevée. Captive, puis recueillie en France, elle passe de l’incompréhension totale (lettres 1 à 10) à une maîtrise de la langue qui lui permet d’analyser la société : l’or, la religion, la politesse, la condition des femmes. Son regard naïf devient un regard critique. Fidèle à Aza jusqu’à l’excès, elle refuse l’amour de Déterville. Trahie, elle ne se marie pas : elle choisit une vie indépendante, dans sa propre maison, entre la lecture, l’étude de la nature et l’amitié. Elle incarne une femme qui pense par elle-même et refuse d’être définie par un homme.", "citation": "Ce n’est point au simulacre de la vertu que je rends hommage, c’est à la vertu même."},
-    {"nom": "Aza", "role": "fiancé de Zilia, héritier du Capa-Inca", "description": "Aza est le destinataire des lettres 1 à 33, présent par l’absence. Fils du Capa-Inca, il a fait instruire Zilia au lieu de la réduire à son rôle d’épouse, ce qu’elle lui rappelle avec reconnaissance (lettre 2). Prisonnier honoré des Espagnols, il ne répond qu’une fois. Zilia l’idéalise pendant tout le roman : il est le Soleil de ses jours. À son arrivée en France, il la déçoit : froid, admirateur des Espagnols, curieux de Paris (lettre 34). Converti, il renonce à épouser une parente et part se marier avec une jeune Espagnole. Il conserve de son éducation inca la franchise, qu’il emploie à blesser Zilia. Son revirement montre une culture d’origine abandonnée pour celle des conquérants.", "citation": "Le cruel Aza n’a conservé de la candeur de nos mœurs, que le respect pour la vérité, dont il fait un si funeste usage."},
-    {"nom": "Déterville", "role": "officier français, libérateur de Zilia, amoureux d’elle", "description": "Le Chevalier Déterville a pris, lors d’un combat, plusieurs vaisseaux espagnols, dont celui qui transportait Zilia (lettre 21). Elle l’appelle d’abord le Cacique. Il la soigne, l’instruit, la protège des moqueries et la loge à Paris. Cadet sacrifié par sa mère, engagé dans un Ordre, il aime Zilia en silence, puis se déclare (lettre 23). Sa générosité est sans limite : il retrouve Aza, le fait venir, rend à Zilia les trésors du Temple et lui achète une maison qui lui assure une vie indépendante. Il part pour Malte pour ne pas voir son rival. Zilia admire sa vertu, presque digne des Incas, mais ne lui offre que l’amitié. Il est l’exception française qui rend la critique nuancée.", "citation": "vous trouverez dans mon cœur, dans mon amitié, dans mes sentimens tout ce qui peut vous dédommager de l’amour"},
-    {"nom": "Céline", "role": "sœur de Déterville, amie de Zilia", "description": "Céline, à peu près de l’âge de Zilia, l’accueille avec douceur à Paris (lettre 13). Elle aime un jeune homme que sa mère lui interdit de voir, car Madame veut la faire entrer au couvent pour enrichir le fils aîné. Enfermée avec Zilia, elle s’aigrit, se moque de son amour pour Aza et lui reproche de faire souffrir son frère. Les juges lui rendent son héritage ; elle épouse son amant et redevient amicale. Elle donne à Zilia des leçons de vie française, parfois mordantes, comme dans la querelle des cadeaux (lettre 27). Son destin illustre le sort des filles de la noblesse, menacées d’un couvent forcé.", "citation": "Que vous êtes injuste, Zilia, me dit-elle ! Quoi ! vous voulez faire accepter des richesses immenses à mon frère, vous que l’offre d’une bagatelle offense"},
-    {"nom": "Madame Déterville", "role": "mère de Déterville et de Céline", "description": "Zilia la prend d’abord pour une Pallas, une dame de haut rang. Madame reçoit son fils avec une joie contrainte et regarde Zilia avec dédain, tout en exigeant qu’elle reste près d’elle, par vanité, dit-on, de posséder une princesse (lettre 19). Elle sacrifie ses cadets à son fils aîné : Déterville est engagé dans un Ordre, Céline doit prendre le voile. Elle enferme Zilia et Céline dans un couvent. À sa mort, elle laisse tous ses biens à l’aîné (lettre 24). Zilia la nomme mère dénaturée : elle représente l’orgueil nobiliaire et le droit d’aînesse.", "citation": "Madame Déterville est morte. Cette mere dénaturée n’a point démenti son caractère, elle a donné tout son bien à son fils aîné."},
-    {"nom": "Le Cusipata (le religieux)", "role": "religieux chargé d’instruire Zilia", "description": "Zilia donne au religieux le nom des prêtres incas, Cusipata. Lors de sa première visite (lettre 21), il expose la religion de France, dont elle juge les vertus aussi pures que celles des Incas, mais il méprise le culte du Soleil. Il lui explique la conquête espagnole et la manière dont elle est tombée entre les mains de Déterville. À la seconde visite (lettre 22), il se moque de ses questions sur les écrivains et déclare que son amour pour Aza, un parent, est incompatible avec la vertu. Il représente l’intolérance religieuse que les philosophes des Lumières dénoncent.", "citation": "il osa me dire que mon amour pour toi étoit incompatible avec la vertu, qu’il falloit renoncer à l’une ou à l’autre"},
-    {"nom": "La China", "role": "servante de Zilia", "description": "Déterville donne à Zilia une jeune servante dès l’arrivée en France (lettre 10). Zilia l’appelle China, le mot inca pour servante, et le nom lui reste (lettre 19). La China lui apprend ses premiers mots français, l’habille à la mode du pays et la console quand la famille de Déterville la rejette (lettre 13). Plus tard, au couvent, elle ose conseiller à Zilia d’oublier Aza. Ce personnage secondaire montre comment Zilia apprend la langue par les objets avant de pouvoir raisonner.", "citation": "Ma China même (je ne lui sçai point d’autre nom, celui-là a paru plaisant, on le lui a laissé)"}
+    {
+      "nom": "Zilia",
+      "role": "narratrice, Vierge du Soleil, princesse inca",
+      "description": "Zilia écrit les 38 lettres. Élevée dans le Temple du Soleil, instruite par les Amutas à la demande d’Aza, elle devait l’épouser le jour où les Espagnols l’ont enlevée. Captive, puis recueillie en France, elle passe de l’incompréhension totale (lettres 1 à 10) à une maîtrise de la langue qui lui permet d’analyser la société : l’or, la religion, la politesse, la condition des femmes. Son regard naïf devient un regard critique. Fidèle à Aza jusqu’à l’excès, elle refuse l’amour de Déterville. Trahie, elle ne se marie pas : elle choisit une vie indépendante, dans sa propre maison, entre la lecture, l’étude de la nature et l’amitié. Elle incarne une femme qui pense par elle-même et refuse d’être définie par un homme.",
+      "citation": "Ce n’est point au simulacre de la vertu que je rends hommage, c’est à la vertu même."
+    },
+    {
+      "nom": "Aza",
+      "role": "fiancé de Zilia, héritier du Capa-Inca",
+      "description": "Aza est le destinataire des lettres 1 à 33, présent par l’absence. Fils du Capa-Inca, il a fait instruire Zilia au lieu de la réduire à son rôle d’épouse, ce qu’elle lui rappelle avec reconnaissance (lettre 2). Prisonnier honoré des Espagnols, il ne répond qu’une fois. Zilia l’idéalise pendant tout le roman : il est le Soleil de ses jours. À son arrivée en France, il la déçoit : froid, admirateur des Espagnols, curieux de Paris (lettre 34). Converti, il renonce à épouser une parente et part se marier avec une jeune Espagnole. Il conserve de son éducation inca la franchise, qu’il emploie à blesser Zilia. Son revirement montre une culture d’origine abandonnée pour celle des conquérants.",
+      "citation": "Le cruel Aza n’a conservé de la candeur de nos mœurs, que le respect pour la vérité, dont il fait un si funeste usage."
+    },
+    {
+      "nom": "Déterville",
+      "role": "officier français, libérateur de Zilia, amoureux d’elle",
+      "description": "Le Chevalier Déterville a pris, lors d’un combat, plusieurs vaisseaux espagnols, dont celui qui transportait Zilia (lettre 21). Elle l’appelle d’abord le Cacique. Il la soigne, l’instruit, la protège des moqueries et la loge à Paris. Cadet sacrifié par sa mère, engagé dans un Ordre, il aime Zilia en silence, puis se déclare (lettre 23). Sa générosité est sans limite : il retrouve Aza, le fait venir, rend à Zilia les trésors du Temple et lui achète une maison qui lui assure une vie indépendante. Il part pour Malte pour ne pas voir son rival. Zilia admire sa vertu, presque digne des Incas, mais ne lui offre que l’amitié. Il est l’exception française qui rend la critique nuancée.",
+      "citation": "vous trouverez dans mon cœur, dans mon amitié, dans mes sentimens tout ce qui peut vous dédommager de l’amour"
+    },
+    {
+      "nom": "Céline",
+      "role": "sœur de Déterville, amie de Zilia",
+      "description": "Céline, à peu près de l’âge de Zilia, l’accueille avec douceur à Paris (lettre 13). Elle aime un jeune homme que sa mère lui interdit de voir, car Madame veut la faire entrer au couvent pour enrichir le fils aîné. Enfermée avec Zilia, elle s’aigrit, se moque de son amour pour Aza et lui reproche de faire souffrir son frère. Les juges lui rendent son héritage ; elle épouse son amant et redevient amicale. Elle donne à Zilia des leçons de vie française, parfois mordantes, comme dans la querelle des cadeaux (lettre 27). Son destin illustre le sort des filles de la noblesse, menacées d’un couvent forcé.",
+      "citation": "Que vous êtes injuste, Zilia, me dit-elle ! Quoi ! vous voulez faire accepter des richesses immenses à mon frère, vous que l’offre d’une bagatelle offense"
+    },
+    {
+      "nom": "Madame Déterville",
+      "role": "mère de Déterville et de Céline",
+      "description": "Zilia la prend d’abord pour une Pallas, une dame de haut rang. Madame reçoit son fils avec une joie contrainte et regarde Zilia avec dédain, tout en exigeant qu’elle reste près d’elle, par vanité, dit-on, de posséder une princesse (lettre 19). Elle sacrifie ses cadets à son fils aîné : Déterville est engagé dans un Ordre, Céline doit prendre le voile. Elle enferme Zilia et Céline dans un couvent. À sa mort, elle laisse tous ses biens à l’aîné (lettre 24). Zilia la nomme mère dénaturée : elle représente l’orgueil nobiliaire et le droit d’aînesse.",
+      "citation": "Madame Déterville est morte. Cette mere dénaturée n’a point démenti son caractère, elle a donné tout son bien à son fils aîné."
+    },
+    {
+      "nom": "Le Cusipata (le religieux)",
+      "role": "religieux chargé d’instruire Zilia",
+      "description": "Zilia donne au religieux le nom des prêtres incas, Cusipata. Lors de sa première visite (lettre 21), il expose la religion de France, dont elle juge les vertus aussi pures que celles des Incas, mais il méprise le culte du Soleil. Il lui explique la conquête espagnole et la manière dont elle est tombée entre les mains de Déterville. À la seconde visite (lettre 22), il se moque de ses questions sur les écrivains et déclare que son amour pour Aza, un parent, est incompatible avec la vertu. Il représente l’intolérance religieuse que les philosophes des Lumières dénoncent.",
+      "citation": "il osa me dire que mon amour pour toi étoit incompatible avec la vertu, qu’il falloit renoncer à l’une ou à l’autre"
+    },
+    {
+      "nom": "La China",
+      "role": "servante de Zilia",
+      "description": "Déterville donne à Zilia une jeune servante dès l’arrivée en France (lettre 10). Zilia l’appelle China, le mot inca pour servante, et le nom lui reste (lettre 19). La China lui apprend ses premiers mots français, l’habille à la mode du pays et la console quand la famille de Déterville la rejette (lettre 13). Plus tard, au couvent, elle ose conseiller à Zilia d’oublier Aza. Ce personnage secondaire montre comment Zilia apprend la langue par les objets avant de pouvoir raisonner.",
+      "citation": "Ma China même (je ne lui sçai point d’autre nom, celui-là a paru plaisant, on le lui a laissé)"
+    }
   ],
   "analyse_intro": "Le roman fait voir la France du XVIIIe siècle par les yeux d’une étrangère qui apprend à lire son monde. Il croise la critique sociale des Lumières, un roman d’amour malheureux et le récit d’une émancipation féminine.",
   "themes": [
-    {"titre": "Comment Zilia critique-t-elle la société française ?", "texte": ["Graffigny reprend le procédé des Lettres persanes : un étranger découvre la France et en montre les absurdités. Zilia commence par ne rien comprendre ; ses erreurs sont comiques et révélatrices. Elle prend un miroir pour une personne (lettre 10), un carrosse pour une cabane qui se meut par un secret (lettre 12), les baise-mains de Déterville pour un culte rendu aux femmes (lettre 5).", "Une fois qu’elle parle français, l’étonnement devient analyse. La lettre 20 démonte le système de l’argent : sans or, pas de terre, et la pauvreté est une honte. Les meubles dorés lui servent d’image : « Les meubles que je croiois d’or, n’en ont que la superficie, leur véritable substance est de bois ». Les lettres 28 et 30 visent les salons, les jeux d’argent et la médisance, qu’elle définit en une maxime : « La censure est le goût dominant des François, comme l’inconséquence est le caractère de la nation. »", "La critique reste nuancée. Zilia reconnaît la bonté de Déterville et de Céline, et précise que les Français ne sont pas nés méchants : la coutume et la peur du ridicule les gâtent. Elle oppose à ces usages une nation idéale, guidée par la nature, la vérité et la vertu."], "citations": ["l’affectation me paroît son caractère dominant", "Heureuse la nation qui n’a que la nature pour guide, la vérité pour mobile & la vertu pour principe."]},
-    {"titre": "Quel est le rôle des quipos et de l’écriture ?", "texte": ["Les quipos sont des cordons noués qui servent d’écriture aux Incas. Dans les lettres 1 à 17, ils sont le seul lien de Zilia avec Aza et avec elle-même. Nouer, c’est parler à l’absent : « ces nœuds qui frappent mes sens, semblent donner plus de réalité à mes pensées » (lettre 4). Quand on les lui retire (lettre 5), elle désespère.", "Leur épuisement est un drame. À la fin de la lettre 17, Zilia écrit : « je vois la fin de mes cordons, j’en touche les derniers fils, j’en noue les derniers nœuds ». Le fil coupé figure une seconde séparation. Après un silence de plusieurs mois, la lettre 18 est écrite en français, avec des lettres sur du papier que le maître lui a appris à tracer.", "Changer d’écriture, c’est changer de regard. La langue française donne à Zilia la connaissance, mais aussi la désillusion : chaque mot appris lui révèle un malheur. L’écriture devient ensuite un moyen d’accès aux livres (lettres 20 et 37), puis un outil de liberté : la dernière lettre est un discours argumenté où Zilia fixe elle-même les règles de sa vie."], "citations": ["la sorte de ressemblance que je m’imagine qu’ils ont avec les paroles, me fait une illusion qui trompe ma douleur"]},
-    {"titre": "Que dit le roman sur la condition des femmes ?", "texte": ["Dès la lettre 2, Zilia rappelle que sans Aza elle serait restée « dans le néant, où mon sexe est condamné » : l’instruction des filles n’est pas la règle, même chez les Incas. En France, elle découvre une autre forme d’oppression, plus hypocrite.", "La lettre 31 est la plus nette. Les Français respectent les femmes en apparence et les méprisent en réalité : « Ils les respectent, mon cher Aza, & en même-temps ils les méprisent avec un égal excès. » Un homme peut trahir une femme et ruiner sa réputation sans punition. Les femmes du peuple sont accablées de travail, celles du monde sont livrées à la séduction. Zilia accuse l’éducation, qui apprend aux garçons l’effronterie et aux filles la seule patience.", "Les personnages confirment l’analyse. Madame Déterville veut faire entrer Céline au couvent pour enrichir l’aîné (lettre 19) ; Céline ne retrouve sa liberté que par un procès. Zilia elle-même est menacée de dépendance : elle refuse les dons qui l’humilient (lettres 26 et 27). Sa maison, achetée avec ses propres trésors, lui assure ce que Céline appelle une vie indépendante. Le roman s’achève sur une femme seule, propriétaire, lectrice, qui refuse le mariage."], "citations": ["la timidité, la douceur & la patience, sont les seules vertus que l’on cultive dans les femmes"]},
-    {"titre": "Pourquoi Zilia reste-t-elle fidèle à Aza et refuse-t-elle Déterville ?", "texte": ["L’amour pour Aza est le moteur des 33 premières lettres. Chaque lettre l’appelle, chaque découverte est mesurée à lui. Cet amour est aussi un aveuglement : Zilia croit longtemps que la France fait partie de l’empire inca et que les présents de Déterville sont un tribut payé à la future épouse de l’Inca (lettre 15).", "Déterville aime sans espoir. Le malentendu de la lettre 23 repose sur les mots je vous aime, que Zilia emploie pour l’amitié. Elle distingue avec netteté : « je vous aime presqu’autant que j’aime Aza, mais je ne puis jamais vous aimer comme lui » (lettre 29). Le religieux juge son amour criminel parce qu’Aza est son parent ; elle y voit l’absurdité d’une morale qui commande l’ingratitude.", "La trahison d’Aza ne libère pas Zilia d’elle-même. Dans la dernière lettre, elle refuse un nouvel amour au nom de sa propre parole : « fidelle à moi-même, je ne serai point parjure ». La fidélité change d’objet : elle ne s’adresse plus à Aza mais à la personne que Zilia veut être. L’amitié prend la place de l’amour comme sentiment durable et égal."], "citations": ["Ma bonne foi trahie ne dégage pas mes sermens"]},
-    {"titre": "Que signifie le titre du parcours, Un nouvel univers s’est offert à mes yeux ?", "texte": ["La phrase vient de la lettre 18, la première écrite en français : « À mesure que j’en ai acquis l’intelligence, un nouvel univers s’est offert à mes yeux. » Le nouvel univers est d’abord géographique : Zilia comprend que le Soleil éclaire le monde entier, que l’empire d’Aza n’en est qu’une portion et que la France est très loin du Pérou.", "Mais la phrase continue : « Les objets ont pris une autre forme, chaque éclaircissement m’a découvert un nouveau malheur. » Connaître fait souffrir. Le motif de la lumière parcourt le roman : la captive de la lettre 1 est dans « un abîme d’obscurité », la lunette de la lettre 8 apporte une espérance « comme un trait de lumiere », et les livres sont pour l’âme ce que le Soleil est à la terre (lettre 20).", "Le parcours invite donc à lire le roman comme une initiation : découvrir un monde, en apprendre la langue, juger ses lois, puis se construire une place. Zilia finit par trouver un univers à sa mesure dans sa maison et ses livres, et par célébrer l’existence elle-même."], "citations": ["Les objets ont pris une autre forme, chaque éclaircissement m’a découvert un nouveau malheur."]},
-    {"titre": "Comment Zilia conquiert-elle sa liberté ?", "texte": ["Zilia passe de l’esclavage à l’indépendance. La lettre 1 la montre « esclave sous les loix de la tyrannie », dans une prison où « la place que j’occupe dans l’univers est bornée à l’étendue de mon être ». Elle dépend ensuite de Déterville pour tout : la nourriture, le logement, la langue.", "Elle conquiert son autonomie par étapes. Elle refuse de voyager aux frais de Déterville (lettre 26) et les parures de Céline (lettre 27). Les trésors du Temple, puis la maison achetée avec la chaise d’or (lettre 32), lui donnent des biens propres. Dans la lettre 37, elle avoue que « les douceurs de la liberté » se présentent à son imagination, et défend face à Céline une vie seule que la décence de l’époque juge inconvenante.", "La lettre 38 formule un programme : étudier la nature, lire, partager le savoir avec un ami, goûter « Le plaisir d’être ». Le roman refuse les deux fins attendues, le mariage ou la mort. L’héroïne survit, seule et active : c’est l’originalité de ce dénouement."], "citations": ["je suis, je vis, j’existe"]}
+    {
+      "titre": "Comment Zilia critique-t-elle la société française ?",
+      "texte": [
+        "Graffigny reprend le procédé des Lettres persanes : un étranger découvre la France et en montre les absurdités. Zilia commence par ne rien comprendre ; ses erreurs sont comiques et révélatrices. Elle prend un miroir pour une personne (lettre 10), un carrosse pour une cabane qui se meut par un secret (lettre 12), les baise-mains de Déterville pour un culte rendu aux femmes (lettre 5).",
+        "Une fois qu’elle parle français, l’étonnement devient analyse. La lettre 20 démonte le système de l’argent : sans or, pas de terre, et la pauvreté est une honte. Les meubles dorés lui servent d’image : « Les meubles que je croiois d’or, n’en ont que la superficie, leur véritable substance est de bois ». Les lettres 28 et 30 visent les salons, les jeux d’argent et la médisance, qu’elle définit en une maxime : « La censure est le goût dominant des François, comme l’inconséquence est le caractère de la nation. »",
+        "La critique reste nuancée. Zilia reconnaît la bonté de Déterville et de Céline, et précise que les Français ne sont pas nés méchants : la coutume et la peur du ridicule les gâtent. Elle oppose à ces usages une nation idéale, guidée par la nature, la vérité et la vertu."
+      ],
+      "citations": [
+        "l’affectation me paroît son caractère dominant",
+        "Heureuse la nation qui n’a que la nature pour guide, la vérité pour mobile & la vertu pour principe."
+      ]
+    },
+    {
+      "titre": "Quel est le rôle des quipos et de l’écriture ?",
+      "texte": [
+        "Les quipos sont des cordons noués qui servent d’écriture aux Incas. Dans les lettres 1 à 17, ils sont le seul lien de Zilia avec Aza et avec elle-même. Nouer, c’est parler à l’absent : « ces nœuds qui frappent mes sens, semblent donner plus de réalité à mes pensées » (lettre 4). Quand on les lui retire (lettre 5), elle désespère.",
+        "Leur épuisement est un drame. À la fin de la lettre 17, Zilia écrit : « je vois la fin de mes cordons, j’en touche les derniers fils, j’en noue les derniers nœuds ». Le fil coupé figure une seconde séparation. Après un silence de plusieurs mois, la lettre 18 est écrite en français, avec des lettres sur du papier que le maître lui a appris à tracer.",
+        "Changer d’écriture, c’est changer de regard. La langue française donne à Zilia la connaissance, mais aussi la désillusion : chaque mot appris lui révèle un malheur. L’écriture devient ensuite un moyen d’accès aux livres (lettres 20 et 37), puis un outil de liberté : la dernière lettre est un discours argumenté où Zilia fixe elle-même les règles de sa vie."
+      ],
+      "citations": [
+        "la sorte de ressemblance que je m’imagine qu’ils ont avec les paroles, me fait une illusion qui trompe ma douleur"
+      ]
+    },
+    {
+      "titre": "Que dit le roman sur la condition des femmes ?",
+      "texte": [
+        "Dès la lettre 2, Zilia rappelle que sans Aza elle serait restée « dans le néant, où mon sexe est condamné » : l’instruction des filles n’est pas la règle, même chez les Incas. En France, elle découvre une autre forme d’oppression, plus hypocrite.",
+        "La lettre 31 est la plus nette. Les Français respectent les femmes en apparence et les méprisent en réalité : « Ils les respectent, mon cher Aza, & en même-temps ils les méprisent avec un égal excès. » Un homme peut trahir une femme et ruiner sa réputation sans punition. Les femmes du peuple sont accablées de travail, celles du monde sont livrées à la séduction. Zilia accuse l’éducation, qui apprend aux garçons l’effronterie et aux filles la seule patience.",
+        "Les personnages confirment l’analyse. Madame Déterville veut faire entrer Céline au couvent pour enrichir l’aîné (lettre 19) ; Céline ne retrouve sa liberté que par un procès. Zilia elle-même est menacée de dépendance : elle refuse les dons qui l’humilient (lettres 26 et 27). Sa maison, achetée avec ses propres trésors, lui assure ce que Céline appelle une vie indépendante. Le roman s’achève sur une femme seule, propriétaire, lectrice, qui refuse le mariage."
+      ],
+      "citations": [
+        "la timidité, la douceur & la patience, sont les seules vertus que l’on cultive dans les femmes"
+      ]
+    },
+    {
+      "titre": "Pourquoi Zilia reste-t-elle fidèle à Aza et refuse-t-elle Déterville ?",
+      "texte": [
+        "L’amour pour Aza est le moteur des 33 premières lettres. Chaque lettre l’appelle, chaque découverte est mesurée à lui. Cet amour est aussi un aveuglement : Zilia croit longtemps que la France fait partie de l’empire inca et que les présents de Déterville sont un tribut payé à la future épouse de l’Inca (lettre 15).",
+        "Déterville aime sans espoir. Le malentendu de la lettre 23 repose sur les mots je vous aime, que Zilia emploie pour l’amitié. Elle distingue avec netteté : « je vous aime presqu’autant que j’aime Aza, mais je ne puis jamais vous aimer comme lui » (lettre 29). Le religieux juge son amour criminel parce qu’Aza est son parent ; elle y voit l’absurdité d’une morale qui commande l’ingratitude.",
+        "La trahison d’Aza ne libère pas Zilia d’elle-même. Dans la dernière lettre, elle refuse un nouvel amour au nom de sa propre parole : « fidelle à moi-même, je ne serai point parjure ». La fidélité change d’objet : elle ne s’adresse plus à Aza mais à la personne que Zilia veut être. L’amitié prend la place de l’amour comme sentiment durable et égal."
+      ],
+      "citations": [
+        "Ma bonne foi trahie ne dégage pas mes sermens"
+      ]
+    },
+    {
+      "titre": "Que signifie le titre du parcours, Un nouvel univers s’est offert à mes yeux ?",
+      "texte": [
+        "La phrase vient de la lettre 18, la première écrite en français : « À mesure que j’en ai acquis l’intelligence, un nouvel univers s’est offert à mes yeux. » Le nouvel univers est d’abord géographique : Zilia comprend que le Soleil éclaire le monde entier, que l’empire d’Aza n’en est qu’une portion et que la France est très loin du Pérou.",
+        "Mais la phrase continue : « Les objets ont pris une autre forme, chaque éclaircissement m’a découvert un nouveau malheur. » Connaître fait souffrir. Le motif de la lumière parcourt le roman : la captive de la lettre 1 est dans « un abîme d’obscurité », la lunette de la lettre 8 apporte une espérance « comme un trait de lumiere », et les livres sont pour l’âme ce que le Soleil est à la terre (lettre 20).",
+        "Le parcours invite donc à lire le roman comme une initiation : découvrir un monde, en apprendre la langue, juger ses lois, puis se construire une place. Zilia finit par trouver un univers à sa mesure dans sa maison et ses livres, et par célébrer l’existence elle-même."
+      ],
+      "citations": [
+        "Les objets ont pris une autre forme, chaque éclaircissement m’a découvert un nouveau malheur."
+      ]
+    },
+    {
+      "titre": "Comment Zilia conquiert-elle sa liberté ?",
+      "texte": [
+        "Zilia passe de l’esclavage à l’indépendance. La lettre 1 la montre « esclave sous les loix de la tyrannie », dans une prison où « la place que j’occupe dans l’univers est bornée à l’étendue de mon être ». Elle dépend ensuite de Déterville pour tout : la nourriture, le logement, la langue.",
+        "Elle conquiert son autonomie par étapes. Elle refuse de voyager aux frais de Déterville (lettre 26) et les parures de Céline (lettre 27). Les trésors du Temple, puis la maison achetée avec la chaise d’or (lettre 32), lui donnent des biens propres. Dans la lettre 37, elle avoue que « les douceurs de la liberté » se présentent à son imagination, et défend face à Céline une vie seule que la décence de l’époque juge inconvenante.",
+        "La lettre 38 formule un programme : étudier la nature, lire, partager le savoir avec un ami, goûter « Le plaisir d’être ». Le roman refuse les deux fins attendues, le mariage ou la mort. L’héroïne survit, seule et active : c’est l’originalité de ce dénouement."
+      ],
+      "citations": [
+        "je suis, je vis, j’existe"
+      ]
+    }
   ],
   "citations": [
-    {"texte": "Aza ! mon cher Aza ! les cris de ta tendre Zilia, tels qu’une vapeur du matin, s’exhalent & sont dissipés avant d’arriver jusqu’à toi", "chapitre": "Lettre 1", "contexte": "Première phrase du roman. Zilia, enlevée par les Espagnols, appelle son fiancé. La comparaison avec la vapeur du matin annonce le drame de tout le livre : des lettres qui n’atteignent presque jamais leur destinataire."},
-    {"texte": "Plongée dans un abîme d’obscurité, mes jours sont semblables aux nuits les plus effrayantes.", "chapitre": "Lettre 1", "contexte": "Captive, Zilia ne comprend ni la langue ni les intentions de ses ravisseurs. L’obscurité est à la fois physique et intellectuelle ; la lumière de la connaissance ne viendra qu’avec l’apprentissage du français."},
-    {"texte": "Si tu étois un homme ordinaire, je serois restée dans le néant, où mon sexe est condamné.", "chapitre": "Lettre 2", "contexte": "Zilia remercie Aza de l’avoir fait instruire. La phrase montre que l’instruction d’une femme est une exception. C’est une citation utile pour un sujet sur la condition féminine."},
-    {"texte": "Je vois autant de signes d’esclavage dans les honneurs qu’ils te rendent, que dans la captivité où ils me retiennent.", "chapitre": "Lettre 2", "contexte": "Zilia met Aza en garde contre les Espagnols qui le flattent. Lucide avant lui, elle devine que les honneurs sont une prison dorée. Le futur ralliement d’Aza aux Espagnols lui donnera raison."},
-    {"texte": "ces nœuds qui frappent mes sens, semblent donner plus de réalité à mes pensées", "chapitre": "Lettre 4", "contexte": "Zilia décrit ce que lui apportent ses quipos. L’écriture matérialise la pensée et rend l’absent présent. La phrase sert pour un sujet sur le langage et l’écriture."},
-    {"texte": "je soupçonne cette nation de n’être point telle qu’elle paroît ; l’affectation me paroît son caractère dominant", "chapitre": "Lettre 16", "contexte": "Premier jugement général de Zilia sur les Français, encore fondé sur les seules apparences. Le thème de l’écart entre être et paraître sera développé dans les lettres 20 et 30."},
-    {"texte": "À mesure que j’en ai acquis l’intelligence, un nouvel univers s’est offert à mes yeux.", "chapitre": "Lettre 18", "contexte": "Phrase qui donne son titre au parcours du bac. Zilia parle de la langue française : la connaître lui révèle le monde, mais aussi la distance qui la sépare d’Aza. La connaissance est une découverte douloureuse."},
-    {"texte": "leurs vertus, mon cher Aza, n’ont pas plus de réalité que leurs richesses", "chapitre": "Lettre 20", "contexte": "Zilia compare la politesse française aux meubles dorés, en bois sous une mince couche d’or. Elle dénonce une vertu de surface : une formule efficace pour illustrer la critique des apparences."},
-    {"texte": "toute partialité détruit la confiance", "chapitre": "Lettre 21", "contexte": "Zilia aurait pu adopter la religion du religieux, mais il méprise le culte du Soleil. Cette maxime résume l’idéal de tolérance des Lumières : on ne convainc pas en méprisant l’autre."},
-    {"texte": "il faut être ingrate pour avoir de la vertu", "chapitre": "Lettre 22", "contexte": "Le religieux a jugé criminel l’amour de Zilia pour Aza. Elle retourne l’argument : la morale française l’obligerait à être ingrate envers celui qui l’a instruite. Le paradoxe montre les contradictions de la raison de ce pays."},
-    {"texte": "je vous aime presqu’autant que j’aime Aza, mais je ne puis jamais vous aimer comme lui", "chapitre": "Lettre 29", "contexte": "Dans le jardin, Zilia répond à Déterville. Elle distingue l’amitié de l’amour avec une franchise qui le blesse. La phrase résume le triangle amoureux du roman."},
-    {"texte": "La censure est le goût dominant des François, comme l’inconséquence est le caractère de la nation.", "chapitre": "Lettre 30", "contexte": "Zilia fréquente le grand monde et découvre la médisance des salons. La maxime, construite sur un parallélisme, est facile à retenir pour illustrer la satire sociale."},
-    {"texte": "Heureuse la nation qui n’a que la nature pour guide, la vérité pour mobile & la vertu pour principe.", "chapitre": "Lettre 30", "contexte": "Dernière phrase de la lettre 30. Après avoir comparé les Français à des jouets peints, Zilia formule son idéal par une phrase en trois membres. Le modèle inca sert de contre-exemple à la société française."},
-    {"texte": "Ils les respectent, mon cher Aza, & en même-temps ils les méprisent avec un égal excès.", "chapitre": "Lettre 31", "contexte": "Thèse de la lettre consacrée aux femmes. L’antithèse résume l’hypocrisie de la galanterie française. C’est la citation la plus utilisée pour la condition féminine."},
-    {"texte": "L’impudence & l’effronterie sont les premiers sentimens que l’on inspire aux hommes, la timidité, la douceur & la patience, sont les seules vertus que l’on cultive dans les femmes : comment ne seroient-elles pas les victimes de l’impunité ?", "chapitre": "Lettre 31", "contexte": "Zilia attribue l’injustice faite aux femmes à l’éducation. Le parallélisme oppose les vices appris aux garçons et les vertus passives imposées aux filles. La question finale accuse la société."},
-    {"texte": "c’est la bonne foi violée, c’est l’amour méprisé qui déchire mon ame. Aza est infidéle.", "chapitre": "Lettre 35", "contexte": "Zilia annonce à Déterville la trahison d’Aza. Le rythme haché et la phrase courte finale traduisent le choc. Elle ne pleure plus sa patrie ni son rang, mais la foi trahie."},
-    {"texte": "Ce n’est point au simulacre de la vertu que je rends hommage, c’est à la vertu même.", "chapitre": "Lettre 37", "contexte": "Céline reproche à Zilia de vivre seule. Zilia oppose la vraie vertu, intérieure, à la décence sociale, qui n’en est que l’apparence. Elle revendique le droit de juger par elle-même."},
-    {"texte": "Le plaisir d’être ; ce plaisir oublié, ignoré même de tant d’aveugles humains ; cette pensée si douce, ce bonheur si pur, je suis, je vis, j’existe, pourroit seul rendre heureux", "chapitre": "Lettre 38", "contexte": "Dans la dernière lettre, Zilia propose à Déterville une philosophie du bonheur simple. La gradation je suis, je vis, j’existe fait de l’existence même une source de joie, indépendante de l’amour."}
+    {
+      "texte": "Aza ! mon cher Aza ! les cris de ta tendre Zilia, tels qu’une vapeur du matin, s’exhalent & sont dissipés avant d’arriver jusqu’à toi",
+      "chapitre": "Lettre 1",
+      "contexte": "Première phrase du roman. Zilia, enlevée par les Espagnols, appelle son fiancé. La comparaison avec la vapeur du matin annonce le drame de tout le livre : des lettres qui n’atteignent presque jamais leur destinataire."
+    },
+    {
+      "texte": "Plongée dans un abîme d’obscurité, mes jours sont semblables aux nuits les plus effrayantes.",
+      "chapitre": "Lettre 1",
+      "contexte": "Captive, Zilia ne comprend ni la langue ni les intentions de ses ravisseurs. L’obscurité est à la fois physique et intellectuelle ; la lumière de la connaissance ne viendra qu’avec l’apprentissage du français."
+    },
+    {
+      "texte": "Si tu étois un homme ordinaire, je serois restée dans le néant, où mon sexe est condamné.",
+      "chapitre": "Lettre 2",
+      "contexte": "Zilia remercie Aza de l’avoir fait instruire. La phrase montre que l’instruction d’une femme est une exception. C’est une citation utile pour un sujet sur la condition féminine."
+    },
+    {
+      "texte": "Je vois autant de signes d’esclavage dans les honneurs qu’ils te rendent, que dans la captivité où ils me retiennent.",
+      "chapitre": "Lettre 2",
+      "contexte": "Zilia met Aza en garde contre les Espagnols qui le flattent. Lucide avant lui, elle devine que les honneurs sont une prison dorée. Le futur ralliement d’Aza aux Espagnols lui donnera raison."
+    },
+    {
+      "texte": "ces nœuds qui frappent mes sens, semblent donner plus de réalité à mes pensées",
+      "chapitre": "Lettre 4",
+      "contexte": "Zilia décrit ce que lui apportent ses quipos. L’écriture matérialise la pensée et rend l’absent présent. La phrase sert pour un sujet sur le langage et l’écriture."
+    },
+    {
+      "texte": "je soupçonne cette nation de n’être point telle qu’elle paroît ; l’affectation me paroît son caractère dominant",
+      "chapitre": "Lettre 16",
+      "contexte": "Premier jugement général de Zilia sur les Français, encore fondé sur les seules apparences. Le thème de l’écart entre être et paraître sera développé dans les lettres 20 et 30."
+    },
+    {
+      "texte": "À mesure que j’en ai acquis l’intelligence, un nouvel univers s’est offert à mes yeux.",
+      "chapitre": "Lettre 18",
+      "contexte": "Phrase qui donne son titre au parcours du bac. Zilia parle de la langue française : la connaître lui révèle le monde, mais aussi la distance qui la sépare d’Aza. La connaissance est une découverte douloureuse."
+    },
+    {
+      "texte": "leurs vertus, mon cher Aza, n’ont pas plus de réalité que leurs richesses",
+      "chapitre": "Lettre 20",
+      "contexte": "Zilia compare la politesse française aux meubles dorés, en bois sous une mince couche d’or. Elle dénonce une vertu de surface : une formule efficace pour illustrer la critique des apparences."
+    },
+    {
+      "texte": "toute partialité détruit la confiance",
+      "chapitre": "Lettre 21",
+      "contexte": "Zilia aurait pu adopter la religion du religieux, mais il méprise le culte du Soleil. Cette maxime résume l’idéal de tolérance des Lumières : on ne convainc pas en méprisant l’autre."
+    },
+    {
+      "texte": "il faut être ingrate pour avoir de la vertu",
+      "chapitre": "Lettre 22",
+      "contexte": "Le religieux a jugé criminel l’amour de Zilia pour Aza. Elle retourne l’argument : la morale française l’obligerait à être ingrate envers celui qui l’a instruite. Le paradoxe montre les contradictions de la raison de ce pays."
+    },
+    {
+      "texte": "je vous aime presqu’autant que j’aime Aza, mais je ne puis jamais vous aimer comme lui",
+      "chapitre": "Lettre 29",
+      "contexte": "Dans le jardin, Zilia répond à Déterville. Elle distingue l’amitié de l’amour avec une franchise qui le blesse. La phrase résume le triangle amoureux du roman."
+    },
+    {
+      "texte": "La censure est le goût dominant des François, comme l’inconséquence est le caractère de la nation.",
+      "chapitre": "Lettre 30",
+      "contexte": "Zilia fréquente le grand monde et découvre la médisance des salons. La maxime, construite sur un parallélisme, est facile à retenir pour illustrer la satire sociale."
+    },
+    {
+      "texte": "Heureuse la nation qui n’a que la nature pour guide, la vérité pour mobile & la vertu pour principe.",
+      "chapitre": "Lettre 30",
+      "contexte": "Dernière phrase de la lettre 30. Après avoir comparé les Français à des jouets peints, Zilia formule son idéal par une phrase en trois membres. Le modèle inca sert de contre-exemple à la société française."
+    },
+    {
+      "texte": "Ils les respectent, mon cher Aza, & en même-temps ils les méprisent avec un égal excès.",
+      "chapitre": "Lettre 31",
+      "contexte": "Thèse de la lettre consacrée aux femmes. L’antithèse résume l’hypocrisie de la galanterie française. C’est la citation la plus utilisée pour la condition féminine."
+    },
+    {
+      "texte": "L’impudence & l’effronterie sont les premiers sentimens que l’on inspire aux hommes, la timidité, la douceur & la patience, sont les seules vertus que l’on cultive dans les femmes : comment ne seroient-elles pas les victimes de l’impunité ?",
+      "chapitre": "Lettre 31",
+      "contexte": "Zilia attribue l’injustice faite aux femmes à l’éducation. Le parallélisme oppose les vices appris aux garçons et les vertus passives imposées aux filles. La question finale accuse la société."
+    },
+    {
+      "texte": "c’est la bonne foi violée, c’est l’amour méprisé qui déchire mon ame. Aza est infidéle.",
+      "chapitre": "Lettre 35",
+      "contexte": "Zilia annonce à Déterville la trahison d’Aza. Le rythme haché et la phrase courte finale traduisent le choc. Elle ne pleure plus sa patrie ni son rang, mais la foi trahie."
+    },
+    {
+      "texte": "Ce n’est point au simulacre de la vertu que je rends hommage, c’est à la vertu même.",
+      "chapitre": "Lettre 37",
+      "contexte": "Céline reproche à Zilia de vivre seule. Zilia oppose la vraie vertu, intérieure, à la décence sociale, qui n’en est que l’apparence. Elle revendique le droit de juger par elle-même."
+    },
+    {
+      "texte": "Le plaisir d’être ; ce plaisir oublié, ignoré même de tant d’aveugles humains ; cette pensée si douce, ce bonheur si pur, je suis, je vis, j’existe, pourroit seul rendre heureux",
+      "chapitre": "Lettre 38",
+      "contexte": "Dans la dernière lettre, Zilia propose à Déterville une philosophie du bonheur simple. La gradation je suis, je vis, j’existe fait de l’existence même une source de joie, indépendante de l’amour."
+    }
   ],
   "explications": [
     {
       "slug": "lettre-1",
       "titre": "Lettre 1 : l’incipit, l’appel à Aza",
-      "extrait": "Aza ! mon cher Aza ! les cris de ta tendre Zilia, tels qu’une vapeur du matin, s’exhalent & sont dissipés avant d’arriver jusqu’à toi ; en vain je t’appelle à mon secours ; en vain j’attens que ton amour vienne briser les chaînes de mon esclavage : hélas ! peut-être les malheurs que j’ignore sont-ils les plus affreux ! peut-être tes maux surpassent-ils les miens !\n\nLa ville du Soleil, livrée à la fureur d’une Nation barbare, devroit faire couler mes larmes ; mais ma douleur, mes craintes, mon désespoir, ne sont que pour toi.\n\nQu’as-tu fait dans ce tumulte affreux, chere ame de ma vie ? Ton courage t’a-t-il été funeste ou inutile ? Cruelle alternative ! mortelle inquiétude ! ô, mon cher Aza ! que tes jours soient sauvés, & que je succombe, s’il le faut, sous les maux qui m’accablent !\n\nDepuis le moment terrible (qui auroit dû être arraché de la chaîne du tems, & replongé dans les idées éternelles) depuis le moment d’horreur où ces Sauvages impies m’ont enlevée au culte du Soleil, à moi-même, à ton amour ; retenue dans une étroite captivité, privée de toute communication, ignorant la Langue de ces hommes féroces, je n’éprouve que les effets du malheur, sans pouvoir en découvrir la cause. Plongée dans un abîme d’obscurité, mes jours sont semblables aux nuits les plus effrayantes.\n\nLoin d’être touchés de mes plaintes, mes ravisseurs ne le sont pas même de mes larmes ; sourds à mon langage, ils n’entendent pas mieux les cris de mon désespoir.",
-      "situation": "Le roman s’ouvre après l’Avertissement, qui présente les lettres comme authentiques et traduites par Zilia. Dans cette première lettre, nouée sur des quipos, Zilia, Vierge du Soleil, écrit à Aza, l’héritier de l’empire inca qu’elle devait épouser. Des soldats espagnols viennent de l’enlever du Temple. Le lecteur découvre la conquête du Pérou du point de vue de la victime.",
+      "extrait": "Aza ! mon cher Aza ! les cris de ta tendre Zilia, tels qu’une vapeur du matin, s’exhalent & sont dissipés avant d’arriver jusqu’à toi ; en vain je t’appelle à mon secours ; en vain j’attens que ton amour vienne briser les chaînes de mon esclavage : hélas ! peut-être les malheurs que j’ignore sont-ils les plus affreux ! peut-être tes maux surpassent-ils les miens !\nLa ville du Soleil, livrée à la fureur d’une Nation barbare, devroit faire couler mes larmes ; mais ma douleur, mes craintes, mon désespoir, ne sont que pour toi.\nQu’as-tu fait dans ce tumulte affreux, chere ame de ma vie ? Ton courage t’a-t-il été funeste ou inutile ? Cruelle alternative ! mortelle inquiétude ! ô, mon cher Aza ! que tes jours soient sauvés, & que je succombe, s’il le faut, sous les maux qui m’accablent !\nDepuis le moment terrible (qui auroit dû être arraché de la chaîne du tems, & replongé dans les idées éternelles) depuis le moment d’horreur où ces Sauvages impies m’ont enlevée au culte du Soleil, à moi-même, à ton amour ; retenue dans une étroite captivité, privée de toute communication, ignorant la Langue de ces hommes féroces, je n’éprouve que les effets du malheur, sans pouvoir en découvrir la cause. Plongée dans un abîme d’obscurité, mes jours sont semblables aux nuits les plus effrayantes.\nLoin d’être touchés de mes plaintes, mes ravisseurs ne le sont pas même de mes larmes ; sourds à mon langage, ils n’entendent pas mieux les cris de mon désespoir.",
+      "situation": "Le roman s’ouvre après l’Avertissement, qui présente les lettres comme authentiques et traduites par Zilia. Dans cette première lettre, tracée sur des quipos, Zilia, Vierge du Soleil, écrit à Aza, qu’elle devait épouser. Des ravisseurs étrangers viennent de l’arracher au Temple pendant l’attaque de la ville. L’extrait donne l’ouverture de la lettre : l’appel à Aza, la ville livrée, la captivité.",
       "problematique": "Comment cet incipit fait-il d’un cri d’amour le témoignage d’une captive sur la violence de la conquête ?",
       "mouvements": [
-        {"titre": "Un appel qui ne parvient pas à son destinataire", "lignes": "§ 1", "analyse": ["Le roman commence par un cri. L’apostrophe redoublée « Aza ! mon cher Aza ! » place d’emblée le destinataire au centre. Le prénom ouvre le livre comme il ouvrira presque toutes les lettres : Aza est l’horizon de l’écriture. Le possessif et l’adjectif affectif posent un lien amoureux avant tout récit.", "La comparaison « tels qu’une vapeur du matin » donne au cri une image fragile. Les verbes « s’exhalent & sont dissipés » disent l’échec de la parole : elle s’évapore « avant d’arriver jusqu’à toi ». Dès la première phrase, Graffigny inscrit le drame du roman épistolaire sans réponse. Aza ne répondra qu’une fois, et ces lettres seront surtout un dialogue de Zilia avec elle-même.", "L’anaphore de « en vain » souligne l’impuissance. La métaphore « les chaînes de mon esclavage » appartient au langage amoureux du temps, mais elle est ici littérale : Zilia est captive. Le registre pathétique se fait altruiste à la fin du paragraphe : les exclamations « peut-être tes maux surpassent-ils les miens ! » déplacent l’inquiétude de soi vers l’autre. L’ignorance, « les malheurs que j’ignore », est déjà le cœur de la situation : Zilia ne sait rien de ce qui arrive."]},
-        {"titre": "La catastrophe collective effacée par l’angoisse amoureuse", "lignes": "§ 2 et 3", "analyse": ["Le deuxième paragraphe élargit le regard à la ville entière. La périphrase « La ville du Soleil » désigne la capitale inca, que Zilia nommera plus tard Cozco. Elle est « livrée à la fureur d’une Nation barbare ». Le mot barbare, que les Européens réservaient aux peuples conquis, est retourné contre les conquérants. Cette inversion du regard annonce toute la critique du roman : c’est l’Européen qui est jugé.", "La conjonction « mais » organise une antithèse entre le malheur public et la douleur privée. Le rythme ternaire « ma douleur, mes craintes, mon désespoir » culmine sur un pronom isolé, « toi ». L’amour rétrécit le monde : la ruine de l’empire compte moins que le sort d’un seul homme. Le lecteur mesure l’intensité de la passion, mais aussi une forme d’aveuglement que le roman explorera.", "Le troisième paragraphe enchaîne des questions sans réponse, « Qu’as-tu fait dans ce tumulte affreux » et « Ton courage t’a-t-il été funeste ou inutile ? ». L’alternative est sans issue : mort ou impuissance. Les phrases nominales « Cruelle alternative ! mortelle inquiétude ! » miment le souffle coupé. Le paragraphe se clôt sur un vœu de sacrifice, « que tes jours soient sauvés, & que je succombe ». Le subjonctif fait de la lettre une prière. Zilia se montre prête à mourir pour Aza, dévouement qui rend plus cruelle la trahison finale."]},
-        {"titre": "Une captive privée de langage", "lignes": "§ 4 et 5", "analyse": ["Le quatrième paragraphe est une longue phrase périodique qui retarde la proposition principale. La parenthèse « (qui auroit dû être arraché de la chaîne du tems, & replongé dans les idées éternelles) » voudrait effacer le moment de l’enlèvement : le temps lui-même est blessé. La répétition « Depuis le moment terrible […] depuis le moment d’horreur » fixe le traumatisme.", "Le rythme ternaire « m’ont enlevée au culte du Soleil, à moi-même, à ton amour » énumère trois pertes : la religion, l’identité, l’amour. Les ravisseurs sont nommés « ces Sauvages impies » : autre retournement du vocabulaire colonial. Trois participes décrivent l’isolement, « retenue dans une étroite captivité, privée de toute communication, ignorant la Langue de ces hommes féroces ». Le dernier est décisif : le langage sera le grand sujet du livre.", "La proposition principale formule la situation de l’étranger : « je n’éprouve que les effets du malheur, sans pouvoir en découvrir la cause ». Zilia voit sans comprendre. Ce principe guide la première partie du roman, faite d’erreurs d’interprétation. La métaphore de l’obscurité, « Plongée dans un abîme d’obscurité », s’oppose au Soleil, son dieu, et à la lumière de la connaissance que lui apportera la langue française. Le dernier paragraphe insiste sur la surdité réciproque : les ravisseurs sont « sourds à mon langage ». L’incipit pose ainsi le problème que le roman va résoudre : comment se faire entendre."]}
+        {
+          "titre": "Un appel qui ne parvient pas à son destinataire",
+          "lignes": "l. 1",
+          "analyse": [
+            "Le roman commence par un cri. L’apostrophe redoublée « Aza ! mon cher Aza ! » place d’emblée le destinataire au centre. Le prénom ouvre le livre comme il ouvrira presque toutes les lettres : Aza est l’horizon de l’écriture. Le possessif et l’adjectif affectif posent un lien amoureux avant tout récit.",
+            "La comparaison « tels qu’une vapeur du matin » donne au cri une image fragile. Les verbes « s’exhalent & sont dissipés » disent l’échec de la parole : elle s’évapore « avant d’arriver jusqu’à toi ». Dès la première phrase, Graffigny inscrit le drame du roman épistolaire sans réponse. Aza ne répondra qu’une fois, et ces lettres seront surtout un dialogue de Zilia avec elle-même.",
+            "L’anaphore de « en vain » souligne l’impuissance. La métaphore « les chaînes de mon esclavage » appartient au langage amoureux du temps, mais elle est ici littérale : Zilia est captive. Le registre pathétique se fait altruiste à la fin du paragraphe : les exclamations « peut-être tes maux surpassent-ils les miens ! » déplacent l’inquiétude de soi vers l’autre. L’ignorance, « les malheurs que j’ignore », est déjà le cœur de la situation : Zilia ne sait rien de ce qui arrive."
+          ]
+        },
+        {
+          "titre": "La catastrophe collective effacée par l’angoisse amoureuse",
+          "lignes": "l. 2 à 3",
+          "analyse": [
+            "Le deuxième paragraphe élargit le regard à la ville entière. La périphrase « La ville du Soleil » désigne la capitale inca, que Zilia nommera plus tard Cozco. Elle est « livrée à la fureur d’une Nation barbare ». Le mot barbare, que les Européens réservaient aux peuples conquis, est retourné contre les conquérants. Cette inversion du regard annonce toute la critique du roman : c’est l’Européen qui est jugé.",
+            "La conjonction « mais » organise une antithèse entre le malheur public et la douleur privée. Le rythme ternaire « ma douleur, mes craintes, mon désespoir » culmine sur un pronom isolé, « toi ». L’amour rétrécit le monde : la ruine de l’empire compte moins que le sort d’un seul homme. Le lecteur mesure l’intensité de la passion, mais aussi une forme d’aveuglement que le roman explorera.",
+            "Le troisième paragraphe enchaîne des questions sans réponse, « Qu’as-tu fait dans ce tumulte affreux » et « Ton courage t’a-t-il été funeste ou inutile ? ». L’alternative est sans issue : mort ou impuissance. Les phrases nominales « Cruelle alternative ! mortelle inquiétude ! » miment le souffle coupé. Le paragraphe se clôt sur un vœu de sacrifice, « que tes jours soient sauvés, & que je succombe ». Le subjonctif fait de la lettre une prière. Zilia se montre prête à mourir pour Aza, dévouement qui rend plus cruelle la trahison finale."
+          ]
+        },
+        {
+          "titre": "Une captive privée de langage",
+          "lignes": "l. 4 à 5",
+          "analyse": [
+            "Le quatrième paragraphe est une longue phrase périodique qui retarde la proposition principale. La parenthèse « (qui auroit dû être arraché de la chaîne du tems, & replongé dans les idées éternelles) » voudrait effacer le moment de l’enlèvement : le temps lui-même est blessé. La répétition « Depuis le moment terrible […] depuis le moment d’horreur » fixe le traumatisme.",
+            "Le rythme ternaire « m’ont enlevée au culte du Soleil, à moi-même, à ton amour » énumère trois pertes : la religion, l’identité, l’amour. Les ravisseurs sont nommés « ces Sauvages impies » : autre retournement du vocabulaire colonial. Trois participes décrivent l’isolement, « retenue dans une étroite captivité, privée de toute communication, ignorant la Langue de ces hommes féroces ». Le dernier est décisif : le langage sera le grand sujet du livre.",
+            "La proposition principale formule la situation de l’étranger : « je n’éprouve que les effets du malheur, sans pouvoir en découvrir la cause ». Zilia voit sans comprendre. Ce principe guide la première partie du roman, faite d’erreurs d’interprétation. La métaphore de l’obscurité, « Plongée dans un abîme d’obscurité », s’oppose au Soleil, son dieu, et à la lumière de la connaissance que lui apportera la langue française. Le dernier paragraphe insiste sur la surdité réciproque : les ravisseurs sont « sourds à mon langage ». L’incipit pose ainsi le problème que le roman va résoudre : comment se faire entendre."
+          ]
+        }
       ],
-      "conclusion": ["Cet incipit installe le pacte du roman épistolaire : une voix unique, un destinataire absent, une parole menacée. Il fait entendre la conquête du Pérou du côté des vaincus, retourne les mots barbare et sauvage contre les Européens, et fait du langage l’enjeu central. Zilia est une captive aveugle qui apprendra à voir.", "On peut rapprocher cette ouverture de la lettre 18, où la langue française lui offre enfin un nouvel univers, et de la lettre 38, où l’héroïne, maîtresse de sa parole, fixe elle-même les règles de sa vie."]
+      "conclusion": [
+        "Cet incipit installe le pacte du roman épistolaire : une voix unique, un destinataire absent, une parole menacée. Il fait entendre la conquête du Pérou du côté des vaincus, retourne les mots barbare et sauvage contre les Européens, et fait du langage l’enjeu central. Zilia est une captive aveugle qui apprendra à voir.",
+        "On peut rapprocher cette ouverture de la lettre 18, où la langue française lui offre enfin un nouvel univers, et de la lettre 38, où l’héroïne, maîtresse de sa parole, fixe elle-même les règles de sa vie."
+      ],
+      "grammaire": [
+        "Question. Analysez la phrase interrogative « Ton courage t’a-t-il été funeste ou inutile ? »",
+        "Réponse. C’est une interrogation directe totale : on peut y répondre par oui ou par non. Le sujet est le groupe nominal « Ton courage », repris par le pronom « il » placé après le verbe, d’où l’inversion dite complexe, avec un t euphonique entre « a » et « il ». Le temps est le passé composé, t’a été, où « t’ » est un complément d’objet indirect. « Funeste » et « inutile » sont deux attributs du sujet coordonnés par ou : la conjonction marque l’alternative, qui ne laisse que deux issues, la mort ou l’impuissance. La forme soutenue de la question convient à une lettre, mais l’enchaînement des interrogations rend aussi l’angoisse de Zilia."
+      ],
+      "ouverture": [
+        "Dans les Lettres persanes de Montesquieu (1721), deux Persans, Usbek et Rica, écrivent de Paris à leurs amis, et le regard d’étrangers sert à critiquer la société française. Zilia reprend ce dispositif, mais l’inverse sur un point : elle écrit à un seul destinataire, qu’elle aime, et ses lettres ne reçoivent presque jamais de réponse."
+      ]
     },
     {
       "slug": "lettre-31",
       "titre": "Lettre 31 : la condition des femmes en France",
-      "extrait": "IL n’est pas surprenant, mon cher Aza, que l’inconséquence soit une suite du caractère léger des François ; mais je ne puis assez m’étonner de ce qu’avec autant & plus de lumières qu’aucune autre nation, ils semblent ne pas appercevoir les contradictions choquantes que les Étrangers remarquent en eux dès la première vue.\n\nParmi le grand nombre de celles qui me frappent tous les jours, je n’en vois point de plus deshonorante pour leur esprit, que leur façon de penser sur les femmes. Ils les respectent, mon cher Aza, & en même-temps ils les méprisent avec un égal excès.\n\nLa premiere loi de leur politesse, ou si tu veux de leur vertu (car je ne leur en connois point d’autre) regarde les femmes. L’homme du plus haut rang doit des égards à celle de la plus vile condition, il se couvriroit de honte & de ce qu’on appelle ridicule, s’il lui faisoit quelque insulte personnelle. Et cependant l’homme le moins considérable, le moins estimé, peut tromper, trahir une femme de mérite, noircir sa réputation par des calomnies, sans craindre ni blâme ni punition.\n\nSi je n’étois assurée que bientôt tu pourras en juger par toi-même, oserois-je te peindre des contrastes que la simplicité de nos esprits peut à peine concevoir ? Docile aux notions de la nature, notre genie ne va pas au-delà ; nous avons trouvé que la force & le courage dans un sexe, indiquoit qu’il devoit être le soutien & le défenseur de l’autre, nos Loix y sont conformes. Ici loin de compatir à la foiblesse des femmes, celles du peuple accablées de travail n’en sont soulagées ni par les loix ni par leurs maris ; celles d’un rang plus élevé, jouet de la séduction ou de la méchanceté des hommes, n’ont pour se dédommager de leurs perfidies, que les dehors d’un respect purement imaginaire, toujours suivi de la plus mordante satyre.\n\n[…]\n\nL’impudence & l’effronterie sont les premiers sentimens que l’on inspire aux hommes, la timidité, la douceur & la patience, sont les seules vertus que l’on cultive dans les femmes : comment ne seroient-elles pas les victimes de l’impunité ?",
-      "situation": "Zilia parle désormais français. Revenue à Paris après les noces de Céline, elle accompagne son amie dans les visites du grand monde et observe la nation entière (lettre 30). Après avoir dénoncé la médisance, elle consacre la lettre 31 à la façon dont les Français traitent les femmes. Elle écrit à Aza, qu’elle croit sur le point d’arriver.",
+      "extrait": "IL n’est pas surprenant, mon cher Aza, que l’inconséquence soit une suite du caractère léger des François ; mais je ne puis assez m’étonner de ce qu’avec autant & plus de lumières qu’aucune autre nation, ils semblent ne pas appercevoir les contradictions choquantes que les Étrangers remarquent en eux dès la première vue.\nParmi le grand nombre de celles qui me frappent tous les jours, je n’en vois point de plus deshonorante pour leur esprit, que leur façon de penser sur les femmes. Ils les respectent, mon cher Aza, & en même-temps ils les méprisent avec un égal excès.\nLa premiere loi de leur politesse, ou si tu veux de leur vertu (car je ne leur en connois point d’autre) regarde les femmes. L’homme du plus haut rang doit des égards à celle de la plus vile condition, il se couvriroit de honte & de ce qu’on appelle ridicule, s’il lui faisoit quelque insulte personnelle. Et cependant l’homme le moins considérable, le moins estimé, peut tromper, trahir une femme de mérite, noircir sa réputation par des calomnies, sans craindre ni blâme ni punition.\nSi je n’étois assurée que bientôt tu pourras en juger par toi-même, oserois-je te peindre des contrastes que la simplicité de nos esprits peut à peine concevoir ? Docile aux notions de la nature, notre genie ne va pas au-delà ; nous avons trouvé que la force & le courage dans un sexe, indiquoit qu’il devoit être le soutien & le défenseur de l’autre, nos Loix y sont conformes. Ici loin de compatir à la foiblesse des femmes, celles du peuple accablées de travail n’en sont soulagées ni par les loix ni par leurs maris ; celles d’un rang plus élevé, jouet de la séduction ou de la méchanceté des hommes, n’ont pour se dédommager de leurs perfidies, que les dehors d’un respect purement imaginaire, toujours suivi de la plus mordante satyre.\n[…]\nL’impudence & l’effronterie sont les premiers sentimens que l’on inspire aux hommes, la timidité, la douceur & la patience, sont les seules vertus que l’on cultive dans les femmes : comment ne seroient-elles pas les victimes de l’impunité ?",
+      "situation": "Dans la lettre 30, écrite à Paris, Zilia avait dénoncé la médisance et l’inconséquence des Français. Elle écrit toujours à Aza, qu’elle croit sur le point d’arriver. La lettre 31 est consacrée à la manière dont les Français traitent les femmes. L’extrait garde l’ouverture, le cœur de l’argumentation sur le respect et le mépris, et la phrase finale sur l’éducation.",
       "problematique": "Comment le regard étranger de Zilia dévoile-t-il l’hypocrisie de la galanterie française envers les femmes ?",
       "mouvements": [
-        {"titre": "Une contradiction que seuls les étrangers aperçoivent", "lignes": "§ 1 et 2", "analyse": ["La lettre s’ouvre sur une concession, « Il n’est pas surprenant », suivie d’une opposition introduite par « mais ». Zilia admet l’inconséquence des Français, déjà analysée dans la lettre 30, et s’étonne d’un paradoxe plus grave : ils ont « autant & plus de lumières qu’aucune autre nation » et ne voient pas leurs propres contradictions. Le mot lumières renvoie au siècle : la nation qui se croit la plus éclairée est aveugle sur elle-même.", "La phrase légitime le point de vue de Zilia : ces contradictions, « les Étrangers remarquent en eux dès la première vue ». C’est le principe du regard étranger hérité des Lettres persanes, que l’Avertissement rappelait. La naïveté apparente devient une supériorité : celui qui n’est pas habitué aux usages les voit tels qu’ils sont.", "Le deuxième paragraphe annonce le sujet par un superlatif, « je n’en vois point de plus deshonorante pour leur esprit ». La faute est intellectuelle autant que morale. La thèse tient en une phrase construite sur une antithèse : « Ils les respectent, mon cher Aza, & en même-temps ils les méprisent avec un égal excès. » L’apostrophe à Aza, placée au milieu, prend le destinataire à témoin. L’expression « un égal excès » souligne que les deux attitudes extrêmes coexistent, signe d’une société sans cohérence."]},
-        {"titre": "Une politesse qui protège mal les femmes", "lignes": "§ 3 et 4", "analyse": ["Zilia démontre sa thèse. La parenthèse ironique « (car je ne leur en connois point d’autre) » réduit la vertu française à la politesse : les Français n’ont que les apparences du bien. La première loi de cette politesse concerne les femmes, et Zilia l’illustre par une antithèse sociale : « L’homme du plus haut rang doit des égards à celle de la plus vile condition ». La règle paraît généreuse.", "Le connecteur « Et cependant » renverse tout. L’homme « le moins considérable, le moins estimé » peut « tromper, trahir une femme de mérite, noircir sa réputation par des calomnies ». L’accumulation de verbes forme une gradation dans la violence morale. La négation « sans craindre ni blâme ni punition » montre l’impunité. Le respect porte sur les gestes publics, jamais sur l’honneur réel des femmes.", "Le quatrième paragraphe confronte la France à la société inca. Zilia fonde le modèle inca sur la nature : la force d’un sexe le désigne comme « le soutien & le défenseur de l’autre ». L’argument reste celui de son époque, mais il sert à mesurer l’écart avec la France, où les lois ne protègent personne. Zilia distingue deux classes : « celles du peuple accablées de travail » et « celles d’un rang plus élevé, jouet de la séduction ». Les unes souffrent dans leur corps, les autres dans leur réputation. L’expression « les dehors d’un respect purement imaginaire » reprend l’opposition entre apparence et réalité qui structure toute la critique du roman."]},
-        {"titre": "L’éducation, cause de l’injustice", "lignes": "dernier § de l’extrait", "analyse": ["Après le récit d’un duel qui lui fait comprendre que les hommes ne craignent que la vengeance physique, Zilia remonte à la cause : l’éducation. La phrase est construite sur un parallélisme rigoureux. D’un côté, « L’impudence & l’effronterie » sont les premiers sentiments « que l’on inspire aux hommes » ; de l’autre, « la timidité, la douceur & la patience » sont les seules vertus « que l’on cultive dans les femmes ».", "Les verbes inspirer et cultiver montrent que ces caractères ne sont pas naturels : ils sont fabriqués. Le pronom indéfini « on » désigne la société entière, responsable. Les hommes reçoivent deux défauts, les femmes trois qualités, mais ces qualités sont passives : elles préparent à subir. L’éducation produit des agresseurs et des victimes.", "La question rhétorique finale, « comment ne seroient-elles pas les victimes de l’impunité ? », oblige le lecteur à conclure lui-même. Le mot impunité fait écho à impudence au début de la phrase : les deux termes encadrent l’injustice. Zilia ne propose pas encore de remède, mais le roman en suggère un : elle-même refusera la dépendance, lira, possédera sa maison et vivra seule. Sa vie devient la réponse à cette lettre."]}
+        {
+          "titre": "Une contradiction que seuls les étrangers aperçoivent",
+          "lignes": "l. 1 à 2",
+          "analyse": [
+            "La lettre s’ouvre sur une concession, « Il n’est pas surprenant », suivie d’une opposition introduite par « mais ». Zilia admet l’inconséquence des Français, déjà analysée dans la lettre 30, et s’étonne d’un paradoxe plus grave : ils ont « autant & plus de lumières qu’aucune autre nation » et ne voient pas leurs propres contradictions. Le mot lumières renvoie au siècle : la nation qui se croit la plus éclairée est aveugle sur elle-même.",
+            "La phrase légitime le point de vue de Zilia : ces contradictions, « les Étrangers remarquent en eux dès la première vue ». C’est le principe du regard étranger hérité des Lettres persanes, que l’Avertissement rappelait. La naïveté apparente devient une supériorité : celui qui n’est pas habitué aux usages les voit tels qu’ils sont.",
+            "Le deuxième paragraphe annonce le sujet par un superlatif, « je n’en vois point de plus deshonorante pour leur esprit ». La faute est intellectuelle autant que morale. La thèse tient en une phrase construite sur une antithèse : « Ils les respectent, mon cher Aza, & en même-temps ils les méprisent avec un égal excès. » L’apostrophe à Aza, placée au milieu, prend le destinataire à témoin. L’expression « un égal excès » souligne que les deux attitudes extrêmes coexistent, signe d’une société sans cohérence."
+          ]
+        },
+        {
+          "titre": "Une politesse qui protège mal les femmes",
+          "lignes": "l. 3 à 4",
+          "analyse": [
+            "Zilia démontre sa thèse. La parenthèse ironique « (car je ne leur en connois point d’autre) » réduit la vertu française à la politesse : les Français n’ont que les apparences du bien. La première loi de cette politesse concerne les femmes, et Zilia l’illustre par une antithèse sociale : « L’homme du plus haut rang doit des égards à celle de la plus vile condition ». La règle paraît généreuse.",
+            "Le connecteur « Et cependant » renverse tout. L’homme « le moins considérable, le moins estimé » peut « tromper, trahir une femme de mérite, noircir sa réputation par des calomnies ». L’accumulation de verbes forme une gradation dans la violence morale. La négation « sans craindre ni blâme ni punition » montre l’impunité. Le respect porte sur les gestes publics, jamais sur l’honneur réel des femmes.",
+            "Le quatrième paragraphe confronte la France à la société inca. Zilia fonde le modèle inca sur la nature : la force d’un sexe le désigne comme « le soutien & le défenseur de l’autre ». L’argument reste celui de son époque, mais il sert à mesurer l’écart avec la France, où les lois ne protègent personne. Zilia distingue deux classes : « celles du peuple accablées de travail » et « celles d’un rang plus élevé, jouet de la séduction ». Les unes souffrent dans leur corps, les autres dans leur réputation. L’expression « les dehors d’un respect purement imaginaire » reprend l’opposition entre apparence et réalité qui structure toute la critique du roman."
+          ]
+        },
+        {
+          "titre": "L’éducation, cause de l’injustice",
+          "lignes": "l. 5 à 6",
+          "analyse": [
+            "Après le récit d’un duel qui lui fait comprendre que les hommes ne craignent que la vengeance physique, Zilia remonte à la cause : l’éducation. La phrase est construite sur un parallélisme rigoureux. D’un côté, « L’impudence & l’effronterie » sont les premiers sentiments « que l’on inspire aux hommes » ; de l’autre, « la timidité, la douceur & la patience » sont les seules vertus « que l’on cultive dans les femmes ».",
+            "Les verbes inspirer et cultiver montrent que ces caractères ne sont pas naturels : ils sont fabriqués. Le pronom indéfini « on » désigne la société entière, responsable. Les hommes reçoivent deux défauts, les femmes trois qualités, mais ces qualités sont passives : elles préparent à subir. L’éducation produit des agresseurs et des victimes.",
+            "La question rhétorique finale, « comment ne seroient-elles pas les victimes de l’impunité ? », oblige le lecteur à conclure lui-même. Le mot impunité fait écho à impudence au début de la phrase : les deux termes encadrent l’injustice. Zilia ne propose pas encore de remède, mais le roman en suggère un : elle-même refusera la dépendance, lira, possédera sa maison et vivra seule. Sa vie devient la réponse à cette lettre."
+          ]
+        }
       ],
-      "conclusion": ["La lettre 31 est la plus engagée du roman. Par le regard d’une étrangère, Graffigny montre que la galanterie française cache le mépris des femmes et que l’éducation fabrique leur faiblesse. L’argumentation est rigoureuse : thèse, exemples, comparaison avec un autre modèle, recherche des causes.", "Pour une dissertation, on peut la rapprocher des personnages de Céline, menacée d’un couvent forcé, et de la fin du roman, où Zilia choisit l’indépendance. On peut aussi la comparer à d’autres textes du XVIIIe siècle qui revendiquent l’éducation des femmes."]
+      "conclusion": [
+        "La lettre 31 est la plus engagée du roman. Par le regard d’une étrangère, Graffigny montre que la galanterie française cache le mépris des femmes et que l’éducation fabrique leur faiblesse. L’argumentation est rigoureuse : thèse, exemples, comparaison avec un autre modèle, recherche des causes.",
+        "Pour une dissertation, on peut la rapprocher des personnages de Céline, menacée d’un couvent forcé, et de la fin du roman, où Zilia choisit l’indépendance. On peut aussi la comparer à d’autres textes du XVIIIe siècle qui revendiquent l’éducation des femmes."
+      ],
+      "grammaire": [
+        "Question. Analysez la proposition « que l’inconséquence soit une suite du caractère léger des François » et justifiez le mode du verbe.",
+        "Réponse. Le début de la phrase, « Il n’est pas surprenant, […] que l’inconséquence soit une suite du caractère léger des François », contient un il impersonnel. La proposition en que est une subordonnée conjonctive complétive, sujet réel du verbe « n’est ». Son verbe, « soit », est au subjonctif présent : ce mode est imposé par une expression de jugement, ici « n’est pas surprenant ». Dans la subordonnée, « une suite » est attribut du sujet « l’inconséquence », et « du caractère léger des François » est complément du nom « suite ». La phrase commence par une concession, que la conjonction mais retourne aussitôt : Zilia admet un défaut attendu pour en dénoncer un autre, plus grave."
+      ],
+      "ouverture": [
+        "Dans L’École des femmes de Molière (1662), Arnolphe fait élever Agnès dans l’ignorance pour la garder docile et pour l’épouser. Comme Zilia, la pièce fait de l’éducation la cause de la soumission des femmes. La différence tient au ton : Molière ridiculise Arnolphe sur la scène, alors que Graffigny dresse un constat grave, au nom d’une étrangère."
+      ]
     },
     {
       "slug": "lettre-38",
       "titre": "Lettre 38 : la dernière lettre, l’amitié et le plaisir d’être",
-      "extrait": "C’est en vain que vous vous flatteriez de faire prendre à mon cœur de nouvelles chaînes. Ma bonne foi trahie ne dégage pas mes sermens ; plût au ciel qu’elle me fît oublier l’ingrat ! mais quand je l’oublierois, fidelle à moi-même, je ne serai point parjure. Le cruel Aza abandonne un bien qui lui fut cher ; ses droits sur moi n’en sont pas moins sacrés : je puis guérir de ma passion, mais je n’en aurai jamais que pour lui : tout ce que l’amitié inspire de sentimens sont à vous, vous ne la partagerez avec personne, je vous les dois. Je vous les promets ; j’y serai fidelle ; vous jouïrez au même degré de ma confiance & de ma sincérité ; l’une & l’autre seront sans bornes.\n\n[…]\n\nVous me donnerez quelque connoissance de vos sciences & de vos arts ; vous goûterez le plaisir de la supériorité ; je le reprendrai en développant dans votre cœur des vertus que vous n’y connoissez pas. Vous ornerez mon esprit de ce qui peut le rendre amusant, vous jouïrez de votre ouvrage ; je tâcherai de vous rendre agréables les charmes naïfs de la simple amitié, & je me trouverai heureuse d’y réussir.\n\n[…]\n\nVous craignez en vain que la solitude n’altere ma santé. Croyez-moi, Déterville, elle ne devient jamais dangereuse que par l’oisiveté. Toujours occupée, je sçaurai me faire des plaisirs nouveaux de tout ce que l’habitude rend insipide.\n\n[…]\n\nLe plaisir d’être ; ce plaisir oublié, ignoré même de tant d’aveugles humains ; cette pensée si douce, ce bonheur si pur, je suis, je vis, j’existe, pourroit seul rendre heureux, si l’on s’en souvenoit, si l’on en jouissoit, si l’on en connoissoit le prix.\n\nVenez, Déterville, venez apprendre de moi à économiser les ressources de notre ame, & les bienfaits de la nature. Renoncez aux sentimens tumultueux destructeurs imperceptibles de notre être ; venez apprendre à connoître les plaisirs innocents & durables, venez en jouir avec moi, vous trouverez dans mon cœur, dans mon amitié, dans mes sentimens tout ce qui peut vous dédommager de l’amour.",
-      "situation": "Aza est reparti en Espagne pour épouser une jeune Espagnole. Zilia, après une longue maladie, vit seule dans la maison que Déterville lui a achetée avec les trésors du Temple. Déterville, revenu de Malte à Paris, lui écrit de nouveau son amour. Elle répond dans la dernière lettre du roman, la seule adressée à Paris.",
+      "extrait": "C’est en vain que vous vous flatteriez de faire prendre à mon cœur de nouvelles chaînes. Ma bonne foi trahie ne dégage pas mes sermens ; plût au ciel qu’elle me fît oublier l’ingrat ! mais quand je l’oublierois, fidelle à moi-même, je ne serai point parjure. Le cruel Aza abandonne un bien qui lui fut cher ; ses droits sur moi n’en sont pas moins sacrés : je puis guérir de ma passion, mais je n’en aurai jamais que pour lui : tout ce que l’amitié inspire de sentimens sont à vous, vous ne la partagerez avec personne, je vous les dois. Je vous les promets ; j’y serai fidelle ; vous jouïrez au même degré de ma confiance & de ma sincérité ; l’une & l’autre seront sans bornes.\n[…]\nVous me donnerez quelque connoissance de vos sciences & de vos arts ; vous goûterez le plaisir de la supériorité ; je le reprendrai en développant dans votre cœur des vertus que vous n’y connoissez pas. Vous ornerez mon esprit de ce qui peut le rendre amusant, vous jouïrez de votre ouvrage ; je tâcherai de vous rendre agréables les charmes naïfs de la simple amitié, & je me trouverai heureuse d’y réussir.\n[…]\nVous craignez en vain que la solitude n’altere ma santé. Croyez-moi, Déterville, elle ne devient jamais dangereuse que par l’oisiveté. Toujours occupée, je sçaurai me faire des plaisirs nouveaux de tout ce que l’habitude rend insipide.\n[…]\nLe plaisir d’être ; ce plaisir oublié, ignoré même de tant d’aveugles humains ; cette pensée si douce, ce bonheur si pur, je suis, je vis, j’existe, pourroit seul rendre heureux, si l’on s’en souvenoit, si l’on en jouissoit, si l’on en connoissoit le prix.\nVenez, Déterville, venez apprendre de moi à économiser les ressources de notre ame, & les bienfaits de la nature. Renoncez aux sentimens tumultueux destructeurs imperceptibles de notre être ; venez apprendre à connoître les plaisirs innocents & durables, venez en jouir avec moi, vous trouverez dans mon cœur, dans mon amitié, dans mes sentimens tout ce qui peut vous dédommager de l’amour.",
+      "situation": "Déterville, revenu de Malte à Paris, a écrit à Zilia un billet en arrivant. Zilia sait qu’Aza, séduit par une jeune Espagnole, ne reviendra pas vers elle. Elle répond à Déterville dans la dernière lettre du roman. L’extrait en garde le refus d’un nouvel amour, le projet d’amitié, la défense de la solitude et l’éloge du plaisir d’être.",
       "problematique": "Comment la dernière lettre transforme-t-elle un échec amoureux en affirmation de liberté ?",
       "mouvements": [
-        {"titre": "Le refus d’un nouvel amour", "lignes": "§ 1 de l’extrait", "analyse": ["La première phrase est un refus ferme : « C’est en vain que vous vous flatteriez de faire prendre à mon cœur de nouvelles chaînes ». La tournure présentative met en relief l’inutilité de l’espoir de Déterville. La métaphore des chaînes rappelle la lettre 1, où Zilia attendait qu’Aza vienne « briser les chaînes de mon esclavage ». Celle qui était captive refuse désormais tout lien qu’elle n’a pas choisi.", "Zilia fonde ce refus sur une morale personnelle. « Ma bonne foi trahie ne dégage pas mes sermens » : la trahison d’Aza ne l’autorise pas à trahir sa propre parole. L’expression « fidelle à moi-même, je ne serai point parjure » marque un déplacement décisif. La fidélité ne s’adresse plus à Aza, nommé « l’ingrat » puis « Le cruel Aza », mais à soi. L’héroïne se donne sa propre loi.", "La fin du paragraphe distingue l’amour de l’amitié par un jeu de pronoms. À Aza, la passion, même guérie ; à Déterville, « tout ce que l’amitié inspire de sentimens ». La succession de phrases courtes au futur, « Je vous les promets ; j’y serai fidelle », a la valeur d’un serment. L’adjectif final « sans bornes » répond aux limites de l’amour : l’amitié promise est entière."]},
-        {"titre": "Le programme d’une amitié entre égaux", "lignes": "§ 2 et 3 de l’extrait", "analyse": ["Zilia décrit l’amitié future comme un échange. Le futur de l’indicatif, « Vous me donnerez », « vous goûterez », « je le reprendrai », donne à la promesse une valeur de certitude. Déterville apportera « quelque connoissance de vos sciences & de vos arts » ; Zilia, en retour, développera en lui « des vertus que vous n’y connoissez pas ». Le savoir européen et la vertu inca s’équilibrent.", "La phrase « vous goûterez le plaisir de la supériorité ; je le reprendrai » organise une alternance. Aucun des deux n’est durablement supérieur. C’est une relation entre égaux, à l’opposé de la domination masculine décrite dans la lettre 31 et de la dépendance où Zilia vivait au début. Elle reconnaît aussi tout ce qu’elle doit à Déterville : l’instruction est un don qu’elle accepte.", "Zilia répond ensuite à une objection : la solitude nuirait à sa santé. Elle la retourne par une maxime, la solitude « ne devient jamais dangereuse que par l’oisiveté ». L’adjectif « Toujours occupée » dessine une vie active. Cette défense de la solitude prolonge la lettre 37, où elle opposait la vraie décence à celle que lui prêchait Céline. Une femme seule n’est pas une femme perdue."]},
-        {"titre": "Le plaisir d’être, une philosophie du bonheur", "lignes": "deux derniers § de l’extrait", "analyse": ["L’avant-dernier paragraphe s’ouvre sur une phrase nominale, « Le plaisir d’être », reprise et développée par des appositions. Le rythme ternaire « je suis, je vis, j’existe » forme une gradation : être, vivre, puis avoir conscience d’exister. Zilia propose un bonheur qui ne dépend de personne. Les trois propositions en « si l’on » insistent sur l’oubli de ce bien par « tant d’aveugles humains ». Celle qui voyait sans comprendre dans la lettre 1 juge à présent les autres aveugles.", "Le dernier paragraphe renverse les rôles. Les impératifs répétés « Venez, Déterville, venez » font de Zilia l’éducatrice de celui qui l’a instruite. Elle lui apprendra à « économiser les ressources de notre ame » et à renoncer aux « sentimens tumultueux », c’est-à-dire à la passion qui l’a elle-même détruite. Elle oppose à ces sentiments « les plaisirs innocents & durables ».", "La dernière phrase accumule les compléments « dans mon cœur, dans mon amitié, dans mes sentimens » et s’achève sur « dédommager de l’amour ». Le roman se termine sur ce mot, mais pour l’écarter. Il n’y a ni mariage ni mort, les deux fins habituelles des héroïnes de roman. Zilia garde Déterville comme ami, sa maison et ses livres. Ce dénouement a surpris les lecteurs du temps, et il fait du roman le récit d’une émancipation."]}
+        {
+          "titre": "Le refus d’un nouvel amour",
+          "lignes": "l. 1",
+          "analyse": [
+            "La première phrase est un refus ferme : « C’est en vain que vous vous flatteriez de faire prendre à mon cœur de nouvelles chaînes ». La tournure présentative met en relief l’inutilité de l’espoir de Déterville. La métaphore des chaînes rappelle la lettre 1, où Zilia attendait qu’Aza vienne « briser les chaînes de mon esclavage ». Celle qui était captive refuse désormais tout lien qu’elle n’a pas choisi.",
+            "Zilia fonde ce refus sur une morale personnelle. « Ma bonne foi trahie ne dégage pas mes sermens » : la trahison d’Aza ne l’autorise pas à trahir sa propre parole. L’expression « fidelle à moi-même, je ne serai point parjure » marque un déplacement décisif. La fidélité ne s’adresse plus à Aza, nommé « l’ingrat » puis « Le cruel Aza », mais à soi. L’héroïne se donne sa propre loi.",
+            "La fin du paragraphe distingue l’amour de l’amitié par un jeu de pronoms. À Aza, la passion, même guérie ; à Déterville, « tout ce que l’amitié inspire de sentimens ». La succession de phrases courtes au futur, « Je vous les promets ; j’y serai fidelle », a la valeur d’un serment. L’adjectif final « sans bornes » répond aux limites de l’amour : l’amitié promise est entière."
+          ]
+        },
+        {
+          "titre": "Le programme d’une amitié entre égaux",
+          "lignes": "l. 3 à 5",
+          "analyse": [
+            "Zilia décrit l’amitié future comme un échange. Le futur de l’indicatif, « Vous me donnerez », « vous goûterez », « je le reprendrai », donne à la promesse une valeur de certitude. Déterville apportera « quelque connoissance de vos sciences & de vos arts » ; Zilia, en retour, développera en lui « des vertus que vous n’y connoissez pas ». Le savoir européen et la vertu inca s’équilibrent.",
+            "La phrase « vous goûterez le plaisir de la supériorité ; je le reprendrai » organise une alternance. Aucun des deux n’est durablement supérieur. C’est une relation entre égaux, à l’opposé de la domination masculine décrite dans la lettre 31 et de la dépendance où Zilia vivait au début. Elle reconnaît aussi tout ce qu’elle doit à Déterville : l’instruction est un don qu’elle accepte.",
+            "Zilia répond ensuite à une objection : la solitude nuirait à sa santé. Elle la retourne par une maxime, la solitude « ne devient jamais dangereuse que par l’oisiveté ». L’adjectif « Toujours occupée » dessine une vie active. Cette défense de la solitude prolonge la lettre 37, où elle opposait la vraie décence à celle que lui prêchait Céline. Une femme seule n’est pas une femme perdue."
+          ]
+        },
+        {
+          "titre": "Le plaisir d’être, une philosophie du bonheur",
+          "lignes": "l. 7 à 8",
+          "analyse": [
+            "L’avant-dernier paragraphe s’ouvre sur une phrase nominale, « Le plaisir d’être », reprise et développée par des appositions. Le rythme ternaire « je suis, je vis, j’existe » forme une gradation : être, vivre, puis avoir conscience d’exister. Zilia propose un bonheur qui ne dépend de personne. Les trois propositions en « si l’on » insistent sur l’oubli de ce bien par « tant d’aveugles humains ». Celle qui voyait sans comprendre dans la lettre 1 juge à présent les autres aveugles.",
+            "Le dernier paragraphe renverse les rôles. Les impératifs répétés « Venez, Déterville, venez » font de Zilia l’éducatrice de celui qui l’a instruite. Elle lui apprendra à « économiser les ressources de notre ame » et à renoncer aux « sentimens tumultueux », c’est-à-dire à la passion qui l’a elle-même détruite. Elle oppose à ces sentiments « les plaisirs innocents & durables ».",
+            "La dernière phrase accumule les compléments « dans mon cœur, dans mon amitié, dans mes sentimens » et s’achève sur « dédommager de l’amour ». Le roman se termine sur ce mot, mais pour l’écarter. Il n’y a ni mariage ni mort, les deux fins habituelles des héroïnes de roman. Zilia garde Déterville comme ami, sa maison et ses livres. Ce dénouement a surpris les lecteurs du temps, et il fait du roman le récit d’une émancipation."
+          ]
+        }
       ],
-      "conclusion": ["La dernière lettre transforme la défaite amoureuse en victoire morale. Zilia refuse de nouvelles chaînes, propose une amitié égale et formule une sagesse fondée sur la conscience d’exister. La captive du début est devenue une femme libre qui enseigne à son tour.", "Ce dénouement ouvert peut être comparé à la fin de La Princesse de Clèves, où l’héroïne refuse aussi d’épouser l’homme qui l’aime, mais pour se retirer du monde, alors que Zilia y reste, active et indépendante."]
+      "conclusion": [
+        "La dernière lettre transforme la défaite amoureuse en victoire morale. Zilia refuse de nouvelles chaînes, propose une amitié égale et formule une sagesse fondée sur la conscience d’exister. La captive du début est devenue une femme libre qui enseigne à son tour.",
+        "Ce dénouement ouvert peut être comparé à la fin de La Princesse de Clèves, où l’héroïne refuse aussi d’épouser l’homme qui l’aime, mais pour se retirer du monde, alors que Zilia y reste, active et indépendante."
+      ],
+      "grammaire": [
+        "Question. Analysez la phrase « Vous craignez en vain que la solitude n’altere ma santé. »",
+        "Réponse. Le verbe « craignez » est suivi d’une subordonnée conjonctive complétive, « que la solitude n’altere ma santé », complément d’objet direct. Le mode est le subjonctif présent, « altere » (orthographe du texte), imposé par un verbe de sentiment. Le ne qui précède ce verbe n’est pas une négation : c’est un ne explétif, que l’on emploie après les verbes de crainte, et la subordonnée affirme bien que la solitude pourrait nuire à la santé. L’expression « en vain » est un complément circonstanciel de manière qui nie d’avance la crainte de Déterville. La phrase prépare la maxime suivante, où Zilia affirme que la solitude n’est dangereuse que par l’oisiveté."
+      ],
+      "ouverture": [
+        "Dans les Rêveries du promeneur solitaire de Rousseau, écrites à la fin des années 1770, la cinquième promenade célèbre le sentiment de l’existence : un bonheur simple, sans autre objet que de sentir qu’on est. Zilia formule la même idée trente ans plus tôt, avec « je suis, je vis, j’existe », mais elle y ajoute une leçon adressée à un ami."
+      ]
     }
   ],
   "fiche_bac": {
@@ -157,9 +604,30 @@
       "Pourquoi le dénouement refuse-t-il le mariage ?"
     ],
     "axes": [
-      {"titre": "Axe 1 : découvrir un nouvel univers", "arguments": ["Le roman suit une initiation : Zilia passe de l’obscurité de la lettre 1, « Plongée dans un abîme d’obscurité », à la connaissance. La lettre 18 formule ce passage : la langue française lui fait découvrir que le Soleil éclaire le monde entier.", "Les erreurs de Zilia rendent visible ce que les Français ne voient plus : le miroir pris pour une jeune Vierge (lettre 10), le carrosse décrit comme une cabane roulante (lettre 12), la lunette appelée « une espéce de canne percée » (lettre 8).", "La découverte est aussi celle de la nature : pendant le voyage vers Paris, Zilia, enfermée dans le Temple depuis l’enfance, décrit la campagne, le ciel et les bois avec émerveillement (lettre 12)."]},
-      {"titre": "Axe 2 : un regard étranger au service de la critique", "arguments": ["Zilia dénonce le règne de l’argent et la honte de la pauvreté (lettre 20), à l’aide d’une image frappante : des meubles dorés en bois, comme une politesse qui imite la vertu.", "Elle critique l’intolérance religieuse : le religieux méprise le culte du Soleil et condamne son amour (lettres 21 et 22), d’où la maxime « toute partialité détruit la confiance ».", "Elle démonte la galanterie : « Ils les respectent, mon cher Aza, & en même-temps ils les méprisent avec un égal excès » (lettre 31). Le droit d’aînesse et le couvent forcé de Céline (lettre 19) prolongent cette critique."]},
-      {"titre": "Axe 3 : de l’amour à la liberté", "arguments": ["L’amour pour Aza aveugle d’abord Zilia : elle croit la France soumise à l’Inca et les présents de Déterville payés comme un tribut (lettre 15).", "La trahison d’Aza (lettres 35 et 36) détruit cet univers, mais Zilia ne meurt pas : elle se retire dans sa maison, lit et découvre « les douceurs de la liberté » (lettre 37).", "La dernière lettre refuse le mariage avec Déterville et propose une amitié égale et le « plaisir d’être » : un dénouement qui fait de Zilia une femme indépendante."]}
+      {
+        "titre": "Axe 1 : découvrir un nouvel univers",
+        "arguments": [
+          "Le roman suit une initiation : Zilia passe de l’obscurité de la lettre 1, « Plongée dans un abîme d’obscurité », à la connaissance. La lettre 18 formule ce passage : la langue française lui fait découvrir que le Soleil éclaire le monde entier.",
+          "Les erreurs de Zilia rendent visible ce que les Français ne voient plus : le miroir pris pour une jeune Vierge (lettre 10), le carrosse décrit comme une cabane roulante (lettre 12), la lunette appelée « une espéce de canne percée » (lettre 8).",
+          "La découverte est aussi celle de la nature : pendant le voyage vers Paris, Zilia, enfermée dans le Temple depuis l’enfance, décrit la campagne, le ciel et les bois avec émerveillement (lettre 12)."
+        ]
+      },
+      {
+        "titre": "Axe 2 : un regard étranger au service de la critique",
+        "arguments": [
+          "Zilia dénonce le règne de l’argent et la honte de la pauvreté (lettre 20), à l’aide d’une image frappante : des meubles dorés en bois, comme une politesse qui imite la vertu.",
+          "Elle critique l’intolérance religieuse : le religieux méprise le culte du Soleil et condamne son amour (lettres 21 et 22), d’où la maxime « toute partialité détruit la confiance ».",
+          "Elle démonte la galanterie : « Ils les respectent, mon cher Aza, & en même-temps ils les méprisent avec un égal excès » (lettre 31). Le droit d’aînesse et le couvent forcé de Céline (lettre 19) prolongent cette critique."
+        ]
+      },
+      {
+        "titre": "Axe 3 : de l’amour à la liberté",
+        "arguments": [
+          "L’amour pour Aza aveugle d’abord Zilia : elle croit la France soumise à l’Inca et les présents de Déterville payés comme un tribut (lettre 15).",
+          "La trahison d’Aza (lettres 35 et 36) détruit cet univers, mais Zilia ne meurt pas : elle se retire dans sa maison, lit et découvre « les douceurs de la liberté » (lettre 37).",
+          "La dernière lettre refuse le mariage avec Déterville et propose une amitié égale et le « plaisir d’être » : un dénouement qui fait de Zilia une femme indépendante."
+        ]
+      }
     ],
     "sujets": [
       "Dans Lettres d’une Péruvienne, la découverte d’un nouvel univers est-elle pour Zilia une source de bonheur ou de souffrance ?",
@@ -178,42 +646,204 @@
     ]
   },
   "quiz": [
-    {"q": "Combien de lettres compte le texte de Lettres d’une Péruvienne publié en 1747 ?", "choix": ["41", "38", "50", "24"], "bonne": 1, "explication": "Le texte de 1747 compte 38 lettres, précédées d’un Avertissement. L’édition revue de 1752 en compte 41."},
-    {"q": "À qui Zilia adresse-t-elle ses 33 premières lettres ?", "choix": ["À Céline", "Au Chevalier Déterville", "À Aza", "À sa mère"], "bonne": 2, "explication": "Les lettres 1 à 33 sont adressées à Aza, son fiancé, héritier de l’empire inca. Les cinq dernières sont adressées à Déterville."},
-    {"q": "Sur quoi Zilia écrit-elle ses premières lettres ?", "choix": ["Sur des quipos, des cordons noués", "Sur des tablettes d’argile", "Sur du papier", "Sur des feuilles de palmier"], "bonne": 0, "explication": "Les lettres 1 à 17 sont nouées sur des quipos. Quand ils s’épuisent, Zilia apprend à écrire en français."},
-    {"q": "Qui enlève Zilia au Temple du Soleil ?", "choix": ["Des Français", "Des Anglais", "Des Incas rivaux", "Des Espagnols"], "bonne": 3, "explication": "Des soldats espagnols envahissent le Temple (lettre 1). Le vaisseau espagnol qui l’emporte est ensuite pris par Déterville (lettre 21)."},
-    {"q": "Quelle découverte bouleverse Zilia à son arrivée en France, dans la lettre 10 ?", "choix": ["Une horloge", "Un miroir", "Un livre", "Une lunette"], "bonne": 1, "explication": "Elle court vers une jeune fille vêtue en Vierge du Soleil et se heurte à un miroir : la figure est la sienne."},
-    {"q": "Comment Zilia appelle-t-elle Déterville avant de connaître son nom ?", "choix": ["Le Curacas", "L’Anqui", "Le Cacique", "Le Capa-Inca"], "bonne": 2, "explication": "Elle le nomme le Cacique, d’après un titre qu’elle connaît. Elle apprend son nom dans la lettre 9."},
-    {"q": "Dans quelle lettre apparaît la phrase qui donne son titre au parcours du bac ?", "choix": ["Lettre 1", "Lettre 10", "Lettre 31", "Lettre 18"], "bonne": 3, "explication": "La phrase « un nouvel univers s’est offert à mes yeux » se trouve dans la lettre 18, la première écrite en français."},
-    {"q": "Pourquoi Madame Déterville veut-elle faire entrer Céline au couvent ?", "choix": ["Pour enrichir son fils aîné", "Pour la punir de sa paresse", "Parce que Céline le souhaite", "Pour l’éloigner de Zilia"], "bonne": 0, "explication": "Selon la lettre 19, elle profite d’un usage des grandes familles pour obliger Céline à prendre le voile, afin de rendre son fils aîné plus riche."},
-    {"q": "Selon la lettre 31, comment les Français traitent-ils les femmes ?", "choix": ["Ils les traitent en égales", "Ils les respectent et les méprisent à la fois", "Ils les ignorent", "Ils leur confient le gouvernement"], "bonne": 1, "explication": "Zilia écrit : « Ils les respectent, mon cher Aza, & en même-temps ils les méprisent avec un égal excès. »"},
-    {"q": "Avec quoi Déterville achète-t-il la maison de campagne de Zilia ?", "choix": ["Avec l’héritage de sa mère", "Avec sa solde d’officier", "Avec la chaise d’or du Temple", "Avec un prêt de Céline"], "bonne": 2, "explication": "Dans la lettre 32, il explique que la chaise de l’Inca s’est transformée en maison, en jardin et en terres."},
-    {"q": "Pourquoi Aza abandonne-t-il Zilia ?", "choix": ["Il la croit morte", "Il épouse une jeune Espagnole", "Il devient prêtre du Soleil", "Déterville le menace"], "bonne": 1, "explication": "Converti, il ne peut épouser une parente et s’apprête à s’unir à une jeune Espagnole (lettre 35)."},
-    {"q": "Comment se termine le roman ?", "choix": ["Zilia épouse Déterville", "Zilia retourne au Pérou", "Zilia meurt de chagrin", "Zilia vit libre et offre son amitié à Déterville"], "bonne": 3, "explication": "Dans la lettre 38, Zilia refuse l’amour de Déterville, lui offre une amitié sans bornes et célèbre le plaisir d’exister dans sa maison."}
+    {
+      "q": "Combien de lettres compte le texte de Lettres d’une Péruvienne publié en 1747 ?",
+      "choix": [
+        "41",
+        "38",
+        "50",
+        "24"
+      ],
+      "bonne": 1,
+      "explication": "Le texte de 1747 compte 38 lettres, précédées d’un Avertissement. L’édition revue de 1752 en compte 41."
+    },
+    {
+      "q": "À qui Zilia adresse-t-elle ses 33 premières lettres ?",
+      "choix": [
+        "À Céline",
+        "Au Chevalier Déterville",
+        "À Aza",
+        "À sa mère"
+      ],
+      "bonne": 2,
+      "explication": "Les lettres 1 à 33 sont adressées à Aza, son fiancé, héritier de l’empire inca. Les cinq dernières sont adressées à Déterville."
+    },
+    {
+      "q": "Sur quoi Zilia écrit-elle ses premières lettres ?",
+      "choix": [
+        "Sur des quipos, des cordons noués",
+        "Sur des tablettes d’argile",
+        "Sur du papier",
+        "Sur des feuilles de palmier"
+      ],
+      "bonne": 0,
+      "explication": "Les lettres 1 à 17 sont nouées sur des quipos. Quand ils s’épuisent, Zilia apprend à écrire en français."
+    },
+    {
+      "q": "Qui enlève Zilia au Temple du Soleil ?",
+      "choix": [
+        "Des Français",
+        "Des Anglais",
+        "Des Incas rivaux",
+        "Des Espagnols"
+      ],
+      "bonne": 3,
+      "explication": "Des soldats espagnols envahissent le Temple (lettre 1). Le vaisseau espagnol qui l’emporte est ensuite pris par Déterville (lettre 21)."
+    },
+    {
+      "q": "Quelle découverte bouleverse Zilia à son arrivée en France, dans la lettre 10 ?",
+      "choix": [
+        "Une horloge",
+        "Un miroir",
+        "Un livre",
+        "Une lunette"
+      ],
+      "bonne": 1,
+      "explication": "Elle court vers une jeune fille vêtue en Vierge du Soleil et se heurte à un miroir : la figure est la sienne."
+    },
+    {
+      "q": "Comment Zilia appelle-t-elle Déterville avant de connaître son nom ?",
+      "choix": [
+        "Le Curacas",
+        "L’Anqui",
+        "Le Cacique",
+        "Le Capa-Inca"
+      ],
+      "bonne": 2,
+      "explication": "Elle le nomme le Cacique, d’après un titre qu’elle connaît. Elle apprend son nom dans la lettre 9."
+    },
+    {
+      "q": "Dans quelle lettre apparaît la phrase qui donne son titre au parcours du bac ?",
+      "choix": [
+        "Lettre 1",
+        "Lettre 10",
+        "Lettre 31",
+        "Lettre 18"
+      ],
+      "bonne": 3,
+      "explication": "La phrase « un nouvel univers s’est offert à mes yeux » se trouve dans la lettre 18, la première écrite en français."
+    },
+    {
+      "q": "Pourquoi Madame Déterville veut-elle faire entrer Céline au couvent ?",
+      "choix": [
+        "Pour enrichir son fils aîné",
+        "Pour la punir de sa paresse",
+        "Parce que Céline le souhaite",
+        "Pour l’éloigner de Zilia"
+      ],
+      "bonne": 0,
+      "explication": "Selon la lettre 19, elle profite d’un usage des grandes familles pour obliger Céline à prendre le voile, afin de rendre son fils aîné plus riche."
+    },
+    {
+      "q": "Selon la lettre 31, comment les Français traitent-ils les femmes ?",
+      "choix": [
+        "Ils les traitent en égales",
+        "Ils les respectent et les méprisent à la fois",
+        "Ils les ignorent",
+        "Ils leur confient le gouvernement"
+      ],
+      "bonne": 1,
+      "explication": "Zilia écrit : « Ils les respectent, mon cher Aza, & en même-temps ils les méprisent avec un égal excès. »"
+    },
+    {
+      "q": "Avec quoi Déterville achète-t-il la maison de campagne de Zilia ?",
+      "choix": [
+        "Avec l’héritage de sa mère",
+        "Avec sa solde d’officier",
+        "Avec la chaise d’or du Temple",
+        "Avec un prêt de Céline"
+      ],
+      "bonne": 2,
+      "explication": "Dans la lettre 32, il explique que la chaise de l’Inca s’est transformée en maison, en jardin et en terres."
+    },
+    {
+      "q": "Pourquoi Aza abandonne-t-il Zilia ?",
+      "choix": [
+        "Il la croit morte",
+        "Il épouse une jeune Espagnole",
+        "Il devient prêtre du Soleil",
+        "Déterville le menace"
+      ],
+      "bonne": 1,
+      "explication": "Converti, il ne peut épouser une parente et s’apprête à s’unir à une jeune Espagnole (lettre 35)."
+    },
+    {
+      "q": "Comment se termine le roman ?",
+      "choix": [
+        "Zilia épouse Déterville",
+        "Zilia retourne au Pérou",
+        "Zilia meurt de chagrin",
+        "Zilia vit libre et offre son amitié à Déterville"
+      ],
+      "bonne": 3,
+      "explication": "Dans la lettre 38, Zilia refuse l’amour de Déterville, lui offre une amitié sans bornes et célèbre le plaisir d’exister dans sa maison."
+    }
   ],
   "contexte": {
     "intro": "Lettres d’une Péruvienne paraît en 1747, en plein siècle des Lumières, et connaît un grand succès.",
-    "auteur": ["Françoise de Graffigny est née à Nancy en 1695 et morte à Paris en 1758. Après un mariage malheureux, elle s’installe à Paris et fréquente les milieux littéraires.", "Lettres d’une Péruvienne est son premier grand succès. Elle donne ensuite une comédie, Cénie (1750), jouée à la Comédie-Française. En 1752, elle publie une édition revue et augmentée du roman, qui compte 41 lettres et une introduction historique."],
-    "epoque": ["Le roman s’inscrit dans la mode du regard étranger lancée par les Lettres persanes de Montesquieu (1721), que l’Avertissement cite. Il partage avec les philosophes des Lumières la critique de l’intolérance, du luxe, des préjugés et des inégalités.", "Le cadre historique est la conquête de l’empire inca par les Espagnols au XVIe siècle, souvent dénoncée au XVIIIe siècle pour sa violence et sa soif de l’or. L’Avertissement fait allusion à un poème dramatique sur les mœurs indiennes, généralement identifié comme Alzire de Voltaire (1736), tragédie qui se déroule au Pérou."],
-    "reception": ["Le roman est très lu, souvent réédité et traduit au XVIIIe siècle. Son dénouement, où l’héroïne refuse d’épouser Déterville, a surpris et suscité des suites écrites par d’autres auteurs.", "Longtemps oubliée, l’œuvre est redécouverte à la fin du XXe siècle, notamment pour sa réflexion sur le langage et sur la condition des femmes, avant d’entrer au programme du bac de français."]
+    "auteur": [
+      "Françoise de Graffigny est née à Nancy en 1695 et morte à Paris en 1758. Après un mariage malheureux, elle s’installe à Paris et fréquente les milieux littéraires.",
+      "Lettres d’une Péruvienne est son premier grand succès. Elle donne ensuite une comédie, Cénie (1750), jouée à la Comédie-Française. En 1752, elle publie une édition revue et augmentée du roman, qui compte 41 lettres et une introduction historique."
+    ],
+    "epoque": [
+      "Le roman s’inscrit dans la mode du regard étranger lancée par les Lettres persanes de Montesquieu (1721), que l’Avertissement cite. Il partage avec les philosophes des Lumières la critique de l’intolérance, du luxe, des préjugés et des inégalités.",
+      "Le cadre historique est la conquête de l’empire inca par les Espagnols au XVIe siècle, souvent dénoncée au XVIIIe siècle pour sa violence et sa soif de l’or. L’Avertissement fait allusion à un poème dramatique sur les mœurs indiennes, généralement identifié comme Alzire de Voltaire (1736), tragédie qui se déroule au Pérou."
+    ],
+    "reception": [
+      "Le roman est très lu, souvent réédité et traduit au XVIIIe siècle. Son dénouement, où l’héroïne refuse d’épouser Déterville, a surpris et suscité des suites écrites par d’autres auteurs.",
+      "Longtemps oubliée, l’œuvre est redécouverte à la fin du XXe siècle, notamment pour sa réflexion sur le langage et sur la condition des femmes, avant d’entrer au programme du bac de français."
+    ]
   },
   "faq_pages": {
     "resume": [
-      {"q": "Quel est le résumé de Lettres d’une Péruvienne ?", "r": "Zilia, Vierge du Soleil, est enlevée par les Espagnols le jour de son mariage avec l’Inca Aza. Un officier français, Déterville, prend le navire et l’emmène en France. Elle apprend le français, découvre et critique la société parisienne et refuse l’amour de Déterville. Aza, converti, épouse une Espagnole. Zilia choisit une vie indépendante dans sa maison."},
-      {"q": "Comment se termine Lettres d’une Péruvienne ?", "r": "Aza repart en Espagne épouser une jeune Espagnole (lettres 35 et 36). Zilia, malade, se retire dans la maison que Déterville lui a achetée avec les trésors du Temple. Dans la lettre 38, elle refuse de l’épouser, lui offre une amitié sans bornes et célèbre le plaisir d’exister. Le roman finit sans mariage ni mort."},
-      {"q": "Combien de lettres et de pages compte Lettres d’une Péruvienne ?", "r": "Le texte de 1747 compte 38 lettres précédées d’un Avertissement, soit environ 34 000 mots. Le nombre de pages varie selon les éditions. L’édition de 1752, souvent utilisée en classe, compte 41 lettres : la numérotation n’est donc pas la même partout."},
-      {"q": "Que raconte la lettre 1 de Lettres d’une Péruvienne ?", "r": "Zilia appelle Aza à son secours. Le jour de leur union, des soldats espagnols ont envahi le Temple du Soleil, massacré les Vierges et volé l’or. Elle a été arrachée au Temple et enfermée. Elle ne comprend pas la langue de ses ravisseurs et n’a conservé que ses quipos, par lesquels elle espère joindre Aza."},
-      {"q": "Où lire Lettres d’une Péruvienne en ligne gratuitement ?", "r": "Le roman est dans le domaine public. Le texte intégral de 1747, en 38 lettres et en orthographe d’époque, est disponible gratuitement sur Wikisource. Pour le bac, vérifiez l’édition demandée par votre professeur, car la numérotation des lettres change dans l’édition de 1752."}
+      {
+        "q": "Quel est le résumé de Lettres d’une Péruvienne ?",
+        "r": "Zilia, Vierge du Soleil, est enlevée par les Espagnols le jour de son mariage avec l’Inca Aza. Un officier français, Déterville, prend le navire et l’emmène en France. Elle apprend le français, découvre et critique la société parisienne et refuse l’amour de Déterville. Aza, converti, épouse une Espagnole. Zilia choisit une vie indépendante dans sa maison."
+      },
+      {
+        "q": "Comment se termine Lettres d’une Péruvienne ?",
+        "r": "Aza repart en Espagne épouser une jeune Espagnole (lettres 35 et 36). Zilia, malade, se retire dans la maison que Déterville lui a achetée avec les trésors du Temple. Dans la lettre 38, elle refuse de l’épouser, lui offre une amitié sans bornes et célèbre le plaisir d’exister. Le roman finit sans mariage ni mort."
+      },
+      {
+        "q": "Combien de lettres et de pages compte Lettres d’une Péruvienne ?",
+        "r": "Le texte de 1747 compte 38 lettres précédées d’un Avertissement, soit environ 34 000 mots. Le nombre de pages varie selon les éditions. L’édition de 1752, souvent utilisée en classe, compte 41 lettres : la numérotation n’est donc pas la même partout."
+      },
+      {
+        "q": "Que raconte la lettre 1 de Lettres d’une Péruvienne ?",
+        "r": "Zilia appelle Aza à son secours. Le jour de leur union, des soldats espagnols ont envahi le Temple du Soleil, massacré les Vierges et volé l’or. Elle a été arrachée au Temple et enfermée. Elle ne comprend pas la langue de ses ravisseurs et n’a conservé que ses quipos, par lesquels elle espère joindre Aza."
+      },
+      {
+        "q": "Où lire Lettres d’une Péruvienne en ligne gratuitement ?",
+        "r": "Le roman est dans le domaine public. Le texte intégral de 1747, en 38 lettres et en orthographe d’époque, est disponible gratuitement sur Wikisource. Pour le bac, vérifiez l’édition demandée par votre professeur, car la numérotation des lettres change dans l’édition de 1752."
+      }
     ],
     "personnages": [
-      {"q": "Quels sont les personnages principaux de Lettres d’une Péruvienne ?", "r": "Zilia, la narratrice, Vierge du Soleil ; Aza, son fiancé inca, destinataire des 33 premières lettres ; Déterville, l’officier français qui la recueille et l’aime ; Céline, sa sœur et amie de Zilia ; Madame Déterville, leur mère, froide et dénaturée. Le religieux et la China, servante de Zilia, sont des personnages secondaires."},
-      {"q": "Qui est Déterville dans Lettres d’une Péruvienne ?", "r": "Le Chevalier Déterville est l’officier français qui prend le vaisseau espagnol où se trouve Zilia. Elle l’appelle d’abord le Cacique. Il la protège, l’instruit, retrouve Aza et lui achète une maison. Amoureux sans retour, il part pour Malte à l’arrivée d’Aza. Zilia ne lui offre que son amitié."}
+      {
+        "q": "Quels sont les personnages principaux de Lettres d’une Péruvienne ?",
+        "r": "Zilia, la narratrice, Vierge du Soleil ; Aza, son fiancé inca, destinataire des 33 premières lettres ; Déterville, l’officier français qui la recueille et l’aime ; Céline, sa sœur et amie de Zilia ; Madame Déterville, leur mère, froide et dénaturée. Le religieux et la China, servante de Zilia, sont des personnages secondaires."
+      },
+      {
+        "q": "Qui est Déterville dans Lettres d’une Péruvienne ?",
+        "r": "Le Chevalier Déterville est l’officier français qui prend le vaisseau espagnol où se trouve Zilia. Elle l’appelle d’abord le Cacique. Il la protège, l’instruit, retrouve Aza et lui achète une maison. Amoureux sans retour, il part pour Malte à l’arrivée d’Aza. Zilia ne lui offre que son amitié."
+      }
     ],
     "themes-et-analyse": [
-      {"q": "Quels sont les thèmes de Lettres d’une Péruvienne ?", "r": "Le regard étranger et la critique de la société française, le langage et l’écriture (des quipos au français), la condition des femmes, l’amour et la fidélité, la connaissance qui éclaire et désillusionne, et la liberté conquise par Zilia à la fin du roman."},
-      {"q": "Quelle citation de Lettres d’une Péruvienne utiliser sur la condition des femmes ?", "r": "Dans la lettre 31 : « Ils les respectent, mon cher Aza, & en même-temps ils les méprisent avec un égal excès. » On peut ajouter la phrase de la lettre 2 : « Si tu étois un homme ordinaire, je serois restée dans le néant, où mon sexe est condamné. »"},
-      {"q": "Que se passe-t-il dans la lettre 10 de Lettres d’une Péruvienne ?", "r": "Zilia débarque en France. Dans sa chambre, elle court vers une jeune fille habillée en Vierge du Soleil et se heurte à un miroir. Déterville lui explique que la figure est la sienne. Humiliée, elle juge que les plus ignorants de ce pays en savent plus que les sages incas. Le passage illustre le regard naïf de l’étrangère."},
-      {"q": "Quelles lettres étudier en explication linéaire ?", "r": "Les passages les plus étudiés sont la lettre 1 (incipit), la lettre 10 (le miroir), la lettre 18 (le nouvel univers), la lettre 31 (les femmes) et la dernière lettre. Attention : l’édition de 1752 compte 41 lettres, et les numéros diffèrent de ceux du texte de 1747 en 38 lettres."}
+      {
+        "q": "Quels sont les thèmes de Lettres d’une Péruvienne ?",
+        "r": "Le regard étranger et la critique de la société française, le langage et l’écriture (des quipos au français), la condition des femmes, l’amour et la fidélité, la connaissance qui éclaire et désillusionne, et la liberté conquise par Zilia à la fin du roman."
+      },
+      {
+        "q": "Quelle citation de Lettres d’une Péruvienne utiliser sur la condition des femmes ?",
+        "r": "Dans la lettre 31 : « Ils les respectent, mon cher Aza, & en même-temps ils les méprisent avec un égal excès. » On peut ajouter la phrase de la lettre 2 : « Si tu étois un homme ordinaire, je serois restée dans le néant, où mon sexe est condamné. »"
+      },
+      {
+        "q": "Que se passe-t-il dans la lettre 10 de Lettres d’une Péruvienne ?",
+        "r": "Zilia débarque en France. Dans sa chambre, elle court vers une jeune fille habillée en Vierge du Soleil et se heurte à un miroir. Déterville lui explique que la figure est la sienne. Humiliée, elle juge que les plus ignorants de ce pays en savent plus que les sages incas. Le passage illustre le regard naïf de l’étrangère."
+      },
+      {
+        "q": "Quelles lettres étudier en explication linéaire ?",
+        "r": "Les passages les plus étudiés sont la lettre 1 (incipit), la lettre 10 (le miroir), la lettre 18 (le nouvel univers), la lettre 31 (les femmes) et la dernière lettre. Attention : l’édition de 1752 compte 41 lettres, et les numéros diffèrent de ceux du texte de 1747 en 38 lettres."
+      }
     ]
   }
 }

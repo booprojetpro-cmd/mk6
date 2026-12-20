@@ -1,0 +1,107 @@
+{
+ "recueil": 226,
+ "slug": "la-fin-de-la-journee",
+ "titre": "La Fin de la journée",
+ "ordre": 125,
+ "type": "sonnet",
+ "section": "La Mort",
+ "reponse_directe": "La Fin de la journée oppose un jour bruyant et cruel à une nuit qui apaise tout. Le poète, fatigué, accueille l’obscurité comme un repos : il se couchera sur le dos et se roulera « dans vos rideaux ». Les ténèbres sont décrites comme une fraîcheur après une journée épuisante.",
+ "faits": [
+  [
+   "Forme",
+   "Sonnet en octosyllabes : 2 quatrains puis 2 tercets, soit 14 vers"
+  ],
+  [
+   "Rimes",
+   "Croisées dans les quatrains (ABAB CDCD) ; tercets EFE FFE"
+  ],
+  [
+   "Parole",
+   "Les six derniers vers sont prononcés par « Le Poëte », entre guillemets"
+  ],
+  [
+   "Section",
+   "La Mort, quatrième des six poèmes"
+  ],
+  [
+   "Recueil",
+   "Les Fleurs du mal, édition de 1861"
+  ]
+ ],
+ "explication": [
+  {
+   "titre": "Comment le poème décrit-il le jour ?",
+   "texte": [
+    "Les quatre premiers vers dessinent un jour agité : « Sous une lumière blafarde / Court, danse et se tord sans raison / La Vie, impudente et criarde ». La phrase inverse l’ordre habituel et repousse le sujet au vers 3. Le sujet est « La Vie », mise en scène comme une danseuse folle. Trois verbes, « Court, danse et se tord », donnent l’image d’une agitation sans but. La « lumière blafarde » ôte aux choses leurs couleurs. Le jour est vécu comme une fatigue visuelle et sonore, et le choix du mot « criarde » rend l’agitation désagréable à l’oreille autant qu’à l’œil. L’octosyllabe, vers court et rapide, accentue ce mouvement saccadé."
+   ]
+  },
+  {
+   "titre": "Que fait la nuit dans le deuxième quatrain ?",
+   "texte": [
+    "Le deuxième quatrain commence par « Aussi, sitôt qu’à l’horizon / La nuit voluptueuse monte ». La nuit est une montée, comme une marée. Elle est « voluptueuse » : elle a un charme physique. Elle agit par deux participes qui se répondent : « Apaisant tout, même la faim, / Effaçant tout, même la honte ». Le parallèle réunit les besoins du corps et la peine morale. La nuit supprime ce qui pèse sur le pauvre comme sur le coupable."
+   ]
+  },
+  {
+   "titre": "Que dit le Poëte dans les tercets ?",
+   "texte": [
+    "La fin du deuxième quatrain passe au discours direct : « Le Poëte se dit », puis « Enfin ! ». Les six vers suivants sont sa parole. Il décrit un corps fatigué : « Mon esprit, comme mes vertèbres, / Invoque ardemment le repos ». Le rapprochement de l’esprit et des vertèbres mêle fatigue mentale et physique. Le cœur est « plein de songes funèbres », mais ces songes ne l’effraient pas. Il veut « me coucher sur le dos / Et me rouler dans vos rideaux, / Ô rafraîchissantes ténèbres ! ». L’apostrophe finale est un cri de soulagement : les ténèbres sont fraîches, comme l’eau le soir. La fin de la journée et la fin de la vie se confondent, ce qui justifie la place du poème dans la section La Mort."
+   ]
+  }
+ ],
+ "procedes": [
+  {
+   "procede": "Personnification",
+   "citation": "La Vie, impudente et criarde",
+   "effet": "La vie est une femme bruyante et vulgaire : le jour fatigue le poète."
+  },
+  {
+   "procede": "Gradation",
+   "citation": "Court, danse et se tord sans raison",
+   "effet": "Trois verbes accumulés donnent le rythme d’une agitation sans but."
+  },
+  {
+   "procede": "Antithèse",
+   "citation": "Sous une lumière blafarde",
+   "effet": "La lumière blafarde du jour s’oppose aux « ténèbres » finales."
+  },
+  {
+   "procede": "Personnification",
+   "citation": "La nuit voluptueuse monte",
+   "effet": "La nuit est un être sensuel qui monte à l’horizon."
+  },
+  {
+   "procede": "Parallélisme",
+   "citation": "Apaisant tout, même la faim, / Effaçant tout, même la honte",
+   "effet": "Deux participes à construction identique soulignent le pouvoir de la nuit."
+  },
+  {
+   "procede": "Exclamation",
+   "citation": "Le Poëte se dit : « Enfin !",
+   "effet": "Le mot isolé donne le ton du soulagement attendu."
+  },
+  {
+   "procede": "Métaphore",
+   "citation": "Et me rouler dans vos rideaux",
+   "effet": "Les ténèbres sont des rideaux de lit : le repos est un cocon."
+  },
+  {
+   "procede": "Apostrophe",
+   "citation": "Ô rafraîchissantes ténèbres !",
+   "effet": "L’invocation finale loue l’obscurité comme une fraîcheur."
+  }
+ ],
+ "faq": [
+  {
+   "q": "À quelle date La Fin de la journée a-t-elle été écrite ?",
+   "r": "Le texte ne porte aucune date. Il figure dans l’édition de 1861 des Fleurs du mal, dans la section La Mort, comme quatrième des six poèmes."
+  },
+  {
+   "q": "Quelle est la forme de La Fin de la journée ?",
+   "r": "C’est un sonnet en octosyllabes : deux quatrains en rimes croisées, puis deux tercets. Les six derniers vers sont prononcés par « le Poëte » entre guillemets, ce qui sépare le tableau du jour et la parole du soulagement."
+  },
+  {
+   "q": "Pourquoi la nuit est-elle dite voluptueuse ?",
+   "r": "Parce qu’elle apaise le corps et les sentiments : elle fait oublier « la faim » et « la honte ». Elle « monte » à l’horizon comme un être sensuel que le poète désire. Le mot annonce les « rafraîchissantes ténèbres » finales."
+  }
+ ]
+}

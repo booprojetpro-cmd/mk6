@@ -1,0 +1,118 @@
+{
+ "recueil": 226,
+ "slug": "la-fontaine-de-sang",
+ "titre": "La Fontaine de sang",
+ "ordre": 114,
+ "type": "sonnet",
+ "section": "Fleurs du mal",
+ "reponse_directe": "La Fontaine de sang est un sonnet où le poète croit sentir son sang couler partout comme une fontaine, sans trouver la blessure. Ce sang envahit la ville et la nature. Ni le vin ni l’amour ne l’en délivrent : le vin aiguise ses sens, l’amour nourrit de cruelles femmes. L’angoisse n’a pas d’issue.",
+ "faits": [
+  [
+   "Forme",
+   "Sonnet en alexandrins : 2 quatrains puis 2 tercets, soit 14 vers"
+  ],
+  [
+   "Rimes",
+   "Plates dans les quatrains (AABB CCDD) ; tercets EFF EGG"
+  ],
+  [
+   "Énonciation",
+   "Poème à la première personne, au présent puis au passé composé"
+  ],
+  [
+   "Section",
+   "Fleurs du mal, cinquième poème de la section"
+  ],
+  [
+   "Recueil",
+   "Les Fleurs du mal, édition de 1861"
+  ]
+ ],
+ "explication": [
+  {
+   "titre": "Que décrit le poète dans le premier quatrain ?",
+   "texte": [
+    "Le poème commence par une impression qui n’a pas d’origine : « Il me semble parfois que mon sang coule à flots, / Ainsi qu’une fontaine aux rhythmiques sanglots ». Le verbe « sembler » avoue que la scène est mentale. L’image réunit l’eau et le deuil : le rythme du sang est celui d’un sanglot, et « fontaine » donne à la plainte une musique continue. Le vers 3, « Je l’entends bien qui coule avec un long murmure », passe au son, mais le dernier vers du quatrain garde le mystère : « Mais je me tâte en vain pour trouver la blessure ». Le poète entend couler le sang et ne trouve aucune plaie. La douleur est réelle et sa cause reste introuvable."
+   ]
+  },
+  {
+   "titre": "Que devient ce sang dans le deuxième quatrain ?",
+   "texte": [
+    "Le sang sort du corps et se répand dans la ville : « À travers la cité, comme dans un champ clos, / Il s’en va, transformant les pavés en îlots ». Le « champ clos » est une arène de combat : la cité devient un lieu de lutte où le sang s’écoule. Les pavés deviennent des îlots dans ce fleuve rouge. Puis le sang abreuve : il va « Désaltérant la soif de chaque créature, / Et partout colorant en rouge la nature ». Le poète se vide, mais il nourrit tout le monde. On peut y lire l’image du poète qui offre ses souffrances aux autres, et le rouge qui tache la nature comme un reproche."
+   ]
+  },
+  {
+   "titre": "Pourquoi le vin et l’amour ne le sauvent-ils pas ?",
+   "texte": [
+    "Les deux tercets dressent un constat d’échec. Au premier, le poète a cherché un remède : « J’ai demandé souvent à des vins captieux / D’endormir pour un jour la terreur qui me mine ». Mais le vers 11 est une chute : « Le vin rend l’œil plus clair et l’oreille plus fine ! ». Le vin devait endormir ; il aiguise au contraire la perception de la peur. Le tercet fait aussi écho à la section Le Vin qui précède.",
+    "Le dernier tercet tourne vers l’amour : « J’ai cherché dans l’amour un sommeil oublieux ». Le résultat est une image dure : « l’amour n’est pour moi qu’un matelas d’aiguilles / Fait pour donner à boire à ces cruelles filles ! ». Le lit du plaisir est un lit de tortures, et ces « cruelles filles » boivent son sang, comme la nature plus haut. Le poème se clôt sans issue : le sang qui coule ne s’arrête ni dans la douleur ni dans le plaisir."
+   ]
+  },
+  {
+   "titre": "Comment les mots du poème dessinent-ils un seul écoulement ?",
+   "texte": [
+    "Tout le vocabulaire se rattache à l’eau et au sang : « fontaine », « coule », « flots », « murmure », « Désaltérant », « boire ». Cette cohérence fait de la blessure invisible un phénomène presque naturel. Les verbes du début sont au présent, celui de la sensation, et les tercets passent au passé composé, « J’ai demandé », « J’ai cherché » : le poète raconte ses échecs. La rime « captieux » / « oublieux » aux vers 9 et 12 relie les deux remèdes tentés, le vin « captieux » qui trompe et l’amour « oublieux » qui n’efface rien. Après le deuxième quatrain, le mouvement ne reprend plus : l’image du sang s’arrête sur ces « cruelles filles »."
+   ]
+  }
+ ],
+ "procedes": [
+  {
+   "procede": "Comparaison",
+   "citation": "Ainsi qu’une fontaine aux rhythmiques sanglots",
+   "effet": "Le sang et l’eau d’une fontaine sont rapprochés : écoulement continu et plainte."
+  },
+  {
+   "procede": "Hyperbole",
+   "citation": "Il me semble parfois que mon sang coule à flots",
+   "effet": "L’image outrée traduit un mal à la fois physique et moral."
+  },
+  {
+   "procede": "Allitération",
+   "citation": "Je l’entends bien qui coule avec un long murmure",
+   "effet": "Les sons doux (l, m) imitent l’écoulement lent du sang."
+  },
+  {
+   "procede": "Image paradoxale",
+   "citation": "Mais je me tâte en vain pour trouver la blessure",
+   "effet": "Le mal est senti sans cause : l’angoisse n’a pas de plaie à guérir."
+  },
+  {
+   "procede": "Métaphore",
+   "citation": "Il s’en va, transformant les pavés en îlots",
+   "effet": "La ville devient un paysage inondé de sang."
+  },
+  {
+   "procede": "Antithèse",
+   "citation": "Le vin rend l’œil plus clair et l’oreille plus fine",
+   "effet": "Le vin devait endormir la terreur : il l’aggrave en aiguisant les sens."
+  },
+  {
+   "procede": "Métaphore",
+   "citation": "l’amour n’est pour moi qu’un matelas d’aiguilles",
+   "effet": "Le lit d’amour devient un instrument de torture : le plaisir fait souffrir."
+  },
+  {
+   "procede": "Chute",
+   "citation": "Fait pour donner à boire à ces cruelles filles",
+   "effet": "Le dernier vers livre le sens : le poète est saigné par ce qu’il aime."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Quelle est la signification de La Fontaine de sang ?",
+   "r": "Le poème traduit l’angoisse du poète : il sent son sang couler comme une fontaine sans trouver de blessure. Cette image dit un mal intérieur qui ronge la vie. Le vin comme l’amour, loin de l’apaiser, aggravent sa peur et sa souffrance."
+  },
+  {
+   "q": "Quelle est la forme de La Fontaine de sang ?",
+   "r": "Le poème est un sonnet de quatorze alexandrins. Les quatrains riment en AABB CCDD, les tercets en EFF EGG. Le dernier vers, « Fait pour donner à boire à ces cruelles filles ! », apporte la chute."
+  },
+  {
+   "q": "Qui sont les cruelles filles de La Fontaine de sang ?",
+   "r": "Elles apparaissent au dernier vers : « ces cruelles filles ». Elles sont les femmes qui profitent de l’amour du poète pour l’épuiser, en lui « donner à boire » à ses dépens. Le texte ne les nomme pas autrement."
+  },
+  {
+   "q": "La Fontaine de sang est-il lié au thème du vin ?",
+   "r": "Oui, au vers 9, le poète dit avoir demandé « à des vins captieux » d’endormir sa terreur. Cet échec dialogue avec la section Le Vin, qui précède les poèmes de la section Fleurs du mal."
+  }
+ ]
+}

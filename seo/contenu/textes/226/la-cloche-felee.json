@@ -1,0 +1,56 @@
+{
+ "recueil": 226,
+ "slug": "la-cloche-felee",
+ "titre": "La Cloche fêlée",
+ "ordre": 75,
+ "type": "sonnet",
+ "section": "Spleen et Idéal",
+ "reponse_directe": "La Cloche fêlée est un sonnet de Baudelaire qui oppose une cloche solide, dont le cri sonne « fidèlement » à travers les nuits d’hiver, à l’âme du poète, « fêlée ». Quand elle veut chanter, sa voix affaiblie ressemble au râle d’un blessé oublié sous un tas de morts, qui meurt « dans d’immenses efforts ».",
+ "faits": [
+  ["Forme", "Sonnet : deux quatrains puis deux tercets, soit 14 alexandrins"],
+  ["Rimes", "ABAB CDCD dans les quatrains, puis EEF FGG dans les tercets (rimes plates dans le sizain)"],
+  ["Section", "Spleen et Idéal, n° 74"],
+  ["Recueil", "Les Fleurs du mal, édition de 1861"]
+ ],
+ "explication": [
+  {
+   "titre": "De quoi parle La Cloche fêlée ?",
+   "texte": [
+    "Le sonnet repose sur un contraste entre deux sons. Les quatrains évoquent un cadre apaisé, un feu, des carillons dans la brume, et une cloche intacte. Les tercets passent au poète, dont l’âme est comme une cloche fendue et ne rend plus qu’un râle. Le passage se fait en un mot : « Moi », au vers 9."
+   ]
+  },
+  {
+   "titre": "Pourquoi la nuit d’hiver est-elle « amer et doux » ?",
+   "texte": [
+    "Le vers 1 pose un oxymore : « Il est amer et doux, pendant les nuits d’hiver ». L’amertume vient des souvenirs, la douceur du feu « qui palpite et qui fume ». Le poète écoute « Les souvenirs lointains lentement s’élever / Au bruit des carillons qui chantent dans la brume » : les cloches et les souvenirs montent ensemble, comme une fumée. Le verbe « chantent » prête aux carillons la voix d’un chœur.",
+    "Le deuxième quatrain célèbre une cloche en bonne santé : « Bienheureuse la cloche au gosier vigoureux ». Le mot « gosier » en fait un être vivant. Elle reste « alerte et bien portante » malgré sa vieillesse, et « Jette fidèlement son cri religieux, / Ainsi qu’un vieux soldat qui veille sous la tente ». La comparaison avec le soldat associe la durée, la vigilance et le devoir. La cloche est ce que le poète n’est pas."
+   ]
+  },
+  {
+   "titre": "Que révèle l’image de l’âme fêlée ?",
+   "texte": [
+    "Au vers 9, la métaphore est directe, sans mot de comparaison : « Moi, mon âme est fêlée ». Le poète veut peupler « l’air froid des nuits » de ses chants, mais « sa voix affaiblie / Semble le râle épais d’un blessé qu’on oublie ». Le « râle épais » est un son rauque, étouffé, tout le contraire du « cri religieux » de la cloche.",
+    "La phrase déborde des tercets et se termine au vers 14 : le blessé gît « Au bord d’un lac de sang, sous un grand tas de morts, / Et qui meurt, sans bouger, dans d’immenses efforts ». Les quatre derniers vers donnent à l’image de la guerre une ampleur de cauchemar. Le contraste est total : la cloche veille « sous la tente » comme un soldat vivant, l’âme du poète est le soldat laissé pour mort. Le dernier vers associe « sans bouger » et « immenses efforts », et le mouvement intérieur n’a plus aucun effet visible."
+   ]
+  }
+ ],
+ "procedes": [
+  {"procede": "Oxymore", "citation": "Il est amer et doux, pendant les nuits d’hiver", "effet": "La mélancolie mêle plaisir et peine : l’état du poète est ambigu dès le premier vers."},
+  {"procede": "Personnification", "citation": "Au bruit des carillons qui chantent dans la brume", "effet": "Les cloches chantent : leur son devient une voix qui fait remonter les souvenirs."},
+  {"procede": "Comparaison", "citation": "Ainsi qu’un vieux soldat qui veille sous la tente", "effet": "La cloche est un vieux soldat fidèle, qui tient sa place malgré l’âge."},
+  {"procede": "Exclamation", "citation": "Bienheureuse la cloche au gosier vigoureux", "effet": "L’exclamation célèbre la cloche et prépare l’aveu d’envie du poète."},
+  {"procede": "Métaphore", "citation": "Moi, mon âme est fêlée", "effet": "L’âme est une cloche abîmée : l’image est directe, sans mot de comparaison."},
+  {"procede": "Comparaison", "citation": "Semble le râle épais d’un blessé qu’on oublie", "effet": "Le son faible de l’âme devient celui d’un mourant abandonné : l’image est effrayante."},
+  {"procede": "Paradoxe", "citation": "Et qui meurt, sans bouger, dans d’immenses efforts.", "effet": "L’immobilité extérieure et l’énergie intérieure s’opposent : l’effort est sans résultat."}
+ ],
+ "faq": [
+  {
+   "q": "Que signifie une cloche fêlée dans le poème ?",
+   "r": "Une cloche fêlée est une cloche fendue, qui ne sonne plus juste. Pour Baudelaire, c’est l’image de l’âme : « Moi, mon âme est fêlée ». Quand elle veut chanter, elle n’émet qu’un son affaibli, semblable au « râle épais d’un blessé qu’on oublie »."
+  },
+  {
+   "q": "Pourquoi le poète parle-t-il d’un soldat et d’un blessé ?",
+   "r": "Les deux images viennent de la guerre. La cloche est comparée à « un vieux soldat qui veille sous la tente », fidèle à son poste. L’âme du poète est un blessé abandonné « sous un grand tas de morts ». Le soldat vigilant s’oppose au soldat oublié."
+  }
+ ]
+}

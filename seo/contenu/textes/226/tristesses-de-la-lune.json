@@ -1,0 +1,56 @@
+{
+ "recueil": 226,
+ "slug": "tristesses-de-la-lune",
+ "titre": "Tristesses de la lune",
+ "ordre": 66,
+ "type": "sonnet",
+ "section": "Spleen et Idéal",
+ "reponse_directe": "Tristesses de la lune est un sonnet de Baudelaire qui décrit la lune comme une femme languissante, allongée « sur de nombreux coussins ». Elle laisse tomber une larme. Un poète « pieux, ennemi du sommeil » la recueille dans sa main, puis la cache dans son cœur, loin du soleil.",
+ "faits": [
+  ["Forme", "Sonnet : deux quatrains puis deux tercets, soit 14 alexandrins"],
+  ["Rimes", "ABAB CDCD dans les quatrains, puis EEF GGF dans les tercets"],
+  ["Section", "Spleen et Idéal, n° 65"],
+  ["Recueil", "Les Fleurs du mal, édition de 1861"]
+ ],
+ "explication": [
+  {
+   "titre": "De quoi parle Tristesses de la lune ?",
+   "texte": [
+    "Le sonnet raconte une scène de nuit en deux temps. Dans les quatrains, la lune est une beauté alanguie ; dans les tercets, un poète recueille la larme qu’elle laisse échapper. Le titre promet des tristesses, mais la tristesse est surtout une langueur douce, sans cause donnée. Le poème se lit comme un tableau lent, où rien ne bouge sauf une goutte."
+   ]
+  },
+  {
+   "titre": "Comment la lune devient-elle une femme ?",
+   "texte": [
+    "Le vers 1 annonce l’humeur de la nuit : « Ce soir, la lune rêve avec plus de paresse ». La comparaison s’installe aussitôt : la lune est « Ainsi qu’une beauté, sur de nombreux coussins », qui « d’une main distraite et légère caresse / Avant de s’endormir le contour de ses seins ». L’image oublie le ciel, et tout le mouvement de la phrase imite l’abandon : quatre vers pour une seule comparaison.",
+    "Le second quatrain prolonge l’image dans le décor. La lune est allongée « Sur le dos satiné des molles avalanches », les nuages. Elle est « Mourante », elle se livre « aux longues pâmoisons » et regarde les « visions blanches / Qui montent dans l’azur comme des floraisons ». Le vocabulaire est celui de l’évanouissement amoureux. La blancheur, la douceur et la lenteur dominent tout le texte."
+   ]
+  },
+  {
+   "titre": "Que fait le poète de la larme de la lune ?",
+   "texte": [
+    "Aux vers 9 et 10, la lune, « en sa langueur oisive », laisse « filer une larme furtive ». Le verbe « filer » donne l’idée d’une chute rapide et discrète. Alors apparaît le poète : « Un poëte pieux, ennemi du sommeil ». Il veille quand tout dort, et sa piété est celle d’un fidèle devant une relique.",
+    "Il prend la larme « Dans le creux de sa main », la trouve « pâle » et « Aux reflets irisés comme un fragment d’opale ». La comparaison avec une pierre précieuse fait de la tristesse un trésor. Le dernier vers, « Et la met dans son cœur loin des yeux du soleil », dit que cette beauté se garde dans l’intimité et la nuit. Le poète n’écrit pas sur la lune : il collecte ce qu’elle laisse échapper."
+   ]
+  }
+ ],
+ "procedes": [
+  {"procede": "Personnification", "citation": "Ce soir, la lune rêve avec plus de paresse", "effet": "La lune est un être vivant et rêveur : elle est paresseuse comme une femme au repos."},
+  {"procede": "Comparaison", "citation": "Ainsi qu’une beauté, sur de nombreux coussins", "effet": "Le ciel devient une chambre et la lune une femme étendue : l’image est sensuelle."},
+  {"procede": "Métaphore", "citation": "Sur le dos satiné des molles avalanches", "effet": "Les nuages sont des avalanches douces et soyeuses, qui portent la lune."},
+  {"procede": "Comparaison", "citation": "Qui montent dans l’azur comme des floraisons", "effet": "Les nuages blancs montent comme des fleurs : une image de croissance sans bruit."},
+  {"procede": "Apposition", "citation": "Un poëte pieux, ennemi du sommeil", "effet": "La piété du poète s’exerce de nuit : il adore ce que les autres dorment."},
+  {"procede": "Comparaison", "citation": "Aux reflets irisés comme un fragment d’opale", "effet": "La larme est un bijou : la tristesse devient un objet précieux."},
+  {"procede": "Chute", "citation": "Et la met dans son cœur loin des yeux du soleil.", "effet": "Le dernier vers cache la larme : la poésie reste du côté de la nuit."}
+ ],
+ "faq": [
+  {
+   "q": "Pourquoi la lune est-elle triste dans le poème ?",
+   "r": "Le texte ne donne pas de cause. La lune « rêve avec plus de paresse », elle est « Mourante » et se livre à de « longues pâmoisons » : sa tristesse est une langueur. Seule sa « larme furtive » traduit une peine, que le poète recueille."
+  },
+  {
+   "q": "À quoi la larme de la lune est-elle comparée ?",
+   "r": "Elle est comparée à « un fragment d’opale » au vers 13. Cette pierre aux reflets changeants rend la larme à la fois pâle et irisée. Le poète la garde comme un bijou, dans le creux de sa main puis dans son cœur."
+  }
+ ]
+}

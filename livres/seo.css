@@ -89,3 +89,5 @@ ol.lignes li{padding-left:.4em}ol.lignes li::marker{font:12px system-ui,sans-ser
 .faits.identite{margin:14px 0 18px;font-size:14px}.faits.identite th[scope=row]{width:30%}
 .toc h2{font-size:16px;margin:0 0 6px}
 ol.lignes li.loc{list-style:none;font:600 13px system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--gris);margin-top:10px}
+.integrer{border-top:1px solid #262626;padding:8px 0}.integrer summary{cursor:pointer;font-weight:600}.integrer pre{white-space:pre-wrap;word-break:break-all;background:#111;border:1px solid #262626;padding:10px;font-size:12px;border-radius:6px}
+.poeme .hors{font:600 13px system-ui,sans-serif;letter-spacing:.05em;color:var(--gris)}

@@ -1,0 +1,109 @@
+{
+ "recueil": 226,
+ "slug": "le-squelette-laboureur",
+ "titre": "Le Squelette laboureur",
+ "ordre": 95,
+ "type": "poème",
+ "section": "Tableaux parisiens",
+ "reponse_directe": "Dans Le Squelette laboureur, Baudelaire feuillette de vieilles planches d’anatomie vendues sur les quais : des écorchés et des squelettes y bêchent la terre. Il leur demande quelle moisson ils tirent et pour quel fermier. Il y voit l’emblème d’un travail sans fin : même la mort ne garantit pas le repos.",
+ "faits": [
+  [
+   "Forme",
+   "Deux parties (I et II) : 3 quatrains puis 5 quatrains, soit 32 vers"
+  ],
+  [
+   "Mètre",
+   "Octosyllabes (vers de huit syllabes)"
+  ],
+  [
+   "Rimes",
+   "Embrassées (ABBA) dans tous les quatrains"
+  ],
+  [
+   "Section",
+   "Tableaux parisiens (poème n° 9)"
+  ],
+  [
+   "Recueil",
+   "Les Fleurs du mal, édition de 1861"
+  ]
+ ],
+ "explication": [
+  {
+   "titre": "De quoi parle Le Squelette laboureur ?",
+   "texte": [
+    "Le poème part d’un objet précis, une planche d’anatomie, et en tire une vision. La partie I décrit les dessins vus sur des quais, la partie II interpelle les squelettes qui travaillent la terre."
+   ]
+  },
+  {
+   "titre": "Où Baudelaire voit-il ces squelettes (partie I, vers 1 à 12) ?",
+   "texte": [
+    "Le cadre est celui des quais, avec leurs livres d’occasion : « Dans les planches d’anatomie / Qui traînent sur ces quais poudreux / Où maint livre cadavéreux / Dort comme une antique momie ». Le livre est cadavre, puis momie : la mort déborde déjà sur les objets.",
+    "Les dessins sont beaux malgré leur sujet. La « gravité » et « le savoir d’un vieil artiste » leur ont « communiqué la Beauté ». La phrase retient son effet jusqu’au dernier vers : « On voit […] Bêchant comme des laboureurs, / Des Écorchés et des Squelettes ». La comparaison est cocasse et macabre : les morts font le travail des paysans."
+   ]
+  },
+  {
+   "titre": "Que cherchent ces squelettes en bêchant la terre (partie II, vers 13 à 32) ?",
+   "texte": [
+    "La seconde partie parle aux squelettes, appelés « Manants résignés et funèbres » puis « Forçats arrachés au charnier ». Le poète pose deux questions : « quelle moisson étrange » tirent-ils de ce terrain, et « de quel fermier » ont-ils « à remplir la grange » ? Le travail se fait pour un maître invisible.",
+    "Le poète devine ensuite un message : « Voulez-vous […] Montrer que dans la fosse même / Le sommeil promis n’est pas sûr ». Le vers 25 accuse le « Néant » d’être « traître », et le vers 26 va plus loin : « Que tout, même la Mort, nous ment ». Le dernier quatrain tourne la menace vers le « nous » : il faudra peut-être, « Dans quelque pays inconnu », « Écorcher la terre revêche » avec « notre pied sanglant et nu ». Le laboureur est une figure de l’humanité condamnée."
+   ]
+  }
+ ],
+ "procedes": [
+  {
+   "procede": "Comparaison",
+   "citation": "Dort comme une antique momie",
+   "effet": "Le livre est assimilé à un cadavre : la mort envahit les objets."
+  },
+  {
+   "procede": "Comparaison",
+   "citation": "Bêchant comme des laboureurs",
+   "effet": "Des squelettes accomplissent un travail de paysans, ce qui mêle le macabre et le grotesque."
+  },
+  {
+   "procede": "Apostrophe",
+   "citation": "Manants résignés et funèbres",
+   "effet": "Le poète s’adresse aux dessins comme à des vivants misérables."
+  },
+  {
+   "procede": "Question rhétorique",
+   "citation": "Avez-vous à remplir la grange ?",
+   "effet": "La question ne reçoit pas de réponse : elle suggère un travail sans but."
+  },
+  {
+   "procede": "Métaphore",
+   "citation": "Qu’envers nous le Néant est traître",
+   "effet": "Le néant, personnifié, trahit la promesse de repos."
+  },
+  {
+   "procede": "Gradation",
+   "citation": "Que tout, même la Mort, nous ment",
+   "effet": "Même la mort, ultime recours, ment : la déception atteint son sommet."
+  },
+  {
+   "procede": "Adverbe long",
+   "citation": "Et que sempiternellement",
+   "effet": "L’adverbe rallonge le vers et suggère la durée sans fin du travail."
+  },
+  {
+   "procede": "Hypotypose",
+   "citation": "Sous notre pied sanglant et nu",
+   "effet": "Le dernier vers dessine un corps souffrant : pied nu et ensanglanté sur la terre dure."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Que veut dire le titre Le Squelette laboureur ?",
+   "r": "Un laboureur est un homme qui travaille la terre. Le titre associe cette image à un squelette : il annonce que le travail et la souffrance ne cessent pas avec la mort."
+  },
+  {
+   "q": "Quelle est la forme du poème ?",
+   "r": "Il compte trente-deux octosyllabes en deux parties : trois quatrains puis cinq quatrains. Tous les quatrains riment ABBA, ce qui donne une impression de fermeture."
+  },
+  {
+   "q": "Qu’est-ce qu’une planche d’anatomie ?",
+   "r": "C’est une page illustrée d’un livre de médecine, qui montre le corps humain dessiné : muscles, os, écorchés. Baudelaire en trouve de vieilles sur les quais, parmi les livres d’occasion, et leur prête une vie."
+  }
+ ]
+}

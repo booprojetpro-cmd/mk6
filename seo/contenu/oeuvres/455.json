@@ -4,7 +4,7 @@
   "genre": "pièce de théâtre en trois actes et en prose (proverbe dramatique)",
   "date": "1834",
   "reponse_directe": "On ne badine pas avec l’amour est une pièce en trois actes d’Alfred de Musset publiée en 1834. Perdican, 21 ans, et sa cousine Camille, 18 ans, sortie du couvent, s’aiment mais refusent de l’avouer par orgueil. Pour se blesser, ils se servent de Rosette, une jeune paysanne, qui meurt à la fin.",
-  "resume_court": "Le baron veut marier son fils Perdican, tout juste reçu docteur, à sa nièce Camille, qui sort du couvent. Camille refuse : les religieuses lui ont appris à craindre l’amour. Blessé, Perdican courtise Rosette, la sœur de lait de Camille, et lui promet le mariage pour rendre sa cousine jalouse. Le jeu réussit trop bien : les deux cousins s’avouent leur amour dans un oratoire, Rosette les entend, pousse un cri et meurt.",
+  "resume_court": "Trois actes, un château de campagne et deux cousins qui se retrouvent après dix ans. Camille, élevée par des religieuses, repousse l’amour ; Perdican, vexé, se tourne vers une paysanne pour la rendre jalouse. Pendant que le baron, Blazius, Bridaine et dame Pluche s’agitent autour d’un mariage arrangé, les deux jeunes gens se mentent par orgueil. À la dernière scène, leur aveu mutuel, dans un oratoire, est coupé par un cri : la jeune paysanne, qui écoutait, est morte.",
   "resume": [
     "La pièce se passe dans un château de campagne et dans le village qui l’entoure. Dans l’acte I, le Chœur, formé de paysans, voit arriver deux grotesques : maître Blazius, gouverneur de Perdican, qui réclame du vin avant de parler, et dame Pluche, gouvernante de Camille, qui exige de l’eau et du vinaigre. Ils annoncent le retour des deux jeunes gens. Perdican, fils du baron, a 21 ans et revient de Paris reçu docteur. Camille, nièce du baron, a 18 ans et quitte le couvent pour recueillir le bien de sa mère. Le baron a tout prévu : il veut les marier, il a obtenu les dispenses et calcule que leur éducation lui a coûté six mille écus.",
     "La rencontre tourne mal. Camille refuse d’embrasser son cousin, puis de se promener avec lui ou d’évoquer leur enfance. Perdican, déçu, retrouve les paysans qui l’ont élevé et remarque Rosette, la sœur de lait de Camille, qu’il embrasse et invite au château. Pendant ce temps, Blazius et le curé Bridaine se dénoncent l’un l’autre comme ivrognes auprès du baron, qui ne comprend plus rien.",
@@ -159,6 +159,12 @@
       "role": "messager de Perdican",
       "description": "Le Paysan n’apparaît qu’à la fin de l’acte III, scène 2 et au début de la scène 3. Perdican l’arrête sur le chemin pour faire porter à Camille un billet de rendez-vous. Camille le croise dans le petit bois et exige qu’il lui remette la lettre au lieu de la porter au château. Il hésite, obéit, empoche sa récompense et s’en va. Ce rôle minuscule fait avancer le piège : grâce à lui, Camille se trouve à la fontaine au moment où Perdican courtise Rosette.",
       "citation": "Je m’en vais, je m’en vais."
+    },
+    {
+      "nom": "Louise",
+      "role": "religieuse, amie de Camille au couvent, jamais en scène",
+      "description": "Louise n’apparaît jamais, mais elle pèse sur la pièce. Dans l’acte II, scène 5, Camille la présente comme une sœur de trente ans, belle et noble, pairesse du parlement : son mari l’a trompée, elle a aimé un autre homme et se meurt de désespoir. Camille dit avoir passé des nuits à écouter ses malheurs, au point d’en faire les siens. Perdican lit une lettre de Camille adressée à cette sœur Louise, et c’est l’influence de cette amie, et des nonnes en général, qu’il accuse ensuite d’avoir empoisonné Camille. Louise sert d’exemple et de repoussoir : elle justifie la peur de Camille.",
+      "citation": "tous les récits de Louise, toutes les fictions de mes rêves portaient votre ressemblance"
     }
   ],
   "analyse_intro": "La pièce part d’un proverbe et le met à l’épreuve : deux jeunes gens jouent avec les mots et les sentiments, et la partie finit par un mort. Voici les questions que se posent le plus souvent les élèves, avec des réponses appuyées sur le texte.",
@@ -238,97 +244,97 @@
   "citations": [
     {
       "texte": "Puissions-nous retrouver l’enfant dans le cœur de l’homme !",
-      "chapitre": "Acte I, scène 1",
+      "chapitre": "Acte I, scène 1, le Chœur",
       "contexte": "Le Chœur répond à Blazius, qui vient de faire de Perdican un savant parfait. Les paysans, qui l’ont vu naître, souhaitent qu’il soit resté le même. Le vœu annonce un thème central : la fidélité à l’enfance, que Camille, elle, refuse dans les scènes suivantes."
     },
     {
       "texte": "L’amitié ni l’amour ne doivent recevoir que ce qu’ils peuvent rendre.",
-      "chapitre": "Acte I, scène 2",
+      "chapitre": "Acte I, scène 2, Camille",
       "contexte": "Camille refuse d’embrasser Perdican devant le baron. Sa réplique, sèche et sentencieuse, répond à la galanterie de son cousin. Elle signifie qu’elle ne donnera rien qu’elle ne pourra rendre, et fixe dès la première rencontre le ton de duel verbal entre les deux héros."
     },
     {
       "texte": "l’amour peut voler un baiser, mais non pas l’amitié.",
-      "chapitre": "Acte I, scène 2",
+      "chapitre": "Acte I, scène 2, Perdican",
       "contexte": "Perdican se retire avec élégance quand Camille recule. Il distingue amour et amitié, et place ainsi sa cousine devant le choix qu’elle refuse de faire. La formule montre un jeune homme qui manie bien les mots, comme on l’a annoncé à la scène précédente."
     },
     {
       "texte": "Je ne suis pas assez jeune pour m’amuser de mes poupées, ni assez vieille pour aimer le passé.",
-      "chapitre": "Acte I, scène 3",
+      "chapitre": "Acte I, scène 3, Camille",
       "contexte": "Camille refuse la promenade que Perdican lui propose sur les lieux de leur enfance. La construction en balance, ni trop jeune ni trop vieille, montre qu’elle se sent sans place. C’est un refus des souvenirs qui blesse Perdican, attaché au temps passé."
     },
     {
       "texte": "Je me suis élevé de quelques pieds vers le ciel, et vous vous êtes courbés de quelques pouces vers le tombeau.",
-      "chapitre": "Acte I, scène 4",
+      "chapitre": "Acte I, scène 4, Perdican",
       "contexte": "Perdican retrouve les paysans qui l’ont élevé. Le parallélisme, entre le ciel et le tombeau, les pieds et les pouces, exprime la fuite du temps en une phrase. Le jeune homme mesure ce qu’il a gagné et ce que ceux qu’il aime ont perdu."
     },
     {
       "texte": "j’avais emporté dans ma tête un océan et des forêts ; et je retrouve une goutte d’eau et des brins d’herbe.",
-      "chapitre": "Acte I, scène 4",
+      "chapitre": "Acte I, scène 4, Perdican",
       "contexte": "Perdican s’étonne devant le lavoir du village, immense dans ses souvenirs, minuscule aujourd’hui. L’opposition entre l’océan et la goutte d’eau dit la distance entre l’enfance et l’âge adulte, un thème romantique que la pièce associe à l’eau et à la fontaine."
     },
     {
       "texte": "Des mots sont des mots et des baisers sont des baisers.",
-      "chapitre": "Acte II, scène 3",
+      "chapitre": "Acte II, scène 3, Rosette",
       "contexte": "Rosette répond à Perdican, qui justifie ses baisers en se disant son frère. La paysanne, qui prétend manquer d’esprit, oppose les gestes aux discours. Elle désigne sans le savoir le danger de la pièce : les paroles des nobles l’engagent, elle, pour de vrai."
     },
     {
       "texte": "Je veux aimer, mais je ne veux pas souffrir ; je veux aimer d’un amour éternel, et faire des serments qui ne se violent pas.",
-      "chapitre": "Acte II, scène 5",
+      "chapitre": "Acte II, scène 5, Camille",
       "contexte": "À la fontaine, Camille explique pourquoi elle prend le voile, puis montre son crucifix. Elle cherche un amour sans risque, que seul Dieu peut lui garantir. La phrase résume le conflit de la pièce : Perdican lui répondra que vivre, c’est accepter d’être trompé."
     },
     {
       "texte": "Tu es une orgueilleuse ; prends garde à toi.",
-      "chapitre": "Acte II, scène 5",
+      "chapitre": "Acte II, scène 5, Perdican",
       "contexte": "Perdican réagit au discours de Camille, qui lui demande de penser à elle quand il sera seul. Il dénonce l’orgueil de celle qui croit pouvoir se tenir au-dessus de l’amour. L’avertissement annonce le dénouement, où l’orgueil sera nommé comme le vrai coupable."
     },
     {
       "texte": "Est-ce donc une monnaie que votre amour, pour qu’il puisse passer ainsi de mains en mains jusqu’à la mort ?",
-      "chapitre": "Acte II, scène 5",
+      "chapitre": "Acte II, scène 5, Camille",
       "contexte": "Camille attaque l’inconstance de Perdican, qui a eu des maîtresses dont il a oublié le nom. La métaphore de la monnaie fait de l’amour masculin une chose qui circule et s’use. Elle ajoute aussitôt qu’une pièce d’or vaut mieux, car elle garde son effigie."
     },
     {
       "texte": "Tous les hommes sont menteurs, inconstants, faux, bavards, hypocrites, orgueilleux ou lâches, méprisables et sensuels",
-      "chapitre": "Acte II, scène 5",
+      "chapitre": "Acte II, scène 5, Perdican",
       "contexte": "Début de la tirade la plus célèbre de la pièce. Perdican accumule les défauts des hommes, puis ceux des femmes, avant de retourner le tableau : l’union de ces êtres imparfaits reste sainte. Il demande à Camille de répondre cela aux religieuses du couvent."
     },
     {
       "texte": "J’ai souffert souvent, je me suis trompé quelquefois, mais j’ai aimé. C’est moi qui ai vécu, et non pas un être factice créé par mon orgueil et mon ennui.",
-      "chapitre": "Acte II, scène 5",
+      "chapitre": "Acte II, scène 5, Perdican",
       "contexte": "Fin de la tirade de Perdican, juste avant qu’il sorte. Il imagine un homme au bord de la tombe qui fait le bilan de sa vie. La gradation, souvent puis quelquefois, aboutit à un verbe simple : aimer. C’est la réponse au refus de souffrir exprimé par Camille."
     },
     {
       "texte": "Je voudrais bien savoir si je suis amoureux.",
-      "chapitre": "Acte III, scène 1",
+      "chapitre": "Acte III, scène 1, Perdican",
       "contexte": "Première phrase du monologue où Perdican pèse le pour et le contre après la scène de la fontaine. Il conclut tour à tour qu’il l’aime et qu’il ne l’aime pas. Le monologue montre un héros qui raisonne sur ses sentiments au lieu de les vivre."
     },
     {
       "texte": "Sans doute, il nous faut souvent jouer un rôle, souvent mentir ; vous voyez que je suis franche",
-      "chapitre": "Acte III, scène 6",
+      "chapitre": "Acte III, scène 6, Camille",
       "contexte": "Camille vient de rendre la bague à Perdican. Elle défend les femmes, jugées avec rigueur et forcées de tromper par le monde. Le paradoxe d’une franchise qui avoue le mensonge prépare le piège : elle va prouver à Perdican que lui aussi ment."
     },
     {
       "texte": "tu m’aimes, entends-tu ; mais tu épouseras cette fille, ou tu n’es qu’un lâche !",
-      "chapitre": "Acte III, scène 6",
+      "chapitre": "Acte III, scène 6, Camille",
       "contexte": "Camille vient de montrer Rosette évanouie. Passant au tutoiement, elle accuse Perdican de s’être servi de l’enfant pour la blesser, elle. Elle gagne la partie mais pousse son cousin à un mariage de défi, ce qui précipite la catastrophe."
     },
     {
       "texte": "Le plaisir des disputes, c’est de faire la paix.",
-      "chapitre": "Acte III, scène 6",
+      "chapitre": "Acte III, scène 6, Perdican",
       "contexte": "Perdican répond à Camille, qui dit aimer la discussion. La maxime rappelle l’esprit des comédies galantes, où les querelles d’amoureux finissent en réconciliation. Ici, la paix arrivera trop tard, au prix de la mort de Rosette."
     },
     {
       "texte": "Orgueil, le plus fatal des conseillers humains, qu’es-tu venu faire entre cette fille et moi ?",
-      "chapitre": "Acte III, scène 8",
+      "chapitre": "Acte III, scène 8, Perdican",
       "contexte": "Perdican entre dans l’oratoire où Camille prie. Il personnifie l’orgueil et lui adresse une question indignée. C’est l’explication que la pièce donne de son propre drame : les deux héros s’aimaient, mais l’amour-propre s’est placé entre eux."
     },
     {
       "texte": "Insensés que nous sommes ! nous nous aimons.",
-      "chapitre": "Acte III, scène 8",
+      "chapitre": "Acte III, scène 8, Perdican",
       "contexte": "L’aveu tant attendu arrive enfin, sous forme d’exclamation. Le mot insensés juge tout ce qui précède : les billets, la bague, la vengeance. Perdican répète la phrase à la fin de sa tirade, ce qui encadre l’aveu et lui donne une force de refrain."
     },
     {
       "texte": "Elle est morte. Adieu, Perdican !",
-      "chapitre": "Acte III, scène 8",
+      "chapitre": "Acte III, scène 8, Camille",
       "contexte": "Dernière réplique de la pièce, prononcée par Camille après la mort de Rosette. Deux phrases brèves, sans commentaire. La mort de l’innocente rend le mariage impossible : l’adieu sépare les cousins au moment même où ils venaient de s’avouer leur amour."
     }
   ],
@@ -336,13 +342,13 @@
     {
       "slug": "acte-1-scene-1",
       "titre": "Acte I, scène 1 : l’arrivée de Blazius et de dame Pluche",
-      "extrait": "Le Chœur\nDoucement bercé sur sa mule fringante, messer Blazius s’avance dans les bleuets fleuris, vêtu de neuf, l’écritoire au côté. Comme un poupon sur l’oreiller, il se ballotte sur son ventre rebondi, et, les yeux à demi fermés, il marmotte un Pater noster dans son triple menton. Salut, maître Blazius ; vous arrivez au temps de la vendange, pareil à une amphore antique.\nMaître Blazius\nQue ceux qui veulent apprendre une nouvelle d’importance m’apportent ici premièrement un verre de vin frais.\nLe Chœur\nVoilà notre plus grande écuelle ; buvez, maître Blazius ; le vin est bon, vous parlerez après.\nMaître Blazius\nVous saurez, mes enfants, que le jeune Perdican, fils de notre seigneur, vient d’atteindre à sa majorité, et qu’il est reçu docteur à Paris. Il revient aujourd’hui même au château, la bouche toute pleine de façons de parler si belles et si fleuries, qu’on ne sait que lui répondre les trois quarts du temps. Toute sa gracieuse personne est un livre d’or ; il ne voit pas un brin d’herbe à terre, qu’il ne vous dise comment cela s’appelle en latin ; et quand il fait du vent ou qu’il pleut, il vous dit tout clairement pourquoi. Vous ouvrirez des yeux grands comme la porte que voilà, de le voir dérouler un des parchemins qu’il a coloriés d’encres de toutes couleurs, de ses propres mains et sans en rien dire à personne. Enfin c’est un diamant fin des pieds à la tête, et voilà ce que je viens annoncer à M. le baron. Vous sentez que cela me fait quelque honneur, à moi, qui suis son gouverneur depuis l’âge de quatre ans ; ainsi donc, mes bons amis, apportez une chaise, que je descende un peu de cette mule-ci sans me casser le cou ; la bête est tant soit peu rétive, et je ne serais pas fâché de boire encore une gorgée avant d’entrer.\nLe Chœur\nBuvez, maître Blazius, et reprenez vos esprits. Nous avons vu naître le petit Perdican, et il n’était pas besoin, du moment qu’il arrive, de nous en dire si long. Puissions-nous retrouver l’enfant dans le cœur de l’homme !\n[…]\nLe Chœur\nDurement cahotée sur son âne essoufflé, dame Pluche gravit la colline ; son écuyer transi gourdine à tour de bras le pauvre animal, qui hoche la tête, un chardon entre les dents. Ses longues jambes maigres trépignent de colère, tandis que de ses mains osseuses elle égratigne son chapelet. Bonjour donc, dame Pluche ; vous arrivez comme la fièvre, avec le vent qui fait jaunir les bois.",
-      "situation": "C’est la première scène de la pièce, sur une place devant le château. Aucun des deux héros n’est encore présent : ce sont leurs éducateurs qui arrivent, accueillis par le Chœur, un groupe de paysans. La scène d’exposition donne les informations utiles (l’extrait annonce le retour de Perdican, docteur à 21 ans ; la suite de la scène, avec dame Pluche, annoncera celui de Camille, qui sort du couvent) tout en installant le registre comique des deux premiers actes.",
+      "extrait": "Le Chœur\nDoucement bercé sur sa mule fringante, messer Blazius s’avance dans les bleuets fleuris, vêtu de neuf, l’écritoire au côté.\nComme un poupon sur l’oreiller, il se ballotte sur son ventre rebondi, et, les yeux à demi fermés, il marmotte un Pater noster dans son triple menton.\nSalut, maître Blazius ; vous arrivez au temps de la vendange, pareil à une amphore antique.\nMaître Blazius\nQue ceux qui veulent apprendre une nouvelle d’importance m’apportent ici premièrement un verre de vin frais.\nLe Chœur\nVoilà notre plus grande écuelle ; buvez, maître Blazius ; le vin est bon, vous parlerez après.\nMaître Blazius\nVous saurez, mes enfants, que le jeune Perdican, fils de notre seigneur, vient d’atteindre à sa majorité, et qu’il est reçu docteur à Paris.\nIl revient aujourd’hui même au château, la bouche toute pleine de façons de parler si belles et si fleuries, qu’on ne sait que lui répondre les trois quarts du temps.\nToute sa gracieuse personne est un livre d’or ; il ne voit pas un brin d’herbe à terre, qu’il ne vous dise comment cela s’appelle en latin ; et quand il fait du vent ou qu’il pleut, il vous dit tout clairement pourquoi.\nVous ouvrirez des yeux grands comme la porte que voilà, de le voir dérouler un des parchemins qu’il a coloriés d’encres de toutes couleurs, de ses propres mains et sans en rien dire à personne.\nEnfin c’est un diamant fin des pieds à la tête, et voilà ce que je viens annoncer à M. le baron.\nVous sentez que cela me fait quelque honneur, à moi, qui suis son gouverneur depuis l’âge de quatre ans ; ainsi donc, mes bons amis, apportez une chaise, que je descende un peu de cette mule-ci sans me casser le cou ; la bête est tant soit peu rétive, et je ne serais pas fâché de boire encore une gorgée avant d’entrer.\nLe Chœur\nBuvez, maître Blazius, et reprenez vos esprits.\nNous avons vu naître le petit Perdican, et il n’était pas besoin, du moment qu’il arrive, de nous en dire si long.\nPuissions-nous retrouver l’enfant dans le cœur de l’homme !\n[…]\nLe Chœur\nDurement cahotée sur son âne essoufflé, dame Pluche gravit la colline ; son écuyer transi gourdine à tour de bras le pauvre animal, qui hoche la tête, un chardon entre les dents.\nSes longues jambes maigres trépignent de colère, tandis que de ses mains osseuses elle égratigne son chapelet.\nBonjour donc, dame Pluche ; vous arrivez comme la fièvre, avec le vent qui fait jaunir les bois.",
+      "situation": "Première scène de la pièce, qui se passe sur une place devant le château. Ni Perdican ni Camille ne sont là : leurs éducateurs arrivent, accueillis par le Chœur, un groupe de paysans. L’extrait montre l’arrivée de maître Blazius, qui vient annoncer que Perdican, devenu majeur, est reçu docteur à Paris, puis, après une coupure, celle de dame Pluche. Le ton est déjà comique.",
       "problematique": "Comment cette scène d’exposition présente-t-elle les héros à travers le regard déformant de leurs éducateurs, tout en annonçant les enjeux de la pièce ?",
       "mouvements": [
         {
           "titre": "Un portrait burlesque de Blazius",
-          "lignes": "Du début à « vous parlerez après »",
+          "lignes": "l. 1 à 5 (du début à « vous parlerez après »)",
           "analyse": [
             "La pièce s’ouvre sur une convention inattendue : un Chœur, comme dans la tragédie grecque. Mais ce Chœur est formé de paysans et il ne chante pas la grandeur des héros. Il décrit un gros prêtre sur une mule. Le contraste entre la forme noble et le sujet trivial crée un effet burlesque dès la première réplique.",
             "Le portrait multiplie les détails physiques dégradants. Blazius a un « ventre rebondi » et un « triple menton » ; il se « ballotte » sur sa monture. La comparaison « Comme un poupon sur l’oreiller » le réduit à un bébé repu. Le cadre est pourtant poétique, avec « les bleuets fleuris » et le rythme ample de la phrase. Musset joue sur cet écart entre un décor pastoral et un personnage grotesque. Même la prière est ridiculisée : Blazius « marmotte un Pater noster dans son triple menton », la piété se perd dans la graisse.",
@@ -351,7 +357,7 @@
         },
         {
           "titre": "L’annonce de Blazius : Perdican vu par son gouverneur",
-          "lignes": "De « Vous saurez, mes enfants » à « avant d’entrer »",
+          "lignes": "l. 6 à 11 (de « Vous saurez, mes enfants » à « avant d’entrer »)",
           "analyse": [
             "La longue réplique de Blazius remplit la fonction d’exposition. Elle donne l’identité du héros, « fils de notre seigneur », son âge, puisqu’il vient d’atteindre sa majorité, et son statut : il est « reçu docteur à Paris ». Le lecteur apprend aussi que Perdican revient « aujourd’hui même » : l’action commence au moment du retour, ce qui crée l’attente.",
             "Mais le portrait est entièrement hyperbolique. Perdican a « la bouche toute pleine de façons de parler si belles et si fleuries » qu’on ne sait que répondre. Les métaphores précieuses s’accumulent : « Toute sa gracieuse personne est un livre d’or », « c’est un diamant fin des pieds à la tête ». L’éloge du savoir devient comique par ses exemples : nommer en latin chaque brin d’herbe, expliquer pourquoi il pleut. Ce savoir paraît déjà inutile. Le détail compte pour la suite : Perdican sera un personnage qui parle bien, et la parole sera son arme comme son piège.",
@@ -360,7 +366,7 @@
         },
         {
           "titre": "Le vœu du Chœur et le portrait de dame Pluche",
-          "lignes": "De « Buvez, maître Blazius, et reprenez vos esprits » à la fin",
+          "lignes": "l. 12 à 18 (de « Buvez, maître Blazius, et reprenez vos esprits » à la fin)",
           "analyse": [
             "Le Chœur répond avec bon sens. « Nous avons vu naître le petit Perdican » : les paysans opposent leur expérience directe au discours enflé du gouverneur, et jugent inutile d’en dire si long. Leur vœu final change de ton : « Puissions-nous retrouver l’enfant dans le cœur de l’homme ! » Le subjonctif de souhait et l’antithèse entre l’enfant et l’homme posent une question sérieuse au milieu de la farce. Le savoir parisien a-t-il changé Perdican ? Cette question du rapport à l’enfance traverse la pièce : Perdican y restera attaché, Camille la rejettera.",
             "Le second portrait est construit en parallèle exact du premier, ce qui accentue le comique de répétition. À la mule fringante répond l’« âne essoufflé » ; au doux bercement, la marche « durement cahotée ». Mais là où Blazius était rond, dame Pluche est sèche : « longues jambes maigres », « mains osseuses ». Elle aussi est une dévote ridicule, puisqu’elle « égratigne son chapelet » au lieu de le prier. Le verbe dit sa nervosité et son agressivité.",
@@ -371,18 +377,25 @@
       "conclusion": [
         "Cette scène d’exposition présente les héros de manière indirecte, par la bouche de leurs gouverneurs, et installe un registre burlesque fait de portraits parallèles, d’hyperboles et de chutes triviales. Elle donne pourtant les informations essentielles et glisse, dans le vœu du Chœur, l’un des thèmes graves de la pièce : la fidélité à l’enfance.",
         "Le Chœur, convention de la tragédie antique, est ici réduit à un groupe de villageois moqueurs. On peut rapprocher cette ouverture du dénouement de l’acte III, scène 8, où plus personne ne rit : la pièce passe de la farce au drame, comme le proverbe du titre le laissait prévoir."
+      ],
+      "grammaire": [
+        "Question : analysez la phrase « Que ceux qui veulent apprendre une nouvelle d’importance m’apportent ici premièrement un verre de vin frais. » (l. 4).",
+        "Réponse : la phrase commence par « Que » suivi d’un verbe au subjonctif présent, « m’apportent » : c’est une proposition indépendante dont le subjonctif exprime un ordre à la troisième personne. Son sujet, « ceux », est complété par la proposition subordonnée relative « qui veulent apprendre une nouvelle d’importance » ; le pronom relatif « qui » est sujet de « veulent » et reprend « ceux ». Dans la principale, « m’ » est complément d’objet second, « un verre de vin frais » complément d’objet direct et « premièrement » un adverbe d’ordre. Effet : Blazius, qui se croit porteur d’une grande nouvelle, parle en maître et place la boisson avant l’information, ce qui est comique."
+      ],
+      "ouverture": [
+        "Dans l’Antigone de Sophocle, le chœur est formé de vieillards de Thèbes qui commentent l’action. Musset garde ce personnage collectif de la tragédie grecque, mais il en change le ton : ce sont des paysans qui boivent avec Blazius, se moquent des arrivants et disent le bon sens du village. Ce détournement burlesque annonce une pièce qui mêle comédie et drame."
       ]
     },
     {
       "slug": "acte-2-scene-5",
       "titre": "Acte II, scène 5 : la tirade « Tous les hommes sont menteurs »",
-      "extrait": "Perdican\nSais-tu ce que c’est que des nonnes, malheureuse fille ? Elles qui te représentent l’amour des hommes comme un mensonge, savent-elles qu’il y a pis encore, le mensonge de l’amour divin ? Savent-elles que c’est un crime qu’elles font, de venir chuchoter à une vierge des paroles de femme ? Ah ! comme elles t’ont fait la leçon ! Comme j’avais prévu tout cela quand tu t’es arrêtée devant le portrait de notre vieille tante ! Tu voulais partir sans me serrer la main ; tu ne voulais revoir ni ce bois, ni cette pauvre petite fontaine qui nous regarde tout en larmes ; tu reniais les jours de ton enfance, et le masque de plâtre que les nonnes t’ont plaqué sur les joues, me refusait un baiser de frère ; mais ton cœur a battu ; il a oublié sa leçon, lui qui ne sait pas lire, et tu es revenue t’asseoir sur l’herbe où nous voilà. Eh bien ! Camille, ces femmes ont bien parlé ; elles t’ont mise dans le vrai chemin ; il pourra m’en coûter le bonheur de ma vie ; mais dis-leur cela de ma part : le ciel n’est pas pour elles.\nCamille\nNi pour moi, n’est-ce pas ?\nPerdican\nAdieu, Camille, retourne à ton couvent, et lorsqu’on te fera de ces récits hideux qui t’ont empoisonnée, réponds ce que je vais te dire : Tous les hommes sont menteurs, inconstants, faux, bavards, hypocrites, orgueilleux ou lâches, méprisables et sensuels ; toutes les femmes sont perfides, artificieuses, vaniteuses, curieuses et dépravées ; le monde n’est qu’un égout sans fond où les phoques les plus informes rampent et se tordent sur des montagnes de fange ; mais il y a au monde une chose sainte et sublime, c’est l’union de deux de ces êtres si imparfaits et si affreux. On est souvent trompé en amour, souvent blessé et souvent malheureux ; mais on aime, et quand on est sur le bord de sa tombe, on se retourne pour regarder en arrière, et on se dit : J’ai souffert souvent, je me suis trompé quelquefois, mais j’ai aimé. C’est moi qui ai vécu, et non pas un être factice créé par mon orgueil et mon ennui.",
+      "extrait": "Perdican\nSais-tu ce que c’est que des nonnes, malheureuse fille ?\nElles qui te représentent l’amour des hommes comme un mensonge, savent-elles qu’il y a pis encore, le mensonge de l’amour divin ?\nSavent-elles que c’est un crime qu’elles font, de venir chuchoter à une vierge des paroles de femme ?\nAh ! comme elles t’ont fait la leçon !\nComme j’avais prévu tout cela quand tu t’es arrêtée devant le portrait de notre vieille tante !\nTu voulais partir sans me serrer la main ; tu ne voulais revoir ni ce bois, ni cette pauvre petite fontaine qui nous regarde tout en larmes ; tu reniais les jours de ton enfance, et le masque de plâtre que les nonnes t’ont plaqué sur les joues, me refusait un baiser de frère ; mais ton cœur a battu ; il a oublié sa leçon, lui qui ne sait pas lire, et tu es revenue t’asseoir sur l’herbe où nous voilà.\nEh bien ! Camille, ces femmes ont bien parlé ; elles t’ont mise dans le vrai chemin ; il pourra m’en coûter le bonheur de ma vie ; mais dis-leur cela de ma part : le ciel n’est pas pour elles.\nCamille\nNi pour moi, n’est-ce pas ?\nPerdican\nAdieu, Camille, retourne à ton couvent, et lorsqu’on te fera de ces récits hideux qui t’ont empoisonnée, réponds ce que je vais te dire : Tous les hommes sont menteurs, inconstants, faux, bavards, hypocrites, orgueilleux ou lâches, méprisables et sensuels ; toutes les femmes sont perfides, artificieuses, vaniteuses, curieuses et dépravées ; le monde n’est qu’un égout sans fond où les phoques les plus informes rampent et se tordent sur des montagnes de fange ;\nmais il y a au monde une chose sainte et sublime, c’est l’union de deux de ces êtres si imparfaits et si affreux.\nOn est souvent trompé en amour, souvent blessé et souvent malheureux ; mais on aime, et quand on est sur le bord de sa tombe, on se retourne pour regarder en arrière, et on se dit : J’ai souffert souvent, je me suis trompé quelquefois, mais j’ai aimé.\nC’est moi qui ai vécu, et non pas un être factice créé par mon orgueil et mon ennui.",
       "situation": "Fin de l’acte II. Camille a donné rendez-vous à Perdican à la fontaine, lieu de leurs jeux d’enfants. Elle lui a annoncé qu’elle allait prendre le voile, l’a interrogé sur ses maîtresses et lui a raconté l’histoire de Louise, religieuse trompée par son mari. Elle a montré son crucifix comme son seul amant et attaqué l’inconstance des hommes. Perdican, accusé, répond par deux longues répliques avant de quitter la scène.",
       "problematique": "Comment Perdican transforme-t-il une attaque contre le couvent en un éloge paradoxal de l’amour humain ?",
       "mouvements": [
         {
           "titre": "Un réquisitoire contre les nonnes",
-          "lignes": "De « Sais-tu ce que c’est que des nonnes » à « le ciel n’est pas pour elles »",
+          "lignes": "l. 1 à 7 (de « Sais-tu ce que c’est que des nonnes » à « le ciel n’est pas pour elles »)",
           "analyse": [
             "Perdican ouvre par une question oratoire : « Sais-tu ce que c’est que des nonnes, malheureuse fille ? » Il n’attend pas de réponse : il passe à l’offensive. Les questions rhétoriques s’enchaînent, avec l’anaphore de « Savent-elles », et construisent un véritable réquisitoire. Le renversement est audacieux : les religieuses dénoncent l’amour humain comme un mensonge, mais il y a selon lui « pis encore, le mensonge de l’amour divin ». Le jeune docteur, qui a dit plus tôt ne pas croire à la vie immortelle, retourne contre le couvent son propre vocabulaire. Il va jusqu’au mot « crime » pour désigner l’influence des nonnes sur une vierge.",
             "Les exclamations marquent ensuite le passage de l’argument à l’émotion : « Ah ! comme elles t’ont fait la leçon ! » Perdican relit toute la pièce depuis le début. Il rappelle le portrait de la grand-tante religieuse devant lequel Camille s’est arrêtée à l’acte I, scène 2, son refus de lui serrer la main, son refus de revoir les lieux de l’enfance. La fontaine est personnifiée, elle « nous regarde tout en larmes », et se met du côté des souvenirs.",
@@ -391,7 +404,7 @@
         },
         {
           "titre": "Un tableau noir de l’humanité",
-          "lignes": "De « Ni pour moi, n’est-ce pas ? » à « montagnes de fange »",
+          "lignes": "l. 8 à 9 (de « Ni pour moi, n’est-ce pas ? » à « montagnes de fange »)",
           "analyse": [
             "La courte réplique de Camille, « Ni pour moi, n’est-ce pas ? », relance le duel. Elle se sent visée et provoque Perdican. Celui-ci répond par un congé solennel : « Adieu, Camille, retourne à ton couvent ». Il ne cherche plus à la retenir ; il lui donne une leçon à rapporter, en reprenant ironiquement la démarche des nonnes. Les « récits hideux qui t’ont empoisonnée » désignent l’histoire de Louise : Perdican oppose son propre récit à celui des religieuses.",
             "La tirade commence par deux accumulations d’adjectifs péjoratifs. Pour les hommes : « menteurs, inconstants, faux, bavards, hypocrites, orgueilleux ou lâches, méprisables et sensuels ». Pour les femmes : « perfides, artificieuses, vaniteuses, curieuses et dépravées ». Le rythme est implacable, la liste semble ne jamais finir. Le parallélisme entre les deux sexes compte : Perdican ne fait pas le procès des seules femmes, il condamne tout le genre humain. Il accorde même à Camille ce qu’elle lui reprochait, l’inconstance des hommes. Le mot « orgueilleux » figure dans la liste : il annonce le défaut qui perdra les deux héros.",
@@ -400,7 +413,7 @@
         },
         {
           "titre": "Le renversement : l’amour, seule chose sainte",
-          "lignes": "De « mais il y a au monde une chose sainte et sublime » à la fin",
+          "lignes": "l. 10 à 12 (de « mais il y a au monde une chose sainte et sublime » à la fin)",
           "analyse": [
             "Tout bascule sur la conjonction « mais ». Après l’égout, « une chose sainte et sublime », formule qui emprunte au vocabulaire religieux pour l’appliquer à l’amour humain. Le paradoxe est assumé : cette chose sainte est « l’union de deux de ces êtres si imparfaits et si affreux ». L’amour ne suppose pas des êtres parfaits ; il est sacré justement parce qu’il unit des êtres qui ne le sont pas. Perdican répond ainsi à Camille, qui voulait un amour sans défaut et des serments qui ne se violent pas.",
             "La phrase suivante reprend le mouvement en le simplifiant. Le pronom « On » généralise : chacun peut s’y reconnaître. La répétition de « souvent » (trompé, blessé, malheureux) concède tous les risques. Le second « mais » renverse encore : « mais on aime ». Deux mots suffisent à contrebalancer toute la liste. Puis Perdican imagine un homme « sur le bord de sa tombe » qui se retourne et fait le bilan de sa vie.",
@@ -411,18 +424,25 @@
       "conclusion": [
         "Dans ces deux répliques, Perdican passe d’un réquisitoire contre l’éducation du couvent à une profession de foi : l’amour vaut d’être vécu malgré la souffrance, parce qu’il est la seule preuve qu’on a réellement vécu. La rhétorique est éclatante : questions oratoires, accumulations, hyperbole de l’égout, renversement par la conjonction mais.",
         "Cette leçon, Perdican sera le premier à la trahir à l’acte III, quand l’orgueil le poussera à se venger avec Rosette. La tirade dialogue avec la prière de l’acte III, scène 8, où il apostrophera l’orgueil comme le plus fatal des conseillers humains."
+      ],
+      "grammaire": [
+        "Question : analysez la phrase « Savent-elles que c’est un crime qu’elles font, de venir chuchoter à une vierge des paroles de femme ? » (l. 3).",
+        "Réponse : c’est une interrogation totale, qui attend oui ou non, avec inversion du sujet pronominal : « Savent-elles ». Le verbe « Savent » a pour sujet « elles », les nonnes, et pour complément la proposition subordonnée complétive « que c’est un crime qu’elles font ». Dans celle-ci, « qu’elles font » est une relative dont le pronom « qu’ » est complément d’objet direct de « font » et reprend « un crime ». Le groupe infinitif « de venir chuchoter à une vierge des paroles de femme » précise ce crime. La question est rhétorique : Perdican connaît la réponse et accuse. Le mot « crime » renverse l’accusation : ce sont les religieuses qui, selon lui, corrompent Camille."
+      ],
+      "ouverture": [
+        "Les Caprices de Marianne (1833), autre pièce de Musset, repose aussi sur le refus d’aimer et se termine par la mort de Coelio. Dans Le Jeu de l’amour et du hasard (1730), Marivaux montre au contraire Silvia, qui craint le mariage, arriver à l’aveu sans catastrophe. Chez Musset, la tirade de Perdican fait de l’amour une chose sainte malgré la laideur des hommes."
       ]
     },
     {
       "slug": "scene-finale",
       "titre": "Acte III, scène 8 : la scène finale dans l’oratoire",
-      "extrait": "M’avez-vous abandonnée, ô mon Dieu ? Vous le savez, lorsque je suis venue, j’avais juré de vous être fidèle ; quand j’ai refusé de devenir l’épouse d’un autre que vous, j’ai cru parler sincèrement devant vous et ma conscience, vous le savez, mon père ; ne voulez-vous donc plus de moi ? Oh ! pourquoi faites-vous mentir la vérité elle-même ? Pourquoi suis-je si faible ? Ah ! malheureuse, je ne puis plus prier !\n(Entre Perdican.)\nPerdican\nOrgueil, le plus fatal des conseillers humains, qu’es-tu venu faire entre cette fille et moi ? La voilà pâle et effrayée, qui presse sur les dalles insensibles son cœur et son visage. Elle aurait pu m’aimer, et nous étions nés l’un pour l’autre ; qu’es-tu venu faire sur nos lèvres, orgueil, lorsque nos mains allaient se joindre ?\nCamille\nQui m’a suivie ? Qui parle sous cette voûte ? Est-ce toi, Perdican ?\nPerdican\nInsensés que nous sommes ! nous nous aimons. Quel songe avons-nous fait, Camille ? Quelles vaines paroles, quelles misérables folies ont passé comme un vent funeste entre nous deux ? Lequel de nous a voulu tromper l’autre ? Hélas ! cette vie est elle-même un si pénible rêve ! pourquoi encore y mêler les nôtres ? Ô mon Dieu ! le bonheur est une perle si rare dans cet océan d’ici-bas ! Tu nous l’avais donné, pêcheur céleste, tu l’avais tiré pour nous des profondeurs de l’abîme, cet inestimable joyau ; et nous, comme des enfants gâtés que nous sommes, nous en avons fait un jouet. Le vert sentier qui nous amenait l’un vers l’autre avait une pente si douce, il était entouré de buissons si fleuris, il se perdait dans un si tranquille horizon ! Il a bien fallu que la vanité, le bavardage et la colère vinssent jeter leurs rochers informes sur cette route céleste, qui nous aurait conduits à toi dans un baiser ! Il a bien fallu que nous nous fissions du mal, car nous sommes des hommes. Ô insensés ! nous nous aimons.\n(Il la prend dans ses bras.)\nCamille\nOui, nous nous aimons, Perdican ; laisse-moi le sentir sur ton cœur. Ce Dieu qui nous regarde ne s’en offensera pas ; il veut bien que je t’aime ; il y a quinze ans qu’il le sait.\nPerdican\nChère créature, tu es à moi !\n(Il l’embrasse ; on entend un grand cri derrière l’autel.)\n[…]\nPerdican\nNon, en vérité, je n’entrerai pas ; je sens un froid mortel qui me paralyse. Vas-y, Camille, et tâche de la ramener. (Camille sort.) Je vous en supplie, mon Dieu ! ne faites pas de moi un meurtrier ! Vous voyez ce qui se passe ; nous sommes deux enfants insensés, et nous avons joué avec la vie et la mort ; mais notre cœur est pur ; ne tuez pas Rosette, Dieu juste ! Je lui trouverai un mari, je réparerai ma faute, elle est jeune, elle sera heureuse ; ne faites pas cela, ô Dieu ! vous pouvez bénir encore quatre de vos enfants. Eh bien ! Camille, qu’y a-t-il ?\n(Camille rentre.)\nCamille\nElle est morte. Adieu, Perdican !",
+      "extrait": "M’avez-vous abandonnée, ô mon Dieu ?\nVous le savez, lorsque je suis venue, j’avais juré de vous être fidèle ; quand j’ai refusé de devenir l’épouse d’un autre que vous, j’ai cru parler sincèrement devant vous et ma conscience, vous le savez, mon père ; ne voulez-vous donc plus de moi ?\nOh ! pourquoi faites-vous mentir la vérité elle-même ?\nPourquoi suis-je si faible ?\nAh ! malheureuse, je ne puis plus prier !\n(Entre Perdican.)\nPerdican\nOrgueil, le plus fatal des conseillers humains, qu’es-tu venu faire entre cette fille et moi ?\nLa voilà pâle et effrayée, qui presse sur les dalles insensibles son cœur et son visage.\nElle aurait pu m’aimer, et nous étions nés l’un pour l’autre ; qu’es-tu venu faire sur nos lèvres, orgueil, lorsque nos mains allaient se joindre ?\nCamille\nQui m’a suivie ?\nQui parle sous cette voûte ?\nEst-ce toi, Perdican ?\nPerdican\nInsensés que nous sommes ! nous nous aimons.\nQuel songe avons-nous fait, Camille ?\nQuelles vaines paroles, quelles misérables folies ont passé comme un vent funeste entre nous deux ?\nLequel de nous a voulu tromper l’autre ?\nHélas ! cette vie est elle-même un si pénible rêve ! pourquoi encore y mêler les nôtres ?\nÔ mon Dieu ! le bonheur est une perle si rare dans cet océan d’ici-bas !\nTu nous l’avais donné, pêcheur céleste, tu l’avais tiré pour nous des profondeurs de l’abîme, cet inestimable joyau ; et nous, comme des enfants gâtés que nous sommes, nous en avons fait un jouet.\nLe vert sentier qui nous amenait l’un vers l’autre avait une pente si douce, il était entouré de buissons si fleuris, il se perdait dans un si tranquille horizon !\nIl a bien fallu que la vanité, le bavardage et la colère vinssent jeter leurs rochers informes sur cette route céleste, qui nous aurait conduits à toi dans un baiser !\nIl a bien fallu que nous nous fissions du mal, car nous sommes des hommes.\nÔ insensés ! nous nous aimons.\n(Il la prend dans ses bras.)\nCamille\nOui, nous nous aimons, Perdican ; laisse-moi le sentir sur ton cœur.\nCe Dieu qui nous regarde ne s’en offensera pas ; il veut bien que je t’aime ; il y a quinze ans qu’il le sait.\nPerdican\nChère créature, tu es à moi !\n(Il l’embrasse ; on entend un grand cri derrière l’autel.)\n[…]\nPerdican\nNon, en vérité, je n’entrerai pas ; je sens un froid mortel qui me paralyse.\nVas-y, Camille, et tâche de la ramener.\n(Camille sort.) Je vous en supplie, mon Dieu ! ne faites pas de moi un meurtrier !\nVous voyez ce qui se passe ; nous sommes deux enfants insensés, et nous avons joué avec la vie et la mort ; mais notre cœur est pur ; ne tuez pas Rosette, Dieu juste !\nJe lui trouverai un mari, je réparerai ma faute, elle est jeune, elle sera heureuse ; ne faites pas cela, ô Dieu ! vous pouvez bénir encore quatre de vos enfants.\nEh bien ! Camille, qu’y a-t-il ?\n(Camille rentre.)\nCamille\nElle est morte. Adieu, Perdican !",
       "situation": "Dernière scène de la pièce. Camille a obligé Perdican à promettre d’épouser Rosette ; il a accepté par défi. Rosette, moquée au village, a voulu rendre le collier. Bouleversée de voir Perdican emmener la jeune fille, Camille l’a fait rappeler puis s’est enfuie. Elle se réfugie dans un oratoire, lieu de prière qui rappelle sa vocation religieuse. Perdican l’y suit, et Rosette, sans qu’ils le sachent, les a suivis aussi.",
       "problematique": "Comment la scène finale fait-elle basculer l’aveu amoureux tant attendu dans la tragédie ?",
       "mouvements": [
         {
           "titre": "La prière de Camille et l’apostrophe à l’orgueil",
-          "lignes": "Du début à « lorsque nos mains allaient se joindre ? »",
+          "lignes": "l. 1 à 8 (du début à « lorsque nos mains allaient se joindre ? »)",
           "analyse": [
             "La scène s’ouvre sur un monologue de prière. Camille se jette au pied de l’autel et interroge Dieu : « M’avez-vous abandonnée, ô mon Dieu ? » La question rappelle la plainte du Christ sur la croix et donne au trouble de la jeune fille une dimension spirituelle. Elle plaide sa bonne foi, avec la répétition de « vous le savez » : elle avait juré d’être fidèle à Dieu et croyait parler sincèrement en refusant Perdican. Mais son cœur l’a démentie.",
             "La formule « pourquoi faites-vous mentir la vérité elle-même ? » est paradoxale. Ce qu’elle croyait vrai, sa vocation, se révèle faux, et elle ne comprend plus ce qui lui arrive. Les phrases raccourcissent, les exclamations se multiplient. La dernière, « je ne puis plus prier ! », marque l’échec du refuge religieux : celle qui avait choisi Dieu pour amant ne peut plus lui parler. Le couvent ne la protège plus de l’amour.",
@@ -431,7 +451,7 @@
         },
         {
           "titre": "L’aveu enfin partagé",
-          "lignes": "De « Insensés que nous sommes ! » à « tu es à moi ! »",
+          "lignes": "l. 9 à 26 (la question de Camille, puis de « Insensés que nous sommes ! » à « tu es à moi ! »)",
           "analyse": [
             "L’aveu tient en trois mots : « nous nous aimons ». Il est encadré par le mot insensés, au début et à la fin de la tirade, comme un refrain. Le pronom « nous » remplace enfin l’affrontement du je et du vous qui structurait leurs dialogues. Perdican juge alors toute l’intrigue : des « vaines paroles », de « misérables folies », un « vent funeste ». Ces paroles vaines désignent les billets, la lettre, les déclarations faites à Rosette pour être entendues. La question « Lequel de nous a voulu tromper l’autre ? » reste sans réponse, car tous deux ont trompé.",
             "La tirade développe ensuite une métaphore filée lyrique. Le bonheur est « une perle si rare dans cet océan d’ici-bas », Dieu est un « pêcheur céleste » qui l’a tirée de l’abîme pour eux. Les deux jeunes gens en ont fait « un jouet », « comme des enfants gâtés ». Le titre de la pièce se trouve presque reformulé : ils ont badiné avec ce qu’il fallait respecter. Puis vient l’image du « vert sentier », à la pente douce, bordé de buissons fleuris, qui rappelle les sentiers de l’enfance évoqués à l’acte I. La « vanité, le bavardage et la colère » y ont jeté « leurs rochers informes ». Le rythme ternaire nomme les fautes : le bavardage, c’est-à-dire l’abus de la parole, en fait partie.",
@@ -440,7 +460,7 @@
         },
         {
           "titre": "Le cri et la mort de Rosette",
-          "lignes": "De la didascalie du cri à la fin",
+          "lignes": "l. 27 à 36 (de la didascalie du cri à la fin)",
           "analyse": [
             "La didascalie interrompt le baiser : « on entend un grand cri derrière l’autel ». Le coup de théâtre est sonore, invisible : Rosette n’apparaît pas. Perdican réagit aussitôt par des sensations physiques, un « froid mortel » qui le paralyse ; juste avant, dans la partie coupée, il disait sentir ses mains couvertes de sang. Il refuse d’entrer dans la galerie. Le héros si éloquent est incapable d’agir et envoie Camille à sa place.",
             "Resté seul, il prie à son tour, comme Camille au début de la scène, ce qui crée une symétrie. Ses phrases sont des impératifs et des supplications : « ne faites pas de moi un meurtrier ! », « ne tuez pas Rosette, Dieu juste ! ». Il formule la morale de la pièce : « nous sommes deux enfants insensés, et nous avons joué avec la vie et la mort ». Le verbe jouer rappelle le badinage du titre. Il tente un marchandage avec Dieu : il trouvera un mari à Rosette, il réparera sa faute. L’accumulation de promesses brèves trahit l’affolement. Celui qui ne croyait pas à la vie immortelle se tourne vers Dieu au moment du malheur.",
@@ -451,6 +471,13 @@
       "conclusion": [
         "La scène finale réunit en quelques répliques l’aveu que la pièce faisait attendre depuis l’acte I et la catastrophe qui le rend inutile. Musset y fait se rejoindre le lyrisme romantique (métaphores de la perle et du sentier) et la tragédie (le cri invisible, la mort, l’adieu). Les deux héros reconnaissent leur faute, l’orgueil et le bavardage, mais trop tard.",
         "Le titre prend ici tout son sens : ils ont joué avec l’amour, et c’est l’innocente Rosette qui paie. On peut rapprocher ce dénouement de celui des Caprices de Marianne, autre pièce de Musset, où un jeu amoureux conduit aussi à la mort d’un innocent."
+      ],
+      "grammaire": [
+        "Question : analysez la phrase « Il a bien fallu que nous nous fissions du mal, car nous sommes des hommes. » (l. 21).",
+        "Réponse : le verbe impersonnel « a bien fallu » est au passé composé, « Il » en est le sujet apparent. Le sujet réel est la proposition subordonnée complétive « que nous nous fissions du mal », introduite par « que » et au subjonctif imparfait, première personne du pluriel de « faire » ; cette forme soutenue donne au constat une gravité classique. Le pronom « nous » est répété : le premier est sujet, le second réfléchi, avec un sens réciproque. L’adverbe « bien », inséré dans le verbe, renforce l’idée de fatalité. La proposition « car nous sommes des hommes » est coordonnée par « car » : elle explique le mal fait par une vérité générale, au présent. Perdican excuse ainsi leur orgueil par la condition humaine."
+      ],
+      "ouverture": [
+        "Dans Roméo et Juliette, Shakespeare fait aussi mourir de jeunes amants au moment où leur amour s’avoue, mais c’est la haine de deux familles qui les écrase. Chez Musset, il n’y a pas de familles ennemies : l’obstacle est l’orgueil des deux héros, et la victime est une troisième personne, Rosette, qui n’a rien décidé."
       ]
     }
   ],
@@ -507,73 +534,133 @@
   "quiz": [
     {
       "q": "Quel âge a Camille au début de la pièce ?",
-      "choix": ["15 ans", "18 ans", "21 ans", "25 ans"],
+      "choix": [
+        "15 ans",
+        "18 ans",
+        "21 ans",
+        "25 ans"
+      ],
       "bonne": 1,
       "explication": "À l’acte I, scène 2, le baron précise que sa nièce est parvenue la veille à l’âge de dix-huit ans. Perdican, lui, vient d’avoir vingt et un ans."
     },
     {
       "q": "D’où revient Perdican ?",
-      "choix": ["De l’armée", "D’un voyage en Italie", "De Paris, où il a été reçu docteur", "D’un monastère"],
+      "choix": [
+        "De l’armée",
+        "D’un voyage en Italie",
+        "De Paris, où il a été reçu docteur",
+        "D’un monastère"
+      ],
       "bonne": 2,
       "explication": "Blazius l’annonce dès l’acte I, scène 1 : Perdican est reçu docteur à Paris, à quatre boules blanches selon le baron."
     },
     {
       "q": "Qui est Rosette ?",
-      "choix": ["La sœur de Perdican", "La servante du baron", "La nièce de dame Pluche", "La sœur de lait de Camille"],
+      "choix": [
+        "La sœur de Perdican",
+        "La servante du baron",
+        "La nièce de dame Pluche",
+        "La sœur de lait de Camille"
+      ],
       "bonne": 3,
       "explication": "Le Chœur la présente à l’acte I, scène 4 comme la sœur de lait de Camille : elle a été nourrie par la même nourrice."
     },
     {
       "q": "Combien le baron dit-il avoir dépensé pour l’éducation des deux jeunes gens ?",
-      "choix": ["Six mille écus", "Trois cents livres", "Mille écus", "Cinq cent mille livres"],
+      "choix": [
+        "Six mille écus",
+        "Trois cents livres",
+        "Mille écus",
+        "Cinq cent mille livres"
+      ],
       "bonne": 0,
       "explication": "À l’acte I, scène 2, le baron juge le couple assorti car leur éducation lui coûte six mille écus, et il répète plus loin que ce n’est pas une bagatelle."
     },
     {
       "q": "Pourquoi Bridaine décide-t-il de retourner à sa cure à l’acte II, scène 2 ?",
-      "choix": ["Le baron l’a chassé", "La place d’honneur à table est donnée à Blazius", "Il doit célébrer un mariage", "Il est malade"],
+      "choix": [
+        "Le baron l’a chassé",
+        "La place d’honneur à table est donnée à Blazius",
+        "Il doit célébrer un mariage",
+        "Il est malade"
+      ],
       "bonne": 1,
       "explication": "Dans son monologue, Bridaine se plaint que sa chaise à la droite du baron soit donnée au gouverneur et préfère, comme César, être le premier au village."
     },
     {
       "q": "Qui est Louise, dont parle Camille à la fontaine ?",
-      "choix": ["Sa mère", "Une paysanne du village", "Une religieuse trompée par son mari", "La première maîtresse de Perdican"],
+      "choix": [
+        "Sa mère",
+        "Une paysanne du village",
+        "Une religieuse trompée par son mari",
+        "La première maîtresse de Perdican"
+      ],
       "bonne": 2,
       "explication": "À l’acte II, scène 5, Camille raconte l’histoire d’une religieuse qui partage sa cellule : son mari l’a trompée, elle a aimé un autre homme et se meurt de désespoir. C’est à elle qu’est adressée la lettre interceptée."
     },
     {
       "q": "Quel objet Camille présente-t-elle comme son seul amant ?",
-      "choix": ["Son crucifix", "Une bague", "Un portrait", "Un livre de prières"],
+      "choix": [
+        "Son crucifix",
+        "Une bague",
+        "Un portrait",
+        "Un livre de prières"
+      ],
       "bonne": 0,
       "explication": "À la fin de l’acte II, scène 5, Camille montre son crucifix en disant « Voilà mon amant. » Perdican répond que cet amant-là n’exclut pas les autres."
     },
     {
       "q": "Comment Perdican apprend-il ce que Camille pense de lui ?",
-      "choix": ["Rosette le lui répète", "Dame Pluche le trahit", "Le baron le lui révèle", "Il lit la lettre de Camille à Louise"],
+      "choix": [
+        "Rosette le lui répète",
+        "Dame Pluche le trahit",
+        "Le baron le lui révèle",
+        "Il lit la lettre de Camille à Louise"
+      ],
       "bonne": 3,
       "explication": "À l’acte III, scène 2, Blazius arrache une lettre à dame Pluche ; Perdican s’en empare, le cachet a sauté, et il lit que Camille le croit au désespoir."
     },
     {
       "q": "Que fait Perdican de la bague que Camille lui avait donnée ?",
-      "choix": ["Il l’offre à Rosette", "Il la jette dans la fontaine", "Il la rend à Camille", "Il la perd au village"],
+      "choix": [
+        "Il l’offre à Rosette",
+        "Il la jette dans la fontaine",
+        "Il la rend à Camille",
+        "Il la perd au village"
+      ],
       "bonne": 1,
       "explication": "À l’acte III, scène 3, sachant Camille cachée, il jette la bague dans l’eau devant Rosette. Camille la repêche et la lui rend à la scène 6."
     },
     {
       "q": "Quel cadeau Perdican fait-il à Rosette ?",
-      "choix": ["Un bonnet", "Une robe neuve", "Sa chaîne d’or", "Un livre"],
+      "choix": [
+        "Un bonnet",
+        "Une robe neuve",
+        "Sa chaîne d’or",
+        "Un livre"
+      ],
       "bonne": 2,
       "explication": "À l’acte III, scène 3, il lui pose sa chaîne sur le cou. Bridaine précise au baron que c’est la chaîne d’or qu’il portait à son bonnet."
     },
     {
       "q": "Où se déroule la dernière scène de la pièce ?",
-      "choix": ["À la fontaine", "Dans le salon du baron", "Sur la place du village", "Dans un oratoire"],
+      "choix": [
+        "À la fontaine",
+        "Dans le salon du baron",
+        "Sur la place du village",
+        "Dans un oratoire"
+      ],
       "bonne": 3,
       "explication": "L’acte III, scène 8 se passe dans un oratoire : Camille se jette au pied de l’autel, et le cri de Rosette retentit derrière l’autel."
     },
     {
       "q": "Quelle est la dernière réplique de la pièce ?",
-      "choix": ["Elle est morte. Adieu, Perdican !", "Insensés que nous sommes ! nous nous aimons.", "Chère créature, tu es à moi !", "Ne faites pas de moi un meurtrier !"],
+      "choix": [
+        "Elle est morte. Adieu, Perdican !",
+        "Insensés que nous sommes ! nous nous aimons.",
+        "Chère créature, tu es à moi !",
+        "Ne faites pas de moi un meurtrier !"
+      ],
       "bonne": 0,
       "explication": "Camille revient de la galerie où Rosette s’est effondrée et prononce ces deux phrases, qui séparent les cousins au moment de leur aveu."
     }

@@ -1,0 +1,112 @@
+{
+ "recueil": 226,
+ "slug": "paysage",
+ "titre": "Paysage",
+ "ordre": 87,
+ "type": "poème",
+ "section": "Tableaux parisiens",
+ "reponse_directe": "Dans Paysage, qui ouvre Tableaux parisiens, le poète imagine vivre dans une mansarde, près du ciel et des clochers. Il observe la ville sans y descendre, puis ferme volets et portières en hiver pour rêver de printemps. Quand l’Émeute gronde à sa vitre, il reste à son pupitre et tire un soleil de son cœur.",
+ "faits": [
+  [
+   "Forme",
+   "26 alexandrins, imprimés en un seul bloc de 13 distiques"
+  ],
+  [
+   "Rimes",
+   "Plates (AABB…), chaque couple de vers rime ensemble"
+  ],
+  [
+   "Section",
+   "Tableaux parisiens (poème n° 1)"
+  ],
+  [
+   "Recueil",
+   "Les Fleurs du mal, édition de 1861"
+  ]
+ ],
+ "explication": [
+  {
+   "titre": "De quoi parle Paysage de Baudelaire ?",
+   "texte": [
+    "Paysage est écrit presque tout au futur. Le poète commence par un souhait, « Je veux », puis déroule ce qu’il fera depuis une chambre sous les toits : contempler la ville, passer les saisons, s’enfermer l’hiver. Le titre annonce un tableau de ville et le texte le compose en trois temps : la vue sur la cité (vers 1 à 12), le cycle des saisons (vers 13 à 20), le refus de l’Émeute (vers 21 à 26)."
+   ]
+  },
+  {
+   "titre": "Pourquoi le poète veut-il habiter près du ciel (vers 1 à 8) ?",
+   "texte": [
+    "Le premier vers donne la raison littéraire : « Je veux, pour composer chastement mes églogues, / Coucher auprès du ciel, comme les astrologues ». Les églogues sont des poèmes pastoraux : pour les écrire en ville, il faut s’éloigner du bruit. La mansarde est la solution, et le poète y écoute « Leurs hymnes solennels emportés par le vent », ceux des clochers.",
+    "Vu d’en haut, Paris se transforme : « Les tuyaux, les clochers, ces mâts de la cité » font de la ville un port, et « Les grands ciels qui font rêver d’éternité » occupent l’horizon. L’atelier qui « chante et qui bavarde » est entendu de loin, comme une rumeur qui n’atteint pas le rêveur."
+   ]
+  },
+  {
+   "titre": "Comment la ville devient-elle féerique (vers 9 à 16) ?",
+   "texte": [
+    "Le poète trouve le spectacle « doux ». Il voit « naître / L’étoile dans l’azur, la lampe à la fenêtre » : les deux lumières se répondent, l’une céleste, l’autre domestique. Les cheminées, elles, deviennent « Les fleuves de charbon » qui montent « au firmament » : les fumées changent le sens des fleuves, qui s’élèvent au lieu de couler.",
+    "L’hiver ne l’arrête pas : « Je fermerai partout portières et volets / Pour bâtir dans la nuit mes féeriques palais ». Le poète choisit l’enfermement, et la phrase le montre : les verbes « fermerai » et « bâtir » appartiennent à un homme qui se barricade pour construire. Les saisons passent devant lui, et, quand le froid vient, il crée un monde à l’intérieur."
+   ]
+  },
+  {
+   "titre": "Que fait le poète quand l’Émeute gronde (vers 17 à 26) ?",
+   "texte": [
+    "Il rêve d’« horizons bleuâtres », de « jardins », de « jets d’eau pleurant dans les albâtres » : le décor de l’Idylle, que le poète cite avec un sourire, « tout ce que l’Idylle a de plus enfantin ». Le rêve est une construction volontaire.",
+    "Puis le texte introduit un adversaire : « L’Émeute, tempêtant vainement à ma vitre, / Ne fera pas lever mon front de mon pupitre ». Le mot « vainement » écarte la politique et la rue : le bruit du dehors n’a aucune prise sur celui qui ne se laisse pas distraire de sa tâche. Le poème s’achève par une définition de la poésie : « D’évoquer le Printemps avec ma volonté, / De tirer un soleil de mon cœur, et de faire / De mes pensers brûlants une tiède atmosphère »."
+   ]
+  }
+ ],
+ "procedes": [
+  {
+   "procede": "Comparaison",
+   "citation": "Coucher auprès du ciel, comme les astrologues",
+   "effet": "Le poète se place comme les astrologues, tournés vers le ciel et éloignés de la rue."
+  },
+  {
+   "procede": "Métaphore",
+   "citation": "Les tuyaux, les clochers, ces mâts de la cité",
+   "effet": "Les toits sont un port : la ville devient un navire hors du temps."
+  },
+  {
+   "procede": "Métaphore",
+   "citation": "Les fleuves de charbon monter au firmament",
+   "effet": "La fumée forme des fleuves qui montent : la ville prend un aspect cosmique."
+  },
+  {
+   "procede": "Énumération",
+   "citation": "Je verrai les printemps, les étés, les automnes",
+   "effet": "Les saisons défilent sous le regard immobile du poète : le temps passe sans l’atteindre."
+  },
+  {
+   "procede": "Métaphore",
+   "citation": "Pour bâtir dans la nuit mes féeriques palais",
+   "effet": "La nuit d’hiver donne la matière du rêve : le poète construit une féerie."
+  },
+  {
+   "procede": "Personnification",
+   "citation": "Des jets d’eau pleurant dans les albâtres",
+   "effet": "Les fontaines pleurent : l’idylle imaginée garde une teinte de mélancolie."
+  },
+  {
+   "procede": "Personnification",
+   "citation": "L’Émeute, tempêtant vainement à ma vitre",
+   "effet": "L’Émeute est un personnage qui frappe à la fenêtre mais n’arrive pas à interrompre le travail du poète."
+  },
+  {
+   "procede": "Métaphore",
+   "citation": "De tirer un soleil de mon cœur, et de faire",
+   "effet": "Le poète crée sa propre lumière : la volonté remplace le soleil absent en hiver."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Quelle est la date de Paysage ?",
+   "r": "Le texte ne porte aucune date de composition. Le poème figure dans l’édition de 1861 des Fleurs du mal, comme premier poème de la section Tableaux parisiens."
+  },
+  {
+   "q": "Qu’est-ce qu’une églogue dans Paysage ?",
+   "r": "Une églogue est un court poème pastoral, qui met en scène la vie des bergers. Au vers 1, le poète dit vouloir composer ses « églogues » depuis une mansarde : il imagine la campagne depuis la ville."
+  },
+  {
+   "q": "Quelle est la forme de Paysage ?",
+   "r": "Vingt-six alexandrins qui riment deux par deux (rimes plates). Le poème est imprimé d’un seul bloc, sans coupure de strophes, ce qui donne l’impression d’un seul souffle et d’un seul rêve."
+  }
+ ]
+}

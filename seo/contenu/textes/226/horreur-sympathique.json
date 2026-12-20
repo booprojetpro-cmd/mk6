@@ -1,0 +1,103 @@
+{
+ "recueil": 226,
+ "slug": "horreur-sympathique",
+ "titre": "Horreur sympathique",
+ "ordre": 83,
+ "type": "sonnet",
+ "section": "Spleen et Idéal",
+ "reponse_directe": "Horreur sympathique est un sonnet en octosyllabes construit comme un dialogue. Une voix interroge un « libertin » sur ses pensées devant un ciel livide. Le poète répond qu’il aime l’obscur et l’incertain. Les nuages en deuil sont pour lui les corbillards de ses rêves, et les lueurs reflètent l’Enfer où son cœur se plaît.",
+ "faits": [
+  [
+   "Forme",
+   "Sonnet : deux quatrains puis deux tercets, soit 14 vers"
+  ],
+  [
+   "Mètre",
+   "Octosyllabes (vers de huit syllabes)"
+  ],
+  [
+   "Rimes",
+   "Croisées dans les quatrains (ABAB CDCD), puis EFF EGG dans les tercets"
+  ],
+  [
+   "Section",
+   "Spleen et Idéal (poème n° 82)"
+  ],
+  [
+   "Recueil",
+   "Les Fleurs du mal, édition de 1861"
+  ]
+ ],
+ "explication": [
+  {
+   "titre": "Qui parle dans Horreur sympathique ?",
+   "texte": [
+    "Le sonnet est un dialogue à deux voix. Le premier quatrain (vers 1 à 4) pose une question à un interlocuteur que le texte appelle « libertin » : quelles pensées descendent dans son « âme vide » face à ce ciel « bizarre et livide » ? Le tiret du vers 5 annonce la réponse, qui occupe les dix vers suivants. La voix qui interroge reste anonyme : on peut y lire le poète s’interrogeant lui-même. Le ciel « Tourmenté comme ton destin » sert de miroir à celui qu’on questionne, et les octosyllabes, plus courts que l’alexandrin, donnent à l’échange un rythme de joute."
+   ]
+  },
+  {
+   "titre": "Que répond le poète sur son goût pour l’obscur (vers 5 à 8) ?",
+   "texte": [
+    "Le second quatrain donne la réponse : le poète est « Insatiablement avide / De l’obscur et de l’incertain ». L’adverbe, long, étire le désir. La rime « avide » / « Ovide » ouvre une comparaison : il ne geindra pas « comme Ovide / Chassé du paradis latin ». Ovide, le poète latin que l’empereur envoya en exil, se plaignait de son bannissement. Baudelaire refuse la plainte : il ne regrette aucun paradis."
+   ]
+  },
+  {
+   "titre": "Pourquoi les nuages sont-ils des corbillards (vers 9 à 14) ?",
+   "texte": [
+    "Dans les tercets, le poète parle au ciel. Les « Cieux déchirés comme des grèves » lui renvoient son orgueil : « En vous se mire mon orgueil ». Le verbe « se mire » fait du ciel un miroir. Puis viennent les deux images funèbres : « Vos vastes nuages en deuil / Sont les corbillards de mes rêves ». Le poète enterre ses rêves dans le ciel. Les rimes appuient cette lecture : « grèves » répond à « rêves » (vers 9 et 12), si bien que les rêves paraissent échoués sur le rivage déchiré du ciel, et « orgueil » rime avec « deuil » (vers 10 et 11), comme si la fierté du poète portait déjà le deuil.",
+    "Le dernier couplet répond au titre : « Et vos lueurs sont le reflet / De l’Enfer où mon cœur se plaît ». L’horreur n’est pas subie, elle est aimée. Le verbe « se plaît » donne la clef du mot sympathique : le poète est en accord avec ce qui l’épouvante."
+   ]
+  }
+ ],
+ "procedes": [
+  {
+   "procede": "Apostrophe",
+   "citation": "réponds, libertin",
+   "effet": "L’interlocuteur est interpellé sèchement : le dialogue démarre sur un ordre."
+  },
+  {
+   "procede": "Comparaison",
+   "citation": "Tourmenté comme ton destin",
+   "effet": "Le ciel agité ressemble au destin de celui qu’on interroge : le paysage reflète l’homme."
+  },
+  {
+   "procede": "Hyperbole",
+   "citation": "Insatiablement avide",
+   "effet": "L’adverbe étire le vers et exprime un désir sans limite."
+  },
+  {
+   "procede": "Allusion littéraire",
+   "citation": "Je ne geindrai pas comme Ovide",
+   "effet": "Le poète se démarque du poète exilé, qui pleurait son sort : lui n’a rien à regretter."
+  },
+  {
+   "procede": "Métaphore",
+   "citation": "Sont les corbillards de mes rêves",
+   "effet": "Les nuages sombres sont des voitures funèbres où partent les rêves morts."
+  },
+  {
+   "procede": "Comparaison",
+   "citation": "Cieux déchirés comme des grèves",
+   "effet": "Le ciel est comparé à un rivage découpé : il est tourmenté et sans douceur."
+  },
+  {
+   "procede": "Chute",
+   "citation": "De l’Enfer où mon cœur se plaît",
+   "effet": "Le dernier vers affirme un goût paradoxal pour l’Enfer et clôt le sonnet par un renversement."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Que veut dire le titre Horreur sympathique ?",
+   "r": "Sympathique est pris au sens ancien : en accord avec. Le poète éprouve de la sympathie pour ce qui terrifie les autres, le ciel déchiré et les nuages en deuil. L’horreur lui répond, elle ne lui est pas étrangère."
+  },
+  {
+   "q": "Qui est Ovide dans le poème ?",
+   "r": "Ovide est un poète latin, exilé par l’empereur loin de Rome. En disant qu’il ne geindra pas « comme Ovide », Baudelaire refuse de se plaindre de son malheur. Il choisit l’obscur au lieu de regretter un paradis perdu."
+  },
+  {
+   "q": "Quel est le mètre d’Horreur sympathique ?",
+   "r": "Le sonnet est écrit en octosyllabes, des vers de huit syllabes, plus courts que l’alexandrin. Cette brièveté donne à l’échange un rythme vif de question et de réponse."
+  }
+ ]
+}

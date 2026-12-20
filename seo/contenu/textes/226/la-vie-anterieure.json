@@ -1,0 +1,112 @@
+{
+ "recueil": 226,
+ "slug": "la-vie-anterieure",
+ "titre": "La Vie antérieure",
+ "ordre": 13,
+ "type": "sonnet",
+ "section": "Spleen et Idéal",
+ "reponse_directe": "La Vie antérieure est un sonnet où le poète évoque un lieu qu’il aurait « longtemps habité » : des portiques au bord de la mer, des esclaves nus, des couleurs et de la musique. Ce paradis du passé se termine sur une ombre, le « secret douloureux » qui le faisait languir, même là.",
+ "faits": [
+  [
+   "Forme",
+   "Sonnet en alexandrins : deux quatrains, deux tercets, soit 14 vers"
+  ],
+  [
+   "Rimes",
+   "ABBA BAAB CDDC EE"
+  ],
+  [
+   "Section",
+   "Spleen et Idéal, poème n° 12 de la section"
+  ],
+  [
+   "Temps",
+   "Passé composé et imparfait : le poème est un souvenir"
+  ],
+  [
+   "Recueil",
+   "Les Fleurs du mal, édition de 1861"
+  ]
+ ],
+ "explication": [
+  {
+   "titre": "De quoi parle La Vie antérieure de Baudelaire ?",
+   "texte": [
+    "Le poème évoque un souvenir qui ne peut être celui d’une vie ordinaire : « J’ai longtemps habité sous de vastes portiques ». Le titre l’annonce, il s’agit d’une existence d’avant, que le poète revoit. Le sonnet décrit d’abord le lieu (v. 1-4), puis le spectacle des vagues et des couleurs (v. 5-8), enfin la vie qu’on y menait (v. 9-12), avant une chute qui change la couleur de tout (v. 13-14)."
+   ]
+  },
+  {
+   "titre": "Comment le poète décrit-il le décor de cette vie antérieure ?",
+   "texte": [
+    "Le premier quatrain installe une architecture grandiose : de « vastes portiques » que « les soleils marins teignaient de mille feux ». Les « grands piliers, droits et majestueux » les rendent « pareils, le soir, aux grottes basaltiques ». Le lieu est entre temple et grotte, entre art humain et nature, ce qui lui donne un caractère mythique. Le pluriel « les soleils » ajoute à l’impression de lumière démultipliée.",
+    "Le deuxième quatrain fait entendre la mer. Les « houles, en roulant les images des cieux », mêlent « d’une façon solennelle et mystique » leurs « tout-puissants accords » aux « couleurs du couchant reflété par mes yeux ». Les sons et les couleurs se rejoignent : cette fusion des sensations rappelle Correspondances, sonnet voisin du même recueil."
+   ]
+  },
+  {
+   "titre": "Que vit-on dans cet endroit ?",
+   "texte": [
+    "Au vers 9, « C’est là que j’ai vécu dans les voluptés calmes ». Le mot « calmes » donne le ton : ce n’est pas la fièvre, c’est un bonheur lent. Le poète est entouré de « l’azur, des vagues, des splendeurs » et d’« esclaves nus, tout imprégnés d’odeurs, / Qui me rafraîchissaient le front avec des palmes ». Les parfums, la nudité, le geste de rafraîchir : le bonheur est physique et servi.",
+    "Le passage joue sur le rythme de l’énumération : « Au milieu de l’azur, des vagues, des splendeurs / Et des esclaves nus » (v. 10-11). L’abondance s’accumule sans effort, comme la vie qu’elle décrit."
+   ]
+  },
+  {
+   "titre": "Quel est le « secret douloureux » du dernier couplet ?",
+   "texte": [
+    "Les deux derniers vers renversent la lecture : les esclaves ont pour « unique soin » d’« approfondir / Le secret douloureux qui me faisait languir ». Même dans ce paradis, une peine demeure. Le verbe « approfondir » est ambigu : les esclaves ne guérissent pas la peine, ils la creusent, ou l’explorent ; le poète ne se remet pas à la fin.",
+    "Le texte ne dit pas quel est ce secret. Le mot « languir » donne un indice : le poète désire quelque chose qu’il ne possède pas, même au sein de l’abondance. Ce manque est un thème central du recueil, qui oppose Spleen et Idéal : l’Idéal lui-même n’apaise pas le mal.",
+    "Le poème ne dit ni quand ni où : seulement « là » (v. 9). L’adverbe « longtemps » du vers 1 et l’imparfait des vers suivants installent une durée sans date, et les adjectifs « vastes » (v. 1) et « tout-puissants » (v. 7) agrandissent chaque élément du décor. Le souvenir est ainsi plus vaste que n’importe quelle vie réellement vécue."
+   ]
+  }
+ ],
+ "procedes": [
+  {
+   "procede": "Imparfait de durée",
+   "citation": "Que les soleils marins teignaient de mille feux",
+   "effet": "L’imparfait fait durer la scène, hors du temps."
+  },
+  {
+   "procede": "Comparaison",
+   "citation": "Rendaient pareils, le soir, aux grottes basaltiques",
+   "effet": "Les portiques sont des grottes : l’architecture se confond avec la nature."
+  },
+  {
+   "procede": "Synesthésie",
+   "citation": "Mêlaient d’une façon solennelle et mystique / Les tout-puissants accords de leur riche musique / Aux couleurs du couchant reflété par mes yeux",
+   "effet": "La musique des vagues et les couleurs du couchant se confondent."
+  },
+  {
+   "procede": "Énumération",
+   "citation": "Au milieu de l’azur, des vagues, des splendeurs",
+   "effet": "La liste donne le sentiment d’une abondance sans mesure."
+  },
+  {
+   "procede": "Évocation sensuelle",
+   "citation": "Et des esclaves nus, tout imprégnés d’odeurs",
+   "effet": "Le luxe repose sur des corps parfumés ; l’image est sensuelle et orientalisante."
+  },
+  {
+   "procede": "Chute",
+   "citation": "Le secret douloureux qui me faisait languir",
+   "effet": "Le dernier vers retourne le sens du poème : la peine existait déjà dans le paradis."
+  },
+  {
+   "procede": "Paradoxe",
+   "citation": "Et dont l’unique soin était d’approfondir",
+   "effet": "Le soin des esclaves aggrave la souffrance au lieu de l’apaiser."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Que signifie le titre La Vie antérieure ?",
+   "r": "Il désigne une existence supposée vécue avant la vie actuelle, dont le poète garderait le souvenir. Le sonnet décrit un lieu idéal au bord de la mer, puis révèle que même là, une peine existait (« le secret douloureux qui me faisait languir »)."
+  },
+  {
+   "q": "Quelle est la forme de La Vie antérieure ?",
+   "r": "C’est un sonnet en alexandrins de 14 vers. Les quatrains riment ABBA BAAB ; le groupe de quatre vers suivant rime CDDC ; un couplet à rimes plates (EE) termine le poème."
+  },
+  {
+   "q": "Pourquoi les temps verbaux comptent-ils dans La Vie antérieure ?",
+   "r": "Le poème est écrit au passé composé (« J’ai longtemps habité », « j’ai vécu ») et à l’imparfait (« teignaient », « rafraîchissaient »). Le passé composé marque l’expérience terminée, l’imparfait la durée du paysage : le poète regarde un monde disparu."
+  }
+ ]
+}

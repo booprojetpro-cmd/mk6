@@ -1,0 +1,106 @@
+{
+ "recueil": 226,
+ "slug": "les-chats",
+ "titre": "Les Chats",
+ "ordre": 67,
+ "type": "sonnet",
+ "section": "Spleen et Idéal",
+ "reponse_directe": "Les Chats est un sonnet de Baudelaire dont le thème est la ressemblance entre les chats, les amoureux et les savants. Tous aiment le silence et le calme de la maison. Le poète élève peu à peu l’animal domestique au rang de sphinx, puis de créature cosmique, dont les prunelles sont étoilées de « parcelles d’or ».",
+ "faits": [
+  [
+   "Forme",
+   "Sonnet : deux quatrains puis deux tercets, soit 14 alexandrins"
+  ],
+  [
+   "Rimes",
+   "ABBA CDDC dans les quatrains (embrassées), puis EEF GFG dans les tercets"
+  ],
+  [
+   "Rime remarquable",
+   "Le mot « fin » rime avec lui-même aux vers 11 et 13, sous deux sens différents (« sans fin », « sable fin »)"
+  ],
+  [
+   "Section",
+   "Spleen et Idéal, n° 66"
+  ],
+  [
+   "Recueil",
+   "Les Fleurs du mal, édition de 1861"
+  ]
+ ],
+ "explication": [
+  {
+   "titre": "De quoi parle Les Chats de Baudelaire ?",
+   "texte": [
+    "Le sonnet décrit les chats sans raconter la moindre scène. Il avance par ressemblances : les chats ressemblent aux humains, puis aux dieux de la nuit, puis aux sphinx, puis à un ciel de poussière d’or. Chaque strophe change d’échelle et fait passer l’animal de la maison au désert, puis au cosmos. À partir du vers 6, le sujet est « Ils » et ne désigne plus que les chats."
+   ]
+  },
+  {
+   "titre": "Pourquoi les amoureux et les savants aiment-ils les chats ?",
+   "texte": [
+    "Le premier quatrain nomme deux humains qui n’ont rien en commun : « Les amoureux fervents et les savants austères ». Ils partagent pourtant le même goût, dans leur « mûre saison », pour « Les chats puissants et doux, orgueil de la maison ». La raison tient dans le dernier vers de la strophe : les chats « comme eux sont frileux et comme eux sédentaires ». La répétition de « comme eux » les range à leurs côtés.",
+    "Le deuxième quatrain (vers 5 à 8) généralise : les chats sont « Amis de la science et de la volupté », deux mots qui reprennent les amoureux et les savants. Ils cherchent « le silence et l’horreur des ténèbres ». Une image mythologique l’emporte : « L’Érèbe les eût pris pour ses coursiers funèbres », c’est-à-dire que le dieu des ténèbres en aurait fait ses chevaux, « S’ils pouvaient au servage incliner leur fierté ». Le conditionnel dit leur liberté : l’Érèbe ne les a pas."
+   ]
+  },
+  {
+   "titre": "Comment les chats deviennent-ils des sphinx ?",
+   "texte": [
+    "Le premier tercet (vers 9 à 11) change de décor : « Ils prennent en songeant les nobles attitudes / Des grands sphinx allongés au fond des solitudes ». Le chat couché, immobile, rappelle la statue du désert. Le gérondif « en songeant » lie la posture au rêve. Les sphinx « semblent s’endormir dans un rêve sans fin », ce qui projette le chat dans une durée sans mesure.",
+    "Le dernier tercet (vers 12 à 14) quitte la terre : « Leurs reins féconds sont pleins d’étincelles magiques, / Et des parcelles d’or, ainsi qu’un sable fin, / Étoilent vaguement leurs prunelles mystiques ». Les « reins féconds » rappellent l’énergie vitale, les « étincelles » son éclat. Le verbe « Étoilent » fait des yeux un ciel. Le mot « fin » du vers 13 reprend celui du vers 11 (« sans fin ») : la rime est la même, mais le sens est celui de la finesse du sable, et le poème se referme sur le brillant des yeux plutôt que sur l’infini.",
+    "La forme elle-même est très symétrique. Le premier quatrain est encadré par des rimes féminines (« austères » / « sédentaires »), le second par des rimes masculines (« volupté » / « fierté »), et le sonnet entier reste en alexandrins. Cette régularité calme sert de cadre à des visions étranges : plus les images deviennent fantastiques, plus la forme reste maîtrisée, à l’image du chat qui garde sa tenue.",
+    "Le dernier mot du poème, « mystiques », donne la clef : le regard du chat reste un mystère que le langage n’épuise pas."
+   ]
+  }
+ ],
+ "procedes": [
+  {
+   "procede": "Parallélisme",
+   "citation": "Qui comme eux sont frileux et comme eux sédentaires.",
+   "effet": "La reprise de « comme eux » rapproche les chats des deux types d’humains."
+  },
+  {
+   "procede": "Antithèse rapprochée",
+   "citation": "Amis de la science et de la volupté",
+   "effet": "Deux pôles opposés, l’esprit et les sens, se retrouvent dans le chat."
+  },
+  {
+   "procede": "Allusion mythologique",
+   "citation": "L’Érèbe les eût pris pour ses coursiers funèbres",
+   "effet": "Le dieu des ténèbres voudrait les atteler : les chats deviennent des créatures de la nuit et de l’au-delà."
+  },
+  {
+   "procede": "Comparaison",
+   "citation": "Ils prennent en songeant les nobles attitudes / Des grands sphinx allongés au fond des solitudes",
+   "effet": "Le chat couché ressemble à un sphinx : l’animal domestique prend une dimension mythique."
+  },
+  {
+   "procede": "Rime identique",
+   "citation": "Qui semblent s’endormir dans un rêve sans fin",
+   "effet": "Le mot « fin » revient à la rime au vers 13 avec un autre sens : un jeu entre l’infini et la finesse."
+  },
+  {
+   "procede": "Métaphore",
+   "citation": "Leurs reins féconds sont pleins d’étincelles magiques",
+   "effet": "Le corps du chat renferme une énergie lumineuse, presque électrique."
+  },
+  {
+   "procede": "Comparaison",
+   "citation": "Et des parcelles d’or, ainsi qu’un sable fin, / Étoilent vaguement leurs prunelles mystiques",
+   "effet": "Les yeux deviennent un firmament : le dernier vers ouvre le poème sur le cosmos."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Qui a analysé Les Chats de Baudelaire de façon célèbre ?",
+   "r": "Le linguiste Roman Jakobson et l’anthropologue Claude Lévi-Strauss ont publié en 1962 une étude structurale de ce sonnet. Ils relèvent la symétrie des rimes, des genres grammaticaux et des sons. Leur analyse est célèbre, mais le poème se lit très bien sans elle."
+  },
+  {
+   "q": "Quelle est la date du poème Les Chats ?",
+   "r": "Le texte ne porte aucune date. Il appartient à la section Spleen et Idéal des Fleurs du mal, dans l’édition de 1861, où il occupe la soixante-septième place. La fiche s’appuie sur cette édition."
+  },
+  {
+   "q": "Pourquoi les chats sont-ils comparés à des sphinx ?",
+   "r": "Les sphinx sont « allongés au fond des solitudes » et « semblent s’endormir dans un rêve sans fin ». Le chat couché, immobile, au regard fixe, prend la même pose. La comparaison lui donne une noblesse ancienne et le rattache au mystère du désert."
+  }
+ ]
+}

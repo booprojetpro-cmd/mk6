@@ -1,0 +1,63 @@
+{
+ "recueil": 226,
+ "slug": "le-beau-navire",
+ "titre": "Le Beau Navire",
+ "ordre": 53,
+ "type": "poème",
+ "section": "Spleen et Idéal",
+ "reponse_directe": "Le Beau Navire est un poème de Baudelaire où le poète veut « raconter » à une femme sa beauté, en la comparant à un vaisseau chargé de toile qui prend le large. Il en détaille ensuite le cou, la gorge, les jambes et les bras. Trois quatrains reviennent comme des refrains.",
+ "faits": [
+  ["Forme", "10 quatrains de rimes plates (AABB), soit 40 vers ; le troisième vers de chaque quatrain est plus court que les autres"],
+  ["Refrains", "Les quatrains 1, 2 et 3 reviennent aux quatrains 4, 7 et 10 (vers 13-16, 25-28 et 37-40)"],
+  ["Section", "Spleen et Idéal, n° 52"],
+  ["Recueil", "Les Fleurs du mal, édition de 1861"]
+ ],
+ "explication": [
+  {
+   "titre": "De quoi parle Le Beau Navire de Baudelaire ?",
+   "texte": [
+    "Le poète s’adresse à une femme qu’il appelle « molle enchanteresse » et lui promet de « peindre » sa beauté. Il ne lui offre pas un portrait unique : le poème avance par morceaux de corps, du port de tête aux bras, et chaque morceau reçoit sa comparaison. Le texte tient en 40 vers, mais ne compte que sept quatrains différents, car trois d’entre eux reviennent."
+   ]
+  },
+  {
+   "titre": "Pourquoi le poème reprend-il les mêmes quatrains ?",
+   "texte": [
+    "Le premier quatrain (vers 1 à 4) annonce le programme : « Je veux te raconter, ô molle enchanteresse ! / Les diverses beautés qui parent ta jeunesse ». Il revient à l’identique aux vers 13 à 16, comme le quatrain de la marche (vers 5 à 8, repris aux vers 25 à 28) et celui de la tête (vers 9 à 12, repris aux vers 37 à 40). Ces reprises créent un balancement, celui d’un bateau sur la houle, et fixent l’image de la démarche comme point d’appui du portrait.",
+    "Le vers 4, « Où l’enfance s’allie à la maturité », réunit deux âges opposés. La femme est à la fois enfant et femme faite, et cette ambiguïté revient à la fin, au vers 12 : « majestueuse enfant »."
+   ]
+  },
+  {
+   "titre": "Comment la démarche devient-elle un navire ?",
+   "texte": [
+    "Aux vers 5 et 6, la jupe qui va « balayant l’air » suffit à faire naître l’image : « Tu fais l’effet d’un beau vaisseau qui prend le large ». Le mot « large » ouvre le vers 5 en adjectif (« jupe large ») et le ferme au vers 6 en nom (« le large »). Baudelaire fait rimer deux fois le même mot, avec deux sens, et la rime elle-même paraît tanguer.",
+    "Les vers 7 et 8 détaillent le roulis : « Suivant un rhythme doux, et paresseux, et lent ». Les « et » répétés ralentissent la lecture, qui se règle sur la marche."
+   ]
+  },
+  {
+   "titre": "Que représentent la gorge, les jambes et les bras ?",
+   "texte": [
+    "La gorge occupe deux quatrains (vers 17 à 24). Elle est d’abord « une belle armoire » aux « panneaux bombés », puis une réserve de « vins, de parfums, de liqueurs ». L’image du meuble se double d’une image de guerre, les « boucliers » aux « pointes roses » : le corps attire et menace en même temps.",
+    "Les jambes (vers 29 à 32) passent au registre de la magie noire : elles agacent les désirs « Comme deux sorcières qui font / Tourner un philtre noir dans un vase profond ». Les bras (vers 33 à 36), eux, sont des « boas luisants » qui serrent « obstinément » l’amant. À chaque fois, la beauté inquiète autant qu’elle séduit, et le dernier quatrain, repris du vers 9, ramène le calme apparent du début : « D’un air placide et triomphant »."
+   ]
+  }
+ ],
+ "procedes": [
+  {"procede": "Refrain", "citation": "Je veux te raconter, ô molle enchanteresse !", "effet": "Le vers ouvre le poème (vers 1) et revient au vers 13 : la répétition imite le va-et-vient d’un bateau."},
+  {"procede": "Comparaison", "citation": "Tu fais l’effet d’un beau vaisseau qui prend le large", "effet": "La démarche de la femme devient une traversée : majesté, ampleur, mouvement lent."},
+  {"procede": "Rime équivoque", "citation": "Quand tu vas balayant l’air de ta jupe large", "effet": "Le mot « large » rime avec lui-même au vers suivant, sous deux sens différents : l’adjectif, puis le nom."},
+  {"procede": "Polysyndète", "citation": "Suivant un rhythme doux, et paresseux, et lent", "effet": "La répétition de « et » étire le vers et en fait un balancement lent."},
+  {"procede": "Métaphore", "citation": "Ta gorge triomphante est une belle armoire", "effet": "Le corps devient un meuble plein de réserves, qui annonce « vins, de parfums, de liqueurs » : image de désir et de plénitude."},
+  {"procede": "Comparaison", "citation": "Comme deux sorcières qui font / Tourner un philtre noir dans un vase profond", "effet": "Les jambes agissent comme un sortilège : la beauté devient dangereuse."},
+  {"procede": "Antithèse", "citation": "Où l’enfance s’allie à la maturité", "effet": "Deux âges opposés se rejoignent et donnent à la femme un charme ambigu."}
+ ],
+ "faq": [
+  {
+   "q": "À qui Baudelaire adresse-t-il Le Beau Navire ?",
+   "r": "Le poème s’adresse à une femme que le texte ne nomme jamais. Il la désigne par « molle enchanteresse » au vers 1 et par « majestueuse enfant » au vers 12. Les lecteurs y reconnaissent souvent un portrait de maîtresse, mais rien dans le texte ne permet de l’affirmer."
+  },
+  {
+   "q": "Quel est le sens de la comparaison avec un navire ?",
+   "r": "La femme qui marche, jupe large, est comparée à « un beau vaisseau qui prend le large ». L’image rend sa démarche ample et lente et suggère un voyage : la beauté entraîne le poète loin de lui-même, comme un bateau chargé de toile."
+  }
+ ]
+}

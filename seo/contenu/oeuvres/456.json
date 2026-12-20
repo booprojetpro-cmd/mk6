@@ -1,0 +1,845 @@
+{
+ "id": 456,
+ "titre_court": "Les Fourberies de Scapin",
+ "genre": "comédie en trois actes et en prose",
+ "date": "1671",
+ "reponse_directe": "Les Fourberies de Scapin est une comédie en trois actes de Molière, jouée pour la première fois au Palais-Royal le 24 mai 1671. À Naples, le valet Scapin aide deux jeunes gens, Octave et Léandre, à garder leurs amours en trompant leurs pères, Argante et Géronte, pour leur soutirer de l’argent.",
+ "resume_court": "Deux vieillards reviennent d’un voyage et découvrent que leurs fils aiment sans leur permission : Octave s’est marié en secret, Léandre veut racheter Zerbinette à des Égyptiens. Scapin, valet rusé, leur promet de l’argent. Il invente un faux spadassin, un faux ravisseur turc et de faux ennemis armés de bâtons. Deux reconnaissances de dernière minute arrangent tout, et Scapin obtient son pardon en feignant d’agoniser.",
+ "resume": [
+  "L’action se passe à Naples. Dans l’acte I, Octave, fils d’Argante, apprend par son valet Sylvestre que son père rentre de voyage ce matin même, avec l’idée de le marier à une fille du seigneur Géronte, venue de Tarente. Or Octave est déjà marié depuis trois jours avec Hyacinte, une jeune fille sans bien qu’il a vue en larmes au chevet de sa mère mourante. Son ami Léandre, fils de Géronte, aime de son côté une jeune Égyptienne, Zerbinette. Octave supplie Scapin, le valet de Léandre, de l’aider. Scapin se vante d’être « plus habile ouvrier de ressorts et d’intrigues » que personne, prétend avoir renoncé à tout depuis un démêlé avec la justice, puis cède aux prières d’Octave et de Hyacinte.",
+  "Scapin commence par faire répéter à Octave la scène de l’aveu : il joue le père en colère, et Octave reste muet sous les injures. À peine a-t-il promis plus de fermeté que Sylvestre annonce le vrai Argante, et Octave s’enfuit. Scapin affronte alors le vieillard. Il lui explique que son fils a été marié de force par les parents de la jeune fille, que casser le mariage ferait avouer à Octave qu’il a eu peur, et que la tendresse paternelle empêchera Argante de déshériter son fils. Argante se met en colère, mais il est déjà ébranlé. Sylvestre et Scapin se retrouvent seuls : il leur faut maintenant de l’argent, et Scapin prépare Sylvestre à jouer un personnage.",
+  "L’acte II s’ouvre sur la dispute des deux pères. Géronte reproche à Argante d’avoir mal élevé Octave. Argante lui répond que Léandre a peut-être fait pire. Géronte interroge Léandre, qui ne sait rien, et le menace de le renier. Léandre se croit trahi par Scapin, l’épée à la main, et Scapin avoue pour s’en tirer trois petites fautes : le vin d’Espagne bu, la montre gardée, le loup-garou dont il a joué le rôle. Quand Carle annonce que les Égyptiens vendront Zerbinette si Léandre ne paie pas dans les deux heures la somme demandée, cinq cents écus, les deux jeunes gens supplient Scapin, qui se fait longuement prier avant d’accepter. Octave a besoin de deux cents pistoles.",
+  "Scapin trompe d’abord Argante. Il lui raconte qu’il a rencontré le frère de la jeune épousée, un brave prêt à rompre le mariage contre de l’argent, puis lui décrit si bien les frais d’un procès qu’Argante accepte de payer. Sylvestre, déguisé en spadassin, vient jouer la menace : il jure d’« échiner » Argante et s’escrime contre des ennemis invisibles. Terrorisé, Argante remet deux cents pistoles à Scapin. Celui-ci s’en prend ensuite à Géronte : il lui annonce que son fils a été emmené sur une galère turque, qui réclame cinq cents écus. Géronte se répète : « Que diable alloit-il faire dans cette galère ? » Il finit par céder sa bourse. Scapin donne l’argent aux deux amoureux, puis se réserve une petite vengeance contre Géronte, qui l’a accusé à tort auprès de son fils.",
+  "Dans l’acte III, Scapin persuade Géronte qu’un frère furieux le cherche pour le tuer et le fait entrer dans un sac. Là, en contrefaisant la voix d’un Gascon, d’un étranger puis d’une troupe de soldats, il le fait rouer de coups de bâton. Zerbinette, qui ne connaît pas Géronte, lui raconte alors en riant l’histoire de la galère. Les deux pères comparent leurs pertes. La nourrice Nérine, qui appelle Géronte « seigneur Pandolphe », nom pris à Tarente, révèle que la fille de Géronte a épousé Octave : Hyacinte est donc la fille attendue, et le mariage voulu par les pères existe déjà. Un bracelet montre ensuite que Zerbinette, enlevée à quatre ans, est la fille d’Argante. Plus rien n’empêche les deux couples. Carle annonce alors que Scapin est mourant, blessé par un marteau de tailleur de pierre. Scapin demande pardon d’une voix mourante. Argante pardonne vite ; Géronte pardonne à la condition que Scapin meure, se dédit s’il réchappe, puis cède à la demande d’Argante. La pièce se termine par un souper où Scapin demande qu’on le porte « au bout de la table, en attendant que je meure »."
+ ],
+ "chapitres": [
+  {
+   "titre": "Acte I, scène 1 — Octave et Sylvestre : le père revient",
+   "resume": "Octave, désespéré, fait répéter à Sylvestre, son valet, les nouvelles apprises au port : son père Argante arrive ce matin et revient avec l’idée de le marier à une fille du seigneur Géronte. Les réponses de Sylvestre se réduisent à un écho, « Oui », « Du seigneur Géronte », ce qui irrite Octave. Sylvestre craint pour ses épaules un « nuage de coups de bâton ». Octave ne trouve aucun remède.",
+   "citation": "Je suis assassiné par ce maudit retour."
+  },
+  {
+   "titre": "Acte I, scène 2 — Scapin accepte d’écouter Octave",
+   "resume": "Scapin trouve Octave troublé. Il se vante de son génie pour les « fourberies » mais dit y avoir renoncé après une brouille avec la justice. Octave raconte alors son aventure : Léandre lui a fait voir Zerbinette, puis il a découvert Hyacinte en larmes près de sa mère mourante. Sylvestre résume : Octave l’a épousée en secret depuis trois jours. Scapin se moque de leur embarras, avant l’arrivée de Hyacinte.",
+   "citation": "Une aventure où je me brouillai avec la justice."
+  },
+  {
+   "titre": "Acte I, scène 3 — Hyacinte et Octave : promesses et larmes",
+   "resume": "Hyacinte demande si Octave l’aimera toujours, car les hommes lui semblent aimer moins longtemps que les femmes. Octave jure de ne jamais lui manquer de foi, quoi que veuille son père. Scapin les écoute à part, puis se laisse fléchir par leurs prières : il promet son aide et renvoie Hyacinte.",
+   "citation": "Il faut se laisser vaincre, et avoir de l’humanité."
+  },
+  {
+   "titre": "Acte I, scène 4 — La répétition avant l’arrivée du père",
+   "resume": "Scapin veut donner de la fermeté à Octave et lui fait répéter son rôle. Il joue le père furieux, accumule les injures et finit par reprocher à Octave de rester interdit. Octave s’excuse : il croit entendre son vrai père. Il promet plus de résolution, mais Sylvestre annonce Argante et Octave s’enfuit.",
+   "citation": "Ô ciel ! je suis perdu."
+  },
+  {
+   "titre": "Acte I, scène 5 — Scapin reste seul avec Sylvestre",
+   "resume": "Scène très courte. Scapin appelle Octave, déjà enfui, et juge qu’il est une « pauvre espèce d’homme ». Il n’a pas le temps de s’en indigner : le vieillard arrive. Scapin ordonne à Sylvestre de se taire et de le suivre, puis les deux valets attendent Argante pour commencer le premier affrontement.",
+   "citation": "Laisse-moi dire, moi, et ne fais que me suivre."
+  },
+  {
+   "titre": "Acte I, scène 6 — Scapin et Argante : le mariage forcé",
+   "resume": "Argante, se croyant seul, énumère tout haut ce que les coupables pourront dire ; Scapin, à part, commente chaque phrase. Puis, devant le vieillard, il plaide pour Octave : le mariage aurait été arraché par la force, et la tendresse paternelle empêchera Argante de déshériter son fils. Argante s’énerve (« je suis méchant quand je veux ») et regrette en partant que son fils soit fils unique.",
+   "citation": "Je ne suis point bon, et je suis méchant quand je veux."
+  },
+  {
+   "titre": "Acte I, scène 7 — Sylvestre et Scapin : l’argent manque",
+   "resume": "Sylvestre félicite Scapin, mais rappelle que l’argent manque et que les créanciers aboient. Scapin a trouvé « la machine » : il cherche un homme sûr pour jouer un personnage et dresse aussitôt Sylvestre à prendre l’allure d’un rodomont. Sylvestre craint la justice ; Scapin le rassure par une plaisanterie sur les galères. Fin de l’acte I.",
+   "citation": "Marche un peu en roi de théâtre."
+  },
+  {
+   "titre": "Acte II, scène 1 — Géronte et Argante se disputent",
+   "resume": "Géronte, qui attend sa fille de Tarente, juge que le mariage d’Octave dérange leurs projets. Il reproche à Argante d’avoir mal élevé son fils. Argante lui répond que Léandre, le fils si bien « morigéné », a peut-être fait pis encore. Il quitte la scène en laissant Géronte intrigué et en allant consulter un avocat.",
+   "citation": "Ce que je veux dire par là ?"
+  },
+  {
+   "titre": "Acte II, scène 2 — Géronte seul",
+   "resume": "Monologue d’une réplique. Géronte, resté seul, se demande ce qui peut être pire que de se marier sans le consentement de son père, comme Argante vient de le laisser entendre. Il ne devine pas que le fils dont on parle est le sien. Cette inquiétude sans réponse prépare la scène suivante, où il va interroger Léandre."
+  },
+  {
+   "titre": "Acte II, scène 3 — Géronte interroge Léandre",
+   "resume": "Léandre accourt pour embrasser son père, qui le repousse : « Doucement. » Géronte lui demande ce qu’il a fait pendant son absence et laisse entendre que Scapin a parlé. Léandre proteste de son innocence. Géronte le menace de le renier s’il le déshonore et sort sans s’expliquer.",
+   "citation": "Regardez-moi entre deux yeux."
+  },
+  {
+   "titre": "Acte II, scène 4 — Léandre seul",
+   "resume": "Léandre, resté seul, croit que Scapin l’a trahi auprès de son père : Géronte vient de lui laisser entendre que Scapin avait parlé. Sa colère éclate en un court monologue : un valet qui devrait cacher les secrets de son maître est le premier à les répandre. Il jure que cette trahison ne restera pas impunie, ce qui annonce la scène suivante."
+  },
+  {
+   "titre": "Acte II, scène 5 — Léandre menace Scapin de son épée",
+   "resume": "Octave remercie Scapin de ses soins quand Léandre arrive l’épée à la main. Scapin, à genoux, avoue pour se sauver trois méfaits : il a bu le vin d’Espagne, gardé la montre destinée à la jeune Égyptienne, joué le loup-garou qui avait effrayé Léandre. Mais Léandre veut savoir ce que Scapin a dit à son père. Scapin répond qu’il ne l’a pas même vu depuis son retour et que le père n’a pas dit la vérité.",
+   "citation": "Avec votre permission, il n’a pas dit la vérité."
+  },
+  {
+   "titre": "Acte II, scène 6 — Carle apporte une mauvaise nouvelle",
+   "resume": "Carle, que la liste des personnages qualifie de fourbe, annonce à Léandre que les Égyptiens vont enlever Zerbinette si l’on ne leur porte pas, dans deux heures, l’argent qu’ils demandent pour elle. Elle a elle-même, les larmes aux yeux, chargé Carle de prévenir son amant. La scène lance la course contre la montre qui domine le reste de l’acte.",
+   "citation": "Dans deux heures."
+  },
+  {
+   "titre": "Acte II, scène 7 — Scapin se fait prier",
+   "resume": "Léandre implore Scapin, qui renvoie la phrase qu’on lui a dite plus tôt : « Je suis mon pauvre Scapin à cette heure qu’on a besoin de moi ». Léandre s’excuse à genoux. Scapin demande les sommes : cinq cents écus pour Léandre, deux cents pistoles pour Octave. Il parle de leurs pères avec mépris, jusqu’à froisser Léandre en parlant de son père, puis s’apprête à tromper Argante, qui arrive.",
+   "citation": "Combien est-ce qu’il vous faut ?"
+  },
+  {
+   "titre": "Acte II, scène 8 — Scapin trompe Argante : le frère et le procès",
+   "resume": "Cette scène est numérotée VII, comme la précédente, dans l’édition de l’application. Scapin prétend avoir négocié avec le frère de l’épousée, qui demande de l’argent pour un cheval, un harnais, un valet et un mulet. Argante discute chaque article. Scapin passe à la tirade sur la justice : sergents, procureurs, juges. Argante s’obstine encore (« nous plaiderons »), puis la scène suivante précipite la décision.",
+   "citation": "C’est être damné dès ce monde que d’avoir à plaider"
+  },
+  {
+   "titre": "Acte II, scène 9 — Le faux spadassin",
+   "resume": "Sylvestre, déguisé en spadassin, demande à voir Argante pour l’« échiner ». Argante se cache derrière Scapin, qui feint de ne pas le désigner. Le faux brave serre la main d’Argante, qu’il prend pour un ennemi d’Argante, et se bat contre des adversaires imaginaires. L’effet est comique et efficace : Argante tremble.",
+   "citation": "Par la mort ! par la tête ! par le ventre !"
+  },
+  {
+   "titre": "Acte II, scène 10 — Argante donne deux cents pistoles",
+   "resume": "Scapin conclut : voilà combien de personnes tuées pour deux cents pistoles. Argante cède. Scapin se fait presque prier pour prendre l’argent (« ne me confiez point votre argent ») afin d’écarter tout soupçon, puis il l’empoche. Il se réjouit à part : « Et un », et se tourne vers l’autre vieillard.",
+   "citation": "Je suis un fourbe, ou je suis honnête homme ; c’est l’un des deux."
+  },
+  {
+   "titre": "Acte II, scène 11 — La scène de la galère",
+   "resume": "Scapin joue le messager affolé devant Géronte : le jeune Turc de la galère exige cinq cents écus pour rendre Léandre. Géronte répète plusieurs fois sa plainte sur la galère, propose d’envoyer la justice en mer, de mettre Scapin en otage, de vendre de vieilles hardes. Il tire sa bourse puis la remet dans sa poche à chaque injure qu’il charge Scapin de dire au Turc. Il finit par se plaindre en maudissant la galère.",
+   "citation": "Que diable alloit-il faire dans cette galère ?"
+  },
+  {
+   "titre": "Acte II, scène 12 — Scapin remet l’argent aux amoureux",
+   "resume": "Octave et Léandre demandent à Scapin le résultat. Il donne à Octave les deux cents pistoles d’Argante. Il feint de n’avoir rien obtenu pour Léandre, qui veut mourir, puis lui remet les cinq cents écus, à condition de lui laisser une petite vengeance contre son père. Fin de l’acte II.",
+   "citation": "Mais à condition que vous me permettrez, à moi, une petite vengeance contre votre père"
+  },
+  {
+   "titre": "Acte III, scène 1 — Zerbinette et Hyacinte font connaissance",
+   "resume": "Sylvestre et Scapin installent Hyacinte et Zerbinette ensemble. Les deux jeunes femmes se promettent leur amitié et parlent de la puissance des pères. Zerbinette réclame un « don de sa foi » de Léandre, c’est-à-dire une promesse de mariage. Elle prie Scapin de lui raconter l’histoire de l’avare, mais il laisse le récit à Sylvestre et s’éloigne pour exécuter sa vengeance.",
+   "citation": "Il me faut un don de sa foi"
+  },
+  {
+   "titre": "Acte III, scène 2 — Géronte dans le sac",
+   "resume": "Scapin dit à Géronte qu’un frère furieux le cherche pour le tuer. Il le fait entrer dans un sac, soi-disant pour le porter jusque chez lui, puis contrefait un Gascon, un étranger au français déformé et une troupe de soldats. À chaque fois, il frappe sur le sac. Géronte sort la tête, aperçoit la fourberie et bondit hors du sac pour injurier Scapin, qui s’enfuit.",
+   "citation": "C’est ainsi que tu m’assassines ?"
+  },
+  {
+   "titre": "Acte III, scène 3 — Zerbinette raconte la galère à Géronte",
+   "resume": "Zerbinette rit seule du tour joué à un « vieillard » avare, sans connaître Géronte. Elle lui raconte toute l’histoire de la galère, en s’arrêtant pour rire, et ne se souvient plus du nom de la dupe avant de trouver « Géronte ». Il répond qu’il fera envoyer le valet au gibet avant le lendemain.",
+   "citation": "Ah, ah, ah, ah ! La plaisante histoire ! et la bonne dupe que ce vieillard !"
+  },
+  {
+   "titre": "Acte III, scène 4 — Sylvestre reproche son bavardage à Zerbinette",
+   "resume": "Sylvestre apprend à Zerbinette qu’elle vient de raconter son histoire au père de son amant. Elle répond qu’elle s’en est doutée en le voyant, qu’elle brûlait de redire ce conte, et que Géronte l’aurait de toute façon appris par quelqu’un d’autre. Sylvestre lui reproche d’avoir trop de langue pour garder ses affaires.",
+   "citation": "N’aurait-il pas appris cela de quelque autre ?"
+  },
+  {
+   "titre": "Acte III, scène 5 — Argante appelle Sylvestre",
+   "resume": "Argante appelle Sylvestre derrière le théâtre. Sylvestre, qui ne veut pas que son maître trouve Zerbinette, la renvoie aussitôt dans la maison. C’est une scène de transition de quelques mots, qui libère le plateau pour la confrontation entre Argante et le valet d’Octave."
+  },
+  {
+   "titre": "Acte III, scène 6 — Argante accuse Sylvestre et Scapin",
+   "resume": "Argante a compris que Scapin, Sylvestre et son fils se sont entendus pour le tromper. Sylvestre nie toute part dans la fourberie et prétend s’en laver les mains. Argante refuse qu’on lui fasse « passer la plume par le bec », c’est-à-dire qu’on le dupe sans qu’il puisse se plaindre, et veut examiner cette affaire.",
+   "citation": "Je ne prétends pas qu’on me fasse passer la plume par le bec."
+  },
+  {
+   "titre": "Acte III, scène 7 — Les deux pères comparent leurs pertes",
+   "resume": "Géronte et Argante, tous deux accablés, découvrent que Scapin les a trompés de la même façon : cinq cents écus pour l’un, deux cents pistoles pour l’autre. Ils veulent le punir ensemble. Géronte ajoute un second malheur : on croit à Tarente que sa fille a péri dans le vaisseau où elle s’était embarquée.",
+   "citation": "Le pendard de Scapin, par une fourberie, m’a attrapé cinq cents écus."
+  },
+  {
+   "titre": "Acte III, scène 8 — Nérine et la fille de Géronte",
+   "resume": "Nérine, nourrice, appelle Géronte « seigneur Pandolphe » : c’est le nom qu’il avait pris à Tarente pour cacher son second mariage. Elle demande pardon d’avoir marié la fille de Géronte à Octave, le fils d’Argante. Géronte et Argante comprennent que le mariage voulu par eux est déjà fait.",
+   "citation": "Avec un jeune homme nommé Octave, fils d’un certain seigneur Argante."
+  },
+  {
+   "titre": "Acte III, scène 9 — Scapin apprend l’heureuse nouvelle",
+   "resume": "Sylvestre annonce à Scapin que Hyacinte est la fille de Géronte et que les deux vieillards lui préparent des « menaces épouvantables ». Scapin juge que ces menaces sont des nuées qui passent. Sylvestre le met en garde : une fois les fils réconciliés avec les pères, il restera « dans la nasse ».",
+   "citation": "Les menaces ne m’ont jamais fait mal."
+  },
+  {
+   "titre": "Acte III, scène 10 — Les pères sortent avec les jeunes filles",
+   "resume": "Géronte emmène sa fille Hyacinte, qu’il vient de retrouver, et regrette de ne pas voir aussi la mère de la jeune fille. Argante, qui sort avec eux, voit arriver Octave et le signale à Géronte. La scène est très brève : elle prépare le grand quiproquo où Octave refuse une épouse qui est déjà la sienne.",
+   "citation": "Voici Octave tout à propos."
+  },
+  {
+   "titre": "Acte III, scène 11 — Octave refuse la fille de Géronte",
+   "resume": "Octave, qui n’a pas vu Hyacinte, refuse tout mariage avec la fille de Géronte et jure de rester fidèle à Hyacinte. Argante lui répond : « c’est elle qu’on te donne ». Hyacinte présente son père à Octave et demande de garder près d’elle Zerbinette. Géronte refuse d’abord : il juge cette inconnue indigne de sa maison.",
+   "citation": "Je l’aimerai toute ma vie, et je ne veux point d’autre femme."
+  },
+  {
+   "titre": "Acte III, scène 12 — Le bracelet de Zerbinette",
+   "resume": "Léandre annonce que les Égyptiens lui ont avoué avoir enlevé Zerbinette à l’âge de quatre ans. Il présente un bracelet. Argante le reconnaît : c’est la fille qu’il avait perdue à cet âge. Zerbinette est donc la sœur d’Octave, et plus rien n’empêche son amour pour Léandre.",
+   "citation": "Hélas ! à voir ce bracelet, c’est ma fille que je perdis à l’âge que vous dites."
+  },
+  {
+   "titre": "Acte III, scène 13 — Carle annonce l’accident de Scapin",
+   "resume": "Carle vient dire que Scapin, en passant près d’un bâtiment, a reçu sur la tête un marteau de tailleur de pierre qui lui a brisé l’os. Il se meurt et veut parler aux deux pères avant de mourir. Géronte, qui voulait faire pendre Scapin, doit maintenant l’entendre. Carle l’apporte devant eux.",
+   "citation": "Il se meurt, et il a prié qu’on l’apportât ici pour vous pouvoir parler avant que de mourir."
+  },
+  {
+   "titre": "Acte III, scène 14 — Le pardon de Scapin",
+   "resume": "Scapin demande pardon aux deux pères. Argante pardonne vite. Géronte résiste : Scapin revient chaque fois à ses « coups de bâton ». Géronte pardonne « à la charge que tu mourras », puis se dédit si Scapin réchappe. Argante obtient un pardon sans condition et propose un souper pour fêter la joie. Scapin demande qu’on le porte au bout de la table.",
+   "citation": "Et moi, qu’on me porte au bout de la table, en attendant que je meure."
+  }
+ ],
+ "personnages_intro": "Dix personnages font avancer l’intrigue : deux pères, leurs deux fils, deux jeunes filles, trois valets ou serviteurs et une nourrice. La liste de l’édition mentionne aussi deux porteurs, qui n’ont aucune réplique. Scapin domine la pièce ; les autres se définissent d’abord par ce qu’il leur fait croire.",
+ "personnages": [
+  {
+   "nom": "Scapin",
+   "role": "valet de Léandre, fourbe",
+   "description": "Scapin est le valet de Léandre, et la liste des personnages le désigne comme « fourbe ». Dès sa première intervention, à l’acte I, scène 2, il présente la fourberie comme un art : ses tours sont des « galanteries ingénieuses », que « le vulgaire ignorant » appelle mal. Il aide les fils contre leurs pères avec une énergie inépuisable : faux spadassin pour Argante, faux Turc pour Géronte, faux soldats pour le sac. Il est aussi susceptible : il ne se laisse persuader qu’après avoir été supplié, et il se venge de l’affront de Géronte. Il n’est pas un simple complice : il organise, distribue les rôles, change de voix. La pièce lui donne le dernier mot, avec sa fausse agonie et son dernier vœu, qu’on le porte au bout de la table.",
+   "citation": "Je suis un fourbe, ou je suis honnête homme ; c’est l’un des deux."
+  },
+  {
+   "nom": "Argante",
+   "role": "père d’Octave et de Zerbinette",
+   "description": "Argante est le père d’Octave et, on l’apprendra à la fin, de Zerbinette. Rentré de voyage avec le projet de marier son fils à la fille de Géronte, il découvre qu’Octave s’est marié en son absence. Il se met aussitôt en colère et menace de déshériter son fils, mais ses colères sont sans effet : à l’acte I, scène 6, Scapin lui répète « Vous ne le déshériterez point » et il finit par céder. Il tient à son argent et à son honneur ; il discute chaque pistole de la dépense au point de préférer plaider, puis cède par peur devant le faux spadassin. Il pleure en partant son enfant perdue, la fille « que le ciel m’a ôtée », qu’il retrouve à la scène 12 de l’acte III grâce à un bracelet.",
+   "citation": "Je ne suis point bon, et je suis méchant quand je veux."
+  },
+  {
+   "nom": "Géronte",
+   "role": "père de Léandre et d’Hyacinte",
+   "description": "Géronte est le père de Léandre et d’Hyacinte, qu’il a eue d’un second mariage tenu secret à Tarente, où il se faisait appeler Pandolphe. C’est le plus avare des deux vieillards : Zerbinette le décrit comme un « avaricieux fieffé ». Il donne des leçons d’éducation à Argante, avant d’apprendre que son fils a fait pire. Dupe de la fausse galère turque, il répète « Que diable alloit-il faire dans cette galère ? » et hésite à lâcher sa bourse. Puis il subit les coups de bâton dans le sac, entend Zerbinette lui raconter elle-même l’histoire, et jure de faire pendre Scapin. À la fin, la joie de retrouver sa fille l’emporte, et il pardonne, avec réticence, à Scapin mourant.",
+   "citation": "Que diable alloit-il faire dans cette galère ?"
+  },
+  {
+   "nom": "Octave",
+   "role": "fils d’Argante, amant d’Hyacinte",
+   "description": "Octave est le fils d’Argante. Il s’est marié depuis trois jours avec Hyacinte, sans le consentement de son père. Sa première scène le montre abattu : « Je suis assassiné par ce maudit retour. » C’est un jeune homme timide, qui l’avoue lui-même (« une timidité naturelle que je ne saurois vaincre »), incapable de répéter un rôle devant Scapin et qui s’enfuit à l’arrivée de son père. Il aime sincèrement Hyacinte et refuse, à l’acte III, scène 11, la fille de Géronte qu’on lui destine, sans savoir qu’il s’agit d’elle. Octave obtient ce qu’il veut sans agir : ce sont Scapin et le hasard qui lui donnent l’argent et l’épouse choisie.",
+   "citation": "Je t’avoue que cet abord me fait trembler par avance ; et j’ai une timidité naturelle que je ne saurois vaincre."
+  },
+  {
+   "nom": "Léandre",
+   "role": "fils de Géronte, amant de Zerbinette",
+   "description": "Léandre est le fils de Géronte. Il aime Zerbinette, une jeune femme que des Égyptiens retiennent et qu’ils veulent vendre pour une somme précise. Plus vif et plus colérique qu’Octave, il tire l’épée contre Scapin quand il le croit traître, puis il s’agenouille pour obtenir son aide : le revirement, très rapide, montre combien il dépend du valet. Il lui donne un ordre, puis des excuses, puis des prières. Au dénouement, il rapporte lui-même la preuve de la naissance de Zerbinette : un bracelet donné par les Égyptiens, qui permet à Argante de la reconnaître pour sa fille.",
+   "citation": "Je te conjure plutôt de me donner la vie, en servant mon amour."
+  },
+  {
+   "nom": "Zerbinette",
+   "role": "crue Égyptienne, reconnue fille d’Argante, amante de Léandre",
+   "description": "Zerbinette vit parmi une bande d’Égyptiens et passe pour l’une d’eux. Léandre l’aime, et les Égyptiens consentent à la lui laisser contre une somme. Elle est gaie, sensée, et lucide sur sa condition : elle sait que le père de Léandre ne verra en elle qu’une inconnue, et exige de Léandre « un don de sa foi ». Son défaut est son goût pour le récit : à l’acte III, scène 3, elle raconte la fourberie de la galère à Géronte lui-même, sans le reconnaître, en s’interrompant de rires. Cette indiscrétion accélère le dénouement. Enlevée à quatre ans, elle est reconnue à la scène 12 comme la fille d’Argante grâce à un bracelet.",
+   "citation": "Je ne risquerai pas grand’chose à vous la dire, et c’est une aventure qui n’est pas pour être longtemps secrète."
+  },
+  {
+   "nom": "Hyacinte",
+   "role": "fille de Géronte, amante d’Octave",
+   "description": "Hyacinte est la jeune fille qu’Octave a épousée en secret, sans savoir qui elle était vraiment. Elle apparaît d’abord comme une jeune fille pauvre, « sans bien et sans appui », mais de famille honnête. Sa première scène la montre inquiète et lucide : elle craint qu’Octave ne l’aime pas toujours, sous la pression de son père, et dit qu’elle mourrait si on la séparait de lui. Elle prie Scapin, avec Octave, de les aider. Elle se lie d’amitié avec Zerbinette et plaide pour elle devant Géronte. Au dénouement, elle découvre en Géronte son père, et se trouve être la fille que les deux pères destinaient à Octave, ce qui règle d’un coup les deux projets de mariage.",
+   "citation": "Je serai donc heureuse."
+  },
+  {
+   "nom": "Sylvestre",
+   "role": "valet d’Octave",
+   "description": "Sylvestre est le valet d’Octave, et le contraire de Scapin : prudent, inquiet, soucieux de ses épaules. Dès l’acte I, scène 1, il imagine « un nuage de coups de bâton » prêt à crever sur lui. Il admire Scapin sans l’imiter, et lui demande de ne pas le « brouiller avec la justice ». Scapin l’utilise pourtant : il le déguise en faux spadassin à l’acte II, scène 9, et Sylvestre y joue avec succès le rodomont, ce qui fait trembler Argante. Plus tard, il reproche à Scapin de chercher les coups, préfère nier devant Argante toute part dans la fourberie, et avertit Scapin que les fils pourraient se réconcilier avec leurs pères et le laisser « dans la nasse ».",
+   "citation": "Je te conjure, au moins, de ne m’aller point brouiller avec la justice."
+  },
+  {
+   "nom": "Nérine",
+   "role": "nourrice d’Hyacinte",
+   "description": "Nérine est la nourrice d’Hyacinte. Elle apparaît tard, à l’acte III, scène 8, mais son rôle est décisif : c’est elle qui révèle à Géronte, qu’elle nomme encore « seigneur Pandolphe », que sa fille a épousé Octave. Elle explique ses troubles : le changement de nom les a retardées dans leur voyage à la recherche de Géronte, et elle a marié sa pupille faute de rencontrer son père. Elle demande pardon de ce mariage. Ses paroles transforment la fourberie en bonne nouvelle : le mariage qu’Argante et Géronte voulaient déjà est fait.",
+   "citation": "Avec un jeune homme nommé Octave, fils d’un certain seigneur Argante."
+  },
+  {
+   "nom": "Carle",
+   "role": "fourbe, messager de Zerbinette et de Léandre",
+   "description": "La liste des personnages dit seulement : « Carle, fourbe ». Il intervient deux fois. À l’acte II, scène 6, il apporte à Léandre la mauvaise nouvelle : les Égyptiens vont enlever Zerbinette si l’argent n’est pas payé dans deux heures. À l’acte III, scène 13, il annonce l’accident de Scapin, blessé par un marteau de tailleur de pierre, et prépare ainsi la fausse agonie. Son rôle est d’annoncer, mais à chaque fois, ses nouvelles ouvrent l’action suivante : la course contre la montre pour l’argent, puis le pardon.",
+   "citation": "Dans deux heures."
+  },
+  {
+   "nom": "Deux porteurs",
+   "role": "personnages muets de la distribution",
+   "description": "La liste des personnages de l’édition indique « Deux porteurs » après Carle. Le texte de la pièce ne leur donne aucune réplique ni aucune indication d’entrée. Ils figurent donc dans la distribution, sans parler. Le texte ne dit rien de leur rôle : on peut seulement constater qu’ils sont prévus dans la distribution."
+  }
+ ],
+ "analyse_intro": "La pièce répond à trois questions que se posent les lecteurs : pourquoi Scapin trompe-t-il des vieillards, comment Molière fait-il rire, et que veut dire cette farce sur les pères, l’argent et la justice ?",
+ "themes": [
+  {
+   "titre": "Pourquoi Scapin trompe-t-il Argante et Géronte ?",
+   "texte": [
+    "Scapin trompe les pères pour deux raisons. La première est une raison d’amour : Octave et Léandre ont besoin d’argent pour garder Hyacinte et Zerbinette, et leurs pères, au retour de voyage, ne leur laisseront rien. La seconde est une raison d’orgueil. Scapin se considère comme un artiste de la ruse. À l’acte I, scène 2, il parle de « ce noble métier » de la fourberie et se plaint que « le mérite est trop maltraité aujourd’hui ». Il n’agit pas gratuitement : il aime qu’on le supplie, il se fait prier à l’acte II, scène 7, et il garde sa vengeance contre Géronte, qui l’a accusé à tort.",
+    "Les cibles sont choisies. Argante se laisse fléchir par la peur : Scapin lui montre le faux spadassin et le coût d’un procès. Géronte est attaqué par son avarice : il hésite à sortir sa bourse, tire sa bourse puis la remet dans sa poche à chaque injure qu’il veut adresser au Turc. Chaque vieillard est vaincu par son défaut dominant. Scapin est un valet, mais il mène le jeu à la place des maîtres : il distribue les rôles, déguise Sylvestre, décide du moment. La pièce renverse l’ordre social, au moins le temps de l’intrigue, et le dénouement n’y met fin qu’en pardonnant."
+   ],
+   "citations": [
+    "Mais, ma foi, le mérite est trop maltraité aujourd’hui",
+    "Il ne sera pas dit qu’impunément on m’ait mis en état de me trahir moi-même"
+   ]
+  },
+  {
+   "titre": "Comment Molière fait-il rire dans Les Fourberies de Scapin ?",
+   "texte": [
+    "La pièce emprunte ses moyens à la farce. Le plus visible est le jeu physique : l’épée de Léandre contre Scapin à genoux (II, 5), le faux spadassin qui se bat contre des ennemis invisibles (II, 9), le sac et les coups de bâton (III, 2), la mort feinte (III, 14). Molière joue aussi sur les mots : l’écho de la scène 1 de l’acte I, où Sylvestre répond « Oui », « Ce matin même », « Du seigneur Géronte », ou le refrain « Que diable alloit-il faire dans cette galère ? », répété à chaque détour de la scène.",
+    "Le rire naît aussi des voix contrefaites. Dans le sac, Scapin imite un Gascon, puis un étranger au français déformé (« Dites-moi un peu, fous, montsir l’homme »), puis une troupe de soldats. Les déguisements et les changements de langue donnent à l’acteur un numéro de virtuose. Enfin la répétition règle l’efficacité des scènes : Géronte tend la bourse puis la reprend, Argante et Scapin se répondent « Vous ne le déshériterez point », « Je ne le déshériterai point ? ». Le public sait tout et rit de voir les vieillards ignorer ce qu’il sait."
+   ],
+   "citations": [
+    "Dites-moi un peu, fous, montsir l’homme, s’il ve plaît, fous, safoir point où l’est sti Gironte que moi cherchair ?",
+    "Je ne le déshériterai point ?"
+   ]
+  },
+  {
+   "titre": "Quel est le message ou la morale des Fourberies de Scapin ?",
+   "texte": [
+    "La pièce ne donne pas de leçon explicite. Sa morale se lit dans l’issue : les jeunes gens gagnent, les pères perdent leur argent, et le valet qui a tout mené reçoit le pardon. Le hasard finit par rendre inutiles les efforts des pères, puisque la fille qu’ils veulent pour Octave est déjà son épouse. L’intrigue suggère que les pères, en voulant décider des mariages sans consulter leurs enfants, risquent de se tromper : ils veulent marier Octave à Hyacinte, qu’il a déjà épousée. La puissance paternelle est comique parce qu’elle s’exerce à l’aveugle.",
+    "Le message est aussi dans le jeu de la pièce : l’intelligence l’emporte sur l’autorité et sur l’argent. Scapin n’a pour arme que son esprit. Pourtant, il arrache l’argent aux deux pères, qui sont riches. Géronte résume la pièce à sa manière quand il pardonne « à la charge que tu mourras » : même dans le pardon, il reste fidèle à sa dureté. La fin n’annonce pas de réforme, elle accepte un monde où l’on rit des défauts sans les corriger : l’avarice, la colère, la vanité."
+   ],
+   "citations": [
+    "Oui ; mais je te pardonne, à la charge que tu mourras.",
+    "Et moi, qu’on me porte au bout de la table, en attendant que je meure."
+   ]
+  },
+  {
+   "titre": "Que dit la pièce des pères, de l’autorité et de l’avarice ?",
+   "texte": [
+    "Argante et Géronte forment un couple de pères comiques. Tous deux se croient sages, et ne le sont pas. Géronte donne à Argante une leçon d’éducation (« l’éducation des enfants est une chose à quoi il faut s’attacher fortement »), puis apprend que son propre fils a fait « pis encore ». Argante menace de déshériter son fils, mais Scapin sait qu’il n’en aura pas le cœur. Leur autorité est de pure façade, car tout dépend de ce qu’ils croient, et Scapin leur fait croire ce qu’il veut.",
+    "Leur défaut le plus gênant est l’argent. Scapin chiffre à Argante les frais d’un procès, puis le prix d’une négociation, et lui fait comprendre qu’il vaut mieux payer deux cents pistoles que plaider. Géronte est le plus avare : Zerbinette l’appelle « ce ladre-là » et décrit « cinq cents coups de poignard » à chaque somme réclamée. Les fils, eux, n’ont pas d’argent à eux : ils dépendent des pères, et c’est ce qui oblige Scapin à inventer."
+   ],
+   "citations": [
+    "l’éducation des enfants est une chose à quoi il faut s’attacher fortement",
+    "Cinq cents écus qu’on lui demande sont justement cinq cents coups de poignard qu’on lui donne."
+   ]
+  },
+  {
+   "titre": "Quel rôle joue la justice dans la pièce ?",
+   "texte": [
+    "La justice est un danger que tout le monde craint. Scapin évoque une aventure « où je me brouillai avec la justice », et Sylvestre le supplie de ne pas le « brouiller avec la justice ». Argante veut plaider contre le mariage d’Octave, puis Scapin lui fait la tirade qui peint les juges, sergents, procureurs et avocats comme des animaux « ravissants », qui vendent les causes. La tirade ébranle Argante, et c’est ensuite la peur du faux spadassin qui l’achève.",
+    "Géronte, lui, y pense aussi : face au Turc de la galère, il veut envoyer « la justice après lui », et Scapin lui répond « La justice en pleine mer ! », ce qui ruine l’idée. À la scène 3 de l’acte III, il promet de faire envoyer Scapin « au gibet » ; à la fin, la mort feinte et la joie du dénouement lui font oublier la menace. Les mauvais tours de Scapin ne sont pas jugés au tribunal, mais devant la comédie, qui accepte d’en rire."
+   ],
+   "citations": [
+    "C’est être damné dès ce monde que d’avoir à plaider",
+    "La justice en pleine mer ! Vous moquez-vous des gens ?"
+   ]
+  },
+  {
+   "titre": "Quel rôle jouent le hasard et les reconnaissances dans le dénouement ?",
+   "texte": [
+    "Le dénouement repose sur deux coïncidences. À l’acte III, scène 8, la nourrice Nérine apprend à Géronte que sa fille a épousé Octave : Hyacinte est la fille que les pères voulaient marier à Octave. À la scène 12, un bracelet prouve que Zerbinette, volée à quatre ans, est la fille d’Argante. Ces reconnaissances viennent d’un procédé très ancien : la notice de l’édition rappelle que la pièce emprunte au Phormion de Térence, et que le dénouement lui-même est traduit en partie du Phormion.",
+    "Le hasard n’ôte pourtant rien à Scapin. Il a fait son travail avant : il a obtenu l’argent, humilié les pères, retardé les décisions. Sylvestre le dit justement : « le hasard a fait ce que la prudence des pères avoit délibéré ». Le mot de Sylvestre souligne l’ironie de la pièce : tout ce que les pères voulaient arrive, mais sans leur intervention, et les jeunes gens obtiennent ce qu’ils voulaient sans les pères."
+   ],
+   "citations": [
+    "le hasard a fait ce que la prudence des pères avoit délibéré",
+    "Ma fille mariée ?"
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "texte": "Je suis assassiné par ce maudit retour.",
+   "chapitre": "Acte I, scène 1, Octave",
+   "contexte": "Octave vient d’apprendre que son père revient de voyage le jour même, avec le projet de le marier. Il est déjà marié en secret. Le mot « assassiné » exagère volontairement : Octave dramatise son angoisse, et le comique vient du contraste entre l’outrance de la phrase et la peur des reproches."
+  },
+  {
+   "texte": "le mérite est trop maltraité aujourd’hui",
+   "chapitre": "Acte I, scène 2, Scapin",
+   "contexte": "Scapin se justifie de ne plus vouloir faire de « fourberies » : il se pose en génie méconnu et en victime de l’ingratitude du siècle. La plainte est comique, parce qu’il s’agit du « mérite » d’un fourbe, et elle prépare son rôle de metteur en scène."
+  },
+  {
+   "texte": "Il vaut mieux encore être marié qu’être mort.",
+   "chapitre": "Acte I, scène 6, Scapin",
+   "contexte": "Scapin explique à Argante pourquoi Octave a dû épouser Hyacinte, dont les parents l’auraient contraint par la force : s’il avait refusé, il aurait pu se faire tuer. L’argument est absurde mais habile, car Argante ne peut guère le contredire. Scapin y mêle la ruse et la logique en caricature."
+  },
+  {
+   "texte": "Je ne suis point bon, et je suis méchant quand je veux.",
+   "chapitre": "Acte I, scène 6, Argante",
+   "contexte": "Argante répond à Scapin, qui vient de dire qu’il est bon naturellement et ne déshéritera pas son fils. Il proteste, mais la phrase sonne comme une fausse menace. Elle fixe son caractère : un père qui crie, et dont l’autorité se dégonfle devant un valet."
+  },
+  {
+   "texte": "Je suis mon pauvre Scapin à cette heure qu’on a besoin de moi",
+   "chapitre": "Acte II, scène 7, Scapin",
+   "contexte": "Léandre vient d’appeler Scapin « mon pauvre Scapin » alors qu’il le menaçait de son épée quelques instants plus tôt. Scapin lui renvoie ses mots avec ironie. La réplique montre que le valet tient sa revanche : il sait qu’on a besoin de lui."
+  },
+  {
+   "texte": "C’est être damné dès ce monde que d’avoir à plaider",
+   "chapitre": "Acte II, scène 8, Scapin",
+   "contexte": "Scapin décrit à Argante tous les pièges d’un procès, avec ses sergents, procureurs et juges. Il emploie le vocabulaire religieux de l’enfer pour dire que la justice est une punition anticipée. Cette exagération prépare l’acceptation par Argante de la somme demandée."
+  },
+  {
+   "texte": "Je suis un fourbe, ou je suis honnête homme ; c’est l’un des deux.",
+   "chapitre": "Acte II, scène 10, Scapin",
+   "contexte": "Argante voudrait voir lui-même l’argent remis au faux spadassin, et Scapin s’offusque de ce soupçon. Il répond par une alternative ironique : il est fourbe ou honnête homme, l’un des deux. Le public sait qu’il est fourbe, et Argante, qui finit par insister pour lui donner l’argent, tombe dans le piège."
+  },
+  {
+   "texte": "Que diable alloit-il faire dans cette galère ?",
+   "chapitre": "Acte II, scène 11, Géronte",
+   "contexte": "Géronte répète cette plainte à plusieurs reprises quand Scapin lui annonce que son fils est prisonnier sur une galère turque. La phrase est devenue proverbiale. Elle montre qu’il s’indigne au lieu d’agir, et elle donne un refrain comique à toute la scène."
+  },
+  {
+   "texte": "Vraiment oui, de la conscience à un Turc !",
+   "chapitre": "Acte II, scène 11, Scapin",
+   "contexte": "Géronte demande si le Turc n’a pas de conscience. Scapin répond avec une ironie complice. Il flatte le préjugé de son maître et lui fait comprendre qu’aucun appel à la pitié ne servira : il vaut mieux payer."
+  },
+  {
+   "texte": "la tranquillité en amour est un calme désagréable",
+   "chapitre": "Acte III, scène 1, Scapin",
+   "contexte": "Hyacinte déplore les obstacles qui traversent l’amour. Scapin lui répond que les difficultés réveillent les ardeurs. Sa formule, presque une maxime, peut aussi se lire comme une description de la pièce : sans obstacles, il n’y aurait pas d’intrigue."
+  },
+  {
+   "texte": "Ces sortes de périls ne m’ont jamais arrêté ; et je hais ces cœurs pusillanimes qui, pour trop prévoir les suites des choses, n’osent rien entreprendre.",
+   "chapitre": "Acte III, scène 1, Scapin",
+   "contexte": "Sylvestre vient de lui conseiller de ne pas chercher de nouveaux coups de bâton. Scapin lui répond par une profession de foi : il préfère le risque à la prudence. La phrase annonce l’épisode du sac, où il commet l’imprudence de tromper Géronte une seconde fois."
+  },
+  {
+   "texte": "Ah ! infâme ! ah ! traître ! ah ! scélérat ! C’est ainsi que tu m’assassines ?",
+   "chapitre": "Acte III, scène 2, Géronte",
+   "contexte": "Géronte vient de sortir du sac et de comprendre que Scapin l’a fait battre. Les exclamations en cascade montrent sa colère. Le verbe « assassiner » rappelle celui d’Octave à la première scène : cette fois, l’outrance est dans la bouche du vieillard."
+  },
+  {
+   "texte": "Les menaces ne m’ont jamais fait mal.",
+   "chapitre": "Acte III, scène 9, Scapin",
+   "contexte": "Sylvestre l’avertit que les deux vieillards parlent de le punir. Scapin répond avec une bravade. L’image qui suit, celle de nuées passant loin au-dessus de leurs têtes, résume son optimisme et prépare la fausse mort qui le tirera d’affaire."
+  },
+  {
+   "texte": "le hasard a fait ce que la prudence des pères avoit délibéré",
+   "chapitre": "Acte III, scène 9, Sylvestre",
+   "contexte": "Sylvestre annonce à Scapin que l’affaire d’Octave est arrangée : Hyacinte est la fille de Géronte. La phrase en antithèse résume l’ironie de l’intrigue : les pères voulaient ce mariage, et les enfants l’ont fait sans eux. C’est le hasard, non la prudence, qui règle tout."
+  },
+  {
+   "texte": "Oui ; mais je te pardonne, à la charge que tu mourras.",
+   "chapitre": "Acte III, scène 14, Géronte",
+   "contexte": "Scapin, feignant l’agonie, demande pardon. Géronte accepte, mais en ajoutant une condition cruelle et comique. Le pardon devient un marché, comme tout ce qui concerne Géronte. La phrase rappelle son avarice et sa rancune."
+  },
+  {
+   "texte": "Et moi, qu’on me porte au bout de la table, en attendant que je meure.",
+   "chapitre": "Acte III, scène 14, Scapin",
+   "contexte": "Dernière réplique de la pièce. Scapin, qui vient d’obtenir son pardon, garde la fiction de sa mort pour demander une place au festin. Cette demande lui donne le dernier mot : le valet, qui a trompé les maîtres, termine à table avec eux."
+  }
+ ],
+ "explications": [
+  {
+   "slug": "acte-1-scene-2",
+   "titre": "Scapin se présente (acte I, scène 2)",
+   "extrait": "Octave.\nAh ! Scapin, si tu pouvais trouver quelque invention, forger quelque machine, pour me tirer de la peine où je suis, je croirois t’être redevable de plus que de la vie.\nScapin.\nÀ vous dire la vérité, il y a peu de choses qui me soient impossibles, quand je m’en veux mêler. J’ai sans doute reçu du ciel un génie assez beau pour toutes les fabriques de ces gentillesses d’esprit, de ces galanteries ingénieuses à qui le vulgaire ignorant donne le nom de fourberies ; et je puis dire, sans vanité, qu’on n’a guère vu d’homme qui fût plus habile ouvrier de ressorts et d’intrigues, qui ait acquis plus de gloire que moi dans ce noble métier. Mais, ma foi, le mérite est trop maltraité aujourd’hui ; et j’ai renoncé à toutes choses depuis certain chagrin d’une affaire qui m’arriva.\nOctave.\nComment ? Quelle affaire, Scapin ?\nScapin.\nUne aventure où je me brouillai avec la justice.\nOctave.\nLa justice ?\nScapin.\nOui, nous eûmes un petit démêlé ensemble.\nSylvestre.\nToi et la justice ?\nScapin.\nOui. Elle en usa fort mal avec moi ; et je me dépitai de telle sorte contre l’ingratitude du siècle, que je résolus de ne plus rien faire. Baste ! Ne laissez pas de me conter votre aventure.",
+   "situation": "Dans la scène 2 de l’acte I, Octave, désespéré par le retour de son père, se tourne vers Scapin. L’extrait contient la demande d’aide d’Octave, la longue réplique où Scapin fait son propre éloge, puis son refus feint, qu’il justifie par une brouille avec la justice.",
+   "problematique": "Comment Scapin, en se vantant puis en se dérobant, se fait-il désirer tout en annonçant le rôle qu’il va jouer ?",
+   "mouvements": [
+    {
+     "titre": "L’éloge de soi : un artiste de la fourberie",
+     "lignes": "l. 1 à 2",
+     "analyse": [
+      "Octave parle le langage de la détresse : il voudrait que Scapin trouve « quelque invention » et forge « quelque machine ». Ces mots appartiennent à l’atelier et au théâtre, comme si l’intrigue était une pièce de mécanique. L’hyperbole finale, « je croirois t’être redevable de plus que de la vie », est une promesse excessive qui flatte le valet. Octave lui offre sans le savoir la scène qu’il attend.",
+      "Scapin répond par une réplique en une seule période. Elle commence par une litote : « il y a peu de choses qui me soient impossibles » veut dire que presque tout lui est possible. Le vocabulaire mêle les registres. Les « fabriques de ces gentillesses d’esprit » et les « galanteries ingénieuses » valorisent des tours que « le vulgaire ignorant » appelle « fourberies ». Le mot qui donne son titre à la pièce est ainsi présenté comme un mot injuste, employé par ceux qui ne comprennent pas.",
+      "La fin de la réplique prolonge l’autoportrait. L’expression « sans vanité » annonce une immodestie : il se dit « plus habile ouvrier de ressorts et d’intrigues », titre qui renvoie à la fois à la mécanique et au théâtre. Le « noble métier » joue sur le contraste entre l’adjectif et le métier de tromper. Le comique tient à ce décalage : le valet parle de sa gloire comme un artisan d’art, alors que le public sait qu’il vit de tours.",
+      "Le rythme de la phrase sert aussi l’éloge. Les compléments s’ajoutent les uns aux autres (« plus habile ouvrier », puis « plus de gloire ») et gonflent la période jusqu’à la chute sur « ce noble métier ». L’orateur s’écoute parler, et le spectateur, qui l’écoute aussi, rit de cette éloquence mise au service d’un valet qui n’a encore rien fait."
+     ]
+    },
+    {
+     "titre": "La dérobade : le valet se fait prier",
+     "lignes": "l. 2 (fin) à 8",
+     "analyse": [
+      "Après « Mais, ma foi », la réplique change de direction. Scapin prétend que le mérite est maltraité et qu’il a « renoncé à toutes choses ». L’argument est contradictoire : il vient de dire qu’il peut tout, et il dit maintenant qu’il ne fait plus rien. Cette contradiction annonce la méthode de Scapin : se faire désirer pour être payé en reconnaissance et en pouvoir.",
+      "Le dialogue des lignes 3 à 7 est rapide. Octave pose des questions brèves : « Comment ? Quelle affaire, Scapin ? », « La justice ? ». Scapin réduit sa réponse au minimum : « Une aventure où je me brouillai avec la justice. » L’euphémisme « petit démêlé » minimise une affaire plus grave, que fera deviner plus loin l’allusion aux « trois ans de galère ». La reprise des mots (« la justice ») fait de la scène un échange d’échos, qui relance la curiosité.",
+      "Sylvestre intervient à la ligne 7 : « Toi et la justice ? ». La question, ironique par sa seule construction, laisse entendre que la réputation de Scapin est faite. La justice « en usa fort mal » avec lui : la personnification retourne les rôles, puisque le valet se présente en victime. L’expression « l’ingratitude du siècle » ajoute une grandeur factice à une affaire sans doute sordide. Enfin « Baste ! » ferme la plainte, et « Ne laissez pas de me conter votre aventure » en détruit l’effet : il demande à Octave de continuer. Son refus n’était qu’un jeu, et l’aide est déjà acquise."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Analysez les propositions de la phrase : « je puis dire, sans vanité, qu’on n’a guère vu d’homme qui fût plus habile ouvrier de ressorts et d’intrigues, qui ait acquis plus de gloire que moi dans ce noble métier ». Réponse : la principale est « je puis dire ». « Qu’on n’a guère vu d’homme » est une subordonnée conjonctive complétive, complément d’objet direct de « dire ». Les deux propositions « qui fût plus habile ouvrier de ressorts et d’intrigues » et « qui ait acquis plus de gloire que moi » sont des subordonnées relatives, compléments de l’antécédent « homme ». Leur verbe est au subjonctif (« fût », « ait acquis »), car la phrase principale est négative et restrictive (« n’a guère vu »). L’indicatif ferait de la qualité une certitude."
+   ],
+   "conclusion": [
+    "Cette scène installe Scapin avant d’entamer l’intrigue : un valet qui parle de lui comme d’un artiste, qui se fait prier, et qui sait déjà qu’il va accepter. Le procédé qui le rend comique (la vantardise, la fausse retraite, la complicité avec le public) commande ensuite toute la pièce."
+   ],
+   "ouverture": [
+    "Beaumarchais prolongera ce type de valet dans Le Barbier de Séville (1775) et Le Mariage de Figaro (1784), où Figaro, plus intelligent que son maître, dirige l’intrigue. Mais Scapin se distingue par la vanité du « noble métier » qu’il revendique, comme si la fourberie était un art à défendre."
+   ]
+  },
+  {
+   "slug": "acte-1-scene-4",
+   "titre": "La répétition d’Octave (acte I, scène 4)",
+   "extrait": "Scapin.\nÇà, essayons un peu, pour vous accoutumer. Répétons un peu votre rôle et voyons si vous ferez bien. Allons ; la mine résolue, la tête haute, les regards assurés.\nOctave.\nComme cela ?\nScapin.\nEncore un peu davantage.\nOctave.\nAinsi ?\nScapin.\nBon. Imaginez-vous que je suis votre père qui arrive, et répondez-moi fermement comme si c’étoit à lui-même. Comment ! pendard, vaurien, infâme, fils indigne d’un père comme moi, oses-tu bien paroître devant mes yeux après tes bons déportements, après le lâche tour que tu m’as joué pendant mon absence ? Est-ce là le fruit de mes soins, maraud ? est-ce là le fruit de mes soins ? le respect qui m’est dû ? le respect que tu me conserves ? (Allons donc.) Tu as l’insolence, fripon, de t’engager sans le consentement de ton père, de contracter un mariage clandestin ! Réponds-moi, coquin, réponds-moi. Voyons un peu tes belles raisons… Oh ! que diable, vous demeurez interdit !\nOctave.\nC’est que je m’imagine que c’est mon père que j’entends.\nScapin.\nEh ! oui ; c’est par cette raison qu’il ne faut pas être comme un innocent.\nOctave.\nJe m’en vais prendre plus de résolution, et je répondrai fermement.\nScapin.\nAssurément ?\nOctave.\nAssurément.\nSylvestre.\nVoilà votre père qui vient.\nOctave.\nÔ ciel ! je suis perdu.",
+   "situation": "À la scène 4 de l’acte I, Scapin a promis son aide à Octave. Avant l’arrivée d’Argante, il veut apprendre au jeune homme à se montrer ferme. L’extrait contient la répétition du rôle, la tirade où Scapin joue le père, l’échec d’Octave, puis l’annonce de l’arrivée du vrai père.",
+   "problematique": "Comment Molière transforme-t-il une leçon de fermeté en scène de théâtre dans le théâtre ?",
+   "mouvements": [
+    {
+     "titre": "Le valet metteur en scène",
+     "lignes": "l. 1 à 4",
+     "analyse": [
+      "Scapin parle comme un directeur d’acteurs. Les impératifs « essayons », « Répétons » s’adressent à Octave comme à un élève, et le mot « rôle » nomme explicitement le jeu théâtral. Le lexique du théâtre sert à dire ce que le spectateur voit déjà : Octave doit « paraître ferme », comme un comédien doit paraître. La suite de la réplique donne des consignes de gestes dans une énumération sans verbe : « la mine résolue, la tête haute, les regards assurés ». La phrase averbale ressemble à des didascalies lues à voix haute.",
+      "Octave répond par de petites questions, « Comme cela ? », « Ainsi ? ». Les répliques courtes dessinent un acteur qui demande l’approbation après chaque geste, et un maître qui juge : « Encore un peu davantage ». Le contraste de taille entre la longue consigne de Scapin et les mots d’Octave installe la hiérarchie réelle : le valet commande et le fils obéit. Le public rit de voir un valet diriger le maître."
+     ]
+    },
+    {
+     "titre": "La tirade du père joué par Scapin",
+     "lignes": "l. 5",
+     "analyse": [
+      "La réplique du père imaginaire commence par une instruction : « Imaginez-vous que je suis votre père qui arrive ». Scapin se dédouble. Il parle ensuite en père : « Comment ! pendard, vaurien, infâme, fils indigne d’un père comme moi ». L’énumération d’insultes va du familier au solennel et forme une gradation. La question rhétorique « Est-ce là le fruit de mes soins, maraud ? » est reprise sans le mot « maraud », ce qui montre une colère qui tourne en rond, procédé du père furieux.",
+      "Au milieu, la parenthèse « (Allons donc.) » est un aparté de metteur en scène : Scapin sort un instant de son rôle pour encourager Octave, puis reprend. Ce double registre, le personnage et le coach, produit un effet de théâtre dans le théâtre. L’accusation vise ce qu’Argante dira vraiment : le fils s’est engagé « sans le consentement de ton père », dans « un mariage clandestin ». La scène sert donc d’exposition et d’anticipation : Octave entend à l’avance ce qui l’attend.",
+      "La fin de la réplique brise le jeu : « Voyons un peu tes belles raisons… Oh ! que diable, vous demeurez interdit ! ». Les points de suspension laissent la place à un silence qu’Octave ne remplit pas. Le passage au « vous » signale la sortie du rôle. Scapin traite alors Octave de la même manière qu’Argante le fera : en le jugeant sur sa timidité."
+     ]
+    },
+    {
+     "titre": "L’échec de la leçon : la promesse démentie",
+     "lignes": "l. 6 à 12",
+     "analyse": [
+      "Octave justifie son silence par une excuse qui est un aveu : « c’est que je m’imagine que c’est mon père que j’entends ». Le jeu a trop bien réussi, et il révèle que sa peur est sincère. Scapin lui répond avec brusquerie : « c’est par cette raison qu’il ne faut pas être comme un innocent ». Le mot « innocent » signifie ici naïf, sans défense.",
+      "Octave promet de mieux faire : « je répondrai fermement ». Scapin demande « Assurément ? » et Octave répond « Assurément. » La reprise du même mot fait écho à la première scène de la pièce, où Sylvestre répondait par des échos aux questions d’Octave. Le comique vient de la discordance entre la promesse et ce qui suit.",
+      "La chute est brusque : Sylvestre annonce « Voilà votre père qui vient. », et Octave, qui venait de répondre « Assurément », dit : « Ô ciel ! je suis perdu. ». Il avait déjà dit « je suis perdu » à la scène 2. L’exclamation ne contient aucun mot de résolution : tout le travail de la répétition est annulé en une phrase. La scène suivante montrera qu’il faut remplacer Octave par Scapin lui-même."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Analysez la phrase : « Répétons un peu votre rôle et voyons si vous ferez bien. » Réponse : les deux verbes sont à l’impératif présent, première personne du pluriel (« Répétons », « voyons »). Scapin, qui est le seul à parler, s’inclut dans l’action pour inviter Octave. Le second verbe est suivi de la proposition « si vous ferez bien », subordonnée interrogative indirecte, complément d’objet direct de « voyons ». Le verbe est au futur, ce qui est possible dans une interrogative indirecte (voyons si vous ferez bien équivaut à : voyons, ferez-vous bien ?). Il ne faut pas la confondre avec la conjonction de condition « si », qui ne se construit pas avec le futur."
+   ],
+   "conclusion": [
+    "La répétition fait rire par un double mouvement : Scapin imite si bien le père qu’Octave tremble comme devant lui, et la leçon échoue. La scène montre que le fils est incapable d’affronter son père seul, ce qui justifie l’intervention de Scapin dans la scène suivante."
+   ],
+   "ouverture": [
+    "Molière met souvent en scène la répétition d’un rôle. Dans L’Impromptu de Versailles (1663), c’est sa propre troupe qu’il montre en train de répéter devant le public. La scène de Scapin et d’Octave applique ce goût du théâtre dans le théâtre à une situation de comédie familiale."
+   ]
+  },
+  {
+   "slug": "scene-de-la-galere",
+   "titre": "La scène de la galère (acte II, scène 7 ou 11 selon les éditions)",
+   "extrait": "Scapin.\nAttendez, monsieur, nous y voici. Pendant que nous mangions, il a fait mettre la galère en mer, et, se voyant éloigné du port, il m’a fait mettre dans un esquif, et m’envoie vous dire que si vous ne lui envoyez par moi, tout à l’heure, cinq cents écus, il va vous emmener votre fils en Alger.\nGéronte.\nComment, diantre ! cinq cents écus !\nScapin.\nOui, monsieur ; et, de plus, il ne m’a donné pour cela que deux heures.\nGéronte.\nAh ! le pendard de Turc ! m’assassiner de la façon !\nScapin.\nC’est à vous, monsieur, d’aviser promptement aux moyens de sauver des fers un fils que vous aimez avec tant de tendresse.\nGéronte.\nQue diable alloit-il faire dans cette galère ?\nScapin.\nIl ne songeoit pas à ce qui est arrivé.\nGéronte.\nVa-t’en, Scapin, va-t’en vite dire à ce Turc que je vais envoyer la justice après lui.\nScapin.\nLa justice en pleine mer ! Vous moquez-vous des gens ?\nGéronte.\nQue diable alloit-il faire dans cette galère ?\nScapin.\nUne méchante destinée conduit quelquefois les personnes.\nGéronte.\nIl faut, Scapin, il faut que tu fasses ici l’action d’un serviteur fidèle.\nScapin.\nQuoi, Monsieur ?\nGéronte.\nQue tu ailles dire à ce Turc qu’il me renvoie mon fils, et que tu te mettes à sa place jusqu’à ce que j’aie amassé la somme qu’il demande.\nScapin.\nHé ! Monsieur, songez-vous à ce que vous dites ? et vous figurez-vous que ce Turc ait si peu de sens que d’aller recevoir un misérable comme moi à la place de votre fils ?\nGéronte.\nQue diable alloit-il faire dans cette galère ?\nScapin.\nIl ne devinoit pas ce malheur. Songez, monsieur, qu’il ne m’a donné que deux heures.\nGéronte.\nTu dis qu’il demande…\nScapin.\nCinq cents écus.\nGéronte.\nCinq cents écus ! N’a-t-il point de conscience ?\nScapin.\nVraiment oui, de la conscience à un Turc !\nGéronte.\nSait-il bien ce que c’est que cinq cents écus ?\nScapin.\nOui, monsieur ; il sait que c’est mille cinq cents livres.\nGéronte.\nCroit-il, le traître, que mille cinq cents livres se trouvent dans le pas d’un cheval ?\nScapin.\nCe sont des gens qui n’entendent point de raison.\nGéronte.\nMais que diable alloit-il faire à cette galère ?",
+   "situation": "Cette scène est la scène 11 de l’acte II dans notre édition, la scène 7 dans la plupart des éditions scolaires, qui découpent l’acte autrement. Ici, Scapin vient de prendre l’argent d’Argante. Il s’en prend maintenant à Géronte, le père de Léandre. L’extrait suit le récit du chantage turc : Scapin annonce la rançon de cinq cents écus, et Géronte réagit en se plaignant de la galère et en cherchant des échappatoires.",
+   "problematique": "Comment Molière fait-il d’une simple demande d’argent un morceau de théâtre comique ?",
+   "mouvements": [
+    {
+     "titre": "Le chantage : un récit mené avec urgence",
+     "lignes": "l. 1 à 5",
+     "analyse": [
+      "Scapin commence par un suspens : « Attendez, monsieur, nous y voici. » Il retient son récit pour mieux capter Géronte. Puis il enchaîne des verbes au passé composé qui donnent l’impression d’un récit vécu : « il a fait mettre la galère en mer », « il m’a fait mettre dans un esquif », « m’envoie vous dire ». Chaque détail est précis : le lieu (la galère), l’objet (l’esquif), la somme (« cinq cents écus »), la destination (« Alger »). Cette précision donne de la crédibilité au mensonge.",
+      "Il y ajoute un délai : « il ne m’a donné pour cela que deux heures ». La pression du temps, qui rappelle celle des Égyptiens à l’acte II, scène 6, interdit à Géronte de réfléchir. À la ligne 5, Scapin change de ton : « C’est à vous, monsieur, d’aviser promptement aux moyens de sauver des fers un fils que vous aimez avec tant de tendresse. » La phrase solennelle (« sauver des fers ») dramatise la situation, et le groupe « un fils que vous aimez » enferme le père dans le devoir d’aimer. Le chantage affectif est complet : si Géronte refuse de payer, il trahit son fils."
+     ]
+    },
+    {
+     "titre": "Le refrain de Géronte et les fausses solutions",
+     "lignes": "l. 6 à 17",
+     "analyse": [
+      "Géronte ne répond pas à la demande. Il répète : « Que diable alloit-il faire dans cette galère ? » La même phrase revient aux lignes 6, 10, 16 et 26. Le refrain exprime à la fois sa colère contre son fils et son refus de comprendre. Il se plaint du passé pour ne pas avoir à agir dans le présent. Scapin lui renvoie à chaque fois une réponse brève et fataliste, comme « Il ne songeoit pas à ce qui est arrivé » ou « Une méchante destinée conduit quelquefois les personnes ».",
+      "Entre les refrains, Géronte propose des solutions absurdes. La première est d’« envoyer la justice après lui » : Scapin la ruine par une question rhétorique, « La justice en pleine mer ! Vous moquez-vous des gens ? ». La seconde consiste à faire de Scapin un otage : « il faut que tu fasses ici l’action d’un serviteur fidèle ». L’adjectif « fidèle » est employé à contresens, puisque Scapin est en train de le tromper. Scapin refuse avec fausse humilité : le Turc ne voudra pas « un misérable comme moi ». L’autodénigrement est une manière de faire croire à la réalité de l’histoire.",
+      "Ainsi Géronte défend son argent. Chaque échappatoire évite de payer, et Scapin la refuse sans insister. Le valet mène le dialogue comme un maître d’escrime : il laisse le vieillard se fatiguer en paroles, puis le ramène à la somme."
+     ]
+    },
+    {
+     "titre": "Le marchandage : l’argent contre l’amour paternel",
+     "lignes": "l. 18 à 26",
+     "analyse": [
+      "Les répliques s’abrègent : « Tu dis qu’il demande… », « Cinq cents écus. » Géronte reprend la somme comme s’il ne pouvait la croire. « N’a-t-il point de conscience ? » est une question indignée que Scapin prolonge par une antiphrase : « Vraiment oui, de la conscience à un Turc ! » Scapin flatte le préjugé de Géronte, qui juge le Turc sans conscience, et en fait un motif de payer : on n’obtient rien d’un tel homme que de l’argent.",
+      "Géronte compte : « Sait-il bien ce que c’est que cinq cents écus ? ». Scapin répond par une conversion en livres : « il sait que c’est mille cinq cents livres ». Géronte choisit une expression populaire pour s’indigner : les livres « se trouvent dans le pas d’un cheval ». L’image familière dit que l’argent ne se ramasse pas sous les pas d’un cheval ; elle révèle l’avare : le malheur de son fils compte moins que la dépense.",
+      "Scapin conclut : « Ce sont des gens qui n’entendent point de raison. » La phrase générale ferme la discussion, et elle justifie son rôle de messager. La scène s’achève sur le refrain, « Mais que diable alloit-il faire à cette galère ? ». Le mot « Mais » montre que Géronte revient à sa plainte, après avoir épuisé les autres. La suite de la scène, où il tire sa bourse et la remet dans sa poche, lui donnera un geste de refus."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Analysez la phrase « Que diable alloit-il faire dans cette galère ? ». Réponse : c’est une phrase interrogative partielle, qui porte sur le complément d’objet de « faire » : « que » est le pronom interrogatif, complément d’objet direct de « faire ». Le sujet « il » est inversé et relié au verbe par un trait d’union (« alloit-il »), forme de l’interrogation soignée. « Diable » est un mot d’appui qui renforce la question, comme « donc ». « Alloit » est l’imparfait d’« aller », selon l’orthographe de l’époque (« allait »), employé dans la périphrase aller + infinitif. L’imparfait présente l’action comme déjà en cours, ce qui souligne le reproche."
+   ],
+   "conclusion": [
+    "La scène repose sur un contraste : un valet qui joue un récit pathétique, et un père qui répond par des plaintes comptables. Le refrain, la liste des solutions absurdes et le marchandage sur la somme montrent l’avarice de Géronte sans jamais la nommer. Le comique naît de ce que le spectateur sait que Scapin ment."
+   ],
+   "ouverture": [
+    "Molière doit l’idée de la scène au Pédant joué de Cyrano de Bergerac, où Granger répète : « Que diable aller faire aussi dans la galère d’un Turc ? ». Molière reprend la situation et lui donne plus de mouvement, avec le geste de la bourse. Dans L’Avare (1668), Harpagon, lui aussi, ne pense qu’à sa cassette."
+   ]
+  },
+  {
+   "slug": "acte-3-scene-14",
+   "titre": "La fausse mort de Scapin (acte III, scène 14)",
+   "extrait": "Scapin\nAhi, ahi. Messieurs, vous me voyez… ahi, vous me voyez dans un étrange état. Ahi. Je n’ai pas voulu mourir sans venir demander pardon à toutes les personnes que je puis avoir offensées. Ahi. Oui, messieurs, avant que de rendre le dernier soupir, je vous conjure de tout mon cœur de vouloir me pardonner tout ce que je puis vous avoir fait, et principalement le seigneur Argante et le seigneur Géronte. Ahi.\nArgante.\nPour moi, je te pardonne ; va, meurs en repos.\nScapin.\nC’est vous, Monsieur, que j’ai le plus offensé, par les coups de bâton que…\nGéronte.\nNe parle point davantage, je te pardonne aussi.\nScapin.\nÇ’a été une témérité bien grande à moi, que les coups de bâton que je…\nGéronte.\nLaissons cela.\nScapin.\nJ’ai, en mourant, une douleur inconcevable des coups de bâton que…\nGéronte.\nMon Dieu ! tais-toi.\nScapin.\nLes malheureux coups de bâton que je vous…\nGéronte.\nTais-toi, te dis-je ; j’oublie tout.\nScapin.\nHélas ! quelle bonté ! Mais est-ce de bon cœur, monsieur, que vous me pardonnez ces coups de bâton que…\nGéronte.\nHé ! oui. Ne parlons plus de rien ; je te pardonne tout : voilà qui est fait.\nScapin.\nAh ! Monsieur, je me sens tout soulagé depuis cette parole.\nGéronte.\nOui ; mais je te pardonne, à la charge que tu mourras.\nScapin.\nComment ! Monsieur ?\nGéronte.\nJe me dédis de ma parole, si tu réchappes.\nScapin.\nAhi, ahi. Voilà mes foiblesses qui me reprennent.\nArgante.\nSeigneur Géronte, en faveur de notre joie, il faut lui pardonner sans condition.\nGéronte.\nSoit.\nArgante.\nAllons souper ensemble, pour mieux goûter notre plaisir.\nScapin.\nEt moi, qu’on me porte au bout de la table, en attendant que je meure.",
+   "situation": "À la scène 14 de l’acte III, Carle vient d’annoncer l’accident de Scapin et de l’apporter devant les deux pères. L’extrait contient la fausse agonie de Scapin, son pardon par Argante et Géronte, puis l’invitation au souper et la dernière réplique de la pièce.",
+   "problematique": "Comment Scapin retourne-t-il à son profit la menace de châtiment, et comment la pièce se termine-t-elle sur le rire plutôt que sur la punition ?",
+   "mouvements": [
+    {
+     "titre": "Le mourant qui veut tout avouer",
+     "lignes": "l. 1 à 12",
+     "analyse": [
+      "Scapin arrive dans un état de mourant : il ponctue sa parole par des « Ahi », que Molière note dans le texte pour guider le jeu de l’acteur. La syntaxe est coupée, « vous me voyez… ahi, vous me voyez dans un étrange état ». Les points de suspension et les répétitions imitent le souffle court. Le lexique de la mort est solennel : « avant que de rendre le dernier soupir », « je vous conjure de tout mon cœur ». Scapin parle comme dans un testament, et le contraste avec le valet moqueur des actes précédents est la source du comique.",
+      "Le ressort de la scène est la phrase interrompue : « les coups de bâton que… ». Scapin veut avouer précisément ce qu’il a fait à Géronte, mais chaque fois, Géronte le coupe : « Ne parle point davantage », « Laissons cela », « Mon Dieu ! tais-toi », « Tais-toi, te dis-je ; j’oublie tout ». La progression de ces impératifs est mesurée : Géronte supporte de moins en moins qu’on lui rappelle les coups reçus dans le sac. La répétition de la phrase, avec une fin qui change à chaque fois (« que je… », « que je vous… »), est un procédé de farce.",
+      "Scapin se venge en même temps. Il oblige Géronte à prononcer plusieurs fois le pardon : « je te pardonne aussi », puis « je te pardonne tout : voilà qui est fait ». Il avait réclamé à l’acte II, scène 12, une « petite vengeance » : la voici sous une forme inattendue. Au lieu de frapper Géronte, il l’humilie en le forçant à répéter ce qu’il a subi.",
+      "Le jeu de scène compte autant que le texte. Les phrases inachevées obligent l’acteur à rester en suspens à chaque réplique, et laissent à Géronte, qui est le seul à pouvoir finir la phrase, le soin de l’interrompre. Le public a vu le sac à la scène 2 ; il comprend donc ce que Scapin ne dit pas, et rit de la gêne de Géronte, qui ne peut ni accuser un mourant ni oublier les coups."
+     ]
+    },
+    {
+     "titre": "Le pardon conditionnel et le souper final",
+     "lignes": "l. 13 à 21",
+     "analyse": [
+      "À la ligne 13, Scapin se dit « tout soulagé depuis cette parole », ce qui lui sert de transition. Géronte lui répond par un humour noir qui trahit sa rancune : « je te pardonne, à la charge que tu mourras ». Le pardon devient un marché, comme dans tout ce qui concerne Géronte. La cruauté de la phrase est comique parce que Géronte, qui ne sait pas que Scapin joue, croit offrir à un mourant une consolation.",
+      "Scapin oublie un instant son rôle : « Comment ! Monsieur ? ». L’exclamation, qui exprime un vrai étonnement, laisse voir le valet sous le mourant. Géronte aggrave la menace : « Je me dédis de ma parole, si tu réchappes. » La condition qu’il pose rend la mort souhaitable. Scapin se reprend aussitôt : « Ahi, ahi. Voilà mes foiblesses qui me reprennent. » Les « foiblesses », mot du mourant, sont aussi une façon de justifier son brusque sursaut.",
+      "Argante tranche : « il faut lui pardonner sans condition ». Géronte cède par un mot, « Soit. », très court après tant de discours. Argante propose le souper : « pour mieux goûter notre plaisir ». Le dernier mot revient à Scapin : « Et moi, qu’on me porte au bout de la table, en attendant que je meure. » Il garde la fiction de sa mort pour obtenir une place au festin. Le valet qui a trompé les pères s’assoit à leur table, et la pièce se termine sur son esprit plutôt que sur la punition."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Analysez la phrase : « Je me dédis de ma parole, si tu réchappes. » Réponse : « si tu réchappes » est une proposition subordonnée conjonctive circonstancielle de condition, introduite par la conjonction « si ». Elle est à l’indicatif présent, et la principale « Je me dédis de ma parole » est aussi au présent, avec la valeur d’un futur proche : la condition est présentée comme une possibilité réelle. Se dédire est un verbe pronominal. Le groupe « de ma parole » est un complément du verbe, introduit par la préposition « de »."
+   ],
+   "conclusion": [
+    "La pièce se clôt sans punition, par un mensonge de plus. Scapin a retourné la menace du gibet en un pardon, grâce à la fausse mort. La fin laisse intact le plaisir comique : les pères restent des pères et les valets des valets, mais la table réunit tout le monde."
+   ],
+   "ouverture": [
+    "Dans Le Malade imaginaire (1673), dernière pièce de Molière, Argan fait semblant d’être mort pour éprouver l’affection de sa famille. Dans les deux pièces, la mort feinte sert de révélateur : chez Argan, elle éprouve les sentiments de la famille ; chez Scapin, elle permet d’obtenir un pardon."
+   ]
+  }
+ ],
+ "fiche_bac": {
+  "intro": "Les Fourberies de Scapin est une comédie de Molière souvent étudiée au collège et au lycée pour le théâtre comique. Les sujets portent sur le valet de comédie, les procédés du rire, la critique des pères et la place de la farce chez un auteur classique.",
+  "parcours": "",
+  "problematiques": [
+   "Comment Molière construit-il une comédie de la ruse autour d’un valet ?",
+   "En quoi Les Fourberies de Scapin relève-t-elle de la farce, et en quoi dépasse-t-elle la farce ?",
+   "Que montre la pièce du pouvoir des pères et du rôle de l’argent ?",
+   "Pourquoi la pièce s’achève-t-elle par un pardon plutôt que par un châtiment ?"
+  ],
+  "axes": [
+   {
+    "titre": "Axe 1 : un valet qui mène l’intrigue",
+    "arguments": [
+     "Scapin organise tout. À l’acte I, scène 4, il fait répéter Octave comme un metteur en scène ; à l’acte II, il invente le spadassin pour Argante et la galère turque pour Géronte ; à l’acte III, il imite trois voix dans le sac.",
+     "Il refuse d’abord pour mieux se faire prier : à l’acte I, scène 2, il parle de ses « fourberies » comme d’un « noble métier », puis cède aux supplications d’Octave et de Hyacinte. À l’acte II, scène 7, il se fait encore supplier par Léandre avant d’accepter.",
+     "Il a son orgueil et sa vengeance : le sac de l’acte III, scène 2, répond à l’accusation de Géronte, et la fausse mort de l’acte III, scène 14, lui permet d’obtenir un pardon en forçant Géronte à le répéter."
+    ]
+   },
+   {
+    "titre": "Axe 2 : les ressorts du rire",
+    "arguments": [
+     "Le jeu physique : l’épée tirée contre Scapin à genoux (II, 5), le faux spadassin qui se bat contre des ennemis invisibles (II, 9), les coups de bâton dans le sac (III, 2).",
+     "Le jeu de langage : l’écho de la première scène, le refrain « Que diable alloit-il faire dans cette galère ? » (II, 11), le Gascon et l’étranger de la scène du sac (III, 2).",
+     "Le comique de situation : Zerbinette raconte la fourberie à Géronte sans le connaître (III, 3), Octave refuse comme épouse celle qu’il a déjà épousée (III, 11)."
+    ]
+   },
+   {
+    "titre": "Axe 3 : pères, argent et justice",
+    "arguments": [
+     "Les pères sont des dupes : Argante, qui se croit autoritaire, cède à la peur ; Géronte, avare, ne lâche sa bourse qu’après de longues hésitations (II, 11).",
+     "La justice est présentée comme un piège : la tirade de Scapin à Argante (II, 8) montre les « sergents, procureurs, avocats, greffiers » comme une chaîne de vols.",
+     "Le dénouement montre l’impuissance des projets paternels : « le hasard a fait ce que la prudence des pères avoit délibéré » (III, 9)."
+    ]
+   }
+  ],
+  "sujets": [
+   "Scapin est-il un simple valet de farce, ou un personnage plus complexe ?",
+   "En vous appuyant sur Les Fourberies de Scapin, vous direz comment le rire naît du jeu de la ruse et de la tromperie.",
+   "Le comique de la pièce repose-t-il surtout sur les actions ou sur les paroles ?",
+   "Comment le dénouement de la pièce confirme-t-il ou nuance-t-il la victoire de Scapin sur les pères ?"
+  ],
+  "oeuvres_en_echo": [
+   "L’Avare de Molière (1668) : un père avare face à des enfants qui veulent se marier, comme Géronte et Argante.",
+   "Le Mariage de Figaro de Beaumarchais (1784) : un valet plus intelligent que son maître mène l’intrigue.",
+   "Le Malade imaginaire de Molière (1673) : une mort feinte pour obtenir la vérité, comme celle de Scapin à l’acte III, scène 14.",
+   "Le Phormion de Térence : comédie latine dont la notice de l’édition dit que Molière a tiré l’idée première des Fourberies."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Dans quelle ville se passe l’action des Fourberies de Scapin ?",
+   "choix": [
+    "Paris",
+    "Naples",
+    "Tarente",
+    "Alger"
+   ],
+   "bonne": 1,
+   "explication": "La liste des personnages précise : « La scène est à Naples. » Tarente est la ville d’où la fille de Géronte est mandée, et Alger la destination imaginaire du fils enlevé."
+  },
+  {
+   "q": "Quel est le métier de Scapin ?",
+   "choix": [
+    "Serviteur de Léandre",
+    "Valet d’Octave",
+    "Notaire",
+    "Nourrice d’Hyacinte"
+   ],
+   "bonne": 0,
+   "explication": "La liste des personnages dit : « SCAPIN, valet de Léandre, et fourbe ». Sylvestre est le valet d’Octave."
+  },
+  {
+   "q": "Pourquoi Octave est-il désespéré à l’acte I, scène 1 ?",
+   "choix": [
+    "Il a perdu son argent au jeu",
+    "Son père revient et veut le marier alors qu’il est déjà marié en secret",
+    "Hyacinte l’a quitté",
+    "Léandre l’a trahi"
+   ],
+   "bonne": 1,
+   "explication": "Sylvestre lui confirme que son père arrive le matin même pour le marier à une fille de Géronte ; or Octave a épousé Hyacinte depuis trois jours (scène 2)."
+  },
+  {
+   "q": "Quel stratagème Scapin utilise-t-il pour tirer deux cents pistoles d’Argante ?",
+   "choix": [
+    "Un faux Turc",
+    "Un faux notaire",
+    "Un faux spadassin, frère de l’épousée, joué par Sylvestre",
+    "Un faux testament"
+   ],
+   "bonne": 2,
+   "explication": "À l’acte II, scènes 8 à 10, Scapin raconte qu’un brave, frère de l’épousée, accepte de rompre le mariage pour de l’argent ; Sylvestre, déguisé en spadassin, effraie Argante."
+  },
+  {
+   "q": "Quelle somme Scapin réclame-t-il à Géronte en inventant la galère turque ?",
+   "choix": [
+    "Deux cents pistoles",
+    "Trois cents écus",
+    "Cinq cents écus",
+    "Mille livres"
+   ],
+   "bonne": 2,
+   "explication": "Scapin dit que le Turc veut cinq cents écus dans les deux heures, somme que Scapin convertit à la demande de Géronte : « mille cinq cents livres »."
+  },
+  {
+   "q": "Quelle phrase Géronte répète dans la scène de la galère ?",
+   "choix": [
+    "Que le diable l’emporte !",
+    "Que diable alloit-il faire dans cette galère ?",
+    "Ce fils me coûte cher !",
+    "Va chercher la justice !"
+   ],
+   "bonne": 1,
+   "explication": "Géronte répète « Que diable alloit-il faire dans cette galère ? » à l’acte II, scène 11. La phrase vient du Pédant joué de Cyrano de Bergerac, comme le signale une note de l’édition."
+  },
+  {
+   "q": "Où Scapin fait-il entrer Géronte pour le battre ?",
+   "choix": [
+    "Dans un tonneau",
+    "Dans un sac",
+    "Dans une armoire",
+    "Dans une barque"
+   ],
+   "bonne": 1,
+   "explication": "À l’acte III, scène 2, Scapin persuade Géronte de se cacher dans un sac pour échapper à un ennemi, puis frappe sur le sac en contrefaisant des voix."
+  },
+  {
+   "q": "Pourquoi Géronte est-il si en colère après la scène du sac ?",
+   "choix": [
+    "Parce qu’il découvre que Scapin l’a fait battre sous prétexte de le sauver",
+    "Parce que Scapin a volé son argent",
+    "Parce que Léandre a menti",
+    "Parce que Zerbinette l’a frappé"
+   ],
+   "bonne": 0,
+   "explication": "Géronte sort du sac, aperçoit la fourberie et s’écrie : « C’est ainsi que tu m’assassines ? » Il veut ensuite faire pendre Scapin."
+  },
+  {
+   "q": "Qui apprend à Géronte la fourberie de la galère, sans savoir qui il est ?",
+   "choix": [
+    "Hyacinte",
+    "Nérine",
+    "Zerbinette",
+    "Carle"
+   ],
+   "bonne": 2,
+   "explication": "À l’acte III, scène 3, Zerbinette rit seule et raconte à Géronte l’histoire de la galère sans le reconnaître."
+  },
+  {
+   "q": "Quel nom Géronte portait-il à Tarente, selon Nérine ?",
+   "choix": [
+    "Pandolphe",
+    "Oronte",
+    "Argante",
+    "Sylvestre"
+   ],
+   "bonne": 0,
+   "explication": "Nérine l’appelle « seigneur Pandolphe » à l’acte III, scène 8 ; Géronte lui demande de dire désormais Géronte. Zerbinette, de son côté, cherche le nom de Géronte en hésitant sur « Oronte »."
+  },
+  {
+   "q": "Qui est Hyacinte, révélée à la fin de la pièce ?",
+   "choix": [
+    "La nièce d’Argante",
+    "La fille de Géronte",
+    "La sœur de Zerbinette",
+    "La nourrice de Léandre"
+   ],
+   "bonne": 1,
+   "explication": "Nérine annonce à Géronte que sa fille a épousé Octave : la fille que les deux pères voulaient marier à Octave est Hyacinte."
+  },
+  {
+   "q": "Qui est Zerbinette, selon la liste des personnages ?",
+   "choix": [
+    "Une nièce d’Argante",
+    "Une paysanne",
+    "Crue Égyptienne, et reconnue fille d’Argante",
+    "La fille de Géronte"
+   ],
+   "bonne": 2,
+   "explication": "La liste précise : « ZERBINETTE, crue Égyptienne, et reconnue fille d’Argante et amante de Léandre ». Le bracelet de l’acte III, scène 12 permet à Argante de la reconnaître."
+  },
+  {
+   "q": "Quelle est la dernière réplique de Scapin ?",
+   "choix": [
+    "Je pardonne à tout le monde.",
+    "Qu’on me porte au bout de la table, en attendant que je meure.",
+    "Je ne ferai plus de fourberies.",
+    "Qu’on me laisse mourir en paix."
+   ],
+   "bonne": 1,
+   "explication": "Après l’invitation d’Argante, Scapin répond : « Et moi, qu’on me porte au bout de la table, en attendant que je meure. »"
+  },
+  {
+   "q": "Quand la pièce a-t-elle été jouée pour la première fois, selon la notice de l’édition ?",
+   "choix": [
+    "Le 24 mai 1671",
+    "Le 18 février 1659",
+    "Le 17 février 1673",
+    "Le 12 juin 1666"
+   ],
+   "bonne": 0,
+   "explication": "La notice indique que la pièce fut représentée pour la première fois sur le théâtre du Palais-Royal le 24 mai 1671."
+  }
+ ],
+ "contexte": {
+  "intro": "Les Fourberies de Scapin est créée en 1671, deux ans avant la mort de Molière, sur la scène de la troupe qu’il dirige au Palais-Royal.",
+  "auteur": [
+   "Molière, de son vrai nom Jean-Baptiste Poquelin, est né à Paris en 1622 et mort à Paris en 1673. Il est à la fois auteur, acteur et directeur de troupe. La distribution donnée par l’édition lui attribue le rôle de Scapin.",
+   "Parmi ses comédies, on peut citer L’Avare (1668), Le Misanthrope (1666) et Le Malade imaginaire (1673), qu’il joue jusqu’à ses derniers jours. Il écrit aussi des farces, dont Les Fourberies de Scapin fait partie, selon la notice de l’édition."
+  ],
+  "epoque": [
+   "La pièce est créée au Palais-Royal, théâtre de la troupe de Molière. La notice de l’édition rappelle que Les Fourberies de Scapin est « une imitation de la comédie antique » à laquelle s’ajoutent des emprunts aux comédies d’intrigue.",
+   "Le Phormion de Térence a donné l’idée première de la pièce. Le Pédant joué de Cyrano de Bergerac a inspiré plusieurs scènes, dont celle de la galère et du sac. Molière, selon la notice, disait : « Je prends mon bien où je le trouve. »"
+  ],
+  "reception": [
+   "La notice de l’édition cite un jugement de Voltaire sur la pièce. Voltaire y rappelle que Boileau, dans son Art poétique, reprochait à Molière d’avoir « sans honte à Térence allié Tabarin » et de n’avoir plus fait reconnaître l’auteur du Misanthrope dans le sac de Scapin.",
+   "Voltaire répond que Molière n’a pas mêlé Térence et Tabarin dans ses vraies comédies, que le bas comique de ses farces était nécessaire pour soutenir sa troupe, et que Molière ne mettait pas Les Fourberies de Scapin au même rang que L’Avare ou Le Tartuffe."
+  ]
+ },
+ "faq_pages": {
+  "resume": [
+   {
+    "q": "Quel est le résumé des Fourberies de Scapin ?",
+    "r": "À Naples, Octave et Léandre, fils de deux pères en voyage, aiment sans leur accord Hyacinte et Zerbinette. Scapin, valet de Léandre, leur procure de l’argent en trompant Argante et Géronte. Le dénouement révèle que Hyacinte est la fille de Géronte et Zerbinette celle d’Argante, ce qui règle tout."
+   },
+   {
+    "q": "Comment se termine Les Fourberies de Scapin ?",
+    "r": "Argante et Géronte retrouvent chacun leur fille : Hyacinte, déjà épouse d’Octave, et Zerbinette, reconnue grâce à un bracelet. Carle annonce que Scapin est mourant. Scapin demande pardon, Argante et Géronte le lui accordent, et tous se rendent à un souper où Scapin demande qu’on le porte au bout de la table."
+   },
+   {
+    "q": "Que se passe-t-il dans l’acte 1 des Fourberies de Scapin ?",
+    "r": "L’acte I compte sept scènes. Octave apprend le retour de son père Argante, alors qu’il est déjà marié à Hyacinte. Scapin accepte de l’aider, lui fait répéter son rôle, puis persuade Argante que le mariage fut forcé. À la fin, il prépare Sylvestre à jouer un personnage pour obtenir de l’argent."
+   },
+   {
+    "q": "Que se passe-t-il dans l’acte 2 des Fourberies de Scapin ?",
+    "r": "Scapin réconcilie Léandre, qui l’avait menacé de son épée, puis réclame cinq cents écus pour Léandre et deux cents pistoles pour Octave. Il fait payer Argante par la peur d’un faux spadassin, joué par Sylvestre, puis Géronte par l’histoire d’une galère turque, avant de remettre l’argent aux deux jeunes gens."
+   },
+   {
+    "q": "Que se passe-t-il dans l’acte 3 des Fourberies de Scapin ?",
+    "r": "Scapin se venge de Géronte en l’enfermant dans un sac et en le faisant frapper. Zerbinette raconte la fourberie de la galère à Géronte lui-même. Nérine révèle que Hyacinte est la fille de Géronte, puis un bracelet prouve que Zerbinette est celle d’Argante. Scapin feint de mourir et obtient son pardon."
+   },
+   {
+    "q": "Où a lieu l’action des Fourberies de Scapin ?",
+    "r": "D’après la liste des personnages, « La scène est à Naples ». Le texte mentionne aussi le port, où Octave apprend l’arrivée de son père, et Tarente, d’où l’on attend la fille de Géronte. Le décor précis des scènes n’est pas indiqué dans l’édition."
+   }
+  ],
+  "personnages": [
+   {
+    "q": "Quels sont les personnages des Fourberies de Scapin ?",
+    "r": "La pièce compte dix personnages parlants : Argante et Géronte, les deux pères ; Octave et Léandre, leurs fils ; Hyacinte et Zerbinette, les jeunes filles ; Scapin et Sylvestre, valets ; Nérine, nourrice ; Carle, fourbe. La liste ajoute deux porteurs qui ne parlent pas."
+   },
+   {
+    "q": "Quels sont les personnages principaux des Fourberies de Scapin ?",
+    "r": "Le personnage principal est Scapin, qui conduit toute l’intrigue. Autour de lui, Octave et Léandre, ses jeunes maîtres, Argante et Géronte, les pères trompés, Hyacinte et Zerbinette, les deux jeunes filles aimées, et Sylvestre, valet d’Octave et complice de Scapin."
+   },
+   {
+    "q": "Quel est le lien entre les personnages des Fourberies de Scapin ?",
+    "r": "Argante est le père d’Octave et de Zerbinette, Géronte celui de Léandre et d’Hyacinte. Octave aime Hyacinte, la fille de Géronte, et Léandre aime Zerbinette, la fille d’Argante. Ces liens de famille ne sont révélés qu’à la fin, grâce à Nérine et à un bracelet."
+   },
+   {
+    "q": "Qui est Scapin dans Les Fourberies de Scapin ?",
+    "r": "Scapin est le valet de Léandre, présenté comme « fourbe » dans la liste des personnages. Il aide Octave et Léandre à tromper leurs pères pour obtenir de l’argent. Il est inventif et vaniteux, et se fait payer en gloire autant qu’en vengeance."
+   }
+  ],
+  "themes-et-analyse": [
+   {
+    "q": "Quels sont les thèmes principaux des Fourberies de Scapin ?",
+    "r": "Les thèmes principaux sont la ruse du valet contre l’autorité des pères, l’amour contrarié des jeunes gens, l’avarice d’Argante et de Géronte, la crainte de la justice et le hasard des reconnaissances. Le rire vient du contraste entre la prétendue habileté des pères et leur crédulité."
+   },
+   {
+    "q": "Quelle est la morale des Fourberies de Scapin ?",
+    "r": "La pièce n’énonce pas de morale. L’issue montre pourtant que les pères, en voulant décider des mariages sans consulter leurs enfants, sont dupés par un valet et par le hasard. Le dénouement pardonne tout : Scapin n’est pas puni, et l’on ne corrige pas les défauts, on en rit."
+   },
+   {
+    "q": "Quel est le message des Fourberies de Scapin ?",
+    "r": "Le message tient dans l’issue de l’intrigue : l’intelligence et l’amour l’emportent sur l’autorité paternelle et sur l’argent. La pièce montre aussi que les calculs des pères sont vains, puisque le hasard fait ce que leur prudence avait prévu. Le tout reste dans le registre de la farce."
+   },
+   {
+    "q": "Comment faire une analyse linéaire des Fourberies de Scapin ?",
+    "r": "Prenez un passage célèbre, par exemple la scène de la galère (acte II, scène 11), et suivez-le dans l’ordre : situation, problématique, puis mouvements successifs avec procédés et citations. Pour chaque mouvement, relevez un procédé comique précis, citez le texte, puis dites quel effet produit le passage sur le spectateur."
+   }
+  ]
+ }
+}

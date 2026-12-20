@@ -1,0 +1,97 @@
+{
+ "recueil": 226,
+ "slug": "sisina",
+ "titre": "Sisina",
+ "ordre": 60,
+ "type": "sonnet",
+ "section": "Spleen et Idéal",
+ "reponse_directe": "Sisina est un sonnet de Baudelaire qui fait le portrait d’une femme à l’énergie guerrière. Le poète la compare à Diane chasseresse puis à Théroigne, amante du carnage, avant de montrer son autre visage : « la douce guerrière » a l’âme charitable et un cœur qui garde « un réservoir de larmes » pour qui le mérite.",
+ "faits": [
+  [
+   "Forme",
+   "Sonnet de 14 alexandrins : deux quatrains (ABAB ABAB), puis deux tercets (CCD EDE)"
+  ],
+  [
+   "Procédé de construction",
+   "Deux comparaisons mythiques et historiques (vers 1 à 8), puis le pivot « Telle la Sisina ! » au vers 9"
+  ],
+  [
+   "Section",
+   "Spleen et Idéal, n° 59"
+  ],
+  [
+   "Recueil",
+   "Les Fleurs du mal, édition de 1861"
+  ]
+ ],
+ "explication": [
+  {
+   "titre": "De quoi parle le sonnet Sisina ?",
+   "texte": [
+    "Sisina est le nom d’une femme, et le texte n’en dit rien d’autre que ce que le poème fabrique : un portrait en trois temps. Le poète commence par deux figures de femmes combattantes, l’une mythique, l’autre historique, puis les rassemble dans une seule personne. Le dernier mouvement apporte le contraste, la bonté sous les armes."
+   ]
+  },
+  {
+   "titre": "Comment le poète prépare-t-il l’apparition de Sisina ?",
+   "texte": [
+    "Les deux premiers quatrains sont construits en parallèle. Le premier est un ordre à l’imaginaire, avec un impératif : « Imaginez Diane en galant équipage, / Parcourant les forêts ou battant les halliers ». Diane est la déesse chasseresse, « Superbe et défiant les meilleurs cavaliers ». Le second change de mode : une question, « Avez-vous vu Théroigne, amante du carnage, / Excitant à l’assaut un peuple sans souliers ». Théroigne désigne Théroigne de Méricourt, femme de la Révolution française, montrée ici « sabre au poing ».",
+    "Les deux images partagent les mêmes traits : cheveux et gorge au vent, « La joue et l’œil en feu ». La femme dont on parle est ardente, physique, bruyante. Le vers 9, « Telle la Sisina ! », arrive sans transition comme une chute de rythme, avec un point d’exclamation.",
+    "Les participes présents « Parcourant », « battant », « Excitant » et « montant » donnent aux deux portraits un mouvement continu : les guerrières n’y sont jamais au repos."
+   ]
+  },
+  {
+   "titre": "Pourquoi appelle-t-il Sisina une « douce guerrière » ?",
+   "texte": [
+    "Le vers 9 poursuit : « Mais la douce guerrière ». Les deux mots s’opposent, et le vers suivant l’explique : « A l’âme charitable autant que meurtrière ». Le même vers réunit la charité et le meurtre. La rime « guerrière » / « meurtrière » rapproche les deux faces.",
+    "Les vers 11 à 14 montrent la bonté en acte. Le « courage, affolé de poudre et de tambours » sait « mettre bas les armes » « Devant les suppliants ». Le cœur, « ravagé par la flamme », garde un « réservoir de larmes » pour celui « qui s’en montre digne ». Les images de feu du début, joue et œil en feu, réapparaissent dans la « flamme », mais elle conduit cette fois aux larmes."
+   ]
+  }
+ ],
+ "procedes": [
+  {
+   "procede": "Impératif",
+   "citation": "Imaginez Diane en galant équipage",
+   "effet": "Le poète donne l’ordre de se figurer la scène : la déesse chasseresse sert de première image."
+  },
+  {
+   "procede": "Question rhétorique",
+   "citation": "Avez-vous vu Théroigne, amante du carnage",
+   "effet": "Le lecteur est pris à partie, comme s’il avait assisté à la scène."
+  },
+  {
+   "procede": "Parallélisme",
+   "citation": "Cheveux et gorge au vent, s’enivrant de tapage",
+   "effet": "Les deux portraits reprennent les mêmes traits physiques : énergie, désordre, exaltation."
+  },
+  {
+   "procede": "Comparaison",
+   "citation": "Telle la Sisina !",
+   "effet": "Le vers 9 fait le lien entre les deux figures de guerrières et la femme du poème."
+  },
+  {
+   "procede": "Oxymore",
+   "citation": "la douce guerrière",
+   "effet": "La douceur et la guerre se rejoignent : le portrait se retourne vers la bonté."
+  },
+  {
+   "procede": "Antithèse",
+   "citation": "A l’âme charitable autant que meurtrière",
+   "effet": "Un vers équilibre charité et violence."
+  },
+  {
+   "procede": "Métaphore",
+   "citation": "un réservoir de larmes",
+   "effet": "Le cœur ardent est aussi un réservoir de pitié : la fin du poème prête à la guerrière une tendresse cachée."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Qui est Sisina dans le poème de Baudelaire ?",
+   "r": "Le texte ne dit pas qui est Sisina. Il la présente seulement par ce qu’elle fait ou paraît : une femme-guerrière, ardente, au cœur charitable. Le poème n’indique ni date ni circonstance, et la fiche s’en tient à ce portrait."
+  },
+  {
+   "q": "Qui est Théroigne dans Sisina ?",
+   "r": "Théroigne est Théroigne de Méricourt, une femme engagée dans la Révolution française. Baudelaire la cite pour son image de combattante : elle excite « un peuple sans souliers » à « l’assaut », « sabre au poing ». Le poème la rapproche de Diane, déesse mythologique de la chasse."
+  }
+ ]
+}

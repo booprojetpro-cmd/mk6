@@ -1,0 +1,63 @@
+{
+ "recueil": 226,
+ "slug": "moesta-et-errabunda",
+ "titre": "Moesta et errabunda",
+ "ordre": 63,
+ "type": "poème",
+ "section": "Spleen et Idéal",
+ "reponse_directe": "Moesta et errabunda est un poème de Baudelaire adressé à une certaine Agathe. Le poète rêve de fuir « l’immonde cité » vers la mer, puis vers un « vert paradis des amours enfantines ». Le dernier quintain pose une question sans réponse : ce paradis perdu est-il plus loin que l’Inde et la Chine ?",
+ "faits": [
+  ["Forme", "6 quintains d’alexandrins, soit 30 vers ; le cinquième vers de chaque strophe reprend le premier"],
+  ["Rimes", "ABABA dans chaque strophe, le dernier vers reprenant le premier"],
+  ["Titre", "Expression latine, donnée comme titre au poème"],
+  ["Section", "Spleen et Idéal, n° 62"],
+  ["Recueil", "Les Fleurs du mal, édition de 1861"]
+ ],
+ "explication": [
+  {
+   "titre": "De quoi parle Moesta et errabunda ?",
+   "texte": [
+    "Le poème s’ouvre sur une question à Agathe, dont le texte ne dit rien d’autre. De la ville noire, le poète s’échappe vers la mer, puis vers un paradis de l’enfance. L’évasion change de nature en cours de route : elle quitte l’espace pour entrer dans le temps. La dernière strophe n’apporte pas de consolation."
+   ]
+  },
+  {
+   "titre": "Comment la mer devient-elle un refuge ?",
+   "texte": [
+    "Le premier quintain oppose deux océans : le « noir océan de l’immonde cité » et « un autre océan où la splendeur éclate, / Bleu, clair, profond, ainsi que la virginité ». La ville est une mer noire et sale, la vraie mer est pure. Le vers 5 reprend le vers 1 : la question à Agathe se referme sur elle-même.",
+    "Le deuxième quintain (vers 6 à 10) est un éloge : « La mer, la vaste mer, console nos labeurs ! ». Elle est « rauque chanteuse », accompagnée par « l’immense orgue des vents grondeurs », et le poète s’étonne : quel démon l’a dotée « De cette fonction sublime de berceuse » ? Les images sont sonores : la mer est une voix qui berce, et son grondement est paradoxalement rassurant."
+   ]
+  },
+  {
+   "titre": "Pourquoi le poème passe-t-il du voyage au paradis perdu ?",
+   "texte": [
+    "Le cri du vers 11, « Emporte-moi, wagon ! enlève-moi, frégate ! », mêle train et bateau, moyens de transport modernes et anciens. Le vers 12 donne la raison : « ici la boue est faite de nos pleurs ». Le poète interroge alors Agathe : son cœur dit-il la même chose, « Loin des remords, des crimes, des douleurs » ? Il reprend les termes de sa propre plainte.",
+    "À la quatrième strophe, l’apostrophe « Comme vous êtes loin, paradis parfumé » dit la distance : ce paradis est trop lointain pour être atteint par un voyage. Au vers 21, la perspective se renverse : « Mais le vert paradis des amours enfantines ». L’énumération « Les courses, les chansons, les baisers, les bouquets » rassemble des plaisirs simples. Ce paradis est celui d’avant : il n’est plus ailleurs, il est avant."
+   ]
+  },
+  {
+   "titre": "Que veut dire la question finale ?",
+   "texte": [
+    "Le dernier quintain (vers 26 à 30) pose deux questions : « Est-il déjà plus loin que l’Inde et que la Chine ? » et « Peut-on le rappeler avec des cris plaintifs ». La première compare une distance de temps à une distance de géographie : le paradis de l’enfance est plus lointain que les pays les plus éloignés. La seconde reste sans réponse. Le poème se termine comme il avait commencé, sur une demande, et le vers 30 reprend le vers 26 sans avoir consolé personne."
+   ]
+  }
+ ],
+ "procedes": [
+  {"procede": "Apostrophe", "citation": "Dis-moi, ton cœur parfois s’envole-t-il, Agathe", "effet": "Le poème s’ouvre sur une question à une destinataire qui ne répond pas."},
+  {"procede": "Métaphore", "citation": "Loin du noir océan de l’immonde cité", "effet": "La ville est une mer sombre et sale, opposée à l’océan pur du rêve."},
+  {"procede": "Personnification", "citation": "La mer, la vaste mer, console nos labeurs !", "effet": "La mer est une consolatrice qui apaise les peines ; la répétition en fait un refrain."},
+  {"procede": "Métaphore", "citation": "rauque chanteuse / Qu’accompagne l’immense orgue des vents grondeurs", "effet": "La mer devient une chanteuse et les vents un orgue : le bruit prend un sens musical."},
+  {"procede": "Exclamation", "citation": "Emporte-moi, wagon ! enlève-moi, frégate !", "effet": "Le cri en deux ordres, et le « Loin ! loin ! » qui suit, exprime l’urgence de la fuite."},
+  {"procede": "Énumération", "citation": "Les courses, les chansons, les baisers, les bouquets", "effet": "Une liste de plaisirs simples fait revivre en quelques mots le paradis de l’enfance."},
+  {"procede": "Question rhétorique", "citation": "Est-il déjà plus loin que l’Inde et que la Chine ?", "effet": "La question dit que le paradis de l’enfance est inaccessible, plus loin que les pays lointains."}
+ ],
+ "faq": [
+  {
+   "q": "Que signifie Moesta et errabunda ?",
+   "r": "Le titre est latin : moesta veut dire triste, errabunda errante, deux adjectifs féminins. Il peut se traduire par triste et errante. Il annonce le thème du poème, une âme affligée qui voudrait s’en aller, même si le texte lui-même ne reprend jamais ces mots."
+  },
+  {
+   "q": "Qui est Agathe dans le poème de Baudelaire ?",
+   "r": "Agathe est la destinataire de la question qui ouvre le poème et revient aux vers 5 et 13. Le texte ne dit rien d’elle : ce n’est pas une personne décrite, mais une présence à laquelle le poète confie son envie de fuite. Aucun fait biographique n’est établi par le poème."
+  }
+ ]
+}

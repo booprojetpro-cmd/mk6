@@ -1,0 +1,58 @@
+{
+ "recueil": 226,
+ "slug": "la-pipe",
+ "titre": "La Pipe",
+ "ordre": 69,
+ "type": "sonnet",
+ "section": "Spleen et Idéal",
+ "reponse_directe": "La Pipe est un sonnet de Baudelaire dans lequel l’objet parle à la première personne : « Je suis la pipe d’un auteur ». Elle raconte comment elle console son maître quand il est « comblé de douleur » : elle enlace et berce son âme dans la fumée, et verse un « puissant dictame » qui guérit son esprit.",
+ "faits": [
+  ["Forme", "Sonnet : deux quatrains puis deux tercets, soit 14 vers"],
+  ["Mètre", "Octosyllabes (vers de huit syllabes)"],
+  ["Rimes", "ABBA ABBA dans les quatrains, puis CDD CEE dans les tercets"],
+  ["Voix", "Le poème est dit par la pipe elle-même (prosopopée)"],
+  ["Section", "Spleen et Idéal, n° 68"],
+  ["Recueil", "Les Fleurs du mal, édition de 1861"]
+ ],
+ "explication": [
+  {
+   "titre": "Qui parle dans La Pipe de Baudelaire ?",
+   "texte": [
+    "Le vers 1 donne la clef du poème : « Je suis la pipe d’un auteur ». C’est un objet qui prend la parole, un procédé que l’on appelle prosopopée. Le sonnet suit le monologue de la pipe qui présente son maître, son aspect, puis l’aide qu’elle lui apporte. Le ton est simple, presque familier, et contraste avec la gravité de la plupart des poèmes de la section."
+   ]
+  },
+  {
+   "titre": "Comment la pipe décrit-elle son maître et son rôle ?",
+   "texte": [
+    "Dans le premier quatrain, la pipe se présente par son visage : « On voit, à contempler ma mine / D’Abyssinienne ou de Cafrine, / Que mon maître est un grand fumeur ». La pipe se donne un visage sombre, celui d’une femme africaine, et en tire une déduction : sa couleur noircie trahit l’usage, et donc un maître fumeur. Le mot « Cafrine » est un terme ancien et daté.",
+    "Le second quatrain décrit sa fonction : « Quand il est comblé de douleur, / Je fume comme la chaumine / Où se prépare la cuisine / Pour le retour du laboureur ». La comparaison avec la maison du paysan est tendre : la fumée de la pipe annonce un foyer où l’on prépare le repas du soir. La pipe est une cuisinière qui accueille le fatigué."
+   ]
+  },
+  {
+   "titre": "Pourquoi la fumée console-t-elle le poète ?",
+   "texte": [
+    "Les tercets montrent l’action. Le vers 9 donne deux verbes de douceur, « J’enlace et je berce son âme », et la fumée devient un filet : « Dans le réseau mobile et bleu / Qui monte de ma bouche en feu ». L’image est visuelle (bleue, mobile) et corporelle : la pipe a une bouche, brûlante, qui exhale. Le « réseau » enveloppe l’âme sans la retenir.",
+    "Le dernier tercet (vers 12 à 14) donne le résultat : « Et je roule un puissant dictame / Qui charme son cœur et guérit / De ses fatigues son esprit ». Le dictame est une plante médicinale ; la fumée, que la pipe « roule » comme un breuvage, est donc un remède : c’est une métaphore. Le mot « esprit » à la fin du dernier vers clôt le sonnet sur la guérison. La fumée console sans condition, comme une nourrice."
+   ]
+  }
+ ],
+ "procedes": [
+  {"procede": "Prosopopée", "citation": "Je suis la pipe d’un auteur", "effet": "L’objet parle : la pipe devient un personnage qui raconte sa tâche."},
+  {"procede": "Personnification", "citation": "à contempler ma mine", "effet": "La pipe a un visage : le fourneau sculpté est vu comme une figure humaine."},
+  {"procede": "Comparaison", "citation": "Je fume comme la chaumine / Où se prépare la cuisine", "effet": "La pipe est assimilée à une chaumière dont la fumée annonce le repas : image de foyer et de chaleur."},
+  {"procede": "Verbes de douceur", "citation": "J’enlace et je berce son âme", "effet": "Deux verbes tendres donnent à la pipe un rôle de mère ou d’amante."},
+  {"procede": "Métaphore", "citation": "Dans le réseau mobile et bleu / Qui monte de ma bouche en feu", "effet": "La fumée est un filet bleu et mobile : image visuelle et douce de l’emprise de la pipe."},
+  {"procede": "Métaphore", "citation": "Et je roule un puissant dictame", "effet": "La fumée est un remède végétal : elle soigne le corps et l’esprit."},
+  {"procede": "Chute", "citation": "De ses fatigues son esprit.", "effet": "Le dernier vers énonce la guérison : la consolation est complète."}
+ ],
+ "faq": [
+  {
+   "q": "Que veut dire dictame dans La Pipe ?",
+   "r": "Le dictame est une plante à qui l’on attribuait autrefois des vertus de guérison. Dans le poème, le mot est une métaphore : la fumée de la pipe est un remède. Elle « charme son cœur et guérit / De ses fatigues son esprit »."
+  },
+  {
+   "q": "Pourquoi la pipe parle-t-elle dans le poème ?",
+   "r": "Baudelaire fait parler un objet pour donner un point de vue neuf sur l’écrivain : on le voit à travers celle qui l’accompagne dans ses peines. La pipe sait que son maître souffre et le console, et ce regard extérieur permet d’évoquer sa douleur sans pathos."
+  }
+ ]
+}

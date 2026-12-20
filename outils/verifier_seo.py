@@ -9,7 +9,7 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://editionspromet.fr"
 pages = sorted(set(glob.glob(R + "/livres/**/*.html", recursive=True) + glob.glob(R + "/oeuvres/**/*.html", recursive=True)
                    + glob.glob(R + "/listes/*.html") + glob.glob(R + "/etudes/*.html")
-                   + [R + "/" + p for p in ("a-propos.html", "charte-editoriale.html", "bac-francais-2027.html") if os.path.exists(R + "/" + p)]))
+                   + [R + "/" + p for p in ("a-propos.html", "charte-editoriale.html", "bac-francais-2027.html", "ressources-enseignants.html") if os.path.exists(R + "/" + p)]))
 bad, warn = 0, 0
 titles, descs, inbound = defaultdict(list), defaultdict(list), defaultdict(int)
 def err(*a):

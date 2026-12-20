@@ -1,0 +1,107 @@
+{
+ "recueil": 226,
+ "slug": "sepulture",
+ "titre": "Sépulture",
+ "ordre": 71,
+ "type": "sonnet",
+ "section": "Spleen et Idéal",
+ "reponse_directe": "Sépulture est un sonnet de Baudelaire adressé à un mort sans funérailles : si un « bon chrétien » l’enterre par charité derrière un vieux décombre, l’araignée tissera sa toile sur son « corps vanté », la vipère y fera ses petits et, toute l’année, il entendra les loups, les sorcières, les vieillards lubriques et les filous.",
+ "faits": [
+  [
+   "Forme",
+   "Sonnet : deux quatrains puis deux tercets, soit 14 vers"
+  ],
+  [
+   "Mètre",
+   "Octosyllabes (vers de huit syllabes)"
+  ],
+  [
+   "Rimes",
+   "ABAB CDCD dans les quatrains, puis EEF GGF dans les tercets"
+  ],
+  [
+   "Section",
+   "Spleen et Idéal, n° 70"
+  ],
+  [
+   "Recueil",
+   "Les Fleurs du mal, édition de 1861"
+  ]
+ ],
+ "explication": [
+  {
+   "titre": "De quoi parle Sépulture de Baudelaire ?",
+   "texte": [
+    "Le poème s’adresse à un « vous » que le texte ne nomme pas, et lui annonce l’enterrement qu’il peut attendre. Il n’aura pas de tombeau d’honneur : un inconnu l’enterre dans un coin, sans cérémonie, et la nuit. Le sonnet ne compte que deux phrases : la première (vers 1 à 8) s’ouvre par un « Si » et tire ses conséquences au futur ; la seconde remplit les tercets. Le titre désigne le lieu où l’on dépose un mort ; ici, ce lieu est un terrain vague."
+   ]
+  },
+  {
+   "titre": "Pourquoi un « bon chrétien » enterre-t-il ce corps dans un décombre ?",
+   "texte": [
+    "Le premier quatrain installe le décor : « Si par une nuit lourde et sombre / Un bon chrétien, par charité, / Derrière quelque vieux décombre / Enterre votre corps vanté ». Le chrétien agit « par charité », non par respect, et le mot « décombre » dit que l’endroit n’a rien de sacré. L’adjectif « vanté » pose une ironie : le corps a été célébré, il ne l’est plus. La phrase retarde sa conclusion : la principale n’arrive qu’au vers 7.",
+    "Le second quatrain donne un cadre cosmique : « À l’heure où les chastes étoiles / Ferment leurs yeux appesantis ». Les étoiles se couchent, comme pour ne pas voir. Puis le futur annonce ce qui s’installe dans la tombe : « L’araignée y fera ses toiles, / Et la vipère ses petits ». Les deux animaux occupent le corps comme une maison, l’un pour guetter, l’autre pour se reproduire.",
+    "La proposition principale n’arrive qu’au vers 7 : six vers de préparation, comme un corps jeté dans le décombre avant d’être recouvert. L’octosyllabe, vers court, rend cette attente nerveuse plutôt que solennelle."
+   ]
+  },
+  {
+   "titre": "Que vont entendre les morts toute l’année ?",
+   "texte": [
+    "Les tercets dessinent un monde sonore. Dans la tombe, le mort garde l’ouïe : « Vous entendrez toute l’année / Sur votre tête condamnée / Les cris lamentables des loups ». « Condamnée » dit à la fois qu’il est mort et qu’il est puni. Puis la liste s’allonge : « sorcières faméliques », « vieillards lubriques », « noirs filous ». Aux loups s’ajoutent des figures humaines de la marge, et le dernier vers y ajoute « les complots ». Tout ce que la société tient à l’écart se retrouve autour de la tombe.",
+    "Le sonnet ne livre pas de leçon morale. Il peint une fin sans honneur et laisse le lecteur décider si elle est le châtiment d’une vanité ou la seule vérité de la mort, débarrassée de ses cérémonies.",
+    "Le poète garde tout du long le vouvoiement, avec une politesse glacée : « votre corps », « votre tête ». Ces possessifs rappellent que le mort conserve un corps et une tête, qui entendent et subissent. La précision paraît cruelle, parce qu’elle ôte au mort la consolation de ne plus sentir.",
+    "Aucune parole de consolation n’y paraît : ni prière, ni pardon, ni mention de Dieu, sauf le geste du « bon chrétien », qui reste froid."
+   ]
+  }
+ ],
+ "procedes": [
+  {
+   "procede": "Hypothèse",
+   "citation": "Si par une nuit lourde et sombre",
+   "effet": "La phrase conditionnelle retarde la conséquence et installe un suspens de sept vers."
+  },
+  {
+   "procede": "Ironie",
+   "citation": "Enterre votre corps vanté",
+   "effet": "L’adjectif « vanté » rappelle une gloire passée : la célébrité ne protège pas de l’oubli."
+  },
+  {
+   "procede": "Personnification",
+   "citation": "À l’heure où les chastes étoiles / Ferment leurs yeux appesantis",
+   "effet": "Les étoiles semblent détourner le regard : le mort est abandonné par le ciel."
+  },
+  {
+   "procede": "Futur",
+   "citation": "L’araignée y fera ses toiles, / Et la vipère ses petits",
+   "effet": "Le futur donne à la scène un caractère de prophétie : le corps sera habité par des bêtes."
+  },
+  {
+   "procede": "Hypallage",
+   "citation": "Sur votre tête condamnée",
+   "effet": "L’adjectif « condamnée » dit à la fois la mort et la punition."
+  },
+  {
+   "procede": "Énumération",
+   "citation": "Et des sorcières faméliques, / Les ébats des vieillards lubriques / Et les complots des noirs filous.",
+   "effet": "Quatre figures de la nuit se succèdent : le cimetière est un monde de marges."
+  },
+  {
+   "procede": "Allitération",
+   "citation": "Les cris lamentables des loups",
+   "effet": "Le mot « lamentables » et la reprise du son l étirent le cri."
+  }
+ ],
+ "faq": [
+  {
+   "q": "À qui s’adresse le poème Sépulture ?",
+   "r": "Le texte parle à un « vous » qu’il ne nomme pas, dont le « corps vanté » sera enterré sans honneurs. Aucun nom, aucune biographie ne figurent dans le poème. Le sens reste donc ouvert : le destinataire peut être une personne célèbre, un orgueilleux ou un mort quelconque."
+  },
+  {
+   "q": "Que signifie le mot sépulture dans le titre ?",
+   "r": "Une sépulture est le lieu où l’on enterre un mort, ou l’action de l’enterrer. Le poème en donne une image négative : au lieu d’un tombeau soigné, une fosse anonyme « Derrière quelque vieux décombre », traversée de bruits nocturnes."
+  },
+  {
+   "q": "Le poème Sépulture est-il écrit en alexandrins ?",
+   "r": "Non, il est écrit en octosyllabes, des vers de huit syllabes. Il suit la forme du sonnet, avec deux quatrains (ABAB CDCD) et deux tercets (EEF GGF), mais les vers courts lui donnent un rythme rapide, qui contraste avec la solennité d’une cérémonie funèbre."
+  }
+ ]
+}

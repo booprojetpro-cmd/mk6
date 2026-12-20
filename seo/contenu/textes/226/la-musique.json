@@ -1,0 +1,111 @@
+{
+ "recueil": 226,
+ "slug": "la-musique",
+ "titre": "La Musique",
+ "ordre": 70,
+ "type": "poème",
+ "section": "Spleen et Idéal",
+ "reponse_directe": "La Musique est un poème de Baudelaire où l’écoute d’une musique devient une traversée en mer. Le poète s’embarque « vers ma pâle étoile », ressent les passions « d’un vaisseau qui souffre », est bercé par le bon vent comme par la tempête, puis tombe dans un « calme plat, grand miroir / De mon désespoir ».",
+ "faits": [
+  [
+   "Forme",
+   "14 vers, imprimés en deux quatrains et deux tercets"
+  ],
+  [
+   "Mètre",
+   "Alternance d’alexandrins et de vers de cinq syllabes : les vers impairs (1, 3, 5…) sont des alexandrins, les vers pairs (2, 4, 6…) ont cinq syllabes"
+  ],
+  [
+   "Rimes",
+   "ABAB CBCB DEDE FF ; le mot voile rime avec lui-même aux vers 4 et 8"
+  ],
+  [
+   "Section",
+   "Spleen et Idéal, n° 69"
+  ],
+  [
+   "Recueil",
+   "Les Fleurs du mal, édition de 1861"
+  ]
+ ],
+ "explication": [
+  {
+   "titre": "De quoi parle La Musique de Baudelaire ?",
+   "texte": [
+    "Le poème décrit l’effet de la musique sur celui qui l’écoute, et le raconte comme une navigation. Le « je » est le capitaine et le bateau, il subit les vagues et les vents, et son état dépend d’eux. Les quatorze vers ne comptent que trois phrases, longues, qui s’enchaînent comme une houle."
+   ]
+  },
+  {
+   "titre": "Comment la musique devient-elle une mer ?",
+   "texte": [
+    "Le vers 1 pose la comparaison : « La musique souvent me prend comme une mer ! ». Le verbe « prend » dit la force d’un élément qui saisit. Le poète se lance alors : « Vers ma pâle étoile, / Sous un plafond de brume ou dans un vaste éther, / Je mets à la voile ». Le ciel est tantôt couvert de brume, tantôt un « vaste éther » clair. Le mouvement vers « ma pâle étoile » est personnel : il vise une étoile qui lui appartient.",
+    "Aux vers 5 à 8, le corps devient navire. « La poitrine en avant et les poumons gonflés / Comme de la toile » : les poumons sont des voiles pleines de vent. Le poète « escalade le dos des flots amoncelés / Que la nuit me voile ». Il n’y a plus de distance entre la respiration et la navigation.",
+    "Le poème est tendu entre deux images de ciel : « ma pâle étoile » au vers 2 et « un plafond de brume » au vers 3. L’étoile est un but, la brume un obstacle. On peut lire ce balancement comme celui de l’écoute : la musique éloigne et rapproche à la fois, et le poète se lance sans savoir s’il trouvera la clarté ou la brume."
+   ]
+  },
+  {
+   "titre": "Que signifient la tempête et le calme plat ?",
+   "texte": [
+    "Les vers 9 à 12 identifient le poète à son navire : « Je sens vibrer en moi toutes les passions / D’un vaisseau qui souffre ». Le « bon vent » et la « tempête et ses convulsions » ont le même effet : ils « Me bercent ». Le verbe, placé au début du vers 13, surprend. Même la tempête berce : la violence musicale est ressentie comme une consolation.",
+    "Le dernier mouvement renverse l’image : « D’autre fois, calme plat, grand miroir / De mon désespoir ! ». Quand le vent tombe, la mer devient lisse comme un miroir, et le poète n’y voit plus que son désespoir. Le calme, que l’on attend rassurant, est la pire des situations : la musique silencieuse renvoie à lui-même. Le dernier vers, de cinq syllabes, tombe sans appui."
+   ]
+  },
+  {
+   "titre": "Pourquoi les vers alternent-ils entre longs et courts ?",
+   "texte": [
+    "Les vers de douze syllabes portent le mouvement : le lancement, la montée des vagues, la tempête. Les vers courts de cinq syllabes retombent comme la crête d’une vague : « Je mets à la voile », « Que la nuit me voile », « Sur l’immense gouffre ». La rime du mot voile à deux reprises (« à la voile », « me voile ») double l’effet : le même son revient comme la même houle, avec deux sens différents, un nom puis un verbe."
+   ]
+  }
+ ],
+ "procedes": [
+  {
+   "procede": "Comparaison",
+   "citation": "La musique souvent me prend comme une mer !",
+   "effet": "La musique est une force qui saisit le poète comme la mer saisit un navire."
+  },
+  {
+   "procede": "Métaphore filée",
+   "citation": "Je mets à la voile",
+   "effet": "Le poète se fait marin : la traversée musicale est racontée dans le vocabulaire de la navigation."
+  },
+  {
+   "procede": "Comparaison",
+   "citation": "La poitrine en avant et les poumons gonflés / Comme de la toile",
+   "effet": "Le souffle devient une voile : le corps est devenu un navire."
+  },
+  {
+   "procede": "Rime identique",
+   "citation": "Que la nuit me voile",
+   "effet": "Le mot « voile » revient à la rime avec un autre sens (nom, puis verbe) : la musique est faite de reprises."
+  },
+  {
+   "procede": "Identification",
+   "citation": "Je sens vibrer en moi toutes les passions / D’un vaisseau qui souffre",
+   "effet": "Le poète ressent les émotions du navire : il se confond avec lui."
+  },
+  {
+   "procede": "Paradoxe",
+   "citation": "Le bon vent, la tempête et ses convulsions / Sur l’immense gouffre / Me bercent.",
+   "effet": "Le bon vent comme la tempête bercent : la violence est apaisante."
+  },
+  {
+   "procede": "Métaphore",
+   "citation": "calme plat, grand miroir / De mon désespoir",
+   "effet": "La mer lisse devient un miroir : le silence renvoie le poète à son désespoir."
+  }
+ ],
+ "faq": [
+  {
+   "q": "La Musique de Baudelaire est-il un sonnet ?",
+   "r": "Le poème a quatorze vers et une disposition en deux quatrains et deux tercets, comme un sonnet, mais il alterne l’alexandrin avec un vers de cinq syllabes, et ses rimes (ABAB CBCB DEDE FF) ne suivent pas le schéma classique. On le range donc plutôt parmi les poèmes à forme libre."
+  },
+  {
+   "q": "Quelle est la date de La Musique de Baudelaire ?",
+   "r": "Le texte ne porte aucune date. Il appartient à la section Spleen et Idéal des Fleurs du mal, dans l’édition de 1861, où il occupe la soixante-dixième place. Cette fiche s’appuie sur cette édition."
+  },
+  {
+   "q": "Peut-on confondre La Musique avec d’autres poèmes du même titre ?",
+   "r": "Oui, car plusieurs auteurs ont écrit sur la musique. Rimbaud, par exemple, a écrit un poème intitulé À la musique, qui décrit une scène de place publique. Celui de Baudelaire est un tout autre texte : une traversée en mer où le poète est à la fois navire et capitaine."
+  }
+ ]
+}

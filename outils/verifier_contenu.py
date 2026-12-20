@@ -125,7 +125,7 @@ def check(path):
             err.append(f"CITATION INTROUVABLE ({p}) : « {q[:90]} »")
     for k, pp in enumerate(c.get("personnages", [])):
         nom = re.sub(r"\(.*?\)", "", pp.get("nom", ""))
-        toks = [t for t in re.findall(r"[A-ZÀ-ÖØ-Þ][\w’'-]{2,}", nom) if t not in ("Le", "La", "Les", "Madame", "Monsieur", "Mademoiselle", "Docteur", "Abbé", "Frère")]
+        toks = [t for t in re.findall(r"[A-ZÀ-ÖØ-ÞŒÆ][\w’'-]{2,}", nom) if t not in ("Le", "La", "Les", "Madame", "Monsieur", "Mademoiselle", "Docteur", "Abbé", "Frère")]
         if not toks or not any(norm(t) in src_n for t in toks): err.append(f"NOM ABSENT DU TEXTE : {pp.get('nom')}")
     all_text = " ".join(s for _, s in prose_fields(c)).lower()
     for f in CREUX:
@@ -166,7 +166,6 @@ def main():
     files = args or sorted(glob.glob(os.path.join(CONTENU, "**", "*.json"), recursive=True))
     files = [f for f in files if not f.endswith("valide.json")]
     vf = os.path.join(CONTENU, "valide.json")
-    V = json.load(open(vf, encoding="utf-8")) if os.path.exists(vf) else {}
     results = [check(f) for f in files]
     # quasi-doublons : comparaison avec tous les autres fichiers du dossier
     every = sorted(glob.glob(os.path.join(CONTENU, "**", "*.json"), recursive=True))
@@ -175,7 +174,7 @@ def main():
         if f.endswith("valide.json"): continue
         try: sh[os.path.relpath(f, CONTENU)] = shingles(json.load(open(f, encoding="utf-8")))
         except Exception: pass
-    bad = 0
+    bad, maj = 0, {}
     for (rel, c, err), f in zip(results, files):
         mine = sh.get(rel, set())
         for o, s in sh.items():
@@ -183,14 +182,25 @@ def main():
             j = len(mine & s) / max(1, min(len(mine), len(s)))
             if j > 0.25: err.append(f"QUASI-DOUBLON avec {o} ({j:.0%})")
         if err:
-            bad += 1; V.pop(rel, None)
+            bad += 1; maj[rel] = None
             print(f"✗ {rel}"); [print("   ", e) for e in err[:25]]
             if len(err) > 25: print(f"    … {len(err) - 25} autres")
         else:
-            V[rel] = hashlib.sha1(open(f, "rb").read()).hexdigest()[:16]
+            maj[rel] = hashlib.sha1(open(f, "rb").read()).hexdigest()[:16]
             print(f"✓ {rel}")
-    V = {k: v for k, v in V.items() if os.path.exists(os.path.join(CONTENU, k))}
-    json.dump(V, open(vf, "w", encoding="utf-8"), indent=0, sort_keys=True)
+    # Mise à jour atomique de valide.json, sous verrou : plusieurs agents peuvent vérifier en même temps.
+    import fcntl, tempfile
+    with open(vf + ".lock", "w") as lk:
+        fcntl.flock(lk, fcntl.LOCK_EX)
+        try: V = json.load(open(vf, encoding="utf-8")) if os.path.exists(vf) else {}
+        except ValueError: V = {}
+        for k, v in maj.items():
+            if v is None: V.pop(k, None)
+            else: V[k] = v
+        V = {k: v for k, v in V.items() if os.path.exists(os.path.join(CONTENU, k))}
+        fd, tmp = tempfile.mkstemp(dir=CONTENU, suffix=".tmp")
+        with os.fdopen(fd, "w", encoding="utf-8") as fh: json.dump(V, fh, indent=0, sort_keys=True)
+        os.replace(tmp, vf)
     print(f"{len(files) - bad}/{len(files)} fichiers valides")
     sys.exit(1 if bad else 0)
 

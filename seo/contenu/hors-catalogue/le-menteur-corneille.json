@@ -8,16 +8,46 @@
   "source": "https://fr.wikisource.org/wiki/Le_Menteur_(Corneille,_Marty-Laveaux,_1862)",
   "source_nom": "Wikisource, édition Marty-Laveaux (1862)",
   "faits": [
-    ["Genre", "Comédie en cinq actes et en vers (alexandrins à rimes plates)"],
-    ["Auteur", "Pierre Corneille (1606-1684)"],
-    ["Édition originale", "1644, à Paris, chez Antoine de Sommaville (in-4°, 4 feuillets et 130 pages)"],
-    ["Création", "Au théâtre du Marais, le même hiver que La Mort de Pompée ; l’acteur Jodelet jouait Cliton"],
-    ["Longueur", "5 actes, 36 scènes, environ 1 800 vers"],
-    ["Lieu de l’action", "Paris : le jardin des Tuileries (acte I), puis la place Royale (actes II à V)"],
-    ["Durée de l’action", "D’un matin au lendemain ; Corneille réclame les vingt-quatre heures entières"],
-    ["Personnages principaux", "Dorante, Cliton, Géronte, Clarice, Lucrèce, Alcippe, Philiste"],
-    ["Source", "La Verdad sospechosa (La Vérité suspecte) de Juan Ruiz de Alarcón, d’abord attribuée à Lope de Vega"],
-    ["Parcours bac 2027", "Mensonge et comédie"]
+    [
+      "Genre",
+      "Comédie en cinq actes et en vers (alexandrins à rimes plates)"
+    ],
+    [
+      "Auteur",
+      "Pierre Corneille (1606-1684)"
+    ],
+    [
+      "Édition originale",
+      "1644, à Paris, chez Antoine de Sommaville (in-4°, 4 feuillets et 130 pages)"
+    ],
+    [
+      "Création",
+      "Au théâtre du Marais, le même hiver que La Mort de Pompée ; l’acteur Jodelet jouait Cliton"
+    ],
+    [
+      "Longueur",
+      "5 actes, 36 scènes, environ 1 800 vers"
+    ],
+    [
+      "Lieu de l’action",
+      "Paris : le jardin des Tuileries (acte I), puis la place Royale (actes II à V)"
+    ],
+    [
+      "Durée de l’action",
+      "D’un matin au lendemain ; Corneille réclame les vingt-quatre heures entières"
+    ],
+    [
+      "Personnages principaux",
+      "Dorante, Cliton, Géronte, Clarice, Lucrèce, Alcippe, Philiste"
+    ],
+    [
+      "Source",
+      "La Verdad sospechosa (La Vérité suspecte) de Juan Ruiz de Alarcón, d’abord attribuée à Lope de Vega"
+    ],
+    [
+      "Parcours bac 2027",
+      "Mensonge et comédie"
+    ]
   ],
   "reponse_directe": "Le Menteur est une comédie en cinq actes et en vers de Pierre Corneille, publiée en 1644. À Paris, Dorante, qui vient d’abandonner le droit à Poitiers, enchaîne les mensonges : faux exploits de guerre, fausse fête sur l’eau, faux mariage. Il se trompe sur le nom de celle qu’il courtise et finit par épouser Lucrèce.",
   "resume_court": "Arrivé de Poitiers la veille, Dorante rencontre aux Tuileries deux jeunes femmes, Clarice et Lucrèce, et se fait passer pour un héros des guerres d’Allemagne. Il croit que celle qui lui a parlé s’appelle Lucrèce : c’est Clarice. Pour éviter le mariage que son père arrange justement avec Clarice, il s’invente une épouse à Poitiers. Ses mensonges se multiplient, se croisent et finissent par se retourner contre lui. Démasqué, il reporte son amour sur la vraie Lucrèce et l’épouse.",
@@ -350,26 +380,106 @@
     }
   ],
   "citations": [
-    {"texte": "À la fin j’ai quitté la robe pour l’épée", "chapitre": "Acte I, scène 1", "contexte": "Premier vers de la pièce, prononcé par Dorante. Il annonce son changement d’état : il abandonne le droit, symbolisé par la robe, pour la vie d’un gentilhomme d’épée. Tout le personnage est dans ce désir de changer d’identité."},
-    {"texte": "La façon de donner vaut mieux que ce qu’on donne.", "chapitre": "Acte I, scène 1", "contexte": "Maxime de Cliton sur la libéralité en amour. La manière compte plus que le cadeau lui-même. Le vers, devenu proverbial, annonce le thème de l’apparence, et Dorante le reprendra à l’acte IV pour acheter les domestiques de Lucrèce."},
-    {"texte": "Un cœur qui veut aimer, et qui sait comme on aime,\nN’en demande jamais licence qu’à soi-même.", "chapitre": "Acte I, scène 3", "contexte": "Réponse de Clarice à Dorante qui lui demande la permission de l’aimer. Elle le congédie avec esprit, sans le décourager. La réplique montre une jeune femme libre et maîtresse de la conversation."},
-    {"texte": "J’enrage de me taire et d’entendre mentir !", "chapitre": "Acte I, scène 5", "contexte": "Aparté de Cliton pendant que Dorante s’attribue la fête sur l’eau. Le valet sert de relais au spectateur, qui sait que son maître est arrivé la veille. Le vers résume la situation comique de témoin réduit au silence."},
-    {"texte": "Le lieu s’accorde, et l’heure ; et le reste n’est rien.", "chapitre": "Acte I, scène 5", "contexte": "Alcippe répond à Philiste, qui doute du récit de Dorante. La jalousie retient les coïncidences et écarte les invraisemblances. Le vers explique pourquoi le mensonge réussit : chacun croit ce qu’il craint ou ce qu’il désire."},
-    {"texte": "On s’introduit bien mieux à titre de vaillant", "chapitre": "Acte I, scène 6", "contexte": "Dorante justifie devant Cliton son rôle de faux soldat. Le titre de guerrier ouvre les portes mieux que le savoir juridique. Ce vers ouvre l’éloge du mensonge, un des passages les plus étudiés au bac."},
-    {"texte": "Vous seriez un grand maître à faire des romans", "chapitre": "Acte I, scène 6", "contexte": "Cliton, ironique, compare son maître à un romancier capable d’inventer festins et batailles. Le vers relie le mensonge à la création littéraire, idée centrale pour le parcours Mensonge et comédie."},
-    {"texte": "Les visages souvent sont de doux imposteurs", "chapitre": "Acte II, scène 2", "contexte": "Clarice explique à Isabelle qu’on ne peut juger un futur époux sur sa mine. Elle veut connaître l’homme dans l’âme. Le vers formule le thème de l’apparence trompeuse, que Dorante incarne sans qu’elle le sache encore."},
-    {"texte": "Oh ! l’utile secret que mentir à propos !", "chapitre": "Acte II, scène 6", "contexte": "Dorante se félicite après avoir trompé son père avec le faux mariage de Poitiers. Il fait du mensonge une technique efficace, presque une vertu pratique. Le vers est souvent cité comme la devise du personnage."},
-    {"texte": "Et j’ai déjà querelle, amour et mariage", "chapitre": "Acte II, scène 8", "contexte": "Dorante, seul, dresse le bilan de sa première journée parisienne. L’énumération ternaire résume l’intrigue et montre le rythme effréné de la comédie. Il ajoute qu’un procès suffirait à l’achever."},
-    {"texte": "Tout homme de courage est homme de parole", "chapitre": "Acte III, scène 2", "contexte": "Alcippe refuse de croire que Dorante, si brave au duel, ait pu mentir. Il défend une morale aristocratique qui lie honneur et vérité. Philiste lui répond aussitôt que l’on peut être vaillant et menteur."},
-    {"texte": "Est vaillant par nature et menteur par coutume.", "chapitre": "Acte III, scène 2", "contexte": "Philiste définit Dorante par une antithèse parfaitement équilibrée. Le courage est inné, le mensonge est une habitude. Le vers corrige l’idée d’Alcippe et donne le portrait le plus juste du héros."},
-    {"texte": "Un menteur est toujours prodigue de serments.", "chapitre": "Acte III, scène 5", "contexte": "Clarice, à la fenêtre, répond à Dorante qui jure que la foudre l’écrase s’il ment. La maxime retourne contre lui ses serments : plus il jure, moins on le croit. Elle prépare la remarque de Cliton sur la vérité discréditée."},
-    {"texte": "Quand un menteur la dit,\nEn passant par sa bouche, elle perd son crédit.", "chapitre": "Acte III, scène 6", "contexte": "Cliton répond à Dorante, qui assure avoir dit la vérité sur son amour. C’est la punition logique du menteur : on ne le croit plus, même sincère. La formule rejoint le titre espagnol, La Vérité suspecte."},
-    {"texte": "Vous les hachez menu comme chair à pâtés.", "chapitre": "Acte IV, scène 3", "contexte": "Cliton se moque des mensonges de Dorante, qui vient de prétendre parler dix langues. L’image culinaire, familière, contraste avec le style noble et rappelle le registre du valet de comédie."},
-    {"texte": "Il faut bonne mémoire après qu’on a menti.", "chapitre": "Acte IV, scène 5", "contexte": "Maxime de Cliton après la confusion des noms Pyrandre et Armédon. Dorante répond que l’esprit a secouru le défaut de mémoire. Le vers énonce la loi qui finit par perdre le menteur."},
-    {"texte": "De le croire à l’aimer la distance est petite", "chapitre": "Acte IV, scène 9", "contexte": "Clarice avertit Lucrèce, qui prétend seulement pencher à croire Dorante. La maxime décrit la logique du sentiment : croire un homme sincère conduit vite à l’aimer. Elle annonce le dénouement."},
-    {"texte": "Qui se dit gentilhomme, et ment comme tu fais,\nIl ment quand il le dit, et ne le fut jamais.", "chapitre": "Acte V, scène 3", "contexte": "Géronte condamne son fils au nom de l’honneur nobiliaire. Le mensonge annule la noblesse : celui qui ment n’est pas gentilhomme. C’est la condamnation morale la plus nette de la pièce, dans un registre proche de la tragédie."},
-    {"texte": "Quoi ? même en disant vrai, vous mentiez en effet !", "chapitre": "Acte V, scène 4", "contexte": "Cliton découvre que Dorante a fait demander Lucrèce surtout pour être cru, alors que son cœur hésite. Le paradoxe montre que le mensonge a envahi jusqu’aux paroles vraies du héros."},
-    {"texte": "Par un si rare exemple apprenez à mentir.", "chapitre": "Acte V, scène 7", "contexte": "Dernier vers de la pièce, dit par Cliton seul en scène et adressé au public. L’antiphrase laisse la morale ouverte : leçon ironique contre le mensonge ou hommage amusé à l’habileté du héros."}
+    {
+      "texte": "À la fin j’ai quitté la robe pour l’épée",
+      "chapitre": "Acte I, scène 1, Dorante",
+      "contexte": "Premier vers de la pièce, prononcé par Dorante. Il annonce son changement d’état : il abandonne le droit, symbolisé par la robe, pour la vie d’un gentilhomme d’épée. Tout le personnage est dans ce désir de changer d’identité."
+    },
+    {
+      "texte": "La façon de donner vaut mieux que ce qu’on donne.",
+      "chapitre": "Acte I, scène 1, Cliton",
+      "contexte": "Maxime de Cliton sur la libéralité en amour. La manière compte plus que le cadeau lui-même. Le vers, devenu proverbial, annonce le thème de l’apparence, et Dorante le reprendra à l’acte IV pour acheter les domestiques de Lucrèce."
+    },
+    {
+      "texte": "Un cœur qui veut aimer, et qui sait comme on aime,\nN’en demande jamais licence qu’à soi-même.",
+      "chapitre": "Acte I, scène 3, Clarice",
+      "contexte": "Réponse de Clarice à Dorante qui lui demande la permission de l’aimer. Elle le congédie avec esprit, sans le décourager. La réplique montre une jeune femme libre et maîtresse de la conversation."
+    },
+    {
+      "texte": "J’enrage de me taire et d’entendre mentir !",
+      "chapitre": "Acte I, scène 5, Cliton",
+      "contexte": "Aparté de Cliton pendant que Dorante s’attribue la fête sur l’eau. Le valet sert de relais au spectateur, qui sait que son maître est arrivé la veille. Le vers résume la situation comique de témoin réduit au silence."
+    },
+    {
+      "texte": "Le lieu s’accorde, et l’heure ; et le reste n’est rien.",
+      "chapitre": "Acte I, scène 5, Alcippe",
+      "contexte": "Alcippe répond à Philiste, qui doute du récit de Dorante. La jalousie retient les coïncidences et écarte les invraisemblances. Le vers explique pourquoi le mensonge réussit : chacun croit ce qu’il craint ou ce qu’il désire."
+    },
+    {
+      "texte": "On s’introduit bien mieux à titre de vaillant",
+      "chapitre": "Acte I, scène 6, Dorante",
+      "contexte": "Dorante justifie devant Cliton son rôle de faux soldat. Le titre de guerrier ouvre les portes mieux que le savoir juridique. Ce vers ouvre l’éloge du mensonge, un des passages les plus étudiés au bac."
+    },
+    {
+      "texte": "Vous seriez un grand maître à faire des romans",
+      "chapitre": "Acte I, scène 6, Cliton",
+      "contexte": "Cliton, ironique, compare son maître à un romancier capable d’inventer festins et batailles. Le vers relie le mensonge à la création littéraire, idée centrale pour le parcours Mensonge et comédie."
+    },
+    {
+      "texte": "Les visages souvent sont de doux imposteurs",
+      "chapitre": "Acte II, scène 2, Clarice",
+      "contexte": "Clarice explique à Isabelle qu’on ne peut juger un futur époux sur sa mine. Elle veut connaître l’homme dans l’âme. Le vers formule le thème de l’apparence trompeuse, que Dorante incarne sans qu’elle le sache encore."
+    },
+    {
+      "texte": "Oh ! l’utile secret que mentir à propos !",
+      "chapitre": "Acte II, scène 6, Dorante",
+      "contexte": "Dorante se félicite après avoir trompé son père avec le faux mariage de Poitiers. Il fait du mensonge une technique efficace, presque une vertu pratique. Le vers est souvent cité comme la devise du personnage."
+    },
+    {
+      "texte": "Et j’ai déjà querelle, amour et mariage",
+      "chapitre": "Acte II, scène 8, Dorante",
+      "contexte": "Dorante, seul, dresse le bilan de sa première journée parisienne. L’énumération ternaire résume l’intrigue et montre le rythme effréné de la comédie. Il ajoute qu’un procès suffirait à l’achever."
+    },
+    {
+      "texte": "Tout homme de courage est homme de parole",
+      "chapitre": "Acte III, scène 2, Alcippe",
+      "contexte": "Alcippe refuse de croire que Dorante, si brave au duel, ait pu mentir. Il défend une morale aristocratique qui lie honneur et vérité. Philiste lui répond aussitôt que l’on peut être vaillant et menteur."
+    },
+    {
+      "texte": "Est vaillant par nature et menteur par coutume.",
+      "chapitre": "Acte III, scène 2, Philiste",
+      "contexte": "Philiste définit Dorante par une antithèse parfaitement équilibrée. Le courage est inné, le mensonge est une habitude. Le vers corrige l’idée d’Alcippe et donne le portrait le plus juste du héros."
+    },
+    {
+      "texte": "Un menteur est toujours prodigue de serments.",
+      "chapitre": "Acte III, scène 5, Clarice",
+      "contexte": "Clarice, à la fenêtre, répond à Dorante qui jure que la foudre l’écrase s’il ment. La maxime retourne contre lui ses serments : plus il jure, moins on le croit. Elle prépare la remarque de Cliton sur la vérité discréditée."
+    },
+    {
+      "texte": "Quand un menteur la dit,\nEn passant par sa bouche, elle perd son crédit.",
+      "chapitre": "Acte III, scène 6, Cliton",
+      "contexte": "Cliton répond à Dorante, qui assure avoir dit la vérité sur son amour. C’est la punition logique du menteur : on ne le croit plus, même sincère. La formule rejoint le titre espagnol, La Vérité suspecte."
+    },
+    {
+      "texte": "Vous les hachez menu comme chair à pâtés.",
+      "chapitre": "Acte IV, scène 3, Cliton",
+      "contexte": "Cliton se moque des mensonges de Dorante, qui vient de prétendre parler dix langues. L’image culinaire, familière, contraste avec le style noble et rappelle le registre du valet de comédie."
+    },
+    {
+      "texte": "Il faut bonne mémoire après qu’on a menti.",
+      "chapitre": "Acte IV, scène 5, Cliton",
+      "contexte": "Maxime de Cliton après la confusion des noms Pyrandre et Armédon. Dorante répond que l’esprit a secouru le défaut de mémoire. Le vers énonce la loi qui finit par perdre le menteur."
+    },
+    {
+      "texte": "De le croire à l’aimer la distance est petite",
+      "chapitre": "Acte IV, scène 9, Clarice",
+      "contexte": "Clarice avertit Lucrèce, qui prétend seulement pencher à croire Dorante. La maxime décrit la logique du sentiment : croire un homme sincère conduit vite à l’aimer. Elle annonce le dénouement."
+    },
+    {
+      "texte": "Qui se dit gentilhomme, et ment comme tu fais,\nIl ment quand il le dit, et ne le fut jamais.",
+      "chapitre": "Acte V, scène 3, Géronte",
+      "contexte": "Géronte condamne son fils au nom de l’honneur nobiliaire. Le mensonge annule la noblesse : celui qui ment n’est pas gentilhomme. C’est la condamnation morale la plus nette de la pièce, dans un registre proche de la tragédie."
+    },
+    {
+      "texte": "Quoi ? même en disant vrai, vous mentiez en effet !",
+      "chapitre": "Acte V, scène 4, Cliton",
+      "contexte": "Cliton découvre que Dorante a fait demander Lucrèce surtout pour être cru, alors que son cœur hésite. Le paradoxe montre que le mensonge a envahi jusqu’aux paroles vraies du héros."
+    },
+    {
+      "texte": "Par un si rare exemple apprenez à mentir.",
+      "chapitre": "Acte V, scène 7, Cliton",
+      "contexte": "Dernier vers de la pièce, dit par Cliton seul en scène et adressé au public. L’antiphrase laisse la morale ouverte : leçon ironique contre le mensonge ou hommage amusé à l’habileté du héros."
+    }
   ],
   "explications": [
     {
@@ -410,13 +520,20 @@
       "conclusion": [
         "Ce récit montre le mensonge comme un art : Dorante y déploie la précision chiffrée, la prétérition, l’hyperbole et l’image galante pour construire une fête qui n’a jamais eu lieu. Il bâtit sa fiction avec les informations mêmes que lui ont fournies ses dupes, et la rend assez frappante pour qu’on la répète.",
         "La scène pose la question au cœur du parcours Mensonge et comédie : le menteur est-il un fourbe ou un poète ? Cliton y répondra à la scène suivante en voyant en son maître un grand faiseur de romans. On peut rapprocher ce récit de celui du faux mariage de Poitiers (II, 5), où la même technique sert cette fois à tromper un père."
+      ],
+      "grammaire": [
+        "Question. Analysez la construction de la phrase « Qu’on crut que, pour leur faire une plus rude guerre, / Tout l’élément du feu tomboit du ciel en terre. »",
+        "Réponse. Le « Qu’ » du vers 26 reprend « tant de serpenteaux » du vers 24 : la proposition est une subordonnée conjonctive circonstancielle de conséquence, corrélée à l’adverbe de quantité tant. Elle donne le résultat : les serpenteaux sont si nombreux qu’on croit à un embrasement du ciel. Elle contient une complétive, « que […] tout l’élément du feu tomboit du ciel en terre », complément d’objet direct du verbe « crut », dans laquelle s’insère un complément circonstanciel de but à l’infinitif, « pour leur faire une plus rude guerre ». Le passé simple « crut » fixe la méprise, l’imparfait « tomboit » en décrit l’impression durable. Ces emboîtements font enfler la phrase comme le feu d’artifice."
+      ],
+      "ouverture": [
+        "Corneille avait déjà mis en scène un fanfaron dans L’Illusion comique, avec le capitan Matamore, qui se vante d’exploits militaires imaginaires. La différence est nette : Matamore est un poltron dont le public rit dès ses premiers mots, alors que Dorante est brave au duel et convainc ses auditeurs. Son mensonge relève moins de la vantardise ridicule que de l’art du conteur."
       ]
     },
     {
       "slug": "acte-2-scene-5",
       "titre": "Le faux mariage de Poitiers (acte II, scène 5)",
       "extrait": "Un soir que je venois de monter dans sa chambre…\n(Ce fut, s’il m’en souvient, le second de septembre ;\nOui, ce fut ce jour-là que je fus attrapé),\nCe soir même son père en ville avait soupé ;\nIl monte à son retour, il frappe à la porte : elle\nTransit, pâlit, rougit, me cache en sa ruelle,\nOuvre enfin, et d’abord (qu’elle eut d’esprit et d’art !)\nElle se jette au cou de ce pauvre vieillard,\nDérobe en l’embrassant son désordre à sa vue ;\nIl se sied ; il lui dit qu’il veut la voir pourvue ;\nLui propose un parti qu’on lui venoit d’offrir.\nJugez combien mon cœur avoit lors à souffrir !\nPar sa réponse adroite elle sut si bien faire,\nQue sans m’inquiéter elle plut à son père.\nCe discours ennuyeux enfin se termina ;\nLe bonhomme partoit quand ma montre sonna ;\nEt lui, se retournant vers sa fille étonnée :\n« Depuis quand cette montre ? et qui vous l’a donnée ?\n— Acaste, mon cousin, me la vient d’envoyer,\nDit-elle, et veut ici la faire nettoyer,\nN’ayant point d’horlogiers au lieu de sa demeure :\nElle a déjà sonné deux fois en un quart d’heure.\n— Donnez-la-moi, dit-il, j’en prendrai mieux le soin. »\nAlors pour me la prendre elle vient en mon coin :\nJe la lui donne en main ; mais, voyez ma disgrâce,\nAvec mon pistolet le cordon s’embarrasse,\nFait marcher le déclin : le feu prend, le coup part ;\nJugez de notre trouble à ce triste hasard.",
-      "situation": "Sur la place Royale, Géronte annonce à Dorante qu’il l’a fiancé à Clarice et que l’affaire est conclue. Dorante, qui croit aimer une certaine Lucrèce, ignore que Clarice est la jeune femme rencontrée le matin aux Tuileries. Ne pouvant désobéir, il se jette aux genoux de son père et avoue un mariage secret contracté à Poitiers avec une Orphise, fille d’Armédon. Géronte exige toute l’histoire, et Dorante l’invente devant lui.",
+      "situation": "Sur la place Royale, Géronte annonce à Dorante qu’il l’a fiancé à Clarice. Pour refuser, Dorante invente un mariage secret à Poitiers avec Orphise, fille d’Armédon, et raconte à son père comment il aurait été contraint de l’épouser. L’extrait en donne le début : la visite nocturne chez Orphise, l’arrivée du père, la montre qui sonne et le coup de pistolet.",
       "problematique": "Comment Dorante fait-il d’un mensonge improvisé un récit dramatique capable d’émouvoir et de convaincre son père ?",
       "mouvements": [
         {
@@ -450,6 +567,13 @@
       "conclusion": [
         "Dans ce récit, Dorante utilise toutes les ressources de la narration : la date précise, le présent de narration, le discours rapporté, les apostrophes à l’auditeur et le coup de théâtre. Le mensonge devient une petite comédie jouée devant un spectateur unique, son père, qui se laisse émouvoir.",
         "L’ironie est double : Dorante refuse Clarice, qu’il courtise sans le savoir, et il invente une héroïne menteuse qui lui ressemble. La scène prépare la chute de l’acte V, où Philiste révèle qu’on ne connaît à Poitiers ni Orphise ni Armédon, et où Géronte découvre qu’il a lui-même répété la fable."
+      ],
+      "grammaire": [
+        "Question. Analysez les deux interrogations de la phrase « Depuis quand cette montre ? et qui vous l’a donnée ? »",
+        "Réponse. Ce sont deux interrogations directes partielles : elles portent sur une circonstance et sur un agent, et l’on n’y répond pas par oui ou non. La première, « Depuis quand cette montre ? », est une phrase nominale : le verbe est sous-entendu, et « depuis quand » est un complément circonstanciel de temps interrogatif. La seconde, « qui vous l’a donnée ? », a pour sujet le pronom interrogatif qui ; vous est complément d’objet indirect, et l’ complément d’objet direct désignant la montre. Ce pronom féminin, placé avant l’auxiliaire, explique l’accord du participe « donnée ». Ces questions brèves, sans inversion, rendent la vivacité d’un père soupçonneux et font passer dans le récit le rythme du dialogue de théâtre."
+      ],
+      "ouverture": [
+        "À l’acte II du Mariage de Figaro de Beaumarchais, la Comtesse enferme Chérubin dans un cabinet quand son mari frappe à la porte, puis invente des excuses à mesure que le Comte soupçonne un amant caché. Même mécanique de la cachette et du mensonge improvisé devant une autorité. Chez Corneille, l’épisode n’est qu’un récit imaginaire, chez Beaumarchais, il est joué sur scène."
       ]
     },
     {
@@ -479,7 +603,7 @@
         },
         {
           "titre": "L’objection du valet et l’assurance du maître",
-          "lignes": "v. 14 à 21",
+          "lignes": "v. 14 à 20",
           "analyse": [
             "Cliton répond en deux vers qui opposent l’efficacité immédiate et le risque futur : « À qui vous veut ouïr, vous en faites bien croire ; / Mais celle-ci bientôt peut savoir votre histoire ». La conjonction mais marque l’objection du bon sens. Le valet, qui sait que son maître arrive de Poitiers, rappelle la règle de la comédie : le mensonge finit par se découvrir. Le futur proche bientôt annonce l’acte III, où Clarice récapitulera toutes les inventions de Dorante.",
             "Dorante répond par une assurance tranquille. Le futur antérieur « J’aurai déjà gagné chez elle quelques accès » montre qu’il pense toujours avoir un temps d’avance. Il imagine même une complicité future avec la dame : les mots de guerre deviendront un code secret pour se parler devant un fâcheux. La Notice rapproche ce langage des métaphores militaires de la galanterie du temps. Le menteur projette son talent dans l’avenir et ne voit aucun danger.",
@@ -490,6 +614,13 @@
       "conclusion": [
         "Dans cet éloge du mensonge, Dorante expose une véritable méthode de séduction : jouer un rôle, étourdir l’auditoire de mots qu’il ne comprend pas, gagner du crédit par l’apparence. La forme du mode d’emploi, l’accumulation de termes militaires et le lexique du commerce donnent au passage sa force comique.",
         "Le passage dépasse la caricature d’un personnage : il dessine une satire de la société parisienne, où l’on vaut ce que l’on paraît. Il éclaire le parcours Mensonge et comédie et peut être comparé au portrait des faux soldats tracé par Isabelle en III, 3, qui confirme que Dorante n’invente qu’une mode déjà répandue."
+      ],
+      "grammaire": [
+        "Question. Analysez la subordonnée de la phrase « Si jamais un fâcheux nous nuit par sa présence, / Nous pourrons sous ces mots être d’intelligence. »",
+        "Réponse. « Si jamais un fâcheux nous nuit par sa présence » est une subordonnée conjonctive circonstancielle d’hypothèse, introduite par si et antéposée à la principale « Nous pourrons sous ces mots être d’intelligence ». Le verbe « nuit » est à l’indicatif présent et se construit avec un complément d’objet indirect, « nous » ; « par sa présence » indique le moyen. L’adverbe jamais renforce l’éventualité. La corrélation est celle de l’hypothèse réalisable : si + présent dans la subordonnée, futur dans la principale. Dorante envisage l’accident comme une gêne passagère, nommée par le mot « fâcheux », c’est-à-dire l’importun, et prépare déjà la parade : il se croit maître de la situation."
+      ],
+      "ouverture": [
+        "Dans Dom Juan de Molière (1665), à l’acte V, scène 2, le héros fait lui aussi l’éloge d’un masque, l’hypocrisie, comme moyen de réussir dans le monde. Le ton diffère : Dom Juan parle en cynique et sera foudroyé, tandis que Dorante, léger et sans méchanceté, finit marié à Lucrèce."
       ]
     }
   ],
@@ -545,18 +676,138 @@
     ]
   },
   "quiz": [
-    {"q": "D’où vient Dorante au début de la pièce ?", "choix": ["Des guerres d’Allemagne", "De Poitiers, où il étudiait le droit", "De Tours", "De Madrid"], "bonne": 1, "explication": "Dorante arrive de Poitiers la veille au soir (Cliton le rappelle en I, 3). Les guerres d’Allemagne sont son premier mensonge."},
-    {"q": "Où se déroule l’acte I ?", "choix": ["Place Royale", "Au palais Cardinal", "Au jardin des Tuileries", "Au Pré-aux-Clercs"], "bonne": 2, "explication": "Dorante le dit dès la première scène : nous voici dedans les Tuileries. Les actes II à V se passent place Royale, comme l’indique l’Examen."},
-    {"q": "Pourquoi Dorante croit-il que la jeune femme qui lui a parlé s’appelle Lucrèce ?", "choix": ["Elle s’est présentée sous ce nom", "Isabelle le lui a dit", "Géronte le lui a appris", "Le cocher a dit que la plus belle des deux s’appelle Lucrèce"], "bonne": 3, "explication": "En I, 4, Cliton rapporte les mots du cocher. Dorante juge que la plus belle est celle qui lui a parlé, alors que c’était Clarice."},
-    {"q": "Combien de bateaux Dorante prétend-il avoir loués pour la fête sur l’eau ?", "choix": ["Cinq", "Quatre", "Six", "Douze"], "bonne": 0, "explication": "Il dit en I, 5 : J’avois pris cinq bateaux. Quatre portent des musiciens, le cinquième sert de salle du festin, où l’on sert douze plats en six services."},
-    {"q": "Quel mensonge Dorante raconte-t-il à son père pour échapper au mariage avec Clarice ?", "choix": ["Il est déjà fiancé à Lucrèce", "Il doit repartir à la guerre", "Il a été marié de force à Poitiers", "Il est entré en religion"], "bonne": 2, "explication": "En II, 5, il invente un mariage forcé avec Orphise, fille d’Armédon, après avoir été surpris dans sa chambre à cause d’une montre et d’un pistolet."},
-    {"q": "Qui a l’idée de faire parler Clarice à Dorante sous le nom de Lucrèce ?", "choix": ["Sabine", "Isabelle", "Lucrèce", "Philiste"], "bonne": 1, "explication": "En II, 2, Isabelle propose que Lucrèce écrive à Dorante pour un rendez-vous de nuit à sa fenêtre, où Clarice parlera sous ce faux nom."},
-    {"q": "Qui révèle à Alcippe que la fête sur l’eau était un mensonge ?", "choix": ["Cliton", "Clarice", "Géronte", "Philiste"], "bonne": 3, "explication": "En III, 2, Philiste explique l’erreur du page et révèle que Dorante est arrivé la veille et a dormi chez lui toute la nuit."},
-    {"q": "Que prétend Dorante devant Cliton au début de l’acte IV ?", "choix": ["Avoir tué Alcippe en duel", "Avoir épousé Lucrèce en secret", "Avoir gagné un procès", "Avoir été blessé à la guerre"], "bonne": 0, "explication": "En IV, 1, il raconte qu’il a percé Alcippe de deux coups d’estocade et l’a laissé pour mort. Alcippe arrive bien vivant à la scène suivante."},
-    {"q": "Quel nouveau nom Dorante donne-t-il au père d’Orphise en IV, 4 ?", "choix": ["Périandre", "Acaste", "Pyrandre", "Argante"], "bonne": 2, "explication": "Il dit Pyrandre ; Géronte se souvient qu’il avait dit Armédon. Dorante explique que l’un est le nom de famille et l’autre celui d’une terre."},
-    {"q": "Qui prononce le vers : Il faut bonne mémoire après qu’on a menti ?", "choix": ["Géronte", "Cliton", "Philiste", "Sabine"], "bonne": 1, "explication": "C’est Cliton, en IV, 5, juste après la confusion des noms du beau-père. Dorante répond que l’esprit a secouru le défaut de mémoire."},
-    {"q": "Qui Dorante épouse-t-il à la fin de la pièce ?", "choix": ["Clarice", "Orphise", "Isabelle", "Lucrèce"], "bonne": 3, "explication": "En V, 7, Géronte obtient pour lui la main de Lucrèce, tandis que Clarice épouse Alcippe, dont le père est enfin arrivé."},
-    {"q": "De quelle pièce espagnole Corneille s’est-il inspiré ?", "choix": ["La Verdad sospechosa, d’Alarcón", "Las Mocedades del Cid, de Guillén de Castro", "La vida es sueño, de Calderón", "El burlador de Sevilla, de Tirso de Molina"], "bonne": 0, "explication": "L’Épître et l’Examen nomment La Verdad sospechosa. Corneille la croyait de Lope de Vega, puis découvrit qu’Alarcón la revendiquait."}
+    {
+      "q": "D’où vient Dorante au début de la pièce ?",
+      "choix": [
+        "Des guerres d’Allemagne",
+        "De Poitiers, où il étudiait le droit",
+        "De Tours",
+        "De Madrid"
+      ],
+      "bonne": 1,
+      "explication": "Dorante arrive de Poitiers la veille au soir (Cliton le rappelle en I, 3). Les guerres d’Allemagne sont son premier mensonge."
+    },
+    {
+      "q": "Où se déroule l’acte I ?",
+      "choix": [
+        "Place Royale",
+        "Au palais Cardinal",
+        "Au jardin des Tuileries",
+        "Au Pré-aux-Clercs"
+      ],
+      "bonne": 2,
+      "explication": "Dorante le dit dès la première scène : nous voici dedans les Tuileries. Les actes II à V se passent place Royale, comme l’indique l’Examen."
+    },
+    {
+      "q": "Pourquoi Dorante croit-il que la jeune femme qui lui a parlé s’appelle Lucrèce ?",
+      "choix": [
+        "Elle s’est présentée sous ce nom",
+        "Isabelle le lui a dit",
+        "Géronte le lui a appris",
+        "Le cocher a dit que la plus belle des deux s’appelle Lucrèce"
+      ],
+      "bonne": 3,
+      "explication": "En I, 4, Cliton rapporte les mots du cocher. Dorante juge que la plus belle est celle qui lui a parlé, alors que c’était Clarice."
+    },
+    {
+      "q": "Combien de bateaux Dorante prétend-il avoir loués pour la fête sur l’eau ?",
+      "choix": [
+        "Cinq",
+        "Quatre",
+        "Six",
+        "Douze"
+      ],
+      "bonne": 0,
+      "explication": "Il dit en I, 5 : J’avois pris cinq bateaux. Quatre portent des musiciens, le cinquième sert de salle du festin, où l’on sert douze plats en six services."
+    },
+    {
+      "q": "Quel mensonge Dorante raconte-t-il à son père pour échapper au mariage avec Clarice ?",
+      "choix": [
+        "Il est déjà fiancé à Lucrèce",
+        "Il doit repartir à la guerre",
+        "Il a été marié de force à Poitiers",
+        "Il est entré en religion"
+      ],
+      "bonne": 2,
+      "explication": "En II, 5, il invente un mariage forcé avec Orphise, fille d’Armédon, après avoir été surpris dans sa chambre à cause d’une montre et d’un pistolet."
+    },
+    {
+      "q": "Qui a l’idée de faire parler Clarice à Dorante sous le nom de Lucrèce ?",
+      "choix": [
+        "Sabine",
+        "Isabelle",
+        "Lucrèce",
+        "Philiste"
+      ],
+      "bonne": 1,
+      "explication": "En II, 2, Isabelle propose que Lucrèce écrive à Dorante pour un rendez-vous de nuit à sa fenêtre, où Clarice parlera sous ce faux nom."
+    },
+    {
+      "q": "Qui révèle à Alcippe que la fête sur l’eau était un mensonge ?",
+      "choix": [
+        "Cliton",
+        "Clarice",
+        "Géronte",
+        "Philiste"
+      ],
+      "bonne": 3,
+      "explication": "En III, 2, Philiste explique l’erreur du page et révèle que Dorante est arrivé la veille et a dormi chez lui toute la nuit."
+    },
+    {
+      "q": "Que prétend Dorante devant Cliton au début de l’acte IV ?",
+      "choix": [
+        "Avoir tué Alcippe en duel",
+        "Avoir épousé Lucrèce en secret",
+        "Avoir gagné un procès",
+        "Avoir été blessé à la guerre"
+      ],
+      "bonne": 0,
+      "explication": "En IV, 1, il raconte qu’il a percé Alcippe de deux coups d’estocade et l’a laissé pour mort. Alcippe arrive bien vivant à la scène suivante."
+    },
+    {
+      "q": "Quel nouveau nom Dorante donne-t-il au père d’Orphise en IV, 4 ?",
+      "choix": [
+        "Périandre",
+        "Acaste",
+        "Pyrandre",
+        "Argante"
+      ],
+      "bonne": 2,
+      "explication": "Il dit Pyrandre ; Géronte se souvient qu’il avait dit Armédon. Dorante explique que l’un est le nom de famille et l’autre celui d’une terre."
+    },
+    {
+      "q": "Qui prononce le vers : Il faut bonne mémoire après qu’on a menti ?",
+      "choix": [
+        "Géronte",
+        "Cliton",
+        "Philiste",
+        "Sabine"
+      ],
+      "bonne": 1,
+      "explication": "C’est Cliton, en IV, 5, juste après la confusion des noms du beau-père. Dorante répond que l’esprit a secouru le défaut de mémoire."
+    },
+    {
+      "q": "Qui Dorante épouse-t-il à la fin de la pièce ?",
+      "choix": [
+        "Clarice",
+        "Orphise",
+        "Isabelle",
+        "Lucrèce"
+      ],
+      "bonne": 3,
+      "explication": "En V, 7, Géronte obtient pour lui la main de Lucrèce, tandis que Clarice épouse Alcippe, dont le père est enfin arrivé."
+    },
+    {
+      "q": "De quelle pièce espagnole Corneille s’est-il inspiré ?",
+      "choix": [
+        "La Verdad sospechosa, d’Alarcón",
+        "Las Mocedades del Cid, de Guillén de Castro",
+        "La vida es sueño, de Calderón",
+        "El burlador de Sevilla, de Tirso de Molina"
+      ],
+      "bonne": 0,
+      "explication": "L’Épître et l’Examen nomment La Verdad sospechosa. Corneille la croyait de Lope de Vega, puis découvrit qu’Alarcón la revendiquait."
+    }
   ],
   "contexte": {
     "intro": "Le Menteur est écrit au moment où Corneille, auteur reconnu de tragédies, revient à la comédie en s’inspirant d’une pièce espagnole.",
@@ -575,22 +826,58 @@
   },
   "faq_pages": {
     "resume": [
-      {"q": "Quel est le résumé court du Menteur de Corneille ?", "r": "À Paris, Dorante, qui arrive de Poitiers, se fait passer pour un héros de guerre auprès d’une jeune femme qu’il croit nommée Lucrèce : c’est Clarice. Pour fuir le mariage que son père arrange avec Clarice, il invente une épouse à Poitiers. Ses mensonges s’enchaînent et se découvrent. Il finit par épouser la vraie Lucrèce, tandis que Clarice épouse Alcippe."},
-      {"q": "Comment se termine Le Menteur de Corneille ?", "r": "À l’acte V, Géronte découvre le faux mariage de Poitiers et menace son fils. Dorante avoue aimer Lucrèce. Apprenant que la jeune femme qu’il courtisait était Clarice, il déclare n’aimer que Lucrèce. Les pères concluent deux mariages : Dorante épouse Lucrèce, Clarice épouse Alcippe. Cliton termine par un vers ironique : Par un si rare exemple apprenez à mentir."},
-      {"q": "Que se passe-t-il dans l’acte I du Menteur ?", "r": "Aux Tuileries, Dorante, arrivé la veille de Poitiers, rencontre Clarice et Lucrèce. Il se dit revenu des guerres d’Allemagne. Le cocher lui fait croire que celle qui lui a parlé se nomme Lucrèce. Il retrouve ensuite Alcippe et Philiste et s’attribue une fête donnée la nuit sur l’eau, ce qui rend Alcippe jaloux. Il explique enfin à Cliton pourquoi il ment."},
-      {"q": "Combien de pages et de vers compte Le Menteur de Corneille ?", "r": "Le nombre de pages dépend de l’édition. La pièce compte cinq actes, trente-six scènes et environ 1 800 alexandrins. Selon la Notice de l’édition Marty-Laveaux, l’édition originale de 1644, au format in-4°, comptait 4 feuillets et 130 pages."},
-      {"q": "Où lire Le Menteur de Corneille en ligne ?", "r": "Le texte intégral du Menteur est dans le domaine public. On peut le lire gratuitement sur Wikisource, dans l’édition Marty-Laveaux de 1862, qui donne aussi l’Épître, l’avis Au lecteur, l’Examen écrit par Corneille et une étude comparant la pièce à sa source espagnole."}
+      {
+        "q": "Quel est le résumé court du Menteur de Corneille ?",
+        "r": "À Paris, Dorante, qui arrive de Poitiers, se fait passer pour un héros de guerre auprès d’une jeune femme qu’il croit nommée Lucrèce : c’est Clarice. Pour fuir le mariage que son père arrange avec Clarice, il invente une épouse à Poitiers. Ses mensonges s’enchaînent et se découvrent. Il finit par épouser la vraie Lucrèce, tandis que Clarice épouse Alcippe."
+      },
+      {
+        "q": "Comment se termine Le Menteur de Corneille ?",
+        "r": "À l’acte V, Géronte découvre le faux mariage de Poitiers et menace son fils. Dorante avoue aimer Lucrèce. Apprenant que la jeune femme qu’il courtisait était Clarice, il déclare n’aimer que Lucrèce. Les pères concluent deux mariages : Dorante épouse Lucrèce, Clarice épouse Alcippe. Cliton termine par un vers ironique : Par un si rare exemple apprenez à mentir."
+      },
+      {
+        "q": "Que se passe-t-il dans l’acte I du Menteur ?",
+        "r": "Aux Tuileries, Dorante, arrivé la veille de Poitiers, rencontre Clarice et Lucrèce. Il se dit revenu des guerres d’Allemagne. Le cocher lui fait croire que celle qui lui a parlé se nomme Lucrèce. Il retrouve ensuite Alcippe et Philiste et s’attribue une fête donnée la nuit sur l’eau, ce qui rend Alcippe jaloux. Il explique enfin à Cliton pourquoi il ment."
+      },
+      {
+        "q": "Combien de pages et de vers compte Le Menteur de Corneille ?",
+        "r": "Le nombre de pages dépend de l’édition. La pièce compte cinq actes, trente-six scènes et environ 1 800 alexandrins. Selon la Notice de l’édition Marty-Laveaux, l’édition originale de 1644, au format in-4°, comptait 4 feuillets et 130 pages."
+      },
+      {
+        "q": "Où lire Le Menteur de Corneille en ligne ?",
+        "r": "Le texte intégral du Menteur est dans le domaine public. On peut le lire gratuitement sur Wikisource, dans l’édition Marty-Laveaux de 1862, qui donne aussi l’Épître, l’avis Au lecteur, l’Examen écrit par Corneille et une étude comparant la pièce à sa source espagnole."
+      }
     ],
     "personnages": [
-      {"q": "Quels sont les personnages principaux du Menteur ?", "r": "Dorante, le menteur, fils de Géronte ; Cliton, son valet ; Géronte, son père ; Clarice, promise à Alcippe, que Dorante courtise en la croyant nommée Lucrèce ; Lucrèce, son amie, que Dorante épouse ; Alcippe, ami jaloux ; Philiste, ami qui démasque les mensonges. S’y ajoutent Isabelle, Sabine et Lycas, domestiques."},
-      {"q": "Qui est Cliton dans Le Menteur ?", "r": "Cliton est le valet de Dorante. Témoin de tous ses mensonges, il les commente en aparté et énonce des maximes comme Il faut bonne mémoire après qu’on a menti. Il est parfois dupe lui aussi, notamment du faux mariage et du faux duel. Le rôle était joué par le farceur Jodelet, et c’est Cliton qui dit les derniers vers."},
-      {"q": "Qui Dorante épouse-t-il à la fin du Menteur ?", "r": "Dorante épouse Lucrèce. Il a courtisé Clarice pendant toute la pièce en croyant qu’elle s’appelait Lucrèce. Quand Cliton lui révèle l’erreur, à l’acte V, il reporte son amour sur la vraie Lucrèce, déjà demandée par Géronte. Corneille explique dans l’Examen qu’il lui a donné une pente vers Lucrèce pour adoucir la fin espagnole."}
+      {
+        "q": "Quels sont les personnages principaux du Menteur ?",
+        "r": "Dorante, le menteur, fils de Géronte ; Cliton, son valet ; Géronte, son père ; Clarice, promise à Alcippe, que Dorante courtise en la croyant nommée Lucrèce ; Lucrèce, son amie, que Dorante épouse ; Alcippe, ami jaloux ; Philiste, ami qui démasque les mensonges. S’y ajoutent Isabelle, Sabine et Lycas, domestiques."
+      },
+      {
+        "q": "Qui est Cliton dans Le Menteur ?",
+        "r": "Cliton est le valet de Dorante. Témoin de tous ses mensonges, il les commente en aparté et énonce des maximes comme Il faut bonne mémoire après qu’on a menti. Il est parfois dupe lui aussi, notamment du faux mariage et du faux duel. Le rôle était joué par le farceur Jodelet, et c’est Cliton qui dit les derniers vers."
+      },
+      {
+        "q": "Qui Dorante épouse-t-il à la fin du Menteur ?",
+        "r": "Dorante épouse Lucrèce. Il a courtisé Clarice pendant toute la pièce en croyant qu’elle s’appelait Lucrèce. Quand Cliton lui révèle l’erreur, à l’acte V, il reporte son amour sur la vraie Lucrèce, déjà demandée par Géronte. Corneille explique dans l’Examen qu’il lui a donné une pente vers Lucrèce pour adoucir la fin espagnole."
+      }
     ],
     "themes-et-analyse": [
-      {"q": "Quelle est la morale du Menteur de Corneille ?", "r": "La morale est ambiguë. Géronte condamne le mensonge comme indigne d’un gentilhomme (V, 3), et Cliton montre que le menteur n’est plus cru même quand il dit vrai. Mais Dorante n’est guère puni : il épouse Lucrèce. Le dernier vers, Par un si rare exemple apprenez à mentir, est une antiphrase qui laisse le public juger."},
-      {"q": "Quels sont les thèmes du Menteur ?", "r": "Les grands thèmes sont le mensonge et ses motifs (paraître, rester libre, s’amuser), l’art du récit et de l’invention, les apparences de la vie parisienne, l’honneur aristocratique défendu par Géronte, la jalousie d’Alcippe et le quiproquo amoureux né de la confusion des noms de Clarice et de Lucrèce."},
-      {"q": "Quel est le style du Menteur de Corneille ?", "r": "La pièce est écrite en alexandrins à rimes plates. Corneille alterne de longues tirades narratives, comme le récit de la fête sur l’eau, des stichomythies très rapides et des maximes frappantes. Il mêle le style galant des salons, le registre familier des valets et, avec Géronte, un ton grave proche de la tragédie."},
-      {"q": "Quelle scène choisir pour une explication linéaire du Menteur ?", "r": "Les passages les plus étudiés sont le récit de la fête sur l’eau (I, 5), l’éloge du mensonge devant Cliton (I, 6), le récit du faux mariage de Poitiers (II, 5), le discours de Géronte sur l’honneur (V, 3) et le dénouement (V, 6 et 7). Les trois premiers sont expliqués sur cette page."}
+      {
+        "q": "Quelle est la morale du Menteur de Corneille ?",
+        "r": "La morale est ambiguë. Géronte condamne le mensonge comme indigne d’un gentilhomme (V, 3), et Cliton montre que le menteur n’est plus cru même quand il dit vrai. Mais Dorante n’est guère puni : il épouse Lucrèce. Le dernier vers, Par un si rare exemple apprenez à mentir, est une antiphrase qui laisse le public juger."
+      },
+      {
+        "q": "Quels sont les thèmes du Menteur ?",
+        "r": "Les grands thèmes sont le mensonge et ses motifs (paraître, rester libre, s’amuser), l’art du récit et de l’invention, les apparences de la vie parisienne, l’honneur aristocratique défendu par Géronte, la jalousie d’Alcippe et le quiproquo amoureux né de la confusion des noms de Clarice et de Lucrèce."
+      },
+      {
+        "q": "Quel est le style du Menteur de Corneille ?",
+        "r": "La pièce est écrite en alexandrins à rimes plates. Corneille alterne de longues tirades narratives, comme le récit de la fête sur l’eau, des stichomythies très rapides et des maximes frappantes. Il mêle le style galant des salons, le registre familier des valets et, avec Géronte, un ton grave proche de la tragédie."
+      },
+      {
+        "q": "Quelle scène choisir pour une explication linéaire du Menteur ?",
+        "r": "Les passages les plus étudiés sont le récit de la fête sur l’eau (I, 5), l’éloge du mensonge devant Cliton (I, 6), le récit du faux mariage de Poitiers (II, 5), le discours de Géronte sur l’honneur (V, 3) et le dénouement (V, 6 et 7). Les trois premiers sont expliqués sur cette page."
+      }
     ]
   }
 }

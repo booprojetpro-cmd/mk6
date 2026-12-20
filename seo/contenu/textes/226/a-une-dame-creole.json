@@ -1,0 +1,60 @@
+{
+ "recueil": 226,
+ "slug": "a-une-dame-creole",
+ "titre": "À une dame créole",
+ "ordre": 62,
+ "type": "sonnet",
+ "section": "Spleen et Idéal",
+ "reponse_directe": "À une dame créole est un sonnet de Baudelaire qui fait le portrait d’une femme rencontrée « au pays parfumé que le soleil caresse ». Les quatrains décrivent son teint pâle et chaud, sa démarche et son sourire ; les tercets l’imaginent en France, où sa beauté inspirerait « mille sonnets » aux poètes.",
+ "faits": [
+  ["Forme", "Sonnet : deux quatrains puis deux tercets, soit 14 alexandrins"],
+  ["Rimes", "ABAB ABAB dans les quatrains, puis CCD EED dans les tercets"],
+  ["Section", "Spleen et Idéal, n° 61"],
+  ["Recueil", "Les Fleurs du mal, édition de 1861"]
+ ],
+ "explication": [
+  {
+   "titre": "De quoi parle À une dame créole de Baudelaire ?",
+   "texte": [
+    "Le sonnet est un compliment adressé à une femme, d’abord évoquée à la troisième personne, puis interpellée directement (« Madame »). Il suit deux mouvements : la description d’un pays chaud et d’une femme qu’on y a rencontrée, puis l’éloge de ce qu’elle deviendrait sur les bords de la Seine ou de la Loire, au contact des poètes."
+   ]
+  },
+  {
+   "titre": "Comment les quatrains installent-ils le décor exotique ?",
+   "texte": [
+    "Le premier quatrain nomme le lieu par ses sensations plutôt que par un nom : « Au pays parfumé que le soleil caresse ». Le poète a « connu » la dame « sous un dais d’arbres tout empourprés / Et de palmiers d’où pleut sur les yeux la paresse ». L’image est étrange : c’est la paresse, et non la pluie, qui tombe des palmiers sur les yeux. Le climat paraît donc ralentir tout le monde. Le passé composé « J’ai connu » fait du portrait un souvenir.",
+    "Le second quatrain, au présent, dessine la femme : « Son teint est pâle et chaud ». Les deux adjectifs s’opposent sans s’annuler. « La brune enchanteresse » a aussi, dans le cou, des « airs noblement maniérés ». Sa démarche est celle d’une chasseresse, « Grande et svelte en marchant ». Le sourire est « tranquille », les yeux « assurés » : elle est sûre d’elle, sans effort."
+   ]
+  },
+  {
+   "titre": "Que changent les tercets, avec la Seine et la Loire ?",
+   "texte": [
+    "Au vers 9 le ton change : « Si vous alliez, Madame, au vrai pays de gloire ». L’hypothèse déplace le poème vers la France, « Sur les bords de la Seine ou de la verte Loire », où la dame serait « digne d’orner les antiques manoirs ». Le « vrai pays de gloire » est celui des lettres, des poètes ; il oppose au monde naturel du début le monde de la civilisation.",
+    "Les vers 12 à 14 achèvent le raisonnement : à l’abri « des ombreuses retraites », elle ferait « Germer mille sonnets dans le cœur des poëtes ». Le verbe « Germer » prolonge l’image végétale des palmiers. La chute, « Que vos grands yeux rendraient plus soumis que vos noirs », compare les poètes à ses serviteurs : le mot « noirs » désigne ici des serviteurs noirs, ce qui rattache le poème au monde colonial. Elle triompherait des poètes comme elle règne sur ses gens."
+   ]
+  }
+ ],
+ "procedes": [
+  {"procede": "Personnification", "citation": "Au pays parfumé que le soleil caresse", "effet": "Le soleil devient une présence douce : le pays est sensuel dès le premier vers."},
+  {"procede": "Métaphore", "citation": "Et de palmiers d’où pleut sur les yeux la paresse", "effet": "La paresse tombe comme la pluie sur les yeux : le climat fait naître l’indolence."},
+  {"procede": "Oxymore", "citation": "Son teint est pâle et chaud", "effet": "Deux adjectifs contraires font de la beauté de la dame un mystère."},
+  {"procede": "Comparaison", "citation": "Grande et svelte en marchant comme une chasseresse", "effet": "Sa démarche évoque une chasseresse : ample, souple et sûre d’elle."},
+  {"procede": "Hypothèse", "citation": "Si vous alliez, Madame, au vrai pays de gloire", "effet": "L’hypothèse déplace le sonnet du souvenir à l’avenir et oppose le monde des lettres au pays des palmiers."},
+  {"procede": "Métaphore", "citation": "Germer mille sonnets dans le cœur des poëtes", "effet": "La beauté de la dame fait pousser les poèmes comme des plantes : la poésie est un fruit de l’admiration."},
+  {"procede": "Chute", "citation": "Que vos grands yeux rendraient plus soumis que vos noirs.", "effet": "Le dernier vers surprend : la femme règne sur les poètes comme sur ses serviteurs."}
+ ],
+ "faq": [
+  {
+   "q": "Qu’est-ce qu’une dame créole dans le poème de Baudelaire ?",
+   "r": "Au XIXe siècle, une créole est une femme née aux colonies, de famille européenne. Le sonnet la décrit au « pays parfumé que le soleil caresse », sans nommer ce pays. On rattache souvent le poème au séjour de Baudelaire dans l’océan Indien en 1841, mais c’est une tradition critique."
+  },
+  {
+   "q": "Quelle est la forme du poème À une dame créole ?",
+   "r": "C’est un sonnet en alexandrins : deux quatrains aux rimes croisées (ABAB ABAB), puis deux tercets aux rimes CCD EED. Le poème décrit la dame dans les quatrains et imagine son arrivée en France dans les tercets."
+  },
+  {
+   "q": "Que signifie le dernier vers : « plus soumis que vos noirs » ?",
+   "r": "Les poètes seraient rendus plus soumis que « vos noirs », c’est-à-dire que les serviteurs noirs de la dame. Cette comparaison dit son pouvoir de séduction, et inscrit le sonnet dans le monde colonial où elle vit."
+  }
+ ]
+}

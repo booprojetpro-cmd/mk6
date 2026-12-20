@@ -1,0 +1,111 @@
+{
+ "recueil": 226,
+ "slug": "le-revenant",
+ "titre": "Le Revenant",
+ "ordre": 64,
+ "type": "poème",
+ "section": "Spleen et Idéal",
+ "reponse_directe": "Le Revenant est un poème de Baudelaire où un mort annonce à sa maîtresse qu’il reviendra dans son alcôve, « avec les ombres de la nuit ». Il lui donnera des baisers froids et des caresses de serpent, puis disparaîtra à l’aube. Il choisit d’être craint plutôt qu’aimé : « je veux régner par l’effroi ».",
+ "faits": [
+  [
+   "Forme",
+   "14 vers de huit syllabes, disposés en deux quatrains et deux tercets, mais en rimes plates (AA BB CC DD EE) jusqu’au vers 10, puis FF aux vers 12-13 ; le vers 11 rime avec le vers 14 (froid / effroi)"
+  ],
+  [
+   "Mètre",
+   "Octosyllabes"
+  ],
+  [
+   "Temps",
+   "Futur : « Je reviendrai », « glisserai », « donnerai »"
+  ],
+  [
+   "Section",
+   "Spleen et Idéal, n° 63"
+  ],
+  [
+   "Recueil",
+   "Les Fleurs du mal, édition de 1861"
+  ]
+ ],
+ "explication": [
+  {
+   "titre": "De quoi parle Le Revenant de Baudelaire ?",
+   "texte": [
+    "Le poème est une promesse macabre adressée à « ma brune ». Celui qui parle est mort, ou paraît l’être : il annonce son retour nocturne dans la chambre de son amante. La visite n’a rien d’une tendresse : il se pose en maître de la nuit. Le texte tient en 14 vers courts et se lit d’une traite, comme un sortilège."
+   ]
+  },
+  {
+   "titre": "Comment le revenant s’approche-t-il de sa maîtresse ?",
+   "texte": [
+    "Le premier quatrain installe l’arrivée au futur : « Je reviendrai dans ton alcôve / Et vers toi glisserai sans bruit ». La comparaison initiale, « Comme les anges à l’œil fauve », prête au visiteur une beauté inquiétante, celle d’un ange au regard de bête. Le verbe « glisserai » et les sons sifflants de « glisserai sans bruit » évoquent un déplacement silencieux, presque rampant. Les « ombres de la nuit » l’escortent.",
+    "Le vers 4 place toute la scène dans la nuit. Le second quatrain, aux vers 5 à 8, donne la caresse : « Des baisers froids comme la lune / Et des caresses de serpent / Autour d’une fosse rampant ». Les baisers sont froids, la lune est pâle, et le serpent s’enroule « autour d’une fosse », c’est-à-dire d’une tombe. L’amour physique est contaminé par la mort."
+   ]
+  },
+  {
+   "titre": "Que reste-t-il au matin dans le lit ?",
+   "texte": [
+    "Le premier tercet (vers 9 à 11) raconte la disparition : « Quand viendra le matin livide, / Tu trouveras ma place vide, / Où jusqu’au soir il fera froid ». Le « matin livide » reprend la pâleur du mort. Le mot « vide » à la rime fait sentir l’absence. Le froid ne part pas avec le visiteur : il reste « jusqu’au soir ». C’est la trace physique d’une présence qui n’est plus du monde des vivants."
+   ]
+  },
+  {
+   "titre": "Pourquoi le revenant veut-il « régner par l’effroi » ?",
+   "texte": [
+    "Le dernier tercet (vers 12 à 14) s’explique. Le poète pose deux manières de dominer : « Comme d’autres par la tendresse », donc par l’amour, « Moi, je veux régner par l’effroi ». Le « Moi, je » insiste sur le choix : le revenant sait qu’il est craint et le veut. L’effroi est un pouvoir qui dure plus que l’affection, et il porte « Sur ta vie et sur ta jeunesse », sur tout ce que la femme possède.",
+    "La rime « froid » / « effroi », entre le vers 11 et le vers 14, referme le poème sur lui-même : le froid de la place vide et la peur sont une même chose. Le texte ne dit pas si le revenant est un fantôme, un amant mort ou une image du poète lui-même, et cette ambiguïté fait sa force.",
+    "Le rythme court des octosyllabes et les rimes plates, qui se suivent par couples, donnent au poème l’allure d’une formule magique. Chaque couple de vers nomme un élément de la scène nocturne : « fauve » / « alcôve », « bruit » / « nuit », « brune » / « lune ». Le dernier vers sort de cette régularité en reprenant le « froid » du vers 11."
+   ]
+  }
+ ],
+ "procedes": [
+  {
+   "procede": "Comparaison",
+   "citation": "Comme les anges à l’œil fauve",
+   "effet": "Le revenant est beau et inquiétant à la fois : un ange dont le regard est celui d’une bête."
+  },
+  {
+   "procede": "Futur",
+   "citation": "Je reviendrai dans ton alcôve",
+   "effet": "Le futur donne un ton de promesse ou de menace : la visite est certaine."
+  },
+  {
+   "procede": "Allitération",
+   "citation": "Et vers toi glisserai sans bruit",
+   "effet": "Les sons doux et sifflants imitent un déplacement silencieux."
+  },
+  {
+   "procede": "Comparaison",
+   "citation": "Des baisers froids comme la lune",
+   "effet": "Le baiser est glacé : le contact avec le revenant est celui de la mort."
+  },
+  {
+   "procede": "Métaphore",
+   "citation": "Et des caresses de serpent / Autour d’une fosse rampant",
+   "effet": "La caresse est une menace : le serpent s’enroule autour d’une tombe."
+  },
+  {
+   "procede": "Antithèse",
+   "citation": "Quand viendra le matin livide, / Tu trouveras ma place vide",
+   "effet": "La nuit pleine de présence contraste avec l’absence du matin."
+  },
+  {
+   "procede": "Opposition",
+   "citation": "Moi, je veux régner par l’effroi.",
+   "effet": "Le dernier vers s’oppose à la tendresse et dit un choix, celui d’une domination par la peur."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Qu’est-ce qu’un revenant ?",
+   "r": "Un revenant est un mort qui revient parmi les vivants, sous forme de fantôme ou d’apparition. Dans le poème de Baudelaire, il revient la nuit dans l’alcôve de sa maîtresse, et il ne cherche pas à la rassurer : il veut l’effrayer."
+  },
+  {
+   "q": "Le Revenant est-il un sonnet ?",
+   "r": "Non, pas au sens strict. Le poème a 14 vers et une disposition en deux quatrains puis deux tercets, comme un sonnet, mais ses rimes sont plates et ses vers ont huit syllabes. Le dernier vers rime avec le vers 11."
+  },
+  {
+   "q": "À qui le revenant s’adresse-t-il ?",
+   "r": "Il parle à une femme qu’il appelle « ma brune » et qu’il tutoie. Le texte ne la nomme pas et ne donne aucun détail biographique ; on ne peut donc pas affirmer de qui il s’agit. Elle est celle dont il visite l’alcôve et dont il veut dominer « la vie » et « la jeunesse »."
+  }
+ ]
+}

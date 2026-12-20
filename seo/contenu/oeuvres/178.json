@@ -1,0 +1,815 @@
+{
+ "id": 178,
+ "titre_court": "Phèdre",
+ "genre": "tragédie en cinq actes et en vers (alexandrins)",
+ "date": "1677",
+ "reponse_directe": "Phèdre est une tragédie de Jean Racine en cinq actes et en alexandrins, créée en 1677. À Trézène, la reine Phèdre, épouse de Thésée, avoue à sa nourrice Œnone qu’elle aime son beau-fils Hippolyte. Croyant Thésée mort, elle se déclare ; il revient, Hippolyte est accusé à tort et meurt, puis Phèdre s’empoisonne.",
+ "resume_court": "À Trézène, la reine dépérit d’un mal qu’elle cache : elle aime Hippolyte, le fils que Thésée a eu d’une Amazone. La fausse nouvelle de la mort du roi lui donne le courage de parler, mais le jeune homme la repousse, car il aime Aricie, que son père tient sous tutelle. Quand Thésée reparaît, Œnone accuse Hippolyte avec l’accord muet de sa maîtresse. Neptune exauce la malédiction du père ; Phèdre avoue trop tard et meurt.",
+ "resume": [
+  "L’action se passe à Trézène, ville du roi Pitthée, grand-père d’Hippolyte. Hippolyte, fils du roi Thésée, annonce à son gouverneur Théramène qu’il veut partir à la recherche de son père, dont il est sans nouvelles depuis plus de six mois. En réalité, il fuit aussi Aricie, dernière survivante d’une famille que Thésée a vaincue et à qui il interdit de se marier. Hippolyte, qui se vante de mépriser l’amour, l’aime malgré lui. Il apprend alors qu’une autre souffrance règne dans le palais : Phèdre, seconde épouse de Thésée, refuse de manger et de dormir, et se laisse mourir d’un mal qu’elle ne nomme pas.",
+  "Œnone, sa nourrice, la supplie de parler. Phèdre finit par avouer qu’elle aime Hippolyte. Elle raconte comment cet amour est né à Athènes, le jour de son mariage, et comment elle a tout essayé pour le vaincre : un temple élevé à Vénus, des sacrifices, puis l’exil du jeune homme, qu’elle a obtenu en jouant la marâtre. Depuis qu’elle l’a retrouvé à Trézène, elle ne résiste plus. Au même moment, on annonce la mort de Thésée. Œnone lui fait valoir que sa passion n’est plus un crime et que son fils, menacé par Hippolyte et par Aricie dans la succession d’Athènes, a besoin d’elle. Phèdre accepte de vivre.",
+  "Dans l’acte II, Hippolyte, qui croit son père mort, rend à Aricie sa liberté et lui offre Athènes. Emporté par son élan, il lui avoue son amour. Phèdre demande ensuite à le voir pour confier son fils à sa protection. Elle perd peu à peu le contrôle de ses mots : elle parle de Thésée, puis lui prête la jeunesse et le visage d’Hippolyte, et finit par déclarer sa passion. Hippolyte reste muet d’horreur. Phèdre lui demande son épée pour se frapper, et Œnone l’entraîne. Théramène lui apprend qu’Athènes a choisi le fils de Phèdre pour roi, et qu’un bruit court : Thésée aurait paru en Épire.",
+  "Dans l’acte III, Phèdre envoie Œnone offrir le pouvoir à Hippolyte, dans l’espoir de le fléchir. Mais Œnone revient avec une autre nouvelle : Thésée est vivant et il arrive. Phèdre se voit perdue, car Hippolyte peut tout révéler. Œnone lui conseille de prendre les devants et d’accuser le jeune homme : l’épée restée aux mains de Phèdre servira de preuve. Phèdre se tait et laisse faire. Thésée, de retour, trouve sa femme glaciale et son fils décidé à s’exiler. Il raconte sa captivité chez un tyran d’Épire, d’où il vient de s’échapper, et ne comprend pas cet accueil.",
+  "Dans l’acte IV, Œnone a parlé. Thésée accable son fils, qui ne se défend pas en dénonçant Phèdre. Il avoue seulement qu’il aime Aricie, mais son père n’y voit qu’un mensonge. Thésée le chasse et supplie Neptune de le punir. Phèdre vient alors tenter de sauver Hippolyte. Thésée lui apprend qu’Hippolyte aime Aricie. Elle comprend qu’elle a une rivale, sombre dans la jalousie, puis se révolte contre elle-même et contre Œnone, qu’elle chasse en la traitant de monstre.",
+  "Dans l’acte V, Aricie presse Hippolyte de dire la vérité. Il refuse de salir l’honneur de son père et propose à la jeune fille de le suivre pour s’unir dans un temple. Thésée interroge Aricie, dont les demi-mots lui laissent un doute. Panope lui apprend alors le suicide d’Œnone, qui s’est jetée à la mer, et le désespoir de Phèdre. Thésée prie Neptune de ne pas exaucer son vœu, mais il est trop tard : Théramène raconte comment un monstre sorti des flots a épouvanté les chevaux d’Hippolyte, qui est mort traîné par son char. Dernière scène : Phèdre vient avouer son crime à Thésée. Elle a pris un poison et meurt devant lui. Thésée, éclairé, pleure son fils et souhaite qu’Aricie lui tienne lieu de fille."
+ ],
+ "chapitres": [
+  {
+   "titre": "Préface de Racine",
+   "resume": "Racine présente sa pièce comme une tragédie dont le sujet est pris d’Euripide. Il explique ses choix : Phèdre n’est ni tout à fait coupable ni tout à fait innocente, et c’est la nourrice qui porte la calomnie. Hippolyte n’est accusé que d’en avoir eu le dessein. Pour qu’il ne soit pas un philosophe sans défaut, il lui donne une faiblesse : son amour pour Aricie, personnage que Racine dit tirer de Virgile. L’auteur affirme enfin que la vertu y est mise en jour et que le vice y est peint pour en faire connaître et haïr la difformité.",
+   "citation": "Phèdre n’est ni tout à fait coupable, ni tout à fait innocente"
+  },
+  {
+   "titre": "Acte I, scène 1 — Hippolyte et Théramène (Hippolyte, Théramène)",
+   "resume": "Hippolyte annonce son départ de Trézène : il veut retrouver son père Thésée, absent depuis plus de six mois. Théramène lui rappelle que le roi a pu s’éloigner pour de nouvelles amours, puis soupçonne que le vrai motif est ailleurs. Hippolyte finit par reconnaître qu’il fuit Aricie, dernière survivante d’une famille ennemie de Thésée. Il refuse pourtant le mot d’amour, par orgueil et par loyauté à son père, qui interdit à Aricie de se marier. Théramène lui décrit les signes d’un cœur amoureux. Hippolyte promet de voir Phèdre avant de partir.",
+   "citation": "Si je la haïssais, je ne la fuirais pas."
+  },
+  {
+   "titre": "Acte I, scène 2 — Œnone annonce l’état de la reine (Hippolyte, Théramène, Œnone)",
+   "resume": "Œnone surgit, bouleversée. Elle explique que la reine, qui a quitté son lit malgré sa faiblesse, meurt d’un mal qu’elle ne veut pas nommer. Phèdre ordonne en même temps d’écarter tout le monde. Quand la reine approche, Hippolyte, qui ne veut pas lui infliger la vue d’un « visage odieux », se retire aussitôt avec Théramène. Cette courte scène installe le contraste entre un prince qui fuit et une reine qui se consume, et prépare l’entrée de Phèdre.",
+   "citation": "Elle meurt dans mes bras d’un mal qu’elle me cache."
+  },
+  {
+   "titre": "Acte I, scène 3 — L’aveu de Phèdre à Œnone (Phèdre, Œnone)",
+   "resume": "Phèdre, épuisée, accable de reproches ses vêtements et sa coiffure, puis salue le Soleil, son ancêtre, pour la dernière fois. Œnone la supplie de dire son mal en invoquant ses enfants, son époux et son devoir. Phèdre résiste, puis prononce enfin le nom d’Hippolyte. Elle raconte son amour né à Athènes, ses vains sacrifices à Vénus et l’exil qu’elle a obtenu pour son beau-fils. Depuis leur retour à Trézène, elle ne se défend plus et veut mourir pour sauver sa gloire. Elle a tout dit à Œnone pour qu’elle cesse de la presser.",
+   "citation": "Je le vis, je rougis, je pâlis à sa vue ;"
+  },
+  {
+   "titre": "Acte I, scène 4 — La nouvelle de la mort de Thésée (Phèdre, Œnone, Panope)",
+   "resume": "Panope apporte une nouvelle qu’elle aurait voulu cacher : Thésée est mort. Hippolyte l’a appris par des vaisseaux arrivés au port. Athènes se partage pour le choix d’un maître : une partie du peuple soutient le fils de Phèdre, une autre Hippolyte, appelé « fils de l’étrangère ». Une brigue veut même placer Aricie sur le trône. Panope avertit Phèdre que ces querelles menacent son fils et qu’Hippolyte est prêt à partir.",
+   "citation": "La mort vous a ravi votre invincible époux ;"
+  },
+  {
+   "titre": "Acte I, scène 5 — Œnone convainc Phèdre de vivre (Phèdre, Œnone)",
+   "resume": "Œnone saisit l’occasion : le roi est mort, et le fils de Phèdre a besoin d’elle. Selon elle, la passion de la reine n’est plus un crime puisque Thésée « vient de rompre les nœuds / Qui faisaient tout le crime et l’horreur de vos feux ». Elle lui conseille d’aller voir Hippolyte et de s’unir à lui contre Aricie, leur ennemie commune. Phèdre se laisse entraîner : elle consent à vivre pour son fils, si l’amour maternel suffit à ranimer ses forces. L’acte se clôt sur cet espoir fragile.",
+   "citation": "Votre flamme devient une flamme ordinaire ;"
+  },
+  {
+   "titre": "Acte II, scène 1 — Aricie et Ismène (Aricie, Ismène)",
+   "resume": "Aricie apprend d’Ismène qu’Hippolyte veut la voir. Elle comprend que la mort de Thésée change son sort : elle cesse d’être esclave. Ismène lui assure qu’Hippolyte la regarde avec trouble. Aricie confie alors qu’elle a longtemps rejeté l’amour, mais qu’elle admire en Hippolyte un orgueil que nul n’a fléchi. Elle rappelle qu’elle a perdu six frères et qu’une loi interdit aux Grecs de soupirer pour elle. Elle s’effraie de sa propre hardiesse quand Hippolyte arrive.",
+   "citation": "J’aime, je l’avouerai, cet orgueil généreux"
+  },
+  {
+   "titre": "Acte II, scène 2 — Hippolyte avoue son amour à Aricie (Hippolyte, Aricie, Ismène)",
+   "resume": "Hippolyte annonce à Aricie la mort de son père et lui rend sa liberté : elle peut disposer de son cœur. Il lui offre Athènes, garde Trézène et laisse la Crète au fils de Phèdre. Aricie, étonnée de tant de générosité, l’interroge. Entraîné par ses propres mots, Hippolyte lui dit qu’il l’aime depuis près de six mois. Il décrit un amour qu’il ne contrôle plus : son arc, son char et ses coursiers ne l’intéressent plus.",
+   "citation": "Présente, je vous fuis ; absente, je vous trouve ;"
+  },
+  {
+   "titre": "Acte II, scène 3 — La reine veut parler (Hippolyte, Aricie, Théramène, Ismène)",
+   "resume": "Théramène interrompt les deux jeunes gens : Phèdre cherche Hippolyte et veut lui parler avant son départ. Hippolyte hésite, car il ne sait ce qu’elle attend de lui. Aricie le presse de l’entendre, en rappelant que les pleurs de Phèdre méritent quelque pitié. Il ignore s’il n’offense pas Aricie en partant. Aricie lui répond qu’elle accepte tous ses dons, mais que l’empire n’est pas le plus précieux à ses yeux.",
+   "citation": "Partez, prince, et suivez vos généreux desseins :"
+  },
+  {
+   "titre": "Acte II, scène 4 — L’attente (Hippolyte, Théramène)",
+   "resume": "Une scène de quatre vers. Hippolyte ordonne à Théramène de préparer le départ et de donner le signal, car la reine s’avance. Il espère que l’entretien sera bref : il l’appelle « fâcheux » et demande à son gouverneur de revenir vite pour l’en délivrer. Cette brièveté souligne l’angoisse d’Hippolyte et prépare, par contraste, la longue scène qui suit.",
+   "citation": "Me délivrer bientôt d’un fâcheux entretien."
+  },
+  {
+   "titre": "Acte II, scène 5 — La déclaration de Phèdre à Hippolyte (Phèdre, Hippolyte, Œnone)",
+   "resume": "Phèdre vient plaider la cause de son fils auprès d’Hippolyte, puis son discours dérape : elle évoque Thésée, mort mais « présent à vos yeux », selon Hippolyte, et lui prête les traits du jeune homme. Elle s’imagine en Crète, descendant avec lui dans le labyrinthe du Minotaure. Hippolyte lui rappelle que Thésée est son époux et son père. Phèdre avoue alors son amour et lui demande de la frapper de son épée. Œnone interrompt la scène et l’entraîne.",
+   "citation": "La veuve de Thésée ose aimer Hippolyte !"
+  },
+  {
+   "titre": "Acte II, scène 6 — Athènes choisit le fils de Phèdre (Hippolyte, Théramène)",
+   "resume": "Théramène demande à Hippolyte pourquoi il a l’air si bouleversé. Hippolyte, qui ne peut parler de ce qu’il a vu, souhaite que cet horrible secret demeure enseveli. Théramène lui annonce qu’Athènes a désigné le fils de Phèdre pour roi. Il lui rapporte aussi un bruit sourd : Thésée serait vivant et aurait paru en Épire. Hippolyte décide de vérifier ce bruit avant de partir, et de mettre le sceptre aux mains dignes de le porter.",
+   "citation": "Mettons le sceptre aux mains dignes de le porter."
+  },
+  {
+   "titre": "Acte III, scène 1 — Phèdre accable Œnone (Phèdre, Œnone)",
+   "resume": "Phèdre, honteuse d’avoir parlé, refuse les honneurs qu’on lui offre et rappelle l’humiliation de sa démarche. Œnone lui conseille de fuir ou de régner. Phèdre répond qu’elle ne peut régner puisqu’elle ne se gouverne plus. Elle imagine pourtant que l’orgueil d’Hippolyte cède à l’ambition et charge Œnone d’aller lui offrir la couronne, dont elle voudrait seulement l’honneur de l’attacher elle-même. Elle remet à Œnone la mission de le fléchir.",
+   "citation": "Sers ma fureur, Œnone, et non point ma raison."
+  },
+  {
+   "titre": "Acte III, scène 2 — Phèdre prie Vénus (Phèdre)",
+   "resume": "Restée seule, Phèdre s’adresse à Vénus, qu’elle nomme « implacable ». Elle lui reproche sa cruauté et lui demande de s’attaquer à un ennemi plus rebelle : Hippolyte, qui n’a jamais fléchi les genoux à ses autels. Elle compte sur la déesse pour que le jeune homme aime à son tour. La scène s’interrompt quand elle voit revenir Œnone, et en conclut que sa messagère a échoué.",
+   "citation": "Déesse, venge-toi ; nos causes sont pareilles."
+  },
+  {
+   "titre": "Acte III, scène 3 — Thésée est de retour (Phèdre, Œnone)",
+   "resume": "Œnone annonce que Thésée est vivant et arrive. Phèdre, qui a avoué sa flamme, ne veut plus que mourir pour préserver ses enfants du déshonneur. Œnone propose un autre remède : accuser Hippolyte la première. L’épée qu’il a laissée, le trouble de la reine et son exil prouveront sa faute. Phèdre refuse d’abord de noircir l’innocence. Quand Œnone voit paraître Thésée et que Phèdre aperçoit Hippolyte, elle s’abandonne à sa nourrice.",
+   "citation": "Il faut immoler tout, et même la vertu."
+  },
+  {
+   "titre": "Acte III, scène 4 — Thésée retrouve sa femme (Thésée, Phèdre, Hippolyte, Théramène, Œnone)",
+   "resume": "Thésée entre avec Hippolyte et veut embrasser Phèdre. Elle l’arrête : elle dit ne plus mériter ses transports, car la fortune jalouse n’a pas épargné son épouse en son absence. Elle ne songe plus qu’à se cacher. Cette scène très brève met en place le malentendu qui va s’aggraver : Thésée ne peut comprendre le silence de Phèdre.",
+   "citation": "Je ne mérite plus ces doux empressements ;"
+  },
+  {
+   "titre": "Acte III, scène 5 — Le récit de Thésée (Thésée, Hippolyte, Théramène)",
+   "resume": "Surpris de l’accueil de Phèdre, Thésée interroge son fils, qui renvoie à Phèdre le soin d’expliquer ce mystère. Hippolyte demande à partir pour tenter de nouveaux exploits. Thésée raconte alors sa captivité en Épire : son ami Pirithoüs, qui voulait enlever la femme du tyran, a été livré à des monstres, et lui-même a été enfermé six mois avant de s’évader. Il s’étonne de la terreur de sa famille et décide d’interroger Phèdre.",
+   "citation": "Si je reviens si craint et si peu désiré,"
+  },
+  {
+   "titre": "Acte III, scène 6 — Hippolyte reste seul (Hippolyte, Théramène)",
+   "resume": "Hippolyte se demande où tendait le discours de Thésée. Il craint que Phèdre veuille s’accuser et se perdre elle-même. Il redoute les paroles que dira son père. Mais il se rassure en se disant que l’innocence n’a rien à redouter, et il cherche un moyen de toucher la tendresse de Thésée et de lui avouer son amour pour Aricie. Cette confiance sera démentie dès l’acte suivant.",
+   "citation": "Mais l’innocence enfin n’a rien à redouter :"
+  },
+  {
+   "titre": "Acte IV, scène 1 — Thésée apprend l’accusation (Thésée, Œnone)",
+   "resume": "Thésée vient d’apprendre l’accusation par Œnone. Il est furieux : Hippolyte aurait voulu recourir à la force pour parvenir à « ses noires amours ». Il reconnaît l’épée qu’il avait donnée à son fils. Œnone ajoute que Phèdre a failli se tuer, qu’elle a retenu son bras et qu’elle a épargné le coupable pour ménager un père. Thésée s’étonne de la pâleur d’Hippolyte et de son peu d’allégresse. Œnone se retire auprès de la reine.",
+   "citation": "Pour parvenir au but de ses noires amours,"
+  },
+  {
+   "titre": "Acte IV, scène 2 — Thésée maudit Hippolyte (Thésée, Hippolyte)",
+   "resume": "Thésée chasse son fils en l’accablant d’injures. Il demande à Neptune d’accomplir le vœu qu’il lui avait promis. Hippolyte, qui pourrait révéler que Phèdre l’aime, se tait par respect et plaide son innocence en rappelant sa vie. Il avoue qu’il aime Aricie, mais Thésée y voit un artifice. L’exil est prononcé. Hippolyte lui rappelle que Phèdre est d’un sang plus chargé d’horreurs que le sien. Thésée lui ordonne de sortir. Le malentendu est complet.",
+   "citation": "Le jour n’est pas plus pur que le fond de mon cœur."
+  },
+  {
+   "titre": "Acte IV, scène 3 — Thésée seul (Thésée)",
+   "resume": "Thésée, seul, est persuadé que Neptune va exécuter sa promesse. Il s’adresse à son fils absent : il l’aimait, et malgré l’offense ses entrailles se troublent. Mais il juge ne pas pouvoir reculer, car jamais père ne fut plus outragé. Il demande aux dieux s’il a pu mettre au jour un enfant si coupable. La scène, brève, fait entendre le déchirement du père au moment où il livre son fils à la vengeance divine.",
+   "citation": "Je t’aimais ; et je sens que, malgré ton offense,"
+  },
+  {
+   "titre": "Acte IV, scène 4 — Phèdre veut sauver Hippolyte (Thésée, Phèdre)",
+   "resume": "Phèdre accourt, effrayée par les menaces qu’elle a entendues. Elle prie Thésée d’épargner son sang pour ne pas avoir à porter la douleur de l’avoir fait répandre. Thésée répond que sa main n’a pas versé ce sang, mais que Neptune se chargera de le venger. Il lui apprend qu’Hippolyte accuse Phèdre de mensonge et prétend aimer Aricie. Phèdre reste stupéfaite et Thésée sort, plus déterminé encore à faire exaucer son vœu.",
+   "citation": "Neptune vous la doit ! Quoi ! vos vœux irrités…"
+  },
+  {
+   "titre": "Acte IV, scène 5 — Phèdre apprend qu’Hippolyte aime (Phèdre)",
+   "resume": "Seule, Phèdre mesure le coup. Elle allait peut-être s’accuser pour sauver Hippolyte quand Thésée lui a dit qu’il aimait Aricie. Cette nouvelle réveille un feu mal étouffé. Elle s’étonne qu’un cœur qu’elle croyait fermé à tout amour ait cédé à une autre, et conclut qu’elle est le seul objet qu’il ne saurait souffrir. Elle se demande comment elle pourrait le défendre, maintenant.",
+   "citation": "Hippolyte est sensible, et ne sent rien pour moi !"
+  },
+  {
+   "titre": "Acte IV, scène 6 — La jalousie de Phèdre (Phèdre, Œnone)",
+   "resume": "Phèdre annonce à Œnone qu’elle a une rivale. Elle décrit avec amertume le bonheur qu’elle imagine à Hippolyte et Aricie. La jalousie la pousse à vouloir perdre Aricie, puis elle se reprend : elle voulait implorer Thésée, le mari qu’elle trahit. Elle se voit devant Minos, son père, juge des enfers. Œnone lui rappelle que les dieux eux-mêmes ont aimé. Phèdre se révolte, accuse Œnone de l’avoir perdue et la chasse en la traitant de monstre exécrable.",
+   "citation": "Mon époux est vivant, et moi je brûle encore !"
+  },
+  {
+   "titre": "Acte V, scène 1 — Hippolyte refuse de se défendre (Hippolyte, Aricie, Ismène)",
+   "resume": "Aricie le presse de répondre à l’accusation et d’éclaircir Thésée. Hippolyte refuse de découvrir l’opprobre du lit de son père et lui demande de garder le secret. Il propose à Aricie de fuir avec lui : ils s’uniront dans un temple formidable aux parjures, aux portes de Trézène. Aricie hésite, car son honneur est en jeu, puis accepte. Quand le roi arrive, elle presse Hippolyte de partir et lui demande de laisser un guide fidèle.",
+   "citation": "Sur l’équité des dieux osons nous confier ;"
+  },
+  {
+   "titre": "Acte V, scène 2 — Thésée cherche la vérité (Thésée, Aricie, Ismène)",
+   "resume": "Thésée entre, seul avec Aricie et Ismène. Il demande aux dieux d’éclairer son trouble. Aricie, de son côté, glisse à Ismène de songer à tout et d’être prête à la fuite. Cette scène de quelques vers passe d’un monde à l’autre : le père cherche la vérité, la jeune fille prépare le départ.",
+   "citation": "Dieux ! éclairez mon trouble, et daignez à mes yeux"
+  },
+  {
+   "titre": "Acte V, scène 3 — Thésée interroge Aricie (Thésée, Aricie)",
+   "resume": "Thésée remarque qu’Aricie change de couleur et lui demande ce que faisait Hippolyte. Elle répond qu’il lui disait un éternel adieu. Thésée affirme qu’Hippolyte jure à d’autres le même amour. Aricie défend la vertu du prince, accuse Thésée de se laisser tromper par des langues perfides et le prévient contre ses vœux homicides. Elle laisse entendre qu’un monstre vit encore sans le nommer, puis se retire pour ne pas rompre le silence qu’Hippolyte lui a demandé de garder.",
+   "citation": "Craignez, seigneur, craignez que le ciel rigoureux"
+  },
+  {
+   "titre": "Acte V, scène 4 — Le doute de Thésée (Thésée)",
+   "resume": "Seul, Thésée s’interroge sur les demi-mots d’Aricie. Il se demande si les jeunes gens veulent l’éblouir par une feinte. Mais il sent au fond de son cœur une pitié secrète qui l’afflige et l’étonne. Il décide d’interroger Œnone une seconde fois et ordonne qu’on la fasse venir seule. Le doute naît, mais il vient trop tard.",
+   "citation": "Une pitié secrète et m’afflige et m’étonne."
+  },
+  {
+   "titre": "Acte V, scène 5 — La mort d’Œnone (Thésée, Panope)",
+   "resume": "Panope annonce à Thésée que la reine médite quelque projet et que son visage porte la pâleur de la mort. Œnone, chassée de sa présence avec honte, s’est jetée dans la mer. Phèdre embrasse ses enfants puis les repousse avec horreur, écrit trois fois une lettre et la rompt. Thésée est ébranlé : il demande qu’on rappelle Hippolyte et prie Neptune de ne pas hâter ses bienfaits.",
+   "citation": "Ô ciel ! Œnone est morte, et Phèdre veut mourir !"
+  },
+  {
+   "titre": "Acte V, scène 6 — Le récit de Théramène (Thésée, Théramène)",
+   "resume": "Théramène arrive en larmes et annonce qu’Hippolyte est mort. Il fait le récit du drame : sur la route de Mycènes, un cri sorti de la mer a précédé l’apparition d’un monstre à cornes et à écailles, qui a épouvanté les chevaux. Hippolyte a blessé le monstre d’un javelot, mais les chevaux, affolés, l’ont traîné parmi les rochers. Avant de mourir, il a recommandé Aricie à Théramène et demandé que son père la traite avec douceur. Aricie est arrivée ensuite et s’est évanouie sur son corps. Thésée, accablé, reçoit ce récit comme une punition.",
+   "citation": "Ô soins tardifs et superflus !"
+  },
+  {
+   "titre": "Acte V, scène 7 — La mort de Phèdre (Thésée, Phèdre, Théramène, Panope, gardes)",
+   "resume": "Thésée accuse Phèdre de triompher, mais déclare ne plus vouloir chercher de lumières qui ne rendraient pas son fils. Phèdre l’interrompt : Hippolyte était innocent. Elle avoue que le crime est sien et qu’Œnone a menti pour la sauver. Elle a pris un poison que Médée apporta dans Athènes, et sa vue se trouble. Panope annonce qu’elle expire. Thésée, éclairé trop tard, veut honorer son fils et faire d’Aricie sa fille.",
+   "citation": "Rend au jour qu’ils souillaient toute sa pureté."
+  }
+ ],
+ "personnages_intro": "Phèdre réunit huit rôles parlants autour de deux familles liées par la haine : celle de Thésée et celle de Pallante. Les confidents (Œnone, Théramène, Ismène, Panope) ne sont pas de simples témoins : leurs conseils et leurs récits font avancer l’action.",
+ "personnages": [
+  {
+   "nom": "Phèdre",
+   "role": "épouse de Thésée, fille de Minos et de Pasiphaé",
+   "description": "Phèdre est la reine, seconde épouse de Thésée. Elle aime Hippolyte, le fils que Thésée a eu d’une Amazone, depuis le jour où elle l’a vu à Athènes. Elle attribue cette passion à Vénus, qui poursuit sa famille : sa mère Pasiphaé et sa sœur Ariane ont connu le même sort. Elle tente de la vaincre par des sacrifices, puis par la haine feinte qui lui fait obtenir l’exil du jeune homme. À Trézène, elle dépérit, avoue à Œnone, puis à Hippolyte, quand elle croit son mari mort. Le retour de Thésée la plonge dans la honte : elle laisse Œnone accuser Hippolyte. La jalousie, en apprenant qu’il aime Aricie, la rend plus lucide et plus coupable. Elle se punit en prenant du poison et avoue la vérité à Thésée avant de mourir.",
+   "citation": "Je m’abhorre encor plus que tu ne me détestes."
+  },
+  {
+   "nom": "Hippolyte",
+   "role": "fils de Thésée et d’une Amazone",
+   "description": "Hippolyte est le fils de Thésée et de l’Amazone Antiope. Élevé à Trézène, il passe son temps dans les forêts, à la chasse et à cheval, et se pique de mépriser l’amour. Il juge les infidélités de son père et ne veut pas, dit-il, « faillir comme lui ». Pourtant il aime Aricie, la fille de l’ennemi de son père, et cet amour interdit le trouble. Quand Phèdre lui avoue sa passion, il est glacé d’horreur ; quand Thésée l’accuse, il refuse de dénoncer sa belle-mère pour ne pas déshonorer son père. Il avoue seulement son amour pour Aricie. Il meurt victime du vœu de Thésée et de Neptune, après avoir fait preuve de courage devant le monstre.",
+   "citation": "Le jour n’est pas plus pur que le fond de mon cœur."
+  },
+  {
+   "nom": "Thésée",
+   "role": "roi d’Athènes, époux de Phèdre et père d’Hippolyte",
+   "description": "Thésée est le héros qui a purgé la terre de ses brigands : Procruste, Cercyon, Sciron, Sinis, le Minotaure. Il est aussi le mari volage dont le passé amoureux pèse sur sa famille : Hippolyte évoque Ariane, Hélène et d’autres femmes trompées. Absent depuis plus de six mois, on le croit mort, alors qu’il est prisonnier d’un tyran d’Épire. À son retour, il trouve sa femme glaciale et son fils décidé à fuir. Aveuglé par la colère, il croit Œnone, chasse Hippolyte et obtient de Neptune l’accomplissement de son vœu. Il doute trop tard, quand Aricie lui laisse entendre la vérité. Phèdre avoue, et Thésée, ayant perdu son fils, souhaite faire d’Aricie sa fille.",
+   "citation": "Je hais jusques aux soins dont m’honorent les dieux ;"
+  },
+  {
+   "nom": "Aricie",
+   "role": "princesse d’Athènes, dernière survivante des Pallantides",
+   "description": "Aricie est la fille de Pallante et la sœur des Pallantides, que Thésée a vaincus. Elle a perdu six frères, et une loi lui interdit de se marier pour éteindre sa lignée. Elle se dit longtemps opposée à l’amour, mais s’éprend d’Hippolyte, dont elle admire l’orgueil. À la mort supposée de Thésée, elle reçoit de lui sa liberté et le trône d’Athènes, ce qui lui fait craindre un songe. Elle presse Hippolyte de se défendre, puis accepte son projet de mariage secret. Devant Thésée, elle laisse entendre que son fils est victime d’une calomnie sans oser nommer Phèdre, par respect pour le silence qu’Hippolyte lui a demandé. À la fin, Thésée souhaite qu’elle lui tienne lieu de fille.",
+   "citation": "Cessez : repentez-vous de vos vœux homicides ;"
+  },
+  {
+   "nom": "Œnone, nourrice de Phèdre",
+   "role": "confidente dévouée, dont les conseils précipitent la chute",
+   "description": "Œnone est la nourrice de Phèdre. Elle l’a reçue en naissant et a tout quitté pour la suivre. Son dévouement est total, au point d’être dangereux. Elle arrache à Phèdre l’aveu de son amour en menaçant de se tuer, puis lui conseille de vivre quand on annonce la mort de Thésée. Quand le roi revient, elle propose d’accuser Hippolyte, estimant que l’honneur de la reine vaut la perte d’un innocent. Racine, dans sa préface, lui attribue la calomnie pour que Phèdre reste plus noble. Phèdre, apprenant qu’Hippolyte aime Aricie, la chasse en la traitant de monstre. Œnone se jette dans la mer et sa mort précède celle de sa maîtresse.",
+   "citation": "Mon zèle n’a besoin que de votre silence."
+  },
+  {
+   "nom": "Théramène",
+   "role": "gouverneur et confident d’Hippolyte",
+   "description": "Théramène a élevé Hippolyte dès l’âge le plus tendre. Il lui racontait enfant les exploits de Thésée, et c’est lui qui, à la première scène, devine que le jeune homme aime. Il cherche à le détourner d’un orgueil qu’il trouve excessif et lui rappelle que l’amour a vaincu Hercule. Il accompagne Hippolyte sur le chemin de Mycènes quand le monstre sort des flots. À l’acte V, il apporte à Thésée le récit de la mort de son fils et lui transmet ses dernières volontés. Son récit, long de plusieurs dizaines de vers, est un morceau de bravoure du théâtre classique.",
+   "citation": "J’ai vu, seigneur, j’ai vu votre malheureux fils"
+  },
+  {
+   "nom": "Ismène",
+   "role": "confidente d’Aricie",
+   "description": "Ismène est la confidente d’Aricie. À l’acte II, elle lui annonce qu’Hippolyte veut la voir et que la mort de Thésée change son sort. Elle fait valoir le trouble du jeune homme, que les regards trahissent, et l’encourage à croire à son amour. Dans la scène 2 de l’acte V, elle reçoit de sa maîtresse l’ordre d’être prête à la fuite. Théramène la nomme aussi dans son récit : elle accompagne Aricie sur les lieux de l’accident et la ramène à la vie. Son rôle est secondaire, mais elle illustre la fonction des confidents : provoquer l’aveu et permettre au spectateur de comprendre les sentiments des héros.",
+   "citation": "Thésée est mort, madame, et vous seule en doutez :"
+  },
+  {
+   "nom": "Panope",
+   "role": "femme de l’entourage de Phèdre, porteuse des nouvelles",
+   "description": "Panope est une femme de l’entourage de la reine, chargée de porter les mauvaises nouvelles. À l’acte I, elle annonce à Phèdre que Thésée est mort et qu’Athènes se partage entre son fils et Hippolyte. À l’acte V, elle prévient Thésée que la reine médite quelque projet, que le trouble croît en son âme et qu’Œnone s’est jetée à la mer. Elle assiste à la dernière scène et annonce que Phèdre expire. Chacune de ses interventions précède un tournant de l’intrigue : elle appartient à la fois à l’action et au rythme dramatique de la pièce.",
+   "citation": "Elle expire, seigneur !"
+  }
+ ],
+ "analyse_intro": "Phèdre mêle trois questions : la responsabilité d’une femme que les dieux accablent, le poids de la parole et du silence, et la relation d’un père à son fils. Ces thèmes se répondent d’un acte à l’autre.",
+ "themes": [
+  {
+   "titre": "Phèdre est-elle coupable ou victime des dieux ?",
+   "texte": [
+    "Racine pose lui-même la question dans sa préface. Phèdre, écrit-il, n’est « ni tout à fait coupable, ni tout à fait innocente » : elle est « engagée, par sa destinée et par la colère des dieux, dans une passion illégitime », dont elle a horreur « toute la première ». La tragédie vit de cet équilibre.",
+    "Du côté de la fatalité, Phèdre se voit comme la dernière d’un sang poursuivi par Vénus. Sa mère Pasiphaé et sa sœur Ariane ont connu des amours funestes, et elle conclut : « Puisque Vénus le veut, de ce sang déplorable / Je péris la dernière et la plus misérable. » À l’acte I, elle compare sa passion à une proie : « C’est Vénus tout entière à sa proie attachée. »",
+    "Du côté de la responsabilité, Phèdre agit pourtant. Elle a obtenu l’exil d’Hippolyte pour s’en protéger, puis elle se déclare quand elle croit son mari mort, et laisse Œnone accuser un innocent. Elle sait ce qu’elle fait : à l’acte IV, elle reconnaît « Je respire à la fois l’inceste et l’imposture ». L’aveu final revient sur cette ambiguïté : elle s’accuse d’avoir jeté sur Hippolyte « un œil profane, incestueux », mais elle attribue sa flamme au ciel. La pièce ne tranche pas, et c’est ce qui fait de Phèdre une héroïne tragique plutôt qu’une criminelle."
+   ],
+   "citations": [
+    "Puisque Vénus le veut, de ce sang déplorable / Je péris la dernière et la plus misérable.",
+    "C’est Vénus tout entière à sa proie attachée.",
+    "Je respire à la fois l’inceste et l’imposture ;",
+    "Le ciel mit dans mon sein une flamme funeste :"
+   ]
+  },
+  {
+   "titre": "Pourquoi l’aveu est-il si difficile dans Phèdre ?",
+   "texte": [
+    "Presque tous les personnages de la pièce se heurtent à ce qu’ils n’arrivent pas à dire. Phèdre préfère mourir : elle répète à Œnone qu’elle ne veut pas parler : « Je meurs, pour ne point faire un aveu si funeste. » Quand elle cède enfin, le mot lui échappe par morceaux. Elle commence par « J’aime… », s’interrompt, et c’est Œnone qui prononce le nom. Phèdre le confirme : « C’est toi qui l’as nommé ! »",
+    "À l’acte II, scène 5, l’aveu à Hippolyte se fait par détour. Elle parle de Thésée jeune, puis le confond avec son fils, et reconnaît que sa bouche la trahit : « Je m’égare, / Seigneur ; ma folle ardeur malgré moi se déclare. » La parole échappe à Phèdre avant qu’elle ait décidé de parler.",
+    "Hippolyte, lui aussi, se tait. Face à Thésée, il refuse de dire ce qu’il sait : « je supprime un secret qui vous touche ». Aricie, devant le roi, s’arrête au milieu d’une phrase : « Un… Votre fils, seigneur, me défend de poursuivre. » Ce silence est fatal : Hippolyte meurt sans s’être défendu. Phèdre ne parlera qu’à l’instant de mourir, quand elle dit à Thésée qu’il faut « rompre un injuste silence ». Racine montre ainsi que le silence, par pudeur ou par respect, peut tuer autant que le mensonge."
+   ],
+   "citations": [
+    "Je meurs, pour ne point faire un aveu si funeste.",
+    "C’est toi qui l’as nommé !",
+    "Je m’égare, / Seigneur ; ma folle ardeur malgré moi se déclare.",
+    "Un… Votre fils, seigneur, me défend de poursuivre.",
+    "Non, Thésée, il faut rompre un injuste silence ;"
+   ]
+  },
+  {
+   "titre": "Quel rôle joue Œnone dans la chute de Phèdre ?",
+   "texte": [
+    "Œnone est la nourrice de Phèdre et son seul appui. Elle l’aime au point de tout sacrifier : « Mon pays, mes enfants, pour vous j’ai tout quitté. » Dès la scène 3 de l’acte I, elle arrache l’aveu en menaçant de mourir. Ce dévouement est le premier pas vers le désastre, car il force Phèdre à dire ce qu’elle voulait taire.",
+    "Quand on croit Thésée mort, c’est Œnone qui rend à Phèdre l’envie de vivre : « Votre flamme devient une flamme ordinaire ». Quand il revient, elle propose de prendre les devants. Son argument est un principe de morale perverti : pour sauver l’honneur de la reine, « Il faut immoler tout, et même la vertu. » Phèdre répond « Fais ce que tu voudras, je m’abandonne à toi » : elle laisse faire et se rend complice.",
+    "Racine explique dans sa préface qu’il a confié la calomnie à une nourrice, plus capable de cette « bassesse » qu’une princesse « qui a d’ailleurs des sentiments si nobles ». Pourtant, la pièce ne fait pas d’Œnone une pure coupable : elle agit par amour, et son dernier cri est celui d’une servante mal payée de retour : « Ah dieux ! pour la servir j’ai tout fait, tout quitté ; / Et j’en reçois ce prix ! je l’ai bien mérité. » Phèdre la chasse en dénonçant tous ceux qui, par de lâches adresses, nourrissent les faiblesses des princes. Elle reporte sur Œnone une faute qui est aussi la sienne."
+   ],
+   "citations": [
+    "Mon pays, mes enfants, pour vous j’ai tout quitté.",
+    "Il faut immoler tout, et même la vertu.",
+    "Fais ce que tu voudras, je m’abandonne à toi.",
+    "Détestables flatteurs, présent le plus funeste / Que puisse faire aux rois la colère céleste !",
+    "Ah dieux ! pour la servir j’ai tout fait, tout quitté ;"
+   ]
+  },
+  {
+   "titre": "Comment Racine peint-il la relation entre Thésée et Hippolyte ?",
+   "texte": [
+    "Hippolyte vit dans l’ombre d’un père héroïque. Il se dit « fils inconnu d’un si glorieux père » devant Thésée, et demande à partir pour mériter son nom. En même temps, il juge sévèrement les infidélités de ce père, dont Théramène lui contait « des faits moins glorieux » : il ne veut pas avoir le droit « de faillir comme lui ». Cet orgueil est sa faiblesse : l’amour qu’il ressent pour Aricie le met en faute envers Thésée, qui interdit toute descendance aux Pallantides.",
+    "Thésée, de son côté, est un père qui aime et qui se trompe. Son premier mouvement est la fureur : il maudit son fils et appelle Neptune. Mais il sent la douleur de sa décision : « Je t’aimais ; et je sens que, malgré ton offense, / Mes entrailles pour toi se troublent par avance. » À l’acte V, un doute naît. Aricie le met en garde, et il parle d’une « pitié secrète ». Il est trop tard.",
+    "Hippolyte, lui, ne se défend pas : « Ai-je dû mettre au jour l’opprobre de son lit ? » Il préfère mourir plutôt que de salir l’honneur de son père. La dernière scène réunit leur destin : Thésée, qui croit Phèdre et condamne son fils, prononce « Je le crois criminel, puisque vous l’accusez » : phrase ironique et amère. À la fin, il souhaite qu’Aricie « me tienne lieu de fille » et répare un peu ce qu’il a détruit."
+   ],
+   "citations": [
+    "Et moi, fils inconnu d’un si glorieux père,",
+    "Ne m’ont acquis le droit de faillir comme lui !",
+    "Je t’aimais ; et je sens que, malgré ton offense, / Mes entrailles pour toi se troublent par avance.",
+    "Ai-je dû mettre au jour l’opprobre de son lit ?",
+    "Je le crois criminel, puisque vous l’accusez."
+   ]
+  },
+  {
+   "titre": "Que représentent les dieux dans Phèdre ?",
+   "texte": [
+    "Dans la pièce, les dieux ne paraissent jamais, mais ils décident de tout. Vénus déclenche la passion de Phèdre. Neptune, appelé par Thésée, envoie le monstre. Le Soleil, aïeul de la reine, la regarde comme un juge, et Minos, son père, tient « l’urne fatale » aux enfers. Phèdre se sait cernée : « J’ai pour aïeul le père et le maître des dieux ; / Le ciel, tout l’univers est plein de mes aïeux. »",
+    "Ces dieux sont à la fois causes et vengeurs. Ils inspirent les crimes, puis les punissent. Neptune exauce un vœu que Thésée a formé dans la colère : « Un dieu vengeur te suit, tu ne peux l’éviter. » Aricie met en garde Thésée sur ce piège : « Souvent dans sa colère il reçoit nos victimes : / Ses présents sont souvent la peine de nos crimes. » Le vœu exaucé est ici une punition.",
+    "Dans le récit de Théramène, un dieu semble même presser les chevaux : « On dit qu’on a vu même, en ce désordre affreux, / Un dieu qui d’aiguillons pressait leur flanc poudreux. » Thésée ne remercie pas Neptune d’avoir répondu à sa prière : « Je hais jusques aux soins dont m’honorent les dieux ». La pièce laisse ouverte une question : ces puissances sont-elles justes ou simplement cruelles ? Racine, dans sa préface, insiste sur la leçon morale, mais les personnages ne comprennent les dieux qu’en souffrant."
+   ],
+   "citations": [
+    "J’ai pour aïeul le père et le maître des dieux ; / Le ciel, tout l’univers est plein de mes aïeux :",
+    "Un dieu vengeur te suit, tu ne peux l’éviter.",
+    "Souvent dans sa colère il reçoit nos victimes : / Ses présents sont souvent la peine de nos crimes.",
+    "Je hais jusques aux soins dont m’honorent les dieux ;"
+   ]
+  },
+  {
+   "titre": "Pourquoi la lumière et le soleil reviennent-ils sans cesse dans Phèdre ?",
+   "texte": [
+    "Phèdre descend du Soleil par sa mère, et la lumière du jour est pour elle un regard accusateur. Dès sa première apparition, elle dit « Soleil, je te viens voir pour la dernière fois ! » Œnone remarque la contradiction : « Vous haïssez le jour que vous veniez chercher ! » La reine veut se montrer, puis se cacher, comme si le jour était à la fois une consolation et une menace.",
+    "À l’acte IV, la honte s’accroît. Quand elle découvre qu’Hippolyte aime Aricie, elle compare leurs jours « clairs et sereins » à sa vie d’ombre : « Je me cachais au jour, je fuyais la lumière ». Puis elle s’adresse au Soleil comme à un juge : « et je soutiens la vue / De ce sacré Soleil dont je suis descendue ! » L’univers entier devient témoin de sa faute.",
+    "Le motif s’inverse à la fin. Hippolyte se disait pur : « Le jour n’est pas plus pur que le fond de mon cœur. » Quand Phèdre meurt, c’est elle qui parle de pureté, mais en sens contraire : ses yeux « souillaient » le jour, et la mort le leur rend. Le dernier vers de son aveu rend la lumière à un monde qu’elle avait souillé. Ainsi la mort de Phèdre est un acte de purification : en disparaissant, elle rétablit l’ordre que sa passion avait troublé."
+   ],
+   "citations": [
+    "Soleil, je te viens voir pour la dernière fois !",
+    "Vous haïssez le jour que vous veniez chercher !",
+    "Je me cachais au jour, je fuyais la lumière ;",
+    "Le jour n’est pas plus pur que le fond de mon cœur.",
+    "Rend au jour qu’ils souillaient toute sa pureté."
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "texte": "Soleil, je te viens voir pour la dernière fois !",
+   "chapitre": "Acte I, scène 3, Phèdre",
+   "contexte": "Phèdre, épuisée, apparaît au grand jour pour la première fois. Elle s’adresse au Soleil, son aïeul, et annonce qu’elle va mourir. La phrase installe le lien entre la lumière, la honte et la mort, qui revient jusqu’à la dernière scène."
+  },
+  {
+   "texte": "Je le vis, je rougis, je pâlis à sa vue ;",
+   "chapitre": "Acte I, scène 3, Phèdre",
+   "contexte": "Phèdre raconte à Œnone comment son amour est né à Athènes, au moment de son mariage avec Thésée. Les trois verbes aux passés simples, sans liaison, accumulent les signes physiques du coup de foudre et rendent la passion irrésistible."
+  },
+  {
+   "texte": "C’est Vénus tout entière à sa proie attachée.",
+   "chapitre": "Acte I, scène 3, Phèdre",
+   "contexte": "Phèdre explique que son amour n’est plus un feu caché dans ses veines : c’est la déesse qui la tient. Le vers illustre la fatalité : Phèdre se présente comme la victime d’une divinité qui poursuit sa famille."
+  },
+  {
+   "texte": "J’aime… À ce nom fatal, je tremble, je frissonne.",
+   "chapitre": "Acte I, scène 3, Phèdre",
+   "contexte": "Phèdre ne parvient pas à prononcer le nom d’Hippolyte. Elle s’interrompt, tremble, et Œnone doit l’aider. Les points de suspension, la coupe et les verbes en série traduisent la peur de la parole : dire le nom, c’est reconnaître la faute."
+  },
+  {
+   "texte": "Je m’abhorre encor plus que tu ne me détestes.",
+   "chapitre": "Acte II, scène 5, Phèdre",
+   "contexte": "Phèdre vient d’avouer son amour à Hippolyte. Elle lui demande de la frapper et affirme qu’elle se juge plus sévèrement qu’il ne la hait. La phrase fait de la lucidité l’une des armes de Phèdre : elle ne s’excuse pas, elle se condamne."
+  },
+  {
+   "texte": "La veuve de Thésée ose aimer Hippolyte !",
+   "chapitre": "Acte II, scène 5, Phèdre",
+   "contexte": "Phèdre dit enfin la chose sans détour. Le vers pose une apposition révélatrice : « La veuve de Thésée », c’est-à-dire une femme encore engagée envers un mort, qui aime le fils de celui-ci. Elle prononce elle-même l’interdit avec les mots de l’inceste."
+  },
+  {
+   "texte": "Il faut immoler tout, et même la vertu.",
+   "chapitre": "Acte III, scène 3, Œnone",
+   "contexte": "Œnone presse Phèdre d’accuser Hippolyte pour sauver son honneur. La maxime inverse la morale : pour défendre la réputation de la reine, il faut sacrifier l’innocence. Phèdre ne répond que par un abandon : elle ne s’y oppose plus."
+  },
+  {
+   "texte": "Le jour n’est pas plus pur que le fond de mon cœur.",
+   "chapitre": "Acte IV, scène 2, Hippolyte",
+   "contexte": "Face à Thésée qui l’accuse, Hippolyte plaide sa vertu sans pouvoir dire la vérité. Le vers compare la clarté du jour et la pureté de l’âme. Il prend un sens tragique : Hippolyte est pur mais se tait, et le jour va se lever sur sa mort."
+  },
+  {
+   "texte": "Mon époux est vivant, et moi je brûle encore !",
+   "chapitre": "Acte IV, scène 6, Phèdre",
+   "contexte": "Phèdre est furieuse de jalousie contre Aricie. Elle s’aperçoit alors qu’elle implore Thésée, son mari, pour se venger d’une rivale. L’exclamation oppose deux phrases symétriques, et la lucidité qui revient brutalement la fait plonger dans l’horreur d’elle-même."
+  },
+  {
+   "texte": "Mortelle, subissez le sort d’une mortelle.",
+   "chapitre": "Acte IV, scène 6, Œnone",
+   "contexte": "Œnone tente de calmer Phèdre en lui rappelant que les dieux eux-mêmes ont aimé. Le vers joue sur la répétition de « mortelle » et ramène la reine à sa condition d’humaine. Phèdre, loin d’être apaisée, chasse la nourrice."
+  },
+  {
+   "texte": "Ô soins tardifs et superflus !",
+   "chapitre": "Acte V, scène 6, Théramène",
+   "contexte": "Théramène arrive pour dire à Thésée qu’Hippolyte est mort. Les deux adjectifs disent le trop-tard : la tendresse de Thésée arrive quand elle ne sert plus à rien. L’exclamation ouvre le récit célèbre de la mort du jeune prince."
+  },
+  {
+   "texte": "Rend au jour qu’ils souillaient toute sa pureté.",
+   "chapitre": "Acte V, scène 7, Phèdre",
+   "contexte": "C’est le dernier vers de Phèdre avant sa mort. Elle vient d’avouer son crime et d’expliquer qu’elle a pris du poison. En mourant, elle dit rendre au jour la pureté que ses yeux avaient souillée : la mort apparaît comme une purification."
+  },
+  {
+   "texte": "Son amante aujourd’hui me tienne lieu de fille !",
+   "chapitre": "Acte V, scène 7, Thésée",
+   "contexte": "Thésée termine la pièce en souhaitant qu’Aricie lui tienne lieu de fille. Le vers conclut sur un geste de réparation, mais il rappelle aussi que le dernier mot revient au père qui a causé la mort de son fils : la pièce finit sur une famille détruite."
+  }
+ ],
+ "explications": [
+  {
+   "slug": "acte-1-scene-1",
+   "titre": "Acte I, scène 1 : le départ d’Hippolyte",
+   "extrait": "HIPPOLYTE.\nLe dessein en est pris : je pars, cher Théramène,\nEt quitte le séjour de l’aimable Trézène.\nDans le doute mortel dont je suis agité,\nJe commence à rougir de mon oisiveté.\nDepuis plus de six mois éloigné de mon père,\nJ’ignore le destin d’une tête si chère ;\nJ’ignore jusqu’aux lieux qui le peuvent cacher.\nTHÉRAMÈNE.\nEt dans quels lieux, seigneur, l’allez-vous donc chercher ?\n[…]\nHIPPOLYTE.\nCher Théramène, arrête, et respecte Thésée.\nDe ses jeunes erreurs désormais revenu,\nPar un indigne obstacle il n’est point retenu ;\nEt fixant de ses vœux l’inconstance fatale,\nPhèdre depuis longtemps ne craint plus de rivale.\nEnfin, en le cherchant, je suivrai mon devoir,\nEt je fuirai ces lieux, que je n’ose plus voir.\nTHÉRAMÈNE.\nEh ! depuis quand, seigneur, craignez-vous la présence\nDe ces paisibles lieux si chers à votre enfance,\nEt dont je vous ai vu préférer le séjour\nAu tumulte pompeux d’Athène et de la cour ?\nQuel péril, ou plutôt quel chagrin vous en chasse ?\nHIPPOLYTE.\nCet heureux temps n’est plus. Tout a changé de face,\nDepuis que sur ces bords les dieux ont envoyé\nLa fille de Minos et de Pasiphaé.",
+   "situation": "Phèdre s’ouvre à Trézène par un dialogue entre Hippolyte et son gouverneur Théramène. Hippolyte annonce qu’il part chercher son père Thésée, absent depuis plus de six mois. L’extrait contient ce prétexte, la défense que le jeune homme fait de son père et la première mention de Phèdre, évoquée par un jeu de périphrases.",
+   "problematique": "Comment cette scène d’exposition, sous le prétexte d’un voyage, installe-t-elle un malaise dont Phèdre est la cause ?",
+   "mouvements": [
+    {
+     "titre": "Un départ qui se présente comme un devoir",
+     "lignes": "l. 1 à 8",
+     "analyse": [
+      "La pièce s’ouvre sur une décision déjà prise : « Le dessein en est pris : je pars, cher Théramène ». Le présent « je pars » et le groupe « en est pris » placent le spectateur au milieu d’une histoire dont il ignore le début. Le premier hémistiche annonce la décision, le second nomme l’interlocuteur. À la ligne suivante, la rime Théramène / Trézène fixe en même temps le confident et le lieu. L’exposition tient en deux vers.",
+      "Les lignes 3 et 4 donnent le motif apparent : « Dans le doute mortel dont je suis agité, / Je commence à rougir de mon oisiveté. » L’adjectif « mortel » est excessif pour un simple doute. Le verbe « rougir », lui, appartient au vocabulaire de la honte : le héros guerrier juge son inaction indigne de lui. Ce mot de la rougeur reviendra dans la bouche de Phèdre, quand elle dira à Œnone « la rougeur me couvre le visage » : le spectateur retiendra l’écho.",
+      "Les lignes 5 à 7 organisent l’ignorance en gradation. « Depuis plus de six mois éloigné de mon père » fixe une durée précise. Puis l’anaphore de « J’ignore » descend du « destin » aux « lieux » : il ne sait ni ce qu’est devenu Thésée ni où le chercher. La périphrase « une tête si chère » désigne le père par sa personne tout entière et en fait l’objet d’une tendresse. Cette absence est le moteur de l’intrigue : tout le drame naîtra d’un roi que l’on croit mort. À la ligne 8, Théramène objecte avec une question pratique, « Et dans quels lieux, seigneur, l’allez-vous donc chercher ? ». Le « donc » traduit l’impatience de celui qui a déjà couru les mers. Le prétexte est fragile, et le confident le sent."
+     ]
+    },
+    {
+     "titre": "Défendre Thésée pour mieux cacher son trouble",
+     "lignes": "l. 10 à 16",
+     "analyse": [
+      "La coupure de la ligne 9 supprime les soupçons de Théramène : le roi aurait pu s’attarder auprès d’une nouvelle conquête. C’est à cela que répond Hippolyte, par un impératif ferme : « Cher Théramène, arrête, et respecte Thésée. » Les deux verbes à l’impératif coupent la parole du gouverneur et rappellent la hiérarchie. Le jeune homme prend la défense de son père avec un vocabulaire d’euphémisme : « jeunes erreurs » pour les infidélités, « un indigne obstacle » pour une rivale. La négation « il n’est point retenu » écarte l’hypothèse avec fermeté.",
+      "Les lignes 13 et 14 introduisent Phèdre dans un balancement : « Et fixant de ses vœux l’inconstance fatale, / Phèdre depuis longtemps ne craint plus de rivale. » Son nom arrive à la ligne 14 comme une conclusion, à l’endroit de la rime avec « fatale ». L’adjectif « fatale » prépare, sans le dire, une suite funeste. Surtout, l’ironie est tragique : Phèdre « ne craint plus de rivale », alors qu’Aricie, qu’Hippolyte fuit, deviendra pour elle une rivale douloureuse.",
+      "Les lignes 15 et 16 opposent le devoir et la fuite : « Enfin, en le cherchant, je suivrai mon devoir, / Et je fuirai ces lieux, que je n’ose plus voir. » Le premier vers énonce la raison officielle, le second l’aveu implicite. Le verbe « n’ose plus » est celui de la peur : un héros qui se vante de son courage reconnaît qu’il redoute un lieu. Les deux futurs « je suivrai » et « je fuirai » se répondent, et la rime devoir / voir place côte à côte le motif officiel et le véritable moteur. Le prétexte du père sert à dissimuler une fuite."
+     ]
+    },
+    {
+     "titre": "Le changement de climat : l’ombre de Phèdre",
+     "lignes": "l. 17 à 24",
+     "analyse": [
+      "Théramène relève la contradiction avec une question étonnée : « Eh ! depuis quand, seigneur, craignez-vous la présence / De ces paisibles lieux si chers à votre enfance ». Le verbe « craignez-vous » reprend « n’ose plus » et force Hippolyte à s’expliquer. L’adjectif « paisibles » s’oppose à la locution « tumulte pompeux d’Athène et de la cour », qui rappelle que le jeune homme préfère la simplicité à la cour. Le contraste entre Trézène et Athènes prépare le spectacle d’un lieu retiré où la passion fait irruption.",
+      "À la ligne 21, Théramène se corrige : « Quel péril, ou plutôt quel chagrin vous en chasse ? » Le « ou plutôt » descend du danger extérieur à la peine intérieure et suggère que la cause est un sentiment. Le confident devine avant le spectateur que l’obstacle est moral.",
+      "La réponse d’Hippolyte forme le dernier mouvement. Elle commence par une formule de rupture, « Cet heureux temps n’est plus. Tout a changé de face ». Le présent « n’est plus » constate une perte, et « face » dit que c’est l’aspect même des lieux qui a changé. Les lignes 23 et 24 désignent Phèdre sans la nommer : « les dieux ont envoyé / La fille de Minos et de Pasiphaé ». Le rejet « La fille » met en relief la généalogie, au lieu du nom. Cette périphrase souligne que Phèdre arrive de la part des dieux, c’est-à-dire comme un fléau. Le spectateur retiendra la mère, Pasiphaé, dont Phèdre dira plus tard : « Dans quels égarements l’amour jeta ma mère ! »"
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la proposition « Dans le doute mortel dont je suis agité » (l. 3). Réponse : « dont je suis agité » est une proposition subordonnée relative. Elle est introduite par le pronom relatif « dont », qui a pour antécédent le nom « doute » et dont elle est l’expansion. Dans cette relative, « dont » est complément d’agent du verbe passif « suis agité » : il équivaut à par lequel. Le verbe est au présent de l’indicatif, à la voix passive, et son sujet est « je ». La proposition principale suit à la ligne 4 : « Je commence à rougir de mon oisiveté », où « de mon oisiveté » est le complément de cause du verbe « rougir »."
+   ],
+   "conclusion": [
+    "Cette première scène installe en vingt-quatre vers les données de la pièce : un père absent qui provoque des départs, un jeune homme qui cache son vrai motif, et une reine nommée à demi-mot. Le départ annoncé ne se fera jamais, car les événements entraîneront Hippolyte dans l’intrigue. Racine prépare ainsi la double fatalité de sa tragédie : l’absence du père et la présence de Phèdre."
+   ],
+   "ouverture": [
+    "Le départ d’un héros qui masque sa passion sous un prétexte rappelle l’ouverture d’Andromaque, tragédie de Racine de 1667 : Oreste explique à son ami Pylade qu’il vient en Épire remplir une mission, mais ne peut cacher qu’il aime toujours Hermione. Dans les deux cas, la première scène, par la confidence à un ami, met l’amour au centre avant que l’intrigue ne s’engage."
+   ]
+  },
+  {
+   "slug": "acte-1-scene-3",
+   "titre": "Acte I, scène 3 : l’aveu de Phèdre à Œnone",
+   "extrait": "PHÈDRE.\nÔ haine de Vénus ! ô fatale colère !\nDans quels égarements l’amour jeta ma mère !\nŒNONE.\nOublions-les, madame ; et qu’à tout l’avenir\nUn silence éternel cache ce souvenir.\nPHÈDRE.\nAriane, ma sœur ! de quel amour blessée\nVous mourûtes aux bords où vous fûtes laissée !\nŒNONE.\nQue faites-vous, madame ? et quel mortel ennui\nContre tout votre sang vous anime aujourd’hui ?\nPHÈDRE.\nPuisque Vénus le veut, de ce sang déplorable\nJe péris la dernière et la plus misérable.\nŒNONE.\nAimez-vous ?\nPHÈDRE.\nDe l’amour j’ai toutes les fureurs.\nŒNONE.\nPour qui ?\nPHÈDRE.\nTu vas ouïr le comble des horreurs…\nJ’aime… À ce nom fatal, je tremble, je frissonne.\nJ’aime…\nŒNONE.\nQui ?\nPHÈDRE.\nTu connais ce fils de l’Amazone,\nCe prince si longtemps par moi-même opprimé…\nŒNONE.\nHippolyte ? Grands dieux !\nPHÈDRE.\nC’est toi qui l’as nommé !",
+   "situation": "Dans cette scène, Phèdre, épuisée, se trouve face à sa nourrice Œnone, qui la presse de dire la cause de son mal. L’extrait montre les premiers mots de son aveu : une plainte sur sa famille, puis un dialogue haletant dont Œnone arrache un nom.",
+   "problematique": "Comment Racine fait-il de l’aveu un événement dramatique, en retardant le nom d’Hippolyte tout en désignant la fatalité qui pèse sur Phèdre ?",
+   "mouvements": [
+    {
+     "titre": "Une généalogie maudite",
+     "lignes": "l. 1 à 10",
+     "analyse": [
+      "Phèdre ne répond pas directement à la question de sa nourrice. Elle s’adresse à la déesse : « Ô haine de Vénus ! ô fatale colère ! » La double interjection ô, le vers parallèle et le vocabulaire de la passion divine (« haine », « colère ») installent un registre tragique. Phèdre ne parle pas d’elle : elle accuse Vénus. La ligne 2, « Dans quels égarements l’amour jeta ma mère ! », est une exclamation qui fait de sa mère, Pasiphaé, le premier maillon de la malédiction. Selon la légende, Pasiphaé s’est éprise d’un taureau et a mis au monde le Minotaure : le mot « égarements » le dit sans le raconter.",
+      "Œnone tente d’étouffer le sujet. « Oublions-les, madame ; et qu’à tout l’avenir / Un silence éternel cache ce souvenir. » Elle veut le silence « éternel », c’est-à-dire sans fin ; l’hyperbole annonce ironiquement le rôle du silence dans la pièce. Phèdre poursuit avec une apostrophe à sa sœur morte : « Ariane, ma sœur ! de quel amour blessée / Vous mourûtes aux bords où vous fûtes laissée ! » Le participe « blessée » évoque la flèche d’amour, et le mot « laissée », à la rime, dit l’abandon : Ariane a été laissée par Thésée, c’est-à-dire par l’homme qui est maintenant le mari de Phèdre. L’ironie du sort est évidente.",
+      "Après une nouvelle question d’Œnone (l. 7 et 8), la ligne 9 reprend l’argument fatal : « Puisque Vénus le veut, de ce sang déplorable / Je péris la dernière et la plus misérable. » La conjonction « puisque » exprime une logique : si la déesse veut tout, rien n’est évitable. Phèdre passe enfin au « je », mais pour s’inscrire dans une lignée. Les deux superlatifs, « la dernière et la plus misérable », font d’elle le terme et le comble de la malédiction. La rime déplorable / misérable résume la plainte."
+     ]
+    },
+    {
+     "titre": "Un dialogue haletant : s’approcher du nom",
+     "lignes": "l. 11 à 17",
+     "analyse": [
+      "Le rythme change. Œnone, qui a compris qu’il s’agit d’amour, pose une question de trois syllabes : « Aimez-vous ? » La réponse se fait par une périphrase : « De l’amour j’ai toutes les fureurs. » Phèdre ne dit pas « oui ». Elle emploie un pluriel hyperbolique, « toutes les fureurs », qui remplace l’aveu par l’excès. Cette question et sa réponse forment à elles deux un seul alexandrin réparti entre deux personnages.",
+      "À la ligne 13, « Pour qui ? » est de nouveau complété par la réplique de Phèdre : « Tu vas ouïr le comble des horreurs… » Les deux répliques forment un autre alexandrin partagé. Ce procédé donne à la scène son rythme saccadé : l’une avance, l’autre recule. Phèdre annonce l’horreur avant de la dire : le verbe « ouïr » insiste sur l’écoute, comme si la parole était un spectacle effrayant pour le spectateur. Cette attente retarde le nom et augmente la tension.",
+      "Les lignes 15 et 16 exposent la difficulté de dire. « J’aime… À ce nom fatal, je tremble, je frissonne. » Le verbe « aimer » est coupé par des points de suspension. Le groupe « nom fatal » désigne le nom qu’elle ne peut pas prononcer, et la juxtaposition « je tremble, je frissonne » traduit la peur physique. La ligne 16 répète « J’aime… » et s’interrompt de nouveau. La syntaxe se brise comme la volonté : Phèdre veut parler et ne peut pas. Œnone n’a qu’un mot, « Qui ? », que sa brièveté rend impérieux."
+     ]
+    },
+    {
+     "titre": "Le nom lâché par Œnone",
+     "lignes": "l. 18 à 21",
+     "analyse": [
+      "Phèdre évite encore le nom. Elle désigne Hippolyte par sa mère : « Tu connais ce fils de l’Amazone, / Ce prince si longtemps par moi-même opprimé… » La périphrase fait d’Hippolyte « ce fils de l’Amazone », c’est-à-dire l’étranger et le sauvage, et lui ôte son nom. Le démonstratif « ce » fait apparaître la distance. Le participe « opprimé », accompagné de « si longtemps par moi-même », rappelle la haine qu’elle a feinte pour le tenir éloigné : elle s’accuse déjà.",
+      "À l’annonce, la réaction d’Œnone est un cri : « Hippolyte ? Grands dieux ! » Le nom est enfin prononcé, mais par la nourrice. Phèdre réplique : « C’est toi qui l’as nommé ! » La phrase transfère la responsabilité de la parole. Ce n’est pas Phèdre qui a dit le nom, c’est Œnone. Ce déplacement ne laisse pas la reine innocente : il montre qu’elle a mis tout en œuvre pour que l’aveu se fasse sans qu’elle le prononce. La scène installe ainsi le thème de la parole qui échappe : plus tard, elle dira « ma folle ardeur malgré moi se déclare ».",
+      "Le spectateur, de son côté, est dans la position d’Œnone : il a suivi la progression des questions, des silences et des périphrases, et il apprend le nom avec elle. Racine a construit la scène pour que la révélation soit un choc, malgré le fait que le public connaisse le mythe."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la phrase « C’est toi qui l’as nommé ! » (l. 21). Réponse : la phrase est une construction présentative (c’est… qui) qui met en relief le pronom « toi ». « Qui » est un pronom relatif dont l’antécédent est « toi » : il est sujet du verbe « as nommé ». Ce verbe est au passé composé de l’indicatif. Le pronom « l’ » est complément d’objet direct du verbe ; il reprend « Hippolyte », le nom prononcé à la ligne précédente, et il est placé avant le verbe. Le participe « nommé » reste invariable, car « l’ » est masculin singulier. La mise en relief décharge Phèdre d’une partie de la faute."
+   ],
+   "conclusion": [
+    "Dans cet extrait, l’aveu est une conquête et non un épanchement : Phèdre invoque Vénus, convoque sa famille, parle par périphrases, puis laisse Œnone dire le nom. Racine distribue la parole pour que la faute naisse du dialogue. La passion de Phèdre est dite fatale, mais la manière dont elle la dit, par détours et par esquives, la rend déjà coupable."
+   ],
+   "ouverture": [
+    "L’aveu d’un amour interdit se retrouve dans La Princesse de Clèves de Madame de La Fayette (1678), où l’héroïne avoue à son mari qu’elle éprouve de l’inclination pour un autre homme, sans le nommer. Dans les deux œuvres, la parole libère, mais elle déclenche aussi la catastrophe : l’aveu ne ramène aucune paix."
+   ]
+  },
+  {
+   "slug": "acte-2-scene-5",
+   "titre": "Acte II, scène 5 : la déclaration de Phèdre à Hippolyte",
+   "extrait": "PHÈDRE.\nOui, prince, je languis, je brûle pour Thésée :\nJe l’aime, non point tel que l’ont vu les enfers,\nVolage adorateur de mille objets divers,\nQui va du dieu des morts déshonorer la couche ;\nMais fidèle, mais fier, et même un peu farouche,\nCharmant, jeune, traînant tous les cœurs après soi,\nTel qu’on dépeint nos dieux, ou tel que je vous voi.\nIl avait votre port, vos yeux, votre langage ;\nCette noble pudeur colorait son visage,\nLorsque de notre Crète il traversa les flots,\nDigne sujet des vœux des filles de Minos.\n[…]\nC’est moi, prince, c’est moi, dont l’utile secours\nVous eût du labyrinthe enseigné les détours.\nQue de soins m’eût coûtés cette tête charmante !\nUn fil n’eût point assez rassuré votre amante :\nCompagne du péril qu’il vous fallait chercher,\nMoi-même devant vous j’aurais voulu marcher ;\nEt Phèdre au labyrinthe avec vous descendue\nSe serait avec vous retrouvée ou perdue.\nHIPPOLYTE.\nDieux ! qu’est-ce que j’entends ? Madame, oubliez-vous\nQue Thésée est mon père, et qu’il est votre époux ?\nPHÈDRE.\nEt sur quoi jugez-vous que j’en perds la mémoire,\nPrince ? Aurais-je perdu tout le soin de ma gloire ?",
+   "situation": "Phèdre parle à Hippolyte de Thésée, qu’elle dit aimer toujours. Peu à peu, le portrait de l’époux se confond avec celui du jeune homme, et la reine se voit avec lui dans le labyrinthe de Crète. L’extrait s’achève sur le sursaut d’Hippolyte et sur la parade de Phèdre.",
+   "problematique": "Comment Phèdre avoue-t-elle son amour en feignant de parler de Thésée, et pourquoi ce détour échoue-t-il ?",
+   "mouvements": [
+    {
+     "titre": "Thésée jeune, ou Hippolyte ?",
+     "lignes": "l. 1 à 11",
+     "analyse": [
+      "Phèdre commence par un « Oui » qui ratifie le malentendu : Hippolyte croit qu’elle parle de son époux mort, et elle accepte cette lecture. « Oui, prince, je languis, je brûle pour Thésée. » Les deux verbes « je languis, je brûle » relèvent du vocabulaire de la passion amoureuse, et le nom de Thésée est rejeté à la rime, comme pour s’en débarrasser. Le mot « prince », qui s’adresse à Hippolyte, rappelle pourtant qui est devant elle.",
+      "Les lignes 2 à 4 dressent le portrait d’un Thésée qu’elle refuse : « non point tel que l’ont vu les enfers, / Volage adorateur de mille objets divers, / Qui va du dieu des morts déshonorer la couche ». Phèdre écarte le mari infidèle que la légende raconte, celui qui est descendu chez les morts pour y enlever Proserpine. L’expression « déshonorer la couche » est une périphrase pudique qui désigne l’adultère. Le « Thésée » qu’elle aime est un autre.",
+      "Elle le décrit par une série d’adjectifs juxtaposés : « Mais fidèle, mais fier, et même un peu farouche, / Charmant, jeune, traînant tous les cœurs après soi ». L’anaphore de « mais » oppose les deux portraits. Or Hippolyte dit de lui-même qu’il a « un cœur si fier », et Phèdre parlera plus tard de ce « farouche ennemi » : ces adjectifs sont ceux de son beau-fils. La comparaison de la ligne 7 achève la confusion : « Tel qu’on dépeint nos dieux, ou tel que je vous voi. » Le pronom « vous » se glisse dans la phrase sans prévenir. Les lignes 8 et 9 accumulent les possessifs : « Il avait votre port, vos yeux, votre langage ». L’imparfait « avait » installe une distance, mais les trois possessifs désignent Hippolyte. Les lignes 10 et 11 ajoutent un second glissement : « notre Crète » et « filles de Minos » incluent Phèdre dans le tableau."
+     ]
+    },
+    {
+     "titre": "Le fantasme du labyrinthe",
+     "lignes": "l. 13 à 20",
+     "analyse": [
+      "Dans les vers coupés par la ligne 12, Phèdre a imaginé Hippolyte à la place de Thésée au moment d’affronter le Minotaure, et elle a rappelé que sa sœur Ariane aurait donné le fil au héros. Elle revendique maintenant ce rôle pour elle-même : « C’est moi, prince, c’est moi, dont l’utile secours / Vous eût du labyrinthe enseigné les détours. » L’anaphore « c’est moi » est un cri : Phèdre s’affirme sans masque. La forme eût enseigné, un irréel du passé, indique que la scène est un rêve et non un souvenir.",
+      "À la ligne 15, une exclamation, « Que de soins m’eût coûtés cette tête charmante ! », exprime l’inquiétude de l’amante. « Tête charmante » est une synecdoque qui désigne tout l’être aimé. Le mot « amante » est lâché à la ligne suivante : « Un fil n’eût point assez rassuré votre amante ». Phèdre se désigne ainsi elle-même devant Hippolyte, sous couvert d’une hypothèse.",
+      "Les lignes 17 et 18 renversent les rôles : « Compagne du péril qu’il vous fallait chercher, / Moi-même devant vous j’aurais voulu marcher ». La femme guide le héros, au lieu de le suivre. « Moi-même » insiste sur l’initiative, « devant vous » sur la protection. Enfin, la phrase de la ligne 19 passe à la troisième personne : « Et Phèdre au labyrinthe avec vous descendue / Se serait avec vous retrouvée ou perdue. » En se nommant ainsi, la reine se contemple comme un personnage. Le participe « descendue » annonce la descente chez les morts qu’elle évoquera à l’acte V, et l’antithèse « retrouvée ou perdue » donne l’alternative que la pièce tranchera : elle se perdra. Le double « avec vous » dit l’union imaginaire de deux destins."
+     ]
+    },
+    {
+     "titre": "Le sursaut d’Hippolyte et la feinte de Phèdre",
+     "lignes": "l. 21 à 24",
+     "analyse": [
+      "Hippolyte réagit par une interjection, « Dieux ! », et par une question : « qu’est-ce que j’entends ? » Il ne comprend plus. Puis il rappelle les liens qui interdisent ce discours : « Madame, oubliez-vous / Que Thésée est mon père, et qu’il est votre époux ? » Le titre « Madame » conserve le respect. Les deux propositions parallèles, « mon père » et « votre époux », mettent en regard les deux relations que Phèdre vient de brouiller. Le verbe « oubliez-vous » lui laisse une issue : il suppose un oubli, non une faute.",
+      "Phèdre en profite. Elle répond par deux interrogations : « Et sur quoi jugez-vous que j’en perds la mémoire, / Prince ? Aurais-je perdu tout le soin de ma gloire ? » Le « Et » initial relance la discussion comme si elle était offensée. Le verbe « perds » reprend « oubliez » et le mot « gloire » désigne la réputation. La question rhétorique de la ligne 24 prétend que sa réputation ne risque rien, au moment même où elle la détruit. Cette feinte ne dure pas : Hippolyte s’excuse d’avoir mal compris, et Phèdre lui répond aussitôt « tu m’as trop entendue ».",
+      "Le détour échoue donc de deux façons : Hippolyte comprend d’abord de travers, puis comprend trop bien. Phèdre, acculée, ne peut plus feindre, et ce qui devait être un aveu masqué devient un aveu direct."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez « C’est moi, prince, c’est moi, dont l’utile secours / Vous eût du labyrinthe enseigné les détours » (l. 13-14). Réponse : « dont l’utile secours vous eût du labyrinthe enseigné les détours » est une proposition subordonnée relative introduite par « dont », qui a pour antécédent « moi ». « Dont » est complément du nom « secours » (le secours de moi). Eût enseigné est un plus-que-parfait du subjonctif employé comme conditionnel passé deuxième forme : il équivaut à aurait enseigné et exprime un irréel du passé. « Vous » est complément d’objet second, « les détours » complément d’objet direct, et « du labyrinthe » complète le nom « détours »."
+   ],
+   "conclusion": [
+    "Dans cet extrait, la parole de Phèdre glisse d’un homme à l’autre sans qu’elle s’en rende compte, et l’image du labyrinthe devient celle de sa propre perdition. La scène est célèbre parce qu’elle montre une passion qui déborde le discours : l’amante parle de l’époux, puis se révèle. Racine y fait entendre l’égarement d’une reine qui ne se maîtrise plus."
+   ],
+   "ouverture": [
+    "Un autre amoureux qui parle à la place d’un autre pour dire son amour est Cyrano dans Cyrano de Bergerac d’Edmond Rostand (1897) : sous le balcon de Roxane, il emprunte la voix de Christian. Dans les deux scènes, la déclaration passe par un détour, mais chez Rostand le masque protège, tandis que chez Racine il tombe aussitôt."
+   ]
+  },
+  {
+   "slug": "acte-5-scene-7",
+   "titre": "Acte V, scène 7 : l’aveu et la mort de Phèdre (scène finale)",
+   "extrait": "PHÈDRE.\nNon, Thésée, il faut rompre un injuste silence ;\nIl faut à votre fils rendre son innocence :\nIl n’était point coupable.\n[…]\nC’est moi qui sur ce fils, chaste et respectueux,\nOsai jeter un œil profane, incestueux.\nLe ciel mit dans mon sein une flamme funeste :\nLa détestable Œnone a conduit tout le reste.\nElle a craint qu’Hippolyte, instruit de ma fureur,\nNe découvrît un feu qui lui faisait horreur :\nLa perfide, abusant de ma faiblesse extrême,\nS’est hâtée à vos yeux de l’accuser lui-même.\nElle s’en est punie, et fuyant mon courroux,\nA cherché dans les flots un supplice trop doux.\nLe fer aurait déjà tranché ma destinée ;\nMais je laissais gémir la vertu soupçonnée :\nJ’ai voulu, devant vous exposant mes remords,\nPar un chemin plus lent descendre chez les morts.\nJ’ai pris, j’ai fait couler dans mes brûlantes veines\nUn poison que Médée apporta dans Athènes.\nDéjà jusqu’à mon cœur le venin parvenu\nDans ce cœur expirant jette un froid inconnu ;\nDéjà je ne vois plus qu’à travers un nuage\nEt le ciel et l’époux que ma présence outrage ;\nEt la mort à mes yeux dérobant la clarté,\nRend au jour qu’ils souillaient toute sa pureté.\nPANOPE.\nElle expire, seigneur !\nTHÉSÉE.\nD’une action si noire\nQue ne peut avec elle expirer la mémoire !",
+   "situation": "C’est la dernière scène de la pièce. Thésée vient d’apprendre la mort d’Hippolyte par le récit de Théramène, et il accuse Phèdre de triompher. L’extrait contient la réponse de Phèdre : elle innocente le jeune homme, avoue, explique le rôle d’Œnone, annonce qu’elle s’est empoisonnée et meurt en présence de Thésée et de Panope.",
+   "problematique": "Comment Racine fait-il de la mort de Phèdre à la fois un aveu, une punition et une purification ?",
+   "mouvements": [
+    {
+     "titre": "Rompre le silence : innocenter Hippolyte",
+     "lignes": "l. 1 à 8",
+     "analyse": [
+      "Phèdre n’a pas paru en scène depuis le début de l’acte V : c’est Panope qui a rapporté son désespoir. Elle commence par un « Non » qui répond à Thésée : « Non, Thésée, il faut rompre un injuste silence ; / Il faut à votre fils rendre son innocence ». Les deux vers sont construits par une anaphore, « il faut », et le terme « injuste » qualifie le silence comme un tort. Le verbe « rendre » indique qu’il y a eu un vol. Le mot « fils », au lieu d’« Hippolyte », place l’argument sur la douleur du père.",
+      "La ligne 3, « Il n’était point coupable », est un demi-vers : sa brièveté lui donne le poids d’un verdict. L’imparfait « était » rejette Hippolyte dans le passé : il est trop tard. Le vers rétablit une vérité que l’accusation d’Œnone avait masquée. Après la coupure, Phèdre s’accuse avec une construction de mise en relief : « C’est moi qui sur ce fils, chaste et respectueux, / Osai jeter un œil profane, incestueux. » Les deux adjectifs de la ligne 5, « chaste et respectueux », sont repris par deux autres qui les contredisent, « profane, incestueux », et chaque hémistiche oppose le jeune homme et la reine. Le passé simple « Osai » désigne l’acte, celui d’un regard.",
+      "Les lignes 7 et 8 partagent la responsabilité : « Le ciel mit dans mon sein une flamme funeste : / La détestable Œnone a conduit tout le reste. » La passion revient au « ciel », la conduite à la nourrice. Phèdre reste fidèle à l’idée que sa faute est partagée entre le destin et les hommes, mais le vocabulaire est devenu sévère : « détestable » est un jugement. L’extrait montre ainsi la logique morale de la pièce : on peut être victime des dieux, et pourtant responsable de ses actes."
+     ]
+    },
+    {
+     "titre": "Œnone, la vertu soupçonnée et le choix de mourir",
+     "lignes": "l. 9 à 18",
+     "analyse": [
+      "Phèdre explique pourquoi Œnone a accusé Hippolyte : « Elle a craint qu’Hippolyte, instruit de ma fureur, / Ne découvrît un feu qui lui faisait horreur ». Cette explication rend à la nourrice un motif honorable, la crainte de la divulgation. Les lignes 11 et 12 la condamnent pourtant : « La perfide, abusant de ma faiblesse extrême, / S’est hâtée à vos yeux de l’accuser lui-même. » Le mot « perfide » était l’insulte de Thésée contre son fils : Phèdre le reporte sur la nourrice. Le participe présent « abusant » fait d’elle une victime, ce qu’elle n’a pas été tout à fait, puisqu’elle a laissé faire.",
+      "La suite, « Elle s’en est punie, et fuyant mon courroux, / A cherché dans les flots un supplice trop doux », contient un oxymore, « supplice trop doux ». Phèdre juge la noyade encore trop clémente pour un tel crime, ce qui révèle sa sévérité. L’adjectif « doux » renvoie à l’idée de mort rapide, par contraste avec la sienne.",
+      "Les lignes 15 à 18 énoncent le projet de Phèdre : « Le fer aurait déjà tranché ma destinée ; / Mais je laissais gémir la vertu soupçonnée ». Le conditionnel aurait tranché suppose un geste qu’elle n’a pas fait. L’expression « la vertu soupçonnée » est une personnification qui évoque Hippolyte sans le nommer. Phèdre avoue qu’elle a laissé gémir l’innocence. La décision est ensuite exposée avec lucidité : « J’ai voulu, devant vous exposant mes remords, / Par un chemin plus lent descendre chez les morts. » Le mot « chemin » filé par « descendre » rappelle la scène où elle imaginait Minos, son père, qui « juge aux enfers tous les pâles humains ». Elle choisit une mort lente pour qu’elle accompagne l’aveu."
+     ]
+    },
+    {
+     "titre": "Le poison, la lumière rendue et la chute",
+     "lignes": "l. 19 à 29",
+     "analyse": [
+      "Phèdre décrit sa mort comme un phénomène physique. « J’ai pris, j’ai fait couler dans mes brûlantes veines / Un poison que Médée apporta dans Athènes. » La correction « j’ai pris, j’ai fait couler » transforme l’acte en un geste lent. L’épithète « brûlantes » rappelle sa passion, qu’elle avait décrite comme une ardeur dans ses veines. Le poison est un héritage de la famille de Thésée : Médée, épouse d’Égée, l’avait apporté à Athènes pour empoisonner le héros. Phèdre retourne l’arme contre elle-même.",
+      "Les lignes 21 à 24 progressent par le double « Déjà » : « Déjà jusqu’à mon cœur le venin parvenu / Dans ce cœur expirant jette un froid inconnu ; / Déjà je ne vois plus qu’à travers un nuage ». Le froid du poison s’oppose au feu de la passion, et la vue se brouille, alors qu’à l’acte I elle avait les yeux « éblouis du jour ». L’expression « l’époux que ma présence outrage » est la dernière manière dont elle parle de la faute : c’est sa présence même qui offense Thésée.",
+      "Les lignes 25 et 26 ferment son discours : « Et la mort à mes yeux dérobant la clarté, / Rend au jour qu’ils souillaient toute sa pureté. » Le verbe « dérobant » fait de la mort une voleuse qui enlève la lumière à Phèdre, puis « Rend » qui la restitue au monde. La rime clarté / pureté lie la lumière à la pureté, et « qu’ils souillaient » indique que ses yeux étaient coupables. Phèdre a toujours redouté le jour : elle meurt en lui rendant sa pureté.",
+      "La réplique de Panope, « Elle expire, seigneur ! », est un constat bref. Thésée la reprend avec un verbe qui joue sur le même mot : « D’une action si noire / Que ne peut avec elle expirer la mémoire ! » L’adjectif « noire » s’oppose à « clarté » et à « pureté ». Le vœu de Thésée est que le souvenir meure avec Phèdre : la pièce, elle, garde cette mémoire."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez « Elle a craint qu’Hippolyte, instruit de ma fureur, / Ne découvrît un feu qui lui faisait horreur » (l. 9-10). Réponse : « qu’Hippolyte […] ne découvrît un feu » est une proposition subordonnée complétive, introduite par « que » et complément d’objet direct de « a craint ». Le verbe de crainte appelle le subjonctif : « découvrît » est un subjonctif imparfait, que le français classique emploie après un verbe principal au passé. Le « ne » est explétif : il n’a pas de valeur négative. « Instruit de ma fureur » est un participe passé apposé à Hippolyte. « Qui lui faisait horreur » est une relative qui complète « feu »."
+   ],
+   "conclusion": [
+    "Cette scène condense la tragédie : Phèdre s’accuse, accuse Œnone, annonce sa propre mort et laisse Thésée seul avec son erreur. L’aveu n’arrive qu’au dernier moment, quand il ne peut plus rien réparer. La pureté rendue au jour est la seule réparation possible : en mourant, Phèdre rétablit l’ordre moral, et Racine peut écrire dans sa préface que la pièce fait haïr le vice."
+   ],
+   "ouverture": [
+    "Cette dernière scène répond à la préface de Racine, où l’auteur explique qu’il a rendu Phèdre moins odieuse que chez les Anciens et que, après la calomnie d’Œnone, elle « vient un moment après dans le dessein de justifier l’innocence, et de déclarer la vérité ». Il précise aussi que, chez Euripide et chez Sénèque, Hippolyte est accusé d’avoir violé sa belle-mère, alors qu’« il n’est ici accusé que d’en avoir eu le dessein »."
+   ]
+  }
+ ],
+ "fiche_bac": {
+  "intro": "Phèdre est l’une des tragédies classiques les plus souvent étudiées en lycée. Les sujets portent sur la passion et la fatalité, le rôle de la parole et du silence, et la place des dieux dans le destin des personnages.",
+  "problematiques": [
+   "En quoi Phèdre est-elle une héroïne à la fois coupable et innocente ?",
+   "Comment Racine fait-il de la parole, de l’aveu et du silence, le moteur de la tragédie ?",
+   "Quelle place la pièce donne-t-elle aux dieux et à la fatalité ?",
+   "Comment la relation entre un père et un fils conduit-elle à la catastrophe ?"
+  ],
+  "axes": [
+   {
+    "titre": "Axe 1 : une passion fatale et coupable",
+    "arguments": [
+     "Phèdre attribue sa passion à Vénus : « C’est Vénus tout entière à sa proie attachée. » (acte I, scène 3). Sa mère, sa sœur et elle appartiennent à un sang poursuivi par la déesse.",
+     "Elle reste pourtant responsable : elle obtient l’exil d’Hippolyte (acte I, scène 3), puis laisse Œnone l’accuser (acte III, scène 3). Racine écrit dans sa préface qu’elle n’est « ni tout à fait coupable, ni tout à fait innocente ».",
+     "La lucidité de Phèdre augmente sa culpabilité : « Je respire à la fois l’inceste et l’imposture » (acte IV, scène 6). Elle sait ce qu’elle fait."
+    ]
+   },
+   {
+    "titre": "Axe 2 : la parole, l’aveu et le silence",
+    "arguments": [
+     "L’aveu à Œnone est arraché par étapes (acte I, scène 3) : Phèdre n’arrive pas à dire le nom d’Hippolyte et laisse Œnone le prononcer.",
+     "La déclaration à Hippolyte (acte II, scène 5) passe par le détour de Thésée et du labyrinthe, avant de devenir un aveu direct.",
+     "Le silence est fatal : Hippolyte refuse de dénoncer Phèdre (« je supprime un secret qui vous touche », acte IV, scène 2), et Phèdre ne rompt « un injuste silence » qu’au dernier moment (acte V, scène 7)."
+    ]
+   },
+   {
+    "titre": "Axe 3 : des puissances qui écrasent les hommes",
+    "arguments": [
+     "Les dieux ne paraissent pas, mais décident de tout : Vénus pour la passion, Neptune pour la mort d’Hippolyte. Le vœu de Thésée, exaucé, devient une punition (acte IV, scène 2 ; acte V, scène 6).",
+     "Le père est lui-même un fléau involontaire : sa colère aveugle perd son fils (« Je le crois criminel, puisque vous l’accusez », acte V, scène 7).",
+     "Racine veut une portée morale : dans sa préface, il écrit que « les passions n’y sont présentées aux yeux que pour montrer tout le désordre dont elles sont cause »."
+    ]
+   }
+  ],
+  "sujets": [
+   "Phèdre est-elle coupable ou victime de la fatalité ?",
+   "Dans Phèdre, la parole sert-elle à dire la vérité ou à la cacher ?",
+   "En quoi le récit de Théramène complète-t-il l’action de la tragédie ?"
+  ],
+  "oeuvres_en_echo": [
+   "Hippolyte d’Euripide, source principale de Racine, citée dans sa préface : on y compare la manière dont chacun traite la calomnie.",
+   "Andromaque de Racine (1667) : une autre tragédie de la passion non partagée, où les personnages s’entre-détruisent.",
+   "La Princesse de Clèves de Madame de La Fayette (1678) : l’aveu d’un amour interdit et ses conséquences, dans un cadre de roman."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Où se déroule l’action de Phèdre ?",
+   "choix": [
+    "À Athènes",
+    "En Crète",
+    "À Trézène",
+    "À Mycènes"
+   ],
+   "bonne": 2,
+   "explication": "Hippolyte annonce dès la première scène qu’il quitte « le séjour de l’aimable Trézène ». L’action se déroule dans cette ville, héritage de son grand-père Pitthée."
+  },
+  {
+   "q": "Qui est la mère de Phèdre ?",
+   "choix": [
+    "Antiope",
+    "Ariane",
+    "Médée",
+    "Pasiphaé"
+   ],
+   "bonne": 3,
+   "explication": "Phèdre est « la fille de Minos et de Pasiphaé » (acte I, scène 1). Antiope est la mère d’Hippolyte, Ariane la sœur de Phèdre."
+  },
+  {
+   "q": "Qui prononce le nom d’Hippolyte lors de l’aveu de l’acte I, scène 3 ?",
+   "choix": [
+    "Phèdre",
+    "Œnone",
+    "Panope",
+    "Théramène"
+   ],
+   "bonne": 1,
+   "explication": "Phèdre prépare le nom sans le dire : « Tu connais ce fils de l’Amazone ». Œnone s’écrie « Hippolyte ? Grands dieux ! », et Phèdre répond « C’est toi qui l’as nommé ! »."
+  },
+  {
+   "q": "Quelle nouvelle apporte Panope à l’acte I, scène 4 ?",
+   "choix": [
+    "Thésée est mort",
+    "Thésée est de retour",
+    "Aricie est libre",
+    "Hippolyte est parti"
+   ],
+   "bonne": 0,
+   "explication": "Panope annonce : « La mort vous a ravi votre invincible époux ». Cette fausse nouvelle déclenche la déclaration de Phèdre à Hippolyte à l’acte II."
+  },
+  {
+   "q": "Qui est Aricie ?",
+   "choix": [
+    "La fille de Thésée",
+    "La sœur de Phèdre",
+    "La fille de Pallante, dernière de sa famille",
+    "La nourrice de Phèdre"
+   ],
+   "bonne": 2,
+   "explication": "Aricie est de la famille de Pallante (« le sang de Pallante ») : Thésée a vaincu ses six frères et lui interdit de se marier. Elle aime Hippolyte."
+  },
+  {
+   "q": "Depuis combien de temps Thésée est-il absent au début de la pièce ?",
+   "choix": [
+    "Plus de six mois",
+    "Quelques jours",
+    "Deux ans",
+    "Dix ans"
+   ],
+   "bonne": 0,
+   "explication": "Hippolyte dit être « Depuis plus de six mois éloigné de mon père » (acte I, scène 1). Thésée, de retour, dira qu’il fut retenu captif en Épire."
+  },
+  {
+   "q": "Quel objet sert de preuve à Œnone pour accuser Hippolyte ?",
+   "choix": [
+    "Sa couronne",
+    "Sa lettre",
+    "Son épée",
+    "Sa bague"
+   ],
+   "bonne": 2,
+   "explication": "À l’acte II, Phèdre demande l’épée d’Hippolyte pour se frapper et la garde. À l’acte III, Œnone y voit une preuve : « Son épée en vos mains heureusement laissée »."
+  },
+  {
+   "q": "À quel dieu Thésée demande-t-il de punir Hippolyte ?",
+   "choix": [
+    "Jupiter",
+    "Vénus",
+    "Apollon",
+    "Neptune"
+   ],
+   "bonne": 3,
+   "explication": "Thésée rappelle que Neptune lui a promis d’exaucer « le premier de mes vœux », et il l’implore à l’acte IV, scène 2."
+  },
+  {
+   "q": "Qui raconte la mort d’Hippolyte ?",
+   "choix": [
+    "Œnone",
+    "Panope",
+    "Aricie",
+    "Théramène"
+   ],
+   "bonne": 3,
+   "explication": "Le récit se trouve à l’acte V, scène 6. Théramène dit : « J’ai vu, seigneur, j’ai vu votre malheureux fils / Traîné par les chevaux que sa main a nourris. »"
+  },
+  {
+   "q": "Comment meurt Œnone ?",
+   "choix": [
+    "Elle est tuée par Thésée",
+    "Elle s’empoisonne",
+    "Elle se jette dans la mer",
+    "Elle meurt de chagrin"
+   ],
+   "bonne": 2,
+   "explication": "Panope annonce à l’acte V, scène 5 : « Dans la profonde mer Œnone s’est lancée »."
+  },
+  {
+   "q": "Comment Phèdre meurt-elle ?",
+   "choix": [
+    "Elle prend un poison",
+    "Elle se frappe de l’épée",
+    "Elle se jette dans la mer",
+    "Thésée la tue"
+   ],
+   "bonne": 0,
+   "explication": "Elle explique à l’acte V, scène 7 qu’elle a pris « Un poison que Médée apporta dans Athènes »."
+  },
+  {
+   "q": "Que souhaite Thésée à la fin de la pièce pour Aricie ?",
+   "choix": [
+    "Qu’elle devienne sa femme",
+    "Qu’elle soit exilée",
+    "Qu’elle lui tienne lieu de fille",
+    "Qu’elle règne sur Athènes"
+   ],
+   "bonne": 2,
+   "explication": "Dernier vers de la pièce : « Son amante aujourd’hui me tienne lieu de fille ! » Thésée veut faire de l’amante de son fils mort sa propre fille."
+  }
+ ],
+ "contexte": {
+  "intro": "Phèdre est une tragédie de Jean Racine créée en 1677, à la fin de sa carrière de dramaturge profane, sous le règne de Louis XIV.",
+  "auteur": [
+   "Jean Racine est né en 1639 à La Ferté-Milon et mort à Paris en 1699. Il reçoit une formation classique à Port-Royal, centre de l’austérité janséniste, où il apprend le grec et lit les tragiques anciens.",
+   "Il s’impose au théâtre avec Andromaque (1667), puis écrit Britannicus (1669), Bérénice (1670), Bajazet (1672), Mithridate (1673) et Iphigénie (1674). Phèdre est la dernière de ces tragédies profanes. Après 1677, il renonce au théâtre profane et devient historiographe du roi. Il reviendra écrire Esther (1689) et Athalie (1691), deux pièces à sujet biblique."
+  ],
+  "epoque": [
+   "Phèdre est une œuvre du classicisme, sous Louis XIV. La tragédie se plie aux règles : cinq actes, vers alexandrins, un seul lieu, une action unique, et des bienséances qui évitent de montrer la violence : la mort d’Hippolyte est donc racontée par Théramène.",
+   "Le sujet vient de l’Antiquité. Racine le dit dans sa préface : « Voici encore une tragédie dont le sujet est pris d’Euripide ». Il cite aussi Sénèque, Virgile et Plutarque, et rappelle Aristote, pour qui le héros doit exciter « la compassion et la terreur ». La préface répond enfin aux « personnes célèbres par leur piété » qui condamnaient la tragédie : Racine y défend la valeur morale de son théâtre."
+  ],
+  "reception": [
+   "La pièce est d’abord intitulée Phèdre et Hippolyte. Elle est jouée en 1677, et une pièce du même sujet par Nicolas Pradon est montée presque en même temps, ce qui provoque une querelle entre partisans des deux auteurs.",
+   "Dans sa préface, Racine hésite à dire que c’est « la meilleure de mes tragédies » : il laisse « aux lecteurs et au temps à décider de son véritable prix ». Le temps a tranché : Phèdre est aujourd’hui considérée comme l’un des sommets du théâtre classique et reste très jouée et très étudiée."
+  ]
+ },
+ "faq_pages": {
+  "resume": [
+   {
+    "q": "Comment se termine Phèdre de Racine ?",
+    "r": "Thésée, éclairé trop tard, apprend la mort d’Hippolyte par Théramène : un monstre sorti de la mer a effrayé ses chevaux. Phèdre avoue alors que le jeune homme était innocent et qu’Œnone l’a accusé pour la sauver. Empoisonnée, elle meurt devant Thésée, qui veut faire d’Aricie sa fille."
+   },
+   {
+    "q": "Que se passe-t-il à l’acte I de Phèdre ?",
+    "r": "Hippolyte annonce son départ à Théramène et avoue fuir Aricie. Phèdre, mourante, avoue à Œnone qu’elle aime Hippolyte. On annonce alors la mort de Thésée, et Œnone convainc Phèdre de vivre pour son fils et de revoir Hippolyte."
+   },
+   {
+    "q": "Que se passe-t-il à l’acte II de Phèdre ?",
+    "r": "Hippolyte, qui croit son père mort, rend sa liberté à Aricie et lui avoue son amour. Phèdre vient ensuite lui demander de protéger son fils, mais elle se trahit et déclare sa passion. Hippolyte est horrifié et Œnone entraîne la reine."
+   },
+   {
+    "q": "Que se passe-t-il à l’acte IV de Phèdre ?",
+    "r": "Œnone a accusé Hippolyte. Thésée le chasse et supplie Neptune de le punir. Hippolyte avoue seulement qu’il aime Aricie, mais son père ne le croit pas. Phèdre apprend cet amour, devient jalouse, puis chasse Œnone en la traitant de monstre."
+   },
+   {
+    "q": "Combien de pages fait Phèdre de Racine ?",
+    "r": "Le nombre de pages dépend de l’édition. Phèdre est une pièce brève : cinq actes, trente scènes en vers, plus une préface de Racine. Selon la mise en page et les notes, elle tient en une édition de poche courte."
+   }
+  ],
+  "personnages": [
+   {
+    "q": "Qui sont les personnages principaux de Phèdre ?",
+    "r": "Phèdre, reine de Trézène et épouse de Thésée, aime son beau-fils Hippolyte, qui aime Aricie. Thésée, mari et père, est absent puis de retour. Autour d’eux : Œnone, nourrice de Phèdre, Théramène, gouverneur d’Hippolyte, Ismène, confidente d’Aricie, et Panope, qui porte les nouvelles."
+   },
+   {
+    "q": "Qui est Œnone dans Phèdre ?",
+    "r": "Œnone est la nourrice de Phèdre. Elle lui arrache l’aveu de son amour, l’engage à vivre quand on annonce la mort de Thésée, puis accuse faussement Hippolyte au retour du roi. Chassée par Phèdre, elle se jette dans la mer."
+   },
+   {
+    "q": "Qui est Aricie dans Phèdre ?",
+    "r": "Aricie est la fille de Pallante, dernière survivante de six frères que Thésée a vaincus. Il lui interdit de se marier. Elle aime Hippolyte, qui lui rend sa liberté, et refuse de dénoncer Phèdre. À la fin, Thésée veut la prendre pour fille."
+   }
+  ],
+  "themes-et-analyse": [
+   {
+    "q": "Quels sont les thèmes principaux de Phèdre ?",
+    "r": "La pièce traite de la passion fatale, que Phèdre attribue à Vénus, de la culpabilité d’une héroïne qui n’est ni tout à fait coupable ni tout à fait innocente, du silence et de l’aveu, et de la relation entre un père et son fils."
+   },
+   {
+    "q": "Quelle est la morale de Phèdre ?",
+    "r": "Racine l’écrit dans sa préface : les passions y sont présentées « pour montrer tout le désordre dont elles sont cause », et le vice y est peint pour en faire haïr la difformité. La pièce punit sévèrement les fautes, même la seule pensée du crime."
+   },
+   {
+    "q": "Que se passe-t-il dans la scène 3 de l’acte I ?",
+    "r": "Phèdre, épuisée, finit par avouer à Œnone qu’elle aime Hippolyte. Elle raconte comment cet amour est né à Athènes, comment elle a tenté de le vaincre par des sacrifices à Vénus, puis par l’exil du jeune homme, et pourquoi elle veut mourir."
+   },
+   {
+    "q": "Que se passe-t-il dans la scène 5 de l’acte II ?",
+    "r": "Phèdre vient plaider pour son fils auprès d’Hippolyte, mais elle parle de Thésée comme d’un jeune héros, puis se voit avec Hippolyte dans le labyrinthe de Crète. Elle avoue son amour et demande à Hippolyte de la frapper avec son épée."
+   }
+  ]
+ }
+}

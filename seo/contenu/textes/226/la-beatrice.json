@@ -1,0 +1,122 @@
+{
+ "recueil": 226,
+ "slug": "la-beatrice",
+ "titre": "La Béatrice",
+ "ordre": 116,
+ "type": "poème",
+ "section": "Fleurs du mal",
+ "reponse_directe": "La Béatrice raconte une vision : le poète, se plaignant à la nature, voit descendre un nuage de démons qui se moquent de lui comme d’un acteur de ses propres douleurs. Il aurait pu détourner la tête, mais il reconnaît parmi eux la femme qu’il aime, qui rit avec eux et les caresse. Le poème décrit une double humiliation.",
+ "faits": [
+  [
+   "Forme",
+   "30 alexandrins répartis en trois strophes de 12, 10 et 8 vers"
+  ],
+  [
+   "Rimes",
+   "Plates (AABB)"
+  ],
+  [
+   "Structure",
+   "Vision et décor (v. 1-12), discours des démons (v. 13-22), reconnaissance de la femme aimée (v. 23-30)"
+  ],
+  [
+   "Titre",
+   "Le prénom de Béatrice rappelle l’aimée idéale de Dante ; le texte ne le prononce pas"
+  ],
+  [
+   "Section",
+   "Fleurs du mal, septième poème de la section"
+  ],
+  [
+   "Recueil",
+   "Les Fleurs du mal, édition de 1861"
+  ]
+ ],
+ "explication": [
+  {
+   "titre": "Quelle scène ouvre La Béatrice ?",
+   "texte": [
+    "Le décor est celui d’un désert intérieur : « Dans des terrains cendreux, calcinés, sans verdure », le poète raconte : « Comme je me plaignais un jour à la nature » et « J’aiguisais lentement sur mon cœur le poignard ». La principale n’arrive qu’au vers 5 : « Je vis en plein midi descendre sur ma tête / Un nuage funèbre et gros d’une tempête ». Ce nuage porte « un troupeau de démons vicieux, / Semblables à des nains cruels et curieux ». La menace ne vient pas de l’orage mais d’un public. « À me considérer froidement ils se mirent », et ils le jugent « comme des passants sur un fou qu’ils admirent » : ils rient, chuchotent, échangent des signes."
+   ]
+  },
+  {
+   "titre": "Que disent les démons du poète ?",
+   "texte": [
+    "Du vers 13 au vers 22, la parole passe aux démons, annoncée par un tiret et des guillemets. Leur discours est une moquerie en règle : le poète est une « caricature », « cette ombre d’Hamlet imitant sa posture, / Le regard indécis et les cheveux au vent ». Hamlet, héros mélancolique, est ici une pose. Le portrait s’aggrave : « ce bon vivant, / Ce gueux, cet histrion en vacances, ce drôle ». Un histrion est un acteur de théâtre ; il est dit en « vacances », car sa douleur serait un rôle. Le reproche central tient en deux vers : il voudrait « intéresser au chant de ses douleurs / Les aigles, les grillons, les ruisseaux et les fleurs ». L’énumération rappelle la nature, prise à témoin d’un chagrin que les démons jugent faux."
+   ]
+  },
+  {
+   "titre": "Pourquoi le poète ne détourne-t-il pas la tête ?",
+   "texte": [
+    "Le dernier mouvement commence par un conditionnel : « J’aurais pu », dit-il, « Détourner simplement ma tête souveraine ». L’orgueil du poète est une montagne : « mon orgueil aussi haut que les monts / Domine la nuée et le cri des démons ». Il aurait méprisé les railleries, « Si je n’eusse pas vu parmi leur troupe obscène » une figure précise. Le vers 27 s’interrompt par une exclamation : « Crime qui n’a pas fait chanceler le soleil ! ». Le soleil n’a pas tremblé : le monde reste indifférent.",
+    "La révélation est dans les derniers vers : « La reine de mon cœur au regard nonpareil, / Qui riait avec eux de ma sombre détresse / Et leur versait parfois quelque sale caresse ». La femme aimée, nommée « reine », rit avec ses moqueurs. Le poème est construit sur cette progression : de la raillerie des démons à la trahison de la femme. Le titre fait attendre une Béatrice guide et pure ; le texte montre l’inverse."
+   ]
+  },
+  {
+   "titre": "Que vient faire le nom de Béatrice dans ce poème ?",
+   "texte": [
+    "Le texte ne prononce jamais ce nom : seul le titre le porte. Béatrice est, chez Dante, l’aimée idéale qui guide le poète vers le Paradis. Baudelaire reprend le nom pour mieux renverser la figure. La « reine de mon cœur au regard nonpareil » n’élève pas : elle rit avec les démons et leur verse « quelque sale caresse ». Le titre fait attendre une aide céleste, le poème montre une trahison. Le contraste entre l’ange attendu et la femme complice des « nains cruels et curieux » donne au sonnet sa violence morale."
+   ]
+  }
+ ],
+ "procedes": [
+  {
+   "procede": "Hyperbole",
+   "citation": "mon orgueil aussi haut que les monts",
+   "effet": "L’orgueil du poète est une montagne : image grandiose d’un homme qui s’estime."
+  },
+  {
+   "procede": "Comparaison",
+   "citation": "Semblables à des nains cruels et curieux",
+   "effet": "Les démons sont réduits à des nains : ils sont petits et malveillants."
+  },
+  {
+   "procede": "Comparaison",
+   "citation": "comme des passants sur un fou qu’ils admirent",
+   "effet": "Le poète est regardé comme un fou en public : humiliation du spectacle."
+  },
+  {
+   "procede": "Allusion littéraire",
+   "citation": "Et cette ombre d’Hamlet imitant sa posture",
+   "effet": "Hamlet est rapproché du poète : sa mélancolie est présentée comme une pose."
+  },
+  {
+   "procede": "Énumération",
+   "citation": "Les aigles, les grillons, les ruisseaux et les fleurs",
+   "effet": "La nature entière est prise à témoin, ce qui rend le poète ridicule."
+  },
+  {
+   "procede": "Insulte",
+   "citation": "Ce gueux, cet histrion en vacances, ce drôle",
+   "effet": "La série d’accusations rabaisse le poète au rang de comédien."
+  },
+  {
+   "procede": "Interjection",
+   "citation": "Crime qui n’a pas fait chanceler le soleil !",
+   "effet": "L’exclamation retarde la révélation et souligne l’indifférence du monde."
+  },
+  {
+   "procede": "Chute",
+   "citation": "Et leur versait parfois quelque sale caresse",
+   "effet": "Le dernier vers montre la femme aimée en complicité avec les démons."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Qui est Béatrice dans le poème de Baudelaire ?",
+   "r": "Le texte ne nomme pas Béatrice : seul le titre le fait. Il évoque la Béatrice de Dante, l’aimée idéale. Dans le poème, la femme aimée est « La reine de mon cœur au regard nonpareil », mais elle rit avec les démons."
+  },
+  {
+   "q": "Pourquoi Hamlet est-il cité dans La Béatrice ?",
+   "r": "Les démons traitent le poète d’« ombre d’Hamlet imitant sa posture ». Hamlet est le héros mélancolique du théâtre ; la comparaison suggère que le poète joue sa douleur, comme un acteur, et qu’il n’en est pas digne."
+  },
+  {
+   "q": "Quelle est la forme de La Béatrice ?",
+   "r": "Le poème compte trente alexandrins en rimes plates (AABB), répartis en trois strophes de douze, dix et huit vers. Les strophes marquent la vision, le discours des démons et la reconnaissance de la femme."
+  },
+  {
+   "q": "Que signifie la chute de La Béatrice ?",
+   "r": "La femme aimée, la « reine de mon cœur », rit « avec eux de ma sombre détresse » et leur verse « quelque sale caresse ». Le poète est trahi doublement : moqué par les démons et abandonné par celle qu’il aime."
+  }
+ ]
+}

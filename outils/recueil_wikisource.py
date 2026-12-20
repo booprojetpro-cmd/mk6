@@ -8,6 +8,8 @@ import wikisource as W
 from commun import slugify, ROOT
 
 def strip_title(txt, titre):
+    if titre.startswith("«"):   # titre = premier vers (« J’aime le souvenir… ») : ce vers fait partie du poème, on ne le retire pas
+        return txt.strip()
     blocks = txt.split("\n\n")
     k = lambda s: re.sub(r"[^a-z0-9]", "", slugify(s))
     while blocks and (k(blocks[0]) == k(titre) or (k(titre) and k(blocks[0]).startswith(k(titre)) and len(blocks[0]) < len(titre) + 25)):

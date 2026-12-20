@@ -1,0 +1,99 @@
+{
+ "recueil": 226,
+ "slug": "remords-posthume",
+ "titre": "Remords posthume",
+ "ordre": 34,
+ "type": "sonnet",
+ "section": "Spleen et Idéal",
+ "reponse_directe": "Remords posthume est un sonnet de Baudelaire où le poète imagine la mort d’une « belle ténébreuse ». Enfermée dans un tombeau, elle entendra le tombeau lui reprocher de n’avoir pas connu « ce que pleurent les morts ». Le dernier vers : le ver rongera sa peau « comme un remords ».",
+ "faits": [
+  [
+   "Forme",
+   "Sonnet en alexandrins : deux quatrains puis deux tercets, soit 14 vers"
+  ],
+  [
+   "Rimes",
+   "Embrassées dans les quatrains (ABBA ABBA), puis CDC DEE dans les tercets"
+  ],
+  [
+   "Syntaxe",
+   "Une seule phrase, qui n’atteint son verbe principal qu’au vers 9"
+  ],
+  [
+   "Section",
+   "Spleen et Idéal, n° 33"
+  ],
+  [
+   "Recueil",
+   "Les Fleurs du mal, édition de 1861"
+  ]
+ ],
+ "explication": [
+  {
+   "titre": "De quoi parle Remords posthume ?",
+   "texte": [
+    "Le sonnet imagine un futur : celui où l’être aimé sera mort. Le poète appelle sa destinataire « ma belle ténébreuse » et lui annonce qu’elle dormira « Au fond d’un monument construit en marbre noir ». Le titre associe un mot moral, remords, à un adjectif qui renvoie après la mort. La femme n’éprouvera pas de remords : c’est le tombeau qui lui en fait, et le dernier vers retourne le terme en comparaison."
+   ]
+  },
+  {
+   "titre": "Comment la mort de la femme est-elle décrite dans les quatrains ?",
+   "texte": [
+    "Les huit premiers vers forment une longue suite de subordonnées temporelles : « Lorsque tu dormiras », « Et lorsque tu n’auras pour alcôve et manoir / Qu’un caveau pluvieux », « Quand la pierre, opprimant ta poitrine peureuse ». Les mots « alcôve » et « manoir » détournent le vocabulaire de la vie luxueuse : le tombeau est la dernière maison. Le verbe « dormiras » adoucit la mort en repos.",
+    "La pierre est ensuite le personnage actif : elle « Empêchera ton cœur de battre et de vouloir, / Et tes pieds de courir leur course aventureuse ». La femme de la vie, libre et mouvante, est désormais paralysée. La suspension de la phrase jusqu’au vers 9 prépare l’effet de la voix du tombeau."
+   ]
+  },
+  {
+   "titre": "Que dit le tombeau et pourquoi le dernier vers fait-il effet ?",
+   "texte": [
+    "Le tombeau est « confident de mon rêve infini ». Le vers 10, entre parenthèses, déclare : « (Car le tombeau toujours comprendra le poëte) ». C’est lui, et non le poète, qui prend la parole. Il passe au vouvoiement pour dire : « Que vous sert, courtisane imparfaite, / De n’avoir pas connu ce que pleurent les morts ? ». Le mot « courtisane » est un reproche : la femme a vécu pour plaire sans connaître la vanité de la vie.",
+    "La chute tient en un tiret et un vers : « — Et le ver rongera ta peau comme un remords. » La comparaison fait entrer le mot du titre dans l’image finale. Le ver, qui ronge sans bruit, est comme la conscience qui tourmente : le remords que la femme n’a pas eu de son vivant la dévorera morte."
+   ]
+  }
+ ],
+ "procedes": [
+  {
+   "procede": "Périphrase",
+   "citation": "Au fond d’un monument construit en marbre noir",
+   "effet": "Le tombeau est décrit avec un luxe sombre qui prépare l’idée d’une dernière demeure."
+  },
+  {
+   "procede": "Métaphore",
+   "citation": "alcôve et manoir",
+   "effet": "Le caveau remplace la chambre et la maison de la femme."
+  },
+  {
+   "procede": "Personnification",
+   "citation": "Le tombeau, confident de mon rêve infini",
+   "effet": "Le tombeau parle et comprend le poète, comme un confident."
+  },
+  {
+   "procede": "Question rhétorique",
+   "citation": "Que vous sert, courtisane imparfaite",
+   "effet": "Le reproche est posé sous forme de question à laquelle la femme ne peut répondre."
+  },
+  {
+   "procede": "Antithèse",
+   "citation": "Empêchera ton cœur de battre et de vouloir",
+   "effet": "La vie, le mouvement et la volonté sont arrêtés par la pierre."
+  },
+  {
+   "procede": "Comparaison",
+   "citation": "Et le ver rongera ta peau comme un remords.",
+   "effet": "La comparaison finale donne au titre son sens : le ver gruge comme une conscience coupable."
+  }
+ ],
+ "faq": [
+  {
+   "q": "Que signifie le titre Remords posthume ?",
+   "r": "Posthume signifie après la mort. Le poème imagine un remords qui viendrait après le décès : non celui de la morte, mais celui que le tombeau lui impose en lui disant sa vanité. Le dernier vers le résume : le ver ronge la peau « comme un remords »."
+  },
+  {
+   "q": "Quelle est la forme de Remords posthume ?",
+   "r": "C’est un sonnet en alexandrins. La phrase ne se termine qu’après quatorze vers : les quatrains accumulent des subordonnées temporelles, le vers 9 apporte le verbe principal, et la chute arrive dans le dernier vers."
+  },
+  {
+   "q": "Qui parle dans les tercets ?",
+   "r": "Dans les tercets, c’est le tombeau qui parle, introduit par « Te dira : ». Il emploie le vouvoiement alors que le poète tutoyait la femme dans les quatrains. Cette voix extérieure accuse la femme de ne pas avoir connu « ce que pleurent les morts »."
+  }
+ ]
+}
