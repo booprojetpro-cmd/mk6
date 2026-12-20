@@ -169,7 +169,7 @@ def main():
         if b["free"]: h += ' <span class="etiq">Édition gratuite</span>'
         if en: h += ' <span class="etiq">Édition en anglais</span>'
         h += '</p>\n'
-        h += f'<h2>Résumé de {E(t)}</h2>\n<p class="synopsis">{E(b["synopsis"])}</p>\n'
+        h += f'<h2>Résumé : {E(t)}</h2>\n<p class="synopsis">{E(b["synopsis"])}</p>\n'
         if en: h += f'<p class="note">Cette édition de {E(t)} est en anglais ; le résumé ci-dessus est en français.</p>\n'
         h += (f'<p class="cta"><a class="bt gros" href="../app.html#livre-{b["id"]}">Lire ce livre sur Promet</a></p>\n'
               '<p class="offre">Accès FREE gratuit · livre à l’unité dès 2,99 € · sans abonnement</p>\n')
