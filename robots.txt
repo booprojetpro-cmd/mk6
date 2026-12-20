@@ -1,6 +1,130 @@
+# Éditions Promet — tous les robots sont les bienvenus sur les pages publiques.
+# Robots des moteurs de recherche et des assistants IA explicitement autorisés :
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /ebook/
+Disallow: /admin/
+Disallow: /seo/
+Disallow: /outils/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /ebook/
+Disallow: /admin/
+Disallow: /seo/
+Disallow: /outils/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /ebook/
+Disallow: /admin/
+Disallow: /seo/
+Disallow: /outils/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /ebook/
+Disallow: /admin/
+Disallow: /seo/
+Disallow: /outils/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /ebook/
+Disallow: /admin/
+Disallow: /seo/
+Disallow: /outils/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /ebook/
+Disallow: /admin/
+Disallow: /seo/
+Disallow: /outils/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /ebook/
+Disallow: /admin/
+Disallow: /seo/
+Disallow: /outils/
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /ebook/
+Disallow: /admin/
+Disallow: /seo/
+Disallow: /outils/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /ebook/
+Disallow: /admin/
+Disallow: /seo/
+Disallow: /outils/
+
+User-agent: Applebot
+Allow: /
+Disallow: /ebook/
+Disallow: /admin/
+Disallow: /seo/
+Disallow: /outils/
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /ebook/
+Disallow: /admin/
+Disallow: /seo/
+Disallow: /outils/
+
+User-agent: Bingbot
+Allow: /
+Disallow: /ebook/
+Disallow: /admin/
+Disallow: /seo/
+Disallow: /outils/
+
+User-agent: MistralAI-User
+Allow: /
+Disallow: /ebook/
+Disallow: /admin/
+Disallow: /seo/
+Disallow: /outils/
+
+User-agent: DuckAssistBot
+Allow: /
+Disallow: /ebook/
+Disallow: /admin/
+Disallow: /seo/
+Disallow: /outils/
+
+User-agent: Amazonbot
+Allow: /
+Disallow: /ebook/
+Disallow: /admin/
+Disallow: /seo/
+Disallow: /outils/
+
+User-agent: meta-externalagent
+Allow: /
+Disallow: /ebook/
+Disallow: /admin/
+Disallow: /seo/
+Disallow: /outils/
+
+User-agent: CCBot
+Allow: /
+Disallow: /ebook/
+Disallow: /admin/
+Disallow: /seo/
+Disallow: /outils/
+
 User-agent: *
 Allow: /
 Disallow: /ebook/
 Disallow: /admin/
+Disallow: /seo/
+Disallow: /outils/
 
 Sitemap: https://editionspromet.fr/sitemap.xml

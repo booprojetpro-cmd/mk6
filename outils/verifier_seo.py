@@ -1,15 +1,65 @@
 #!/usr/bin/env python3
-"""Contrôle des pages livres/ : liens internes, JSON-LD, slugs."""
-import os,re,json,glob,sys
-R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)));bad=0;n=0
-for f in glob.glob(R+"/livres/*.html"):
-    n+=1;s=open(f,encoding="utf-8").read()
-    for h in re.findall(r'(?:href|src)="([^"#]+)',s):
-        if h.startswith(("http","mailto:","data:")):continue
-        if not os.path.exists(os.path.normpath(os.path.join(os.path.dirname(f),h))):print("LIEN CASSÉ",f,h);bad+=1
-    for j in re.findall(r'<script type="application/ld\+json">(.*?)</script>',s,re.S):
-        try:json.loads(j)
-        except Exception as e:print("JSON-LD KO",f,e);bad+=1
-    t=re.search(r"<title>(.*?)</title>",s).group(1)
-    if len(t)>65 and "/auteur-" not in f:pass
-print(n,"pages,",bad,"problèmes");sys.exit(bad>0)
+"""Contrôle des pages générées (livres/, oeuvres/, listes/, etudes/, pages de confiance) avant publication :
+liens internes, JSON-LD valide, <title> (10-70 car.), meta description (50-170 car.), un seul <h1>, canonical,
+titres et descriptions en double, pages orphelines (aucun lien entrant depuis une autre page du site), sitemaps.
+Usage : python3 outils/verifier_seo.py   (code de sortie 1 en cas d'erreur bloquante)"""
+import os, re, json, glob, sys
+from collections import defaultdict
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SITE = "https://editionspromet.fr"
+pages = sorted(set(glob.glob(R + "/livres/**/*.html", recursive=True) + glob.glob(R + "/oeuvres/**/*.html", recursive=True)
+                   + glob.glob(R + "/listes/*.html") + glob.glob(R + "/etudes/*.html")
+                   + [R + "/" + p for p in ("a-propos.html", "charte-editoriale.html", "bac-francais-2027.html") if os.path.exists(R + "/" + p)]))
+bad, warn = 0, 0
+titles, descs, inbound = defaultdict(list), defaultdict(list), defaultdict(int)
+def err(*a):
+    global bad; bad += 1; print("ERREUR", *a)
+def avert(*a):
+    global warn; warn += 1
+    if warn <= 40: print("avert.", *a)
+for f in pages:
+    s = open(f, encoding="utf-8").read()
+    rel = os.path.relpath(f, R)
+    for h in re.findall(r'(?:href|src)="([^"#?]+)', s):
+        if h.startswith(("http", "mailto:", "data:")):
+            if h.startswith(SITE + "/") and "app.html" not in h:
+                tgt = os.path.join(R, h[len(SITE) + 1:])
+                if h.endswith(".html") and not os.path.exists(tgt): err("LIEN ABSOLU CASSÉ", rel, h)
+            continue
+        tgt = os.path.normpath(os.path.join(os.path.dirname(f), h))
+        if not os.path.exists(tgt): err("LIEN CASSÉ", rel, h)
+        elif tgt.endswith(".html") and tgt != f: inbound[os.path.relpath(tgt, R)] += 1
+    for j in re.findall(r'<script type="application/ld\+json">(.*?)</script>', s, re.S):
+        try: json.loads(j)
+        except Exception as e: err("JSON-LD", rel, e)
+    m = re.search(r"<title>(.*?)</title>", s)
+    t = m.group(1) if m else ""
+    if not 10 <= len(t) <= 70: avert("TITRE longueur", len(t), rel)
+    titles[t].append(rel)
+    m = re.search(r'<meta name="description" content="([^"]*)"', s)
+    d = m.group(1) if m else ""
+    if not 50 <= len(d) <= 170: avert("DESCRIPTION longueur", len(d), rel)
+    descs[d].append(rel)
+    if s.count("<h1") != 1: err("H1", s.count("<h1"), rel)
+    if f'<link rel="canonical" href="{SITE}/{rel}">' not in s: err("CANONICAL", rel)
+    if "%%MAJ" in s: err("DATE NON REMPLACÉE", rel)
+for t, l in titles.items():
+    if len(l) > 1: avert("TITRE EN DOUBLE", t, l[:3])
+for d, l in descs.items():
+    if len(l) > 1 and d: avert("DESCRIPTION EN DOUBLE", d[:60], l[:3])
+# orphelines : pas de lien entrant (hors listes/index, qui sont liées depuis le pied de page des pages)
+for f in pages:
+    rel = os.path.relpath(f, R)
+    if inbound[rel] == 0 and rel not in ("livres/index.html",): err("ORPHELINE", rel)
+# sitemaps
+sm = open(R + "/sitemap.xml", encoding="utf-8").read()
+locs = []
+for x in re.findall(r"<loc>([^<]+)</loc>", sm):
+    locs += re.findall(r"<loc>([^<]+)</loc>", open(R + "/" + x[len(SITE) + 1:], encoding="utf-8").read())
+missing = [os.path.relpath(f, R) for f in pages if f"{SITE}/{os.path.relpath(f, R)}" not in locs]
+for m in missing: err("ABSENTE DU SITEMAP", m)
+for u in locs:
+    p = u[len(SITE) + 1:] or "index.html"
+    if not os.path.exists(os.path.join(R, p)): err("SITEMAP → 404", u)
+print(f"{len(pages)} pages, {len(locs)} URL dans les sitemaps, {bad} erreurs, {warn} avertissements")
+sys.exit(1 if bad else 0)

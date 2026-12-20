@@ -1,0 +1,361 @@
+"""Pages rédigées : sous-pages d'œuvre, textes courts (poèmes, fables), œuvres hors catalogue.
+Le contenu vient de seo/contenu/ et n'est utilisé que s'il a passé outils/verifier_contenu.py
+(seo/contenu/valide.json liste les fichiers validés avec leur empreinte)."""
+import json, os, re, glob, hashlib
+from commun import *
+
+CONTENU = os.path.join(ROOT, "seo", "contenu")
+SOURCES = os.path.join(ROOT, "seo", "sources")
+
+def valides():
+    f = os.path.join(CONTENU, "valide.json")
+    return json.load(open(f, encoding="utf-8")) if os.path.exists(f) else {}
+
+def empreinte(path):
+    return hashlib.sha1(open(path, "rb").read()).hexdigest()[:16]
+
+def ok(path, V):
+    rel = os.path.relpath(path, CONTENU)
+    return V.get(rel) == empreinte(path)
+
+def load_contenus(books):
+    V, out = valides(), {}
+    for f in glob.glob(os.path.join(CONTENU, "oeuvres", "*.json")):
+        if ok(f, V): c = json.load(open(f, encoding="utf-8")); out[int(c["id"])] = c
+    return out
+
+def load_textes(books):
+    """{id recueil: [texte, …]} ; chaque texte = json rédigé + vers/texte source."""
+    V, out = valides(), {}
+    for f in sorted(glob.glob(os.path.join(CONTENU, "textes", "*", "*.json"))):
+        if not ok(f, V): continue
+        c = json.load(open(f, encoding="utf-8"))
+        src = os.path.join(SOURCES, "textes", str(c["recueil"]), c["slug"] + ".txt")
+        if not os.path.exists(src): continue
+        c["texte"] = open(src, encoding="utf-8").read().strip("\n")
+        r = c["recueil"]
+        out.setdefault(int(r) if str(r).isdigit() else str(r), []).append(c)
+    for v in out.values(): v.sort(key=lambda x: x.get("ordre", 0))
+    return out
+
+def oeuvre_cache(book_id):
+    f = os.path.join(CACHE, "oeuvres", f"{book_id}.json")
+    return json.load(open(f, encoding="utf-8")) if os.path.exists(f) else None
+
+EXCL = re.compile(r"^(\(début\)|\(texte\)|notes?\b|table\b|index\b)", re.I)
+
+def table_chapitres(book_id):
+    d = oeuvre_cache(book_id)
+    if not d or not d["promet"]: return []
+    return [re.sub(r"\s+", " ", c["titre"]).strip() for c in d["chapitres"] if c["page"] is not None and not EXCL.match(c["titre"])]
+
+def incipit(book_id):
+    """Premières phrases du texte (verbatim), si le découpage est fiable."""
+    d = oeuvre_cache(book_id)
+    if not d or not d["promet"]: return None
+    for c in d["chapitres"]:
+        if EXCL.match(c["titre"]) or re.match(r"(préface|introduction|avant-propos|notice|avertissement|dédicace|personnages|à |au |épître)", c["titre"], re.I): continue
+        lines = c["texte"].split("\n")
+        k = 0
+        while k < min(8, len(lines)) and (lines[k].isupper() or len(lines[k].split()) < 6 or not re.search(r"[a-zà-ÿ]", lines[k])): k += 1
+        t = re.sub(r"\s+", " ", " ".join(lines[k:k + 30])).strip()
+        t = re.sub(r"\[\d+\]|\(\d+\)|[¹²³⁴⁵⁶⁷⁸⁹⁰]+", "", t)
+        sent = re.findall(r".+?[.!?…](?:\s|$)", t)
+        out = ""
+        for s in sent:
+            if len((out + s).split()) > 90: break
+            out += s
+        out = out.strip()
+        if len(out.split()) < 25 or re.search(r"\d{3,}", out) or not out[0].isupper(): return None
+        return out
+    return None
+
+# ---------- sous-pages d'une œuvre ----------
+SUB_TYPES = [  # (slug, libellé, clé de contenu requise)
+    ("resume", "Résumé", "resume"),
+    ("resume-par-chapitre", "Résumé chapitre par chapitre", "chapitres"),
+    ("personnages", "Personnages", "personnages"),
+    ("themes-et-analyse", "Thèmes et analyse", "themes"),
+    ("citations", "Citations", "citations"),
+    ("fiche-bac", "Fiche bac", "fiche_bac"),
+    ("quiz", "Quiz", "quiz"),
+    ("contexte-et-auteur", "Contexte et auteur", "contexte"),
+]
+
+def subpages(b, c):
+    out = []
+    for s, lab, k in SUB_TYPES:
+        if c.get(k): out.append((s, lab, lambda b, c, d, reg, s=s: render_sub(b, c, d, reg, s)))
+    for x in c.get("explications", []):
+        out.append((f"explication-lineaire-{x['slug']}", f"Explication linéaire : {x['titre']}",
+                    lambda b, c, d, reg, x=x: render_sub(b, c, d, reg, "explication-lineaire-" + x["slug"], x)))
+    if c.get("lire_en_ligne", True) and lire_en_ligne_chap(b["id"]):
+        out.append(("lire-en-ligne", "Lire en ligne (début)", lambda b, c, d, reg: render_sub(b, c, d, reg, "lire-en-ligne")))
+    if b.get("audio"):
+        out.append(("livre-audio", "Livre audio", lambda b, c, d, reg: render_sub(b, c, d, reg, "livre-audio")))
+    return out
+
+def lire_en_ligne_chap(book_id):
+    d = oeuvre_cache(book_id)
+    if not d or not d["promet"]: return None
+    for c in d["chapitres"]:
+        if EXCL.match(c["titre"]) or re.match(r"(préface|introduction|avant-propos|notice|avertissement|dédicace)", c["titre"], re.I): continue
+        if len(c["texte"].split()) < 150: continue
+        return c
+    return None
+
+def paras(lst):
+    return "".join(f"<p>{inline(x)}</p>\n" for x in (lst if isinstance(lst, list) else [lst]))
+
+def inline(s):
+    """Échappe, puis met les citations « … » en <q> (elles ont été vérifiées mot pour mot)."""
+    s = E(s)
+    return re.sub(r"«\s*(.+?)\s*»", r"<q>\1</q>", s)
+
+TITRES = {
+    "resume": "{t} : résumé complet et résumé court",
+    "resume-par-chapitre": "{t} : résumé chapitre par chapitre",
+    "personnages": "{t} : liste des personnages et analyse",
+    "themes-et-analyse": "{t} : thèmes principaux et analyse",
+    "citations": "{t} : citations vérifiées et commentées",
+    "fiche-bac": "{t} : fiche de lecture bac (problématiques, sujets)",
+    "quiz": "Quiz sur {t} : {n} questions pour réviser",
+    "contexte-et-auteur": "{t} : contexte historique et auteur",
+    "lire-en-ligne": "{t} : lire en ligne le début gratuitement",
+    "livre-audio": "{t} : livre audio gratuit en français",
+}
+H1 = {
+    "resume": "Résumé de {t}", "resume-par-chapitre": "{t} : résumé par chapitre", "personnages": "Les personnages de {t}",
+    "themes-et-analyse": "{t} : thèmes et analyse", "citations": "Citations de {t}", "fiche-bac": "{t} : fiche bac",
+    "quiz": "Quiz : {t}", "contexte-et-auteur": "{t} : contexte et auteur", "lire-en-ligne": "Lire {t} en ligne",
+    "livre-audio": "{t} en livre audio",
+}
+
+def render_sub(b, c, d, reg, kind, x=None, base="livres"):
+    t, a, slug = b["title"], b["author"], b["slug"]
+    tc = c.get("titre_court") or re.split(r" ou l’| ou le | ou la | — ", t)[0]
+    p = Page(f"{base}/{slug}/{kind}.html")
+    hub_url = f"{SITE}/{base}/{slug}.html"
+    if kind.startswith("explication-lineaire-"):
+        title = trunc(f"{tc} : explication linéaire — {x['titre']}", 65)
+        h1 = f"Explication linéaire : {x['titre']}"
+    else:
+        title = trunc(TITRES[kind].format(t=tc, n=len(c.get("quiz", []))), 65)
+        h1 = H1[kind].format(t=tc)
+    seo = (c.get("seo") or {}).get(kind, {})
+    title = seo.get("title", title); desc_override = seo.get("description")
+    cr = [("Accueil", SITE + "/"), ("Tous les livres", SITE + "/livres/index.html") if base == "livres" else ("Bac de français", SITE + "/bac-francais-2027.html"),
+          (tc, hub_url), (h1 if len(h1) < 50 else kind.replace("-", " ").capitalize(), p.url)]
+    body, lds, intro = "", [], ""
+    cta_kind = "audio" if b.get("audio") else "livre"
+    cta = app_link(b["id"], slug, cta_kind) if b.get("id") else (b.get("lien_app") or f"{SITE}/app.html?src=seo&p={slug}")
+    cta_label = (f"Écouter {trunc(tc, 26)} dans PROMET" if b.get("audio") else f"Lire {trunc(tc, 28)} dans PROMET") if b.get("id") else "Découvrir les classiques sur PROMET"
+    if kind == "resume":
+        intro = c.get("resume_court", "")
+        body += f'<section><h2>{E(tc)} en 5 lignes</h2><p class="encadre">{inline(c["resume_court"])}</p></section>\n' if c.get("resume_court") else ""
+        body += f'<section><h2>Que raconte {E(tc)} ? Le résumé complet</h2>{paras(c["resume"])}</section>\n'
+        if c.get("chapitres"): body += f'<p class="liens"><a href="resume-par-chapitre.html">Le résumé chapitre par chapitre →</a></p>\n'
+    elif kind == "resume-par-chapitre":
+        intro = c.get("reponse_directe", "")
+        body += '<nav class="toc"><ol>' + "".join(f'<li><a href="#ch{k+1}">{E(ch["titre"])}</a></li>' for k, ch in enumerate(c["chapitres"])) + '</ol></nav>\n'
+        for k, ch in enumerate(c["chapitres"]):
+            body += f'<section id="ch{k+1}"><h2>{E(ch["titre"])}</h2>{paras(ch["resume"])}'
+            if ch.get("citation"): body += f'<blockquote><p>{E(ch["citation"])}</p></blockquote>'
+            body += '</section>\n'
+    elif kind == "personnages":
+        intro = c.get("personnages_intro", "")
+        body += '<table class="faits"><caption>Personnages principaux</caption><tr><th scope="col">Personnage</th><th scope="col">Rôle</th></tr>' + "".join(
+            f'<tr><td><a href="#{slugify(pp["nom"])}">{E(pp["nom"])}</a></td><td>{E(pp["role"])}</td></tr>' for pp in c["personnages"]) + '</table>\n'
+        for pp in c["personnages"]:
+            body += f'<section id="{slugify(pp["nom"])}"><h2>Qui est {E(pp["nom"])} ?</h2>{paras(pp["description"])}'
+            if pp.get("citation"): body += f'<blockquote><p>{E(pp["citation"])}</p></blockquote>'
+            body += '</section>\n'
+    elif kind == "themes-et-analyse":
+        intro = c.get("analyse_intro", "")
+        for th in c["themes"]:
+            body += f'<section><h2>{E(th["titre"])}</h2>{paras(th["texte"])}'
+            for q in th.get("citations", []): body += f'<blockquote><p>{E(q)}</p></blockquote>'
+            body += '</section>\n'
+    elif kind == "citations":
+        intro = f"{len(c['citations'])} citations de {tc}, recopiées mot pour mot depuis le texte original et situées dans l’œuvre."
+        for q in c["citations"]:
+            body += f'<figure class="citation"><blockquote><p>{E(q["texte"])}</p></blockquote><figcaption>{E(q.get("chapitre", ""))}</figcaption>'
+            if q.get("contexte"): body += f'<p>{inline(q["contexte"])}</p>'
+            body += '</figure>\n'
+    elif kind == "fiche-bac":
+        fb = c["fiche_bac"]
+        intro = fb.get("intro", "")
+        if fb.get("parcours"): body += f'<p class="encadre"><strong>Parcours associé :</strong> {E(fb["parcours"])}</p>\n'
+        if fb.get("problematiques"): body += '<section><h2>Quelles problématiques pour le bac ?</h2><ul class="puces">' + "".join(f"<li>{inline(q)}</li>" for q in fb["problematiques"]) + '</ul></section>\n'
+        for ax in fb.get("axes", []):
+            body += f'<section><h2>{E(ax["titre"])}</h2><ul class="puces">' + "".join(f"<li>{inline(q)}</li>" for q in ax["arguments"]) + '</ul></section>\n'
+        if fb.get("sujets"): body += '<section><h2>Sujets de dissertation possibles</h2><ol>' + "".join(f"<li>{inline(q)}</li>" for q in fb["sujets"]) + '</ol></section>\n'
+        if fb.get("oeuvres_en_echo"): body += '<section><h2>Œuvres à mettre en relation</h2><ul class="puces">' + "".join(f"<li>{inline(q)}</li>" for q in fb["oeuvres_en_echo"]) + '</ul></section>\n'
+    elif kind == "quiz":
+        intro = f"{len(c['quiz'])} questions à choix multiple pour vérifier que vous avez bien lu {tc}. Les réponses s’affichent dès que vous cliquez."
+        body += '<form class="quiz" onsubmit="return false">'
+        for k, q in enumerate(c["quiz"]):
+            body += f'<fieldset data-bonne="{q["bonne"]}"><legend>{k+1}. {E(q["q"])}</legend>' + "".join(
+                f'<label><input type="radio" name="q{k}" value="{j}"> {E(o)}</label>' for j, o in enumerate(q["choix"])) + f'<p class="expl" hidden>{inline(q["explication"])}</p></fieldset>'
+        body += '<p class="score" aria-live="polite"></p></form>\n'
+        body += QUIZ_JS
+        lds.append({"@context": "https://schema.org", "@type": "Quiz", "name": h1, "about": {"@type": "Book", "name": t, "author": {"@type": "Person", "name": a}},
+                    "educationalLevel": "Lycée", "inLanguage": "fr-FR", "hasPart": [
+                        {"@type": "Question", "name": q["q"], "eduQuestionType": "Multiple choice",
+                         "acceptedAnswer": {"@type": "Answer", "text": q["choix"][q["bonne"]]}} for q in c["quiz"]]})
+    elif kind == "contexte-et-auteur":
+        cx = c["contexte"]
+        intro = cx.get("intro", "")
+        for key, lab in (("auteur", f"Qui était {a} ?"), ("epoque", f"Dans quel contexte {tc} a-t-il été écrit ?"), ("reception", f"Comment {tc} a-t-il été reçu ?")):
+            if cx.get(key): body += f'<section><h2>{E(cx.get(key + "_titre", lab))}</h2>{paras(cx[key])}</section>\n'
+    elif kind.startswith("explication-lineaire-"):
+        intro = x.get("situation", "")
+        body += f'<section><h2>Le texte</h2><blockquote class="extrait"><p>{E(x["extrait"]).replace(chr(10), "<br>")}</p></blockquote></section>\n'
+        if x.get("problematique"): body += f'<p class="encadre"><strong>Problématique :</strong> {inline(x["problematique"])}</p>\n'
+        for k, m in enumerate(x.get("mouvements", [])):
+            body += f'<section><h2>Mouvement {k+1} : {E(m["titre"])}</h2>' + (f'<p class="note">{E(m["lignes"])}</p>' if m.get("lignes") else "") + f'{paras(m["analyse"])}</section>\n'
+        if x.get("conclusion"): body += f'<section><h2>Conclusion</h2>{paras(x["conclusion"])}</section>\n'
+    elif kind == "lire-en-ligne":
+        ch = lire_en_ligne_chap(b["id"])
+        intro = f"Voici le début de {tc} de {a}, tel qu’il figure dans l’édition Promet. La suite se lit gratuitement avec un compte FREE ou à l’unité dans l’application."
+        sys_import = __import__("texte")
+        body += f'<section class="lecture"><h2>{E(re.sub(chr(10), " ", ch["titre"]))}</h2>' + "".join(f"<p>{E(pa)}</p>" for pa in sys_import.to_paragraphs(ch["texte"])[:80]) + '</section>\n'
+        cta = app_link(b["id"], slug, "lecture"); cta_label = f"Lire la suite de {trunc(tc, 24)}"
+    elif kind == "livre-audio":
+        intro = f"Écoutez {tc} de {a} en livre audio, lu en français" + (f" ({duree(d['ecoute_min'])})" if d.get("ecoute_reelle") else "") + ". Le texte se suit en parallèle dans PROMET."
+        body += f'<audio controls preload="none" src="{E(b["audio_url"])}" class="lecteur"></audio>\n'
+        body += f'<p class="note">Lecture par voix de synthèse (chaîne Qwen3-TTS des Éditions Promet), relue et contrôlée. <a href="{p.rel("charte-editoriale.html")}">Notre méthode</a>.</p>\n'
+        lds.append({"@context": "https://schema.org", "@type": "AudioObject", "name": f"{t} (livre audio)", "contentUrl": b["audio_url"],
+                    "encodingFormat": "audio/mpeg", "inLanguage": b["lang"], "publisher": {"@id": ORG_ID},
+                    **({"duration": iso_duree(d["ecoute_min"])} if d.get("ecoute_reelle") else {})})
+        if c.get("video"):
+            v = c["video"]
+            lds.append({"@context": "https://schema.org", "@type": "VideoObject", "name": v["titre"], "description": v.get("description", ""),
+                        "thumbnailUrl": v["miniature"], "uploadDate": v["date"], "embedUrl": f"https://www.youtube.com/embed/{v['id']}"})
+            body += f'<p><a href="https://www.youtube.com/watch?v={E(v["id"])}">Voir la vidéo sur YouTube</a></p>\n'
+    # FAQ propre à la sous-page (questions réelles)
+    faq = (c.get("faq_pages") or {}).get(kind, [])
+    if faq:
+        body += '<section class="faq"><h2>Questions fréquentes</h2>' + "".join(f'<details><summary>{E(q["q"])}</summary><p>{inline(q["r"])}</p></details>' for q in faq) + '</section>\n'
+        lds.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q["q"], "acceptedAnswer": {"@type": "Answer", "text": q["r"]}} for q in faq]})
+    art = {"@context": "https://schema.org", "@type": "Article", "headline": h1, "inLanguage": "fr-FR", "url": p.url,
+           "author": {"@type": "Organization", "name": "Rédaction Éditions Promet", "url": SITE + "/a-propos.html"},
+           "publisher": {"@id": ORG_ID}, "dateModified": "%%MAJISO%%", "mainEntityOfPage": p.url,
+           "about": {"@type": "Book", "name": t, "author": {"@type": "Person", "name": a}, "url": hub_url}}
+    if base == "livres": art["image"] = f"{SITE}/couverture/{b['cover']}"
+    if kind in ("fiche-bac", "quiz") or kind.startswith("explication"): art["@type"] = ["Article", "LearningResource"]; art["educationalLevel"] = "Lycée"
+    desc = desc_override or trunc(intro or f"{h1} : fiche de la Rédaction Éditions Promet, rédigée à partir du texte original.", 155)
+    h = p.head(title, desc, f"{SITE}/couverture/{b['cover']}" if base == "livres" else None, [org_ld(), art, crumbs_ld(cr)] + lds, "article")
+    h += crumbs_html(cr, p.rel)
+    h += f'<article class="redac"><h1>{E(h1)}</h1>\n<p class="sign">Rédaction Éditions Promet · mise à jour le <time datetime="%%MAJISO%%">%%MAJ%%</time></p>\n'
+    if intro: h += f'<p class="reponse">{inline(intro)}</p>\n'
+    h += f'<aside class="cta-encart"><a class="bt" href="{E(cta)}">{E(cta_label)}</a><span>Compte FREE gratuit · sans abonnement</span></aside>\n'
+    h += body
+    h += f'<aside class="cta-fin"><h2>Lire {E(tc)} en entier</h2><p>Le texte intégral' + (" et le livre audio" if b.get("audio") else "") + f' sont sur PROMET : lecture dans le navigateur, progression synchronisée, sans publicité.</p><a class="bt gros" href="{E(cta)}">{E(cta_label)}</a></aside>\n'
+    h += '</article>\n'
+    subs = subpages_hc(b, c) if base == "oeuvres" else subpages(b, c)
+    h += f'<nav class="sous" aria-label="Autres fiches"><h2>Toutes les fiches sur {E(tc)}</h2><ul><li><a href="../{slug}.html">{E(tc)} : la fiche du livre</a></li>' + "".join(
+        f'<li><a href="{s}.html"' + (' aria-current="page"' if s == kind else "") + f'>{E(lab)}</a></li>' for s, lab, _ in subs) + '</ul></nav>\n'
+    write_page(p.path, h + p.foot((cta_label, cta)), reg)
+
+QUIZ_JS = '''<script>document.querySelectorAll(".quiz fieldset").forEach(f=>f.addEventListener("change",e=>{const b=f.dataset.bonne,v=e.target.value;f.querySelectorAll("label").forEach((l,i)=>{l.classList.toggle("bon",String(i)===b);l.classList.toggle("faux",String(i)===v&&v!==b)});f.querySelector(".expl").hidden=false;f.querySelectorAll("input").forEach(i=>i.disabled=true);f.dataset.ok=v===b?1:0;const fs=[...document.querySelectorAll(".quiz fieldset")],r=fs.filter(x=>x.dataset.ok!==undefined);document.querySelector(".quiz .score").textContent=r.length+" / "+fs.length+" répondues · "+r.filter(x=>x.dataset.ok==="1").length+" bonnes réponses"}))</script>\n'''
+
+# ---------- textes courts (poèmes, fables) ----------
+def textes_index_html(p, b, items):
+    h = f'<section><h2>Les {len(items)} textes de {E(b["title"])} expliqués</h2><ol class="sommaire cols">'
+    h += "".join(f'<li><a href="{b["slug"]}/{x["slug"]}.html">{E(x["titre"])}</a></li>' for x in items) + '</ol></section>\n'
+    return h
+
+def render_texte(b, x, prev, nxt, items, reg, base="livres"):
+    rs = b["slug"]
+    p = Page(f"{base}/{rs}/{x['slug']}.html")
+    hub_url = f"{SITE}/{base}/{rs}.html"
+    t = x["titre"]
+    kind = x.get("type", "poème")
+    title = x.get("seo_title") or trunc(f"{t} ({b['author'].split()[-1]}) : texte et analyse", 65)
+    desc = trunc(x.get("reponse_directe", ""), 155)
+    cr = [("Accueil", SITE + "/"), ("Tous les livres", SITE + "/livres/index.html") if base == "livres" else ("Bac de français", SITE + "/bac-francais-2027.html"),
+          (b["title"], hub_url), (t, p.url)]
+    cta = app_link(b["id"], rs, "audio" if b.get("audio") else "livre") if b.get("id") else f"{SITE}/app.html?src=seo&p={rs}"
+    cta_label = f"Lire tout {trunc(b['title'], 26)} dans PROMET" if b.get("id") else "Découvrir les classiques sur PROMET"
+    lds = [org_ld(), crumbs_ld(cr),
+           {"@context": "https://schema.org", "@type": "CreativeWork", "name": t, "author": {"@type": "Person", "name": b["author"]},
+            "isPartOf": {"@type": "Book", "name": b["title"], "url": hub_url}, "inLanguage": "fr", "genre": kind, "text": x["texte"][:5000]},
+           {"@context": "https://schema.org", "@type": "Article", "headline": f"{t} : texte et analyse", "inLanguage": "fr-FR", "url": p.url,
+            "author": {"@type": "Organization", "name": "Rédaction Éditions Promet", "url": SITE + "/a-propos.html"},
+            "publisher": {"@id": ORG_ID}, "dateModified": "%%MAJISO%%"}]
+    if x.get("faq"):
+        lds.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q["q"], "acceptedAnswer": {"@type": "Answer", "text": q["r"]}} for q in x["faq"]]})
+    h = p.head(title, desc, None, lds, "article")
+    h += crumbs_html(cr, p.rel)
+    h += f'<article class="redac"><h1>{E(t)}</h1>\n<p class="sign">{E(b["author"])} · {E(b["title"])}' + (f' · {E(x["section"])}' if x.get("section") else "") + f' · fiche mise à jour le <time datetime="%%MAJISO%%">%%MAJ%%</time></p>\n'
+    h += f'<p class="reponse">{inline(x["reponse_directe"])}</p>\n'
+    if x.get("faits"):
+        h += '<table class="faits">' + "".join(f'<tr><th scope="row">{E(k)}</th><td>{E(v)}</td></tr>' for k, v in x["faits"]) + '</table>\n'
+    h += f'<section><h2>Le texte intégral de « {E(t)} »</h2><div class="poeme">' + "".join(
+        f'<p>{E(st).replace(chr(10), "<br>")}</p>' for st in re.split(r"\n\s*\n", x["texte"])) + '</div></section>\n'
+    h += f'<aside class="cta-encart"><a class="bt" href="{E(cta)}">{E(cta_label)}</a><span>Compte FREE gratuit · sans abonnement</span></aside>\n'
+    for s in x.get("explication", []):
+        h += f'<section><h2>{E(s["titre"])}</h2>{paras(s["texte"])}</section>\n'
+    if x.get("procedes"):
+        h += '<section><h2>Les procédés à repérer</h2><table class="faits procedes"><tr><th scope="col">Procédé</th><th scope="col">Exemple</th><th scope="col">Effet</th></tr>' + "".join(
+            f'<tr><td>{E(q["procede"])}</td><td>« {E(q["citation"])} »</td><td>{inline(q["effet"])}</td></tr>' for q in x["procedes"]) + '</table></section>\n'
+    if x.get("morale"): h += f'<section><h2>Quelle est la morale de « {E(t)} » ?</h2><p class="encadre">{inline(x["morale"])}</p></section>\n'
+    if x.get("faq"):
+        h += '<section class="faq"><h2>Questions fréquentes</h2>' + "".join(f'<details><summary>{E(q["q"])}</summary><p>{inline(q["r"])}</p></details>' for q in x["faq"]) + '</section>\n'
+    h += '</article>\n<nav class="suite" aria-label="Textes voisins">'
+    if prev: h += f'<a href="{prev["slug"]}.html">← {E(prev["titre"])}</a>'
+    if nxt: h += f'<a href="{nxt["slug"]}.html">{E(nxt["titre"])} →</a>'
+    h += f'</nav>\n<p class="liens"><a href="../{rs}.html">Tous les textes de {E(b["title"])}</a></p>\n'
+    write_page(p.path, h + p.foot((cta_label, cta)), reg)
+
+def hc_book(slug):
+    f = os.path.join(CONTENU, "hors-catalogue", slug + ".json")
+    if not os.path.exists(f) or not ok(f, valides()): return None
+    c = json.load(open(f, encoding="utf-8"))
+    return {"id": None, "title": c["titre"], "author": c["auteur"], "slug": slug, "cover": None, "audio": False, "lang": "fr"}
+
+def generate_textes(books, textes, reg):
+    byid = {b["id"]: b for b in books}
+    for rid, items in textes.items():
+        b, base = (byid.get(rid), "livres") if isinstance(rid, int) else (hc_book(rid), "oeuvres")
+        if not b: continue
+        for k, x in enumerate(items):
+            render_texte(b, x, items[k - 1] if k else None, items[k + 1] if k + 1 < len(items) else None, items, reg, base)
+
+# ---------- œuvres hors catalogue de l'app (programme du bac) ----------
+def generate_hors_catalogue(books, data, reg):
+    V = valides()
+    for f in sorted(glob.glob(os.path.join(CONTENU, "hors-catalogue", "*.json"))):
+        if not ok(f, V): continue
+        c = json.load(open(f, encoding="utf-8"))
+        b = {"id": None, "title": c["titre"], "author": c["auteur"], "slug": c["slug"], "cover": None, "audio": False, "lang": "fr"}
+        p = Page(f"oeuvres/{c['slug']}.html")
+        cr = [("Accueil", SITE + "/"), ("Bac de français", SITE + "/bac-francais-2027.html"), (c["titre"], p.url)]
+        subs = subpages_hc(b, c)
+        lds = [org_ld(), crumbs_ld(cr), {"@context": "https://schema.org", "@type": "Book", "name": c["titre"], "author": {"@type": "Person", "name": c["auteur"]},
+                                         "inLanguage": "fr", "url": p.url, "datePublished": c.get("date", ""), "genre": c.get("genre", "")}]
+        h = p.head(trunc(f"{c['titre']} ({c['auteur']}) : résumé, analyse, bac 2027", 65), trunc(c["reponse_directe"], 155), None, lds, "book")
+        h += crumbs_html(cr, p.rel)
+        h += f'<article class="redac"><h1>{E(c["titre"])}</h1><p class="auteur">de {E(c["auteur"])}</p>\n<p class="reponse">{inline(c["reponse_directe"])}</p>\n'
+        if c.get("faits"): h += '<table class="faits">' + "".join(f'<tr><th scope="row">{E(k)}</th><td>{E(v)}</td></tr>' for k, v in c["faits"]) + '</table>\n'
+        h += '<nav class="sous"><h2>Fiches</h2><ul>' + "".join(f'<li><a href="{c["slug"]}/{s}.html">{E(lab)}</a></li>' for s, lab, _ in subs) + '</ul></nav>\n'
+        if c.get("source"): h += f'<p class="note">Texte de référence : <a href="{E(c["source"])}">{E(c.get("source_nom", "Wikisource"))}</a> (domaine public).</p>\n'
+        h += f'<p class="maj">Rédaction Éditions Promet · mise à jour le <time datetime="%%MAJISO%%">%%MAJ%%</time></p></article>\n'
+        tx = load_textes([]).get(c["slug"], [])
+        if tx:
+            h = h.replace("</article>\n", "", 1) if False else h
+            h += f'<section><h2>Les {len(tx)} poèmes expliqués</h2><ol class="sommaire cols">' + "".join(f'<li><a href="{c["slug"]}/{x["slug"]}.html">{E(x["titre"])}</a></li>' for x in tx) + '</ol></section>\n'
+        write_page(p.path, h + p.foot(("Découvrir les classiques sur PROMET", f"{SITE}/app.html?src=seo&p={c['slug']}")), reg)
+        for s, lab, fn in subs: fn(b, c, {}, reg)
+
+def subpages_hc(b, c):
+    out = []
+    for s, lab, k in SUB_TYPES:
+        if c.get(k): out.append((s, lab, lambda b, c, d, reg, s=s: render_sub(b, c, d, reg, s, base="oeuvres")))
+    for x in c.get("explications", []):
+        out.append((f"explication-lineaire-{x['slug']}", f"Explication linéaire : {x['titre']}",
+                    lambda b, c, d, reg, x=x: render_sub(b, c, d, reg, "explication-lineaire-" + x["slug"], x, base="oeuvres")))
+    return out

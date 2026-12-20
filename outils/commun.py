@@ -1,0 +1,174 @@
+"""Fonctions communes aux générateurs SEO (chargement des données, gabarit HTML, JSON-LD)."""
+import json, os, re, html, unicodedata, hashlib
+from datetime import date
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+CACHE = os.path.join(os.path.dirname(ROOT), "seo-cache")
+SITE = "https://editionspromet.fr"
+TODAY = date.today().isoformat()
+E = lambda s: html.escape(str(s), quote=True)
+ORG_ID = SITE + "/#organisation"
+MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
+
+def date_fr(iso):
+    y, m, d = iso.split("-"); return f"{int(d)} {MOIS[int(m) - 1]} {y}"
+
+def slugify(s):
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
+
+def trunc(s, n):
+    s = re.sub(r"\s+", " ", s).strip()
+    if len(s) <= n: return s
+    return s[:n - 1].rsplit(" ", 1)[0].rstrip(" ,;:.—-") + "…"
+
+def nb(n):
+    """34885 -> '34 885' (espace fine insécable) ; 20.5 -> '20,5'."""
+    if isinstance(n, float): return f"{n:.1f}".replace(".", ",")
+    return f"{n:,}".replace(",", "\u202f")
+
+def duree(minutes):
+    h, m = divmod(int(round(minutes)), 60)
+    if not h: return f"{m} min"
+    return f"{h} h {m:02d}" if m else f"{h} h"
+
+def iso_duree(minutes):
+    h, m = divmod(int(round(minutes)), 60)
+    return f"PT{h}H{m}M" if h else f"PT{m}M"
+
+def config():
+    f = os.path.join(ROOT, "seo", "config.json")
+    return json.load(open(f, encoding="utf-8")) if os.path.exists(f) else {}
+
+def load_app():
+    src = open(os.path.join(ROOT, "app.html"), encoding="utf-8").read()
+    i = src.index("const BOOKS = ") + len("const BOOKS = ")
+    books, _ = json.JSONDecoder().raw_decode(src[i:])
+    m = re.search(r"const AUDIO_BOOKS\s*=\s*\{(.*?)\};", src, re.S)
+    audio = {int(k): v for k, v in re.findall(r'^\s*(\d+)\s*:\s*"([^"]+)"', m.group(1), re.M)}
+    def idset(name):
+        m = re.search(r"const %s\s*=\s*new Set\(\[(.*?)\]\)" % name, src, re.S)
+        return {int(x) for x in re.findall(r"\d+", m.group(1))} if m else set()
+    english, free = idset("ENGLISH_BOOK_IDS"), idset("FREE_BOOK_IDS")
+    used = set()
+    for b in books:
+        b["lang"] = "en" if b["id"] in english else "fr"
+        b["audio_url"] = audio.get(b["id"])
+        if b["audio_url"] and not b["audio_url"].startswith("http"): b["audio_url"] = f"{SITE}/{b['audio_url']}"
+        b["audio"] = bool(b["audio_url"])
+        b["free"] = b["id"] in free
+        s = slugify(b["title"] + " " + b["author"]) or f"livre-{b['id']}"
+        if s in used: s = f"{s}-{b['id']}"
+        used.add(s); b["slug"] = s
+    return books
+
+def ld(obj):
+    return '<script type="application/ld+json">' + json.dumps(obj, ensure_ascii=False).replace("</", "<\\/") + "</script>"
+
+def crumbs_ld(items):
+    return {"@context": "https://schema.org", "@type": "BreadcrumbList",
+            "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": u} for i, (n, u) in enumerate(items)]}
+
+def crumbs_html(items, rel):
+    """items : [(nom, url absolue)] ; le dernier n'est pas un lien."""
+    out = []
+    for k, (n, u) in enumerate(items):
+        if k == len(items) - 1: out.append(f'<span aria-current="page">{E(n)}</span>')
+        else: out.append(f'<a href="{rel(u)}">{E(n)}</a>')
+    return '<nav class="fil" aria-label="Fil d’Ariane">' + " › ".join(out) + "</nav>\n"
+
+def org_ld():
+    c = config()
+    o = {"@context": "https://schema.org", "@type": "Organization", "@id": ORG_ID, "name": "Éditions Promet",
+         "alternateName": "PROMET", "url": SITE + "/", "logo": SITE + "/assets/promet.png",
+         "email": "editionspromet@protonmail.com"}
+    if c.get("sameAs"): o["sameAs"] = c["sameAs"]
+    return o
+
+def app_link(book_id, slug, kind="livre"):
+    return f"{SITE}/app.html?src=seo&p={slug}#{kind}-{book_id}"
+
+class Page:
+    """Une page HTML du site. path = chemin relatif à la racine (ex. 'livres/x/resume.html')."""
+    def __init__(self, path):
+        self.path = path
+        self.depth = path.count("/")
+        self.url = f"{SITE}/{path}"
+
+    def rel(self, target):
+        """URL absolue du site ou chemin racine -> lien relatif depuis cette page."""
+        if target.startswith(SITE): target = target[len(SITE) + 1:] if len(target) > len(SITE) else ""
+        if target.startswith(("http", "mailto:")): return target
+        if target == "": target = "index.html"
+        return "../" * self.depth + target
+
+    def head(self, title, desc, image=None, lds=(), og_type="website", extra=""):
+        r = self.rel
+        img = (f'<meta property="og:image" content="{E(image)}"><meta name="twitter:image" content="{E(image)}">') if image else ""
+        scripts = "".join(ld(x) for x in lds)
+        return f'''<!doctype html>
+<html lang="fr-FR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#050505">
+<title>{E(title)}</title>
+<meta name="description" content="{E(desc)}">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="{self.url}">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:type" content="{og_type}">
+<meta property="og:site_name" content="Éditions Promet">
+<meta property="og:title" content="{E(title)}">
+<meta property="og:description" content="{E(desc)}">
+<meta property="og:url" content="{self.url}">
+<meta name="twitter:card" content="summary_large_image">
+{img}
+<link rel="icon" type="image/png" href="{r('icon.png')}">
+<link rel="preload" as="font" type="font/woff2" href="{r('assets/anton.woff2')}" crossorigin>
+<link rel="stylesheet" href="{r('livres/seo.css')}">
+{extra}{scripts}
+<script src="{r('visites.js')}" defer></script>
+</head>
+<body>
+<header class="haut"><div class="cadre"><a class="logo" href="{r('index.html')}" aria-label="Éditions Promet, accueil"><img src="{r('assets/promet.png')}" alt="PROMET" width="158" height="53"></a>
+<nav aria-label="Navigation"><a href="{r('livres/index.html')}">Tous les livres</a><a href="{r('bac-francais-2027.html')}">Bac de français</a><a href="{r('livres/livres-audio.html')}">Livres audio</a><a class="bt" href="{r('app.html')}?src=seo">Ouvrir PROMET</a></nav></div></header>
+<main class="cadre">
+'''
+
+    def foot(self, sticky=None):
+        r = self.rel
+        bar = ""
+        if sticky:
+            label, href = sticky
+            bar = f'<div class="barre-mobile"><a class="bt" href="{E(href)}">{E(label)}</a></div>\n'
+        return f'''</main>
+{bar}<footer class="pied"><div class="cadre">
+<nav aria-label="Pied de page"><a href="{r('index.html')}">Accueil</a><a href="{r('livres/index.html')}">Tous les livres</a><a href="{r('bac-francais-2027.html')}">Bac de français 2027</a><a href="{r('livres/livres-audio.html')}">Livres audio</a><a href="{r('listes/index.html')}">Listes de lecture</a><a href="{r('etudes/index.html')}">Études</a><a href="{r('defi-lecture-2027.html')}">Défi lecture 2027</a><a href="{r('tarif.html')}">Tarif</a><a href="{r('a-propos.html')}">À propos</a><a href="{r('charte-editoriale.html')}">Charte éditoriale</a><a href="{r('nous-contacter.html')}">Contact</a><a href="{r('mentions-legales.html')}">Mentions légales</a></nav>
+<p>Éditions Promet · textes du domaine public, éditions numériques et livres audio · © 2026 Promet.</p></div></footer>
+</body>
+</html>
+'''
+
+LASTMOD_F = os.path.join(ROOT, "seo", "lastmod.json")
+LASTMOD = json.load(open(LASTMOD_F, encoding="utf-8")) if os.path.exists(LASTMOD_F) else {}
+
+def write_page(path, content, registry):
+    """Écrit la page ; %%MAJ%% / %%MAJISO%% = date réelle de dernière modification du contenu."""
+    h = page_hash(content)
+    old = LASTMOD.get(path)
+    d = old[1] if old and old[0] == h else TODAY
+    LASTMOD[path] = [h, d]
+    content = content.replace("%%MAJISO%%", d).replace("%%MAJ%%", date_fr(d))
+    full = os.path.join(ROOT, path)
+    os.makedirs(os.path.dirname(full), exist_ok=True)
+    with open(full, "w", encoding="utf-8") as fh: fh.write(content)
+    registry.append(path)
+
+def page_hash(content):
+    return hashlib.sha1(content.encode()).hexdigest()[:16]
+
+def save_lastmod(paths):
+    keep = {p: LASTMOD[p] for p in paths if p in LASTMOD}
+    json.dump(keep, open(LASTMOD_F, "w", encoding="utf-8"), ensure_ascii=False, indent=0, sort_keys=True)
+    return keep
