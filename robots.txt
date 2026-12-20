@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /ebook/
+Disallow: /admin/
 
 Sitemap: https://editionspromet.fr/sitemap.xml

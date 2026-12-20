@@ -221,7 +221,7 @@ def main():
         sm.append(f"  <url><loc>{SITE}{u}</loc><lastmod>{today}</lastmod><priority>{p}</priority></url>")
     sm.append("</urlset>")
     open(os.path.join(ROOT, "sitemap.xml"), "w", encoding="utf-8").write("\n".join(sm) + "\n")
-    open(os.path.join(ROOT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
+    open(os.path.join(ROOT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nDisallow: /ebook/\nDisallow: /admin/\n\nSitemap: {SITE}/sitemap.xml\n")
     print(f"{len(books)} livres, {len(cats)} catégories, {len(auth_slug)} auteurs, {len(al)} audio, {len(urls)} URLs sitemap")
 
 main()
