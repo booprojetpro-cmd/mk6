@@ -10,7 +10,7 @@
   <link rel="canonical" href="https://booprojetpro-cmd.github.io/mk6/app.html">
   <title>PROMET</title>
   <!-- PROMET Web App v4.0 — FREE / PLUS / PRO, tickets, paiement par carte intégré, administration simplifiée -->
-  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="icon" type="image/png" href="icon.png?v=2">
   <script>
     try{
       const s=JSON.parse(localStorage.getItem("promet.library.v3")||"null");
@@ -274,6 +274,7 @@
     }
     .mobile-menu-btn:hover{background:var(--surface-hover);transform:translateY(-1px)}
     .mobile-menu-btn img{display:block;width:26px;height:26px;object-fit:contain}
+    html[data-theme="light"] .mobile-menu-btn img{content:url("assets/logo-promet-noir.png")}
     .search-wrap{
       width:40px;height:40px;display:flex;align-items:center;overflow:hidden;border-radius:20px;
       background:var(--input-bg);border:1px solid transparent;
@@ -2771,7 +2772,7 @@
             <span class="profile-dot guest" id="profileDot"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.2" r="3.15"></circle><path d="M5.6 19.1c.75-3.65 2.9-5.55 6.4-5.55s5.65 1.9 6.4 5.55"></path></svg></span>
           </button>
           <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Ouvrir le menu">
-            <img src="icon.png" alt="">
+            <img src="assets/logo-promet-clair.png" alt="">
           </button>
         </div>
       </header>

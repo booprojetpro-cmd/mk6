@@ -80,7 +80,7 @@ def crumbs_html(items, rel):
 def org_ld():
     c = config()
     o = {"@context": "https://schema.org", "@type": "Organization", "@id": ORG_ID, "name": "Éditions Promet",
-         "alternateName": "PROMET", "url": SITE + "/", "logo": SITE + "/assets/promet.png",
+         "alternateName": "PROMET", "url": SITE + "/", "logo": SITE + "/assets/logo-promet.png",
          "email": "editionspromet@protonmail.com"}
     if c.get("sameAs"): o["sameAs"] = c["sameAs"]
     return o
@@ -124,7 +124,7 @@ class Page:
 <meta property="og:url" content="{self.url}">
 <meta name="twitter:card" content="summary_large_image">
 {img}
-<link rel="icon" type="image/png" href="{r('icon.png')}">
+<link rel="icon" type="image/png" href="{r('icon.png?v=2')}">
 <link rel="preload" as="font" type="font/woff2" href="{r('assets/anton.woff2')}" crossorigin>
 <link rel="stylesheet" href="{r('livres/seo.css')}">
 {extra}{scripts}
