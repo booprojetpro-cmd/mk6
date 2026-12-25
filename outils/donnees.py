@@ -14,7 +14,7 @@ CACHE = os.path.join(os.path.dirname(ROOT), "seo-cache")
 MOTS_PAGE, MOTS_MIN_LECTURE, MOTS_MIN_ECOUTE = 250, 230, 150
 
 # Durées réelles des livres audio (minutes), relevées sur les mp3 publiés (voir index.html / commits).
-AUDIO_MIN = {341: 38, 365: 170, 616: 50, 607: 65, 316: 62, 367: 59, 310: 79, 528: 89, 606: 60, 478: 58, 292: 40}
+AUDIO_MIN = {359: 51, 341: 38, 365: 170, 616: 50, 607: 65, 316: 62, 367: 59, 310: 79, 528: 89, 606: 60, 478: 58, 292: 40}
 SECTION_SEULE = {316: "Discours de la servitude volontaire", 521: "Boule de Suif"}  # 316 : + introduction, Mémoire de 1562, lettre
 EXCLUS = re.compile(r"^(\(début\)|notes?\b|note de l|préface de l.éditeur|introduction\b|avant-propos de l|notice|"
                     r"avertissement de l.éditeur|table\b|index\b|bibliographie|appendice|glossaire|errata|"
