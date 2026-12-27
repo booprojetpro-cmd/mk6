@@ -106,7 +106,7 @@ def faq_hub(b, d, subs):
                f"Sur PROMET, dans le navigateur, sur mobile comme sur ordinateur. "
                + ("Ce livre fait partie des éditions gratuites." if b["free"] else "Le compte FREE est gratuit et donne un livre à garder chaque mois ; le livre s’achète aussi à l’unité pour 2,99 €.")))
     qa.append((f"Existe-t-il un livre audio de {t} ?",
-               f"Oui : {t} est disponible en livre audio sur PROMET, avec le texte à suivre en parallèle." if b["audio"]
+               f"Oui : {t} est disponible en livre audio" + (" en français" if b["audio_lang"] != b["lang"] else "") + " sur PROMET" + (", avec le texte à suivre en parallèle." if d and b["audio_lang"] == b["lang"] else ".") if b["audio"]
                else f"Pas encore sur PROMET. Le texte intégral se lit en ligne, et le catalogue audio s’agrandit chaque semaine."))
     return qa
 
@@ -127,7 +127,7 @@ def hub(b, data, pct, cats, auths, cat_slug, auth_slug, contenus, textes, reg):
     if d:
         book["numberOfPages"] = d["pages"]; book["timeRequired"] = iso_duree(d["lecture_min"])
     if b["audio"]:
-        ab = {"@type": "Audiobook", "name": f"{t} (livre audio)", "inLanguage": b["lang"], "contentUrl": b["audio_url"],
+        ab = {"@type": "Audiobook", "name": f"{t} (livre audio)", "inLanguage": b["audio_lang"], "contentUrl": b["audio_url"],
               "readBy": {"@type": "Person", "name": "Voix de synthèse Éditions Promet"}, "publisher": {"@id": ORG_ID}}
         if d.get("ecoute_reelle"): ab["duration"] = iso_duree(d["ecoute_min"])
         book["workExample"] = ab

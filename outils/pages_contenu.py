@@ -286,7 +286,7 @@ def render_sub(b, c, d, reg, kind, x=None, base="livres"):
         body += f'<audio controls preload="none" src="{E(b["audio_url"])}" class="lecteur"></audio>\n'
         body += f'<p class="note">Lecture par voix de synthèse (chaîne Qwen3-TTS des Éditions Promet), relue et contrôlée. <a href="{p.rel("charte-editoriale.html")}">Notre méthode</a>. Enseignant ou CDI ? <a href="{p.rel("ressources-enseignants.html")}">Intégrez ce lecteur</a> dans votre ENT ou votre blog.</p>\n'
         lds.append({"@context": "https://schema.org", "@type": "AudioObject", "name": f"{t} (livre audio)", "contentUrl": b["audio_url"],
-                    "encodingFormat": "audio/mpeg", "inLanguage": b["lang"], "publisher": {"@id": ORG_ID},
+                    "encodingFormat": "audio/mpeg", "inLanguage": b.get("audio_lang", b["lang"]), "publisher": {"@id": ORG_ID},
                     **({"duration": iso_duree(d["ecoute_min"])} if d.get("ecoute_reelle") else {})})
         if c.get("video"):
             v = c["video"]

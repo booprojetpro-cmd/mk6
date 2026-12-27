@@ -5,6 +5,7 @@ from datetime import date
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CACHE = os.path.join(os.path.dirname(ROOT), "seo-cache")
 SITE = "https://editionspromet.fr"
+AUDIO_LANG = {46: "fr"}   # livres audio dont la langue n'est pas celle de l'édition écrite (46 : Franklin, lu en français)
 TODAY = date.today().isoformat()
 E = lambda s: html.escape(str(s), quote=True)
 ORG_ID = SITE + "/#organisation"
@@ -57,6 +58,7 @@ def load_app():
         if b["audio_url"] and not b["audio_url"].startswith("http"): b["audio_url"] = f"{SITE}/{b['audio_url']}"
         b["audio"] = bool(b["audio_url"])
         b["free"] = b["id"] in free
+        b["audio_lang"] = AUDIO_LANG.get(b["id"], b["lang"])
         s = slugify(b["title"] + " " + b["author"]) or f"livre-{b['id']}"
         if s in used: s = f"{s}-{b['id']}"
         used.add(s); b["slug"] = s
