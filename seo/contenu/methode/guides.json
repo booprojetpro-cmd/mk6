@@ -414,5 +414,213 @@
     "r": "Les Lumières, avec Voltaire, Montesquieu, Diderot et Rousseau."
    }
   ]
+ },
+ {
+  "slug": "point-de-vue-narrateur",
+  "court": "Narrateur et points de vue",
+  "title": "Point de vue interne, externe, omniscient : exemples",
+  "description": "Narrateur et points de vue (focalisation) : interne, externe, omniscient. Définitions, tableau, exemples de Balzac et Flaubert, méthode pour les reconnaître.",
+  "h1": "Point de vue interne, externe ou omniscient ?",
+  "reponse": "Le point de vue, ou focalisation, est la position depuis laquelle l’histoire est racontée. Il est interne quand on perçoit la scène à travers un personnage, externe quand on ne voit que l’extérieur, omniscient quand le narrateur sait tout, passé et pensées compris.",
+  "sections": [
+   {
+    "titre": "Les trois points de vue en un tableau",
+    "html": "<div class=\"defile\"><table class=\"faits mots\"><tr><th scope=\"col\">Point de vue</th><th scope=\"col\">Ce que sait le narrateur</th><th scope=\"col\">Effet courant</th></tr><tr><td>Interne</td><td>Ce qu’un personnage voit, pense et ressent</td><td>Proximité, subjectivité</td></tr><tr><td>Externe</td><td>Seulement les gestes, les paroles, les apparences</td><td>Mystère, neutralité</td></tr><tr><td>Omniscient (focalisation zéro)</td><td>Tout : le passé, les pensées de chacun, parfois l’avenir</td><td>Explication, vue d’ensemble</td></tr></table></div>"
+   },
+   {
+    "titre": "Exemple de point de vue omniscient",
+    "html": "<blockquote><p>est une vieille femme qui, depuis quarante ans, tient à Paris une pension bourgeoise</p></blockquote><p>[[livres/le-pere-goriot-honore-de-balzac.html|Le Père Goriot]], à propos de Madame Vauquer</p><p>Balzac donne l’âge de la pension, son adresse, sa clientèle. Aucun personnage présent dans la scène ne nous l’apprend : c’est le narrateur qui sait et qui explique.</p>"
+   },
+   {
+    "titre": "Exemple de point de vue externe",
+    "html": "<blockquote><p>Un jeune homme de dix-huit ans, à longs cheveux et qui tenait un album sous son bras, restait auprès du gouvernail, immobile.</p></blockquote><p>[[livres/leducation-sentimentale-gustave-flaubert.html|L’Éducation sentimentale]], première partie, chapitre 1</p><p>On voit une silhouette, pas une pensée. Le héros n’a pas encore de nom. Quelques lignes plus loin, Flaubert le nomme et entre dans ses regrets : le point de vue a déjà changé.</p>"
+   },
+   {
+    "titre": "Exemple de point de vue interne",
+    "html": "<blockquote><p>Elle entrait dans quelque chose de merveilleux où tout serait passion, extase, délire</p></blockquote><p>[[livres/madame-bovary-gustave-flaubert.html|Madame Bovary]], deuxième partie, chapitre 9</p><p>Le mot « merveilleux » n’est pas un jugement de Flaubert : c’est ce que croit Emma. Le lecteur partage son illusion et peut aussi s’en méfier.</p>"
+   },
+   {
+    "titre": "Narrateur et point de vue : ne pas confondre",
+    "html": "<p>Deux questions différentes se posent. <strong>Qui raconte ?</strong> C’est le narrateur : il dit « je » s’il est un personnage, ou reste à la troisième personne. <strong>Qui voit ?</strong> C’est le point de vue.</p><p>Un récit à la troisième personne peut être en point de vue interne, comme souvent chez Flaubert. Quant à l’auteur, c’est la personne réelle qui a écrit le livre : dans [[livres/du-cote-de-chez-swann-marcel-proust.html|Du côté de chez Swann]], le « je » de la première phrase est celui du narrateur, pas une confidence directe de Proust.</p>"
+   },
+   {
+    "titre": "Comment reconnaître le point de vue ?",
+    "html": "<ol><li>Cherchez les verbes de perception et de pensée (voir, sentir, croire). S’ils se rapportent à un seul personnage, le point de vue est sans doute interne.</li><li>Cherchez des informations que personne dans la scène ne peut connaître. S’il y en a, le narrateur est omniscient.</li><li>S’il n’y a ni pensée ni explication, seulement des gestes et des paroles, le point de vue est externe.</li><li>Vérifiez sur tout le passage : un romancier change souvent de point de vue en quelques lignes.</li></ol>"
+   },
+   {
+    "titre": "Que dire dans un commentaire ?",
+    "html": "<p>Nommer le point de vue ne suffit pas. Dites ce qu’il change : ce que le lecteur sait de plus ou de moins que le personnage, s’il le plaint, s’il s’en moque. Voir la méthode du [[methode/commentaire-de-texte.html|commentaire de texte]].</p>"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Quels sont les trois types de point de vue ?",
+    "r": "Interne, externe et omniscient. Ce dernier s’appelle aussi focalisation zéro."
+   },
+   {
+    "q": "Un récit à la première personne est-il toujours en point de vue interne ?",
+    "r": "Le plus souvent, oui. Mais un narrateur qui raconte sa jeunesse des années après en sait plus que le personnage qu’il était."
+   },
+   {
+    "q": "Peut-il y avoir plusieurs points de vue dans un texte ?",
+    "r": "Oui, et c’est fréquent. Le moment où le point de vue change est souvent un bon repère pour délimiter un mouvement."
+   },
+   {
+    "q": "Qui a inventé le mot focalisation ?",
+    "r": "Le critique Gérard Genette, dans Figures III, en 1972."
+   }
+  ]
+ },
+ {
+  "slug": "types-de-discours",
+  "court": "Discours direct et indirect",
+  "title": "Discours direct, indirect, indirect libre : exemples",
+  "description": "Discours direct, indirect et indirect libre : définitions, tableau des différences, règles de transformation et exemples expliqués de La Fontaine et Flaubert.",
+  "h1": "Discours direct, indirect et indirect libre",
+  "reponse": "Le discours direct cite les paroles telles qu’elles sont prononcées, entre guillemets ou après un tiret. Le discours indirect les intègre dans une subordonnée. Le discours indirect libre les mêle au récit, sans guillemets et sans verbe de parole.",
+  "sections": [
+   {
+    "titre": "Le tableau des différences",
+    "html": "<div class=\"defile\"><table class=\"faits mots\"><tr><th scope=\"col\">Type</th><th scope=\"col\">Marques</th><th scope=\"col\">Exemple</th></tr><tr><td>Direct</td><td>Guillemets ou tiret, « je », temps de la parole</td><td>Il dit : « Je partirai demain. »</td></tr><tr><td>Indirect</td><td>« que », « si », troisième personne, temps décalé</td><td>Il dit qu’il partirait le lendemain.</td></tr><tr><td>Indirect libre</td><td>Ni guillemets ni « que », troisième personne</td><td>Il se leva. Il partirait le lendemain, c’était décidé.</td></tr><tr><td>Narrativisé</td><td>Les paroles sont résumées</td><td>Il annonça son départ.</td></tr></table></div>"
+   },
+   {
+    "titre": "Exemple de discours direct",
+    "html": "<blockquote><p>Que faisiez-vous au temps chaud ?<br>Dit-elle à cette emprunteuse.</p></blockquote><p>[[livres/fables-jean-de-la-fontaine/la-cigale-et-la-fourmi.html|La Cigale et la Fourmi]]</p><p>La Fourmi parle elle-même. La question, posée sans détour, rend sa dureté sensible : aucun narrateur ne l’adoucit.</p>"
+   },
+   {
+    "titre": "Exemple de paroles rapportées indirectement",
+    "html": "<blockquote><p>Elle alla crier famine<br>Chez la Fourmi sa voisine,<br>La priant de lui prêter<br>Quelque grain pour subsister</p></blockquote><p>[[livres/fables-jean-de-la-fontaine/la-cigale-et-la-fourmi.html|La Cigale et la Fourmi]]</p><p>La demande de la Cigale est d’abord prise en charge par le récit. La Fontaine passe ensuite au discours direct : la scène devient un petit dialogue de théâtre.</p>"
+   },
+   {
+    "titre": "Exemple de discours indirect libre",
+    "html": "<blockquote><p>Elle allait donc posséder enfin ces joies de l’amour, cette fièvre du bonheur dont elle avait désespéré.</p></blockquote><p>[[livres/madame-bovary-gustave-flaubert.html|Madame Bovary]], deuxième partie, chapitre 9</p><p>Aucun « elle pensait que ». Pourtant « donc » et « enfin » viennent d’Emma, pas du narrateur. La phrase d’avant était au discours direct : « J’ai un amant ! un amant ! » On glisse de sa voix à ses pensées sans couture.</p><p>C’est ce qui rend Flaubert difficile et passionnant : le lecteur doit décider qui parle.</p>"
+   },
+   {
+    "titre": "Passer du discours direct au discours indirect",
+    "html": "<div class=\"defile\"><table class=\"faits mots\"><tr><th scope=\"col\">Discours direct</th><th scope=\"col\">Discours indirect (récit au passé)</th></tr><tr><td>présent : « je viens »</td><td>imparfait : qu’il venait</td></tr><tr><td>passé composé : « je suis venu »</td><td>plus-que-parfait : qu’il était venu</td></tr><tr><td>futur : « je viendrai »</td><td>conditionnel présent : qu’il viendrait</td></tr><tr><td>aujourd’hui, demain, hier</td><td>ce jour-là, le lendemain, la veille</td></tr><tr><td>ici</td><td>là</td></tr><tr><td>impératif : « Viens »</td><td>de + infinitif : de venir</td></tr><tr><td>question fermée : « Viens-tu ? »</td><td>si : s’il venait</td></tr></table></div><p>Si le verbe principal est au présent (« il dit que »), les temps ne changent pas.</p>"
+   },
+   {
+    "titre": "Comment repérer le discours indirect libre ?",
+    "html": "<ul class=\"puces\"><li>Une phrase à l’imparfait ou au conditionnel qui ressemble à une pensée.</li><li>Une exclamation ou une question que le narrateur n’aurait pas de raison de poser.</li><li>Un mot familier ou excessif, qui appartient au personnage.</li><li>L’impossibilité d’ajouter naturellement « selon le narrateur ».</li></ul>"
+   }
+  ],
+  "faq": [
+   {
+    "q": "À quoi sert le discours indirect libre ?",
+    "r": "À faire entendre la voix ou la pensée d’un personnage sans interrompre le récit. Il permet aussi l’ironie, car le narrateur ne dit pas s’il approuve."
+   },
+   {
+    "q": "Quelle est la différence entre discours indirect et indirect libre ?",
+    "r": "L’indirect dépend d’un verbe de parole suivi de « que », « si » ou « de ». L’indirect libre est une phrase indépendante, sans ce verbe."
+   },
+   {
+    "q": "Le discours indirect garde-t-il les guillemets ?",
+    "r": "Non. Les guillemets, les tirets, les points d’exclamation et d’interrogation disparaissent."
+   }
+  ]
+ },
+ {
+  "slug": "vocabulaire-du-theatre",
+  "court": "Vocabulaire du théâtre",
+  "title": "Vocabulaire du théâtre : 25 mots avec exemples",
+  "description": "Le vocabulaire du théâtre pour le bac : didascalie, aparté, tirade, monologue, stichomythie, quiproquo, double énonciation. Avec des exemples de Molière et Corneille.",
+  "h1": "Le vocabulaire du théâtre",
+  "reponse": "Une pièce se compose de répliques, dites par les acteurs, et de didascalies, qui donnent les indications de jeu. Elle se divise en actes et en scènes. Ces mots, avec ceux de la parole (tirade, monologue, aparté) et de l’intrigue (exposition, nœud, dénouement), suffisent pour analyser une scène.",
+  "sections": [
+   {
+    "titre": "Les mots de la parole",
+    "html": "<div class=\"defile\"><table class=\"faits mots\"><tr><th scope=\"col\">Mot</th><th scope=\"col\">Définition</th></tr><tr><td>Réplique</td><td>Ce que dit un personnage avant qu’un autre ne parle</td></tr><tr><td>Tirade</td><td>Longue réplique adressée à quelqu’un</td></tr><tr><td>Monologue</td><td>Paroles d’un personnage seul en scène, ou qui se croit seul</td></tr><tr><td>Aparté</td><td>Paroles que le public entend mais pas les autres personnages</td></tr><tr><td>Stichomythie</td><td>Échange très rapide de répliques courtes, souvent vers contre vers</td></tr><tr><td>Didascalie</td><td>Indication de jeu, de ton ou de décor, qui n’est pas prononcée</td></tr><tr><td>Double énonciation</td><td>Le personnage parle à un autre personnage et, en même temps, l’auteur parle au public</td></tr></table></div>"
+   },
+   {
+    "titre": "Les mots de la construction",
+    "html": "<div class=\"defile\"><table class=\"faits mots\"><tr><th scope=\"col\">Mot</th><th scope=\"col\">Définition</th></tr><tr><td>Acte</td><td>Grande partie de la pièce ; une pièce classique en compte souvent cinq ou trois</td></tr><tr><td>Scène</td><td>Partie d’un acte ; elle change quand un personnage entre ou sort</td></tr><tr><td>Exposition</td><td>Début de la pièce, qui présente la situation</td></tr><tr><td>Nœud</td><td>Moment où le conflit est installé</td></tr><tr><td>Péripétie</td><td>Retournement de situation</td></tr><tr><td>Coup de théâtre</td><td>Événement brusque et inattendu</td></tr><tr><td>Dénouement</td><td>Fin de l’intrigue</td></tr><tr><td>Deus ex machina</td><td>Intervention extérieure qui règle tout à la fin</td></tr><tr><td>Quiproquo</td><td>Malentendu : on prend une personne ou une chose pour une autre</td></tr></table></div>"
+   },
+   {
+    "titre": "Les mots des genres et des règles",
+    "html": "<div class=\"defile\"><table class=\"faits mots\"><tr><th scope=\"col\">Mot</th><th scope=\"col\">Définition</th></tr><tr><td>Comédie</td><td>Pièce qui fait rire des défauts humains et finit bien</td></tr><tr><td>Tragédie</td><td>Pièce au destin funeste, avec des personnages de haut rang</td></tr><tr><td>Tragi-comédie</td><td>Pièce sérieuse, aux aventures nombreuses, qui finit bien</td></tr><tr><td>Drame romantique</td><td>Mélange le grotesque et le sublime, refuse les unités de temps et de lieu</td></tr><tr><td>Farce</td><td>Comédie brève et physique, d’origine médiévale</td></tr><tr><td>Règle des trois unités</td><td>Une seule action, en un jour, dans un seul lieu</td></tr><tr><td>Vraisemblance</td><td>Ce que le public peut croire</td></tr><tr><td>Bienséance</td><td>Ce qu’il est convenable de montrer</td></tr><tr><td>Catharsis</td><td>Selon Aristote, effet de la tragédie sur la terreur et la pitié</td></tr></table></div>"
+   },
+   {
+    "titre": "Exemple de monologue",
+    "html": "<blockquote><p>Ô rage ! ô désespoir ! ô vieillesse ennemie !<br>N’ai-je donc tant vécu que pour cette infamie ?</p></blockquote><p>[[livres/le-cid-pierre-corneille.html|Le Cid]], acte I, scène 4</p><p>Don Diègue vient de recevoir un soufflet. Seul, il dit au public ce qu’il ne pourrait avouer à personne : il est trop vieux pour se venger. Le monologue sert à faire entendre une pensée et prépare la décision qui suit.</p>"
+   },
+   {
+    "titre": "Exemple de stichomythie",
+    "html": "<blockquote><p>À moi, comte, deux mots.<br>Parle.<br>Ôte-moi d’un doute.<br>Connais-tu bien don Diègue ?<br>Oui.</p></blockquote><p>[[livres/le-cid-pierre-corneille.html|Le Cid]], acte II, scène 2</p><p>Rodrigue et le Comte se partagent les vers. Le duel commence dans les mots avant de se faire à l’épée.</p>"
+   },
+   {
+    "titre": "Exemple d’aparté et de quiproquo",
+    "html": "<blockquote><p>Les beaux yeux de ma cassette !</p></blockquote><p>[[livres/lavare-moliere.html|L’Avare]], acte V, scène 3</p><p>Valère parle d’Élise, Harpagon croit qu’il parle de son argent. Molière note « à part » : Harpagon s’étonne pour lui-même et pour nous. Le public, qui sait tout, rit du malentendu.</p>"
+   },
+   {
+    "titre": "Exemple de double énonciation",
+    "html": "<p>Dans [[livres/tartuffe-ou-limposteur-moliere.html|Tartuffe]], acte IV, scène 5, Elmire parle à Tartuffe, mais ses mots s’adressent aussi à Orgon, caché sous la table. Les spectateurs, eux, suivent les deux conversations à la fois. L’explication linéaire de la scène est sur la page de l’œuvre.</p>"
+   },
+   {
+    "titre": "Exemple de tirade",
+    "html": "<blockquote><p>La calomnie, monsieur ! vous ne savez guère ce que vous dédaignez</p></blockquote><p>[[livres/le-barbier-de-seville-beaumarchais.html|Le Barbier de Séville]], acte II, scène 8</p><p>La tirade de Bazile imite ce qu’elle décrit : elle commence tout bas et finit en vacarme. Autre exemple célèbre chez Beaumarchais, le monologue de Figaro dans [[livres/le-mariage-de-figaro-beaumarchais.html|Le Mariage de Figaro]] (V, 3).</p>"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Quelle est la différence entre une tirade et un monologue ?",
+    "r": "La tirade s’adresse à un autre personnage présent. Le monologue est dit par un personnage seul, ou qui se croit seul."
+   },
+   {
+    "q": "À quoi servent les didascalies ?",
+    "r": "À guider le jeu, le ton, les déplacements et le décor. Elles sont écrites pour les acteurs et le lecteur ; le spectateur en voit le résultat."
+   },
+   {
+    "q": "Quelles sont les trois unités ?",
+    "r": "L’unité d’action, l’unité de temps (une journée) et l’unité de lieu. Boileau les résume dans son Art poétique, en 1674."
+   },
+   {
+    "q": "Qu’est-ce que la double énonciation ?",
+    "r": "Au théâtre, toute parole a deux destinataires : le personnage à qui elle est dite et le public qui l’entend."
+   }
+  ]
+ },
+ {
+  "slug": "schema-narratif",
+  "court": "Schéma narratif et actantiel",
+  "title": "Schéma narratif : les 5 étapes, avec un exemple",
+  "description": "Le schéma narratif en 5 étapes : situation initiale, élément perturbateur, péripéties, résolution, situation finale. Exemple sur Cendrillon et schéma actantiel.",
+  "h1": "Schéma narratif : les 5 étapes",
+  "reponse": "Le schéma narratif décrit la construction d’un récit en cinq étapes : la situation initiale, l’élément perturbateur, les péripéties, l’élément de résolution et la situation finale. Il sert à résumer un conte, une nouvelle ou un roman sans se perdre dans les détails.",
+  "sections": [
+   {
+    "titre": "Les 5 étapes",
+    "html": "<div class=\"defile\"><table class=\"faits mots\"><tr><th scope=\"col\">Étape</th><th scope=\"col\">Question à se poser</th><th scope=\"col\">Indices</th></tr><tr><td>Situation initiale</td><td>Qui, où, quand, avant que tout change ?</td><td>imparfait, « il était une fois »</td></tr><tr><td>Élément perturbateur</td><td>Qu’est-ce qui rompt l’équilibre ?</td><td>passé simple, « un jour », « soudain »</td></tr><tr><td>Péripéties</td><td>Que se passe-t-il ensuite ?</td><td>actions, obstacles, rencontres</td></tr><tr><td>Élément de résolution</td><td>Qu’est-ce qui met fin au problème ?</td><td>« enfin », révélation, victoire, mort</td></tr><tr><td>Situation finale</td><td>Quel est le nouvel équilibre ?</td><td>retour au calme, bilan</td></tr></table></div>"
+   },
+   {
+    "titre": "Exemple : Cendrillon",
+    "html": "<p>Le conte de Perrault se trouve dans les [[livres/contes-de-ma-mere-loye-charles-perrault.html|Contes de ma mère l’Oye]].</p><ol><li><strong>Situation initiale</strong> : Cendrillon vit avec sa belle-mère et ses deux belles-sœurs, qui lui laissent tous les travaux de la maison.</li><li><strong>Élément perturbateur</strong> : le fils du roi donne un bal, et elle ne peut pas y aller.</li><li><strong>Péripéties</strong> : sa marraine, qui est fée, l’habille et change une citrouille en carrosse ; Cendrillon danse avec le prince, revient le lendemain, s’enfuit à minuit et perd une pantoufle.</li><li><strong>Élément de résolution</strong> : on essaie la pantoufle à toutes les jeunes filles ; elle va à Cendrillon.</li><li><strong>Situation finale</strong> : elle épouse le prince et pardonne à ses sœurs.</li></ol>"
+   },
+   {
+    "titre": "Le schéma actantiel",
+    "html": "<p>Le schéma narratif suit les étapes. Le schéma actantiel, lui, montre qui veut quoi et qui aide ou gêne.</p><div class=\"defile\"><table class=\"faits mots\"><tr><th scope=\"col\">Rôle</th><th scope=\"col\">Définition</th><th scope=\"col\">Dans Cendrillon</th></tr><tr><td>Sujet</td><td>Celui qui poursuit un but</td><td>Cendrillon</td></tr><tr><td>Objet</td><td>Ce qu’il recherche</td><td>aller au bal, puis être aimée</td></tr><tr><td>Destinateur</td><td>Ce qui le pousse à agir</td><td>le désir d’échapper à sa condition</td></tr><tr><td>Destinataire</td><td>Celui qui en profite</td><td>Cendrillon</td></tr><tr><td>Adjuvants</td><td>Ceux qui aident</td><td>la marraine, la pantoufle</td></tr><tr><td>Opposants</td><td>Ceux qui font obstacle</td><td>la belle-mère, les sœurs, minuit</td></tr></table></div>"
+   },
+   {
+    "titre": "Pour un roman, faut-il l’appliquer ?",
+    "html": "<p>Oui pour un résumé, avec prudence pour une analyse. Un roman contient plusieurs intrigues, et certains récits refusent le retour à l’équilibre. Dans [[livres/madame-bovary-gustave-flaubert.html|Madame Bovary]], la mort d’Emma n’arrange rien : la vie du bourg continue, et ce décalage fait partie du sens.</p><p>Certains textes commencent aussi au milieu de l’action (<em>in medias res</em>) ou racontent les faits dans le désordre. Remettez d’abord les événements dans l’ordre, puis cherchez les cinq étapes.</p>"
+   },
+   {
+    "titre": "S’en servir pour un résumé",
+    "html": "<ol><li>Écrivez une phrase par étape.</li><li>Développez seulement les péripéties qui changent la suite.</li><li>Reliez les phrases par des mots de cause et de temps.</li><li>Relisez : quelqu’un qui n’a pas lu le livre doit comprendre la fin.</li></ol><p>La suite de la méthode est sur la page [[methode/fiche-de-lecture.html|fiche de lecture]].</p>"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Quelles sont les 5 étapes du schéma narratif ?",
+    "r": "Situation initiale, élément perturbateur, péripéties, élément de résolution, situation finale."
+   },
+   {
+    "q": "Quelle est la différence entre schéma narratif et schéma actantiel ?",
+    "r": "Le premier découpe l’histoire dans le temps. Le second décrit les rôles des personnages et des forces en présence."
+   },
+   {
+    "q": "Où s’arrête la situation initiale ?",
+    "r": "Au premier événement qui change quelque chose. En français, c’est souvent là que l’imparfait laisse la place au passé simple."
+   }
+  ]
  }
 ]
