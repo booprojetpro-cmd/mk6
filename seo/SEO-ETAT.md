@@ -22,6 +22,7 @@ Plan, objectifs et calcul à rebours : [PLAN.md](PLAN.md). Règles des agents : 
 | 3a | 9ed89e76 | Titres, descriptions et premières réponses de toutes les pages livres refaits ; liens « livres proches » ; 24 fiches, 22 auteurs et 4 guides vérifiés en ligne, erreurs corrigées, sources citées ; L'Art de la guerre réécrit sur la traduction Amiot de 1772 ; durées audio mesurées sur les fichiers ; espace presse |
 | 3b | a8d0c349 | Cinq guides « quoi lire » (lectures cursives du bac 2027, temps de lecture avec calculateur, livres pour la seconde, classiques faciles, ordre des Zola) ; Germinal, Les Liaisons dangereuses ; 29 longueurs et 47 extraits corrigés |
 | 3c | f34de1e2 | 7 fiches complètes : Le Rouge et le Noir (224), Au Bonheur des Dames (307), Frankenstein (238), Les Hauts de Hurlevent (103), Apologie de Socrate (367), Dorian Gray (239), Le Tour du monde (166) ; 5 explications linéaires (Barbier, Figaro, Britannicus) ; listes « une soirée » et « moins de 100 pages » refaites ; vrai nombre de chapitres sur les pages livre ; faux noms (« Vous ») retirés des noms les plus cités |
+| Catalogue | 29/12/2026 | Livre 830 ajouté (Mein Kampf, document historique, édition en anglais avec avertissement) : 830 livres. Jamais suggéré sur les autres pages (`JAMAIS_PROPOSES` dans `outils/seo.py`) |
 
 Après la vague 3c : 2 213 pages générées, 2 233 URL dans les sitemaps, 51 œuvres avec fiche, 448 fichiers de contenu validés, 0 erreur, 1 avertissement (doublon Richesse des nations).
 

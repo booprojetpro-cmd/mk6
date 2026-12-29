@@ -165,7 +165,7 @@ def voisins(books, data):
         i, sc = b["id"], []
         for o in books:
             j = o["id"]
-            if j == i or o["author"] == b["author"] or slugify(o["title"]) == slugify(b["title"]) or o["lang"] != b["lang"]: continue
+            if j in JAMAIS_PROPOSES or j == i or o["author"] == b["author"] or slugify(o["title"]) == slugify(b["title"]) or o["lang"] != b["lang"]: continue
             s = sum(idf.get(x, 0) ** 2 for x in sac[i] & sac[j]) / (norme[i] * norme[j])
             if o["category"] == b["category"]: s += 0.22
             elif {o["category"], b["category"]} & JEUNES and not {o["category"], b["category"]} <= JEUNES: s -= 0.10
@@ -210,6 +210,7 @@ def faq_hub(b, d, subs, pct=None, contenu=None):
     return qa
 
 VOISINS = {}
+JAMAIS_PROPOSES = {830}   # au catalogue, mais jamais suggéré sur la page d'un autre livre
 LISTES = {}   # slug du livre -> [(chemin de la liste, titre)] : listes où figure le livre
 def lire_listes():
     """Relit les listes publiées pour relier chaque fiche aux listes qui la citent."""

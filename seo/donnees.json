@@ -51423,5 +51423,79 @@
 ],
 "langue": "fr",
 "source": "pdf-promet"
+},
+"830": {
+"mots": 270080,
+"pages": 1080,
+"lecture_min": 1174,
+"ecoute_min": 1801,
+"ecoute_reelle": false,
+"chapitres": 0,
+"phrases": 10293,
+"mots_par_phrase": 26.2,
+"indice": "Flesch",
+"lisibilite": 46,
+"niveau": "assez difficile",
+"vocabulaire_rare": [
+"racial",
+"cultural",
+"parliamentary",
+"collapse",
+"standpoint",
+"nationalist",
+"self-preservation",
+"federal",
+"phenomenon",
+"artistic",
+"psychological",
+"yearning",
+"fulfilment",
+"intellectuals",
+"ruthless"
+],
+"noms": [
+[
+"German",
+794
+],
+[
+"Germany",
+334
+],
+[
+"Jew",
+215
+],
+[
+"Jewish",
+148
+],
+[
+"War",
+140
+],
+[
+"Jews",
+122
+],
+[
+"France",
+103
+],
+[
+"Germans",
+102
+],
+[
+"Austria",
+98
+],
+[
+"Marxist",
+96
+]
+],
+"langue": "en",
+"source": "pdf-promet"
 }
 }
