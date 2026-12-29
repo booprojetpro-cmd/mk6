@@ -549,7 +549,7 @@
   {
    "titre": "Qu’est-ce que le bovarysme ?",
    "texte": [
-    "Le mot vient du roman, mais il ne s’y trouve pas. Il a été répandu par le philosophe Jules de Gaultier à la fin du dix-neuvième siècle, pour désigner le pouvoir de se concevoir autre que l’on est. Emma en est le modèle. Elle se voit en héroïne, en grande dame, en amante célèbre, et juge sa vie réelle depuis ces rôles.",
+    "Le mot vient du roman, mais il ne s’y trouve pas. Il a été répandu par le philosophe Jules de Gaultier à partir de 1892, pour désigner le pouvoir de se concevoir autre que l’on est. Emma en est le modèle. Elle se voit en héroïne, en grande dame, en amante célèbre, et juge sa vie réelle depuis ces rôles.",
     "Le chapitre 6 de la première partie donne l’origine du mal. Au couvent, Emma lit des romans prêtés en cachette par une vieille fille, puis Walter Scott, des keepsakes, des poèmes. Elle y cherche des émotions plutôt que des idées : elle est « de tempérament plus sentimentale qu’artiste, cherchant des émotions et non des paysages ». Même la religion lui plaît pour ses parfums et ses métaphores de fiancé céleste. Flaubert ne condamne pas la lecture. Il montre une lectrice qui prend les livres pour des promesses.",
     "Après s’être donnée à Rodolphe, elle se répète « J’ai un amant ! un amant ! » et se rappelle les héroïnes de ses livres. Elle jouit moins de l’homme que du rôle enfin obtenu. À l’opéra de Rouen, devant Lucie de Lammermoor, elle confond encore le ténor et son propre destin. Emma n’est pourtant pas seule dans ce cas. Homais se rêve savant, Léon poète, Binet artiste. Chacun s’imagine plus grand, mais elle seule en meurt."
    ],
@@ -795,7 +795,7 @@
    "Stendhal, Le Rouge et le Noir (1830) : Julien Sorel se construit lui aussi d’après des livres, mais il agit et réussit avant de tomber.",
    "Miguel de Cervantès, Don Quichotte (1605-1615) : l’ancêtre des lecteurs qui prennent les romans pour la vie.",
    "Guy de Maupassant, Une vie (1883) : une jeune fille sortie du couvent, un mariage normand et la perte des illusions.",
-   "Léon Tolstoï, Anna Karénine (1878) : une autre femme adultère que la société isole et qui se donne la mort."
+   "Léon Tolstoï, Anna Karénine (1877) : une autre femme adultère que la société isole et qui se donne la mort."
   ]
  },
  "quiz": [
@@ -947,7 +947,7 @@
   "intro": "Madame Bovary paraît au milieu du Second Empire, mais l’action se déroule un peu plus tôt, sous la monarchie de Juillet. Connaître la vie de Flaubert, ce décor politique et le procès de 1857 aide à comprendre pourquoi un sujet si ordinaire a fait tant de bruit.",
   "auteur": [
    "Gustave Flaubert naît à Rouen en 1821. Son père est chirurgien en chef de l’Hôtel-Dieu, et l’enfant grandit près de l’hôpital. On rattache souvent à cette origine son regard d’anatomiste. Le docteur Larivière, qui arrive trop tard au chevet d’Emma, passe pour un hommage à ce père.",
-   "Étudiant en droit sans goût, il est frappé en 1844 par une crise nerveuse qui interrompt ses études. Il se retire ensuite à Croisset, près de Rouen, au bord de la Seine, et se consacre à l’écriture. Il voyage en Orient avec Maxime Du Camp avant de commencer Madame Bovary en 1851.",
+   "Étudiant en droit sans goût, il est frappé en janvier 1844 par une crise nerveuse qui interrompt ses études. Il se retire ensuite à Croisset, près de Rouen, au bord de la Seine, et se consacre à l’écriture. Il voyage en Orient avec Maxime Du Camp de 1849 à 1851, puis commence Madame Bovary dès son retour, en 1851.",
    "La rédaction dure près de cinq ans. Ses lettres à Louise Colet racontent ce travail lent, les pages refaites, les phrases essayées à voix haute. Flaubert publie ensuite Salammbô, L’Éducation sentimentale et Trois contes. Il meurt à Croisset en 1880."
   ],
   "epoque": [
@@ -956,9 +956,35 @@
    "En littérature, le romantisme s’est usé en modes et en images. La génération suivante observe le réel de plus près. Flaubert appartient aux deux mondes : il a aimé le lyrisme et il s’en méfie. On a souvent rapproché son intrigue de l’histoire de Delphine Delamare, épouse d’un officier de santé normand, sans que le roman s’y réduise."
   ],
   "reception": [
-   "Le texte paraît d’abord dans la Revue de Paris, à la fin de 1856, avec des coupures demandées par la revue. Le pouvoir poursuit l’auteur, le directeur et l’imprimeur pour outrage à la morale publique et religieuse. Le procureur Ernest Pinard dénonce la peinture séduisante de l’adultère.",
-   "L’avocat Jules Sénard défend un livre qui, selon lui, inspire l’horreur du vice. Flaubert est acquitté au début de 1857, et le volume sort au printemps avec une dédicace à son défenseur. La même année, Baudelaire est condamné pour Les Fleurs du mal. Il consacre aussi un article admiratif au roman.",
-   "Le scandale aide le succès, mais la gloire vient surtout des écrivains. Maupassant et Zola reconnaissent en Flaubert un maître. Au vingtième siècle, on admire l’effacement du narrateur et le travail de la phrase. Le nom de l’héroïne est passé dans la langue avec le bovarysme, et le roman a été adapté plusieurs fois au cinéma."
+   "Le texte paraît d’abord dans la Revue de Paris, du 1er octobre au 15 décembre 1856, avec des coupures demandées par la revue. Le pouvoir poursuit l’auteur, le gérant de la revue et l’imprimeur pour outrage à la morale publique et religieuse. Le procureur Ernest Pinard dénonce la peinture séduisante de l’adultère.",
+   "L’avocat Jules Sénard défend un livre qui, selon lui, inspire l’horreur du vice. Flaubert est acquitté le 7 février 1857, et le volume sort en avril chez Michel Lévy avec une dédicace à son défenseur. La même année, Baudelaire est condamné pour Les Fleurs du mal. Il consacre aussi un article admiratif au roman, dans L’Artiste du 18 octobre 1857.",
+   "Le procès assure le succès du livre. Maupassant et Zola reconnaissent en Flaubert un maître. Au vingtième siècle, on admire l’effacement du narrateur et le travail de la phrase. Le nom de l’héroïne est passé dans la langue avec le bovarysme, et le roman a été adapté plusieurs fois au cinéma, notamment par Jean Renoir en 1934, Vincente Minnelli en 1949 et Claude Chabrol en 1991."
+  ],
+  "sources": [
+   {
+    "titre": "Larousse, Madame Bovary",
+    "url": "https://www.larousse.fr/encyclopedie/oeuvre/Madame_Bovary/130985"
+   },
+   {
+    "titre": "Larousse, Gustave Flaubert",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Gustave_Flaubert/119630"
+   },
+   {
+    "titre": "Fondation Napoléon, Le procès Flaubert, janvier 1857",
+    "url": "https://www.napoleon.org/histoire-des-2-empires/dossiers-thematiques/le-proces-flaubert-janvier-1857/"
+   },
+   {
+    "titre": "Centre Gustave Flaubert (université de Rouen), Flaubert au scalpel",
+    "url": "https://flaubert.univ-rouen.fr/labo-flaubert/revue-flaubert/revue-flaubert-n12-2012/flaubert-au-scalpel/"
+   },
+   {
+    "titre": "Académie royale de langue et de littérature françaises de Belgique, sur la formule Madame Bovary, c’est moi",
+    "url": "https://www.arllfb.be/ebibliotheque/impromptus/impromptu025.pdf"
+   },
+   {
+    "titre": "Wikipédia, Madame Bovary (sources et adaptations)",
+    "url": "https://fr.wikipedia.org/wiki/Madame_Bovary"
+   }
   ]
  },
  "faq_pages": {
@@ -1019,7 +1045,7 @@
    },
    {
     "q": "Flaubert a-t-il dit que Madame Bovary, c’était lui ?",
-    "r": "La formule lui est attribuée partout, mais on ne la trouve pas dans ses écrits. Elle repose sur un témoignage indirect et tardif. Dans ses lettres, il affirme plutôt n’avoir rien mis de sa vie dans ce livre. Il vaut donc mieux la citer avec prudence dans un devoir."
+    "r": "La formule lui est attribuée partout, mais on ne la trouve pas dans ses écrits. Elle apparaît en 1909 chez le critique René Descharmes, qui la tient d’un témoignage indirect. Dans une lettre de 1857, Flaubert affirme au contraire n’avoir rien mis de sa vie dans ce livre. Il vaut donc mieux la citer avec prudence dans un devoir."
    }
   ],
   "citations": [

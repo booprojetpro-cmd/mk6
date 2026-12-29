@@ -832,19 +832,45 @@
  "contexte": {
   "intro": "Alice au pays des merveilles paraît à Londres en 1865, sous le titre Alice’s Adventures in Wonderland, avec des illustrations de John Tenniel.",
   "auteur": [
-   "Lewis Carroll est le nom de plume de Charles Lutwidge Dodgson, né en 1832 et mort en 1898. Il enseigne les mathématiques à Christ Church, un collège de l’université d’Oxford, et publie sous son vrai nom des ouvrages de mathématiques et de logique. Il est aussi photographe amateur. Ce goût du raisonnement se retrouve dans les dialogues d’Alice, où l’on démontre rigoureusement des choses impossibles.",
+   "Lewis Carroll est le nom de plume de Charles Lutwidge Dodgson, né en 1832 et mort en 1898. Il enseigne les mathématiques à Christ Church, un collège de l’université d’Oxford, et publie aussi des ouvrages de mathématiques et de logique. Certains, comme Symbolic Logic (1896), sont signés Lewis Carroll. Il est aussi photographe amateur. Ce goût du raisonnement se retrouve dans les dialogues d’Alice, où l’on démontre rigoureusement des choses impossibles.",
    "Le livre est né d’une histoire improvisée en juillet 1862, pendant une promenade en barque, pour les trois filles du doyen de Christ Church : Lorina, Alice et Edith Liddell. Alice Liddell demanda qu’elle soit écrite, et Carroll lui offrit d’abord un manuscrit illustré de sa main. Le poème placé en tête du volume évoque cette scène : une barque, trois enfants qui réclament un conte et une dédicace à la « Douce Alice ». Le Loir y fait sans doute allusion avec ses trois petites sœurs : le nom de Lacie est une anagramme d’Alice.",
    "Carroll donne une suite à son livre, De l’autre côté du miroir, publiée à la fin de 1871. Il écrit aussi un long poème absurde, La Chasse au Snark (1876)."
   ],
   "epoque": [
    "Le livre appartient à l’Angleterre de la reine Victoria. Alice est une petite fille de milieu aisé : elle a des leçons, apprend des poèmes par cœur, connaît la révérence et prend le thé. Une grande partie de la littérature enfantine se veut alors instructive et morale. Carroll en reprend les ingrédients, récitations, conseils de prudence et maximes, pour les faire dérailler.",
    "Son humour s’inscrit dans la tradition anglaise du nonsense, illustrée avant lui par les poèmes d’Edward Lear et par les comptines populaires. La Reine de Cœur et le vol des tartes viennent justement d’une comptine.",
-   "L’édition lue ici est une traduction française ancienne, dont elle ne nomme pas l’auteur ; une note liminaire remercie seulement « le Traducteur ». La première traduction française, due à Henri Bué, date de 1869. Le texte français adapte les jeux de mots et remplace les poèmes anglais parodiés par des airs et des fables connus en France."
+   "L’édition lue ici donne la traduction d’Henri Bué (1843-1929), parue en 1869 : c’est la première en français. Une note, au début du livre, remercie « le Traducteur ». Le texte français adapte les jeux de mots et remplace les poèmes anglais parodiés par des airs et des fables connus en France."
   ],
   "reception": [
-   "Le livre trouve vite son public, et sa suite confirme ce succès. Il est aujourd’hui traduit dans un très grand nombre de langues. Les dessins de Tenniel ont fixé l’apparence des personnages.",
-   "Au vingtième siècle, les surréalistes y reconnaissent leur goût du rêve : André Breton fait figurer Carroll dans son Anthologie de l’humour noir, et Louis Aragon traduit La Chasse au Snark. Des philosophes s’y intéressent aussi, comme Gilles Deleuze dans Logique du sens (1969), qui étudie ses paradoxes.",
+   "Le livre n’a jamais cessé d’être réédité et il est traduit en plus de 170 langues. Il a aussi donné lieu à de nombreuses adaptations. Les dessins de Tenniel accompagnent le texte depuis la première édition.",
+   "Au vingtième siècle, les surréalistes y reconnaissent leur goût du rêve : André Breton fait figurer Carroll dans son Anthologie de l’humour noir, et Louis Aragon traduit La Chasse au Snark en 1929. Des philosophes s’y intéressent aussi, comme Gilles Deleuze dans Logique du sens (1969), qui étudie ses paradoxes.",
    "Le cinéma a rendu l’histoire familière à ceux qui ne l’ont pas lue. Le dessin animé de Walt Disney (1951) mêle les deux livres d’Alice ; le film de Tim Burton (2010) imagine le retour d’une Alice adulte. Certains personnages de ces films ne figurent donc pas dans le texte de 1865."
+  ],
+  "sources": [
+   {
+    "titre": "Universalis, fiche de lecture : Alice au pays des merveilles",
+    "url": "https://www.universalis.fr/encyclopedie/alice-au-pays-des-merveilles/"
+   },
+   {
+    "titre": "Wikisource, Alice au pays des merveilles, traduction d’Henri Bué, 1869",
+    "url": "https://fr.wikisource.org/wiki/Alice_au_pays_des_merveilles"
+   },
+   {
+    "titre": "Wikisource, Henri Bué (1843-1929)",
+    "url": "https://fr.wikisource.org/wiki/Auteur:Henri_Bu%C3%A9"
+   },
+   {
+    "titre": "Projet Gutenberg, Lewis Carroll, Symbolic Logic, 1896 (en anglais)",
+    "url": "https://www.gutenberg.org/files/28696/28696-h/28696-h.htm"
+   },
+   {
+    "titre": "Wikipédia, Alice’s Adventures in Wonderland (traductions et réception, en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Alice%27s_Adventures_in_Wonderland"
+   },
+   {
+    "titre": "Wikipédia, Alice Liddell (promenade de 1862 et manuscrit)",
+    "url": "https://fr.wikipedia.org/wiki/Alice_Liddell"
+   }
   ]
  },
  "faq_pages": {

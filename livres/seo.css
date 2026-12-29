@@ -94,3 +94,7 @@ ol.lignes li.loc{list-style:none;font:600 13px system-ui,sans-serif;letter-spaci
 /* v4 : tableaux de texte, les mots de la première colonne restent entiers */
 .faits.mots td,.faits.mots th{overflow-wrap:normal}.faits.mots td:first-child{min-width:7.5em}.faits.mots td:nth-child(n+2){min-width:9em}
 .suite span{flex:1}
+/* v5 : fiche livre, résumé court en tête */
+h2.quoi{font-size:clamp(20px,2.6vw,26px);margin:22px 0 8px}.fiche .reponse{font-size:18px;margin:0 0 10px}
+.note strong{color:#ddd}
+.fiche .auteur+.reponse{margin-top:14px}

@@ -57,7 +57,7 @@ def generate(books, data, contenus, textes, reg):
             toc = '<nav class="toc" aria-label="Sommaire"><h2>Sommaire</h2><ol>' + "".join(f'<li><a href="#s{k+1}">{E(s["titre"])}</a></li>' for k, s in enumerate(g["sections"])) + "</ol></nav>\n"
             k = iter(range(1, 99))
             corps = re.sub(r"<section>", lambda m: f'<section id="s{next(k)}">', corps)
-            return h + toc + corps + fh + nav_methode(p, G, f"methode/{g['slug']}.html")
+            return h + toc + corps + fh + PC.sources_html(g.get("sources"), "Règles d’examen, dates et définitions vérifiées dans :") + nav_methode(p, G, f"methode/{g['slug']}.html")
         u = f"{SITE}/methode/{g['slug']}.html"
         PS.simple_page(f"methode/{g['slug']}.html", g["title"], g["description"], g["h1"], body, reg, MID, [cours_ld(g["h1"], g["description"], u), fl])
     # ---------- figures de style ----------

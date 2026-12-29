@@ -62,7 +62,7 @@ def generate(books, data, pct, contenus, textes, cats, auths, cat_slug, auth_slu
                     b, d = byid[ref], data.get(ref, {})
                     cell = f'{nb(d["mots"])} mots · {duree(d["lecture_min"])}' if d else "—"
                     tot += d.get("lecture_min", 0)
-                    sur = f'<a href="{p.rel("livres/" + b["slug"] + ".html")}">Fiche, texte intégral' + (" et livre audio" if b["audio"] else "") + "</a>"
+                    sur = f'<a href="{p.rel("livres/" + b["slug"] + ".html")}">Fiche gratuite, texte dans l’application' + (" et livre audio" if b["audio"] else "") + "</a>"
                 elif isinstance(ref, str):
                     cell, sur = "—", (f'<a href="{p.rel(ref)}">Fiches et texte (Wikisource)</a>' if os.path.exists(os.path.join(ROOT, ref)) else "fiches en préparation")
                 else:
@@ -260,18 +260,20 @@ span{{color:#aaa;font-size:13px}}audio{{width:100%;margin-top:8px;height:36px}}a
 <div class="s">Livre audio gratuit · <a href="{hub}?src=embed" target="_blank" rel="noopener">Éditions Promet</a></div></div></div></body></html>
 '''
 
+DROITS_A_VERIFIER = {2, 30, 41}   # texte ou traduction dont les droits ne sont pas établis : pas proposés aux enseignants
 def ressources(books, reg):
     al = sorted([b for b in books if b["audio"] and b.get("audio_url")], key=lambda b: b["title"])
     os.makedirs(os.path.join(ROOT, "embed"), exist_ok=True)
-    for b in al:
+    for b in al:   # tous les lecteurs déjà publiés restent en ligne
         open(os.path.join(ROOT, "embed", f"audio-{b['slug']}.html"), "w", encoding="utf-8").write(embed_html(b))
+    al = [b for b in al if b["id"] not in DROITS_A_VERIFIER]
     def body(p):
-        h = ('<p class="reponse">Professeurs, professeurs documentalistes et bibliothécaires : nos livres audio de classiques du domaine public sont gratuits '
+        h = ('<p class="reponse">Professeurs, professeurs documentalistes et bibliothécaires : ces livres audio de classiques s’écoutent gratuitement, sans inscription, '
              f'et peuvent être intégrés dans un ENT, un blog de classe, un Padlet ou le portail du CDI. Il suffit de copier le code du lecteur ci-dessous. {len(al)} titres sont disponibles.</p>\n'
              '<section><h2>Comment intégrer un livre audio ?</h2><ol class="puces"><li>Choisissez le titre dans la liste.</li>'
              '<li>Copiez le code (une balise <code>iframe</code>) et collez-le dans votre page, en mode HTML.</li>'
              '<li>Le lecteur affiche la couverture, le titre et un bouton lecture. Il ne contient ni publicité ni cookie.</li></ol>'
-             '<p>Les textes intégraux de ces œuvres se lisent aussi en ligne, et chaque œuvre a une fiche gratuite (résumé, chiffres, et pour les œuvres du bac : analyses, citations vérifiées et quiz).</p></section>\n'
+             '<p>Les voix sont des voix de synthèse, et chaque œuvre a une fiche gratuite (résumé court, chiffres, et pour les œuvres du bac : analyses, citations vérifiées et quiz). Le texte intégral se lit dans l’application PROMET : un livre par mois avec le compte gratuit, 2,99 € à l’unité, ou avec un pass.</p></section>\n'
              '<section><h2>Les livres audio à intégrer</h2>\n')
         for b in al:
             code = f'<iframe src="{SITE}/embed/audio-{b["slug"]}.html" width="100%" height="110" style="border:0;max-width:560px" title="{E(b["title"])}, livre audio" loading="lazy"></iframe>'
@@ -334,7 +336,7 @@ def sitemaps_robots_llms(books, reg, lastmod):
     n_fiches = len(entries["fiches"])
     al = [b for b in books if b["audio"]]
     L = [f"# Éditions Promet", "",
-         f"> Éditeur numérique français de classiques du domaine public : {len(books)} œuvres à lire en ligne et {len(al)} livres audio dans l’application PROMET (editionspromet.fr). "
+         f"> Éditeur numérique français de livres classiques : {len(books)} œuvres à lire en ligne et {len(al)} livres audio dans l’application PROMET (editionspromet.fr). "
          "Chaque œuvre a une fiche gratuite avec des données mesurées sur le texte intégral (nombre de mots, temps de lecture, lisibilité Kandel-Moles) ; "
          "les œuvres les plus étudiées ont des résumés, analyses, personnages, citations vérifiées mot pour mot et fiches pour le bac de français.", "",
          "Méthode : fiches rédigées avec assistance IA à partir du texte original, citations contrôlées automatiquement. Voir la charte éditoriale.", "",

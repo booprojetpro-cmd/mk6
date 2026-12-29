@@ -393,7 +393,7 @@
   {
    "nom": "Brid’oison",
    "role": "don Gusman, lieutenant du siège, juge",
-   "description": "Don Gusman Brid’oison est le magistrat qui assiste le Comte. Il bégaie, ne comprend pas les affaires qu’on lui expose et ne jure que par la forme. Il a acheté sa charge et l’avoue sans gêne. Son nom rappelle le juge Bridoye de Rabelais, et son prénom évoque Goëzman, le conseiller contre lequel Beaumarchais avait plaidé en 1773 et 1774. Il lui arrive de dire, par bêtise, des vérités profondes : on est toujours l’enfant de quelqu’un. C’est lui qui, au dernier couplet, tire la morale souriante de la pièce.",
+   "description": "Don Gusman Brid’oison est le magistrat qui assiste le Comte. Il bégaie, ne comprend pas les affaires qu’on lui expose et ne jure que par la forme. Il a acheté sa charge et l’avoue sans gêne. Son nom rappelle le juge Bridoye de Rabelais, et son prénom évoque Goëzman, le conseiller que Beaumarchais avait attaqué dans ses Mémoires en 1773 et 1774. Il lui arrive de dire, par bêtise, des vérités profondes : on est toujours l’enfant de quelqu’un. C’est lui qui, au dernier couplet, tire la morale souriante de la pièce.",
    "citation": "Est-ce que j’ai a-acheté ma charge pour autre chose ?",
    "citation_source": "Acte III, scène 12"
   },
@@ -1021,13 +1021,39 @@
   ],
   "epoque": [
    "La pièce appartient au siècle des Lumières, qui soumet à l’examen les institutions, les croyances et les privilèges. Voltaire et Rousseau sont morts en 1778. La noblesse conserve ses droits et l’accès aux grandes places, alors que la bourgeoisie s’enrichit et s’instruit. Le monologue de Figaro donne une voix à cette tension.",
-   "Tout texte imprimé ou joué passe alors devant des censeurs. C’est pourquoi l’action est placée en Espagne : le décor éloigne en apparence la critique. Quant au droit du seigneur, il n’est plus une pratique au dix-huitième siècle, et les historiens doutent qu’il ait existé sous la forme que lui donne la légende. Beaumarchais s’en sert comme d’un symbole de l’abus de pouvoir.",
+   "Tout texte imprimé ou joué passe alors devant des censeurs. C’est pourquoi l’action est placée en Espagne : le décor éloigne en apparence la critique. Quant au droit du seigneur, il n’est plus une pratique au dix-huitième siècle, et les historiens y voient aujourd’hui une légende. Beaumarchais s’en sert comme d’un symbole de l’abus de pouvoir.",
    "Dans sa préface, il explique que le prince de Conti l’avait mis au défi de montrer sur scène la famille de Figaro. Il dit avoir gardé la pièce cinq ans en portefeuille, puis lutté quatre ans pour la faire jouer, devant cinq ou six censeurs au lieu d’un seul. Il indique aussi que le titre aurait pu être l’Époux suborneur."
   ],
   "reception": [
-   "Louis XVI s’oppose d’abord à la représentation. Après des lectures dans les salons et une représentation privée en 1783, la pièce est enfin créée le 27 avril 1784 par les Comédiens-Français. Le succès est immense, et le public se presse à l’entrée du théâtre. Le texte paraît en 1785, précédé de la longue préface où Beaumarchais répond à ses adversaires.",
-   "En 1786, Mozart en tire à Vienne un opéra, Les Noces de Figaro, sur un livret de Lorenzo Da Ponte. L’opéra atténue la satire politique et développe les sentiments ; il a beaucoup contribué à la renommée de l’histoire hors de France.",
-   "La pièce a ensuite été lue comme un signe avant-coureur de la Révolution. Le quotidien Le Figaro lui doit son nom et sa devise. Elle reste au répertoire de la Comédie-Française et compte parmi les comédies du dix-huitième siècle les plus étudiées en classe."
+   "Louis XVI s’oppose d’abord à la représentation. Après des lectures dans les salons et une représentation privée en 1783, la pièce est enfin créée le 27 avril 1784 par les Comédiens-Français. Le succès est immense : la pièce est jouée 73 fois au cours de la seule saison 1784-1785. Le texte paraît en 1785, précédé de la longue préface où Beaumarchais répond à ses adversaires.",
+   "En 1786, Mozart en tire à Vienne un opéra, Les Noces de Figaro, sur un livret de Lorenzo Da Ponte. Da Ponte retire du texte les références politiques de la comédie.",
+   "La pièce a ensuite été lue comme un signe avant-coureur de la Révolution. Le quotidien Le Figaro lui doit son nom et sa devise. La Comédie-Française l’a encore montée en 2007, dans une mise en scène de Christophe Rauck."
+  ],
+  "sources": [
+   {
+    "titre": "Encyclopædia Universalis, Le Mariage de Figaro, fiche de lecture",
+    "url": "https://www.universalis.fr/encyclopedie/le-mariage-de-figaro/"
+   },
+   {
+    "titre": "Wikipédia, Le Mariage de Figaro",
+    "url": "https://fr.wikipedia.org/wiki/Le_Mariage_de_Figaro"
+   },
+   {
+    "titre": "Wikipédia, Pierre-Augustin Caron de Beaumarchais",
+    "url": "https://fr.wikipedia.org/wiki/Pierre-Augustin_Caron_de_Beaumarchais"
+   },
+   {
+    "titre": "Wikipédia, Les Noces de Figaro",
+    "url": "https://fr.wikipedia.org/wiki/Les_Noces_de_Figaro"
+   },
+   {
+    "titre": "Wikipédia, Droit de cuissage",
+    "url": "https://fr.wikipedia.org/wiki/Droit_de_cuissage"
+   },
+   {
+    "titre": "Wikipédia, Le Figaro",
+    "url": "https://fr.wikipedia.org/wiki/Le_Figaro"
+   }
   ]
  },
  "faq_pages": {

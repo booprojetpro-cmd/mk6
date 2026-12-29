@@ -651,7 +651,7 @@
   }
  ],
  "fiche_bac": {
-  "intro": "Le Père Goriot est l’un des romans les plus étudiés de Balzac, au lycée en France comme en deuxième année du baccalauréat au Maroc. Voici de quoi construire une dissertation ou préparer l’entretien oral : des problématiques, trois axes et des exemples précis.",
+  "intro": "Le Père Goriot s’étudie au lycée en France, et il figure au programme de français de la deuxième année du baccalauréat au Maroc. Voici de quoi construire une dissertation ou préparer l’entretien oral : des problématiques, trois axes et des exemples précis.",
   "problematiques": [
    "Goriot est-il la victime de ses filles ou de sa propre passion ?",
    "Comment le parcours de Rastignac révèle-t-il les lois de la société parisienne ?",
@@ -846,7 +846,7 @@
   }
  ],
  "contexte": {
-  "intro": "Balzac date la fin de son roman de Saché, en Touraine, en septembre 1834. Le livre paraît dans la Revue de Paris à partir de décembre 1834, puis en volume en 1835.",
+  "intro": "Balzac date la fin de son roman de Saché, en Touraine, en septembre 1834. Le livre paraît dans la Revue de Paris du 14 décembre 1834 au 1er février 1835, puis en volume en mars 1835, chez Werdet.",
   "auteur": [
    "Honoré de Balzac naît à Tours en 1799 et meurt à Paris en 1850. Il étudie le droit, travaille chez des hommes de loi, puis se lance dans l’imprimerie et l’édition. Ces affaires échouent et le laissent endetté pour longtemps. Il connaît donc de près les billets, les usuriers et les créanciers qui peuplent Le Père Goriot.",
    "Il s’impose vers 1830 avec Les Chouans (1829) et La Peau de chagrin (1831), où Rastignac apparaît déjà, plus âgé. En 1842, il donne à l’ensemble de ses romans le titre de La Comédie humaine : il veut y décrire toute la société française de son temps.",
@@ -855,12 +855,30 @@
   "epoque": [
    "L’action se passe sous la Restauration, pendant le règne de Louis XVIII. La noblesse a retrouvé son prestige, et le faubourg Saint-Germain donne le ton. Mais la banque et les affaires ont pris la puissance réelle. Les deux filles de Goriot ont épousé ces deux mondes : un comte et un banquier.",
    "Le passé proche pèse sur chacun. Goriot a fait fortune pendant la disette révolutionnaire ; sa qualité d’ancien président de section gêne ses gendres après le retour des Bourbons. Napoléon reste le modèle des jeunes gens pressés, bien que les carrières rapides de l’Empire soient fermées.",
-   "Balzac écrit quinze ans après la date de l’action, sous la monarchie de Juillet. Il s’intéresse à la science de son temps : il dédie le livre au naturaliste Geoffroy Saint-Hilaire et décrit les hommes selon leur milieu, comme on classe des espèces."
+   "Balzac écrit quinze ans après la date de l’action, sous la monarchie de Juillet. Il s’intéresse à la science de son temps : il ajoute plus tard une dédicace au naturaliste Geoffroy Saint-Hilaire et décrit les hommes selon leur milieu, comme on classe des espèces."
   ],
   "reception": [
-   "Le roman trouve vite des lecteurs, tandis qu’une partie de la critique lui reproche l’immoralité de ses femmes et la noirceur de son tableau. Balzac répond à ces reproches dans ses préfaces.",
-   "Il est devenu l’un des titres les plus lus de La Comédie humaine. Le nom de Rastignac est passé dans la langue courante : on dit un Rastignac pour désigner un jeune ambitieux prêt à tout pour réussir. Le livre a été plusieurs fois adapté au cinéma et à la télévision.",
+   "Le succès est rapide : une deuxième édition paraît dès mai 1835. Le 6 avril 1835, deux théâtres parisiens, le Vaudeville et les Variétés, jouent le même soir une pièce tirée du roman. Balzac accompagne le livre d’une préface en mars, puis d’une seconde en mai.",
+   "Quarante-huit personnages du roman se retrouvent dans d’autres livres de La Comédie humaine. Le nom de Rastignac est passé dans la langue courante : on dit un Rastignac pour désigner un jeune ambitieux prêt à tout pour réussir. Le livre a été adapté au cinéma, par Jacques de Baroncelli en 1921 et Robert Vernay en 1945, puis à la télévision, notamment par Guy Jorré en 1972.",
    "Le texte a connu plusieurs états du vivant de Balzac. La dernière phrase varie ainsi selon les éditions : beaucoup présentent le dîner chez Delphine comme le premier acte du défi lancé à la société, alors que celle que nous suivons mentionne simplement le retour à pied rue d’Artois."
+  ],
+  "sources": [
+   {
+    "titre": "Maison de Balzac, notice du Père Goriot par Stéphane Vachon",
+    "url": "https://www.maisondebalzac.paris.fr/vocabulaire/furne/notices/pere_goriot.htm"
+   },
+   {
+    "titre": "Larousse, Honoré de Balzac",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Honor%C3%A9_de_Balzac/107350"
+   },
+   {
+    "titre": "Larousse, Eugène de Rastignac",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Eug%C3%A8ne_de_Rastignac/140379"
+   },
+   {
+    "titre": "Wikipédia, Le Père Goriot (publication et adaptations)",
+    "url": "https://fr.wikipedia.org/wiki/Le_P%C3%A8re_Goriot"
+   }
   ]
  },
  "faq_pages": {

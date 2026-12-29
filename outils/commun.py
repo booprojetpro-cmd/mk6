@@ -133,7 +133,7 @@ class Page:
 <script src="{r('visites.js')}" defer></script>
 </head>
 <body>
-<header class="haut"><div class="cadre"><a class="logo" href="{r('index.html')}" aria-label="Éditions Promet, accueil"><img src="{r('assets/promet.png')}" alt="PROMET" width="158" height="53"></a>
+<header class="haut"><div class="cadre"><a class="logo" href="{r('index.html')}" aria-label="Éditions Promet, accueil"><img src="{r('assets/promet-316.webp')}" alt="PROMET" width="158" height="53"></a>
 <nav aria-label="Navigation"><a href="{r('livres/index.html')}">Tous les livres</a><a href="{r('bac-francais-2027.html')}">Bac de français</a><a href="{r('fiches-de-lecture.html')}">Fiches de lecture</a><a href="{r('livres/livres-audio.html')}">Livres audio</a><a class="bt" href="{r('app.html')}?src=seo">Ouvrir PROMET</a></nav></div></header>
 <main class="cadre">
 '''
@@ -199,6 +199,8 @@ VOYELLES = "AEIOUYÉÈÊÂÎÔÛaeiouyéèêâîôûhH"
 H_MUET = ("Honoré", "Henri", "Henry", "Hector", "Homère", "Horace", "Hérodote", "Hippolyte", "Hermès", "Hésiode", "Hélène", "Hégésippe")
 def de(a):
     """« de Voltaire », « d’Étienne de La Boétie »."""
+    if a.startswith(("Comtesse ", "Marquise ", "Baronne ")): return "de la " + a[0].lower() + a[1:]
+    if a.startswith(("Marquis ", "Comte ", "Duc ", "Baron ", "Général ", "Cardinal ")): return "du " + a[0].lower() + a[1:]
     return ("d’" if a[:1] in VOYELLES[:-2] or a.startswith(H_MUET) else "de ") + a
 
 def de_titre(t):
@@ -209,6 +211,8 @@ def de_titre(t):
 
 def nom_court(auteur):
     """Nom pour les titres : « Jean de La Fontaine » -> « La Fontaine », « Alfred de Musset » -> « Musset »."""
+    if auteur in ("Anatole France", "Comtesse de Ségur", "Alexandre Dumas", "Alexandre Dumas fils", "Saint Augustin", "Jules César", "Marc Aurèle", "Marco Polo"): return auteur
+    if auteur.endswith((" aîné", " fils", " père", " jeune")): return " ".join(auteur.split()[-2:])
     m = re.search(r"\b((?:La|Le|Du|Des|De) [A-ZÉ][\w’'-]+)$", auteur)
     return m.group(1) if m else auteur.split()[-1]
 

@@ -2,7 +2,7 @@
  "id": 184,
  "titre_court": "Hamlet",
  "genre": "tragédie en cinq actes",
- "date": "1603",
+ "date": "vers 1600 (première édition : 1603)",
  "reponse_directe": "Hamlet est une tragédie de William Shakespeare, écrite vers 1600 et publiée en 1603. À Elseneur, le spectre du roi de Danemark apprend à son fils Hamlet qu’il a été empoisonné par son frère Claudius, devenu roi et époux de la reine. Hamlet doit le venger ; il feint la folie, doute, tarde, et meurt en tuant l’assassin.",
  "resume_court": "Un prince en deuil reçoit d’un fantôme l’ordre de tuer son oncle. Pour cacher son projet, il joue les fous ; pour vérifier le crime, il fait représenter devant la cour une pièce qui le reproduit. Mais il épargne le roi en prière et tue par erreur Polonius. Ophélia, fille du mort, perd la raison et se noie. Son frère Laërtes accepte alors un duel truqué, où une épée et une coupe empoisonnées tuent presque toute la famille royale.",
  "resume": [
@@ -348,7 +348,7 @@
   {
    "titre": "Comment la psychanalyse interprète-t-elle Hamlet ?",
    "texte": [
-    "Sigmund Freud évoque la pièce dans L’Interprétation du rêve (1900). Sa question est celle de tout lecteur : pourquoi Hamlet peut-il tuer Polonius et envoyer deux courtisans à la mort, mais pas son oncle ? Sa réponse rapproche Hamlet d’Œdipe. Claudius a fait ce que l’enfant aurait autrefois désiré : écarter le père et prendre sa place auprès de la mère. Punir cet homme reviendrait à se punir soi-même. Ernest Jones, disciple de Freud, a développé cette lecture dans Hamlet et Œdipe.",
+    "Sigmund Freud évoque la pièce dans L’Interprétation du rêve (1900). Sa question est celle de tout lecteur : pourquoi Hamlet peut-il tuer Polonius et envoyer deux courtisans à la mort, mais pas son oncle ? Sa réponse rapproche Hamlet d’Œdipe. Claudius a fait ce que l’enfant aurait autrefois désiré : écarter le père et prendre sa place auprès de la mère. Punir cet homme reviendrait à se punir soi-même. Ernest Jones, disciple de Freud, a développé cette lecture dans un article de 1910, puis dans son livre Hamlet et Œdipe (1949).",
     "Certains passages la rendent parlante. Le premier monologue s’attarde moins sur le mort que sur le lit de la mère. Dans la chambre de Gertrude, Hamlet s’obsède de sa vie conjugale, au point que le fantôme doit revenir lui rappeler son but, presque effacé. Et il ne tue le roi qu’après la mort de la reine.",
     "Cette lecture a ses limites. Hamlet est un personnage, non un patient : il n’a pas d’enfance en dehors du texte. D’autres explications suffisent à rendre compte du retard, comme la peur d’un démon, le souci du salut ou le dégoût du monde. En dissertation, on peut donc présenter l’interprétation psychanalytique comme une hypothèse, à confronter à des répliques précises, et non comme la clé unique de la pièce."
    ],
@@ -877,9 +877,35 @@
    "Le doute de Hamlet appartient aussi à son temps. La Réforme a divisé l’Europe sur le sort des morts : pour les catholiques, une âme du purgatoire peut demander de l’aide ; pour les protestants, une apparition risque d’être une ruse du diable. Or le prince étudie à Wittenberg, la ville de Luther, et rencontre un père qui décrit des flammes purificatrices."
   ],
   "reception": [
-   "En France, la pièce a longtemps choqué par son mélange de fossoyeurs et de princes. Voltaire reconnaissait du génie à Shakespeare, mais jugeait la pièce barbare. En 1769, Ducis en fit jouer une adaptation très assagie, conforme au goût classique. Les romantiques, au contraire, y virent un modèle : Delacroix consacra à Hamlet une série de lithographies, et l’on rapproche souvent de lui le Lorenzaccio de Musset.",
-   "La traduction de l’édition est une traduction en prose du XIXe siècle, issue des œuvres de Shakespeare publiées sous la direction de François Guizot. Sa notice reproche à la pièce des défauts de goût, mais y reconnaît la peinture d’une grande maladie de l’âme. Ses choix diffèrent parfois des formules devenues proverbiales, ce qui explique l’écart avec les citations que vous connaissez.",
+   "En France, la pièce a longtemps choqué par son mélange de fossoyeurs et de princes. En 1748, dans la préface de Sémiramis, Voltaire y reconnaissait des traits de génie, mais jugeait la pièce barbare. En 1769, Ducis en fit jouer une adaptation très assagie, conforme au goût classique. Les romantiques, au contraire, y virent un modèle : Delacroix consacra à Hamlet seize lithographies, dessinées entre 1834 et 1843, et l’on rapproche souvent de lui le Lorenzaccio de Musset.",
+   "La traduction de l’édition, en prose, est celle de François Guizot (1787-1874), parue au XIXe siècle dans les Œuvres complètes de Shakespeare. Sa notice reproche à la pièce des défauts de goût, mais y reconnaît la peinture d’une grande maladie de l’âme. Ses choix diffèrent parfois des formules devenues proverbiales, ce qui explique l’écart avec les citations que vous connaissez.",
    "Au XXe siècle, la psychanalyse, le cinéma et la scène ont renouvelé les lectures. Laurence Olivier en tira un film en 1948. En 1977, le dramaturge allemand Heiner Müller écrivit Hamlet-machine, texte bref et éclaté qui ne raconte pas la même histoire, mais suppose qu’on la connaisse."
+  ],
+  "sources": [
+   {
+    "titre": "Wikipédia, Hamlet (sources, éditions de 1603, 1604 et 1623, adaptations)",
+    "url": "https://fr.wikipedia.org/wiki/Hamlet"
+   },
+   {
+    "titre": "Wikipédia, Jean-François Ducis (Hamlet joué en 1769)",
+    "url": "https://fr.wikipedia.org/wiki/Jean-Fran%C3%A7ois_Ducis"
+   },
+   {
+    "titre": "Broadview Press, Voltaire, extrait de la préface de Sémiramis, 1748 (en anglais)",
+    "url": "https://sites.broadviewpress.com/lessons/DramaAnthology/VoltaireReactionToHamlet/VoltaireReactionToHamlet_print.html"
+   },
+   {
+    "titre": "Université de Princeton, Delacroix’s Hamlet (en anglais)",
+    "url": "https://graphicarts.princeton.edu/2015/05/31/delacroixs-hamlet"
+   },
+   {
+    "titre": "Wikipédia, Hamlet and Oedipus (Freud et Ernest Jones, en anglais)",
+    "url": "https://en.wikipedia.org/wiki/Hamlet_and_Oedipus"
+   },
+   {
+    "titre": "Wikisource, Hamlet, traduction Guizot, 1864",
+    "url": "https://fr.wikisource.org/wiki/Hamlet/Traduction_Guizot,_1864"
+   }
   ]
  },
  "faq_pages": {

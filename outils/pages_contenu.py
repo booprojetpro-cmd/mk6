@@ -49,8 +49,41 @@ def table_chapitres(book_id):
     if not d or not d["promet"]: return []
     return [re.sub(r"\s*\(?[¹²³⁴⁵⁶⁷⁸⁹⁰]+\)?", "", re.sub(r"\s+", " ", c["titre"])).strip() for c in d["chapitres"] if c["page"] is not None and not EXCL.match(c["titre"])]
 
-def incipit(book_id):
-    """Premières phrases du texte (verbatim), si le découpage est fiable."""
+PARATEXTE = re.compile(r"\W*(préface|introduction|avant-propos|notice|avertissement|avis\b|dédicace|personnages|à |a (?:mon|ma|m\.|monsieur|madame|monseigneur)|\(?a mons|au |aux |épître|préambule|vie de|de la vie et|argument|un mot|l’auteur de|note|table|biographie|étude sur|lettre à m|prologue de l|réflexions prélim|aperçu)", re.I)
+# relu à la main le 29/12/2026 : préface, épigraphe, sommaire ou titre collé au texte, liste de personnages, OCR fautif
+INCIPIT_NON = {177, 180, 183, 188, 191, 194, 215, 220, 230, 272, 277, 289, 301, 305, 324, 327, 333, 345, 371, 374, 381, 384, 386, 394, 400, 425, 426,
+               429, 457, 492, 494, 523, 526, 539, 548, 550, 558, 572, 587, 592, 596, 608, 617, 625, 651, 653, 660, 686, 699, 703, 728, 757, 768, 776, 802, 823}
+
+def _debut(texte, titre):
+    """Premières phrases d'un chapitre, sans ses titres ; None si l'extraction n'est pas propre."""
+    lines = [l.strip() for l in texte.split("\n") if l.strip()]
+    mots_titre = set(re.findall(r"\w+", titre.lower()))
+    k = 0
+    while k < min(14, len(lines)):
+        l = lines[k]; mots = re.findall(r"\w+", l.lower())
+        haut = not re.search(r"[a-zà-ÿ]{2}", l)
+        dans_titre = mots and all(w in mots_titre for w in mots) and len(mots) <= 12
+        numero = re.fullmatch(r"\W*(chapitre|livre|partie|acte|scène|tome|§)?\W*([ivxl]+|\d+|premi[èe]re?|ier)?\W*(partie)?\W*", l, re.I)
+        if haut or dans_titre or numero: k += 1
+        else: break
+    t = re.sub(r"\s+", " ", " ".join(lines[k:k + 40])).strip()
+    t = re.sub(r"\[\d+\]|\(\d+\)|[¹²³⁴⁵⁶⁷⁸⁹⁰]+", "", t)
+    t = re.sub(r"(\w)- (?=[a-zà-ÿ])", r"\1-", t)
+    out = ""
+    for s in re.findall(r".+?[.!?…](?:\s*»)?(?:\s|$)", t):
+        n = len((out + s).split())
+        if n > 90 and (out or n > 130): break
+        out += s
+    out = out.strip()
+    if len(out.split()) < 25: return None
+    if not re.match(r"[«—–-]?\s*[A-ZÀ-ÖØ-ÞŒÆ]", out): return None
+    if re.search(r"\d{5,}|[|=_*#<>]|\bp\. ?\d|\.{4,}|\b[A-ZÀ-Þ]{3,}\b.*\b[A-ZÀ-Þ]{3,}\b", out): return None
+    if any(1000 > int(x) or int(x) > 1999 for x in re.findall(r"\b\d{3,4}\b", out)): return None
+    if out.count("«") < out.count("»"): return None
+    return out
+
+def _incipit_strict(book_id):
+    """Règle d'origine (la plus prudente)."""
     d = oeuvre_cache(book_id)
     if not d or not d["promet"]: return None
     for c in d["chapitres"]:
@@ -70,6 +103,17 @@ def incipit(book_id):
         return out
     return None
 
+def incipit(book_id):
+    """Premières phrases du texte (verbatim), si le découpage est fiable."""
+    r = _incipit_strict(book_id)
+    if r or book_id in INCIPIT_NON: return r
+    d = oeuvre_cache(book_id)
+    if not d or not d["promet"]: return None
+    for c in d["chapitres"]:
+        if EXCL.match(c["titre"]) or PARATEXTE.match(c["titre"]) or len(c["texte"].split()) < 40: continue
+        return _debut(c["texte"], c["titre"])   # on ne saute jamais un vrai chapitre : ce ne serait plus le début
+    return None
+
 # ---------- sous-pages d'une œuvre ----------
 SUB_TYPES = [  # (slug, libellé, clé de contenu requise)
     ("resume", "Résumé", "resume"),
@@ -84,7 +128,7 @@ SUB_TYPES = [  # (slug, libellé, clé de contenu requise)
 
 ESSAI = {"Philosophie", "Essai", "Politique", "Économie", "Science", "Psychologie", "Histoire", "Stratégie", "Spiritualité"}
 def essai(b, c):
-    return c.get("genre_essai", b.get("category") in ESSAI and not re.search(r"dialogue|entretien", c.get("genre", ""), re.I))
+    return c.get("genre_essai", b.get("category") in ESSAI and not re.search(r"dialogue|entretien|conte|roman|nouvelle|théâtre|tragédie|comédie", c.get("genre", ""), re.I))
 
 def subpages(b, c):
     out = []
@@ -136,6 +180,12 @@ def sans_titre(ps, titre):
         if m and ps[0][m.end():m.end() + 1].isupper(): ps = [ps[0][m.end():]] + ps[1:]
     return ps
 
+def sources_html(src, phrase="Dates, faits biographiques et adaptations vérifiés dans :"):
+    """Sources consultées pour les faits extérieurs au texte (dates, biographie, adaptations)."""
+    if not src: return ""
+    return (f'<section><h2>Sources</h2><p>{phrase}</p><ul class="puces">'
+            + "".join(f'<li><a href="{E(x["url"])}" rel="noopener">{E(x["titre"])}</a></li>' for x in src) + '</ul></section>\n')
+
 def paras(lst):
     return "".join(f"<p>{inline(x)}</p>\n" for x in (lst if isinstance(lst, list) else [lst]))
 
@@ -186,7 +236,7 @@ AUDIOS = []   # rempli par seo.py : tous les livres qui ont un livre audio
 def faq_audio(tc, d, reel, langue):
     out = [(f"Où écouter {tc} gratuitement ?", f"Sur cette page : le lecteur donne accès au livre audio complet, {langue}, sans inscription. Dans l’application PROMET, l’écoute reprend là où vous l’avez laissée.")]
     if reel: out.append((f"Combien de temps dure le livre audio {de_titre(tc)} ?", f"{duree(d['ecoute_min'])} en version intégrale."))
-    out.append(("Qui lit ce livre audio ?", "Une voix de synthèse française des Éditions Promet. L’enregistrement est réécouté et corrigé avant publication." if langue == "en français" else "Une voix de synthèse des Éditions Promet. L’enregistrement est réécouté et corrigé avant publication."))
+    out.append(("Qui lit ce livre audio ?", "Une voix de synthèse française des Éditions Promet. L’enregistrement est contrôlé par transcription automatique avant publication." if langue == "en français" else "Une voix de synthèse des Éditions Promet. L’enregistrement est contrôlé par transcription automatique avant publication."))
     return out
 
 def render_sub(b, c, d, reg, kind, x=None, base="livres"):
@@ -289,6 +339,7 @@ def render_sub(b, c, d, reg, kind, x=None, base="livres"):
         intro = cx.get("intro", "")
         for key, lab in (("auteur", f"Qui était {a} ?"), ("epoque", f"Dans quel contexte {tc} a-t-il été écrit ?"), ("reception", f"Comment {tc} a-t-il été reçu ?")):
             if cx.get(key): body += f'<section><h2>{E(cx.get(key + "_titre", lab))}</h2>{paras(cx[key])}</section>\n'
+        body += sources_html(cx.get("sources"))
     elif kind.startswith("explication-lineaire-"):
         intro = x.get("situation", "")
         theatre = re.search(r"théâtre|comédie|drame|tragédie|proverbe", c.get("genre", ""), re.I)
@@ -322,7 +373,7 @@ def render_sub(b, c, d, reg, kind, x=None, base="livres"):
         langue = "en français" if b.get("audio_lang", b["lang"]) == "fr" else "en anglais"
         intro = f"Écoutez {tc} {de(a)} en livre audio gratuit, lu {langue} en version intégrale" + (f" ({duree(d['ecoute_min'])})" if reel else "") + ". L’écoute se lance ici, sans inscription ; l’application PROMET garde votre progression."
         body += f'<audio controls preload="none" src="{E(b["audio_url"])}" class="lecteur"></audio>\n'
-        body += f'<p class="note">Lecture par voix de synthèse (chaîne Qwen3-TTS des Éditions Promet), relue et contrôlée. <a href="{p.rel("charte-editoriale.html")}">Notre méthode</a>. Enseignant ou CDI ? <a href="{p.rel("ressources-enseignants.html")}">Intégrez ce lecteur</a> dans votre ENT ou votre blog.</p>\n'
+        body += f'<p class="note">Lecture par voix de synthèse (chaîne Qwen3-TTS des Éditions Promet), contrôlée par transcription automatique. <a href="{p.rel("charte-editoriale.html")}">Notre méthode</a>. Enseignant ou CDI ? <a href="{p.rel("ressources-enseignants.html")}">Intégrez ce lecteur</a> dans votre ENT ou votre blog.</p>\n'
         if d or reel:
             rows = [("Durée d’écoute", duree(d["ecoute_min"]))] if reel else []
             if reel and d["ecoute_min"] >= 50: rows += [("À raison de 20 min par jour", f"{-(-d['ecoute_min'] // 20)} jours")]
@@ -366,7 +417,7 @@ def render_sub(b, c, d, reg, kind, x=None, base="livres"):
     body = sommaire_auto(body, kind)
     h += f'<aside class="cta-encart"><a class="bt" href="{E(cta)}">{E(cta_label)}</a><span>Compte FREE gratuit · sans abonnement</span></aside>\n'
     h += body
-    h += f'<aside class="cta-fin"><h2>Lire {E(tc)} en entier</h2><p>' + ("Le texte intégral et le livre audio sont" if b.get("audio") else "Le texte intégral est") + f' sur PROMET : lecture dans le navigateur, progression synchronisée, sans publicité.</p><a class="bt gros" href="{E(cta)}">{E(cta_label)}</a></aside>\n'
+    h += f'<aside class="cta-fin"><h2>Lire {E(tc)} en entier</h2><p>' + ("Le texte intégral et le livre audio sont" if b.get("audio") else "Le texte intégral est") + f' sur PROMET : lecture dans le navigateur, progression synchronisée. Le compte FREE donne un livre à garder par mois ; sinon, le livre coûte 2,99 €.</p><a class="bt gros" href="{E(cta)}">{E(cta_label)}</a></aside>\n'
     h += '</article>\n'
     subs = subpages_hc(b, c) if base == "oeuvres" else (subpages(b, c) or LEGERES.get(b["id"], [])) if c else LEGERES.get(b["id"], [])
     h += f'<nav class="sous" aria-label="Autres fiches"><h2>Toutes les fiches sur {E(tc)}</h2><ul><li><a href="../{slug}.html">{E(tc)} : la fiche du livre</a></li>' + "".join(

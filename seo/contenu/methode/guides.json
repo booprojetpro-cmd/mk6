@@ -61,7 +61,7 @@
   "sections": [
    {
     "titre": "Que demande l’épreuve ?",
-    "html": "<p>Au bac de français, l’écrit dure 4 heures et compte coefficient 5. En voie générale, on choisit entre un commentaire et une dissertation. Le commentaire porte sur un texte inconnu, lié à l’un des objets d’étude : vous n’avez pas besoin d’avoir lu l’œuvre, il faut savoir lire la page.</p><p>En voie technologique, le commentaire est guidé par deux axes donnés dans le sujet.</p>"
+    "html": "<p>Au bac de français, l’écrit dure 4 heures et compte coefficient 5. En voie générale, on choisit entre un commentaire et une dissertation. Le commentaire porte sur un texte inconnu, lié à l’un des objets d’étude : vous n’avez pas besoin d’avoir lu l’œuvre, il faut savoir lire la page.</p><p>En voie technologique, le sujet du commentaire est formulé de manière à guider le candidat. L’autre choix est une contraction de texte suivie d’un essai.</p>"
    },
    {
     "titre": "Les 6 étapes, avec le temps à y passer",
@@ -96,6 +96,12 @@
    {
     "q": "Faut-il connaître l’auteur ?",
     "r": "C’est un avantage pour situer le texte, mais l’épreuve évalue la lecture de la page. Le paratexte donne les informations utiles."
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Éduscol, épreuves anticipées de français (dispositions consolidées)",
+    "url": "https://eduscol.education.fr/document/52932/download"
    }
   ]
  },
@@ -153,11 +159,11 @@
   "title": "Question de grammaire au bac : méthode et exemples",
   "description": "La question de grammaire à l’oral du bac de français : les sujets possibles, la méthode en 4 étapes et des exemples corrigés (négation, interrogation).",
   "h1": "La question de grammaire à l’oral du bac",
-  "reponse": "La question de grammaire vaut 2 points sur 20 à l’oral du bac de français. L’examinateur demande d’analyser la syntaxe d’une phrase ou d’un court passage du texte. Pour répondre : délimitez les propositions, nommez-les, donnez leur fonction, puis dites ce que la construction apporte au texte.",
+  "reponse": "La question de grammaire vaut 2 points sur 20 à l’oral du bac de français. L’examinateur demande d’analyser la syntaxe d’une phrase ou d’un court passage du texte. Pour répondre : délimitez les propositions, nommez-les, donnez leur fonction, puis justifiez votre analyse en déplaçant, en supprimant ou en remplaçant des éléments.",
   "sections": [
    {
     "titre": "Quels sujets peuvent tomber ?",
-    "html": "<ul class=\"puces\"><li>Les subordonnées : relatives, complétives (conjonctives et interrogatives indirectes), circonstancielles.</li><li>L’interrogation : totale ou partielle, directe ou indirecte.</li><li>La négation : totale, partielle, exceptive.</li><li>Les relations dans la phrase complexe : juxtaposition, coordination, subordination.</li><li>L’expression du but, de la cause, de la conséquence, de la condition et de l’opposition.</li></ul>"
+    "html": "<ul class=\"puces\"><li>Les subordonnées : relatives, complétives (conjonctives et interrogatives indirectes), circonstancielles.</li><li>L’interrogation : totale ou partielle, directe ou indirecte.</li><li>La négation : totale, partielle, exceptive.</li><li>Les relations dans la phrase complexe : juxtaposition, coordination, subordination.</li><li>L’expression du but, de la cause, de la conséquence, de la condition et de la concession.</li></ul>"
    },
    {
     "titre": "La méthode en 4 étapes",
@@ -165,7 +171,7 @@
    },
    {
     "titre": "Exemple 1 : la négation",
-    "html": "<p>Phrase : « La Fourmi n’est pas prêteuse » ([[livres/fables-jean-de-la-fontaine/la-cigale-et-la-fourmi.html|La Cigale et la Fourmi]]).</p><p><em>La négation est totale : elle porte sur toute la phrase, à l’aide des deux mots « n’… pas » qui encadrent le verbe être. À la forme affirmative : la Fourmi est prêteuse. L’effet est une litote : le fabuliste évite le mot avare et laisse le lecteur le trouver.</em></p>"
+    "html": "<p>Phrase : « La Fourmi n’est pas prêteuse » ([[livres/fables-jean-de-la-fontaine/la-cigale-et-la-fourmi.html|La Cigale et la Fourmi]]).</p><p><em>La négation est totale : elle porte sur toute la phrase, à l’aide des deux mots « n’… pas » qui encadrent le verbe être. À la forme affirmative : la Fourmi est prêteuse.</em></p><p>La litote (le fabuliste évite le mot avare) se commente dans l’explication linéaire, pas dans la réponse de grammaire.</p>"
    },
    {
     "titre": "Exemple 2 : la subordonnée relative",
@@ -195,7 +201,13 @@
    },
    {
     "q": "Faut-il parler du sens ?",
-    "r": "L’analyse grammaticale passe d’abord. Ajouter en une phrase l’effet de la construction dans le texte montre que vous avez compris."
+    "r": "Non, ce n’est pas attendu. La question porte sur la syntaxe : gardez les remarques de style et de sens pour l’explication linéaire."
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Éduscol, la question de grammaire de l’épreuve orale",
+    "url": "https://eduscol.education.fr/document/40098/download"
    }
   ]
  },
@@ -239,11 +251,21 @@
    },
    {
     "q": "Que faut-il apporter le jour de l’oral ?",
-    "r": "La convocation, une pièce d’identité, le récapitulatif signé, les textes et l’œuvre choisie, selon les consignes de votre lycée."
+    "r": "La convocation, une pièce d’identité, le récapitulatif signé, les textes et l’œuvre choisie. Les règles publiées en septembre 2026 précisent que les documents de la première partie ne doivent porter aucune annotation. Dans l’œuvre choisie, des passages surlignés ou quelques notes brèves sont tolérés. Suivez les consignes de votre lycée."
    },
    {
     "q": "Peut-on changer d’œuvre pour l’entretien ?",
     "r": "L’œuvre présentée est celle inscrite sur votre récapitulatif. Choisissez-la tôt, pour avoir le temps de la relire."
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Éduscol, épreuves anticipées de français : durée, barème, déroulé",
+    "url": "https://eduscol.education.fr/document/52932/download"
+   },
+   {
+    "titre": "PlumeBac, reprise de la note de service du 11 septembre 2026 (BO spécial n° 4 du 17 septembre 2026)",
+    "url": "https://plumebac.fr/francais/"
    }
   ]
  },
@@ -385,7 +407,7 @@
   "sections": [
    {
     "titre": "Frise des mouvements",
-    "html": "<div class=\"defile\"><table class=\"faits mots\"><tr><th scope=\"col\">Mouvement</th><th scope=\"col\">Période</th><th scope=\"col\">Idées</th><th scope=\"col\">À lire</th></tr><tr><td>Humanisme</td><td>XVIe siècle</td><td>Retour aux textes antiques, confiance dans l’éducation, dignité de l’homme</td><td>[[livres/discours-de-la-servitude-volontaire-etienne-de-la-boetie.html|La Boétie]]</td></tr><tr><td>Baroque</td><td>fin XVIe – milieu XVIIe</td><td>Illusion, mouvement, instabilité, goût du mensonge et du théâtre</td><td>[[oeuvres/le-menteur-corneille.html|Le Menteur]], de Corneille</td></tr><tr><td>Classicisme</td><td>surtout 1660 – 1685</td><td>Ordre, clarté, vraisemblance, plaire et instruire</td><td>[[livres/phedre-jean-racine.html|Phèdre]], [[livres/fables-jean-de-la-fontaine.html|Fables]]</td></tr><tr><td>Lumières</td><td>XVIIIe siècle</td><td>Raison, tolérance, critique des pouvoirs</td><td>[[livres/candide-ou-loptimisme-voltaire.html|Candide]]</td></tr><tr><td>Romantisme</td><td>première moitié du XIXe</td><td>Moi, passion, nature, mélange des genres</td><td>[[livres/on-ne-badine-pas-avec-lamour-alfred-de-musset.html|On ne badine pas avec l’amour]]</td></tr><tr><td>Réalisme</td><td>vers 1830 – 1880</td><td>Montrer la société telle qu’elle est, détails exacts</td><td>[[livres/pierre-et-jean-guy-de-maupassant.html|Pierre et Jean]]</td></tr><tr><td>Naturalisme</td><td>vers 1865 – 1890</td><td>Le roman comme expérience : milieu, hérédité, corps</td><td>[[livres/therese-raquin-emile-zola.html|Thérèse Raquin]], [[livres/pot-bouille-emile-zola.html|Pot-Bouille]]</td></tr><tr><td>Symbolisme</td><td>fin du XIXe</td><td>Suggérer plutôt que nommer, musique, correspondances</td><td>[[livres/les-fleurs-du-mal-charles-baudelaire.html|Les Fleurs du mal]] (précurseur)</td></tr><tr><td>Surréalisme</td><td>à partir de 1924</td><td>Rêve, inconscient, écriture automatique</td><td>Œuvres encore protégées</td></tr></table></div><p>Les dates sont des repères : les mouvements se chevauchent et un auteur peut en traverser plusieurs.</p>"
+    "html": "<div class=\"defile\"><table class=\"faits mots\"><tr><th scope=\"col\">Mouvement</th><th scope=\"col\">Période</th><th scope=\"col\">Idées</th><th scope=\"col\">À lire</th></tr><tr><td>Humanisme</td><td>XVIe siècle</td><td>Retour aux textes antiques, confiance dans l’éducation, dignité de l’homme</td><td>[[livres/discours-de-la-servitude-volontaire-etienne-de-la-boetie.html|La Boétie]]</td></tr><tr><td>Pléiade</td><td>milieu du XVIe</td><td>Enrichir la langue française, imiter les poètes antiques et italiens</td><td>Ronsard ; Du Bellay, Défense et illustration de la langue française (1549)</td></tr><tr><td>Baroque</td><td>fin XVIe – milieu XVIIe</td><td>Illusion, mouvement, instabilité, goût du mensonge et du théâtre</td><td>[[oeuvres/le-menteur-corneille.html|Le Menteur]], de Corneille</td></tr><tr><td>Classicisme</td><td>surtout 1660 – 1685</td><td>Ordre, clarté, vraisemblance, plaire et instruire</td><td>[[livres/phedre-jean-racine.html|Phèdre]], [[livres/fables-jean-de-la-fontaine.html|Fables]]</td></tr><tr><td>Lumières</td><td>XVIIIe siècle</td><td>Raison, tolérance, critique des pouvoirs</td><td>[[livres/candide-ou-loptimisme-voltaire.html|Candide]]</td></tr><tr><td>Romantisme</td><td>première moitié du XIXe</td><td>Moi, passion, nature, mélange des genres</td><td>[[livres/on-ne-badine-pas-avec-lamour-alfred-de-musset.html|On ne badine pas avec l’amour]]</td></tr><tr><td>Réalisme</td><td>dès 1830, surtout 1850 – 1885</td><td>Montrer la société telle qu’elle est, détails exacts</td><td>[[livres/pierre-et-jean-guy-de-maupassant.html|Pierre et Jean]]</td></tr><tr><td>Naturalisme</td><td>vers 1865 – 1890</td><td>Le roman comme expérience : milieu, hérédité, corps</td><td>[[livres/therese-raquin-emile-zola.html|Thérèse Raquin]], [[livres/pot-bouille-emile-zola.html|Pot-Bouille]]</td></tr><tr><td>Parnasse</td><td>à partir de 1866</td><td>L’art pour l’art, beauté de la forme, refus des épanchements</td><td>Théophile Gautier, Leconte de Lisle</td></tr><tr><td>Symbolisme</td><td>fin du XIXe (manifeste en 1886)</td><td>Suggérer plutôt que nommer, musique, correspondances</td><td>[[livres/les-fleurs-du-mal-charles-baudelaire.html|Les Fleurs du mal]] (précurseur)</td></tr><tr><td>Surréalisme</td><td>à partir de 1924</td><td>Rêve, inconscient, écriture automatique</td><td>André Breton, Manifeste du surréalisme (1924)</td></tr></table></div><p>Les dates sont des repères : les mouvements se chevauchent et un auteur peut en traverser plusieurs.</p>"
    },
    {
     "titre": "Classicisme ou baroque ?",
@@ -412,6 +434,36 @@
    {
     "q": "Quel mouvement au XVIIIe siècle ?",
     "r": "Les Lumières, avec Voltaire, Montesquieu, Diderot et Rousseau."
+   }
+  ],
+  "sources": [
+   {
+    "titre": "Larousse, le classicisme en littérature",
+    "url": "https://www.larousse.fr/encyclopedie/divers/le_classicisme_en_litt%C3%A9rature/185913"
+   },
+   {
+    "titre": "Larousse, le romantisme en littérature",
+    "url": "https://www.larousse.fr/encyclopedie/divers/le_romantisme_en_litt%C3%A9rature/185879"
+   },
+   {
+    "titre": "Larousse, réalisme",
+    "url": "https://www.larousse.fr/encyclopedie/divers/r%C3%A9alisme/86007"
+   },
+   {
+    "titre": "Larousse, naturalisme",
+    "url": "https://www.larousse.fr/encyclopedie/divers/naturalisme/72744"
+   },
+   {
+    "titre": "Larousse, le Parnasse",
+    "url": "https://www.larousse.fr/encyclopedie/divers/le_Parnasse/186075"
+   },
+   {
+    "titre": "Larousse, symbolisme",
+    "url": "https://www.larousse.fr/encyclopedie/divers/symbolisme/95238"
+   },
+   {
+    "titre": "Larousse, surréalisme",
+    "url": "https://www.larousse.fr/encyclopedie/divers/surr%C3%A9alisme/95026"
    }
   ]
  },
