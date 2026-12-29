@@ -1,0 +1,915 @@
+{
+ "id": 446,
+ "titre_court": "Bel-Ami",
+ "genre": "roman réaliste, roman d’apprentissage",
+ "date": "1885",
+ "reponse_directe": "Bel-Ami est un roman de Guy de Maupassant publié en 1885. Il raconte l’ascension de Georges Duroy, ancien sous-officier sans argent, dans le Paris de la presse et de la finance. Il entre au journal La Vie Française et se sert des femmes, Clotilde, Madeleine, Virginie puis Suzanne Walter, pour devenir riche, décoré et puissant.",
+ "resume_court": "Un soir de juin, Georges Duroy, employé à quinze cents francs par an, retrouve un camarade de régiment devenu journaliste. En un peu plus de deux ans, ce fils de cabaretiers normands devient reporter, épouse la veuve de son ami, capte un demi-million, fait tomber un ministre, divorce, puis enlève la fille de son patron. Le roman se clôt sur son mariage triomphal à la Madeleine, les yeux tournés vers la Chambre des députés.",
+ "resume": [
+  "Première partie. Un 28 juin, Georges Duroy, ancien hussard revenu d’Afrique, erre sur les boulevards avec trois francs quarante en poche. Il rencontre Charles Forestier, camarade de régiment, qui dirige la politique au journal La Vie Française. Forestier lui prête quarante francs pour louer un habit et l’invite à dîner. Chez lui, Duroy découvre un monde : Madeleine Forestier, la maîtresse de maison, Clotilde de Marelle et sa fille Laurine, le directeur Walter et sa femme, le chroniqueur Jacques Rival, le poète Norbert de Varenne. Il parle de l’Algérie avec verve et on lui commande une série d’articles.",
+  "Incapable d’écrire une ligne, il fait rédiger son premier article par Madeleine, puis devient reporter. Clotilde de Marelle, mariée à un inspecteur souvent absent, est sa première conquête mondaine. La petite Laurine lui donne son surnom, Bel-Ami. Clotilde loue un appartement rue de Constantinople et glisse des louis dans ses poches ; il s’indigne, puis s’habitue. Rachel, une prostituée des Folies-Bergère, provoque leur première rupture. Nommé chef des Échos, réconcilié avec Clotilde, il se bat en duel contre un journaliste de La Plume : les deux balles se perdent, mais sa réputation est faite. Forestier, tuberculeux, meurt à Cannes ; pendant la veillée funèbre, Duroy propose à la veuve de l’épouser.",
+  "Deuxième partie. Madeleine accepte, à condition de rester libre et traitée en égale. Elle anoblit le nom de son mari, qui devient Georges du Roy de Cantel. Après un voyage raté chez les parents Duroy, près de Rouen, le couple mène campagne contre le ministère pour y placer Laroche-Mathieu. Mais les confrères appellent Du Roy « Forestier », car ses articles ressemblent à ceux du mort. Il devient jaloux de son prédécesseur, puis conclut que l’amour ne vaut pas l’ambition.",
+  "Il séduit alors Virginie Walter, la femme du patron, jusque-là irréprochable, et s’en lasse vite. Pour le retenir, elle lui révèle l’affaire du Maroc : Walter et Laroche-Mathieu, devenu ministre, rachètent en secret l’emprunt marocain avant une expédition militaire. Au même moment, le comte de Vaudrec meurt et lègue toute sa fortune à Madeleine. Du Roy crie au scandale, puis se fait donner la moitié : cinq cent mille francs.",
+  "La conquête du Maroc rapporte à Walter des dizaines de millions. Du Roy, qui se croyait riche, se juge pauvre. Pendant une fête dans le nouvel hôtel des Walter, il comprend qu’il aurait dû épouser Suzanne, la cadette. Il lui fait promettre de n’accepter personne sans lui, surveille sa femme et la fait surprendre par un commissaire dans les bras de Laroche-Mathieu. D’un seul coup, il renverse le ministre et obtient le divorce.",
+  "Il décide ensuite Suzanne à s’enfuir avec lui. Walter, qui craint le scandale et admire son adresse, cède ; Mme Walter, à demi folle de jalousie, manque de mourir devant un tableau du Christ qui ressemble à son amant. Clotilde, qui lui reproche ses calculs, est rouée de coups. Le 20 octobre, le baron Du Roy de Cantel, rédacteur en chef, épouse Suzanne à la Madeleine devant le Tout-Paris. À la sacristie, Clotilde lui serre la main et lui pardonne. En sortant de l’église, il regarde la Chambre des députés, sa prochaine étape, mais c’est à Clotilde qu’il pense."
+ ],
+ "chapitres": [
+  {
+   "titre": "Première partie, chapitre 1 — La rencontre de Forestier",
+   "resume": "Un 28 juin, Georges Duroy sort d’un restaurant bon marché avec trois francs quarante pour finir le mois. Il descend vers les boulevards, assoiffé, jaloux des clients attablés, et se rappelle sans remords les pillages commis en Afrique. Place de l’Opéra, il reconnaît Charles Forestier, ancien camarade du 6e hussards, marié et journaliste. Forestier lui montre La Vie Française, lui conseille le journalisme, lui prête deux louis et l’invite à dîner pour le lendemain. Aux Folies-Bergère, il remarque le succès de Duroy auprès des femmes et lui donne sa règle : c’est par elles qu’on arrive. Duroy finit la nuit avec Rachel.",
+   "citation": "C’est encore par elles qu’on arrive le plus vite."
+  },
+  {
+   "titre": "Première partie, chapitre 2 — Le dîner chez les Forestier",
+   "resume": "Dans l’escalier de la rue Fontaine, Duroy, en habit loué, ne se reconnaît pas dans une glace et se trouve soudain très chic. Au salon, il rencontre Madeleine Forestier, Clotilde de Marelle et sa fille Laurine, M. et Mme Walter, Jacques Rival et Norbert de Varenne. Intimidé, il se tait, puis le vin l’enhardit : il raconte l’Algérie et tout le monde l’écoute. Walter lui commande une série d’articles et le convoque pour le lendemain. Madeleine lui souffle de faire sa cour à la patronne. En repartant, il se salue lui-même dans la glace du second étage.",
+   "citation": "Il était chez lui, maintenant, au milieu de ces gens ; il venait d’y prendre position, d’y conquérir sa place."
+  },
+  {
+   "titre": "Première partie, chapitre 3 — Le premier article",
+   "resume": "Rentré dans sa chambre misérable de la rue Boursault, au-dessus des voies de chemin de fer, Duroy ne parvient pas à écrire. Il pense à ses parents, cabaretiers à Canteleu, et rêve d’une riche héritière. Le lendemain, Forestier l’envoie à sa femme. Madeleine, en peignoir blanc et la cigarette aux lèvres, l’interroge, invente et dicte l’article qu’il signe. L’arrivée du comte de Vaudrec met fin au tête-à-tête. Au journal, la grande conférence du directeur est une partie de cartes, et les rédacteurs jouent au bilboquet. Duroy est engagé à deux cents francs par mois.",
+   "citation": "Mais le désir d’arriver y régnait en maître."
+  },
+  {
+   "titre": "Première partie, chapitre 4 — Les débuts du reporter",
+   "resume": "Duroy court acheter le journal pour voir son nom imprimé, puis démissionne avec insolence de son bureau. Il accompagne le reporter Saint-Potin, qui lui livre les secrets de la maison : Walter spécule, Madeleine serait la maîtresse de Vaudrec, et les entretiens avec les grands personnages étrangers sont inventés. Quand Duroy revient demander de l’aide à Madeleine, Forestier le chasse. Son second article, écrit seul, est refusé trois fois. Il renonce provisoirement aux chroniques, apprend le métier d’informateur, devient excellent reporter, mais reste sans argent et soupçonne des trafics auxquels il n’a pas encore part.",
+   "citation": "Il devint en peu de temps un remarquable reporter, sûr de ses informations, rusé, rapide, subtil, une vraie valeur pour le journal"
+  },
+  {
+   "titre": "Première partie, chapitre 5 — La liaison avec Clotilde de Marelle",
+   "resume": "En septembre, Duroy rend visite à Clotilde de Marelle et joue à chat perché avec Laurine, qui le surnommera Bel-Ami. Après un souper au Café Riche avec les Forestier, il séduit la jeune femme dans un fiacre. Insultée dans l’immeuble de Duroy, elle loue un logement rue de Constantinople et l’entraîne dans les bals et cabarets populaires. Il est ruiné. Elle devine sa misère et cache des pièces d’or dans ses vêtements ; il se promet de rendre, puis accepte. Aux Folies-Bergère, Rachel, qu’il feint de ne pas connaître, fait un esclandre. Clotilde comprend tout et rompt en pleine rue.",
+   "citation": "Ah ! Bel-Ami !"
+  },
+  {
+   "titre": "Première partie, chapitre 6 — Mme Walter, les Échos et Norbert de Varenne",
+   "resume": "Humilié par Forestier, Duroy projette de lui prendre sa femme. Madeleine refuse d’être sa maîtresse, mais lui offre son alliance et l’envoie chez Mme Walter. Une boutade sur les académiciens y fait merveille : il devient chef des Échos et reçoit une invitation à dîner. Clotilde, retrouvée à table, lui pardonne. En rentrant, il raccompagne Norbert de Varenne, qui lui décrit longuement l’approche de la mort et l’horreur de la solitude. Le lendemain, au Bois, le défilé des riches hypocrites le réjouit. Il dîne ensuite avec M. de Marelle, le mari trompé. Forestier, très malade, part pour Cannes.",
+   "citation": "La vie est une côte. Tant qu’on monte, on regarde le sommet, et on se sent heureux ; mais, lorsqu’on arrive en haut, on aperçoit tout d’un coup la descente, et la fin, qui est la mort."
+  },
+  {
+   "titre": "Première partie, chapitre 7 — Le duel",
+   "resume": "La Plume, petit journal rival, accuse Duroy de complaisance envers la police dans l’affaire de la dame Aubert, une femme qui s’est querellée avec son boucher. Il répond, on le traite de menteur, et l’honneur du journal exige un duel avec Louis Langremont. Rival règle tout. La nuit précédente est terrible : Duroy tremble, se voit mort, boit de l’eau-de-vie. Au bois du Vésinet, il répète mécaniquement la consigne, tire, manque son adversaire et n’est pas touché. Il se croit aussitôt courageux, raconte à Clotilde un combat héroïque et s’installe rue de Constantinople.",
+   "citation": "Quand on commandera feu, j’élèverai le bras."
+  },
+  {
+   "titre": "Première partie, chapitre 8 — La mort de Forestier à Cannes",
+   "resume": "Duroy devient chroniqueur et dîne chaque jeudi chez les Marelle. Une lettre de Madeleine l’appelle à Cannes, où Forestier se meurt. Le malade se révolte, fait une dernière promenade au golfe Juan, achète des vases pour son bureau, puis s’effondre. Il reçoit un prêtre et supplie qu’on le sauve. Après sa mort, Duroy et Madeleine veillent le corps. Il se rappelle les paroles de Norbert de Varenne, puis pense à l’amour et à son avenir : il se propose comme mari. Le lendemain, Madeleine expose ses conditions : liberté complète et égalité. Elle ne dit ni oui ni non.",
+   "citation": "Le mariage pour moi n’est pas une chaîne, mais une association."
+  },
+  {
+   "titre": "Deuxième partie, chapitre 1 — Le mariage avec Madeleine et le voyage à Canteleu",
+   "resume": "De retour à Paris, Madeleine accepte en secret. Elle invente pour son futur mari le nom de Du Roy de Cantel, tiré du village de Canteleu. Georges annonce la nouvelle à Clotilde, qui pleure et s’en va sans éclat. Le mariage, purement civil, a lieu un 10 mai. Dans le train de Normandie, les époux plaisantent, se cherchent et s’étreignent. Chez les parents Duroy, la mère déteste cette dame de la ville et Madeleine, déçue par la rudesse des lieux, prise d’angoisse dans la forêt, demande à repartir dès le lendemain matin.",
+   "citation": "Avec un rien de méthode, on arrive à réussir tout ce qu’on veut."
+  },
+  {
+   "titre": "Deuxième partie, chapitre 2 — La jalousie posthume",
+   "resume": "Installé dans l’appartement et dans la fonction de Forestier, Du Roy trouve le comte de Vaudrec à sa table. Madeleine lui fournit des nouvelles du Maroc et ils écrivent ensemble une campagne contre le ministère, au profit du député Laroche-Mathieu. L’article fait grand bruit. Mais les confrères surnomment Georges Forestier et tout, chez lui, rappelle le mort. Il poursuit le défunt de railleries. Une nuit de juin, au Bois, il demande à sa femme si elle a trompé Charles. Elle refuse de répondre. Il y voit un aveu, souffre, puis décide de ne plus vivre que pour l’ambition.",
+   "citation": "Le monde est aux forts. Il faut être fort. Il faut être au-dessus de tout."
+  },
+  {
+   "titre": "Deuxième partie, chapitre 3 — L’assaut chez Rival et la conquête de Mme Walter",
+   "resume": "Du Roy renoue avec Clotilde, qui a gardé l’appartement de la rue de Constantinople. Madeleine lui apprend en riant que Mme Walter est éprise de lui. Il l’accompagne, avec ses filles Rose et Suzanne, à une fête d’escrime donnée par Jacques Rival dans sa cave au profit des orphelins : la recette fond en frais. Le lendemain, il se jette aux pieds de la patronne, qui fuit de fauteuil en fauteuil. Après un dîner chez lui, il la raccompagne en voiture et lui arrache un rendez-vous : elle entrera à l’église de la Trinité.",
+   "citation": "Eh bien, j’entrerai à la Trinité, demain, à trois heures et demie."
+  },
+  {
+   "titre": "Deuxième partie, chapitre 4 — Le rendez-vous à la Trinité",
+   "resume": "Dans l’église, Du Roy s’amuse de voir la religion servir d’abri aux amours. Mme Walter avoue qu’elle l’aime depuis un an, puis, épouvantée, se jette aux pieds d’un prêtre et se confesse. Elle congédie Georges, qui insulte le vicaire. Au journal, on apprend la chute du ministère : Laroche-Mathieu reçoit les affaires étrangères. Du Roy recycle son tout premier article sur l’Algérie. Une dépêche de Mme Walter lui demande pardon. Le lendemain, au parc Monceau, il la fait monter en fiacre et la conduit rue de Constantinople, où elle cède malgré sa peur.",
+   "citation": "Je suis folle de vous laisser me parler ainsi, folle d’être venue, folle de faire ce que je fais"
+  },
+  {
+   "titre": "Deuxième partie, chapitre 5 — Le secret du Maroc",
+   "resume": "À l’automne, La Vie Française est l’organe du cabinet. Lassé de Mme Walter et de ses enfantillages, Du Roy veut rompre. Elle lui livre alors un secret : Walter et Laroche-Mathieu ont racheté l’emprunt marocain, dont l’État garantira la dette après l’expédition de Tanger. Elle lui offre une part du bénéfice et enroule ses cheveux aux boutons de son gilet. Clotilde, arrivée une heure plus tard, les découvre, dont un blanc, le gifle et s’enfuit. Le soir, Georges apprend que le comte de Vaudrec est mourant. Madeleine court à son chevet et revient à minuit, bouleversée.",
+   "citation": "Car les paroles d’amour, qui sont toujours les mêmes, prennent le goût des lèvres dont elles sortent."
+  },
+  {
+   "titre": "Deuxième partie, chapitre 6 — L’héritage de Vaudrec",
+   "resume": "Après l’enterrement, un notaire annonce que le comte a légué toute sa fortune, plus d’un million, à Madeleine seule. Georges, qui espérait un souvenir pour lui, accuse sa femme d’avoir été la maîtresse de Vaudrec ; elle nie tranquillement. Il invoque son honneur, tourne en rond, puis trouve la solution : elle lui donnera la moitié, et le monde croira à un double legs. La donation signée, il achète un bracelet à Madeleine et, pour lui, un chronomètre gravé d’une couronne de baron. Le soir, dans l’escalier, il voit leurs deux reflets surgir de l’ombre.",
+   "citation": "Voilà des millionnaires qui passent."
+  },
+  {
+   "titre": "Deuxième partie, chapitre 7 — La fête des Walter",
+   "resume": "Le Maroc est conquis et Walter a gagné des dizaines de millions. Il achète un hôtel princier et un tableau célèbre, Jésus marchant sur les flots, puis invite tout Paris à le voir. Du Roy, rongé d’envie, s’y rend avec Madeleine, qui s’affiche avec Laroche-Mathieu. Au bras de Suzanne, il mesure ce qu’il a manqué et lui fait promettre de le consulter avant tout mariage. Dans le jardin glacé, Mme Walter lui remet son gain marocain. Il reçoit la Légion d’honneur avec dédain. Au dîner suivant, on s’aperçoit que le Christ du tableau lui ressemble.",
+   "citation": "Les hommes forts arrivent toujours, soit par un moyen, soit par un autre."
+  },
+  {
+   "titre": "Deuxième partie, chapitre 8 — Le flagrant délit",
+   "resume": "Au printemps, Suzanne est promise au marquis de Cazolles. Près du bassin aux poissons rouges, Georges lui avoue qu’il l’aime et elle répond qu’elle l’épouserait s’il était libre. Il organise aussitôt sa liberté. Le 5 avril, il conduit un commissaire de police rue des Martyrs, enfonce la porte et surprend Madeleine avec Laroche-Mathieu, caché sous un drap. Madeleine fume avec insolence. Le ministre rappelle qu’il a décoré son accusateur ; Du Roy jette son ruban au feu. Au journal, il annonce à Walter qu’il a renversé le ministre et qu’il va divorcer.",
+   "citation": "Oui, il ira loin, le gredin."
+  },
+  {
+   "titre": "Deuxième partie, chapitre 9 — L’enlèvement de Suzanne",
+   "resume": "Trois mois plus tard, le divorce est prononcé. Lors d’une promenade à Saint-Germain, Georges persuade Suzanne de réclamer ce mariage à ses parents, puis de fuir avec lui. Il l’attend une nuit place de la Concorde ; elle arrive à une heure passée. Walter juge qu’il faut céder pour éviter le scandale. Mme Walter, qui ne peut avouer sa liaison, descend prier devant le Christ, y voit le visage de Georges et s’évanouit parmi les plantes de la serre. Les fugitifs passent six jours à La Roche-Guyon. Georges respecte la jeune fille, par calcul, et obtient sa main.",
+   "citation": "C’est fait, il la tient. Nous sommes perdus."
+  },
+  {
+   "titre": "Deuxième partie, chapitre 10 — Le mariage à la Madeleine",
+   "resume": "Clotilde apprend le mariage par son mari et reproche à Georges d’exploiter tout le monde. Comme elle prétend qu’il a couché avec Suzanne, il la frappe à terre, puis donne congé du logement. Devenu baron et rédacteur en chef, il épouse Suzanne le 20 octobre à la Madeleine. Rival et Norbert de Varenne commentent la cérémonie ; Mme Walter, vieillie, sanglote. L’évêque loue le talent du marié. Dans la sacristie, Clotilde lui tend la main et leur liaison renaît en silence. Sur le perron, il contemple la foule, puis la Chambre des députés, en songeant à sa maîtresse.",
+   "citation": "l’avenir est aux malins !"
+  }
+ ],
+ "personnages_intro": "Les personnages de Bel-Ami se rangent autour de Georges Duroy comme les marches d’un escalier. Quatre femmes l’élèvent : Clotilde de Marelle, Madeleine Forestier, Virginie Walter et Suzanne Walter. Trois hommes occupent les places qu’il convoite : Forestier, Laroche-Mathieu et Walter. Deux voix, enfin, disent la vérité sans rien changer : celle de Norbert de Varenne sur la mort, celle de Clotilde sur l’homme qu’elle aime.",
+ "personnages": [
+  {
+   "nom": "Georges Duroy, dit Bel-Ami",
+   "role": "ancien sous-officier de hussards, puis journaliste, héros du roman",
+   "description": "Fils de cabaretiers de Canteleu, bachelier manqué, il a servi en Algérie avant de végéter dans un bureau des chemins de fer. Il a pour capital un corps, une moustache, de l’aplomb et une envie sans repos. Il n’est ni cultivé ni très travailleur : Madeleine lui dicte son premier article. Mais il flaire les intérêts, ne laisse passer aucune occasion et n’a presque pas de scrupules ; quand il en éprouve un, une bonne excuse le dissipe aussitôt. Chaque succès efface le précédent : riche de cinq cent mille francs, il se sent pauvre devant Walter. Son nom suit son ascension : Duroy, D. de Cantel, Du Roy de Cantel, baron Du Roy de Cantel. Il a peur de la mort, de la misère et du ridicule, ce qui le rend humain sans le rendre bon.",
+   "citation": "Mais le désir d’arriver y régnait en maître.",
+   "citation_source": "première partie, chapitre 3, narrateur"
+  },
+  {
+   "nom": "Madeleine Forestier",
+   "role": "journaliste de l’ombre, épouse de Forestier puis de Duroy",
+   "description": "Blonde, les yeux gris, toujours maîtresse d’elle-même, elle fume en dictant les articles de ses maris. Elle connaît les ministres, recueille les secrets, fait les campagnes de presse, mais ne peut rien signer : dans son monde, une femme agit à travers un homme. Elle accepte Duroy comme associé et pose ses conditions avant le mariage. Ses origines, ses liens avec Vaudrec et sa fidélité à Forestier restent volontairement obscurs ; elle répond aux soupçons par le silence ou par l’ironie. Surprise avec Laroche-Mathieu, elle allume une cigarette et tient tête au commissaire. À la fin, elle a déjà trouvé un nouveau débutant, Jean Le Dol, dont les articles ressemblent aux siens. Elle est sans doute l’égale de Georges en intelligence, et sa plus belle victime.",
+   "citation": "Le mariage pour moi n’est pas une chaîne, mais une association.",
+   "citation_source": "première partie, chapitre 8, Madeleine"
+  },
+  {
+   "nom": "Clotilde de Marelle",
+   "role": "maîtresse de Duroy du premier hiver à la dernière page",
+   "description": "Petite brune vive, mariée à un inspecteur de la ligne du Nord souvent absent, elle dit ce qu’elle pense et suit ses envies. Elle loue le logement de la rue de Constantinople, entraîne Georges dans les cabarets d’ouvriers et paie sans qu’il le demande. Un peu parente de Madeleine, elle circule partout sans rien calculer, et elle est la seule à aimer Duroy sans rien attendre de lui. Elle rompt à plusieurs reprises, à cause de Rachel, d’un cheveu blanc, de Suzanne, et revient toujours. C’est aussi elle qui le juge le plus durement, avant d’être battue. Son sourire à la sacristie et son image devant la glace terminent le roman : elle est ce qui ressemble le plus, chez Georges, à un attachement.",
+   "citation": "Tu trompes tout le monde, tu exploites tout le monde, tu prends du plaisir et de l’argent partout",
+   "citation_source": "deuxième partie, chapitre 10, Clotilde"
+  },
+  {
+   "nom": "Virginie Walter",
+   "role": "femme du directeur, épouse vertueuse puis maîtresse délaissée",
+   "description": "Épouse irréprochable, mère de deux grandes filles, dame patronnesse, elle incarne la vertu bourgeoise. Georges la séduit par calcul et par défi. À la Trinité, elle avoue son amour puis court se confesser ; elle cède pourtant, et sa première passion, à quarante ans, la rend maladroite et enfantine. Elle trahit le secret financier de son mari pour garder son amant, qui la surnomme vieille chouette. Quand il enlève sa fille, elle se trouve enfermée dans un supplice sans issue : dire la vérité la déshonorerait. Dans la serre, elle confond le Christ du tableau et le visage de Georges. Au mariage, ses cheveux ont blanchi. Maupassant la rend d’abord comique, puis la montre brisée.",
+   "citation": "Je me sens coupable et méprisable… moi… qui ai deux filles…",
+   "citation_source": "deuxième partie, chapitre 4, Mme Walter"
+  },
+  {
+   "nom": "Suzanne Walter",
+   "role": "fille cadette de Walter, seconde épouse de Duroy",
+   "description": "Petite blonde aux yeux de porcelaine, sans cesse comparée à une poupée, elle est la plus riche héritière du livre. Elle a de l’esprit, se moque des prétendants titrés et trouve Bel-Ami plus amusant qu’eux. Ce goût du jeu la perd : elle imagine sa fuite comme un épisode de roman, s’habille en paysanne à La Roche-Guyon et regrette que l’aventure finisse si vite. Elle ne sait rien de la liaison de sa mère. Georges ne la touche pas pendant l’enlèvement, non par délicatesse seule, mais parce qu’il a intérêt à la garder intacte. Elle croit choisir librement son mari ; elle est en fait le dernier échelon.",
+   "citation": "Oui, Bel-Ami, je vous épouserais, car vous me plaisez beaucoup plus que tous les autres.",
+   "citation_source": "deuxième partie, chapitre 8, Suzanne"
+  },
+  {
+   "nom": "Monsieur Walter",
+   "role": "directeur de La Vie Française, député et financier",
+   "description": "Gros homme à lunettes, avare des centimes et joueur de millions, il a fondé son journal pour servir ses spéculations. Il laisse croire que l’expédition du Maroc n’aura pas lieu, rachète l’emprunt à bas prix, puis encaisse le bénéfice. L’argent le transforme aux yeux de tous : on méprisait un banquier douteux, on s’incline devant un maître. Il juge vite et juste : il devine en Georges un homme dangereux, donc utile, et préfère lui donner sa fille plutôt qu’un scandale. Le narrateur et plusieurs personnages lui appliquent les clichés antisémites courants à l’époque ; une lecture d’aujourd’hui doit les nommer comme tels et regarder la vraie cible, l’alliance de la banque, de la presse et du pouvoir.",
+   "citation": "C’est un homme d’avenir. Il sera député et ministre.",
+   "citation_source": "deuxième partie, chapitre 9, Walter"
+  },
+  {
+   "nom": "Charles Forestier",
+   "role": "ami de régiment, rédacteur politique, premier mari de Madeleine",
+   "description": "Ancien camarade du 6e hussards, il est devenu en trois ans un bourgeois bien vêtu, avec un ventre, des relations et une mauvaise toux. Il ouvre à Duroy la porte du journal, puis le traite en subalterne quand le débutant l’encombre. Il ne sait pas, ou ne dit pas, que ses confrères connaissent la vraie plume de ses articles. Sa mort à Cannes fait de lui bien plus qu’un souvenir : Georges prend sa place au journal, dans son appartement et auprès de sa femme, et on l’appelle Forestier par moquerie. Il annonce ainsi au héros qu’un homme se remplace, même au lit et à la table.",
+   "citation": "Il faut s’imposer et non pas demander.",
+   "citation_source": "première partie, chapitre 1, Forestier"
+  },
+  {
+   "nom": "Norbert de Varenne",
+   "role": "vieux poète et chroniqueur de La Vie Française",
+   "description": "Les cheveux longs, le linge douteux, il a connu la gloire et n’en attend plus rien. Il est l’autre voix du roman : une nuit d’hiver, il explique à Duroy que la mort ronge chaque geste et que la solitude rend la vieillesse affreuse. Le jeune homme écoute, frissonne, puis croise une femme parfumée et l’oublie. Mais la leçon revient à Cannes, devant Forestier. Lucide sans être envieux, il porte chez Walter un toast ironique à l’esprit contre les millions, et commente le mariage final en spectateur. Beaucoup de lecteurs entendent chez lui le pessimisme de Maupassant.",
+   "citation": "Vivre enfin, c’est mourir !",
+   "citation_source": "première partie, chapitre 6, Norbert de Varenne"
+  },
+  {
+   "nom": "Laroche-Mathieu",
+   "role": "député puis ministre des affaires étrangères",
+   "description": "Avocat de province, bel homme sans convictions, il doit son portefeuille à la campagne menée par La Vie Française. Associé de Walter dans l’affaire du Maroc, il ment à la Chambre et aux journalistes. Il traite Du Roy de haut et lui dicte ses articles, ce qui nourrit une haine tenace. Il devient l’amant de Madeleine. Le commissaire le découvre sous un drap, muet, grotesque, en homme qui n’ose dire son nom. Son renversement en une soirée montre que le vrai pouvoir appartient à la presse et à l’argent, non au titre de ministre.",
+   "citation": "sorte de jésuite républicain et de champignon libéral de nature douteuse",
+   "citation_source": "deuxième partie, chapitre 2, narrateur"
+  },
+  {
+   "nom": "Le comte de Vaudrec",
+   "role": "vieil ami et bienfaiteur de Madeleine",
+   "description": "Aristocrate courtois, il vient chez Madeleine sans se faire annoncer, du vivant de Forestier comme après. Il garde son couvert du lundi chez les Du Roy. Est-il son amant, son protecteur, son père ? Le roman ne répond jamais ; Saint-Potin affirme, Madeleine nie, Georges décide selon son intérêt. Sa mort relance l’intrigue : il lègue toute sa fortune à la jeune femme, ce qui donne à Georges le prétexte moral dont il a besoin pour en prendre la moitié.",
+   "citation": "Tu as été la maîtresse de Vaudrec ?",
+   "citation_source": "deuxième partie, chapitre 6, Georges"
+  },
+  {
+   "nom": "Jacques Rival",
+   "role": "chroniqueur mondain, spécialiste des duels",
+   "description": "Élégant, sûr de lui, content de lui, il règne sur les salles d’armes et règle les affaires d’honneur comme des formalités. C’est lui qui entraîne Duroy au pistolet dans sa cave, lui sert de témoin et le conduit au Vésinet. Son assaut d’escrime au profit des orphelins, où les frais avalent la recette, tourne la charité mondaine en dérision. À la Madeleine, il fait la conversation avec Norbert de Varenne et renseigne ainsi le lecteur sur le destin des absents.",
+   "citation": "Bonjour, Bel-Ami.",
+   "citation_source": "deuxième partie, chapitre 3, Rival"
+  },
+  {
+   "nom": "Saint-Potin",
+   "role": "reporter, premier maître de Duroy",
+   "description": "De son vrai nom Thomas, il doit son sobriquet à son goût des potins. En une promenade, il enseigne à Duroy le vrai métier : ne pas rencontrer les personnages qu’on fait parler, se renseigner auprès des concierges d’hôtel et facturer des fiacres qu’on n’a pas pris. Bavard et médisant, il renseigne aussi le lecteur sur l’avarice de Walter et sur le passé de Madeleine, sans qu’on puisse tout croire. Il représente l’échelon modeste où un homme sans ambition reste toute sa vie.",
+   "citation": "Ils répondent tous la même chose, d’après moi.",
+   "citation_source": "première partie, chapitre 4, Saint-Potin"
+  },
+  {
+   "nom": "Rachel",
+   "role": "prostituée des Folies-Bergère",
+   "description": "Brune, forte, fardée, elle choisit Duroy dès le premier soir et lui accorde des faveurs qu’elle fait payer aux autres. Il l’estime commode et l’oublie sitôt qu’il a une maîtresse mondaine. Quand il feint de ne pas la voir, au bras de Clotilde, elle crie son mépris devant toute la salle. Plus tard, elle l’humilie encore d’un mot. Son rôle est bref mais net : elle voit avant tout le monde que Georges, lui aussi, vit de ses charmes.",
+   "citation": "Je ne fréquente pas les dos verts.",
+   "citation_source": "première partie, chapitre 6, Rachel"
+  },
+  {
+   "nom": "Laurine de Marelle",
+   "role": "fille de Clotilde, qui invente le surnom Bel-Ami",
+   "description": "Petite fille grave, elle n’embrasse d’ordinaire que les femmes. Duroy l’apprivoise dès le premier dîner, puis en jouant à chat perché. Elle lui donne le nom qui fera sa fortune mondaine. Quand il épouse Madeleine, elle le salue avec cérémonie et le fuit : l’enfant est la première à sentir la trahison, et sa rancune, elle, ne passe pas.",
+   "citation": "Ah ! Bel-Ami !",
+   "citation_source": "première partie, chapitre 5, Laurine"
+  },
+  {
+   "nom": "Rose Walter",
+   "role": "fille aînée de Walter",
+   "description": "Laide et effacée selon le narrateur, elle sert de repoussoir à sa sœur. Le journal et le monde parlent peu d’elle ; elle épouse finalement le comte de Latour-Yvelin. Le contraste entre les deux filles rappelle que, dans ce milieu, une héritière est évaluée comme un placement, avec sa dot et son visage.",
+   "citation": "une de ces filles qu’on ne voit pas, à qui on ne parle pas, et dont on ne dit rien",
+   "citation_source": "deuxième partie, chapitre 3, narrateur"
+  },
+  {
+   "nom": "Monsieur de Marelle",
+   "role": "mari de Clotilde, inspecteur de la ligne du Nord",
+   "description": "Homme calme et courtois, il ne passe qu’une semaine par mois à Paris. Il accueille Duroy avec plaisir, l’invite à dîner et lui parle d’agriculture. Georges, un instant gêné, s’amuse bientôt de cette confiance. C’est aussi ce mari trompé qui, sans rien savoir, annonce à Clotilde le mariage de son amant.",
+   "citation": "il est inspecteur de la ligne du Nord",
+   "citation_source": "première partie, chapitre 5, Madeleine"
+  },
+  {
+   "nom": "Le père et la mère Duroy",
+   "role": "cabaretiers à Canteleu, près de Rouen",
+   "description": "Ils se sont privés pour payer des études à leur fils et tiennent une petite auberge, À la Belle-Vue. Le père, jovial, plaisante grassement ; la mère, usée par le travail, regarde sa bru comme une ennemie. Leur patois et leur table grossière font fuir Madeleine en une nuit. Ils mesurent la distance parcourue par Georges, qui, le jour de son triomphe à la Madeleine, les revoit en pensée servant à boire dans leur cabaret.",
+   "citation": "J’te souhaite de n’point r’gretter c’que t’as fait.",
+   "citation_source": "deuxième partie, chapitre 1, la mère Duroy"
+  }
+ ],
+ "analyse_intro": "Bel-Ami se lit comme une ascension, mais sa construction est circulaire : une rue de Paris au début, une autre foule à la fin, et le même homme qui avance en bousculant les autres. Pour une analyse solide, il faut tenir ensemble trois fils : la carrière de Duroy, le système de la presse et de l’argent, et l’ombre de la mort qui accompagne chaque succès.",
+ "themes": [
+  {
+   "titre": "Comment Georges Duroy réussit-il à s’élever dans la société ?",
+   "texte": [
+    "Duroy n’a ni fortune, ni diplôme, ni talent d’écrivain. Maupassant ne le cache pas : il échoue devant sa page blanche et son second article est refusé trois fois. Sa réussite vient d’ailleurs. Forestier lui en donne la recette dès le premier chapitre : dans une ville où l’on juge vite, l’assurance tient lieu de compétence. Duroy apprend donc à se tenir, à placer un mot au bon moment, à se taire quand il ignore.",
+    "Il sait aussi se servir de chaque relation puis l’abandonner. Forestier lui prête l’argent de son premier habit et meurt remplacé. Madeleine lui apprend à écrire et finit au bras d’un commissaire. Virginie Walter lui livre un secret financier et perd sa fille. L’ordre des étapes est frappant : reporter, chef des Échos, chroniqueur, rédacteur politique, rédacteur en chef. Chaque grade correspond à une femme séduite ou à un homme écarté.",
+    "Le roman reprend ainsi le schéma du récit d’apprentissage, mais en le vidant de sa valeur morale. Le jeune provincial apprend beaucoup de choses et ne devient pas meilleur. L’expérience ne lui donne pas la sagesse, elle lui retire ses derniers scrupules."
+   ],
+   "citations": [
+    "Un homme un peu malin devient plus facilement ministre que chef de bureau.",
+    "Le monde est aux forts. Il faut être fort. Il faut être au-dessus de tout.",
+    "Les hommes forts arrivent toujours, soit par un moyen, soit par un autre."
+   ],
+   "citations_refs": [
+    "première partie, chapitre 1, Forestier",
+    "deuxième partie, chapitre 2, pensée de Georges",
+    "deuxième partie, chapitre 7, Georges"
+   ]
+  },
+  {
+   "titre": "Quelle place les femmes occupent-elles dans Bel-Ami ?",
+   "texte": [
+    "Elles font tout et ne possèdent presque rien. Madeleine écrit la politique du journal, mais l’article porte le nom de son mari. Clotilde paie le logement, mais au nom de Duroy. Mme Walter connaît le secret du Maroc, mais ne peut jouer en Bourse qu’à l’insu de son époux. La loi achève le tableau : quand Madeleine hérite, elle a besoin de l’autorisation de Georges pour accepter, et c’est par là qu’il la tient.",
+    "Le héros les classe selon leur utilité. Il prend Rachel pour le plaisir, Clotilde pour le monde, Madeleine pour la carrière, Virginie pour la revanche et Suzanne pour les millions. Après la nuit du Bois, il théorise même son mépris. Pourtant le roman ne partage pas ce regard. Les femmes y sont plus lucides que lui : Madeleine négocie son mariage comme un contrat, Clotilde lui dit ses vérités, Rachel perce sa fausse élégance.",
+    "Maupassant montre donc une société où l’intelligence féminine doit passer par un corps d’homme. Le destin des quatre femmes est d’ailleurs inégal : Mme Walter est détruite, Suzanne va l’être peut-être, Clotilde pardonne, et Madeleine, dépouillée, recommence avec un autre."
+   ],
+   "citations": [
+    "C’est encore par elles qu’on arrive le plus vite.",
+    "une égale, une alliée, et non pas une inférieure ni une épouse obéissante et soumise",
+    "Toutes les femmes sont des filles, il faut s’en servir et ne leur rien donner de soi."
+   ],
+   "citations_refs": [
+    "première partie, chapitre 1, Forestier",
+    "première partie, chapitre 8, Madeleine",
+    "deuxième partie, chapitre 2, pensée de Georges"
+   ]
+  },
+  {
+   "titre": "Comment Maupassant critique-t-il la presse et le journalisme ?",
+   "texte": [
+    "La Vie Française n’est pas née pour informer. Walter l’a fondée pour appuyer ses affaires, et sa ligne politique change selon les cours. Saint-Potin l’explique en riant à Duroy : les entretiens avec les visiteurs étrangers se fabriquent au café, à partir de la même réponse. Le bilboquet, auquel jouent les rédacteurs pendant que le public attend dans l’antichambre, résume le sérieux de la maison.",
+    "Duroy se forme à cette école. Son premier article paraît sous son nom sans être de lui ; on le ressert plus tard, à peine retouché, pour appuyer une campagne marocaine. Un écho qu’il défend à peine le conduit sur le pré, car il faut sauver la réputation du journal, pas la vérité. Les nouvelles servent à lancer un bruit, à faire monter une valeur, à abattre un ministre.",
+    "Maupassant connaît bien ce milieu : il écrit alors pour les quotidiens. Sa satire est précise parce qu’elle décrit des pratiques, la chronique, l’écho, la réclame, plutôt que des idées. Elle n’accuse pas seulement quelques hommes malhonnêtes, elle décrit un système où banque, tribune et journal appartiennent aux mêmes mains."
+   ],
+   "citations": [
+    "n’a été fondé que pour soutenir ses opérations de bourse et ses entreprises de toute sorte",
+    "La Vie Française était avant tout un journal d’argent",
+    "C’est par eux qu’on lance les nouvelles, qu’on fait courir les bruits, qu’on agit sur le public et sur la rente."
+   ],
+   "citations_refs": [
+    "première partie, chapitre 4, Saint-Potin",
+    "première partie, chapitre 6, narrateur",
+    "première partie, chapitre 6, narrateur"
+   ]
+  },
+  {
+   "titre": "Que représente l’argent dans le roman ?",
+   "texte": [
+    "Le livre s’ouvre sur une pièce de cent sous et compte, à la ligne près, ce qu’un homme pauvre peut manger avec trois francs quarante. Il se ferme sur un mariage à plusieurs millions. Entre les deux, Maupassant note les sommes comme un comptable : quinze cents francs de traitement, deux louis prêtés, deux cents francs par mois au journal, vingt francs cachés dans un gousset, soixante-dix mille francs gagnés au Maroc, cinq cent mille arrachés à Madeleine.",
+    "Ces chiffres mesurent aussi la conscience du héros. Il rougit d’abord du louis de Clotilde, se promet de le rendre, inscrit sa dette, puis trouve naturel d’être entretenu. Pour l’héritage de Vaudrec, il parle d’honneur afin d’obtenir la moitié. Le partage effectué, il n’en est plus question.",
+    "L’argent ne rassasie jamais. Devant l’hôtel des Walter, son demi-million lui paraît une aumône. La richesse n’est pas une quantité, c’est un rang comparé à celui des autres. C’est pourquoi l’envie, plus que l’avidité, le fait avancer d’un chapitre au suivant."
+   ],
+   "citations": [
+    "On était au 28 juin, et il lui restait juste en poche trois francs quarante pour finir le mois.",
+    "Voilà des millionnaires qui passent.",
+    "Voilà les maisons où il faut vivre."
+   ],
+   "citations_refs": [
+    "première partie, chapitre 1, narrateur",
+    "deuxième partie, chapitre 6, Georges",
+    "deuxième partie, chapitre 7, pensée de Georges"
+   ]
+  },
+  {
+   "titre": "Pourquoi les miroirs reviennent-ils si souvent ?",
+   "texte": [
+    "Trois glaces jalonnent l’escalier des Forestier, et Duroy s’y découvre avant d’avoir ouvert la bouche. Il se prend pour un autre, puis travaille ses sourires. Le reflet lui donne la confiance qui lui manquait : il n’est pas encore un homme du monde, mais il en a l’image, et cela suffit. En redescendant, il se salue lui-même.",
+    "Plus tard, le même escalier devient le sien. Il s’y regarde en rentrant chez Madeleine, puis, le soir de la donation, il éclaire son reflet avec une allumette. Cette fois, le couple surgit de la nuit comme deux spectres et y retourne aussitôt. Le triomphe et l’inquiétude tiennent dans la même image.",
+    "Le tableau du Christ joue encore ce jeu du double : Suzanne puis sa mère y reconnaissent Bel-Ami. À la dernière ligne enfin, une glace reparaît, mais c’est Clotilde qui s’y recoiffe. Le motif relie ainsi la vanité, l’apparence sociale et la mort. Il rappelle que Georges vit devant un public, et que, sans regard posé sur lui, il ne sait pas très bien qui il est."
+   ],
+   "citations": [
+    "Alors il s’étudia comme font les acteurs pour apprendre leurs rôles.",
+    "Ils avaient l’air de fantômes apparus et prêts à s’évanouir dans la nuit.",
+    "Mais il vous ressemble, Bel-Ami."
+   ],
+   "citations_refs": [
+    "première partie, chapitre 2, narrateur",
+    "deuxième partie, chapitre 6, narrateur",
+    "deuxième partie, chapitre 7, Suzanne"
+   ]
+  },
+  {
+   "titre": "Quel rôle la mort joue-t-elle dans ce roman de la réussite ?",
+   "texte": [
+    "Elle surgit chaque fois que Duroy avance. Norbert de Varenne lui en parle le soir où il vient d’être fêté chez les Walter. Le duel le laisse claquer des dents devant son propre lit. À Cannes, il assiste à l’agonie de Forestier, dont il va prendre la femme. La fortune arrive avec l’enterrement de Vaudrec. Le succès semble avoir besoin d’un cadavre.",
+    "Le vieux poète formule ce que le héros refuse d’entendre : on meurt un peu à chaque geste. Pendant la veillée, Duroy s’approche de cette idée, il mesure la disparition totale d’un être, puis se sauve par le désir. Aimer, posséder, monter, voilà ses façons d’oublier.",
+    "Le lecteur, lui, n’oublie pas. La métaphore de la côte que l’on gravit avant de redescendre donne un arrière-goût amer au triomphe final, où Georges descend justement les marches de la Madeleine. Bel-Ami est donc le récit d’une ascension écrit par un pessimiste : la question n’est pas de savoir si le héros gagnera, mais ce que vaut la victoire."
+   ],
+   "citations": [
+    "Vivre enfin, c’est mourir !",
+    "Et jamais un être ne revient, insecte, homme ou planète !",
+    "Demain, à cette heure-ci, je serai peut-être mort."
+   ],
+   "citations_refs": [
+    "première partie, chapitre 6, Norbert de Varenne",
+    "première partie, chapitre 8, pensée de Duroy",
+    "première partie, chapitre 7, pensée de Duroy"
+   ]
+  },
+  {
+   "titre": "Quelle est la morale de Bel-Ami ?",
+   "texte": [
+    "Aucune leçon n’est énoncée, et la fin a de quoi choquer : le menteur est béni par un évêque, applaudi par la foule et promis à la politique. Dans un conte, il serait puni. Maupassant laisse les faits accuser. L’évêque félicite un homme dont le lecteur connaît tous les calculs ; ce décalage produit l’ironie et tient lieu de jugement.",
+    "La satire vise moins Georges que ceux qui le laissent monter. Walter sait à quel gendre il a affaire et s’incline devant son habileté. Rival et Norbert de Varenne constatent sans s’indigner. Clotilde, battue deux mois plus tôt, lui tend la main. Une société qui admire la réussite sans demander son prix mérite les vainqueurs qu’elle se donne.",
+    "On peut lire le roman comme une fable cynique, où l’avenir appartient aux habiles. On peut aussi y voir un avertissement : Georges, comblé, ne pense qu’à lui et regarde déjà ailleurs. Il a tout obtenu sauf le repos. Les deux lectures se défendent, à condition de citer la dernière page."
+   ],
+   "citations": [
+    "Parbleu ! Les imbéciles et les niais sont toujours des dupes !",
+    "Vous êtes parmi les heureux de la terre, parmi les plus riches et les plus respectés.",
+    "Il ne voyait personne. Il ne pensait qu’à lui."
+   ],
+   "citations_refs": [
+    "deuxième partie, chapitre 10, Georges",
+    "deuxième partie, chapitre 10, l’évêque",
+    "deuxième partie, chapitre 10, narrateur"
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "texte": "Il faut s’imposer et non pas demander.",
+   "chapitre": "Première partie, chapitre 1, Forestier",
+   "contexte": "Forestier explique Paris à son ancien camarade, qui se plaint de ne connaître personne et de n’avoir aucun diplôme. Le conseil sert de règle au roman entier : Duroy obtiendra tout par l’aplomb. L’ironie veut que l’élève l’applique bientôt contre son maître."
+  },
+  {
+   "texte": "C’est encore par elles qu’on arrive le plus vite.",
+   "chapitre": "Première partie, chapitre 1, Forestier",
+   "contexte": "Aux Folies-Bergère, Forestier remarque les regards des femmes sur Duroy et lui révèle son meilleur atout. Il ignore que sa propre épouse fera partie du parcours. Cette phrase annonce Clotilde, Madeleine, Mme Walter et Suzanne, et sert souvent d’appui aux dissertations."
+  },
+  {
+   "texte": "Alors il s’étudia comme font les acteurs pour apprendre leurs rôles.",
+   "chapitre": "Première partie, chapitre 2, narrateur",
+   "contexte": "Devant la glace de l’escalier, Duroy répète ses sourires avant le dîner. La comparaison avec le comédien définit le personnage : il ne se demande pas qui il est, mais ce qu’il faut montrer. La vie mondaine devient une scène, et la réussite une affaire de jeu."
+  },
+  {
+   "texte": "C’est comme ça qu’on écrit un article, mon cher monsieur. Signez, s’il vous plaît.",
+   "chapitre": "Première partie, chapitre 3, Madeleine",
+   "contexte": "Madeleine vient de dicter le premier article de Duroy. Le ton est moqueur, l’ordre est clair : elle fournit le texte, il donne le nom. La réplique résume le travail invisible des femmes et prépare le mariage de la seconde partie, fondé sur le même partage."
+  },
+  {
+   "texte": "Son journal, qui est officieux, catholique, libéral, républicain, orléaniste, tarte à la crème et boutique à treize, n’a été fondé que pour soutenir ses opérations de bourse et ses entreprises de toute sorte.",
+   "chapitre": "Première partie, chapitre 4, Saint-Potin",
+   "contexte": "Saint-Potin présente La Vie Française à son nouveau collègue. L’accumulation d’étiquettes contradictoires, qui tombe dans le comique, prouve que le journal n’a pas d’opinion. Il n’a que des intérêts. C’est la citation la plus utile pour traiter la satire de la presse."
+  },
+  {
+   "texte": "Il en tenait une, enfin, une femme mariée ! une femme du monde ! du vrai monde ! du monde parisien !",
+   "chapitre": "Première partie, chapitre 5, pensée de Duroy",
+   "contexte": "Duroy sort du fiacre où Clotilde vient de lui céder. Il ne pense ni à elle ni à l’amour, mais à son rang. Les exclamations montent par paliers, comme sa vanité. Le discours indirect libre laisse le personnage se trahir sans commentaire du narrateur."
+  },
+  {
+   "texte": "La vie est une côte. Tant qu’on monte, on regarde le sommet, et on se sent heureux ; mais, lorsqu’on arrive en haut, on aperçoit tout d’un coup la descente, et la fin, qui est la mort.",
+   "chapitre": "Première partie, chapitre 6, Norbert de Varenne",
+   "contexte": "En pleine nuit, le vieux poète raccompagne Duroy après un dîner chez les Walter. L’image de la côte répond à celle de l’ascension sociale : le jeune homme monte et ne voit que le sommet. Elle donne au roman une profondeur pessimiste qui dépasse la satire."
+  },
+  {
+   "texte": "Peut-on avoir peur malgré soi ?",
+   "chapitre": "Première partie, chapitre 7, pensée de Duroy",
+   "contexte": "La nuit d’avant le duel, Duroy tremble et s’interroge. Pour la première fois, son corps ne lui obéit plus. La question fissure le personnage du beau soldat sûr de lui. Quelques heures après, le danger passé, il racontera tranquillement qu’il n’a rien ressenti."
+  },
+  {
+   "texte": "Le mariage pour moi n’est pas une chaîne, mais une association.",
+   "chapitre": "Première partie, chapitre 8, Madeleine",
+   "contexte": "Forestier vient de mourir et Duroy s’est proposé. Madeleine répond par des conditions, sans promettre. Elle réclame la liberté et l’égalité, exigence audacieuse à cette date. Le mot association a aussi un sens commercial, que Georges comprendra mieux que l’autre."
+  },
+  {
+   "texte": "Le monde est aux forts. Il faut être fort. Il faut être au-dessus de tout.",
+   "chapitre": "Deuxième partie, chapitre 2, pensée de Georges",
+   "contexte": "Au retour du Bois, persuadé que Madeleine a trompé Forestier, Georges étouffe sa douleur sous des maximes. Trois phrases brèves, répétant le même mot, lui servent de carapace. C’est le tournant du livre : la jalousie d’un mari se change en programme d’ambitieux."
+  },
+  {
+   "texte": "Car les paroles d’amour, qui sont toujours les mêmes, prennent le goût des lèvres dont elles sortent.",
+   "chapitre": "Deuxième partie, chapitre 5, narrateur",
+   "contexte": "Mme Walter agace Georges avec les mots tendres qui le charmaient chez Clotilde. Le narrateur généralise en moraliste : le langage amoureux ne vaut que par celui ou celle qui le prononce. La formule est belle, mais elle accompagne une situation cruelle."
+  },
+  {
+   "texte": "Voilà des millionnaires qui passent.",
+   "chapitre": "Deuxième partie, chapitre 6, Georges",
+   "contexte": "Le soir de la donation, Georges éclaire d’une allumette la glace de l’escalier et salue le couple qu’il y voit. Le narrateur vient pourtant de comparer ces deux reflets à des fantômes, et le cri de victoire sonne faux. La richesse apparaît brillante et déjà menacée."
+  },
+  {
+   "texte": "Tout est affaire de nuances dans la vie…",
+   "chapitre": "Deuxième partie, chapitre 6, Georges",
+   "contexte": "Georges cherche à transformer l’héritage de Vaudrec en partage avantageux. Il a joué l’époux outragé, il devient négociateur. Les points de suspension font entendre l’hésitation étudiée. En peu de mots, il ramène l’honneur conjugal à une question de présentation."
+  },
+  {
+   "texte": "Oui, il ira loin, le gredin.",
+   "chapitre": "Deuxième partie, chapitre 8, Walter",
+   "contexte": "Georges vient d’annoncer la chute de Laroche-Mathieu. Le directeur le regarde partir et le juge avec une admiration inquiète. Le verbe d’avenir et l’insulte se renforcent : dans ce monde, la canaillerie est une qualité professionnelle et presque un compliment."
+  },
+  {
+   "texte": "Tu trompes tout le monde, tu exploites tout le monde, tu prends du plaisir et de l’argent partout, et tu veux que je te traite comme un honnête homme ?",
+   "chapitre": "Deuxième partie, chapitre 10, Clotilde",
+   "contexte": "Clotilde vient d’apprendre que Georges épouse Suzanne. Elle dresse le bilan de sa carrière en une phrase, construite sur la répétition de la deuxième personne. C’est le réquisitoire le plus net du roman ; la réponse sera la violence, puis, deux mois après, un nouveau rendez-vous muet."
+  },
+  {
+   "texte": "Et il lui sembla qu’il allait faire un bond du portique de la Madeleine au portique du Palais-Bourbon.",
+   "chapitre": "Deuxième partie, chapitre 10, narrateur",
+   "contexte": "Sur le perron de l’église, Georges aperçoit la Chambre des députés de l’autre côté de la place de la Concorde. Deux façades à colonnes se répondent, et son désir les relie d’un saut. Le mariage n’est pas une arrivée ; la politique sera la prochaine marche."
+  }
+ ],
+ "explications": [
+  {
+   "slug": "incipit-duroy-sur-les-boulevards",
+   "titre": "Incipit : Georges Duroy sort du restaurant (I, 1)",
+   "extrait": "Quand la caissière lui eut rendu la monnaie de sa pièce de cent sous, Georges Duroy sortit du restaurant.\nComme il portait beau, par nature et par pose d’ancien sous-officier, il cambra sa taille, frisa sa moustache d’un geste militaire et familier, et jeta sur les dîneurs attardés un regard rapide et circulaire, un de ces regards de joli garçon, qui s’étendent comme des coups d’épervier.\nLes femmes avaient levé la tête vers lui, trois petites ouvrières, une maîtresse de musique entre deux âges, mal peignée, négligée, coiffée d’un chapeau toujours poussiéreux et vêtue d’une robe toujours de travers, et deux bourgeoises avec leurs maris, habituées de cette gargote à prix fixe.\nLorsqu’il fut sur le trottoir, il demeura un instant immobile, se demandant ce qu’il allait faire.\nOn était au 28 juin, et il lui restait juste en poche trois francs quarante pour finir le mois.\nCela représentait deux dîners sans déjeuners, ou deux déjeuners sans dîners, au choix.\nIl réfléchit que les repas du matin étant de vingt-deux sous, au lieu de trente que coûtaient ceux du soir, il lui resterait, en se contentant des déjeuners, un franc vingt centimes de boni, ce qui représentait encore deux collations au pain et au saucisson, plus deux bocks sur le boulevard.\nC’était là sa grande dépense et son grand plaisir des nuits ; et il se mit à descendre la rue Notre-Dame-de-Lorette.\nIl marchait ainsi qu’au temps où il portait l’uniforme des hussards, la poitrine bombée, les jambes un peu entr’ouvertes comme s’il venait de descendre de cheval ; et il avançait brutalement dans la rue pleine de monde, heurtant les épaules, poussant les gens pour ne point se déranger de sa route.\nIl inclinait légèrement sur l’oreille son chapeau à haute forme assez défraîchi, et battait le pavé de son talon.\nIl avait l’air de toujours défier quelqu’un, les passants, les maisons, la ville entière, par chic de beau soldat tombé dans le civil.\nQuoique habillé d’un complet de soixante francs, il gardait une certaine élégance tapageuse, un peu commune, réelle cependant.\nGrand, bien fait, blond, d’un blond châtain vaguement roussi, avec une moustache retroussée, qui semblait mousser sur sa lèvre, des yeux bleus, clairs, troués d’une pupille toute petite, des cheveux frisés naturellement, séparés par une raie au milieu du crâne, il ressemblait bien au mauvais sujet des romans populaires.",
+   "situation": "Ce sont les premières lignes du roman. Le lecteur ne sait rien encore : il découvre un homme qui quitte un restaurant modeste, compte ce qui lui reste et descend une rue de Paris. Le nom, l’ancien métier, la pauvreté et le physique du héros sont donnés en une page, sans présentation officielle, par ses gestes.",
+   "problematique": "Comment cet incipit fait-il d’un passant sans le sou un conquérant déjà inquiétant ?",
+   "mouvements": [
+    {
+     "titre": "Une sortie de restaurant qui ressemble à une entrée en scène",
+     "lignes": "l. 1 à 3",
+     "analyse": [
+      "Le roman commence au milieu d’une action banale. La subordonnée « Quand la caissière lui eut rendu la monnaie de sa pièce de cent sous » place l’argent avant l’homme : on voit une pièce de cinq francs, puis seulement le nom de Georges Duroy, sujet de la principale. Dès la première phrase, une femme donne et le héros reçoit. Le lecteur ne le remarque pas encore, mais toute la carrière du personnage tient dans ce geste.",
+      "La deuxième phrase aligne trois verbes au passé simple, « il cambra sa taille, frisa sa moustache » puis « jeta sur les dîneurs attardés un regard ». Le rythme ternaire donne l’impression d’un numéro bien réglé. Maupassant en indique la double origine : « par nature et par pose d’ancien sous-officier ». Duroy est beau, et il le fait savoir. Le naturel et le calcul sont déjà indissociables. La moustache, frisée d’un geste « militaire et familier », deviendra son signe distinctif jusqu’à la fin du livre.",
+      "Le regard est défini par une comparaison de chasse : il s’étend « comme des coups d’épervier ». Le mot désigne un filet que l’on lance en rond, ce que préparait l’adjectif « circulaire », mais il évoque aussi le rapace. Pêcheur ou oiseau de proie, Duroy regarde une salle comme une réserve de captures. Le passage au présent, dans la relative qui parle des regards « de joli garçon », transforme le cas particulier en type.",
+      "La troisième phrase donne la prise : « Les femmes avaient levé la tête vers lui ». Le plus-que-parfait suggère que l’effet a été immédiat, avant même d’être raconté. Trois catégories suivent, des ouvrières, une maîtresse de musique, des bourgeoises avec leurs maris. L’énumération parcourt les conditions sociales, sans oublier les femmes mariées. La maîtresse de musique, « mal peignée, négligée », est peinte en quelques traits cruels. Le mot « gargote », enfin, remet tout à sa place : le séducteur règne pour l’instant sur un décor à prix fixe."
+     ]
+    },
+    {
+     "titre": "Trois francs quarante : la faim mise en chiffres",
+     "lignes": "l. 4 à 8",
+     "analyse": [
+      "Dehors, l’élan se brise. « Lorsqu’il fut sur le trottoir, il demeura un instant immobile » : l’homme qui paradait ne sait pas où aller. Le discours indirect, « se demandant ce qu’il allait faire », ouvre la question que le livre entier va traiter. La phrase désigne une soirée ; elle vaut aussi pour une vie.",
+      "La date et la somme arrivent ensemble : « On était au 28 juin, et il lui restait juste en poche trois francs quarante pour finir le mois. » Le réalisme passe par la précision. Le lecteur peut faire l’opération avec le personnage, et Maupassant la lui fait faire. La phrase suivante propose un chiasme sec, « deux dîners sans déjeuners, ou deux déjeuners sans dîners », que ponctue l’ironie du « au choix ». La liberté du pauvre consiste à décider du repas qu’il sautera.",
+      "La phrase 7 est longue, encombrée de prix : vingt-deux sous, trente, un franc vingt centimes. Le mot « boni », emprunté au commerce, montre que Duroy raisonne en gestionnaire de sa misère. Le résultat du calcul est pourtant surprenant. L’économie ne sert ni à manger mieux ni à épargner : elle doit payer « deux bocks sur le boulevard ». Il préfère se priver pour paraître au café parmi les autres.",
+      "La phrase 8 confirme ce choix avec une répétition, « sa grande dépense et son grand plaisir des nuits ». Le boulevard est le lieu où l’on voit et où l’on est vu. En se dirigeant vers « la rue Notre-Dame-de-Lorette », Duroy descend géographiquement vers le centre des plaisirs et des journaux. Ce mouvement vers le bas est le premier pas d’une ascension : la rencontre avec Forestier l’attend quelques pages plus loin."
+     ]
+    },
+    {
+     "titre": "Le portrait d’un soldat lâché dans la ville",
+     "lignes": "l. 9 à 13",
+     "analyse": [
+      "Le portrait se construit en marchant. Les imparfaits, « Il marchait », « il avançait », « Il inclinait », décrivent une habitude autant qu’un instant. La comparaison avec le temps des hussards explique la démarche : « la poitrine bombée, les jambes un peu entr’ouvertes comme s’il venait de descendre de cheval ». Le cheval manque, l’uniforme aussi, mais le corps n’a pas changé d’époque.",
+      "L’adverbe « brutalement » apporte une note plus sombre. Duroy avance « heurtant les épaules, poussant les gens pour ne point se déranger de sa route ». Les deux participes présents décrivent un comportement de trottoir ; ils annoncent une méthode. Tous ceux qui se trouveront sur son chemin, Forestier, Laroche-Mathieu, Madeleine, seront écartés de la même façon. La phrase 11 agrandit la cible par une gradation, « les passants, les maisons, la ville entière ». Paris est l’adversaire, et le combat est déclaré.",
+      "Le costume introduit une réserve. Le chapeau est « assez défraîchi », le complet vaut soixante francs, l’élégance est « tapageuse, un peu commune, réelle cependant ». Le narrateur corrige chaque compliment et chaque critique par l’adjectif suivant. Cette phrase hésitante évite la caricature : Duroy a de l’allure, mais une allure de seconde main.",
+      "La dernière phrase rassemble enfin le physique, sous la forme d’une liste : « Grand, bien fait, blond ». La moustache « semblait mousser sur sa lèvre », image qui rappelle les bocks convoités. Les yeux sont bleus et clairs, mais « troués d’une pupille toute petite » : le participe est violent et le regard, inquiétant. La chute donne la clé : « il ressemblait bien au mauvais sujet des romans populaires ». Maupassant s’amuse. Il classe son héros parmi les types de feuilleton, et prévient en même temps le lecteur qu’il ne trouvera pas ici un modèle."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la subordonnée dans la phrase « Quand la caissière lui eut rendu la monnaie de sa pièce de cent sous, Georges Duroy sortit du restaurant. »",
+    "Réponse : la phrase complexe comprend une principale, « Georges Duroy sortit du restaurant », et une subordonnée conjonctive circonstancielle introduite par « Quand ». Elle est complément circonstanciel de temps et peut être déplacée après la principale. Le verbe « eut rendu » est au passé antérieur ; « sortit » est au passé simple. Le passé antérieur marque une action achevée juste avant l’autre : il y a donc antériorité. L’ordre choisi a un effet de sens. La subordonnée placée en tête fait apparaître d’abord une femme et de l’argent, puis le héros. Le pronom « lui » annonce en outre un personnage que le lecteur ne connaît pas encore : c’est une cataphore, qui crée une légère attente avant le nom propre."
+   ],
+   "conclusion": [
+    "Cet incipit remplit sa fonction d’information, lieu, date, nom, passé, budget, mais il le fait par l’action et par le regard. Duroy apparaît séduisant, pauvre, orgueilleux et brutal. Aucun de ces traits n’est commenté : le lecteur les déduit d’une démarche et d’un compte de sous. La réponse à la question posée tient dans ce contraste, puisque l’homme n’a rien et se conduit déjà en propriétaire de la rue."
+   ],
+   "ouverture": [
+    "On peut rapprocher cette marche de la dernière page du roman : Georges traverse encore une foule, mais elle s’écarte pour lui et l’acclame. On peut aussi la comparer à l’arrivée de Rastignac dans Le Père Goriot de Balzac, autre jeune provincial sans argent qui défie Paris, mais dont la conscience résiste plus longtemps."
+   ]
+  },
+  {
+   "slug": "miroir-escalier-forestier",
+   "titre": "Le miroir de l’escalier avant le dîner Forestier (I, 2)",
+   "extrait": "Il montait lentement les marches, le cœur battant, l’esprit anxieux, harcelé surtout par la crainte d’être ridicule ; et, soudain, il aperçut en face de lui un monsieur en grande toilette qui le regardait.\nIls se trouvaient si près l’un de l’autre que Duroy fit un mouvement en arrière, puis il demeura stupéfait : c’était lui-même, reflété par une haute glace en pied qui formait sur le palier du premier une longue perspective de galerie.\nUn élan de joie le fit tressaillir, tant il se jugea mieux qu’il n’aurait cru.\nN’ayant chez lui que son petit miroir à barbe, il n’avait pu se contempler entièrement, et comme il n’y voyait que fort mal les diverses parties de sa toilette improvisée, il s’exagérait les imperfections, s’affolait à l’idée d’être grotesque.\nMais voilà qu’en s’apercevant brusquement dans la glace, il ne s’était pas même reconnu ; il s’était pris pour un autre, pour un homme du monde, qu’il avait trouvé fort bien, fort chic, au premier coup d’œil.\nEt maintenant, en se regardant avec soin, il reconnaissait que, vraiment, l’ensemble était satisfaisant.\nAlors il s’étudia comme font les acteurs pour apprendre leurs rôles.\nIl se sourit, se tendit la main, fit des gestes, exprima des sentiments : l’étonnement, le plaisir, l’approbation ; et il chercha les degrés du sourire et les intentions de l’œil pour se montrer galant auprès des dames, leur faire comprendre qu’on les admire et qu’on les désire.\nUne porte s’ouvrit dans l’escalier.\nIl eut peur d’être surpris et il se mit à monter fort vite, avec la crainte d’avoir été vu, minaudant ainsi, par quelque invité de son ami.\nEn arrivant au second étage, il aperçut une autre glace et il ralentit sa marche pour se regarder passer.\nSa tournure lui parut vraiment élégante.\nIl marchait bien.\nEt une confiance immodérée en lui-même emplit son âme.\nCertes, il réussirait avec cette figure-là et son désir d’arriver, et la résolution qu’il se connaissait et l’indépendance de son esprit.\nIl avait envie de courir, de sauter en gravissant le dernier étage.\nIl s’arrêta devant la troisième glace, frisa sa moustache d’un mouvement qui lui était familier, ôta son chapeau pour rajuster sa chevelure, et murmura à mi-voix comme il faisait souvent : « Voilà une excellente invention. »\nPuis, tendant la main vers le timbre, il sonna.",
+   "situation": "Invité par Charles Forestier, Duroy se rend rue Fontaine en habit loué. Ses bottines ne sont pas vernies, sa chemise est bon marché, et c’est la première fois qu’il porte ce costume. Dans l’escalier, trois glaces l’attendent, une par palier. L’extrait suit sa montée, de l’angoisse du premier étage au coup de sonnette du troisième.",
+   "problematique": "Comment une simple montée d’escalier devient-elle la naissance d’un personnage social ?",
+   "mouvements": [
+    {
+     "titre": "L’inconnu du premier palier",
+     "lignes": "l. 1 à 6",
+     "analyse": [
+      "La phrase d’ouverture ralentit le temps : « Il montait lentement les marches, le cœur battant, l’esprit anxieux ». L’imparfait et les groupes juxtaposés miment une progression pénible. La peur est précisée par un superlatif, « harcelé surtout par la crainte d’être ridicule ». Duroy ne craint ni l’échec ni la faute, seulement le regard d’autrui. Le passé simple « il aperçut », annoncé par « soudain », rompt ce mouvement.",
+      "Maupassant joue alors au lecteur le même tour qu’à son héros. Il écrit « un monsieur en grande toilette qui le regardait », avec un article indéfini, et ne corrige pas l’erreur tout de suite. Nous croyons, comme Duroy, à la présence d’un invité. La révélation vient après deux-points, sèche : « c’était lui-même ». Le point de vue interne produit un effet de surprise et une légère comédie, puisque le personnage a reculé devant sa propre image.",
+      "L’émotion change aussitôt de signe. « Un élan de joie le fit tressaillir » répond à l’anxiété initiale. L’explication est toute matérielle : il ne possède qu’un « petit miroir à barbe », où il ne se voit que par morceaux. L’homme pauvre n’a pas accès à son image entière. La glace en pied, objet de luxe, lui offre pour la première fois son unité. Le décor bourgeois fabrique littéralement le bourgeois.",
+      "La phrase 5 est la plus importante du passage. « Il s’était pris pour un autre, pour un homme du monde » : la reprise de la préposition fait passer de l’étranger au modèle. Être un homme du monde consiste ici à en avoir l’air pour un spectateur pressé, « au premier coup d’œil ». L’adjectif « chic », que renforce l’adverbe répété dans « fort bien, fort chic », est un mot à la mode, que le narrateur emprunte à son personnage. Le jugement se stabilise enfin avec « satisfaisant », terme modeste et presque administratif, comme si l’employé signait un rapport sur sa propre personne."
+     ]
+    },
+    {
+     "titre": "La répétition d’un comédien surpris",
+     "lignes": "l. 7 à 10",
+     "analyse": [
+      "Une comparaison explicite donne le sens de la scène : « Alors il s’étudia comme font les acteurs pour apprendre leurs rôles. » Le verbe pronominal place Duroy des deux côtés, celui qui observe et celui qu’on observe. Le présent « font » renvoie à un usage général ; il classe le héros dans une profession. La vie mondaine sera donc un spectacle, et l’on y entre après répétition.",
+      "Le catalogue des exercices est drôle par sa précision. Trois verbes d’action, « Il se sourit, se tendit la main, fit des gestes », puis une formule plus étrange, « exprima des sentiments ». Les noms qui suivent, « l’étonnement, le plaisir, l’approbation », ne désignent plus ce qu’il éprouve, mais ce qu’il sait montrer. Une émotion devient une grimace correctement exécutée. Cette séparation entre l’intérieur et l’extérieur expliquera bien des scènes, des sanglots feints chez Mme Walter aux indignations d’honneur devant l’héritage.",
+      "Le but de l’entraînement apparaît à la fin : « se montrer galant auprès des dames, leur faire comprendre qu’on les admire et qu’on les désire ». Le pronom « on » est révélateur. Duroy ne pense à aucune femme en particulier ; il prépare un outil valable pour toutes. L’expression « les degrés du sourire et les intentions de l’œil » a la froideur d’un manuel.",
+      "Deux phrases suffisent à tout renverser. « Une porte s’ouvrit dans l’escalier. » Le bruit extérieur ramène la peur du ridicule, avec « peur d’être surpris » puis « crainte d’avoir été vu ». L’acteur redoute qu’on découvre les coulisses. Le participe « minaudant », verbe souvent réservé aux coquettes, donne le jugement malicieux du narrateur : le futur conquérant fait des mines devant une glace, et il le sait."
+     ]
+    },
+    {
+     "titre": "Trois étages, trois degrés de confiance",
+     "lignes": "l. 11 à 18",
+     "analyse": [
+      "La montée reprend, mais l’allure n’est plus la même. Au second étage, une autre glace apparaît et Duroy « ralentit sa marche pour se regarder passer ». L’expression est remarquable : il devient à lui seul le passant et le public. Trois phrases courtes suivent, dont la plus brève du passage, « Il marchait bien. » Elles ont la netteté d’un verdict que l’on se répète. On ne sait plus si c’est le narrateur qui constate ou le personnage qui se félicite.",
+      "L’effet moral dépasse largement la cause : « une confiance immodérée en lui-même emplit son âme ». L’adjectif « immodérée » trahit la distance du narrateur. Un habit loué vient de combler une âme. L’adverbe « Certes » et le conditionnel « il réussirait » ouvrent alors un passage au discours indirect libre. Duroy énumère ses atouts, liés par la conjonction « et » : sa figure, son « désir d’arriver », sa résolution, l’indépendance de son esprit. La figure vient en premier, et le talent n’est pas mentionné.",
+      "L’escalier devient une image de l’ascension sociale. Le héros a commencé « lentement » ; il a maintenant « envie de courir, de sauter en gravissant le dernier étage ». Le verbe gravir convient à une montagne plus qu’à un immeuble. Trois paliers, trois glaces, trois états : l’effroi, l’étude, l’assurance. Le lecteur retrouvera le lieu dans la seconde partie, lorsque Georges y habitera.",
+      "À la troisième glace, les gestes de l’incipit reviennent : il « frisa sa moustache d’un mouvement qui lui était familier ». Sa seule parole est un compliment adressé à l’objet, « Voilà une excellente invention. » La plaisanterie est naïve et profonde, car le miroir est bien la machine qui l’a produit. La dernière phrase, « il sonna », au passé simple, est brève et décidée. L’homme qui sonne n’est plus celui qui montait : le reflet a pris sa place."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : relevez et analysez les compléments du verbe dans la phrase « Il se sourit, se tendit la main, fit des gestes, exprima des sentiments ».",
+    "Réponse : quatre verbes au passé simple ont le même sujet, « Il », exprimé une seule fois. Dans « se sourit », le pronom réfléchi « se » est complément d’objet indirect, car on sourit à quelqu’un. Dans « se tendit la main », « la main » est complément d’objet direct et « se » complément d’objet second : il tend la main à lui-même. Dans les deux dernières propositions, « des gestes » et « des sentiments » sont compléments d’objet directs. Les propositions sont juxtaposées. Le pronom réfléchi fait de Duroy l’auteur et le destinataire du salut ; il disparaît ensuite, comme si le comédien, bien exercé, s’adressait déjà à un public."
+   ],
+   "conclusion": [
+    "La scène est comique, mais elle fixe la loi du personnage. Duroy ne découvre pas dans la glace ce qu’il est : il y découvre ce qu’il peut paraître, et il décide de s’y conformer. La montée des étages dessine déjà la carrière à venir. L’ironie du narrateur, discrète, rappelle que cette assurance repose sur un costume loué et sur un public encore absent."
+   ],
+   "ouverture": [
+    "Le même escalier revient lorsque Georges, enrichi par l’héritage de Vaudrec, éclaire son reflet avec une allumette et salue des millionnaires qui ressemblent à des fantômes. On peut aussi penser à Julien Sorel, dans Le Rouge et le Noir de Stendhal, qui voit un jeune évêque répéter devant un miroir ses gestes de bénédiction."
+   ]
+  },
+  {
+   "slug": "norbert-de-varenne-la-mort",
+   "titre": "Le discours de Norbert de Varenne sur la mort (I, 6)",
+   "extrait": "— J’en ai toujours, mon enfant, et vous en aurez autant que moi dans quelques années.\nLa vie est une côte.\nTant qu’on monte, on regarde le sommet, et on se sent heureux ; mais, lorsqu’on arrive en haut, on aperçoit tout d’un coup la descente, et la fin, qui est la mort.\nÇa va lentement quand on monte, mais ça va vite quand on descend.\nÀ votre âge, on est joyeux.\nOn espère tant de choses, qui n’arrivent jamais, d’ailleurs.\nAu mien, on n’attend plus rien… que la mort.\nDuroy se mit à rire :\n— Bigre, vous me donnez froid dans le dos.\nNorbert de Varenne reprit :\n— Non, vous ne me comprenez pas aujourd’hui, mais vous vous rappellerez plus tard ce que je vous dis en ce moment.\nIl arrive un jour, voyez-vous, et il arrive de bonne heure pour beaucoup, où c’est fini de rire, comme on dit, parce que derrière tout ce qu’on regarde, c’est la mort qu’on aperçoit.\nOh ! vous ne comprenez même pas ce mot-là, vous, la mort.\nÀ votre âge, ça ne signifie rien.\nAu mien, il est terrible.\nOui, on le comprend tout d’un coup, on ne sait pas pourquoi ni à propos de quoi, et alors tout change d’aspect, dans la vie.\nMoi, depuis quinze ans, je la sens qui me travaille comme si je portais en moi une bête rongeuse.\nJe l’ai sentie peu à peu, mois par mois, heure par heure, me dégrader ainsi qu’une maison qui s’écroule.\nElle m’a défiguré si complètement que je ne me reconnais pas.\nJe n’ai plus rien de moi, de moi l’homme radieux, frais et fort que j’étais à trente ans.\nJe l’ai vue teindre en blanc mes cheveux noirs, et avec quelle lenteur savante et méchante !\nElle m’a pris ma peau ferme, mes muscles, mes dents, tout mon corps de jadis, ne me laissant qu’une âme désespérée qu’elle enlèvera bientôt aussi.\nOui, elle m’a émietté, la gueuse, elle a accompli doucement et terriblement la longue destruction de mon être, seconde par seconde.\nEt maintenant je me sens mourir en tout ce que je fais.\nChaque pas m’approche d’elle, chaque mouvement, chaque souffle hâte son odieuse besogne.\nRespirer, dormir, boire, manger, travailler, rêver, tout ce que nous faisons, c’est mourir.\nVivre enfin, c’est mourir !",
+   "situation": "Un soir de janvier, Duroy sort d’un dîner brillant chez les Walter : il vient d’être nommé chef des Échos et s’est réconcilié avec sa maîtresse. Il marche dans le froid avec le vieux poète Norbert de Varenne et lui trouve l’humeur noire. L’extrait est la réponse du vieil homme.",
+   "problematique": "Comment la parole du poète oppose-t-elle à l’ascension du héros la certitude de la mort ?",
+   "mouvements": [
+    {
+     "titre": "La vie est une côte : l’image du chemin",
+     "lignes": "l. 1 à 9",
+     "analyse": [
+      "Norbert de Varenne répond à une remarque légère par une prophétie. « J’en ai toujours, mon enfant, et vous en aurez autant que moi dans quelques années » : le pronom « en » reprend le noir dont parlait Duroy, et le futur ne laisse aucune échappatoire. L’apostrophe « mon enfant » est affectueuse, mais elle établit aussi une hiérarchie. Celui qui parle a déjà fait la route.",
+      "La métaphore centrale tient en cinq mots : « La vie est une côte. » Le présent de vérité générale et la forme attributive donnent à la phrase un air de maxime. L’image est ensuite dépliée. D’un côté, « Tant qu’on monte, on regarde le sommet » ; de l’autre, « lorsqu’on arrive en haut, on aperçoit tout d’un coup la descente ». Le pronom « on » englobe le jeune homme, le vieillard et le lecteur. La fin de la phrase retarde le mot redouté : « et la fin, qui est la mort ». La relative tombe comme un couperet.",
+      "Le poète reprend ensuite l’idée avec des mots de tous les jours : « Ça va lentement quand on monte, mais ça va vite quand on descend. » Le parallélisme et l’antithèse des adverbes rendent la leçon sensible à l’oreille. Le registre familier compte : il ne déclame pas, il parle en marchant. L’image a de plus une résonance propre au roman, puisque Duroy est justement en train de monter. Ce que le héros appelle réussir, son compagnon l’appelle ne pas encore voir l’autre versant.",
+      "Deux âges sont mis face à face par l’anaphore : « À votre âge, on est joyeux », « Au mien, on n’attend plus rien… que la mort ». Les points de suspension laissent espérer une exception, aussitôt refermée par la négation restrictive. L’espoir du premier est lui-même démenti d’avance, car il porte sur des choses « qui n’arrivent jamais, d’ailleurs ».",
+      "La réplique de Duroy, « Bigre, vous me donnez froid dans le dos », est un rire de défense. L’expression toute faite traduit l’incompréhension, mais elle dit vrai sans le vouloir : ce frisson reviendra pendant la nuit du duel et à Cannes. Le contraste des tons donne à la scène son équilibre, entre gravité et conversation."
+     ]
+    },
+    {
+     "titre": "Le jour où l’on aperçoit la mort",
+     "lignes": "l. 10 à 16",
+     "analyse": [
+      "Le poète constate l’échec de sa leçon : « Non, vous ne me comprenez pas aujourd’hui, mais vous vous rappellerez plus tard ce que je vous dis en ce moment. » L’opposition des temps, présent puis futur, transforme le discours en dépôt. Maupassant prépare un écho à distance, car Duroy s’en souviendra devant le lit de Forestier. Le lecteur est averti qu’il doit, lui aussi, retenir la page.",
+      "La phrase 12 raconte une révélation sans événement. Elle avance par corrections, « Il arrive un jour, voyez-vous, et il arrive de bonne heure pour beaucoup », avec l’incise du locuteur qui cherche l’attention. L’expression populaire « c’est fini de rire » s’oppose au rire que Duroy vient de pousser. Puis vient l’image : « derrière tout ce qu’on regarde, c’est la mort qu’on aperçoit ». La tournure présentative met la mort en relief. Le verbe apercevoir, déjà employé pour la descente, suggère une présence entrevue, qui se cachait dans les choses elles-mêmes.",
+      "Trois phrases brèves isolent ensuite le mot. « Oh ! vous ne comprenez même pas ce mot-là, vous, la mort. » Le nom est rejeté à la fin, après une reprise insistante du pronom. « À votre âge, ça ne signifie rien. Au mien, il est terrible. » L’antithèse n’oppose pas deux opinions, mais deux expériences. Pour le jeune homme, la mort est un signe vide ; pour le vieux, le mot a pris du poids. Un écrivain réfléchit ici sur ce que valent les mots quand on ne les a pas vécus.",
+      "La phrase 16 refuse toute explication : « on ne sait pas pourquoi ni à propos de quoi ». La conscience de la mort n’est pas une conclusion philosophique, elle surgit. Son effet est total, « tout change d’aspect, dans la vie ». Rien n’a bougé, seul le regard s’est modifié. On peut lire ici le pessimisme que Maupassant partage avec beaucoup d’écrivains de sa génération, nourris de Schopenhauer."
+     ]
+    },
+    {
+     "titre": "La bête rongeuse : vivre, c’est mourir",
+     "lignes": "l. 17 à 27",
+     "analyse": [
+      "Le « on » cède la place au « je ». Le pronom détaché, « Moi, depuis quinze ans », ouvre une confidence. La mort devient un être vivant : « je la sens qui me travaille comme si je portais en moi une bête rongeuse ». Le verbe travailler, pris dans un sens physique, décrit une besogne patiente. L’ennemi n’attend pas au bout de la route ; il loge à l’intérieur du corps.",
+      "La destruction est mesurée par paliers, « peu à peu, mois par mois, heure par heure », et plus loin « seconde par seconde ». L’unité de temps rétrécit sans cesse, si bien que la mort finit par occuper chaque instant. La comparaison avec « une maison qui s’écroule » ajoute une image de ruine. Le poète en tire une perte d’identité : « je ne me reconnais pas ». La formule rappelle, à l’envers, le miroir où Duroy ne s’était pas reconnu tant il se trouvait beau.",
+      "La mort devient ensuite sujet de presque tous les verbes : elle a défiguré, pris, émietté, accompli. L’homme n’est plus que l’objet de ces actions. L’énumération « ma peau ferme, mes muscles, mes dents » dresse l’inventaire d’un pillage. Les adjectifs mêlent l’admiration et l’horreur, avec une « lenteur savante et méchante ». Le mot « gueuse », brutal, fait de la mort une femme de mauvaise vie, dernière maîtresse du vieux garçon. L’émotion casse la belle langue du poète.",
+      "La fin élargit de nouveau. « Et maintenant je me sens mourir en tout ce que je fais » prépare une suite d’infinitifs, « Respirer, dormir, boire, manger, travailler, rêver ». Aucun acte n’échappe à la liste, même le rêve. Le paradoxe final, « Vivre enfin, c’est mourir ! », tient en quelques syllabes et ferme le raisonnement. Le présentatif « c’est » pose une égalité entre les contraires. Face à un héros qui croit commencer sa vie, le discours affirme que vivre et finir sont la même chose."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : étudiez l’expression de la négation dans la phrase « Au mien, on n’attend plus rien… que la mort. »",
+    "Réponse : la phrase est négative. La négation est composée de l’adverbe « n’ », de l’adverbe « plus », qui indique qu’un état a cessé, et du pronom indéfini « rien », complément d’objet direct du verbe attendre. Le groupe « que la mort » introduit une exception : combiné à « ne », il donne à l’ensemble une valeur restrictive. On pourrait dire : on attend seulement la mort. Les points de suspension séparent les deux temps. Le lecteur entend d’abord une négation totale, puis la seule chose qui en est exceptée. La correction n’apporte aucun espoir : elle aggrave la première affirmation, d’où l’effet tragique et presque ironique."
+   ],
+   "conclusion": [
+    "Le vieux poète ne raconte rien et ne fait pas avancer l’intrigue, mais il en change la lumière. Par l’image de la côte, par la bête intérieure et par le paradoxe final, il oppose à la carrière de Duroy une vérité que nul succès ne corrige. Le jeune homme l’oubliera presque aussitôt. Le lecteur, lui, dispose désormais d’une mesure pour juger le triomphe à venir."
+   ],
+   "ouverture": [
+    "Le passage dialogue avec la veillée funèbre de Forestier, où Duroy, seul devant le corps, retrouve ces paroles et comprend un instant leur sens. Hors du roman, on peut le rapprocher de L’Ennemi de Baudelaire, dans Les Fleurs du mal, où le Temps mange la vie et se nourrit du sang que nous perdons."
+   ]
+  },
+  {
+   "slug": "excipit-mariage-a-la-madeleine",
+   "titre": "Excipit : le triomphe à la Madeleine (II, 10)",
+   "extrait": "Soudain il aperçut Mme de Marelle ; et le souvenir de tous les baisers qu’il lui avait donnés, qu’elle lui avait rendus, le souvenir de toutes leurs caresses, de ses gentillesses, du son de sa voix, du goût de ses lèvres, lui fit passer dans le sang le désir brusque de la reprendre.\nElle était jolie, élégante, avec son air gamin et ses yeux vifs.\nGeorges pensait : « Quelle charmante maîtresse, tout de même. »\nElle s’approcha un peu timide, un peu inquiète, et lui tendit la main.\nIl la reçut dans la sienne et la garda.\nAlors il sentit l’appel discret de ses doigts de femme, la douce pression qui pardonne et reprend.\nEt lui-même il la serrait, cette petite main, comme pour dire : « Je t’aime toujours, je suis à toi ! »\nLeurs yeux se rencontrèrent, souriants, brillants, pleins d’amour.\nElle murmura de sa voix gracieuse :\n— À bientôt, monsieur.\nIl répondit gaiement :\n— À bientôt, madame.\nEt elle s’éloigna.\nD’autres personnes se poussaient.\nLa foule coulait devant lui comme un fleuve.\nEnfin elle s’éclaircit.\nLes derniers assistants partirent.\nGeorges reprit le bras de Suzanne pour retraverser l’église.\nElle était pleine de monde, car chacun avait regagné sa place, afin de les voir passer ensemble.\nIl allait lentement, d’un pas calme, la tête haute, les yeux fixés sur la grande baie ensoleillée de la porte.\nIl sentait sur sa peau courir de longs frissons, ces frissons froids que donnent les immenses bonheurs.\nIl ne voyait personne.\nIl ne pensait qu’à lui.\nLorsqu’il parvint sur le seuil, il aperçut la foule amassée, une foule noire, bruissante, venue là pour lui, pour lui Georges Du Roy.\nLe peuple de Paris le contemplait et l’enviait.\nPuis, relevant les yeux, il découvrit là-bas, derrière la place de la Concorde, la Chambre des députés.\nEt il lui sembla qu’il allait faire un bond du portique de la Madeleine au portique du Palais-Bourbon.\nIl descendit avec lenteur les marches du haut perron entre deux haies de spectateurs.\nMais il ne les voyait point ; sa pensée maintenant revenait en arrière, et devant ses yeux éblouis par l’éclatant soleil flottait l’image de Mme de Marelle rajustant en face de la glace les petits cheveux frisés de ses tempes, toujours défaits au sortir du lit.",
+   "situation": "Un 20 octobre, Georges Du Roy, devenu baron et rédacteur en chef, vient d’épouser Suzanne Walter à l’église de la Madeleine. L’évêque a loué son talent. Dans la sacristie, les invités défilent pour le féliciter. L’extrait va de l’apparition de Mme de Marelle à la descente des marches, et clôt le roman.",
+   "problematique": "Comment ce dénouement célèbre-t-il la victoire du héros tout en la rendant douteuse ?",
+   "mouvements": [
+    {
+     "titre": "Une main serrée : la trahison le jour des noces",
+     "lignes": "l. 1 à 13",
+     "analyse": [
+      "L’adverbe « Soudain » interrompt le défilé mondain. Parmi des centaines de visages, un seul compte. La phrase s’étire ensuite pour accueillir la mémoire : « le souvenir de tous les baisers » puis « le souvenir de toutes leurs caresses », avec une série de compléments qui passe par le son de la voix et le goût des lèvres. Les sens reviennent l’un après l’autre. Le désir qui en résulte est nommé crûment, « le désir brusque de la reprendre ». Le verbe reprendre dit la possession plus que la tendresse.",
+      "Le marié pense au présent d’habitude : « Quelle charmante maîtresse, tout de même. » La locution « tout de même » est savoureuse. Elle fait allusion, avec désinvolture, à la dispute d’août et aux coups. Il n’éprouve aucun remords, seulement un regain d’appréciation. Suzanne, à quelques pas, n’est pas nommée dans ces lignes : son absence suffit à la condamner.",
+      "La réconciliation se joue par les mains. Clotilde est « un peu timide, un peu inquiète », Georges garde sa main dans la sienne. Le narrateur traduit ce langage muet : « la douce pression qui pardonne et reprend ». Les deux verbes au présent décrivent un geste typique, presque une loi. Puis Georges répond par une phrase imaginaire, « Je t’aime toujours, je suis à toi ! », au moment même où il vient de se donner à une autre devant l’autel. Les paroles du sacrement sont déplacées vers la maîtresse.",
+      "Le dialogue réel, lui, est d’une politesse parfaite. « À bientôt, monsieur. » « À bientôt, madame. » Les deux répliques sont symétriques, et le double sens est transparent pour le lecteur seul. Tout le monde peut entendre, personne ne comprend. L’adverbe « gaiement » achève de retirer à la scène son caractère dramatique. La phrase « Et elle s’éloigna » ferme l’épisode sans rien fermer : la liaison continuera. La cérémonie n’a pas changé le héros, elle a seulement ajouté une façade."
+     ]
+    },
+    {
+     "titre": "La traversée de l’église : un homme seul devant la foule",
+     "lignes": "l. 14 à 25",
+     "analyse": [
+      "La foule revient sous la forme d’une comparaison : « La foule coulait devant lui comme un fleuve. » Duroy, lui, ne bouge pas. Au premier chapitre, il fendait les passants ; ici, ils défilent. Quand il reprend le bras de Suzanne, le récit se contente du geste. Elle est nommée, mais ni son visage ni ses pensées n’apparaissent. La mariée est un accessoire du cortège.",
+      "La marche est décrite avec soin : « d’un pas calme, la tête haute, les yeux fixés sur la grande baie ensoleillée de la porte ». Le corps du soldat s’est discipliné. Les heurts de l’incipit ont disparu, car l’espace s’ouvre désormais tout seul. La lumière de la porte sert de but et donne à la scène l’allure d’une apothéose. Même la joie est physique : de « longs frissons » lui courent sur la peau, « ces frissons froids que donnent les immenses bonheurs ». L’alliance du froid et du bonheur surprend, et réveille le souvenir d’autres frissons, ceux de la peur.",
+      "Deux phrases minimales livrent le cœur du passage : « Il ne voyait personne. Il ne pensait qu’à lui. » Même longueur, même construction négative, même sécheresse. Le narrateur ne condamne pas, il constate. Après les longues périodes consacrées à la fête, ce dépouillement a la force d’un jugement. L’amour de la jeune épouse, la douleur de Mme Walter, la foi des lieux, tout est effacé.",
+      "Sur le seuil, la gradation reprend. La foule est « amassée », « noire, bruissante », puis « venue là pour lui, pour lui Georges Du Roy ». La répétition fait entendre l’ivresse du personnage ; le nom complet, avec sa particule inventée, sonne comme une annonce officielle. La phrase « Le peuple de Paris le contemplait et l’enviait » relève sans doute de son regard. Contempler et envier : le second verbe est celui qui avait rongé Duroy pendant tout le roman. Il est passé du côté de ceux qu’on jalouse."
+     ]
+    },
+    {
+     "titre": "Du Palais-Bourbon aux cheveux de Clotilde",
+     "lignes": "l. 26 à 29",
+     "analyse": [
+      "Un mouvement du regard ouvre l’avenir : « relevant les yeux, il découvrit là-bas, derrière la place de la Concorde, la Chambre des députés ». La géographie est exacte, et symbolique. L’église et l’Assemblée se font face, avec leurs façades à colonnes. En quittant un pouvoir, le héros en aperçoit un autre. L’adverbe « là-bas » indique une distance, mais elle est déjà mesurée.",
+      "La phrase suivante supprime cette distance : « il lui sembla qu’il allait faire un bond du portique de la Madeleine au portique du Palais-Bourbon ». Le mot « portique » répété met les deux édifices sur le même plan, celui du décor. Le « bond » appartient au vocabulaire de l’animal, et prolonge l’image du chasseur posée au début. La formule « il lui sembla » maintient cependant une réserve. Le roman ne dit pas que Georges sera ministre, il dit qu’il le croit.",
+      "Le corps, pendant ce temps, fait le contraire du rêve : « Il descendit avec lenteur les marches ». L’imagination s’élance, les pieds descendent. Un lecteur attentif se souvient de Norbert de Varenne et de sa côte, où l’on aperçoit la descente une fois parvenu en haut. Rien n’oblige à lire un présage, mais Maupassant a choisi de finir sur des marches que l’on quitte.",
+      "La dernière phrase déplace tout. La conjonction « Mais » détourne le héros de ses spectateurs, sa pensée « revenait en arrière ». Dans l’éblouissement du soleil flotte une image intime : Mme de Marelle « rajustant en face de la glace les petits cheveux frisés de ses tempes, toujours défaits au sortir du lit ». Le livre se clôt sur le mot lit, et non sur l’autel ou la tribune. Le miroir, motif de la vanité, reflète cette fois une autre que lui. On peut y voir la preuve de son cynisme, puisqu’il trompe déjà sa femme en pensée. On peut aussi y sentir le seul désir qui ne soit pas un calcul. La fin garde les deux sens."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la négation dans les deux phrases « Il ne voyait personne. » et « Il ne pensait qu’à lui. »",
+    "Réponse : la première phrase contient une négation partielle. L’adverbe « ne » est associé au pronom indéfini « personne », complément d’objet direct de « voyait » : la négation porte sur l’objet. La seconde combine l’adverbe ne et le mot que. Ce n’est pas une vraie négation, mais une restriction, que l’on peut remplacer par seulement : il pensait seulement à lui. Le complément d’objet indirect « à lui » est la seule chose que la phrase laisse subsister. L’enchaînement est très expressif : les autres sont d’abord supprimés, puis le moi reste seul. La syntaxe reproduit l’égoïsme du personnage, sans que le narrateur ait besoin de le nommer."
+   ],
+   "conclusion": [
+    "La dernière page accorde tout au héros : la fortune, le nom, la foule, la maîtresse et l’espoir du pouvoir. Aucun châtiment ne vient. Mais les détails travaillent contre la fête, une épouse invisible, une rencontre qui prépare l’adultère, deux phrases sèches sur l’égoïsme, une descente. Le triomphe est réel et le malaise l’est aussi. C’est au lecteur de prononcer le jugement que personne, dans l’église, n’ose formuler."
+   ],
+   "ouverture": [
+    "Relire l’incipit après cette page fait apparaître la boucle : une rue, une foule, une moustache, puis un perron, une foule, un titre. On peut comparer ce dénouement à celui du Père Goriot, où Rastignac défie Paris depuis le cimetière. Le héros de Balzac commence un combat ; celui de Maupassant l’a gagné et en cherche un autre."
+   ]
+  }
+ ],
+ "fiche_bac": {
+  "intro": "Bel-Ami peut servir au bac à l’oral comme lecture cursive ou à l’écrit comme exemple dans une dissertation sur le roman et le récit. Le livre est long : mieux vaut connaître dix scènes avec précision que tout survoler. Retenez l’incipit, le miroir, le premier article dicté, la promenade avec Norbert de Varenne, le duel, la mort de Forestier, l’héritage, la fête des Walter, le flagrant délit et le mariage.",
+  "problematiques": [
+   "Georges Duroy est-il un héros, un antihéros ou le simple produit de son époque ?",
+   "En quoi Bel-Ami détourne-t-il le modèle du roman d’apprentissage ?",
+   "Comment Maupassant fait-il la satire de la presse, de l’argent et de la politique sans prendre la parole ?",
+   "Les femmes de Bel-Ami sont-elles des victimes ou les vraies meneuses du jeu ?",
+   "La fin du roman est-elle un triomphe ou une condamnation ?"
+  ],
+  "axes": [
+   {
+    "titre": "Axe 1 : un roman d’apprentissage à l’envers",
+    "arguments": [
+     "Le parcours en a la forme : un provincial pauvre, des initiateurs, des épreuves, une place conquise. Forestier enseigne l’aplomb, Saint-Potin les ficelles du reportage, Madeleine l’écriture.",
+     "L’enseignement reçu est pourtant immoral. Après la promenade au Bois, Georges conclut : « Chacun pour soi. La victoire est aux audacieux. » Il apprend à mépriser, non à comprendre.",
+     "La peur du duel et la veillée de Cannes auraient pu le changer. Il en sort identique, aussitôt repris par la vanité ou le désir. L’expérience glisse sur lui."
+    ]
+   },
+   {
+    "titre": "Axe 2 : une satire précise de la société parisienne",
+    "arguments": [
+     "Le journal sert la banque. L’affaire du Maroc montre le mécanisme complet : fausses nouvelles, achat discret des titres, expédition, bénéfice de plusieurs dizaines de millions.",
+     "La politique n’est pas plus noble : Laroche-Mathieu est décrit comme un ambitieux sans idées et tombe pour une affaire de lit, au profit d’un rival.",
+     "La religion sert de paravent. Un rendez-vous amoureux se donne dans une église, et un évêque bénit le mariage qui couronne toutes les tromperies."
+    ]
+   },
+   {
+    "titre": "Axe 3 : l’envers sombre de la réussite",
+    "arguments": [
+     "La mort accompagne chaque progrès : Norbert de Varenne, le duel, Forestier, Vaudrec. « La vie est une côte », et le lecteur garde cette image en tête jusqu’au perron final.",
+     "Le bonheur de Georges ne dure jamais. À peine enrichi, il envie Walter ; à peine marié, il pense à une autre femme et à la Chambre des députés.",
+     "Le narrateur juge par l’ironie. Il décrit la bénédiction, la foule et les orgues, puis glisse : « Il ne pensait qu’à lui. »"
+    ]
+   }
+  ],
+  "sujets": [
+   "Dissertation : un personnage de roman doit-il être admirable pour intéresser le lecteur ? Vous répondrez en vous appuyant sur Bel-Ami et sur d’autres récits.",
+   "Dissertation : dans quelle mesure peut-on dire que Bel-Ami est le roman d’une réussite ?",
+   "Commentaire : la scène du miroir dans l’escalier (première partie, chapitre 2).",
+   "Oral : l’explication linéaire de l’excipit, de l’apparition de Mme de Marelle à la dernière phrase.",
+   "Oral, question de grammaire : l’expression de la négation dans le discours de Norbert de Varenne."
+  ],
+  "oeuvres_en_echo": [
+   "Balzac, Le Père Goriot (1835) : Rastignac, provincial sans fortune, comprend lui aussi que les femmes ouvrent les portes de Paris ; il garde plus longtemps une conscience.",
+   "Balzac, Illusions perdues (1837-1843) : Lucien de Rubempré entre dans le journalisme et s’y brûle, là où Duroy, moins doué, triomphe.",
+   "Stendhal, Le Rouge et le Noir (1830) : Julien Sorel monte aussi grâce à deux femmes, mais il choisit de se perdre ; la comparaison éclaire l’absence de grandeur de Georges.",
+   "Zola, L’Argent (1891) : la Bourse, les faux bruits et la presse achetée y occupent le centre du récit.",
+   "Maupassant, Pierre et Jean (1888) : un héritage y révèle une liaison ancienne, comme celui de Vaudrec, mais l’enquête y devient un drame intime."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Combien d’argent reste-t-il à Duroy au début du roman ?",
+   "choix": [
+    "Un louis",
+    "Trois francs quarante",
+    "Cent sous",
+    "Rien du tout"
+   ],
+   "bonne": 1,
+   "explication": "On est au 28 juin et il doit finir le mois avec trois francs quarante. La pièce de cent sous est celle avec laquelle il vient de payer son repas."
+  },
+  {
+   "q": "Où Duroy a-t-il fait son service militaire avant d’arriver à Paris ?",
+   "choix": [
+    "Au Tonkin",
+    "En Crimée",
+    "En Algérie",
+    "En Tunisie"
+   ],
+   "bonne": 2,
+   "explication": "Il a passé vingt-huit mois en Algérie, ce qui lui donne le sujet de sa première série d’articles."
+  },
+  {
+   "q": "Qui invente le surnom Bel-Ami ?",
+   "choix": [
+    "Laurine de Marelle",
+    "Suzanne Walter",
+    "Rachel",
+    "Madeleine Forestier"
+   ],
+   "bonne": 0,
+   "explication": "La petite fille de Clotilde l’appelle ainsi au chapitre 5 de la première partie ; sa mère, puis les Walter, reprennent le nom."
+  },
+  {
+   "q": "Qui dicte à Duroy son premier article ?",
+   "choix": [
+    "Charles Forestier",
+    "Saint-Potin",
+    "Norbert de Varenne",
+    "Madeleine Forestier"
+   ],
+   "bonne": 3,
+   "explication": "Madeleine compose le texte en fumant et le lui fait signer. Forestier l’avait lui-même envoyé chez elle."
+  },
+  {
+   "q": "Comment se termine le duel contre Louis Langremont ?",
+   "choix": [
+    "Duroy est blessé au bras",
+    "Langremont meurt",
+    "Personne n’est touché",
+    "Le duel est annulé"
+   ],
+   "bonne": 2,
+   "explication": "Deux balles sont échangées au bois du Vésinet, sans résultat. La réputation de Duroy y gagne beaucoup."
+  },
+  {
+   "q": "Où meurt Charles Forestier ?",
+   "choix": [
+    "À Rouen",
+    "À Cannes",
+    "À Paris, rue Fontaine",
+    "À La Roche-Guyon"
+   ],
+   "bonne": 1,
+   "explication": "Il est parti se soigner dans le Midi. Duroy, appelé par Madeleine, assiste à son agonie dans une villa de Cannes."
+  },
+  {
+   "q": "Quel nom Madeleine compose-t-elle pour son second mari ?",
+   "choix": [
+    "Du Roy de Rouen",
+    "De Marelle",
+    "De Vaudrec",
+    "Du Roy de Cantel"
+   ],
+   "bonne": 3,
+   "explication": "Elle coupe Duroy en deux et tire Cantel de Canteleu, le village de ses parents."
+  },
+  {
+   "q": "Que lègue le comte de Vaudrec à Madeleine ?",
+   "choix": [
+    "Un bracelet",
+    "Toute sa fortune",
+    "Son titre",
+    "Un tableau"
+   ],
+   "bonne": 1,
+   "explication": "Le testament lui laisse tout, plus d’un million. Georges exige la moitié pour sauver les apparences."
+  },
+  {
+   "q": "Quel secret Mme Walter révèle-t-elle à Du Roy ?",
+   "choix": [
+    "La future conquête du Maroc",
+    "La liaison de Madeleine",
+    "La ruine de son mari",
+    "La maladie de Forestier"
+   ],
+   "bonne": 0,
+   "explication": "Elle a surpris une conversation entre Walter et Laroche-Mathieu, qui rachètent l’emprunt marocain avant l’expédition."
+  },
+  {
+   "q": "Avec qui Madeleine est-elle surprise par le commissaire ?",
+   "choix": [
+    "Le comte de Vaudrec",
+    "Jacques Rival",
+    "Laroche-Mathieu",
+    "Jean Le Dol"
+   ],
+   "bonne": 2,
+   "explication": "Le ministre des affaires étrangères se cache sous le drap, rue des Martyrs. Il perd son poste dans l’affaire."
+  },
+  {
+   "q": "À qui ressemble le Christ du tableau acheté par Walter ?",
+   "choix": [
+    "À Norbert de Varenne",
+    "À Bel-Ami",
+    "À Forestier",
+    "À Walter lui-même"
+   ],
+   "bonne": 1,
+   "explication": "Suzanne s’en aperçoit la première. Mme Walter, plus tard, s’évanouit devant cette image de son amant."
+  },
+  {
+   "q": "Comment Georges obtient-il la main de Suzanne ?",
+   "choix": [
+    "Il la gagne en duel",
+    "Il paie ses dettes",
+    "Son père la lui offre d’emblée",
+    "Il l’enlève et rend le scandale inévitable"
+   ],
+   "bonne": 3,
+   "explication": "Après six jours à La Roche-Guyon, Walter préfère consentir plutôt que de voir sa fille compromise."
+  },
+  {
+   "q": "À qui pense Georges dans la dernière phrase du roman ?",
+   "choix": [
+    "À Clotilde de Marelle",
+    "À Suzanne",
+    "À ses parents",
+    "À Madeleine"
+   ],
+   "bonne": 0,
+   "explication": "Il revoit Mme de Marelle recoiffant ses petits cheveux devant la glace, au sortir du lit."
+  }
+ ],
+ "contexte": {
+  "intro": "Bel-Ami paraît en 1885, au milieu de la carrière très courte de Maupassant. L’intrigue est contemporaine de ses lecteurs : ils y reconnaissent leurs journaux, leur Bourse et leur Parlement.",
+  "auteur": [
+   "Guy de Maupassant naît en Normandie en 1850. Il connaît donc bien le pays des parents Duroy. Après la guerre de 1870, il travaille comme employé dans des ministères parisiens, expérience du bureau qu’il prête à son héros. Gustave Flaubert, ami de sa famille, lui apprend l’exigence du style et l’observation.",
+   "La nouvelle Boule de suif le rend célèbre en 1880. Il collabore ensuite à des quotidiens comme Le Gaulois et Gil Blas, où il publie chroniques et contes. Il a voyagé en Algérie en 1881. Une vie, son premier roman, date de 1883 ; Bel-Ami est le deuxième. Pierre et Jean suit en 1888. Malade, il est interné en 1892 et meurt en 1893."
+  ],
+  "epoque": [
+   "Le roman se déroule sous la Troisième République. La loi de 1881 sur la liberté de la presse favorise la multiplication des titres, et le journal devient une puissance : il fait connaître un écrivain, soutient un ministère, influence les cours. La chronique, l’écho et le reportage, que Duroy pratique tour à tour, sont les genres de l’époque.",
+   "La conquête coloniale occupe aussi l’actualité. La France impose son protectorat à la Tunisie en 1881, et des spéculations sur la dette tunisienne sont dénoncées. Maupassant transpose : son expédition du Maroc est une fiction, puisque le protectorat français sur ce pays ne date que de 1912.",
+   "Enfin, le divorce vient d’être rétabli par la loi Naquet, en 1884. Sans cette réforme toute récente, Georges ne pourrait pas se séparer de Madeleine pour épouser Suzanne. Le constat d’adultère par un commissaire appartient lui aussi aux pratiques du temps."
+  ],
+  "reception": [
+   "Bel-Ami paraît d’abord en feuilleton dans Gil Blas, du 8 avril au 30 mai 1885, puis en volume la même année. Le succès est rapide, et les rééditions s’enchaînent. Dans une lettre à sa mère, Maupassant regrette seulement que la mort de Victor Hugo, survenue en mai, ait freiné la vente.",
+   "Des journalistes se sentent visés. Maupassant répond publiquement qu’il a décrit un aventurier et une feuille douteuse, non toute la profession. Le roman reste l’un de ses plus lus et a été porté plusieurs fois à l’écran. Il est souvent étudié au lycée, pour son portrait d’ambitieux et pour sa satire."
+  ]
+ },
+ "faq_pages": {
+  "resume": [
+   {
+    "q": "Quel est le résumé court de Bel-Ami ?",
+    "r": "Georges Duroy, ancien militaire pauvre, devient journaliste grâce à son ami Forestier. Il séduit Clotilde de Marelle, épouse Madeleine, la veuve de Forestier, prend pour maîtresse la femme de son patron, divorce après un flagrant délit, puis enlève Suzanne Walter. Il l’épouse à la Madeleine, riche, titré, et rêve déjà de la Chambre des députés."
+   },
+   {
+    "q": "Comment se finit Bel-Ami ?",
+    "r": "Le roman se finit par le mariage de Georges avec Suzanne Walter, le 20 octobre, à l’église de la Madeleine. Pendant les félicitations, il renoue d’une pression de main avec Clotilde. En sortant, il regarde la Chambre des députés et rêve d’y entrer, mais la dernière image est celle de sa maîtresse devant un miroir."
+   },
+   {
+    "q": "Que se passe-t-il au chapitre 1 de la première partie ?",
+    "r": "Duroy, presque sans argent, marche dans Paris un soir d’été. Il rencontre Charles Forestier, ancien camarade de régiment devenu journaliste. Forestier l’emmène à La Vie Française puis aux Folies-Bergère, lui prête quarante francs et l’invite à dîner. La soirée finit dans les bras de Rachel."
+   },
+   {
+    "q": "Que contient la première partie de Bel-Ami ?",
+    "r": "Elle compte huit chapitres et raconte les débuts : la rencontre de Forestier, le dîner, l’article dicté, l’apprentissage du reportage, la liaison avec Clotilde, l’entrée chez les Walter, le duel. Elle s’achève à Cannes, avec la mort de Forestier et la demande en mariage que Duroy adresse à la veuve."
+   },
+   {
+    "q": "Que se passe-t-il dans la deuxième partie de Bel-Ami ?",
+    "r": "En dix chapitres, Duroy passe de l’aisance à la puissance. Il épouse Madeleine, séduit Mme Walter, profite du secret marocain et prend la moitié de l’héritage de Vaudrec. Il fait ensuite constater l’adultère de sa femme, divorce, s’enfuit avec Suzanne et obtient sa main, le titre de baron et la direction de la rédaction."
+   }
+  ],
+  "personnages": [
+   {
+    "q": "Quels sont les personnages principaux de Bel-Ami ?",
+    "r": "Au centre se trouve Georges Duroy. Autour de lui : Madeleine Forestier, sa première femme ; Clotilde de Marelle, sa maîtresse ; Virginie Walter et sa fille Suzanne ; Charles Forestier, l’ami qui le lance ; Walter, directeur du journal ; le ministre Laroche-Mathieu et le poète Norbert de Varenne."
+   },
+   {
+    "q": "Quels sont les personnages féminins de Bel-Ami ?",
+    "r": "Quatre femmes jalonnent l’ascension : Clotilde, spontanée et fidèle à sa façon ; Madeleine, intelligente et indépendante ; Virginie Walter, vertueuse puis éperdue ; Suzanne, jeune héritière joueuse. Il faut ajouter Rachel, la prostituée des Folies-Bergère, la petite Laurine, Rose Walter et la mère Duroy."
+   },
+   {
+    "q": "Comment décrire physiquement Georges Duroy ?",
+    "r": "Maupassant le dit grand, bien fait, blond tirant sur le roux, avec des yeux bleus et clairs, des cheveux frisés séparés par une raie et une moustache retroussée. Il garde une démarche de cavalier. Cette allure plaît aux femmes de tous les milieux et constitue son premier capital."
+   },
+   {
+    "q": "Pourquoi Duroy change-t-il de nom ?",
+    "r": "Madeleine aime la noblesse et veut un nom plus élégant. Elle sépare Duroy en Du Roy et fabrique Cantel à partir de Canteleu, son village natal. Le changement se fait par étapes, signature après signature. À la fin, il se fait appeler baron : le titre est aussi inventé que la particule."
+   }
+  ],
+  "themes-et-analyse": [
+   {
+    "q": "Quels sont les thèmes principaux de Bel-Ami ?",
+    "r": "L’ambition, l’argent, le pouvoir de la presse et la séduction dominent. S’y ajoutent les apparences, figurées par les miroirs, la condition des femmes, la colonisation comme affaire financière, et la mort, qui revient à chaque étape importante. Ces thèmes se croisent sans cesse : séduire rapporte, écrire enrichit."
+   },
+   {
+    "q": "Bel-Ami est-il un roman réaliste ou naturaliste ?",
+    "r": "On le range surtout dans le réalisme. Maupassant observe un milieu qu’il connaît, chiffre les dépenses, nomme les rues et s’abstient de juger ouvertement. Il fréquente Zola et partage avec les naturalistes le goût du document, mais il ne cherche pas à démontrer une loi de l’hérédité."
+   },
+   {
+    "q": "Combien de chapitres et de pages compte Bel-Ami ?",
+    "r": "Le roman comprend dix-huit chapitres : huit dans la première partie, dix dans la seconde. Le nombre de pages dépend de l’édition, de son format et de ses notes ; il se situe le plus souvent entre trois cents et cinq cents. Comptez une dizaine d’heures de lecture environ."
+   },
+   {
+    "q": "Quel est le style de Maupassant dans Bel-Ami ?",
+    "r": "Les phrases sont claires, les détails concrets et les dialogues rapides. Le narrateur reste discret, mais il passe souvent par le discours indirect libre, qui fait entendre les pensées de Georges et leur mesquinerie. L’ironie naît du décalage entre ce que le héros croit et ce que le lecteur comprend."
+   },
+   {
+    "q": "Que signifie la dernière phrase de Bel-Ami ?",
+    "r": "Au sommet de sa gloire, Georges oublie la foule et sa jeune épouse pour revoir Clotilde à sa coiffure. L’image annonce que l’adultère continuera. Elle peut aussi révéler un attachement sincère, le seul que l’intérêt n’explique pas. Le roman s’achève ainsi sur un désir, non sur une leçon."
+   }
+  ]
+ }
+}

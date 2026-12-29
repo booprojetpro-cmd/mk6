@@ -1,0 +1,960 @@
+{
+ "id": 225,
+ "titre_court": "Le Père Goriot",
+ "genre": "roman réaliste (La Comédie humaine)",
+ "date": "1835",
+ "reponse_directe": "Le Père Goriot est un roman d’Honoré de Balzac publié en 1835. À Paris, en 1819, un ancien fabricant de vermicelles se ruine pour ses deux filles, qui ont honte de lui et le laissent mourir seul. Son voisin de pension, l’étudiant Eugène de Rastignac, apprend à ses côtés comment on réussit dans le monde.",
+ "resume_court": "Dans la pension de madame Vauquer vivent un vieillard moqué de tous, un étudiant pauvre et ambitieux, et Vautrin, un inquiétant quadragénaire. Rastignac découvre que Goriot a tout donné à la comtesse de Restaud et à la baronne de Nucingen. Il devient l’amant de la seconde et refuse le meurtre que Vautrin, forçat évadé, lui propose comme chemin vers la fortune. Goriot meurt en appelant ses filles ; Rastignac l’enterre presque seul, puis défie Paris du haut du cimetière.",
+ "resume": [
+  "À la fin de novembre 1819, la pension bourgeoise de madame Vauquer, rue Neuve-Sainte-Geneviève, abrite sept pensionnaires. On y trouve Eugène de Rastignac, étudiant en droit venu des environs d’Angoulême, le jovial et inquiétant Vautrin, Victorine Taillefer, que son père millionnaire refuse de reconnaître, et le père Goriot. Cet ancien vermicellier, arrivé riche en 1813, est monté d’étage en étage à mesure qu’il s’appauvrissait. On se moque de lui, et l’on prend pour ses maîtresses les deux élégantes qui lui rendent visite. Une nuit, Rastignac le surprend à tordre de l’argenterie pour la vendre.",
+  "Rastignac veut réussir par les femmes. Grâce à sa cousine, la vicomtesse de Beauséant, il rencontre la comtesse Anastasie de Restaud. Il se rend chez elle, prononce le nom du père Goriot et se fait aussitôt fermer la porte. Madame de Beauséant et la duchesse de Langeais lui expliquent alors que la comtesse est la fille du vieillard, comme la baronne Delphine de Nucingen, et que toutes deux ont presque renié ce père qui leur a tout donné. La vicomtesse, que son amant s’apprête à quitter, conseille à Eugène de calculer froidement et de se faire aimer de Delphine.",
+  "Pour paraître dans le monde, Rastignac demande de l’argent à sa mère et à ses sœurs, qui se sacrifient. Vautrin l’entraîne sous les tilleuls du jardin et lui propose un marché : séduire Victorine pendant qu’un ami tuera en duel le frère de la jeune fille, seul héritier de la fortune, puis lui verser deux cent mille francs sur la dot. Eugène refuse avec horreur, mais l’idée fait son chemin. Il rencontre Delphine au Théâtre-Italien, gagne pour elle sept mille francs à la roulette et devient le confident de Goriot, heureux d’entendre parler de sa fille.",
+  "Endetté et tenu à distance par Delphine, Rastignac se rapproche de Victorine. Vautrin fait alors provoquer le jeune Taillefer. Eugène veut prévenir la famille, mais il est endormi par un vin drogué, et le frère de Victorine est tué le lendemain matin. Le même jour, mademoiselle Michonneau, payée par la police, verse une potion à Vautrin et découvre sur son épaule la marque des forçats. Il est arrêté sous son vrai nom, Jacques Collin, dit Trompe-la-Mort. Les pensionnaires chassent la dénonciatrice.",
+  "Goriot a dépensé ses dernières rentes pour installer Eugène rue d’Artois, près de Delphine, et il rêve d’habiter au-dessus d’eux. Mais Delphine accourt lui apprendre que son mari a engagé sa dot dans des affaires douteuses. Anastasie arrive ensuite : elle a vendu les diamants des Restaud pour payer les dettes de son amant, Maxime de Trailles, et il lui manque encore douze mille francs. Les deux sœurs s’insultent devant leur père, qui s’effondre. Le lendemain, il vend ses derniers couverts et engage sa rente pour payer la robe de bal d’Anastasie.",
+  "Pendant qu’il agonise, ses filles vont au bal d’adieu de madame de Beauséant, abandonnée par le marquis d’Adjuda-Pinto. Rastignac et l’étudiant en médecine Bianchon veillent le vieillard, qui bénit et maudit ses filles tour à tour. Delphine ne vient pas ; Anastasie arrive quand il n’a plus sa connaissance. Goriot meurt en prenant les têtes des deux étudiants pour celles de ses filles. Les gendres ne paient rien et n’envoient que des voitures vides au Père-Lachaise. Rastignac verse sa dernière larme de jeune homme, regarde Paris qui s’illumine et lance : « À nous deux maintenant ! » Puis il va dîner chez Delphine."
+ ],
+ "chapitres": [
+  {
+   "titre": "Étape 1 — La maison Vauquer et ses pensionnaires (fin 1819)",
+   "resume": "L’édition suivie ici ne comporte ni chapitres ni parties : ce découpage en quatorze étapes est le nôtre. (Certaines éditions distinguent quatre parties : Une pension bourgeoise, L’entrée dans le monde, Trompe-la-Mort, La mort du père.) Le narrateur s’adresse au lecteur et lui promet une histoire vraie. Il décrit la rue Neuve-Sainte-Geneviève, le jardinet, la façade jaune, le salon qui sent le renfermé, la salle à manger grasse, puis madame Vauquer. Suivent les sept pensionnaires internes, rangés par étage et par loyer : madame Couture et Victorine, Poiret, Vautrin, mademoiselle Michonneau, Goriot, Rastignac.",
+   "citation": "Ah ! sachez-le : ce drame n’est ni une fiction, ni un roman."
+  },
+  {
+   "titre": "Étape 2 — Comment monsieur Goriot est devenu le père Goriot (1813-1819)",
+   "resume": "Retour en arrière. En 1813, Goriot s’installe au premier étage avec dix-huit chemises fines, des diamants et une argenterie abondante. Madame Vauquer rêve de l’épouser, se met en frais, puis se venge de son indifférence en le persécutant. La deuxième année, il passe au second étage et réduit sa pension ; la troisième, il monte au troisième étage et perd peu à peu ses bijoux. Deux jeunes femmes élégantes viennent le voir : il répond que ce sont ses filles, personne ne le croit. À la fin de 1819, tous le tiennent pour un vieux libertin ruiné.",
+   "citation": "Je n’en ai que deux, répliqua le pensionnaire avec la douceur d’un homme ruiné qui arrive à toutes les docilités de la misère."
+  },
+  {
+   "titre": "Étape 3 — Le vermeil tordu et la lettre à la comtesse",
+   "resume": "Rastignac rentre ébloui du bal de madame de Beauséant, où il a dansé avec la comtesse Anastasie de Restaud. Par le trou de la serrure, il voit Goriot tordre un plat et une écuelle de vermeil pour en faire un lingot. Au matin, Vautrin raconte qu’il a suivi le vieillard chez un orfèvre, puis chez l’usurier Gobseck. Goriot fait porter à la comtesse un billet acquitté. Vautrin en conclut qu’il se ruine pour elle et compare Paris à un bourbier. Pendant ce temps, Victorine échoue encore à fléchir son père. Au dîner, les pensionnaires parlent en rama et humilient Goriot.",
+   "citation": "Voyez-vous le bonhomme combien il est passionné, s’écria Vautrin."
+  },
+  {
+   "titre": "Étape 4 — La visite manquée chez madame de Restaud",
+   "resume": "Eugène traverse Paris à pied, se crotte et subit le mépris des valets rue du Helder. Il aperçoit Goriot qui sort par un petit escalier, puis découvre l’amant de la comtesse, le dandy Maxime de Trailles. Présenté comme parent de madame de Beauséant, il est soudain traité avec égards par le comte. Mais il annonce qu’il habite la même pension que le père Goriot : le comte jette ses pincettes au feu, la comtesse se réfugie au piano. À peine Eugène sorti, monsieur de Restaud ordonne de ne plus jamais le recevoir.",
+   "citation": "Monsieur, vous auriez pu dire monsieur Goriot ! s’écria-t-il."
+  },
+  {
+   "titre": "Étape 5 — La leçon de madame de Beauséant",
+   "resume": "Eugène se fait conduire chez sa cousine, qui vient de deviner que son amant, le marquis d’Adjuda-Pinto, va se marier. Il avoue sa maladresse. La duchesse de Langeais, venue blesser son amie sous couvert d’affection, raconte l’histoire de Goriot : enrichi dans les farines sous la Révolution, il a donné sa fortune à ses filles, puis ses gendres l’ont chassé de leurs salons. Restée seule avec Eugène, la vicomtesse blessée lui livre sa science du monde : calculer, frapper sans pitié, cacher tout sentiment vrai, et se servir de Delphine de Nucingen.",
+   "citation": "Le citron bien pressé, ses filles ont laissé le zeste au coin des rues."
+  },
+  {
+   "titre": "Étape 6 — L’argent de la famille et le passé de Goriot",
+   "resume": "De retour à la pension, Rastignac prend la défense de Goriot devant tous et s’attire une menace voilée de Vautrin. Il écrit à sa mère et à ses sœurs pour obtenir douze cents francs, en sachant ce que ce sacrifice leur coûtera. Il se renseigne aussi sur son voisin. Jean-Joachim Goriot, simple ouvrier vermicellier, a fait fortune pendant la disette. Veuf après sept ans de bonheur, il a reporté tout son amour sur Anastasie et Delphine et n’a jamais su leur refuser quoi que ce soit. Le narrateur déclare l’exposition terminée.",
+   "citation": "Ici se termine l’exposition de cette obscure, mais effroyable tragédie parisienne."
+  },
+  {
+   "titre": "Étape 7 — La proposition de Vautrin sous les tilleuls",
+   "resume": "Au début de décembre, Eugène reçoit quinze cent cinquante francs et deux lettres tendres de sa mère et de sa sœur Laure ; il en pleure de honte. Vautrin l’entraîne au jardin, lui récite sa situation et démontre que le travail honnête ne mène qu’à la médiocrité. Il propose son plan : épouser Victorine Taillefer après la mort de son frère dans un duel arrangé, contre deux cent mille francs de commission. Eugène crie à l’horreur. Vautrin lui laisse quinze jours. Resté seul, l’étudiant se promet de travailler noblement, puis essaie ses habits neufs et oublie sa résolution.",
+   "citation": "Il n’y a pas de principes, il n’y a que des événements"
+  },
+  {
+   "titre": "Étape 8 — Delphine, la roulette et les dettes (décembre-janvier)",
+   "resume": "Au Théâtre-Italien, Rastignac se fait présenter à Delphine de Nucingen. Il découvre ensuite le taudis où vit Goriot et devient son confident. Il confie à Bianchon sa tentation par la question du mandarin : tuerait-on un inconnu lointain pour s’enrichir ? Delphine l’envoie jouer cent francs à la roulette ; il en rapporte sept mille, qui la libèrent de sa dette envers de Marsay. Eugène mène dès lors une vie ruineuse. En janvier, endetté et lassé des coquetteries de Delphine, il parle d’amour à Victorine et accepte de Vautrin trois mille francs, qu’il rembourse le lendemain.",
+   "citation": "Pas encore, répondit-il, mais il râle."
+  },
+  {
+   "titre": "Étape 9 — Le piège de la police et la veille du duel",
+   "resume": "Au Jardin des Plantes, un certain Gondureau, chef de la police de sûreté déguisé, apprend à Poiret et à mademoiselle Michonneau que Vautrin serait un forçat évadé, banquier des bagnes. Il promet trois mille francs si la vieille fille vérifie la marque sur son épaule. Pendant ce temps, Eugène échange des promesses avec Victorine, et Vautrin lui annonce que le duel est fixé au lendemain. Goriot, lui, révèle l’appartement préparé rue d’Artois. Eugène décide de prévenir les Taillefer, mais Vautrin sert à dîner un vin narcotisé qui l’endort, lui et Goriot.",
+   "citation": "L’affaire est faite, dit Vautrin à Eugène."
+  },
+  {
+   "titre": "Étape 10 — La mort du jeune Taillefer et l’arrestation de Vautrin",
+   "resume": "Au déjeuner, un domestique vient chercher Victorine : son frère a reçu un coup d’épée au front. Vautrin boit son café drogué et s’écroule. Mademoiselle Michonneau lui frappe l’épaule et voit reparaître les deux lettres infamantes. Vautrin se remet, mais les gendarmes cernent la maison. Le chef de la police fait sauter sa perruque et dévoile ses cheveux rouges. Le forçat bondit, comprend qu’on veut l’abattre s’il résiste et tend les mains. Il juge les pensionnaires, salue Eugène et part. La Michonneau, expulsée par les convives, emmène Poiret.",
+   "citation": "Nous avons moins d’infamie sur l’épaule que vous n’en avez dans le cœur, membres flasques d’une société gangrenée"
+  },
+  {
+   "titre": "Étape 11 — L’appartement rue d’Artois et la dispute des deux sœurs",
+   "resume": "Goriot conduit Eugène dans le logement qu’il a payé en vendant ses rentes, et vit la plus belle soirée de sa vie avec Delphine. Le surlendemain, avant le déménagement, celle-ci vient annoncer que Nucingen a engagé sa dot dans des spéculations malhonnêtes. Anastasie arrive à son tour : son mari sait qu’elle a vendu les diamants de famille pour Maxime de Trailles, et il faut encore douze mille francs. Les sœurs se jettent leurs fautes au visage. Goriot se frappe la tête contre les murs. Eugène sauve la comtesse avec une lettre de change, et le vieillard tombe malade.",
+   "citation": "Mes enfants, je meurs si vous continuez, cria le vieillard en tombant sur son lit comme frappé par une balle."
+  },
+  {
+   "titre": "Étape 12 — Le dernier sacrifice et le bal de madame de Beauséant",
+   "resume": "Malade, Goriot sort vendre ses couverts et engager sa rente pour payer les mille francs de la robe lamée d’Anastasie. Bianchon et Eugène le veillent. Delphine refuse d’entendre parler de son père avant le bal, et Rastignac, qui n’ose pas la contrarier, la suit. Tout Paris vient voir souffrir madame de Beauséant, dont l’ancien amant signe son contrat de mariage. Elle reçoit sans rien montrer, brûle ses lettres, donne son coffret à Eugène et part s’enterrer en Normandie. Au même bal danse le colonel Franchessini, qui a tué le frère de Victorine.",
+   "citation": "Son éducation s’achevait."
+  },
+  {
+   "titre": "Étape 13 — L’agonie et la mort du père Goriot",
+   "resume": "Le lendemain du bal, Goriot délire. Christophe, envoyé chez ses filles, revient seul : l’une discute avec son mari, l’autre dort. Le vieillard comprend, maudit ses filles, puis les bénit et réclame qu’on les lui amène de force. Rastignac court rue du Helder, où le comte retient sa femme, puis chez Delphine, qui promet de venir et s’évanouit après une scène avec son mari. Pendant que les étudiants changent ses draps, Goriot saisit leurs cheveux et croit toucher ses filles. Anastasie arrive trop tard et demande pardon à un père qui ne l’entend plus.",
+   "citation": "Ce soupir fut l’expression de toute sa vie, il se trompait encore."
+  },
+  {
+   "titre": "Étape 14 — L’enterrement et le défi à Paris",
+   "resume": "À table, les pensionnaires plaisantent sur le mort. Les gendres ne répondent pas, et le baron de Nucingen jette au feu le mot d’Eugène. Rastignac et Bianchon achètent un cercueil de pauvre et un terrain pour cinq ans au Père-Lachaise. Le service dure vingt minutes. Deux voitures armoriées, mais vides, suivent le convoi. Eugène, qui doit emprunter vingt sous à Christophe pour les fossoyeurs, verse sa dernière larme de jeune homme. Il monte vers le haut du cimetière, contemple Paris au crépuscule, lance son défi et va dîner chez madame de Nucingen.",
+   "citation": "Le service dura vingt minutes."
+  }
+ ],
+ "personnages_intro": "Balzac installe ses personnages dans une seule maison et relie cette maison aux salons les plus riches de Paris. Trois figures dominent : le père qui donne tout, l’étudiant qui apprend et le forçat qui tente.",
+ "personnages": [
+  {
+   "nom": "Eugène de Rastignac",
+   "role": "étudiant en droit, 21 ans, héros du roman d’apprentissage",
+   "description": "Fils aîné d’un baron pauvre de Charente, Eugène a « un visage tout méridional, le teint blanc, des cheveux noirs, des yeux bleus ». Sa famille se prive pour lui envoyer douze cents francs par an. Il est intelligent, généreux, impatient. Le bal de madame de Beauséant lui donne la soif du luxe, et il décide de parvenir par les femmes. Le roman le montre entre plusieurs maîtres : la vicomtesse lui apprend le calcul, Vautrin le crime, Goriot le don de soi. Il refuse le meurtre, mais il profite de l’argent de Delphine et de celui de Goriot, et il accompagne sa maîtresse au bal pendant que le père agonise. Il soigne pourtant le vieillard jusqu’au bout, met sa montre en gage et paie l’enterrement. Sa dernière larme versée au Père-Lachaise clôt sa jeunesse ; son défi à Paris ouvre sa carrière.",
+   "citation": "Il lança sur cette ruche bourdonnante un regard qui semblait par avance en pomper le miel",
+   "citation_source": "étape 14, au cimetière"
+  },
+  {
+   "nom": "Le père Goriot (Jean-Joachim Goriot)",
+   "role": "ancien vermicellier, père d’Anastasie et de Delphine, 69 ans",
+   "description": "Ouvrier devenu riche marchand de farines et de pâtes pendant la Révolution, Goriot n’a d’intelligence que pour les blés et de passion que pour ses filles. À son arrivée, en 1813, c’est un bourgeois gros et gras, au « long nez carré », vêtu d’un habit bleu-barbeau. Quatre ans plus tard, il paraît « un septuagénaire hébété, vacillant, blafard ». Cette déchéance physique suit exactement celle de sa fortune : il a tout donné. Il guette le passage de ses filles aux Champs-Élysées, vend son argenterie, puis ses rentes, puis ses couverts. Son amour est sublime par le sacrifice, mais aussi aveugle : il a élevé ses filles dans l’idée que rien ne leur était refusé, et il encourage la liaison de Delphine avec Eugène. Il le reconnaît en mourant : « Moi seul suis coupable, mais coupable par amour. »",
+   "citation": "Ma vie, à moi, est dans mes deux filles.",
+   "citation_source": "étape 8, Goriot à Eugène"
+  },
+  {
+   "nom": "Vautrin (Jacques Collin, dit Trompe-la-Mort)",
+   "role": "faux négociant, forçat évadé, tentateur de Rastignac",
+   "description": "Homme de quarante ans, il a les épaules larges, les mains velues, une perruque noire et des favoris teints. Il chante, plaisante, répare les serrures, prête de l’argent et effraie par un simple regard. C’est en réalité Jacques Collin, évadé du bagne de Toulon et banquier des voleurs. Il s’attache à Eugène, dont il devine l’ambition, et lui explique que la société récompense la corruption et punit les pauvres. Il fait tuer le frère de Victorine sans se salir les mains. Démasqué, il ne se repent pas : il accuse à son tour les pensionnaires et se vante de n’avoir trahi personne. Balzac le compare à un archange déchu. Vautrin dit tout haut ce que madame de Beauséant disait avec élégance ; c’est ce qui le rend si dangereux pour l’étudiant.",
+   "citation": "Je suis ce que vous appelez un artiste.",
+   "citation_source": "étape 7, Vautrin à Eugène"
+  },
+  {
+   "nom": "Delphine de Nucingen",
+   "role": "seconde fille de Goriot, baronne, maîtresse de Rastignac",
+   "description": "Blonde et mince, Delphine a épousé un banquier parce qu’elle aimait l’argent, et son mari la tient justement par l’argent. De Marsay vient de la quitter quand Eugène la rencontre. Elle rêve d’être reçue au faubourg Saint-Germain, où sa sœur, comtesse, est déjà admise. Elle est plus tendre qu’Anastasie : elle embrasse son père, pleure à l’idée de sa mort et finit par vouloir accourir. Mais elle fait toujours passer son plaisir d’abord. Le soir du bal, elle interrompt Eugène qui lui parle du mourant, et le lendemain elle se dit souffrante dans son lit. Elle n’assiste ni à la mort ni à l’enterrement. Balzac ne la juge pas méchante, seulement égoïste, et prisonnière d’un mariage malheureux.",
+   "citation": "Les chaînes d’or sont les plus pesantes.",
+   "citation_source": "étape 8, Delphine à Eugène"
+  },
+  {
+   "nom": "Anastasie de Restaud",
+   "role": "fille aînée de Goriot, comtesse, maîtresse de Maxime de Trailles",
+   "description": "Grande, brune, aux yeux noirs, elle passe pour avoir l’une des plus jolies tailles de Paris. Attirée par l’aristocratie, elle a épousé le comte de Restaud. Son amant joueur, Maxime de Trailles, la ruine : elle fait payer ses dettes par son père, puis vend les diamants de la famille de son mari. Plus dure que sa sœur, elle revient embrasser Goriot, malade, au moment précis où elle a besoin de sa signature au dos d’une lettre de change. Elle est aussi la plus punie. Abandonnée par Maxime, dominée par son mari, elle arrive seule au lit de mort et demande un pardon que son père ne peut plus entendre.",
+   "citation": "Je l’ai méconnu, je l’ai repoussé, je lui ai fait mille maux, infâme que je suis !",
+   "citation_source": "étape 13, Anastasie devant son père mourant"
+  },
+  {
+   "nom": "Madame de Beauséant (Claire)",
+   "role": "vicomtesse, cousine et protectrice de Rastignac",
+   "description": "Descendante de la maison de Bourgogne, elle est l’une des reines du faubourg Saint-Germain. Son nom suffit à ouvrir les portes à Eugène. Elle aime le marquis d’Adjuda-Pinto, qui la trahit pour un riche mariage, et sa douleur lui arrache des leçons amères sur la cruauté du monde. Le soir où tout Paris vient guetter sa souffrance, elle reçoit en robe blanche, impassible, puis brûle ses lettres et part pour la Normandie. Son abandon répond à celui de Goriot : tous deux ont tout donné à un seul amour. Rastignac fait lui-même le rapprochement au chevet du vieillard.",
+   "citation": "Plus froidement vous calculerez, plus avant vous irez.",
+   "citation_source": "étape 5, madame de Beauséant à Eugène"
+  },
+  {
+   "nom": "Madame Vauquer",
+   "role": "veuve, propriétaire de la pension",
+   "description": "Âgée d’environ cinquante ans, dodue, coiffée d’un bonnet de tulle et de faux cheveux, elle ressemble à sa maison : sale, économe, étouffante. Elle mesure ses égards au prix des loyers. En 1813, elle a voulu épouser Goriot ; déçue, elle organise les moqueries contre lui. Elle pleure sincèrement ses pensionnaires perdus, c’est-à-dire ses revenus. Quand Goriot meurt, elle réclame son dû, fait donner des draps usés et s’empare du médaillon du mort. Elle est comique par ses fautes de langue et ses prétentions, mais sa petitesse devient odieuse devant un cadavre.",
+   "citation": "Mon établissement avant tout, c’est ma vie, à moi.",
+   "citation_source": "étape 13, madame Vauquer à Eugène"
+  },
+  {
+   "nom": "Victorine Taillefer",
+   "role": "jeune fille reniée par son père, amoureuse de Rastignac",
+   "description": "Pâle, blonde, triste, elle serait jolie si elle était heureuse. Son père, banquier millionnaire, lui verse six cents francs par an et garde tout pour son fils. Victorine continue pourtant de l’aimer et de prier pour lui, ce qui fait d’elle l’exact contraire des filles de Goriot. Elle aime Eugène en silence et croit à ses paroles. La mort de son frère, voulue par Vautrin sans qu’elle le sache, la rend immensément riche. Elle quitte alors la pension et disparaît du roman, sans que Rastignac l’épouse.",
+   "citation": "Mon bonheur me serait souvent pénible à porter s’il coûtait la vie à quelqu’un, dit Victorine.",
+   "citation_source": "étape 9, Victorine à madame Couture"
+  },
+  {
+   "nom": "Mademoiselle Michonneau",
+   "role": "vieille fille, dénonciatrice de Vautrin",
+   "description": "Osseuse, le regard blanc, les yeux protégés par un abat-jour de taffetas vert, elle donne froid à tous. Son passé reste obscur : le narrateur suggère qu’elle fut peut-être courtisane. Elle accepte de droguer Vautrin pour trois mille francs après avoir longuement marchandé, et hésite seulement parce que le forçat pourrait payer davantage. Bianchon lui trouvait déjà « les bosses de Judas ». Les pensionnaires, qui toléraient un assassin sans le savoir, ne supportent pas une moucharde et la chassent. Balzac fait ainsi paraître le traître plus vil que le criminel.",
+   "citation": "J’ai ma conscience à calmer, monsieur",
+   "citation_source": "étape 9, mademoiselle Michonneau à Gondureau"
+  },
+  {
+   "nom": "Poiret",
+   "role": "vieil employé retraité, compagnon de mademoiselle Michonneau",
+   "description": "Le narrateur le définit d’une formule : « une espèce de mécanique ». Vêtu d’une redingote flétrie, il répète ce que disent les autres et s’incline dès qu’il entend parler du ministre. Il sert à Balzac de caricature du bureaucrate, dont l’obéissance a remplacé la conscience. Il aide à démasquer Vautrin sans comprendre la gravité de son geste. Quand la Michonneau est expulsée, il montre un courage inattendu en la défendant, puis la suit sous les rires.",
+   "citation": "Monsieur a une bonne mère, répéta Poiret.",
+   "citation_source": "étape 7, à table"
+  },
+  {
+   "nom": "Horace Bianchon",
+   "role": "étudiant en médecine, ami de Rastignac",
+   "description": "Externe de la pension puis interne à l’hôpital Cochin, Bianchon est gai, moqueur et solide. Il choisit une vie modeste de médecin de province et refuse de tuer le mandarin imaginaire que lui propose Eugène. C’est un observateur : il devine que Vautrin a été drogué et reconnaît la maladie de Goriot à son geste machinal devant le pain. Il soigne le vieillard avec dévouement, même s’il y voit aussi un cas intéressant pour la science. Il représente une troisième voie, le travail, entre l’ambition et la révolte.",
+   "citation": "Je conclus à la vie du Chinois.",
+   "citation_source": "étape 8, Bianchon à Eugène"
+  },
+  {
+   "nom": "Maxime de Trailles",
+   "role": "comte, dandy et joueur, amant d’Anastasie",
+   "description": "Blond, élégant, redoutable au pistolet, il est pour Rastignac la première image de la réussite mondaine : à côté de ses bottes propres, l’étudiant a honte des siennes. Maxime vit aux dépens d’Anastasie. Ses dettes de jeu, plus de cent mille francs, provoquent la vente des diamants et précipitent la ruine de Goriot. Il finit par disparaître en laissant sa maîtresse compromise. Le narrateur le résume en le disant capable de ruiner des orphelins.",
+   "citation": "Ces petits étudiants ne sont-ils pas, au contraire, d’excellents paratonnerres ?",
+   "citation_source": "étape 4, Anastasie à Maxime"
+  },
+  {
+   "nom": "Le comte de Restaud",
+   "role": "mari d’Anastasie",
+   "description": "Aristocrate froid, il a aimé Anastasie malgré son origine, puis il a banni Goriot de son salon. Il découvre la vente des diamants, les récupère et impose ses conditions : sa femme devra signer la vente de ses biens et rester pour les enfants. Il reçoit Rastignac debout, devant une cheminée sans feu, et refuse de laisser sortir la comtesse. Sa dureté a une raison, puisqu’il a été trompé et volé, mais elle prive le mourant de sa fille.",
+   "citation": "Qu’il meure, qu’il vive, tout m’est parfaitement indifférent.",
+   "citation_source": "étape 13, le comte à Rastignac"
+  },
+  {
+   "nom": "Le baron de Nucingen",
+   "role": "banquier alsacien, mari de Delphine",
+   "description": "Gros homme rusé, dont l’accent est transcrit par une orthographe déformée, il a pris la dot de Delphine et lui refuse six mille francs alors qu’il entretient une danseuse. Il achète des terrains sous des prête-noms et ruine les entrepreneurs par de fausses faillites. Il propose à sa femme un marché : la liberté d’aimer Eugène contre son silence. À la mort de Goriot, il jette au feu le mot qui demandait de l’aide. Il incarne la banque moderne, légale en apparence et malhonnête en fait.",
+   "citation": "Je te permets de commettre des fautes, laisse-moi faire des crimes en ruinant de pauvres gens !",
+   "citation_source": "étape 11, propos de Nucingen résumés par Delphine"
+  },
+  {
+   "nom": "La duchesse de Langeais (Antoinette)",
+   "role": "grande dame, amie et rivale de madame de Beauséant",
+   "description": "Elle vient annoncer à la vicomtesse, avec un sourire, le mariage de son amant. C’est elle qui raconte l’histoire de Goriot, en écorchant exprès son nom, Foriot, Moriot, Loriot, Doriot, pour marquer son dédain. Son récit est pourtant lucide et presque ému. Abandonnée à son tour par le général de Montriveau, elle demande pardon à son amie la nuit du bal et songe au couvent. Le mépris du monde se retourne contre celles qui le pratiquent.",
+   "citation": "Infâme ! non, reprit la duchesse ; il va son train, voilà tout.",
+   "citation_source": "étape 5, la duchesse à madame de Beauséant"
+  },
+  {
+   "nom": "Le marquis d’Adjuda-Pinto",
+   "role": "seigneur portugais, amant de madame de Beauséant",
+   "description": "Depuis trois ans, sa liaison avec la vicomtesse est connue de tous. Il s’apprête à épouser mademoiselle de Rochefide et ses deux cent mille livres de rente, mais il n’ose pas l’avouer. Il ment, revient, promet, puis signe le contrat. Il présente Rastignac à Delphine au théâtre. La nuit du bal, il rend les lettres sans pouvoir cacher tout à fait sa tristesse. Il montre que l’intérêt l’emporte même chez les plus grands seigneurs."
+  },
+  {
+   "nom": "Madame Couture",
+   "role": "veuve, tutrice de Victorine",
+   "description": "Veuve d’un commissaire de la République, elle occupe avec Victorine un des deux appartements du premier étage et paie la pension la plus élevée. Parente éloignée de la mère de la jeune fille, elle l’élève pieusement et l’accompagne chaque année chez son père. Bonne et naïve, elle prend Vautrin pour un brave homme plein de religion. Elle suit Victorine chez Taillefer après la mort du fils.",
+   "citation": "Mais il ne faut qu’une chose pour cela, répondit la vieille dame, seulement que ton monstre de frère tombe de cheval.",
+   "citation_source": "étape 9, madame Couture à Victorine"
+  },
+  {
+   "nom": "Taillefer père et fils",
+   "role": "banquier millionnaire et son héritier",
+   "description": "Le père passe, selon Vautrin, pour avoir assassiné un ami pendant la Révolution. Il refuse de reconnaître Victorine pour laisser toute sa fortune à son fils Frédéric, et se coupe les ongles pendant qu’elle le supplie à genoux. Le fils ne salue même pas sa sœur. Provoqué par le colonel Franchessini, il meurt d’un coup d’épée au front. Privé d’héritier, le père rappelle aussitôt sa fille : l’affection suit la nécessité."
+  },
+  {
+   "nom": "Le colonel Franchessini",
+   "role": "exécuteur du duel, protégé de Vautrin",
+   "description": "Officier italien passé dans la garde royale, il doit beaucoup à Vautrin. D’après le récit de l’agent, celui-ci s’est laissé condamner pour un faux commis par un jeune Italien qu’il aimait, entré depuis au service militaire. Franchessini tue le jeune Taillefer sur son ordre. Quelques jours plus tard, Rastignac le voit danser avec lady Brandon chez madame de Beauséant, beau et admiré. Le crime et le grand monde se donnent ainsi la main sous ses yeux.",
+   "citation": "Le héros du bagne donnant la main au héros du bal changeait pour lui l’aspect de la société.",
+   "citation_source": "étape 12, narrateur"
+  },
+  {
+   "nom": "Gondureau",
+   "role": "chef de la police de sûreté, déguisé en rentier",
+   "description": "Il se présente comme un simple rentier de la rue de Buffon et invoque sans cesse le ministre pour impressionner Poiret. Fin psychologue, il achète la Michonneau et prévoit d’abattre Vautrin s’il résiste, ce qui évitera un procès. Son langage montre que la police calcule comme les criminels. On le rapproche souvent de Vidocq, ancien bagnard devenu chef de la Sûreté à l’époque du roman.",
+   "citation": "On évite ainsi le procès, les frais de garde, la nourriture, et ça débarrasse la société.",
+   "citation_source": "étape 9, Gondureau à mademoiselle Michonneau"
+  },
+  {
+   "nom": "Sylvie et Christophe",
+   "role": "cuisinière et garçon de peine de la pension",
+   "description": "Ils commentent la maison depuis la cuisine et volent un peu de lait. Sylvie juge vite et parle dru. Christophe porte les lettres de Goriot à ses filles et reçoit de bons pourboires. C’est lui qui, avec Rastignac, suit seul le cercueil et qui prête les vingt sous des fossoyeurs. Son éloge simple du mort vaut mieux que le silence des gendres : dans ce roman, la fidélité vient souvent d’en bas.",
+   "citation": "c’était un brave et honnête homme, qui n’a jamais dit une parole plus haut que l’autre",
+   "citation_source": "étape 14, Christophe à Eugène"
+  },
+  {
+   "nom": "La famille de Rastignac (sa mère, Laure, Agathe, madame de Marcillac)",
+   "role": "famille provinciale d’Eugène",
+   "description": "Elle n’apparaît que par deux lettres. La mère vend ses bijoux et prévient son fils contre les voies tortueuses ; la tante de Marcillac sacrifie ses souvenirs ; Laure et Agathe envoient leurs économies avec joie. Ces sacrifices ressemblent à ceux de Goriot, et Eugène se demande s’il vaut mieux qu’Anastasie. La famille représente la vie pure et obscure qu’il quitte, et qui paie son entrée dans le monde.",
+   "citation": "les voies tortueuses ne mènent à rien de grand",
+   "citation_source": "étape 7, lettre de la mère d’Eugène"
+  }
+ ],
+ "analyse_intro": "Balzac croise trois histoires, celle d’un père, celle d’un ambitieux et celle d’un forçat, pour montrer une société où l’argent décide de tout, même de l’amour filial.",
+ "themes": [
+  {
+   "titre": "Pourquoi Goriot est-il un « Christ de la Paternité » ?",
+   "texte": [
+    "L’expression apparaît au moment le plus heureux du livre, rue d’Artois. Goriot serre Delphine trop fort, elle crie, et il la regarde « d’un air surhumain de douleur ». Le narrateur le compare alors aux tableaux qui représentent la Passion : comme le Christ, il souffre pour d’autres et accepte de mourir de cet amour. Goriot lui-même parle en termes religieux. Il dit à Eugène avoir compris Dieu en devenant père, et vouloir être partout où sont ses filles.",
+    "Balzac n’en fait pourtant pas un saint. Le même personnage frotte sa tête contre la robe de sa fille comme un amant, menace de mort ses gendres et approuve l’adultère de Delphine. Vautrin le range parmi les « hommes à passions », qui boivent toujours à la même fontaine. La paternité est chez lui une idée fixe, comparable au jeu ou à la débauche. Il l’avoue en mourant : « Mes filles, c’était mon vice à moi ».",
+    "Cette passion est donc à la fois sublime et destructrice. Elle a formé des filles incapables d’attendre ou de refuser, puisque leur père ne leur a jamais rien refusé. Le martyr est aussi responsable de son martyre. L’ironie finale le confirme : il meurt heureux parce qu’il prend les cheveux de deux étudiants pour ceux de ses filles."
+   ],
+   "citations": [
+    "ce Christ de la Paternité",
+    "quand j’ai été père, j’ai compris Dieu",
+    "Mes filles, c’était mon vice à moi ; elles étaient mes maîtresses, enfin tout !"
+   ],
+   "citations_refs": [
+    "étape 11, narrateur",
+    "étape 8, Goriot à Eugène",
+    "étape 13, Goriot mourant"
+   ]
+  },
+  {
+   "titre": "Comment l’argent commande-t-il les sentiments dans le roman ?",
+   "texte": [
+    "Presque chaque scène contient une somme. La pension classe ses hôtes par loyer : madame Vauquer mesure ses soins « d’après le chiffre de leurs pensions ». Goriot est monsieur Goriot quand il paie douze cents francs par an, le père Goriot quand il n’en paie plus que neuf cents. Sa chute sociale se lit dans l’escalier : premier étage, deuxième, troisième.",
+    "Dans le grand monde, la règle est la même sous des formes plus polies. Les gendres reçoivent Goriot tant qu’ils le croient riche. Le marquis d’Adjuda-Pinto quitte la femme qu’il aime pour une dot. Delphine et Anastasie, richement mariées, n’ont pas de quoi payer une dette de six mille francs ou une robe de mille : leur corps et leur nom servent de monnaie. Eugène, en gagnant à la roulette, achète sans le vouloir la reconnaissance de Delphine.",
+    "Goriot énonce la loi de ce monde au moment où il en meurt : « L’argent donne tout, même des filles. » Il regrette d’avoir donné trop tôt, puis se reprend, puis promet des millions imaginaires pour faire venir ses enfants. Balzac montre ainsi un amour absolu contraint de parler la langue de l’argent, parce que c’est la seule que ses filles entendent encore."
+   ],
+   "citations": [
+    "L’argent donne tout, même des filles.",
+    "L’argent, c’est la vie. Monnaie fait tout.",
+    "la fortune est la vertu !"
+   ],
+   "citations_refs": [
+    "étape 13, Goriot mourant",
+    "étape 11, Goriot à Delphine",
+    "étape 5, Rastignac"
+   ]
+  },
+  {
+   "titre": "En quoi Le Père Goriot est-il un roman d’apprentissage ?",
+   "texte": [
+    "Au début, Eugène a perdu ses illusions d’enfance, mais il croit encore réussir par le mérite. Le roman couvre à peine trois mois, de la fin de novembre 1819 à février 1820, et le mot éducation revient à la fin : après le bal, le narrateur note que « Son éducation s’achevait ».",
+    "Cet apprentissage passe par des maîtres et par des épreuves. Chez madame de Restaud, Eugène apprend qu’un nom ouvre ou ferme une porte. Madame de Beauséant lui enseigne la froideur. Vautrin formule la même leçon sans politesse ; Eugène le remarque : le forçat lui a dit crûment ce que la vicomtesse disait « en y mettant des formes ». Goriot, enfin, lui montre ce que coûte un amour sans calcul. Avant le bal, l’étudiant résume ses choix en trois mots : obéissance, lutte, révolte, c’est-à-dire la famille, le monde et Vautrin.",
+    "Le résultat reste ambigu. Eugène refuse le crime et garde de la pitié, mais il cède au luxe et n’ose pas contredire Delphine. Au cimetière, il enterre « sa dernière larme de jeune homme » en même temps que le vieillard. Son cri vers Paris est une promesse de conquête autant qu’un adieu à l’innocence. Le lecteur de Balzac retrouvera Rastignac, riche et puissant, dans d’autres romans de La Comédie humaine."
+   ],
+   "citations": [
+    "Son éducation s’achevait.",
+    "L’Obéissance était ennuyeuse, la Révolte impossible, et la Lutte incertaine.",
+    "Je suis tourmenté par de mauvaises idées."
+   ],
+   "citations_refs": [
+    "étape 12, narrateur",
+    "étape 12, pensées de Rastignac",
+    "étape 8, Rastignac à Bianchon"
+   ]
+  },
+  {
+   "titre": "Que représente Vautrin face à la société ?",
+   "texte": [
+    "Vautrin est d’abord une voix. Son long discours sous les tilleuls passe en revue les carrières possibles, magistrat, avocat, mari d’une riche héritière, et prouve chiffres en main que l’honnêteté conduit à la gêne. Il observe que la loi punit le voleur d’un billet de mille francs et ménage le dandy qui dépouille un enfant. Sa phrase la plus célèbre vise les riches : « Le secret des grandes fortunes sans cause apparente est un crime oublié, parce qu’il a été proprement fait. »",
+    "Il est aussi une figure du diable. Le texte l’appelle tentateur, démon, sphinx. Il offre à Eugène la fortune contre un simple signe de tête et attend qu’il cède de lui-même. Lors de l’arrestation, sa tête paraît éclairée par « les feux de l’enfer », et son regard devient celui de « l’archange déchu qui veut toujours la guerre ».",
+    "Mais Balzac lui donne de la grandeur. Il est fidèle à ses amis, maître de lui, capable de juger ses juges. Face à lui, la police paraît mesquine et la dénonciatrice ignoble. Vautrin révèle ainsi le mensonge d’une société qui condamne chez un forçat ce qu’elle admire dans un salon. La preuve arrive au bal : le colonel qui a tué pour lui y danse, applaudi de tous."
+   ],
+   "citations": [
+    "Le secret des grandes fortunes sans cause apparente est un crime oublié, parce qu’il a été proprement fait.",
+    "Il n’y a pas de principes, il n’y a que des événements ; il n’y a pas de lois, il n’y a que des circonstances",
+    "Son regard était celui de l’archange déchu qui veut toujours la guerre."
+   ],
+   "citations_refs": [
+    "étape 7, Vautrin à Eugène",
+    "étape 7, Vautrin à Eugène",
+    "étape 10, narrateur"
+   ]
+  },
+  {
+   "titre": "Pourquoi Anastasie et Delphine abandonnent-elles leur père ?",
+   "texte": [
+    "Le roman donne plusieurs réponses, selon celui qui parle. Pour la duchesse de Langeais, c’est une loi du monde : un vermicellier faisait tache dans un salon, et les gendres l’ont écarté quand les Bourbons sont revenus. Les filles l’ont d’abord reçu en cachette, puis plus du tout. L’origine de leur dot est devenue une honte.",
+    "Goriot accuse tour à tour les gendres, la société et lui-même. À quinze ans, ses filles avaient voiture. Il a répondu à tous leurs caprices et n’a demandé qu’une caresse. Elles ont donc appris à prendre. Delphine le dit à sa manière, en lui reprochant doucement de ne pas avoir réfléchi pour elles au moment de les marier.",
+    "Leur situation de femmes compte aussi. Une épouse ne dispose pas librement de sa fortune : Nucingen garde la dot de Delphine, Restaud enferme Anastasie et lui fait signer la vente de ses biens. Quand le vieillard agonise, l’une est retenue par son mari, l’autre s’évanouit après une dispute avec le sien. Balzac n’efface pas leur faute, puisqu’il appelle « élégant parricide » le départ pour le bal. Mais il montre qu’elle résulte d’une éducation, d’un mariage et d’un milieu, et non d’une méchanceté de naissance."
+   ],
+   "citations": [
+    "elles ont reçu le Goriot quand elles n’avaient personne",
+    "Rien ne leur a résisté.",
+    "Je suis, à ma honte, plus amante que je ne suis fille."
+   ],
+   "citations_refs": [
+    "étape 5, la duchesse de Langeais",
+    "étape 13, Goriot mourant",
+    "étape 11, Delphine à Eugène"
+   ]
+  },
+  {
+   "titre": "Quelle image de Paris Balzac donne-t-il ?",
+   "texte": [
+    "Le Paris de Balzac est une carte sociale. Le bas de la rue Neuve-Sainte-Geneviève appartient aux pauvres et aux vieillards ; la Chaussée-d’Antin aux banquiers et aux nouveaux riches ; le faubourg Saint-Germain à la vieille noblesse. Eugène fait le trajet entre ces quartiers, et chaque déplacement lui apprend une différence de rang. Delphine, à la Chaussée-d’Antin, ferait tout pour être reçue au faubourg Saint-Germain.",
+    "Une image domine, celle de la boue. Eugène se crotte en allant chez Anastasie, et ses bottes le trahissent. Il traite Paris de bourbier, et Vautrin précise : ceux qui s’y salissent en voiture passent pour honnêtes, ceux qui vont à pied pour des fripons. La duchesse de Langeais emploie le même mot. Avant le bal, Eugène voit le monde comme « un océan de boue ». La boue est réelle dans les rues et morale dans les salons.",
+    "D’autres images complètent le tableau : une forêt du Nouveau Monde où l’on chasse les millions, un océan dont on ne touche jamais le fond, un champ de bataille, un labyrinthe. La dernière est celle de la ruche, au crépuscule. Paris n’est plus alors la ville qui écrase, mais une réserve de miel que Rastignac se propose de piller."
+   ],
+   "citations": [
+    "Le monde est un bourbier, tâchons de rester sur les hauteurs.",
+    "Ceux qui s’y crottent en voiture sont d’honnêtes gens, ceux qui s’y crottent à pied sont des fripons.",
+    "Mais Paris est un véritable océan."
+   ],
+   "citations_refs": [
+    "étape 5, la duchesse de Langeais",
+    "étape 3, Vautrin",
+    "étape 1, narrateur"
+   ]
+  },
+  {
+   "titre": "En quoi Le Père Goriot est-il un roman réaliste ?",
+   "texte": [
+    "Dès la première page, le narrateur refuse l’étiquette de roman et cite une formule anglaise : « All is true ». Il date l’action, nomme les rues, donne les prix. La pension est décrite du dehors au dedans, du jardin à la salle à manger, avec ses odeurs et ses taches. Ce luxe de détails n’est pas décoratif : il explique les habitants. La formule consacrée à madame Vauquer en donne la règle : « toute sa personne explique la pension, comme la pension implique sa personne ».",
+    "Balzac explique les êtres par leur milieu, leur métier et leur corps. Il dédie d’ailleurs le livre au naturaliste Geoffroy Saint-Hilaire. Goriot flaire son pain en ancien marchand de farine ; Nucingen parle avec l’accent alsacien ; Poiret obéit comme un rouage. Le roman relie aussi les destins aux événements de l’époque, puisque la fortune du vermicellier vient de la disette révolutionnaire.",
+    "Ce réalisme n’est pourtant pas une copie neutre. Le narrateur commente, compare, s’indigne. Il grandit les figures jusqu’au symbole : un père devient un Christ, un forçat un archange. L’intrigue emprunte même au mélodrame ses poisons, ses duels et ses déguisements. Balzac observe la société avec précision, puis lui donne la force d’une tragédie."
+   ],
+   "citations": [
+    "toute sa personne explique la pension, comme la pension implique sa personne",
+    "All is true, il est si véritable, que chacun peut en reconnaître les éléments chez soi, dans son cœur peut-être.",
+    "Enfin, là règne la misère sans poésie"
+   ],
+   "citations_refs": [
+    "étape 1, narrateur",
+    "étape 1, narrateur",
+    "étape 1, narrateur"
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "texte": "Ah ! sachez-le : ce drame n’est ni une fiction, ni un roman. All is true",
+   "chapitre": "Étape 1, narrateur",
+   "contexte": "Le narrateur interpelle le lecteur installé dans son fauteuil. En niant écrire un roman, il réclame qu’on prenne l’histoire au sérieux. La formule anglaise signifie que tout est vrai : elle sert souvent à définir le projet réaliste de Balzac."
+  },
+  {
+   "texte": "toute sa personne explique la pension, comme la pension implique sa personne",
+   "chapitre": "Étape 1, narrateur",
+   "contexte": "Portrait de madame Vauquer. La phrase, construite en miroir, énonce la méthode de Balzac : un lieu et son habitant se renvoient l’un à l’autre. Décrire les meubles, c’est déjà décrire le caractère."
+  },
+  {
+   "texte": "Enfin, là règne la misère sans poésie ; une misère économe, concentrée, râpée.",
+   "chapitre": "Étape 1, narrateur",
+   "contexte": "Bilan de la description de la salle à manger. Balzac refuse le pittoresque romantique de la pauvreté. La misère de la pension est mesquine et durable : elle s’use lentement, comme une étoffe."
+  },
+  {
+   "texte": "Et un drôle de bourbier, reprit Vautrin. Ceux qui s’y crottent en voiture sont d’honnêtes gens, ceux qui s’y crottent à pied sont des fripons.",
+   "chapitre": "Étape 3, Vautrin",
+   "contexte": "Eugène vient de traiter Paris de bourbier. Vautrin reprend le mot et l’aggrave : la faute est la même pour tous, seule la richesse change le jugement. C’est la première attaque du forçat contre la justice sociale."
+  },
+  {
+   "texte": "Le citron bien pressé, ses filles ont laissé le zeste au coin des rues.",
+   "chapitre": "Étape 5, la duchesse de Langeais",
+   "contexte": "La duchesse achève l’histoire de Goriot par une image de cuisine. Le père est un fruit dont on a tiré tout le jus. La brutalité de la comparaison traduit la cruauté des filles et le cynisme de celle qui raconte."
+  },
+  {
+   "texte": "Plus froidement vous calculerez, plus avant vous irez. Frappez sans pitié, vous serez craint.",
+   "chapitre": "Étape 5, madame de Beauséant à Rastignac",
+   "contexte": "Blessée par l’annonce du mariage de son amant, la vicomtesse donne à son cousin les règles du succès mondain. Les impératifs et les futurs en font un code. Vautrin dira la même chose avec moins de politesse."
+  },
+  {
+   "texte": "Il faut vous manger les uns les autres comme des araignées dans un pot, attendu qu’il n’y a pas cinquante mille bonnes places.",
+   "chapitre": "Étape 7, Vautrin à Rastignac",
+   "contexte": "Vautrin décrit la concurrence entre les jeunes gens de Paris. L’image animale transforme l’ambition en lutte à mort. L’expression administrative qui suit donne à cette horreur le ton d’un constat."
+  },
+  {
+   "texte": "Le secret des grandes fortunes sans cause apparente est un crime oublié, parce qu’il a été proprement fait.",
+   "chapitre": "Étape 7, Vautrin à Rastignac",
+   "contexte": "C’est la maxime la plus connue du roman. Vautrin ne dit pas que toute richesse est un crime ; il vise celles dont personne ne peut expliquer l’origine. Son adverbe ironique suggère que la société condamne la maladresse plus que la faute."
+  },
+  {
+   "texte": "Ma vie, à moi, est dans mes deux filles.",
+   "chapitre": "Étape 8, Goriot à Rastignac",
+   "contexte": "Eugène découvre le taudis du vieillard et s’étonne. Goriot répond que son propre confort ne compte pas. L’incise souligne le paradoxe : ce qui lui appartient le plus se trouve hors de lui."
+  },
+  {
+   "texte": "Pas encore, répondit-il, mais il râle.",
+   "chapitre": "Étape 8, Rastignac à Bianchon",
+   "contexte": "Bianchon demande en plaisantant si le mandarin est mort. Le mandarin désigne l’inconnu qu’on tuerait à distance pour s’enrichir. La réponse montre la conscience d’Eugène en train de céder, au moment où il se rapproche de Victorine."
+  },
+  {
+   "texte": "Nous avons moins d’infamie sur l’épaule que vous n’en avez dans le cœur, membres flasques d’une société gangrenée",
+   "chapitre": "Étape 10, Vautrin aux pensionnaires",
+   "contexte": "Démasqué, le forçat retourne l’accusation. Il oppose la marque visible du bagne à la honte cachée des honnêtes gens. L’image médicale de la gangrène fait de la société entière un corps malade."
+  },
+  {
+   "texte": "Les pères doivent toujours donner pour être heureux. Donner toujours, c’est ce qui fait qu’on est père.",
+   "chapitre": "Étape 11, Goriot à Delphine",
+   "contexte": "Goriot vient d’offrir l’appartement de la rue d’Artois. Il donne sa définition de la paternité, fondée sur un don sans retour. La répétition de l’adverbe annonce qu’il ira jusqu’à la ruine et à la mort."
+  },
+  {
+   "texte": "Il voyait le monde comme un océan de boue dans lequel un homme se plongeait jusqu’au cou, s’il y trempait le pied.",
+   "chapitre": "Étape 12, pensées de Rastignac",
+   "contexte": "Delphine vient de refuser d’entendre parler de son père mourant. Eugène comprend qu’on ne peut pas se salir un peu : le premier compromis entraîne tous les autres. Il s’habille pourtant pour le bal."
+  },
+  {
+   "texte": "Vous leur donnez la vie, ils vous donnent la mort. Vous les faites entrer dans le monde, ils vous en chassent.",
+   "chapitre": "Étape 13, Goriot à Rastignac",
+   "contexte": "Christophe est revenu seul. Goriot tire de son malheur une loi générale sur les enfants. Le parallélisme des phrases fait sentir l’échange renversé : chaque don du père lui revient sous forme de coup."
+  },
+  {
+   "texte": "L’argent donne tout, même des filles.",
+   "chapitre": "Étape 13, Goriot à Rastignac",
+   "contexte": "Au cœur du délire, le vieillard imagine l’agonie qu’il aurait eue s’il était resté riche. L’ajout final est terrible : l’amour filial devient une marchandise. C’est le résumé le plus amer du roman."
+  },
+  {
+   "texte": "Il se trompait encore.",
+   "chapitre": "Étape 13, narrateur",
+   "contexte": "Goriot pousse un soupir de joie parce qu’il croit toucher les cheveux de ses filles. Le narrateur résume toute sa vie par cette illusion : son bonheur a toujours reposé sur une erreur, et la dernière est la plus douce."
+  },
+  {
+   "texte": "À nous deux maintenant !",
+   "chapitre": "Étape 14, Rastignac à Paris",
+   "contexte": "Seul en haut du Père-Lachaise, Eugène défie la ville qui s’allume. La formule est celle d’un duel. Vautrin l’avait déjà employée avec lui sous les tilleuls ; Rastignac la reprend à son compte, contre Paris tout entier."
+  }
+ ],
+ "explications": [
+  {
+   "slug": "incipit-pension-vauquer",
+   "titre": "L’incipit : la description de la pension Vauquer",
+   "extrait": "Cette première pièce exhale une odeur sans nom dans la langue, et qu’il faudrait appeler l’odeur de pension.\nElle sent le renfermé, le moisi, le rance ; elle donne froid, elle est humide au nez, elle pénètre les vêtements ; elle a le goût d’une salle où l’on a dîné ; elle pue le service, l’office, l’hospice.\nPeut-être pourrait-elle se décrire si l’on inventait un procédé pour évaluer les quantités élémentaires et nauséabondes qu’y jettent les atmosphères catarrhales et sui generis de chaque pensionnaire, jeune ou vieux.\nEh ! bien, malgré ces plates horreurs, si vous le compariez à la salle à manger, qui lui est contiguë, vous trouveriez ce salon élégant et parfumé comme doit l’être un boudoir.\nCette salle, entièrement boisée, fut jadis peinte en une couleur indistincte aujourd’hui, qui forme un fond sur lequel la crasse a imprimé ses couches de manière à y dessiner des figures bizarres.\nElle est plaquée de buffets gluants sur lesquels sont des carafes échancrées, ternies, des ronds de moiré métallique, des piles d’assiettes en porcelaine épaisse, à bords bleus, fabriquées à Tournai.\nDans un angle est placée une boîte à cases numérotées […].\nIl s’y rencontre de ces meubles indestructibles, proscrits partout, mais placés là comme le sont les débris de la civilisation aux Incurables.\nVous y verriez un baromètre à capucin qui sort quand il pleut, des gravures exécrables qui ôtent l’appétit, toutes encadrées en bois noir verni à filets dorés ; un cartel en écaille incrustée de cuivre ; un poële vert, des quinquets d’Argand où la poussière se combine avec l’huile, une longue table couverte en toile cirée assez grasse pour qu’un facétieux externe y écrive son nom en se servant de son doigt comme de style, des chaises estropiées, de petits paillassons piteux en sparterie qui se déroule toujours sans se perdre jamais, puis des chaufferettes misérables à trous cassés, à charnières défaites, dont le bois se carbonise.\nPour expliquer combien ce mobilier est vieux, crevassé, pourri, tremblant, rongé, manchot, borgne, invalide, expirant, il faudrait en faire une description qui retarderait trop l’intérêt de cette histoire, et que les gens pressés ne pardonneraient pas.\nLe carreau rouge est plein de vallées produites par le frottement ou par les mises en couleur.\nEnfin, là règne la misère sans poésie ; une misère économe, concentrée, râpée.\nSi elle n’a pas de fange encore, elle a des taches ; si elle n’a ni trous ni haillons, elle va tomber en pourriture.\nCette pièce est dans tout son lustre au moment où, vers sept heures du matin, le chat de madame Vauquer précède sa maîtresse ; saute sur les buffets, y flaire le lait que contiennent plusieurs jattes couvertes d’assiettes, et fait entendre son rourou matinal.\nBientôt la veuve se montre, attifée de son bonnet de tulle sous lequel pend un tour de faux cheveux mal mis ; elle marche en traînassant ses pantoufles grimacées.\nSa face vieillotte, grassouillette, du milieu de laquelle sort un nez bec de perroquet ; ses petites mains potelées, sa personne dodue comme un rat d’église, son corsage trop plein et qui flotte, sont en harmonie avec cette salle où suinte le malheur, où s’est blottie la spéculation, et dont madame Vauquer respire l’air chaudement fétide sans en être écœurée.\nSa figure fraîche comme une première gelée d’automne, ses yeux ridés, dont l’expression passe du sourire prescrit aux danseuses à l’amer renfrognement de l’escompteur, enfin toute sa personne explique la pension, comme la pension implique sa personne.\nLe bagne ne va pas sans l’argousin, vous n’imagineriez pas l’un sans l’autre.\nL’embonpoint blafard de cette petite femme est le produit de cette vie, comme le typhus est la conséquence des exhalaisons d’un hôpital.\nSon jupon de laine tricotée, qui dépasse sa première jupe faite avec une vieille robe, et dont la ouate s’échappe par les fentes de l’étoffe lézardée, résume le salon, la salle à manger, le jardinet, annonce la cuisine et fait pressentir les pensionnaires.\nQuand elle est là, ce spectacle est complet.",
+   "situation": "Le roman vient de s’ouvrir. Le narrateur a présenté la rue Neuve-Sainte-Geneviève, le jardinet et la façade, puis il est entré par le salon, triste et mal meublé. L’extrait commence avec l’odeur de ce salon, passe dans la salle à manger et s’achève sur l’apparition de madame Vauquer. Aucun événement n’a encore eu lieu et les pensionnaires ne sont pas décrits.",
+   "problematique": "Comment Balzac fait-il d’une description de lieu le portrait moral de ceux qui l’habitent ?",
+   "mouvements": [
+    {
+     "titre": "Une odeur sans nom",
+     "lignes": "l. 1 à 4",
+     "analyse": [
+      "L’entrée se fait par l’odorat, le sens le moins noble. L’odeur est « sans nom dans la langue », et le narrateur doit fabriquer une expression, « l’odeur de pension ». Ce néologisme discret suppose que le lieu forme une espèce à part, qu’un observateur doit classer. Le conditionnel « il faudrait » montre un narrateur au travail, qui cherche le mot juste devant le lecteur.",
+      "La ligne 2 procède par accumulation. Trois adjectifs employés comme noms, « le renfermé, le moisi, le rance », disent la décomposition. Puis l’anaphore de « elle » enchaîne des verbes de plus en plus agressifs : l’odeur donne froid, mouille le nez, « pénètre les vêtements ». L’odorat se mêle au toucher et au goût. L’air de la maison devient un corps qui envahit le visiteur. La phrase finit sur un rythme ternaire et une rime intérieure, « le service, l’office, l’hospice ». La gradation mène de la domesticité à la maison des mourants : elle annonce, sans le dire, le destin de Goriot.",
+      "La ligne 3 change de ton. Le vocabulaire se fait savant, avec « catarrhales » et l’expression latine « sui generis ». Balzac imite le médecin ou le chimiste qui mesurerait des « quantités élémentaires ». L’effet est comique, mais il pose aussi une idée sérieuse : l’air est fait de ce que chaque pensionnaire y dépose. Les habitants fabriquent leur milieu autant qu’il les fabrique.",
+      "La ligne 4 sert de transition et de piège. L’interjection « Eh ! bien » et l’adresse à « vous » prennent le lecteur à témoin. Après de telles horreurs, on attend un soulagement ; on apprend que la pièce voisine est pire. La comparaison du salon avec un « boudoir » est ironique : le lieu galant des femmes riches sert à mesurer la laideur de la pension. Le lecteur visitera bientôt de vrais boudoirs, avec Rastignac."
+     ]
+    },
+    {
+     "titre": "La salle à manger, un musée de la misère",
+     "lignes": "l. 5 à 13",
+     "analyse": [
+      "La description suit le regard, du mur aux meubles, puis au sol. La couleur est « indistincte » et la crasse devient sujet d’un verbe d’artiste : elle « a imprimé ses couches » et dessine « des figures bizarres ». La saleté est la seule peinture de la pièce. Les adjectifs dégradent tout ce qu’ils touchent : buffets « gluants », carafes « échancrées, ternies ». À la ligne 8, une comparaison avec l’hospice des Incurables transforme les meubles en vieillards que la société a rejetés.",
+      "La ligne 9 est une longue énumération au conditionnel, « Vous y verriez », comme si le narrateur guidait une visite. Les objets s’accumulent sans ordre : baromètre, gravures, cartel, poêle, lampes, table, chaises. Chacun reçoit un défaut précis. Les gravures « ôtent l’appétit » dans une pièce où l’on mange ; la toile cirée est si grasse qu’on peut y écrire du doigt. Le détail amuse et dégoûte à la fois. Les chaises sont « estropiées », premier adjectif humain appliqué au mobilier.",
+      "La ligne 10 développe cette personnification en une série de neuf adjectifs. On passe de l’usure matérielle, « vieux, crevassé, pourri », à l’infirmité, « manchot, borgne, invalide », puis à l’agonie, « expirant ». Les meubles sont malades et meurent, comme les hôtes. Balzac s’arrête alors par une prétérition amusée : il prétend renoncer à une description qu’il vient de faire, pour ne pas fâcher « les gens pressés ». L’ironie vise le lecteur impatient.",
+      "Les lignes 12 et 13 tirent la leçon. L’adverbe « Enfin » annonce un bilan, et le nom misère devient sujet, comme un souverain qui « règne ». Elle est « sans poésie » : Balzac écarte la pauvreté pittoresque. Trois adjectifs, « économe, concentrée, râpée », lui donnent le caractère d’une avare. La dernière phrase, bâtie sur deux systèmes parallèles, « Si elle n’a pas de fange encore » et « si elle n’a ni trous ni haillons », refuse toute consolation. Chaque concession est suivie d’une aggravation, jusqu’au mot final, « pourriture »."
+     ]
+    },
+    {
+     "titre": "Madame Vauquer, clef de la maison",
+     "lignes": "l. 14 à 21",
+     "analyse": [
+      "L’entrée en scène est théâtrale. La pièce est « dans tout son lustre », ce que démentent les lignes précédentes, et un chat précède la maîtresse comme un héraut. Le présent rend le moment habituel : chaque matin se répète. La veuve arrive « en traînassant ses pantoufles grimacées ». Le suffixe péjoratif du verbe et l’adjectif, qui prête une grimace aux chaussures, résument sa mollesse. Ses cheveux sont faux : l’apparence trompe dès le premier regard.",
+      "Le portrait accumule les animaux. Le nez est un « bec de perroquet », la personne est « dodue comme un rat d’église ». La comparaison surprend, puisque le rat d’église est plutôt maigre d’ordinaire : madame Vauquer s’est engraissée de la misère des autres. La relative le confirme : dans cette salle « suinte le malheur » et « s’est blottie la spéculation ». Deux abstractions reçoivent des verbes concrets. La première coule des murs, la seconde se cache comme une bête. La veuve, elle, respire cet air « sans en être écœurée » : elle est faite pour lui.",
+      "La ligne 17 livre la formule centrale. Le chiasme « toute sa personne explique la pension, comme la pension implique sa personne » place les deux termes en miroir. Expliquer et implique, verbes de logique, donnent à la phrase la rigueur d’un théorème. Balzac l’illustre aussitôt par deux comparaisons. Le bagne et « l’argousin », le gardien des forçats, préparent l’histoire de Vautrin ; le typhus et l’hôpital font de l’embonpoint une maladie. Le milieu produit l’être comme une cause produit un effet.",
+      "Le jupon achève la démonstration. Ce vêtement fait de restes, dont la doublure s’échappe, « résume » les pièces déjà vues, « annonce la cuisine » et « fait pressentir les pensionnaires ». Trois verbes d’écrivain sont confiés à un habit : une loque contient le livre. La phrase brève de la ligne 21 referme le rideau. Le mot « spectacle » rappelle le drame promis par le narrateur. Le décor est posé, les acteurs peuvent entrer."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la négation dans la phrase « Si elle n’a pas de fange encore, elle a des taches ; si elle n’a ni trous ni haillons, elle va tomber en pourriture » (l. 13).",
+    "Réponse : la phrase contient deux négations, situées dans deux propositions subordonnées introduites par « si ». La première, « n’a pas de fange », est une négation totale formée des adverbes « ne » et « pas » ; elle porte sur tout le verbe. L’article partitif « de la » devient « de » devant le complément d’objet direct, ce qui est la règle après une négation. L’adverbe « encore » la rend provisoire : la fange viendra. La seconde emploie « ne » et la conjonction « ni » répétée, qui coordonne deux compléments d’objet et les exclut l’un après l’autre. Les deux subordonnées n’expriment pas une vraie condition, mais une concession : on pourrait les remplacer par une proposition introduite par bien que. La négation semble défendre la pièce, et la principale l’accable aussitôt."
+   ],
+   "conclusion": [
+    "Balzac décrit pour expliquer. L’odeur, les meubles et la maîtresse de maison forment une seule réalité, que le lecteur apprend à déchiffrer comme une enquête. L’extrait donne aussi le programme du roman : la vieillesse, la maladie, le bagne et l’argent y sont déjà présents sous forme de comparaisons, avant que Goriot et Vautrin ne paraissent."
+   ],
+   "ouverture": [
+    "On peut rapprocher cette page de la description du quartier que Gervaise regarde de sa fenêtre au début de L’Assommoir de Zola (1877). Zola reprend à Balzac l’idée que le milieu agit sur les êtres. À la fin du Père Goriot lui-même, une autre vue répond à celle-ci : Rastignac, debout au Père-Lachaise, regarde les beaux quartiers qui l’attirent, à l’opposé de cette salle grasse."
+   ]
+  },
+  {
+   "slug": "discours-de-vautrin",
+   "titre": "Le discours de Vautrin à Rastignac sous les tilleuls",
+   "extrait": "Une rapide fortune est le problème que se proposent de résoudre en ce moment cinquante mille jeunes gens qui se trouvent tous dans votre position.\nVous êtes une unité de ce nombre-là.\nJugez des efforts que vous avez à faire et de l’acharnement du combat.\nIl faut vous manger les uns les autres comme des araignées dans un pot, attendu qu’il n’y a pas cinquante mille bonnes places.\nSavez-vous comment on fait son chemin ici ?\npar l’éclat du génie ou par l’adresse de la corruption.\nil faut entrer dans cette masse d’hommes comme un boulet de canon, […] s’y glisser comme une peste.\nL’honnêteté ne sert à rien.\nL’on plie sous le pouvoir du génie, on le hait, on tâche de le calomnier, parce qu’il prend sans partager ; mais on plie s’il persiste ; en un mot, on l’adore à genoux quand on n’a pas pu l’enterrer sous la boue.\nLa corruption est en force, le talent est rare.\nAinsi, la corruption est l’arme de la médiocrité qui abonde, et vous en sentirez partout la pointe.\nVous verrez des femmes dont les maris ont six mille francs d’appointements pour tout potage, et qui dépensent plus de dix mille francs à leur toilette.\nVous verrez des employés à douze cents francs acheter des terres.\nVous verrez des femmes se prostituer pour aller dans la voiture du fils d’un pair de France, qui peut courir à Longchamps sur la chaussée du milieu.\nVous avez vu le pauvre bêta de père Goriot obligé de payer la lettre de change endossée par sa fille, dont le mari a cinquante mille livres de rente.\nJe vous défie de faire deux pas dans Paris sans rencontrer des manigances infernales.\nJe parierais ma tête contre un pied de cette salade que vous donnerez dans un guêpier chez la première femme qui vous plaira fût-elle riche, belle et jeune.\nToutes sont bricolées par les lois, en guerre avec leurs maris à propos de tout.\nJe n’en finirais pas s’il fallait vous expliquer les trafics qui se font pour des amants, pour des chiffons, pour des enfants, pour le ménage ou pour la vanité, rarement par vertu, soyez-en sûr.\nAussi l’honnête homme est-il l’ennemi commun.\nMais que croyez-vous que soit l’honnête homme ?\nÀ Paris, l’honnête homme est celui qui se tait, et refuse de partager.",
+   "situation": "Au début de décembre 1819, Eugène vient de recevoir l’argent de sa famille. Vautrin l’a emmené dans le jardin de la pension. Il lui a montré qu’il connaissait sa pauvreté et ses désirs, puis il a écarté les carrières de magistrat et d’avocat. Dans cet extrait, il décrit la lutte pour la fortune et la corruption de Paris. Il n’a pas encore proposé son plan, le mariage avec Victorine.",
+   "problematique": "Comment Vautrin transforme-t-il un tableau de la société en arme pour corrompre Rastignac ?",
+   "mouvements": [
+    {
+     "titre": "Cinquante mille araignées dans un pot",
+     "lignes": "l. 1 à 4",
+     "analyse": [
+      "Vautrin commence comme un professeur de calcul. La fortune est un « problème » qu’on cherche à « résoudre », et il donne un nombre, « cinquante mille jeunes gens ». La présentation paraît objective. L’adjectif « rapide », placé avant le nom, donne pourtant la clef : personne ne veut attendre. L’expression « en ce moment » est aussi une observation historique, celle d’une génération arrivée après l’Empire dans une société où les places sont prises.",
+      "La ligne 2 frappe par sa brièveté. Eugène se croyait exceptionnel ; il est « une unité de ce nombre-là ». Le terme d’arithmétique lui retire son nom et son titre. C’est une humiliation calculée : pour vendre son aide, Vautrin doit d’abord faire sentir à l’étudiant qu’il n’est rien tout seul. L’impératif « Jugez » semble lui laisser sa liberté de penser, alors que la conclusion est déjà dictée par le mot « acharnement ».",
+      "La ligne 4 passe du calcul à l’image. Les jeunes gens doivent se « manger les uns les autres comme des araignées dans un pot ». La comparaison condense plusieurs idées : l’enfermement, la répulsion, le cannibalisme, la survie d’un seul. Le verbe « Il faut » présente cette violence comme une nécessité naturelle, non comme un choix. Puis la subordonnée introduite par « attendu que » appartient à la langue des tribunaux. Ce mélange de cauchemar et de style juridique est la marque de Vautrin. L’ancien condamné parle la langue de ses juges pour énoncer la loi de la jungle, et l’étudiant en droit reconnaît les mots de ses manuels."
+     ]
+    },
+    {
+     "titre": "Le génie ou la corruption",
+     "lignes": "l. 5 à 11",
+     "analyse": [
+      "Une question rhétorique relance l’attention : « Savez-vous comment on fait son chemin ici ? » L’adverbe désigne Paris, mais aussi le jardin où deux hommes discutent en secret. La réponse tient en une alternative parfaitement équilibrée, « par l’éclat du génie ou par l’adresse de la corruption ». Les deux groupes ont la même construction, comme si les deux moyens se valaient. Aucune troisième voie, travail ou vertu, n’est prévue.",
+      "La ligne 7 traduit cette alternative en deux comparaisons. Le « boulet de canon » figure le génie, qui force le passage et rappelle Napoléon. La « peste » figure la corruption, invisible et contagieuse. La masse des hommes est dans les deux cas une matière à traverser. Rastignac retiendra la première image : quelques pages plus loin, il se répétera qu’il faut se faire boulet de canon. La phrase la plus nue vient ensuite : « L’honnêteté ne sert à rien. » Sujet, verbe, complément ; le présent de vérité générale en fait un proverbe. Vautrin juge la vertu selon son utilité, ce qui revient à la supprimer.",
+      "La ligne 9 raconte en une phrase le sort du grand homme. Le pronom « on », sujet de verbes contradictoires, hait, calomnie, puis « adore à genoux ». La foule n’a aucune conviction : elle vénère ce qu’elle n’a pas pu tuer. Le verbe « enterrer » et le nom « boue » reprennent l’image du bourbier parisien.",
+      "Les lignes 10 et 11 ferment l’alternative. Le parallélisme « La corruption est en force, le talent est rare » élimine le génie par les statistiques. L’adverbe « Ainsi » donne au raisonnement l’allure d’un syllogisme. Si presque tous sont médiocres, presque tous sont corrompus. La métaphore de l’arme et de « la pointe » prévient Eugène qu’il sera blessé s’il ne frappe pas. Elle annonce aussi, en secret, l’épée qui tuera le jeune Taillefer."
+     ]
+    },
+    {
+     "titre": "Les preuves, et la définition de l’honnête homme",
+     "lignes": "l. 12 à 22",
+     "analyse": [
+      "Vautrin fournit maintenant des preuves. L’anaphore « Vous verrez », trois fois répétée, annonce l’avenir à la manière d’un prophète. Les chiffres se contredisent : six mille francs de revenu et dix mille de toilette, « douze cents francs » d’appointements et des terres achetées. L’auditeur fait lui-même la soustraction et conclut au vol. Le forçat n’accuse pas, il laisse compter. La somme de douze cents francs n’est pas choisie au hasard : c’est la pension annuelle d’Eugène.",
+      "La ligne 15 passe du futur au passé composé, « Vous avez vu », et de l’inconnu au familier. L’exemple est Goriot, « le pauvre bêta ». L’expression mêle pitié et mépris. Elle place l’amour paternel au rang de la naïveté, face à une fille dont le mari est riche. Pour Vautrin, le vieillard prouve que celui qui donne est toujours dupe.",
+      "Le ton devient ensuite celui d’un parieur, « Je vous défie », « Je parierais ma tête ». L’expression est savoureuse chez un homme que la justice pourrait un jour faire guillotiner. L’image du « guêpier » vise les femmes que l’étudiant espère conquérir. Vautrin a pourtant une remarque pénétrante : elles sont « bricolées par les lois », c’est-à-dire entravées par le mariage. L’histoire de Delphine le confirmera. À la ligne 19, la répétition de « pour » dresse la liste des motifs, et la vertu n’arrive qu’à la fin, corrigée par « rarement ».",
+      "La chute retourne une valeur entière. L’honnête homme est d’abord « l’ennemi commun », formule qu’on réserve d’ordinaire aux criminels. Puis une question oblige Eugène à douter du mot. La réponse, « celui qui se tait, et refuse de partager », est un coup de théâtre : même l’honnête homme profite, il est seulement plus avare que les autres. L’honnêteté n’existe donc pas, elle n’est qu’un vol silencieux. Si le bien n’existe plus, rien n’empêche d’écouter la proposition qui va suivre."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez l’interrogation dans la phrase « Mais que croyez-vous que soit l’honnête homme ? » (l. 21).",
+    "Réponse : c’est une interrogation directe, marquée par le point d’interrogation et par l’inversion du sujet « vous » après le verbe « croyez ». Elle est partielle, car on ne peut pas y répondre par oui ou par non : elle porte sur un élément de la phrase, l’attribut du sujet. Le mot interrogatif « que », pronom, est attribut de « l’honnête homme » dans la proposition subordonnée, bien qu’il soit placé en tête de la phrase. Le second « que » est une conjonction de subordination ; il introduit une proposition complétive, objet de « croyez ». Le verbe de cette complétive, « soit », est au subjonctif, parce que l’interrogation met en doute l’opinion exprimée. Le sens est rhétorique : Vautrin n’attend pas de réponse, il la donne aussitôt dans la phrase suivante."
+   ],
+   "conclusion": [
+    "Le discours suit un plan rigoureux : une situation chiffrée, une alternative, des preuves, une définition. Vautrin séduit parce qu’il dit souvent vrai. Balzac lui confie une critique lucide de la société, mais il la met au service d’un meurtre. Rastignac refusera le crime et gardera pourtant la leçon."
+   ],
+   "ouverture": [
+    "Le passage répond à la leçon de madame de Beauséant (étape 5), qui conseillait elle aussi de calculer et de frapper sans pitié. On peut le comparer à la tirade où Dom Juan fait l’éloge de l’hypocrisie, à l’acte V de la pièce de Molière (1665) : dans les deux cas, un homme que la société condamne en révèle le fonctionnement."
+   ]
+  },
+  {
+   "slug": "mort-du-pere-goriot",
+   "titre": "La mort du père Goriot : « L’argent donne tout, même des filles »",
+   "extrait": "— Aucune, répondit le vieillard en se dressant sur son séant.\nElles ont des affaires, elles dorment, elles ne viendront pas.\nJe le savais.\nIl faut mourir pour savoir ce que c’est que des enfants.\nAh ! mon ami, ne vous mariez pas, n’ayez pas d’enfants !\nVous leur donnez la vie, ils vous donnent la mort.\nVous les faites entrer dans le monde, ils vous en chassent.\nNon, elles ne viendront pas !\nJe sais cela depuis dix ans.\nJe me le disais quelquefois, mais je n’osais pas y croire.\nUne larme roula dans chacun de ses yeux, sur la bordure rouge, sans en tomber.\n— Ah ! si j’étais riche, si j’avais gardé ma fortune, si je ne la leur avais pas donnée, […] elles me lècheraient les joues de leurs baisers !\nje demeurerais dans un hôtel, j’aurais de belles chambres, des domestiques, du feu à moi ; et elles seraient tout en larmes, avec leurs maris, leurs enfants.\nJ’aurais tout cela.\nMais rien.\nL’argent donne tout, même des filles.\nOh ! mon argent, où est-il ?\nSi j’avais des trésors à laisser, elles me panseraient, elles me soigneraient ; je les entendrais, je les verrais.\nAh ! mon cher enfant, mon seul enfant, j’aime mieux mon abandon et ma misère !\nAu moins quand un malheureux est aimé, il est bien sûr qu’on l’aime.\nNon, je voudrais être riche, je les verrais.\nMa foi, qui sait ?\nElles ont toutes les deux des cœurs de roche.\nJ’avais trop d’amour pour elles pour qu’elles en eussent pour moi.\nUn père doit être toujours riche, il doit tenir ses enfants en bride comme des chevaux sournois.\nEt j’étais à genoux devant elles.",
+   "situation": "Le lendemain du bal de madame de Beauséant, Goriot agonise dans sa chambre glacée, veillé par Rastignac. Christophe, envoyé chercher ses filles, est revenu seul : la comtesse discute avec son mari, la baronne dort. Eugène, qui croyait le vieillard assoupi, s’est écrié qu’aucune ne viendrait. L’extrait est le début de la longue plainte de Goriot ; il ne raconte pas encore sa mort, qui survient quelques heures plus tard.",
+   "problematique": "Comment cette plainte fait-elle apparaître à la fois la lucidité et l’aveuglement d’un père ?",
+   "mouvements": [
+    {
+     "titre": "La vérité enfin dite",
+     "lignes": "l. 1 à 11",
+     "analyse": [
+      "Le premier mot est une négation, « Aucune », qui reprend celui d’Eugène. Le vieillard n’interroge plus, il confirme. Le geste accompagne la parole : il se dresse « sur son séant », comme un accusé ou un juge qui se lève. La ligne 2 donne les raisons en trois propositions juxtaposées, « Elles ont des affaires, elles dorment, elles ne viendront pas ». L’absence de lien logique imite la sécheresse des excuses rapportées par Christophe. Le sommeil des filles, placé au centre, rend leur indifférence scandaleuse.",
+      "Goriot généralise ensuite. « Il faut mourir pour savoir ce que c’est que des enfants » a la forme d’une maxime, au présent de vérité générale. Le paradoxe est cruel : ce savoir ne sert à rien, puisqu’on l’acquiert au moment de disparaître. L’apostrophe « mon ami » et les deux impératifs négatifs transforment Eugène en héritier d’une sagesse amère. L’homme qui se comparait à Dieu parce qu’il avait des enfants conseille à présent de n’en pas avoir.",
+      "Les lignes 6 et 7 sont construites en parallèle. « Vous leur donnez la vie, ils vous donnent la mort » : le même verbe sert aux deux échanges, et l’antithèse oppose les compléments. La phrase suivante oppose de même entrer et chasser. L’arithmétique du don est faussée, et chaque bienfait revient en blessure. Le propos dépasse les filles : le pronom « vous » désigne tous les pères.",
+      "Puis la confidence apparaît. « Je sais cela depuis dix ans. » L’imparfait « Je n’osais pas y croire » révèle un long mensonge à soi-même. Goriot n’était pas aussi naïf que la pension le pensait : il avait choisi de ne pas voir. Le narrateur intervient une seule fois, à la ligne 11, avec une larme qui reste « sur la bordure rouge, sans en tomber ». La douleur est si ancienne qu’elle ne coule même plus. Cette notation physique, presque médicale, touche davantage qu’un commentaire."
+     ]
+    },
+    {
+     "titre": "Le rêve d’une agonie de riche",
+     "lignes": "l. 12 à 18",
+     "analyse": [
+      "Le ton change avec l’interjection et le rythme. Trois subordonnées de condition se succèdent, « si j’étais riche, si j’avais gardé ma fortune, si je ne la leur avais pas donnée ». Chacune remonte plus loin dans le passé, jusqu’à la faute d’origine, le don. L’ordre des phrases mène donc de l’état présent à sa cause. Au conditionnel, Goriot reconstruit sa mort. Le verbe « lècheraient » est étrange : il fait des filles des animaux flatteurs, et la tendresse rêvée porte déjà la marque de l’intérêt.",
+      "La ligne 13 oppose point par point ce rêve à la réalité. L’hôtel répond au taudis, les « belles chambres » au grabat, « du feu à moi » au froid d’une pièce où l’on a brûlé les dernières mottes. Le détail le plus modeste est le plus émouvant : un mourant désire du feu. L’image des filles « tout en larmes, avec leurs maris, leurs enfants » compose un tableau de famille à la manière de Greuze, que l’argent aurait suffi à payer.",
+      "Deux phrases très courtes brisent le songe : « J’aurais tout cela. Mais rien. » La seconde n’a plus de verbe. La retombée prépare la formule la plus célèbre du passage, « L’argent donne tout, même des filles ». Le verbe donner, employé plus haut pour la vie, change de sujet : ce n’est plus le père qui donne, c’est l’argent. L’adverbe « même » introduit l’exemple extrême. Goriot, qui a cru acheter du bonheur à ses filles, découvre qu’il achetait ses filles.",
+      "La question « Oh ! mon argent, où est-il ? » pourrait sortir de la bouche d’Harpagon. Le spectateur de Molière rirait ; ici, le vieillard ne regrette l’argent que pour ce qu’il attirerait. Les verbes de la ligne 18 le prouvent. Ils vont du soin au simple regard : « je les entendrais, je les verrais ». Il ne demande plus à être aimé, seulement à percevoir une présence."
+     ]
+    },
+    {
+     "titre": "Un cœur qui se contredit",
+     "lignes": "l. 19 à 26",
+     "analyse": [
+      "Ce mouvement avance par revirements. Goriot rejette d’abord son rêve : « j’aime mieux mon abandon et ma misère ! » L’adresse à Eugène, « mon cher enfant, mon seul enfant », lui donne un fils au moment où il perd ses filles. L’argument de la ligne 20 est profond. Un pauvre qu’on aime est sûr d’être aimé pour lui-même : la misère serait donc une épreuve de vérité. Mais l’épreuve a eu lieu, et le résultat est ce lit désert.",
+      "L’adverbe « Non » renverse aussitôt cette sagesse : « je voudrais être riche, je les verrais ». Le besoin de voir l’emporte sur la dignité. Les phrases se raccourcissent, « Ma foi, qui sait ? », et la pensée hésite comme la vie du malade. Balzac ne donne pas un discours ordonné, il transcrit un délire dont chaque phrase corrige la précédente.",
+      "La colère revient avec la métaphore des « cœurs de roche ». Puis Goriot cherche la cause et la trouve en lui-même : « J’avais trop d’amour pour elles pour qu’elles en eussent pour moi. » La phrase fonctionne comme une balance. L’excès d’un côté a produit le vide de l’autre. Le subjonctif « eussent » écarte cet amour dans l’irréel. C’est l’analyse la plus juste du roman, et elle vient d’un homme que tous disaient stupide.",
+      "La leçon finale reste pourtant prisonnière de l’argent et de la force. Un père doit être « toujours riche » et tenir ses enfants « en bride comme des chevaux sournois ». La comparaison équestre voudrait rétablir l’autorité. La dernière phrase la détruit : « Et j’étais à genoux devant elles. » Le « Et » marque une opposition, l’imparfait une longue habitude. L’image inverse la hiérarchie familiale, puisque le père est dans la position du fidèle, ou de l’esclave. Toute la tragédie de Goriot tient dans cette posture."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez les propositions subordonnées introduites par « si » dans la phrase « si j’étais riche, si j’avais gardé ma fortune, si je ne la leur avais pas donnée, […] elles me lècheraient les joues de leurs baisers ! » (l. 12).",
+    "Réponse : la phrase contient trois propositions subordonnées conjonctives circonstancielles de condition, juxtaposées et introduites par la conjonction « si ». Elles dépendent de la principale « elles me lècheraient les joues de leurs baisers », dont le verbe est au conditionnel présent. La première a un verbe à l’imparfait de l’indicatif, « étais » : elle exprime un irréel du présent, puisque Goriot est pauvre au moment où il parle. Les deux autres sont au plus-que-parfait, « avais gardé » et « avais pas donnée » : elles expriment un irréel du passé, une action qui n’a pas eu lieu et qu’on ne peut plus changer. La conséquence reste au présent, car le malade souffre maintenant d’un choix ancien. Dans la troisième, les pronoms « la » et « leur » remplacent la fortune et les filles ; le participe « donnée » s’accorde avec « la », complément d’objet direct placé avant."
+   ],
+   "conclusion": [
+    "En quelques lignes, Goriot passe du savoir au rêve, puis du rêve à l’aveu. Il voit clairement que ses filles ne l’aiment pas, et il ne désire pourtant que leur présence. Balzac unit la critique sociale et le pathétique : le vieillard dénonce le pouvoir de l’argent dans les mots mêmes de l’argent."
+   ],
+   "ouverture": [
+    "On compare souvent Goriot au roi Lear de Shakespeare, qui partage son royaume entre ses filles et se voit chassé par les deux aînées. Lear garde pourtant une fille fidèle, Cordélia. Balzac retire cette consolation à son personnage : les seuls enfants présents à son chevet sont deux étudiants."
+   ]
+  },
+  {
+   "slug": "excipit-a-nous-deux-maintenant",
+   "titre": "L’excipit : « À nous deux maintenant ! »",
+   "extrait": "Cependant, au moment où le corps fut placé dans le corbillard, deux voitures armoriées, mais vides, celle du comte de Restaud et celle du baron de Nucingen, se présentèrent et suivirent le convoi jusqu’au Père-La-Chaise.\nÀ six heures, le corps du père Goriot fut descendu dans sa fosse, autour de laquelle étaient les gens de ses filles, qui disparurent avec le clergé aussitôt que fut dite la courte prière due au bonhomme pour l’argent de l’étudiant.\nQuand les deux fossoyeurs eurent jeté quelques pelletées de terre sur la bière pour la cacher, ils se relevèrent, et l’un d’eux, s’adressant à Rastignac, lui demanda leur pourboire.\nEugène se fouilla, il n’avait plus rien, et fut forcé d’emprunter vingt sous à Christophe.\nCe fait, si léger en lui-même, détermina chez Rastignac un accès d’horrible tristesse.\nLe jour tombait, il n’y avait plus qu’un crépuscule qui agaçait les nerfs ; il regarda la tombe et y ensevelit sa dernière larme de jeune homme, cette larme arrachée par les saintes émotions d’un cœur pur, une de ces larmes qui, de la terre où elles tombent, rejaillissent jusque dans les cieux.\nIl se croisa les bras et contempla les nuages.\nChristophe le quitta.\nRastignac, resté seul, fit quelques pas vers le haut du cimetière et vit Paris tortueusement couché le long des deux rives de la Seine, où commençaient à briller les lumières.\nSes yeux s’attachèrent presque avidement entre la colonne de la place Vendôme et le dôme des Invalides, là où vivait ce beau monde dans lequel il avait voulu pénétrer.\nIl lança sur cette ruche bourdonnante un regard qui semblait par avance en pomper le miel, et dit ces mots grandioses :\n— À nous deux maintenant !\nIl revint à pied rue d’Artois, et alla dîner chez madame de Nucingen.",
+   "situation": "C’est la toute dernière page du roman. Goriot est mort la veille au soir. Ses gendres n’ont rien payé, et la cérémonie religieuse, réduite au minimum, a duré vingt minutes à Saint-Étienne-du-Mont. Rastignac et le domestique Christophe ont été seuls à suivre le corps dans l’église. L’extrait va du départ du corbillard vers le Père-Lachaise jusqu’au dîner chez Delphine.",
+   "problematique": "Comment l’enterrement du père Goriot devient-il l’acte de naissance d’un ambitieux ?",
+   "mouvements": [
+    {
+     "titre": "Un enterrement sans famille",
+     "lignes": "l. 1 à 4",
+     "analyse": [
+      "La scène s’ouvre sur une image satirique. Deux voitures suivent le convoi, « armoriées, mais vides ». La conjonction oppose le signe et la réalité : le blason est là, les personnes manquent. Les filles ne sont même pas nommées ; les voitures appartiennent au comte et au baron, les gendres. Le verbe « se présentèrent » est employé pour des objets, comme si les carrosses rendaient eux-mêmes la visite. Le grand monde s’acquitte par des apparences.",
+      "La ligne 2 a la précision d’un procès-verbal : une heure, un lieu, une descente dans la fosse au passif. Les gens de maison remplacent la famille, et le clergé s’en va « aussitôt ». L’adverbe de temps et l’adjectif « courte » disent la hâte. Le complément « pour l’argent de l’étudiant » ramène la prière à son prix. Le mot « bonhomme », enfin, garde jusque dans la tombe le ton condescendant de la pension. Dans ce roman où tout s’achète, même l’adieu a un tarif.",
+      "Les fossoyeurs jettent « quelques pelletées de terre », quantité dérisoire, « pour la cacher » : il s’agit moins d’honorer le mort que de le faire disparaître. La demande de pourboire suit immédiatement le geste, dans la même phrase. Le geste d’Eugène, « se fouilla », est humble et concret. La négation « il n’avait plus rien » rappelle les mots de Goriot, qui répétait la même chose devant ses filles. Le jeune homme se trouve un instant dans la situation du père : il a tout donné. Il doit emprunter vingt sous à un domestique, et la hiérarchie sociale se renverse. La somme minuscule termine la longue suite des chiffres du roman, qui comptait par centaines de milliers de francs."
+     ]
+    },
+    {
+     "titre": "La dernière larme",
+     "lignes": "l. 5 à 8",
+     "analyse": [
+      "Le narrateur souligne la disproportion entre la cause et l’effet : « Ce fait, si léger en lui-même », provoque « un accès d’horrible tristesse ». Le terme « accès » appartient à la médecine et indique une crise. Rastignac ne pleure pas seulement Goriot, il mesure ce que vaut une vie de dévouement : moins que vingt sous.",
+      "Le décor s’accorde avec son état. Le crépuscule « agaçait les nerfs » : le paysage agit sur le corps avant de toucher l’âme. C’est l’heure du passage, entre le jour et la nuit, entre deux âges. Au centre de la longue ligne 6 se trouve une métaphore : il regarde la tombe et « y ensevelit sa dernière larme de jeune homme ». Le verbe, réservé aux morts, fait de la larme un second défunt. On enterre deux êtres au Père-Lachaise, un vieillard et l’innocence d’Eugène.",
+      "La phrase s’élève ensuite par reprises successives, « sa dernière larme », « cette larme », « une de ces larmes ». Le vocabulaire devient religieux, « saintes émotions », « cœur pur », « cieux ». Le mouvement descend vers la terre et remonte vers le ciel avec le verbe « rejaillissent ». Balzac accorde à son héros un instant de pureté, mais il le donne comme le dernier. L’adjectif contient déjà l’adieu.",
+      "Après cette ampleur, deux phrases sèches. Rastignac « se croisa les bras » : l’attitude est fermée, presque napoléonienne. Il contemple « les nuages », et non plus la fosse. Puis « Christophe le quitta ». La phrase, de trois mots, éloigne le dernier témoin, celui qui représentait la fidélité simple. L’étudiant est seul, donc libre de choisir."
+     ]
+    },
+    {
+     "titre": "Le défi à Paris",
+     "lignes": "l. 9 à 13",
+     "analyse": [
+      "Le mouvement est une ascension. Eugène fait « quelques pas vers le haut du cimetière », et la situation s’inverse : il a passé le roman au bas d’une rue en pente, il domine maintenant la capitale. Paris est personnifiée, « tortueusement couché » le long du fleuve comme un serpent ou une femme. L’adverbe rappelle les voies tortueuses contre lesquelles sa mère l’avait averti. Les lumières s’allument au moment où le jour meurt : la ville de la nuit et des plaisirs remplace la clarté.",
+      "Le regard se précise. Il s’attache « presque avidement » à un espace délimité par deux monuments, « la colonne de la place Vendôme et le dôme des Invalides ». Tous deux évoquent la gloire militaire, et la colonne célèbre les victoires de Napoléon. Entre eux s’étendent les quartiers du « beau monde ». Le plus-que-parfait « il avait voulu pénétrer » renvoie au passé un désir naïf. Rastignac ne demande plus à entrer, il veut prendre.",
+      "La métaphore de la ruche le montre. La ville est « bourdonnante », active et dangereuse, et son regard semble « en pomper le miel ». Le verbe est vorace. Il transforme le jeune homme en prédateur, peut-être en l’un de ces jeunes gens dont parlait Vautrin. L’expression « par avance » annonce un succès que le récit ne racontera pas. L’adjectif « grandioses », enfin, peut se lire de deux façons : admiration du narrateur, ou légère ironie devant un étudiant sans un sou.",
+      "Le cri « À nous deux maintenant ! » est une phrase sans verbe, qui place face à face un homme et une ville. C’est la formule du duel. Vautrin l’avait lancée à Eugène au jardin ; l’élève parle désormais comme le maître. L’adverbe « maintenant » tourne la page du deuil. La dernière phrase du livre ramène pourtant à la prose des faits : il rentre « rue d’Artois » et va « dîner chez madame de Nucingen ». Cette fin peut être une victoire, puisqu’il entre dans la place, ou une compromission, puisqu’il s’assied à la table de celle qui n’est pas venue enterrer son père. Balzac ne tranche pas."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la proposition subordonnée dans « Il lança sur cette ruche bourdonnante un regard qui semblait par avance en pomper le miel » (l. 11).",
+    "Réponse : « qui semblait par avance en pomper le miel » est une proposition subordonnée relative. Elle est introduite par le pronom relatif « qui », dont l’antécédent est le nom « regard ». Le pronom exerce la fonction de sujet du verbe « semblait ». La relative est complément de l’antécédent, et elle est nécessaire au sens : sans elle, le regard perdrait son avidité. Le verbe « semblait » est suivi de l’infinitif « pomper », dont le complément d’objet direct est « le miel ». Le pronom « en » est complément du nom « miel » et reprend « cette ruche bourdonnante » : il s’agit du miel de la ruche. Le verbe d’apparence maintient la métaphore dans l’ordre de l’impression, celle du narrateur qui observe son personnage."
+   ],
+   "conclusion": [
+    "L’excipit referme une histoire et en ouvre une autre. La mort solitaire du père condamne une société entière, et cette condamnation devrait éloigner Rastignac du monde. Elle l’y précipite au contraire. Il a compris les règles et décide de jouer. Le lecteur reste partagé entre l’élan du défi et le malaise du dîner."
+   ],
+   "ouverture": [
+    "La fin de Bel-Ami de Maupassant (1885) offre un parallèle : Georges Duroy, sur les marches de la Madeleine, regarde au loin la Chambre des députés, prochaine étape de sa conquête. Mais Duroy n’a aucune larme à enterrer. Rastignac lui-même reparaît dans d’autres romans de La Comédie humaine, comme Illusions perdues ou La Maison Nucingen, qui explique l’origine de sa fortune."
+   ]
+  }
+ ],
+ "fiche_bac": {
+  "intro": "Le Père Goriot est l’un des romans les plus étudiés de Balzac, au lycée en France comme en deuxième année du baccalauréat au Maroc. Voici de quoi construire une dissertation ou préparer l’entretien oral : des problématiques, trois axes et des exemples précis.",
+  "problematiques": [
+   "Goriot est-il la victime de ses filles ou de sa propre passion ?",
+   "Comment le parcours de Rastignac révèle-t-il les lois de la société parisienne ?",
+   "Pourquoi Balzac confie-t-il la critique la plus lucide de la société à un forçat ?",
+   "Le dénouement du roman est-il une victoire ou une défaite morale ?",
+   "Comment la description des lieux participe-t-elle au récit ?"
+  ],
+  "axes": [
+   {
+    "titre": "Axe 1 : le tableau d’une société gouvernée par l’argent",
+    "arguments": [
+     "L’argent classe les êtres. À la pension, le premier étage coûte dix-huit cents francs par an à madame Couture et Victorine ; Goriot, au troisième, ne paie plus que quarante-cinq francs par mois, et on lui parle en conséquence.",
+     "L’argent décide des mariages. Le marquis d’Adjuda-Pinto abandonne madame de Beauséant pour épouser mademoiselle de Rochefide ; Nucingen garde la dot de Delphine ; Taillefer ne rappelle sa fille que lorsqu’il n’a plus de fils.",
+     "L’argent poursuit les morts. Les filles n’assistent pas à l’enterrement, les gendres envoient des voitures « armoriées, mais vides », et les fossoyeurs réclament leur pourboire devant la tombe ouverte."
+    ]
+   },
+   {
+    "titre": "Axe 2 : l’éducation d’un ambitieux",
+    "arguments": [
+     "Rastignac apprend par l’échec. Chez madame de Restaud, il prononce le nom du père Goriot et se fait consigner à la porte ; il comprend qu’il lui faut un guide.",
+     "Il reçoit deux leçons identiques sous deux formes : madame de Beauséant lui dit de frapper sans pitié, Vautrin de se faire « boulet de canon ».",
+     "Il refuse le meurtre et accepte les compromis. Il écrit à sa mère pour lui demander de l’argent, vit aux frais de Delphine et de Goriot, va au bal pendant l’agonie. Sa lucidité grandit en même temps que sa complicité."
+    ]
+   },
+   {
+    "titre": "Axe 3 : la grandeur tragique d’une passion",
+    "arguments": [
+     "Goriot atteint le sublime par le sacrifice. Il tord son vermeil, souvenir de sa femme, vend ses rentes, puis ses couverts, pour une lettre de change, un appartement et une robe.",
+     "Cette grandeur est inséparable de l’aveuglement. Il reconnaît avoir gâté ses filles : « je les ai habituées à me fouler aux pieds ».",
+     "Le narrateur parle lui-même d’une « obscure, mais effroyable tragédie parisienne ». La mort de Goriot en a la fatalité, l’attente et l’ironie finale, mais dans une chambre louée et parmi des plaisanteries de table."
+    ]
+   }
+  ],
+  "sujets": [
+   "Le Père Goriot est-il seulement le roman d’un père ?",
+   "Selon vous, Rastignac sort-il grandi ou perdu de son apprentissage ?",
+   "Dans quelle mesure Vautrin est-il le personnage le plus lucide du roman ?",
+   "Peut-on dire que Paris est un personnage à part entière du Père Goriot ?",
+   "Un personnage de roman doit-il être un modèle pour nous intéresser ? Vous répondrez en vous appuyant sur le roman de Balzac."
+  ],
+  "oeuvres_en_echo": [
+   "Shakespeare, Le Roi Lear (vers 1606) : un père qui a tout donné à ses filles est chassé par elles ; Balzac transpose la tragédie royale chez un marchand de vermicelles.",
+   "Stendhal, Le Rouge et le Noir (1830) : Julien Sorel, jeune provincial pauvre et ambitieux, permet de comparer deux conquêtes de Paris par les femmes.",
+   "Balzac, Illusions perdues (1837-1843) : Lucien de Rubempré, autre jeune homme d’Angoulême, échoue là où Rastignac réussit, et Vautrin reparaît à la fin du roman.",
+   "Maupassant, Bel-Ami (1885) : Georges Duroy monte dans la société grâce à ses maîtresses, sans les scrupules de Rastignac.",
+   "Molière, L’Avare (1668) : Harpagon sacrifie ses enfants à l’argent, Goriot sacrifie son argent à ses enfants ; les deux passions isolent celui qui les éprouve."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Quel métier Goriot exerçait-il avant de se retirer à la pension ?",
+   "choix": [
+    "Banquier",
+    "Vermicellier",
+    "Orfèvre",
+    "Notaire"
+   ],
+   "bonne": 1,
+   "explication": "Il fabriquait des vermicelles, des pâtes d’Italie et de l’amidon. Il flaire encore son pain pour juger la farine."
+  },
+  {
+   "q": "En quelle année l’intrigue principale commence-t-elle ?",
+   "choix": [
+    "1789",
+    "1813",
+    "1819",
+    "1835"
+   ],
+   "bonne": 2,
+   "explication": "Le drame éclate à la fin de novembre 1819. Goriot, lui, est arrivé à la pension en 1813, et le roman est publié en 1835."
+  },
+  {
+   "q": "Que fait Goriot la nuit où Rastignac l’observe par la serrure ?",
+   "choix": [
+    "Il compte des pièces d’or",
+    "Il écrit à ses filles",
+    "Il prie",
+    "Il tord de la vaisselle de vermeil"
+   ],
+   "bonne": 3,
+   "explication": "Il transforme un plat et une écuelle, cadeau de sa femme, en lingot, puis vend ce métal pour payer une dette d’Anastasie."
+  },
+  {
+   "q": "Pourquoi la porte de madame de Restaud se ferme-t-elle à Rastignac ?",
+   "choix": [
+    "Il a prononcé le nom du père Goriot",
+    "Il a insulté Maxime de Trailles",
+    "Il est arrivé en retard",
+    "Il lui a déclaré son amour"
+   ],
+   "bonne": 0,
+   "explication": "Il se vante d’habiter la même pension que le père Goriot, sans savoir que la comtesse est la fille du vieillard."
+  },
+  {
+   "q": "Quel est le vrai nom de Vautrin ?",
+   "choix": [
+    "Franchessini",
+    "Gondureau",
+    "Jacques Collin",
+    "Horace Bianchon"
+   ],
+   "bonne": 2,
+   "explication": "C’est Jacques Collin, dit Trompe-la-Mort, évadé du bagne de Toulon et banquier des forçats."
+  },
+  {
+   "q": "Quelle somme Vautrin réclame-t-il à Rastignac s’il épouse Victorine ?",
+   "choix": [
+    "Cinquante mille francs",
+    "Deux cent mille francs",
+    "Un million",
+    "Rien"
+   ],
+   "bonne": 1,
+   "explication": "Il demande deux cent mille francs, vingt pour cent d’une dot d’un million, pour s’établir planteur aux États-Unis."
+  },
+  {
+   "q": "À quel jeu Rastignac gagne-t-il l’argent dont Delphine a besoin ?",
+   "choix": [
+    "La roulette",
+    "Le whist",
+    "Les dés",
+    "La loterie"
+   ],
+   "bonne": 0,
+   "explication": "Il mise les cent francs de Delphine sur le chiffre 21, son âge, puis sur la rouge, et rapporte sept mille francs."
+  },
+  {
+   "q": "Qui verse la potion qui permet de démasquer Vautrin ?",
+   "choix": [
+    "Sylvie",
+    "Poiret",
+    "Madame Vauquer",
+    "Mademoiselle Michonneau"
+   ],
+   "bonne": 3,
+   "explication": "Payée trois mille francs par la police, elle drogue le café de Vautrin et fait reparaître la marque du bagne sur son épaule."
+  },
+  {
+   "q": "Que signifie la question du mandarin posée à Bianchon ?",
+   "choix": [
+    "Faut-il étudier la médecine en Chine ?",
+    "Tuerait-on un inconnu lointain pour s’enrichir ?",
+    "Peut-on aimer deux femmes ?",
+    "Doit-on obéir à son père ?"
+   ],
+   "bonne": 1,
+   "explication": "Rastignac transpose le marché de Vautrin en cas de conscience. Bianchon répond qu’il laisserait vivre le mandarin."
+  },
+  {
+   "q": "Pour payer quoi Goriot fait-il son dernier sacrifice ?",
+   "choix": [
+    "L’appartement de Rastignac",
+    "Une dette de jeu de Nucingen",
+    "La robe de bal d’Anastasie",
+    "Le voyage de madame de Beauséant"
+   ],
+   "bonne": 2,
+   "explication": "Il vend ses couverts et engage sa rente viagère pour réunir mille francs, prix exigé pour livrer la robe lamée."
+  },
+  {
+   "q": "À qui appartiennent les cheveux que Goriot saisit en mourant ?",
+   "choix": [
+    "À Rastignac et Bianchon",
+    "À Delphine et Anastasie",
+    "À Sylvie et Christophe",
+    "À madame Vauquer"
+   ],
+   "bonne": 0,
+   "explication": "Les deux étudiants le soulevaient pour changer ses draps ; il croit toucher ses filles et meurt sur cette illusion."
+  },
+  {
+   "q": "Qui suit réellement le cercueil de Goriot jusqu’à l’église ?",
+   "choix": [
+    "Ses deux gendres",
+    "Rastignac et Christophe",
+    "Tous les pensionnaires",
+    "Bianchon et Delphine"
+   ],
+   "bonne": 1,
+   "explication": "Bianchon est retenu à l’hôpital. Les familles des gendres n’envoient que deux voitures vides vers le Père-Lachaise."
+  },
+  {
+   "q": "Où Rastignac va-t-il après avoir défié Paris ?",
+   "choix": [
+    "Chez sa mère",
+    "Chez madame de Beauséant",
+    "À la pension Vauquer",
+    "Dîner chez Delphine de Nucingen"
+   ],
+   "bonne": 3,
+   "explication": "La dernière phrase le montre rentrant rue d’Artois puis dînant chez madame de Nucingen : le défi commence par là."
+  }
+ ],
+ "contexte": {
+  "intro": "Balzac date la fin de son roman de Saché, en Touraine, en septembre 1834. Le livre paraît dans la Revue de Paris à partir de décembre 1834, puis en volume en 1835.",
+  "auteur": [
+   "Honoré de Balzac naît à Tours en 1799 et meurt à Paris en 1850. Il étudie le droit, travaille chez des hommes de loi, puis se lance dans l’imprimerie et l’édition. Ces affaires échouent et le laissent endetté pour longtemps. Il connaît donc de près les billets, les usuriers et les créanciers qui peuplent Le Père Goriot.",
+   "Il s’impose vers 1830 avec Les Chouans (1829) et La Peau de chagrin (1831), où Rastignac apparaît déjà, plus âgé. En 1842, il donne à l’ensemble de ses romans le titre de La Comédie humaine : il veut y décrire toute la société française de son temps.",
+   "Le Père Goriot est le livre où il applique pour la première fois à grande échelle le retour des personnages. Rastignac, Vautrin, Bianchon, Nucingen, madame de Beauséant ou l’usurier Gobseck se retrouvent d’un roman à l’autre, comme des connaissances dans une ville."
+  ],
+  "epoque": [
+   "L’action se passe sous la Restauration, pendant le règne de Louis XVIII. La noblesse a retrouvé son prestige, et le faubourg Saint-Germain donne le ton. Mais la banque et les affaires ont pris la puissance réelle. Les deux filles de Goriot ont épousé ces deux mondes : un comte et un banquier.",
+   "Le passé proche pèse sur chacun. Goriot a fait fortune pendant la disette révolutionnaire ; sa qualité d’ancien président de section gêne ses gendres après le retour des Bourbons. Napoléon reste le modèle des jeunes gens pressés, bien que les carrières rapides de l’Empire soient fermées.",
+   "Balzac écrit quinze ans après la date de l’action, sous la monarchie de Juillet. Il s’intéresse à la science de son temps : il dédie le livre au naturaliste Geoffroy Saint-Hilaire et décrit les hommes selon leur milieu, comme on classe des espèces."
+  ],
+  "reception": [
+   "Le roman trouve vite des lecteurs, tandis qu’une partie de la critique lui reproche l’immoralité de ses femmes et la noirceur de son tableau. Balzac répond à ces reproches dans ses préfaces.",
+   "Il est devenu l’un des titres les plus lus de La Comédie humaine. Le nom de Rastignac est passé dans la langue courante : on dit un Rastignac pour désigner un jeune ambitieux prêt à tout pour réussir. Le livre a été plusieurs fois adapté au cinéma et à la télévision.",
+   "Le texte a connu plusieurs états du vivant de Balzac. La dernière phrase varie ainsi selon les éditions : beaucoup présentent le dîner chez Delphine comme le premier acte du défi lancé à la société, alors que celle que nous suivons mentionne simplement le retour à pied rue d’Artois."
+  ]
+ },
+ "faq_pages": {
+  "resume": [
+   {
+    "q": "Quel est le résumé court du Père Goriot ?",
+    "r": "Un ancien marchand de vermicelles, Goriot, se dépouille pour ses filles Anastasie et Delphine, mariées à un comte et à un banquier. Il vit misérablement dans une pension où loge aussi l’étudiant Rastignac. Celui-ci entre dans le grand monde, devient l’amant de Delphine et refuse le marché criminel de Vautrin. Goriot meurt abandonné et Rastignac défie Paris."
+   },
+   {
+    "q": "Comment se termine Le Père Goriot ?",
+    "r": "Goriot est enterré au Père-Lachaise sans ses filles, dont les maris n’envoient que des voitures vides. Rastignac, qui a payé la cérémonie, verse une dernière larme. Puis il regarde Paris s’éclairer, lance « À nous deux maintenant ! » et va dîner chez Delphine de Nucingen."
+   },
+   {
+    "q": "Où et quand se passe Le Père Goriot ?",
+    "r": "L’histoire se déroule à Paris, de la fin de novembre 1819 à février 1820. Elle se partage entre la pension Vauquer, rue Neuve-Sainte-Geneviève, les hôtels du faubourg Saint-Germain et les maisons de la Chaussée-d’Antin. La dernière scène a lieu au cimetière du Père-Lachaise."
+   },
+   {
+    "q": "Le Père Goriot : combien de pages ?",
+    "r": "Tout dépend de l’édition. Le texte compte un peu plus de 90 000 mots, ce qui donne en général de 300 à 400 pages en format de poche, notes comprises. Il n’est pas divisé en chapitres dans l’édition suivie ici : il faut prévoir ses propres pauses."
+   }
+  ],
+  "resume-par-chapitre": [
+   {
+    "q": "Y a-t-il des chapitres dans Le Père Goriot ?",
+    "r": "Non, pas dans l’édition que nous suivons : le texte y est continu. Certaines éditions le partagent en quatre parties, intitulées Une pension bourgeoise, L’entrée dans le monde, Trompe-la-Mort et La mort du père. Pour faciliter la lecture, nous le découpons en quatorze étapes."
+   },
+   {
+    "q": "Quel est le résumé du chapitre 1 du Père Goriot ?",
+    "r": "La première partie, souvent appelée Une pension bourgeoise, présente la maison Vauquer, ses habitants et la déchéance de Goriot. Rastignac visite madame de Restaud, puis madame de Beauséant, et apprend le secret du vieillard. Elle correspond à nos étapes 1 à 6 : le narrateur y annonce lui-même la fin de l’exposition."
+   },
+   {
+    "q": "Quel est le résumé du chapitre 2 du Père Goriot ?",
+    "r": "La deuxième partie, L’entrée dans le monde, commence avec les lettres de la famille d’Eugène. Vautrin propose son marché, Rastignac rencontre Delphine, joue à la roulette, s’endette et courtise Victorine. Elle correspond à nos étapes 7 et 8."
+   },
+   {
+    "q": "Quel est le résumé du chapitre 3 du Père Goriot ?",
+    "r": "La troisième partie, Trompe-la-Mort, raconte la chute de Vautrin. La police recrute mademoiselle Michonneau, le jeune Taillefer meurt en duel, et le forçat est arrêté à la pension. Elle correspond pour l’essentiel à nos étapes 9 et 10. La dernière partie est consacrée à la dispute des filles, au bal et à la mort de Goriot."
+   }
+  ],
+  "personnages": [
+   {
+    "q": "Quels sont les personnages principaux du Père Goriot ?",
+    "r": "Les trois figures centrales sont Goriot, le père ruiné, Eugène de Rastignac, l’étudiant ambitieux, et Vautrin, le forçat déguisé en négociant. Autour d’eux comptent surtout les deux filles, Anastasie de Restaud et Delphine de Nucingen, ainsi que la vicomtesse de Beauséant, qui guide Rastignac dans le monde."
+   },
+   {
+    "q": "Quels sont les personnages secondaires du Père Goriot ?",
+    "r": "À la pension vivent madame Vauquer, Victorine Taillefer, madame Couture, mademoiselle Michonneau, Poiret et les domestiques Sylvie et Christophe ; Bianchon y vient dîner. Dans le grand monde, on rencontre le comte de Restaud, le baron de Nucingen, Maxime de Trailles, la duchesse de Langeais et le marquis d’Adjuda-Pinto."
+   },
+   {
+    "q": "Quelle est la description physique et morale du père Goriot ?",
+    "r": "À son arrivée, c’est un bourgeois gros et bien vêtu, au nez long et carré. Quatre ans plus tard, il est maigre, ridé, les yeux ternes, vêtu d’une redingote grossière. Au moral, il est simple, doux et généreux, mais incapable de rien refuser à ses filles et violent contre ceux qui les font souffrir."
+   },
+   {
+    "q": "Quelle est la description physique et morale de Rastignac ?",
+    "r": "Il a les cheveux noirs, les yeux bleus et l’allure d’un jeune noble, malgré ses vieux habits. Intelligent, sensible et ambitieux, il hésite sans cesse entre sa conscience et son désir de réussir. Il se montre à la fois capable de compassion envers Goriot et d’arrangements avec lui-même."
+   },
+   {
+    "q": "Comment s’appellent les filles du père Goriot ?",
+    "r": "L’aînée est Anastasie, comtesse de Restaud, que son père surnomme Nasie : une grande brune. La cadette est Delphine, baronne de Nucingen, surnommée Fifine ou Dedel : une blonde mince. Les deux sœurs sont rivales, car seule Anastasie est reçue dans la haute noblesse."
+   }
+  ],
+  "themes-et-analyse": [
+   {
+    "q": "Quels sont les thèmes principaux du Père Goriot ?",
+    "r": "Les principaux thèmes sont la paternité et l’ingratitude des enfants, le pouvoir de l’argent, l’ambition et l’apprentissage de Rastignac, la corruption de la société parisienne, la révolte incarnée par Vautrin et le contraste entre la misère de la pension et le luxe des salons."
+   },
+   {
+    "q": "Quelle est la morale du Père Goriot ?",
+    "r": "Balzac ne formule pas de leçon unique. Le roman montre qu’un amour sans limites peut détruire celui qui donne et gâter ceux qui reçoivent. Il montre aussi qu’une société fondée sur l’argent récompense le calcul plus que la vertu. Le lecteur doit juger lui-même le dernier choix de Rastignac."
+   },
+   {
+    "q": "Comment analyser l’incipit du Père Goriot ?",
+    "r": "Il faut montrer que la description explique les personnages. Le narrateur part de l’odeur du salon, passe aux meubles usés de la salle à manger, puis à madame Vauquer, qui ressemble à sa maison. Relevez les accumulations, les personnifications du mobilier et les comparaisons avec l’hospice, le bagne et l’hôpital."
+   },
+   {
+    "q": "Pourquoi Rastignac dit-il « À nous deux maintenant » ?",
+    "r": "Il s’adresse à Paris, qu’il domine depuis le haut du cimetière. La formule est celle d’un duel : il ne veut plus être admis dans le grand monde, il veut le vaincre. Elle vient juste après sa dernière larme, ce qui marque la fin de sa jeunesse et de ses illusions."
+   }
+  ],
+  "citations": [
+   {
+    "q": "Quelle est la citation la plus célèbre du Père Goriot ?",
+    "r": "La plus connue est le défi final de Rastignac à Paris : « À nous deux maintenant ! » On retient aussi la phrase de Vautrin sur l’origine cachée des grandes fortunes et celle de Goriot mourant : « L’argent donne tout, même des filles. »"
+   },
+   {
+    "q": "Quelle citation de Balzac montre l’amour de Goriot pour ses filles ?",
+    "r": "Quand Rastignac s’étonne de son taudis, Goriot répond : « Ma vie, à moi, est dans mes deux filles. » Il ajoute qu’il n’a pas froid si elles ont chaud. À la fin, il reconnaît l’excès de cet amour : « Moi seul suis coupable, mais coupable par amour. »"
+   }
+  ],
+  "fiche-bac": [
+   {
+    "q": "Que faut-il savoir sur Le Père Goriot pour le 2 bac ?",
+    "r": "Il faut connaître l’auteur, la date (1835), le cadre (Paris, 1819-1820), le genre réaliste et les trois intrigues : Goriot et ses filles, l’ascension de Rastignac, le complot de Vautrin. Sachez situer un extrait, décrire les personnages au physique et au moral, et expliquer le rôle de l’argent."
+   }
+  ]
+ }
+}

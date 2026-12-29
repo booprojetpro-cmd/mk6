@@ -1,0 +1,762 @@
+{
+ "id": 451,
+ "titre_court": "Bérénice",
+ "genre": "tragédie en cinq actes et en vers",
+ "date": "1670",
+ "reponse_directe": "Bérénice est une tragédie de Jean Racine créée en 1670. Titus, devenu empereur de Rome, aime Bérénice, reine de Palestine, mais la loi romaine lui interdit d’épouser une étrangère et une reine. Il choisit de régner et la renvoie. Antiochus, son ami, aime Bérénice en secret. Personne ne meurt : tous trois se séparent.",
+ "resume_court": "Huit jours après la mort de son père Vespasien, Titus doit parler. Bérénice attend un mariage ; il a décidé une rupture et n’ose pas la lui annoncer. Il charge Antiochus de le faire à sa place, sans savoir que ce roi est son rival. La reine refuse de croire le messager, affronte Titus, puis songe à mourir. Au dernier acte, Titus et Antiochus parlent eux aussi de se tuer. Bérénice les arrête : elle vivra, partira, et demande aux deux hommes de l’imiter.",
+ "resume": [
+  "L’action se passe à Rome, dans un cabinet situé entre l’appartement de Titus et celui de Bérénice. Vespasien vient de mourir et Titus, son fils, règne depuis huit jours. Toute la cour pense qu’il va épouser Bérénice, reine de Palestine, qu’il aime depuis cinq ans. Antiochus, roi de Comagène, ami de Titus et compagnon de ses combats en Judée, aime lui aussi la reine, en silence, depuis cinq ans. Croyant le mariage certain, il fait armer des vaisseaux à Ostie et vient dire adieu à Bérénice. Il lui avoue son amour. Elle se dit offensée, puis promet d’oublier ce discours, et le laisse partir. Sa confidente Phénice s’inquiète : Rome n’admet pas qu’un Romain épouse une étrangère, et elle hait les rois. Bérénice n’écoute pas ; elle ne pense qu’à la gloire de Titus.",
+  "À l’acte II, Titus demande à son confident Paulin ce que Rome dit de son amour. Paulin répond avec franchise : Bérénice a mille vertus, mais elle est reine, et ni César, ni Antoine, ni même Caligula et Néron n’ont osé braver la loi. Titus révèle alors que sa décision est déjà prise. Depuis la mort de son père, il se sait lié à l’empire, et il va se séparer de celle qu’il aime. Vingt fois il a voulu le lui dire, vingt fois il s’est tu. Bérénice entre, tendre et inquiète ; elle lui reproche ses présents et lui demande seulement de la voir plus souvent. Titus balbutie quelques mots, puis s’enfuit. Restée seule avec Phénice, Bérénice cherche une explication et se rassure : Titus doit être jaloux d’Antiochus, donc il l’aime.",
+  "À l’acte III, Titus retient Antiochus et le charge d’annoncer la rupture à Bérénice, puis de la raccompagner en Orient. Il lui donne la Cilicie pour agrandir son royaume. Arsace, confident d’Antiochus, y voit une chance pour son maître. Antiochus passe de l’espoir à la honte : il ne veut pas être celui qui blesse la reine. Bérénice arrive, le presse de questions, le menace de sa haine. Il parle enfin. Elle refuse de le croire, l’accuse de vouloir la séparer de Titus et lui interdit de reparaître devant elle.",
+  "À l’acte IV, Bérénice, les cheveux défaits, attend l’empereur. Titus, seul, hésite une dernière fois : Rome se tait, peut-être acceptera-t-elle la reine. Il se reprend et décide de rompre. La grande scène des adieux les met face à face. Bérénice lui reproche de l’avoir laissée aimer pendant cinq ans sans la prévenir, évoque l’absence à venir, demande à rester à Rome sans être épousée. Titus vacille, puis rappelle le serment qu’il a prêté en acceptant l’empire. Elle sort en annonçant sa mort. Antiochus supplie Titus de courir la sauver ; au même moment, Rutile annonce que le sénat, les consuls et le peuple l’attendent. Titus va d’abord recevoir le sénat et envoie Antiochus auprès de la reine.",
+  "À l’acte V, Arsace apprend à Antiochus que Bérénice quitte Rome le soir même. L’espoir ne dure pas : Titus revient et veut prouver une dernière fois à la reine qu’il l’aime. Bérénice refuse de l’écouter et veut partir sur-le-champ. Titus lit la lettre qu’elle vient d’écrire et découvre que ce départ cache un projet de suicide. Il fait appeler Antiochus. Il explique à Bérénice qu’il ne peut ni l’épouser ni abandonner l’empire, mais que, si elle veut mourir, il se tuera lui aussi. Antiochus avoue alors à Titus qu’il est son rival et déclare qu’il va mourir. Bérénice se lève et les arrête. Elle comprend que Titus l’a toujours aimée. Elle vivra, elle partira, et elle ordonne à Antiochus de vivre loin d’elle. Elle dit adieu à Titus pour la dernière fois. La pièce se ferme sur un seul mot d’Antiochus : « Hélas ! »"
+ ],
+ "chapitres": [
+  {
+   "titre": "Acte I, scène 1 — Antiochus demande un entretien secret",
+   "resume": "Antiochus et son confident Arsace s’arrêtent dans le cabinet qui sépare l’appartement de Titus de celui de Bérénice. Antiochus présente le lieu : c’est là que Titus se cache de sa cour et parle d’amour à la reine. Il envoie Arsace demander à Bérénice un entretien sans témoins. Arsace s’étonne que cet ami fidèle, qui fut autrefois l’amant déclaré de la reine, se croie importun auprès d’elle.",
+   "citation": "Souvent ce cabinet, superbe et solitaire, / Des secrets de Titus est le dépositaire."
+  },
+  {
+   "titre": "Acte I, scène 2 — Le monologue d’Antiochus",
+   "resume": "Seul, Antiochus se demande s’il osera dire à Bérénice qu’il l’aime. Elle lui a imposé le silence il y a cinq ans et il a caché son amour sous l’amitié. Il pense d’abord partir sans parler, puis se ravise. Il ne demande rien, ni qu’elle renonce à l’empire, ni qu’elle l’aime. Un amant sans espoir, capable de ne plus jamais la voir, n’a rien à craindre : il parlera.",
+   "citation": "Je me suis tu cinq ans ; et jusques à ce jour, / D’un voile d’amitié j’ai couvert mon amour."
+  },
+  {
+   "titre": "Acte I, scène 3 — Le départ préparé",
+   "resume": "Arsace revient : la reine est entourée d’une foule de courtisans, mais elle va recevoir Antiochus. Il rapporte la rumeur du jour : le deuil de Titus est fini et Bérénice pourrait devenir impératrice avant la nuit. Antiochus soupire et vérifie que des vaisseaux l’attendent à Ostie. Arsace ne comprend pas ce départ. Il rappelle les exploits de son maître au siège de Judée et les récompenses que Titus lui doit. Antiochus répond seulement que le sort de Bérénice décidera du sien.",
+   "citation": "Si Titus a parlé, s’il l’épouse, je pars."
+  },
+  {
+   "titre": "Acte I, scène 4 — L’aveu d’Antiochus à Bérénice",
+   "resume": "Bérénice, heureuse d’échapper aux courtisans, confie à Antiochus ses inquiétudes passées, puis sa certitude : Titus va la couronner. Antiochus annonce un éternel adieu. Pressé de s’expliquer, il raconte tout : son amour né en Orient avant l’arrivée de Titus, le silence imposé, la guerre, l’errance dans Césarée, le retour à Rome comme confident des deux amants. Bérénice se dit outragée, puis lui garde son amitié. Quand elle parle encore de Titus, Antiochus s’enfuit en souhaitant la mort.",
+   "citation": "Je fuis des yeux distraits, / Qui, me voyant toujours, ne me voyaient jamais."
+  },
+  {
+   "titre": "Acte I, scène 5 — L’illusion de Bérénice",
+   "resume": "Phénice plaint Antiochus et aurait voulu le retenir. Elle rappelle que Titus n’a encore rien promis et que Rome n’accepte pour ses empereurs que des Romaines. Bérénice balaie l’objection. Elle revit la nuit où Vespasien fut mis au rang des dieux : les flambeaux, les aigles, l’armée, le sénat, et Titus au centre de tous les regards. Elle sort offrir des vœux au ciel pour le nouvel empereur, puis compte revenir le chercher.",
+   "citation": "Titus m’aime ; il peut tout ; il n’a plus qu’à parler"
+  },
+  {
+   "titre": "Acte II, scène 1 — Titus attend Antiochus",
+   "resume": "L’empereur entre avec Paulin et sa suite. Il a fait chercher le roi de Comagène, que Paulin a manqué de peu chez la reine. Titus demande ce que fait Bérénice : elle prie le ciel pour lui. Il soupire. Paulin s’étonne de cette tristesse, puisque la reine va recevoir presque tout l’Orient. Titus fait sortir tout le monde et reste seul avec son confident.",
+   "citation": "Trop aimable princesse ! / Hélas !"
+  },
+  {
+   "titre": "Acte II, scène 2 — La décision de Titus",
+   "resume": "Titus ordonne à Paulin de lui dire sans flatterie ce que pense Rome. Paulin expose la loi : pas de sang étranger, et surtout pas de reine. Il cite César, Antoine, Caligula et Néron, qui n’ont jamais osé l’enfreindre. Titus avoue que sa résolution est prise, mais qu’il n’a pas su parler à Bérénice depuis huit jours. Il veut la confier à Antiochus, qui la ramènera en Orient. Puis il dit tout ce qu’il lui doit : elle l’a tiré des plaisirs de la cour de Néron et l’a rendu généreux.",
+   "citation": "Je connais mon devoir, c’est à moi de le suivre : / Je n’examine point si j’y pourrai survivre."
+  },
+  {
+   "titre": "Acte II, scènes 3 et 4 — Le silence de Titus devant Bérénice",
+   "resume": "Rutile annonce la reine. Titus recule, Paulin l’encourage. Bérénice se plaint doucement : elle reçoit des États, mais ne voit plus celui qui les donne. Elle demande si l’on parlait d’elle. Titus jure qu’il l’adore, avec une froideur qui la trouble. Elle croit qu’il pleure son père et lui rappelle qu’elle aussi a souffert, quand on voulait les séparer. Titus ne peut plus que bredouiller quelques mots sur Rome et l’empire, puis il quitte la scène avec Paulin.",
+   "citation": "Voyez-moi plus souvent, et ne me donnez rien."
+  },
+  {
+   "titre": "Acte II, scène 5 — Bérénice cherche une explication",
+   "resume": "Bérénice, abandonnée au milieu de la conversation, interroge Phénice et s’examine elle-même. A-t-elle blâmé sa douleur, rabaissé ses présents ? Elle approche un instant de la vérité, en pensant que Titus craint peut-être d’épouser une reine, puis écarte cette idée. Elle préfère une autre cause : Titus aurait appris l’aveu d’Antiochus et serait jaloux. Cette fausse explication la rassure et lui rend l’espoir jusqu’à la fin de l’acte.",
+   "citation": "Si Titus est jaloux, Titus est amoureux."
+  },
+  {
+   "titre": "Acte III, scène 1 — La mission confiée à Antiochus",
+   "resume": "Titus reproche à Antiochus de vouloir partir et lui demande un service : parler à Bérénice en son nom. Antiochus croit qu’il s’agit d’annoncer le mariage. Titus le détrompe : il faut qu’elle parte dès le lendemain. Il peut faire et défaire les rois, mais il ne dispose pas de son cœur. Il prie Antiochus de dire à la reine qu’il l’aimera toujours et de l’accompagner en Orient. Il lui offre la Cilicie, voisine de la Comagène.",
+   "citation": "Je puis faire les rois, je puis les déposer ; / Cependant de mon cœur je ne puis disposer."
+  },
+  {
+   "titre": "Acte III, scène 2 — Les hésitations d’Antiochus",
+   "resume": "Arsace se réjouit : Titus livre Bérénice à son maître. Antiochus se laisse aller à rêver que la reine finira par comparer sa constance à la froideur de l’empereur. Puis il doute : il n’aura que le triste emploi de recueillir des larmes versées pour un autre. Arsace énumère ses chances, le dépit, le temps, les royaumes voisins. Antiochus reprend espoir, puis renonce à porter lui-même la nouvelle. Trop tard : la reine arrive.",
+   "citation": "Pour fruit de tant d’amour, j’aurai le triste emploi / De recueillir des pleurs qui ne sont pas pour moi."
+  },
+  {
+   "titre": "Acte III, scène 3 — Bérénice apprend la vérité",
+   "resume": "Bérénice cherche Titus et trouve Antiochus, qu’elle croyait parti. Il laisse entendre que l’empereur lui a parlé d’elle, puis refuse d’en dire plus. Elle supplie, puis menace de le haïr. Il cède : Titus veut la séparation et elle doit partir demain. Bérénice s’effondre, puis se reprend. Elle ne croit pas le messager, qu’elle juge trop intéressé, et lui défend de reparaître devant elle. En sortant, elle avoue pourtant à Phénice qu’elle essaie de se tromper.",
+   "citation": "Hélas ! pour me tromper je fais ce que je puis."
+  },
+  {
+   "titre": "Acte III, scène 4 — La colère d’Antiochus",
+   "resume": "Antiochus est blessé par l’injustice de la reine. Il a plaidé la cause de son rival, il l’a montré amoureux et constant, et c’est lui qu’on accuse de trahison. Il se dit presque guéri et veut quitter Rome aussitôt. Arsace conseille d’attendre que la douleur passe. Antiochus maintient sa décision, mais son dernier ordre le trahit : il envoie Arsace vérifier que Bérénice ne risque pas de mourir de chagrin avant leur départ.",
+   "citation": "Je partirai peut-être avec indifférence."
+  },
+  {
+   "titre": "Acte IV, scènes 1 à 3 — L’attente de Bérénice",
+   "resume": "Seule, Bérénice compte les instants et s’agite en attendant Phénice, partie chercher Titus. La confidente revient : l’empereur va venir, et il pleurait. Elle veut arranger les voiles et les cheveux défaits de sa maîtresse. Bérénice refuse, pour que Titus voie son ouvrage. Phénice l’emmène pourtant dans son appartement. Titus paraît, demande à Paulin d’aller rassurer la reine et veut rester un moment seul. Paulin s’éloigne en craignant pour la gloire de son maître.",
+   "citation": "Laisse, laisse, Phénice ; il verra son ouvrage."
+  },
+  {
+   "titre": "Acte IV, scène 4 — Le monologue de Titus",
+   "resume": "Titus s’interroge avant d’affronter Bérénice. Il lui faudra être barbare pour percer un cœur qui l’aime. Il cherche une issue : Rome ne dit rien, elle pourrait accepter la reine pour ses vertus. Puis il se rappelle à l’ordre. La haine des rois se transmet à Rome depuis l’enfance. Il se traite de lâche et dresse le bilan de ses huit jours de règne : il n’a rien fait pour l’honneur, tout pour l’amour. Il décide de rompre.",
+   "citation": "Qu’ai-je fait pour l’honneur ? J’ai tout fait pour l’amour."
+  },
+  {
+   "titre": "Acte IV, scène 5 — Les adieux de Titus et Bérénice",
+   "resume": "Bérénice sort de son appartement et interrompt la résolution de Titus. Il lui demande de l’aider à être fort. Elle lui reproche de l’avoir laissée aimer alors qu’il connaissait la loi. Il répond qu’il espérait l’impossible et que l’empereur doit régner. Elle imagine les jours d’absence, puis demande à rester sans l’épouser. Titus cède presque, avant d’opposer son serment et l’exemple des anciens Romains. Bérénice se retire en lui laissant pour vengeurs son amour, sa douleur et son sang.",
+   "citation": "Vous êtes empereur, seigneur, et vous pleurez !"
+  },
+  {
+   "titre": "Acte IV, scène 6 — Titus entre Rome et la reine",
+   "resume": "Paulin demande si la reine accepte de partir. Titus comprend qu’elle veut mourir et veut la suivre. Le confident le retient : les femmes de Bérénice veillent sur elle, le plus dur est fait, la gloire suivra la douleur. Titus se juge plus cruel que Néron. Paulin décrit Rome en fête, les temples ouverts et les statues couronnées de lauriers. L’empereur ne répond que par une double plainte, sans choisir.",
+   "citation": "Pourquoi suis-je empereur ? pourquoi suis-je amoureux ?"
+  },
+  {
+   "titre": "Acte IV, scènes 7 et 8 — Le sénat ou Bérénice",
+   "resume": "Antiochus accourt : Bérénice réclame le fer et le poison, et seul le nom de Titus la ramène à la vie. Il conjure l’empereur d’aller la voir. Rutile annonce aussitôt que les tribuns, les consuls et le sénat attendent, suivis d’un grand peuple. Paulin tire Titus d’un côté, Antiochus de l’autre. L’empereur choisit de recevoir le sénat et envoie Antiochus auprès de la reine, en promettant qu’elle ne doutera plus de son amour.",
+   "citation": "Prince, de ce devoir je ne puis me défendre."
+  },
+  {
+   "titre": "Acte V, scènes 1 et 2 — Le dernier espoir d’Antiochus",
+   "resume": "Arsace cherche Antiochus pour lui annoncer un bonheur inattendu. Offensée que Titus l’ait laissée si longtemps dans les larmes, Bérénice a décidé de partir le soir même. Elle écrit à l’empereur, qui n’a pas reparu, retenu par le peuple et le sénat. Antiochus reconnaît qu’il a des raisons d’espérer, mais il tremble : tant de projets ont déjà échoué qu’il craint d’irriter la fortune. À cet instant, il voit venir Titus.",
+   "citation": "Croit, même en espérant, irriter la fortune."
+  },
+  {
+   "titre": "Acte V, scènes 3 et 4 — L’espoir détruit",
+   "resume": "Titus entre et invite Antiochus à voir, pour la dernière fois, combien il aime Bérénice. Il passe chez la reine. Resté avec Arsace, Antiochus mesure sa défaite : il croyait Titus éloigné et la reine irritée, et c’est à leur réconciliation qu’on le convie. Il accuse les dieux de l’avoir fait passer sans cesse de la crainte à l’espoir et de l’espoir à la rage, puis laisse entendre qu’il va mourir.",
+   "citation": "Tous mes moments ne sont qu’un éternel passage / De la crainte à l’espoir, de l’espoir à la rage."
+  },
+  {
+   "titre": "Acte V, scène 5 — La lettre de Bérénice",
+   "resume": "Bérénice ne veut plus rien entendre et annonce son départ immédiat. Elle entend la joie du peuple et ne supporte plus cet appartement où leurs noms sont enlacés sur les festons. Titus lui jure qu’il ne l’a jamais tant aimée. Elle répond qu’un amour qui la chasse ne lui sert à rien. Il lit la lettre qu’elle vient d’écrire et comprend que ce départ est un stratagème pour mourir. Il la retient et fait chercher Antiochus. Bérénice se laisse tomber sur un siège.",
+   "citation": "Vous m’aimez, vous me le soutenez ; / Et cependant je pars, et vous me l’ordonnez !"
+  },
+  {
+   "titre": "Acte V, scène 6 — La menace de Titus",
+   "resume": "Titus fait à Bérénice un aveu complet. Devant le sénat, il est resté muet et ne savait plus s’il était empereur. Pourtant il ne l’épousera pas, et il n’abandonnera pas non plus l’empire pour la suivre : elle rougirait de lui. Il lui reste une autre voie, celle des héros romains accablés par le malheur, le suicide. Si elle ne jure pas de vivre, il se tuera. Il la rend responsable de ses jours.",
+   "citation": "L’empire incompatible avec votre hyménée"
+  },
+  {
+   "titre": "Acte V, scène 7 — Le dénouement",
+   "resume": "Titus prend Antiochus à témoin de sa faiblesse. Antiochus révèle qu’il est son rival depuis toujours, qu’il a lui-même ramené l’empereur vers la reine et qu’il ne lui reste qu’à mourir. Bérénice se lève et les arrête. Elle reconnaît son erreur : Titus l’aime encore. Elle accepte de vivre et de partir, refuse l’amour d’Antiochus et propose à tous trois de servir d’exemple à l’univers. Elle dit adieu une dernière fois. Antiochus soupire.",
+   "citation": "Je l’aime, je le fuis ; Titus m’aime, il me quitte ;"
+  }
+ ],
+ "personnages_intro": "Trois personnages royaux portent toute l’action, chacun accompagné d’un confident. Rome, invisible, pèse sur eux comme un quatrième acteur.",
+ "personnages": [
+  {
+   "nom": "Titus",
+   "role": "empereur de Rome depuis huit jours",
+   "description": "Fils de Vespasien, vainqueur de la Judée, Titus aime Bérénice depuis cinq ans. Tant que son père régnait, il se croyait libre. La mort de Vespasien change tout : il sent le poids de l’empire et décide de renoncer à la reine. Sa décision est prise avant son entrée en scène, à l’acte II. Son drame est ailleurs : il ne parvient pas à la dire. Il se tait pendant huit jours, s’enfuit au milieu d’une phrase, envoie Antiochus à sa place. Quand il parle enfin, à l’acte IV, il pleure. Il se compare à Néron, écoute le sénat sans entendre, menace de se tuer. Racine en fait un héros déchiré plutôt qu’un héros de marbre : il fait son devoir, et ce devoir le détruit.",
+   "citation": "Mais il ne s’agit plus de vivre, il faut régner.",
+   "citation_source": "Acte IV, scène 5"
+  },
+  {
+   "nom": "Bérénice",
+   "role": "reine de Palestine, aimée de Titus",
+   "description": "Étrangère à Rome, Bérénice n’a suivi Titus que par amour. Les royaumes qu’il lui donne ne l’intéressent pas : elle voudrait le voir plus souvent. Elle est la dernière à comprendre ce que tout le monde sait. À l’acte I elle écarte les craintes de Phénice, à l’acte II elle invente une jalousie de Titus, à l’acte III elle accuse Antiochus de mentir. La vérité la fait passer par la colère, la supplication, l’ironie et le désir de mourir. Au dénouement, elle devient la plus forte des trois. Dès qu’elle est sûre d’être aimée, elle cesse de se battre et décide pour tout le monde : elle vivra, partira, et impose la vie aux deux hommes.",
+   "citation": "Un soupir, un regard, un mot de votre bouche, / Voilà l’ambition d’un cœur comme le mien",
+   "citation_source": "Acte II, scène 4"
+  },
+  {
+   "nom": "Antiochus",
+   "role": "roi de Comagène, ami de Titus et amoureux de Bérénice",
+   "description": "Antiochus a aimé Bérénice avant Titus et avait l’accord d’Agrippa, le frère de la reine. Elle lui a imposé le silence, il l’a gardé cinq ans. Il a combattu auprès de Titus en Judée, où il monta seul à l’échelle contre les murailles et où on le crut mort. Devenu le confident des deux amants, il subit leurs récits. L’intrigue le condamne à des rôles cruels : annoncer à Bérénice la rupture qui pourrait le servir, puis ramener Titus vers elle. Chaque scène lui rend un espoir et le lui retire. Il ouvre la pièce et la ferme, sur un soupir. Il est le double malheureux de Titus : fidèle, généreux et jamais regardé.",
+   "citation": "Je pars plus amoureux que je ne fus jamais.",
+   "citation_source": "Acte I, scène 4"
+  },
+  {
+   "nom": "Paulin",
+   "role": "confident de Titus",
+   "description": "Paulin parle au nom de Rome. Titus lui a demandé d’être ses yeux et ses oreilles et de lui dire la vérité que les flatteurs cachent. À l’acte II, scène 2, il expose la loi contre les reines étrangères et la justifie par une série d’exemples historiques. Il n’est pas hostile à Bérénice, dont il reconnaît le charme et les vertus, et il avoue avoir été ému par ses larmes. Mais il rappelle sans relâche la gloire et l’État. À l’acte IV, il retient Titus qui veut courir chez la reine et l’entraîne vers le sénat.",
+   "citation": "Elle a mille vertus ; mais, seigneur, elle est reine",
+   "citation_source": "Acte II, scène 2"
+  },
+  {
+   "nom": "Arsace",
+   "role": "confident d’Antiochus",
+   "description": "Arsace est l’homme du bon sens et de l’optimisme. Il ignore d’abord l’amour de son maître et s’étonne de son départ, ce qui permet au spectateur d’apprendre les exploits d’Antiochus. Une fois dans le secret, il calcule ses chances : le dépit de la reine, le temps, les royaumes voisins. À l’acte V, il court lui annoncer que Bérénice part. Ses prévisions échouent toujours, parce qu’il raisonne en politique là où les autres aiment. Ses espoirs rendent plus cruelles les déceptions d’Antiochus.",
+   "citation": "Loin de vous la ravir, on va vous la livrer.",
+   "citation_source": "Acte III, scène 2"
+  },
+  {
+   "nom": "Phénice",
+   "role": "confidente de Bérénice",
+   "description": "Phénice voit plus clair que sa maîtresse. Dès l’acte I, scène 5, elle rappelle que Titus n’a rien promis et que la loi romaine interdit ce mariage. Elle plaint Antiochus et aurait voulu le garder à Rome, par prudence. À l’acte III, elle demande à la reine de montrer sa grandeur d’âme. À l’acte IV, elle va chercher Titus, puis veut recoiffer Bérénice et cacher ses larmes. Elle représente la lucidité et la décence, face à une passion qui ne veut ni l’une ni l’autre.",
+   "citation": "Rome hait tous les rois, et Bérénice est reine.",
+   "citation_source": "Acte I, scène 5"
+  },
+  {
+   "nom": "Rutile",
+   "role": "Romain, messager",
+   "description": "Rutile n’apparaît que deux fois et ne dit que quelques vers, mais il entre toujours au moment décisif. À l’acte II, scène 3, il annonce que Bérénice demande à parler à Titus, qui recule. À l’acte IV, scène 8, il annonce les tribuns, les consuls et le sénat, alors qu’Antiochus supplie l’empereur de sauver la reine. Par lui, le monde extérieur entre dans le cabinet et oblige Titus à choisir entre l’amour et l’État.",
+   "citation": "Seigneur, tous les tribuns, les consuls, le sénat, / Viennent vous demander au nom de tout l’État.",
+   "citation_source": "Acte IV, scène 8"
+  },
+  {
+   "nom": "La suite de Titus",
+   "role": "personnages muets",
+   "description": "La suite de l’empereur figure dans la liste des personnages et ne parle jamais. Elle entre avec lui à l’acte II, scène 1, et à l’acte IV, scène 3. Chaque fois, Titus la renvoie pour rester avec Paulin ou seul avec lui-même ; à l’acte V, scène 3, il ordonne encore qu’on ne le suive pas. Ce groupe silencieux rappelle qu’un empereur vit sous les regards et que l’intimité lui est comptée."
+  },
+  {
+   "nom": "Rome",
+   "role": "le sénat et le peuple, présence invisible",
+   "description": "Rome ne figure pas dans la liste des personnages, mais son nom revient d’acte en acte. On rapporte ce qu’elle pense, ce qu’elle hait, ce qu’elle célèbre. Elle ne menace jamais directement Titus : à l’acte IV, il remarque même qu’elle se tait. Sa force est d’être en lui. Au dernier acte, Bérénice entend sa joie et la trouve cruelle. Le sénat et le peuple restent hors de la scène, derrière la porte du cabinet, ce qui rend leur pression plus inquiétante.",
+   "citation": "Rome jugea ta reine en condamnant ses rois.",
+   "citation_source": "Acte IV, scène 4"
+  }
+ ],
+ "analyse_intro": "Bérénice raconte une seule action : une séparation que l’un n’ose pas dire et que l’autre refuse d’entendre. Cinq questions permettent d’en comprendre la construction et le sens.",
+ "themes": [
+  {
+   "titre": "Pourquoi Titus quitte-t-il Bérénice alors qu’il l’aime ?",
+   "texte": [
+    "La raison officielle est une loi. Paulin la formule à l’acte II, scène 2 : Rome n’admet avec son sang aucun sang étranger, et elle hait les rois depuis qu’elle les a chassés. Bérénice cumule les deux défauts, étrangère et reine. L’obstacle existait déjà cinq ans plus tôt ; Titus le connaissait, et Bérénice le lui reproche à l’acte IV.",
+    "Ce qui a changé, c’est Titus. Du vivant de Vespasien, il pouvait aimer sans rendre de comptes. En fermant les yeux de son père, il a senti « le fardeau » de l’empire et compris qu’il fallait « renoncer à moi-même ». Le verbe est fort : régner, c’est ne plus s’appartenir. S’il viole la loi dès le premier jour, il fonde son bonheur « sur le débris des lois » et perd le droit de les faire respecter.",
+    "Racine complique pourtant ce choix. Personne ne force Titus : à l’acte IV, scène 4, il constate que Rome se tait et se demande qui lui ordonne de frapper Bérénice, avant de répondre que c’est lui. Le devoir est devenu une voix intérieure, qu’il appelle sa gloire. Et ce devoir vient en partie de Bérénice : c’est pour lui plaire qu’il a quitté les plaisirs de la cour de Néron et appris à faire le bien. Il la perd à cause des vertus qu’elle lui a données."
+   ],
+   "citations": [
+    "Je lui dois tout, Paulin. Récompense cruelle ! / Tout ce que je lui dois va retomber sur elle.",
+    "Maintiendrai-je des lois que je ne puis garder ?"
+   ]
+  },
+  {
+   "titre": "Pourquoi Bérénice est-elle une tragédie alors que personne ne meurt ?",
+   "texte": [
+    "Racine répond lui-même dans sa préface : « Ce n’est point une nécessité qu’il y ait du sang et des morts dans une tragédie ». Il demande une action grande, des personnages héroïques, des passions fortes et une « tristesse majestueuse ». Il a tiré son sujet d’une phrase de l’historien Suétone, qu’il cite en latin : Titus renvoya Bérénice malgré lui et malgré elle.",
+    "La mort est pourtant partout dans la pièce. Antiochus l’annonce dès l’acte I et y court encore à l’acte V. Bérénice la réclame à l’acte IV et l’écrit dans sa lettre. Titus la présente à l’acte V, scène 6, comme une voie noble ouverte par les héros romains. À la dernière scène, trois suicides sont possibles à la fois. Le geste de Bérénice consiste à les empêcher. Le malheur ne disparaît pas : il devient une vie entière à passer loin de l’autre.",
+    "L’autre originalité est la simplicité. Racine veut « faire quelque chose de rien ». Pas de complot, pas de reconnaissance, pas de récit de bataille final. Tout le suspense tient à une phrase : qui dira à Bérénice qu’elle doit partir, et comment la recevra-t-elle ? Titus renonce à la dire à l’acte II, Antiochus la dit à l’acte III, Titus la répète à l’acte IV, Bérénice l’accepte à l’acte V. L’action avance donc par la parole, avec un acte pour chaque étape."
+   ],
+   "citations": [
+    "toute l’invention consiste à faire quelque chose de rien",
+    "Je vivrai, je suivrai vos ordres absolus."
+   ]
+  },
+  {
+   "titre": "Quel rôle jouent le silence et la parole dans Bérénice ?",
+   "texte": [
+    "Dans cette pièce, parler est l’acte le plus difficile. Antiochus s’est tu cinq ans sur ordre de Bérénice. Titus se tait depuis huit jours : « ma langue embarrassée / Dans ma bouche vingt fois a demeuré glacée ». La scène 4 de l’acte II montre ce blocage en direct. Le vers se brise entre les deux amants, Titus ne prononce plus que « Rome… l’empire… », puis il sort en disant à Paulin qu’il ne peut rien lui dire.",
+    "Le silence est alors interprété, toujours de travers. Bérénice l’explique par le deuil, puis par la jalousie. Elle préfère une erreur consolante à une vérité qu’elle a entrevue. Quand Antiochus parle à l’acte III, elle ne le croit pas. La parole vraie n’est acceptée que si elle vient de la bouche de Titus, comme elle le dit elle-même à l’acte IV.",
+    "Une fois prononcés, les mots frappent comme des coups. Bérénice s’arrête sur « Pour jamais ! » et en mesure l’horreur. Au dénouement, la parole change de fonction : trois aveux se suivent, celui de Titus, celui d’Antiochus, celui de Bérénice. Plus personne n’a de secret, et la pièce peut finir. Le dernier mot, « Hélas ! », est celui qu’Antiochus et Titus répètent depuis le début, faute de mieux."
+   ],
+   "citations": [
+    "Qu’ai-je fait ? Que veut-il ? Et que dit ce silence ?",
+    "Je n’ai qu’à vous parler pour me faire haïr."
+   ]
+  },
+  {
+   "titre": "Quelle place Rome occupe-t-elle dans la pièce ?",
+   "texte": [
+    "Rome est à la fois une ville, un État et un regard. Titus le dit à Paulin : « Rome observe aujourd’hui ma conduite nouvelle ». L’empereur vit exposé, et le cabinet où se déroule la pièce est le seul endroit où il peut se cacher. Ce lieu fermé a deux portes, l’une vers Titus, l’autre vers la reine ; au-delà attendent le sénat et le peuple.",
+    "Rome a aussi une mémoire. Paulin rappelle César et Cléopâtre, Antoine poursuivi jusqu’aux genoux de sa maîtresse, Félix, l’ancien esclave devenu le mari de deux reines. Titus invoque à son tour, face à Bérénice, des Romains qui ont sacrifié leur vie ou leurs fils à la patrie. Ces exemples le pressent d’être leur égal, et même de les dépasser, puisqu’il veut laisser un modèle à la postérité.",
+    "Bérénice voit cette Rome autrement. À l’acte I, elle admire les aigles, les faisceaux, le sénat, parce qu’ils entourent Titus. À l’acte V, elle entend « cette cruelle joie » d’un peuple qui fête son malheur. Le même décor de gloire est devenu blessant. À travers ces deux regards, Racine montre le prix du pouvoir : le maître de l’univers peut distribuer des royaumes, mais pas garder la femme qu’il aime."
+   ],
+   "citations": [
+    "Maître de l’univers, je règle sa fortune",
+    "Ah, Rome ! Ah, Bérénice ! Ah, prince malheureux !"
+   ]
+  },
+  {
+   "titre": "Pourquoi dit-on que Bérénice est une tragédie élégiaque ?",
+   "texte": [
+    "L’élégie est un poème de la plainte, qui chante la perte et l’absence. Bérénice en a le ton. Racine se félicite dans sa préface d’une pièce « honorée de tant de larmes », et l’on y pleure beaucoup. Antiochus et Bérénice versent des larmes dès les premiers actes, Phénice a vu Titus retenir les siennes, et l’empereur avoue à l’acte IV qu’il pleure.",
+    "Les vers les plus connus mesurent le vide laissé par l’autre. Antiochus se souvient de sa solitude en Palestine : « Dans l’Orient désert quel devint mon ennui ! » Le mot ennui signifie alors un tourment profond. Le pays n’est pas dépeuplé ; il paraît désert parce que Bérénice n’y est plus. À l’acte IV, la reine fait la même expérience à l’avance, en comptant les mois, les années et les jours sans Titus.",
+    "Le temps est l’autre source de tristesse. La pièce oppose cinq ans d’amour, huit jours de règne et une seule journée pour tout défaire. Les personnages répètent qu’ils se voient pour la dernière fois : Antiochus à l’acte I, Titus à l’acte II, Bérénice dans sa toute dernière phrase. Racine écrit cette plainte avec des mots simples et des vers réguliers. La douleur est contenue par la forme, ce qui la rend plus digne et plus sensible."
+   ],
+   "citations": [
+    "Je demeurai longtemps errant dans Césarée, / Lieux charmants où mon cœur vous avait adorée.",
+    "Depuis cinq ans entiers chaque jour je la vois, / Et crois toujours la voir pour la première fois."
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "texte": "Dans l’Orient désert quel devint mon ennui !",
+   "chapitre": "Acte I, scène 4, Antiochus",
+   "contexte": "Antiochus raconte à Bérénice ce qu’il a vécu quand elle a suivi Titus à Rome. Le mot ennui désigne au XVIIe siècle une douleur violente. L’Orient n’est désert que pour lui : une seule absence suffit à vider le monde. C’est l’un des vers les plus célèbres de Racine."
+  },
+  {
+   "texte": "Titus, pour mon malheur, vint, vous vit, et vous plut.",
+   "chapitre": "Acte I, scène 4, Antiochus",
+   "contexte": "Antiochus résume en un vers la naissance de l’amour de Bérénice pour Titus. Les trois verbes au passé simple rappellent la formule attribuée à César, venu, vu, vaincu. La conquête militaire devient conquête amoureuse, et Antiochus se range parmi les vaincus."
+  },
+  {
+   "texte": "Je fuis des yeux distraits, / Qui, me voyant toujours, ne me voyaient jamais.",
+   "chapitre": "Acte I, scène 4, Antiochus",
+   "contexte": "Dernier reproche d’Antiochus à Bérénice avant de sortir. Elle vient de lui parler encore de Titus. L’antithèse entre toujours et jamais dit sa souffrance de confident : il était présent chaque jour, et elle ne regardait qu’un autre."
+  },
+  {
+   "texte": "Titus m’aime ; il peut tout ; il n’a plus qu’à parler",
+   "chapitre": "Acte I, scène 5, Bérénice",
+   "contexte": "Bérénice répond aux craintes de Phénice. Les trois propositions brèves traduisent sa confiance. L’ironie tragique est complète : Titus ne peut pas tout, et quand il parlera, ce sera pour la renvoyer. Le spectateur le découvre dès l’acte suivant."
+  },
+  {
+   "texte": "Voyez-moi plus souvent, et ne me donnez rien.",
+   "chapitre": "Acte II, scène 4, Bérénice",
+   "contexte": "Titus vient de lui offrir de nouveaux royaumes. Bérénice refuse cet échange : elle demande de la présence, pas des présents. Ce vers prouve qu’elle n’aime pas l’empereur mais l’homme, et rend la décision de Titus plus cruelle."
+  },
+  {
+   "texte": "Si Titus est jaloux, Titus est amoureux.",
+   "chapitre": "Acte II, scène 5, Bérénice",
+   "contexte": "Bérénice conclut l’acte par ce raisonnement qui a l’allure d’une preuve. La répétition du nom de Titus et l’équilibre du vers donnent une évidence trompeuse. La conclusion est vraie, mais la cause est fausse : il se tait parce qu’il va la quitter."
+  },
+  {
+   "texte": "Mais il ne s’agit plus de vivre, il faut régner.",
+   "chapitre": "Acte IV, scène 5, Titus",
+   "contexte": "Titus vient de reconnaître que sans Bérénice il ne saurait plus vivre. Il oppose alors deux verbes : vivre, qui concerne l’homme, et régner, qui concerne l’empereur. La tournure impersonnelle il faut montre qu’il obéit à une nécessité qui le dépasse."
+  },
+  {
+   "texte": "Dans un mois, dans un an, comment souffrirons-nous, / Seigneur, que tant de mers me séparent de vous",
+   "chapitre": "Acte IV, scène 5, Bérénice",
+   "contexte": "Bérénice vient de dire adieu et réfléchit au sens de ce mot. Elle imagine l’avenir avec des repères simples, un mois, un an, et une distance, tant de mers. Le nous associe encore les deux amants dans une souffrance commune."
+  },
+  {
+   "texte": "Vous êtes empereur, seigneur, et vous pleurez !",
+   "chapitre": "Acte IV, scène 5, Bérénice",
+   "contexte": "Bérénice constate les larmes de Titus et s’en étonne. Celui qui peut changer les lois pleure de les appliquer. Le vers contient le paradoxe de la pièce : le maître du monde n’est pas maître de sa vie. Titus répond en avouant qu’il pleure, soupire et frémit."
+  },
+  {
+   "texte": "Je l’aime, je le fuis ; Titus m’aime, il me quitte ;",
+   "chapitre": "Acte V, scène 7, Bérénice",
+   "contexte": "Bérénice donne à Antiochus l’exemple à suivre. Les quatre propositions, sans aucun mot de liaison, mettent côte à côte l’amour et la séparation. Tout le sujet de la tragédie tient dans cet alexandrin, où aimer et partir ne se contredisent plus."
+  },
+  {
+   "texte": "Adieu, seigneur, régnez : je ne vous verrai plus.",
+   "chapitre": "Acte V, scène 7, Bérénice",
+   "contexte": "Après avoir promis de vivre, Bérénice prend congé de Titus. À l’acte IV, elle lui lançait déjà l’ordre de régner, avec colère. Le même verbe devient ici un consentement : elle accepte la mission de l’empereur et en paie le prix."
+  }
+ ],
+ "explications": [
+  {
+   "slug": "acte-1-scene-4",
+   "titre": "Acte I, scène 4 : l’aveu d’Antiochus",
+   "extrait": "ANTIOCHUS.\nAu moins souvenez-vous que je cède à vos lois,\nEt que vous m’écoutez pour la dernière fois.\nSi, dans ce haut degré de gloire et de puissance,\nIl vous souvient des lieux où vous prîtes naissance,\nMadame, il vous souvient que mon cœur en ces lieux\nReçut le premier trait qui partit de vos yeux :\nJ’aimai. J’obtins l’aveu d’Agrippa votre frère :\nIl vous parla pour moi. Peut-être sans colère\nAlliez-vous de mon cœur recevoir le tribut ;\nTitus, pour mon malheur, vint, vous vit, et vous plut.\nIl parut devant vous dans tout l’éclat d’un homme\nQui porte entre ses mains la vengeance de Rome.\nLa Judée en pâlit : le triste Antiochus\nSe compta le premier au nombre des vaincus.\nBientôt, de mon malheur interprète sévère,\nVotre bouche à la mienne ordonna de se taire.\nJe disputai longtemps, je fis parler mes yeux ;\nMes pleurs et mes soupirs vous suivaient en tous lieux.\nEnfin votre rigueur emporta la balance :\nVous sûtes m’imposer l’exil ou le silence.\nIl fallut le promettre, et même le jurer.\nMais, puisque en ce moment j’ose me déclarer,\nLorsque vous m’arrachiez cette injuste promesse,\nMon cœur faisait serment de vous aimer sans cesse.\n[…] Rome vous vit, madame, arriver avec lui.\nDans l’Orient désert quel devint mon ennui !\nJe demeurai longtemps errant dans Césarée,\nLieux charmants où mon cœur vous avait adorée.\nJe vous redemandais à vos tristes États ;\nJe cherchais en pleurant les traces de vos pas.\nMais enfin succombant à ma mélancolie,\nMon désespoir tourna mes pas vers l’Italie.\nLe sort m’y réservait le dernier de ses coups.\nTitus en m’embrassant m’amena devant vous :\nUn voile d’amitié vous trompa l’un et l’autre,\nEt mon amour devint le confident du vôtre.",
+   "situation": "Antiochus a obtenu de Bérénice un entretien sans témoins. Elle vient de lui dire sa joie : Titus va l’épouser. Il a répondu par un éternel adieu, et elle exige une explication. L’extrait donne le début de son aveu, de la naissance de son amour au serment secret de l’aimer toujours, puis, après une coupure, le récit de sa solitude en Orient et de son arrivée à Rome.",
+   "problematique": "Comment Antiochus transforme-t-il un adieu en déclaration d’amour, et le récit de sa défaite en plainte élégiaque ?",
+   "mouvements": [
+    {
+     "titre": "Un amour né avant celui de Titus",
+     "lignes": "l. 1 à 14 (du début à « au nombre des vaincus »)",
+     "analyse": [
+      "Antiochus commence avec précaution. « Au moins souvenez-vous que je cède à vos lois » : c’est Bérénice qui lui a demandé de parler, il ne fait qu’obéir. Le mot « lois » appartient au vocabulaire galant, où l’amant est soumis à sa dame. La mention de « la dernière fois » (l. 2) excuse d’avance l’audace de l’aveu : un homme qui part ne peut plus rien réclamer.",
+      "La mémoire ouvre ensuite le récit. Le verbe impersonnel « il vous souvient », répété aux lignes 4 et 5, invite la reine à quitter sa « gloire » présente pour revenir à leur passé commun. L’amour naît d’un regard, selon une métaphore traditionnelle : le cœur « Reçut le premier trait qui partit de vos yeux ». Le trait est la flèche. L’adjectif « premier » compte autant : Antiochus aimait avant Titus. L’aveu lui-même tient en deux mots, « J’aimai », au passé simple, placés en tête de vers et suivis d’un point. Après cinq ans de silence, la brièveté du verbe fait son effet.",
+      "L’espoir est aussitôt brisé. L’adverbe « Peut-être » (l. 8) laisse rêver à un bonheur possible, et le vers 10 de l’extrait l’annule : « Titus, pour mon malheur, vint, vous vit, et vous plut ». Le nom du rival arrive en tête, les trois verbes se précipitent, reliés par la répétition du v. On y entend un souvenir de la formule de César sur sa victoire rapide. L’image guerrière continue : Titus porte « la vengeance de Rome », « La Judée en pâlit », et Antiochus « Se compta le premier au nombre des vaincus ». Il parle de lui à la troisième personne, « le triste Antiochus », comme d’un personnage déjà défait. La guerre et l’amour ont eu le même vainqueur."
+     ]
+    },
+    {
+     "titre": "Le silence imposé et le serment caché",
+     "lignes": "l. 15 à 24 (de « Bientôt, de mon malheur » à « aimer sans cesse »)",
+     "analyse": [
+      "Le deuxième temps raconte une condamnation. Bérénice y devient juge : son attitude est « interprète sévère », elle « ordonna », elle eut de la « rigueur ». La phrase « Votre bouche à la mienne ordonna de se taire » réduit les deux êtres à deux bouches, dont l’une ferme l’autre. Ce rapprochement évoque de loin un baiser, pour dire exactement le contraire. L’interdiction de parler est le vrai malheur d’Antiochus, et l’extrait est le moment où il l’enfreint.",
+      "Il a pourtant résisté. « Je disputai longtemps, je fis parler mes yeux » : privé de mots, il s’est servi d’un autre langage, celui du regard, des « pleurs » et des « soupirs ». Mais l’image de la « balance » (l. 19), instrument de la justice, clôt le débat. La sentence est une alternative sans issue : « l’exil ou le silence ». Les deux mots, liés par leurs sonorités, sont deux manières d’être séparé d’elle.",
+      "La fin du mouvement renverse la situation. Il a fallu « le promettre, et même le jurer » : la gradation montre la contrainte. Puis la conjonction « Mais » introduit le présent de l’audace, « en ce moment j’ose me déclarer ». Antiochus révèle un double serment : pendant que la bouche jurait de se taire, « Mon cœur faisait serment de vous aimer sans cesse ». L’opposition entre la promesse arrachée et le serment du cœur le rend fidèle au moment même où il désobéit. L’imparfait « faisait » et la locution « sans cesse » étirent cet amour jusqu’au jour de la scène."
+     ]
+    },
+    {
+     "titre": "L’Orient désert : la plainte de l’absence",
+     "lignes": "l. 25 à 36 (de « Rome vous vit, madame » à la fin)",
+     "analyse": [
+      "Après la coupure, le récit reprend au départ de Bérénice. Le vers 25 de l’extrait est discret et cruel : « Rome vous vit, madame, arriver avec lui. » Titus n’est plus nommé. La ville voit, Antiochus ne voit plus. Le vers suivant dit le résultat : « Dans l’Orient désert quel devint mon ennui ! » L’exclamation remplace l’explication. Une région immense est vidée par une seule absence, et « ennui », au sens fort du XVIIe siècle, désigne une douleur presque insupportable.",
+      "Le rythme se ralentit ensuite pour mimer l’errance. « Je demeurai longtemps errant dans Césarée » associe un verbe d’immobilité et un participe de mouvement : Antiochus tourne en rond. Les voyelles nasales de « longtemps errant dans » allongent le vers. Césarée est un lieu « charmant », c’est-à-dire ensorcelant, parce que l’amour y est né. Les imparfaits « Je vous redemandais » et « Je cherchais » disent la répétition. Il réclame Bérénice à ses « tristes États », comme si le pays portait lui aussi le deuil, et suit « les traces de vos pas » : il ne reste d’elle que des empreintes.",
+      "Les derniers vers le ramènent vers sa souffrance. C’est « Mon désespoir », sujet du verbe, qui le conduit en Italie, et non sa volonté. « Le sort m’y réservait le dernier de ses coups » annonce une ironie : l’ami qui l’embrasse le conduit devant celle qu’il a perdue. L’image du « voile d’amitié » reprend un mot de son monologue de la scène 2. La dernière formule, « mon amour devint le confident du vôtre », résume son rôle dans la pièce. Le possessif « vôtre » enferme Bérénice et Titus dans un couple dont il est le témoin."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la proposition subordonnée dans la phrase « Lorsque vous m’arrachiez cette injuste promesse, / Mon cœur faisait serment de vous aimer sans cesse. » (l. 23-24).",
+    "Réponse : la phrase contient deux verbes conjugués, donc deux propositions. La principale est « Mon cœur faisait serment de vous aimer sans cesse ». La subordonnée « Lorsque vous m’arrachiez cette injuste promesse » est introduite par la conjonction de subordination « Lorsque ». C’est une subordonnée circonstancielle, complément circonstanciel de temps ; elle est déplaçable et supprimable. Les deux verbes sont à l’imparfait de l’indicatif, ce qui marque la simultanéité : le serment du cœur a lieu pendant la promesse de la bouche. Cette simultanéité prend une valeur d’opposition. On pourrait remplacer « Lorsque » par alors que. Racine montre ainsi une fidélité qui naît au moment précis où elle est interdite."
+   ],
+   "conclusion": [
+    "L’aveu d’Antiochus est un paradoxe : il ne parle que parce qu’il renonce. Il raconte un amour antérieur à celui de Titus, une interdiction, puis une solitude, et chaque étape le montre vaincu. La langue galante du début cède la place à une plainte où l’absence remplit tout l’espace.",
+    "Cette scène prépare la suite. Bérénice connaîtra à l’acte IV la même douleur, quand elle imaginera ses journées sans Titus. Antiochus est le premier à vivre ce que les deux amants vont subir."
+   ],
+   "ouverture": [
+    "Dans Phèdre (1677), l’héroïne avoue aussi un amour longtemps caché, à sa nourrice Œnone, à l’acte I, scène 3. Elle raconte comme Antiochus la naissance de sa passion et ses efforts pour la combattre. Mais Phèdre se juge coupable, alors qu’Antiochus se dit seulement malheureux. L’aveu de Phèdre déclenche la catastrophe ; le sien n’éveille chez Bérénice qu’un trouble vite oublié."
+   ]
+  },
+  {
+   "slug": "acte-4-scene-4",
+   "titre": "Acte IV, scène 4 : le monologue de Titus",
+   "extrait": "TITUS.\nEh bien ! Titus, que viens-tu faire ?\nBérénice t’attend. Où viens-tu, téméraire ?\nTes adieux sont-ils prêts ? t’es-tu bien consulté ?\nTon cœur te promet-il assez de cruauté ?\nCar enfin au combat qui pour toi se prépare,\nC’est peu d’être constant, il faut être barbare.\nSoutiendrai-je ces yeux, dont la douce langueur\nSait si bien découvrir les chemins de mon cœur ?\nQuand je verrai ces yeux armés de tous leurs charmes,\nAttachés sur les miens, m’accabler de leurs larmes,\nMe souviendrai-je alors de mon triste devoir ?\nPourrai-je dire enfin : Je ne veux plus vous voir.\nJe viens percer un cœur que j’adore, qui m’aime.\nEt pourquoi le percer ? qui l’ordonne ? moi-même !\nCar enfin Rome a-t-elle expliqué ses souhaits ?\nL’entendons-nous crier autour de ce palais ?\nVois-je l’État penchant au bord du précipice ?\nNe le puis-je sauver que par ce sacrifice ?\nTout se tait ; et moi seul, trop prompt à me troubler,\nJ’avance des malheurs que je puis reculer.\nEt qui sait si, sensible aux vertus de la reine,\nRome ne voudra point l’avouer pour Romaine ?\nRome peut par son choix justifier le mien.\nNon, non, encore un coup, ne précipitons rien.\nQue Rome, avec ses lois, mette dans la balance\nTant de pleurs, tant d’amour, tant de persévérance ;\nRome sera pour nous… Titus, ouvre les yeux !\nQuel air respires-tu ? n’es-tu pas dans ces lieux\nOù la haine des rois, avec le lait sucée,\nPar crainte ou par amour ne peut être effacée ?\nRome jugea ta reine en condamnant ses rois.\nN’as-tu pas en naissant entendu cette voix ?\nEt n’as-tu pas encore ouï la renommée\nT’annoncer ton devoir jusque dans ton armée ?\nEt lorsque Bérénice arriva sur tes pas,\nCe que Rome en jugeait ne l’entendis-tu pas ?\nFaut-il donc tant de fois te le faire redire ?\nAh ! lâche, fais l’amour, et renonce à l’empire.\nAu bout de l’univers, va, cours te confiner,\nEt fais place à des cœurs plus dignes de régner.\n[…] Ne tardons plus : faisons ce que l’honneur exige ;\nRompons le seul lien…",
+   "situation": "Titus a renvoyé sa suite et Paulin pour rester seul. Bérénice l’attend dans son appartement et sait déjà, par Antiochus, qu’il veut la quitter ; il doit maintenant le lui dire lui-même. L’extrait contient la plus grande partie du monologue : l’hésitation, la recherche d’une excuse, le sursaut. Une coupure écarte le bilan de ses huit jours de règne et conduit aux derniers mots avant l’entrée de la reine.",
+   "problematique": "Comment ce monologue fait-il entendre, dans une seule voix, le combat de l’amant et de l’empereur ?",
+   "mouvements": [
+    {
+     "titre": "L’amant recule devant sa propre cruauté",
+     "lignes": "l. 1 à 14 (du début à « moi-même ! »)",
+     "analyse": [
+      "Le monologue commence comme un interrogatoire. Titus s’appelle par son nom et se tutoie : « Eh bien ! Titus, que viens-tu faire ? » L’homme se dédouble en juge et en accusé. Quatre vers contiennent cinq questions, et le mot « téméraire » condamne déjà celui qui ose venir. Le lexique du combat apparaît (l. 5), mais l’adversaire est une femme aimée. D’où la formule « C’est peu d’être constant, il faut être barbare » : la constance, vertu romaine, ne suffit plus, et la vertu suivante porte le nom d’un crime. Pour un Romain, le barbare est l’étranger ; ici c’est l’empereur qui le devient.",
+      "Titus passe ensuite du « tu » au « je », et la crainte devient sensible. Il imagine la rencontre avant qu’elle ait lieu. Les yeux de Bérénice occupent quatre vers : ils ont une « douce langueur », ils sont « armés de tous leurs charmes », « Attachés sur les miens ». La métaphore militaire se retourne, c’est elle qui est armée et lui qui risque d’être vaincu. Les futurs « Soutiendrai-je », « Me souviendrai-je », « Pourrai-je » expriment moins un avenir qu’un doute sur ses forces. La phrase à prononcer est enfin dite, mais à l’essai, dans le vide : « Je ne veux plus vous voir ».",
+      "Le mouvement s’achève sur une découverte. « Je viens percer un cœur que j’adore, qui m’aime » : le verbe violent se heurte à deux verbes d’amour, dans le même vers. Titus cherche alors un responsable : « Et pourquoi le percer ? qui l’ordonne ? moi-même ! » La réponse tombe en fin de vers, après deux questions très courtes. Aucun dieu, aucun sénat ne commande. Le héros tragique est ici son propre bourreau, et il le sait."
+     ]
+    },
+    {
+     "titre": "La tentation : et si Rome acceptait ?",
+     "lignes": "l. 15 à 27, premier hémistiche (de « Car enfin Rome » à « Rome sera pour nous… »)",
+     "analyse": [
+      "Puisque l’ordre ne vient que de lui, Titus peut le suspendre. Il argumente donc en faveur de son amour. Trois questions rhétoriques attendent la réponse non : « Rome a-t-elle expliqué ses souhaits ? », « L’entendons-nous crier autour de ce palais ? », « Vois-je l’État penchant au bord du précipice ? » L’image du précipice exagère volontairement le danger, pour montrer qu’il n’existe pas. La réponse est brève : « Tout se tait ». Dans une pièce où le silence est toujours mal compris, Titus interprète celui de Rome à son avantage.",
+      "L’espoir grandit de vers en vers. L’interrogation prudente « Et qui sait si » introduit une hypothèse, et le futur « Rome ne voudra point » la rend déjà presque réelle. L’idée est habile : Bérénice serait reconnue « pour Romaine » grâce à ses vertus. Le nom de Rome revient quatre fois entre les lignes 22 et 27, sans compter l’adjectif Romaine, comme si Titus voulait l’apprivoiser. Il se donne un ordre rassurant : « Non, non, encore un coup, ne précipitons rien. »",
+      "La balance de la ligne 25 oppose d’un côté les « lois », de l’autre trois termes portés par l’anaphore de l’intensif : « Tant de pleurs, tant d’amour, tant de persévérance ». L’énumération est plus longue et plus chaleureuse que l’argument adverse ; le cœur a déjà choisi le plateau le plus lourd. La certitude éclate au futur simple, « Rome sera pour nous », avec un « nous » qui réunit le couple. Les points de suspension la laissent pourtant inachevée. Titus n’arrive pas à finir la phrase qui le rendrait heureux."
+     ]
+    },
+    {
+     "titre": "Le réveil de l’empereur",
+     "lignes": "l. 27, second hémistiche, à 42 (de « Titus, ouvre les yeux ! » à la fin)",
+     "analyse": [
+      "La coupure se fait au milieu du vers 27. « Titus, ouvre les yeux ! » ramène le tutoiement et l’apostrophe du début : le juge reprend la parole. L’espoir était donc un rêve. Ce qui suit fait appel aux sens et au corps. On respire la haine des rois dans l’air de Rome, on l’a « avec le lait sucée ». Cette métaphore transforme une loi politique en nourriture maternelle : elle ne se discute pas, elle ne « peut être effacée ».",
+      "Les preuves s’enchaînent en questions négatives, « N’as-tu pas », « n’as-tu pas encore », « ne l’entendis-tu pas », qui obligent Titus à répondre oui. Au silence de Rome dans le mouvement précédent s’oppose tout un vocabulaire de l’écoute : « entendu cette voix », « ouï la renommée », « entendis-tu ». Rome n’avait pas besoin de crier, elle avait déjà parlé. Le vers « Rome jugea ta reine en condamnant ses rois » a la netteté d’un verdict : la sentence de Bérénice est plus ancienne qu’elle.",
+      "Le ton monte jusqu’à l’insulte. « Ah ! lâche, fais l’amour, et renonce à l’empire. » Faire l’amour signifie à cette époque courtiser, parler d’amour. Les impératifs « va, cours », « fais place » sont ironiques : Titus se chasse lui-même au « bout de l’univers » pour se faire honte. Après la coupure, la décision tient en deux vers. La première personne du pluriel, « faisons », « Rompons », réconcilie enfin les deux voix. Mais « le seul lien » reste sans complément : Bérénice entre et interrompt la phrase. Titus a gagné contre lui-même, pas encore contre elle."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez l’interrogation dans « Et qui sait si, sensible aux vertus de la reine, / Rome ne voudra point l’avouer pour Romaine ? » (l. 21-22).",
+    "Réponse : la phrase est une interrogation directe partielle, introduite par le pronom interrogatif « qui », sujet du verbe « sait » ; elle se termine par un point d’interrogation. Elle contient une seconde interrogation, indirecte cette fois : la subordonnée « si […] Rome ne voudra point l’avouer pour Romaine », introduite par « si » et complément d’objet direct de « sait ». C’est une interrogative indirecte totale. Elle comporte une négation totale, « ne […] point ». La question est rhétorique : qui sait équivaut à peut-être. La négation n’exprime donc pas un refus de Rome, elle suggère au contraire que Rome pourrait accepter. La syntaxe traduit l’espoir prudent de Titus."
+   ],
+   "conclusion": [
+    "Ce monologue suit une courbe : peur de faire mal, espoir d’un compromis, retour brutal au devoir. L’alternance du tu et du je, l’abondance des questions et le vers coupé en deux au moment décisif donnent à entendre deux hommes en un seul.",
+    "La victoire de l’empereur reste fragile. La phrase finale est interrompue, et la scène suivante montrera que Titus, devant Bérénice, peut encore céder."
+   ],
+   "ouverture": [
+    "On peut comparer ce monologue aux stances de Rodrigue dans Le Cid de Corneille (1637), à l’acte I, scène 6. Rodrigue balance lui aussi entre l’amour et l’honneur, puis choisit. Mais son choix le lance dans l’action et le grandit aux yeux de Chimène. Celui de Titus ne lui apporte aucun élan : il le condamne à perdre Bérénice sans combat glorieux."
+   ]
+  },
+  {
+   "slug": "acte-4-scene-5",
+   "titre": "Acte IV, scène 5 : les adieux de Titus et Bérénice",
+   "extrait": "TITUS.\n[…] Je sais tous les tourments où ce dessein me livre :\nJe sens bien que sans vous je ne saurais plus vivre,\nQue mon cœur de moi-même est prêt à s’éloigner ;\nMais il ne s’agit plus de vivre, il faut régner.\nBÉRÉNICE.\nEh bien ! régnez, cruel ; contentez votre gloire :\nJe ne dispute plus. J’attendais, pour vous croire,\nQue cette même bouche, après mille serments\nD’un amour qui devait unir tous nos moments,\nCette bouche, à mes yeux s’avouant infidèle,\nM’ordonnât elle-même une absence éternelle.\nMoi-même j’ai voulu vous entendre en ce lieu.\nJe n’écoute plus rien : et, pour jamais, adieu…\nPour jamais ! Ah, seigneur ! songez-vous en vous-même\nCombien ce mot cruel est affreux quand on aime ?\nDans un mois, dans un an, comment souffrirons-nous,\nSeigneur, que tant de mers me séparent de vous ;\nQue le jour recommence, et que le jour finisse,\nSans que jamais Titus puisse voir Bérénice,\nSans que, de tout le jour, je puisse voir Titus ?\nMais quelle est mon erreur, et que de soins perdus !\nL’ingrat, de mon départ consolé par avance,\nDaignera-t-il compter les jours de mon absence ?\nCes jours si longs pour moi lui sembleront trop courts.\nTITUS.\nJe n’aurai pas, madame, à compter tant de jours :\nJ’espère que bientôt la triste renommée\nVous fera confesser que vous étiez aimée.\nVous verrez que Titus n’a pu, sans expirer…\nBÉRÉNICE.\nAh, seigneur ! s’il est vrai, pourquoi nous séparer ?\nJe ne vous parle point d’un heureux hyménée.\nRome à ne vous plus voir m’a-t-elle condamnée ?\nPourquoi m’enviez-vous l’air que vous respirez ?",
+   "situation": "Titus et Bérénice sont face à face pour la première fois depuis que la rupture est annoncée. Elle vient de lui reprocher de ne pas l’avoir avertie cinq ans plus tôt ; il a répondu qu’il espérait l’impossible. L’extrait commence à la fin de sa réponse (le début de la réplique est coupé), quand il oppose régner et vivre. Il contient ensuite la tirade de Bérénice sur l’absence, puis un bref échange où elle demande pourquoi il faut se séparer.",
+   "problematique": "Comment Bérénice fait-elle sentir, face à la raison politique de Titus, ce que signifie réellement une séparation ?",
+   "mouvements": [
+    {
+     "titre": "Régner contre vivre : la rupture acceptée en apparence",
+     "lignes": "l. 1 à 12 (du début à « pour jamais, adieu… »)",
+     "analyse": [
+      "Titus ne nie pas son amour, il le proclame. « Je sais », « Je sens » : l’anaphore presque complète unit la lucidité et l’émotion. Il prévoit « tous les tourments » et emploie une image étrange, « Que mon cœur de moi-même est prêt à s’éloigner ». La séparation d’avec Bérénice est aussi une séparation d’avec lui-même. Puis vient la phrase qui tranche : « Mais il ne s’agit plus de vivre, il faut régner. » Deux infinitifs s’excluent dans le même vers. Les tournures impersonnelles effacent le sujet : ce n’est plus Titus qui veut, c’est la fonction qui exige.",
+      "Bérénice reprend aussitôt le mot et le lui renvoie : « Eh bien ! régnez, cruel ; contentez votre gloire ». L’impératif semble obéir, l’apostrophe accuse. Le verbe contenter rabaisse la gloire au rang d’un caprice. Elle affirme ensuite « Je ne dispute plus », mais la phrase qui suit dure cinq vers. Cette longue période repose sur la reprise de « cette même bouche » et « Cette bouche » : l’organe des « mille serments » est aussi celui de la rupture. Bérénice voulait l’entendre de lui, et de lui seul, « Moi-même j’ai voulu vous entendre ».",
+      "Les temps des verbes disent aussi sa déception. Le verbe « attendais » dit qu’elle espérait encore un démenti ; le subjonctif imparfait « M’ordonnât » porte l’ordre redouté. Les mots « unir tous nos moments » et « absence éternelle » s’opposent terme à terme. La tirade paraît alors finie : « Je n’écoute plus rien : et, pour jamais, adieu… » Les points de suspension indiquent pourtant qu’elle ne part pas. Un mot vient de l’arrêter."
+     ]
+    },
+    {
+     "titre": "Pour jamais : l’absence imaginée",
+     "lignes": "l. 13 à 23 (de « Pour jamais ! » à « trop courts »)",
+     "analyse": [
+      "Bérénice répète ce qu’elle vient de dire et l’entend pour la première fois. « Pour jamais ! » passe de la formule de politesse à la réalité. Elle prend Titus à témoin : « songez-vous en vous-même / Combien ce mot cruel est affreux quand on aime ? » Ce n’est plus la personne qui est cruelle, c’est le mot. La phrase quitte le reproche pour une vérité générale, grâce au pronom « on » et au présent.",
+      "Vient ensuite l’une des phrases les plus admirées du théâtre français. « Dans un mois, dans un an » agrandit la durée par simple répétition. Le « nous » de « comment souffrirons-nous » suppose que Titus souffrira autant qu’elle. L’espace s’ajoute au temps avec « tant de mers ». Puis le vers imite le retour monotone des jours : « Que le jour recommence, et que le jour finisse », avec deux moitiés de six syllabes construites de la même façon. Rien ne se passe entre le matin et le soir. Les deux vers suivants forment un chiasme : « jamais Titus puisse voir Bérénice », « je puisse voir Titus ». Les noms se croisent sans se rejoindre. En se nommant à la troisième personne, elle regarde déjà leur couple comme une histoire passée.",
+      "Le charme se rompt avec « Mais quelle est mon erreur ». Bérénice revient à la colère et passe du « vous » au « il » : « L’ingrat » n’est plus un interlocuteur, il est jugé en son absence. Elle le croit « consolé par avance ». La comparaison finale oppose deux mesures du temps, « Ces jours si longs pour moi » et « trop courts » pour lui. Compter les jours est devenu la preuve de l’amour. Elle se trompe, et le spectateur le sait."
+     ]
+    },
+    {
+     "titre": "L’amour prouvé rend la séparation incompréhensible",
+     "lignes": "l. 24 à 31 (de « Je n’aurai pas, madame » à la fin)",
+     "analyse": [
+      "Titus répond sur le même terrain, celui des jours à compter : « Je n’aurai pas, madame, à compter tant de jours ». La litote annonce sa mort sans la nommer. Il en parle comme d’une nouvelle que « la triste renommée » apportera. La renommée devrait répandre la gloire de l’empereur ; elle portera la preuve de son amour. Le verbe « confesser » signifie reconnaître. Titus cherche moins à consoler Bérénice qu’à être cru. L’imparfait « vous étiez aimée » le place déjà dans le passé, comme s’il était mort.",
+      "Sa phrase reste en suspens sur « sans expirer… », et Bérénice s’engouffre dans la brèche. « Ah, seigneur ! s’il est vrai, pourquoi nous séparer ? » La logique du cœur est imparable : puisque l’amour existe des deux côtés, rien ne justifie la rupture. La colère disparaît d’un coup, dès qu’elle se sent aimée. Ce mouvement annonce le dénouement, où la même certitude lui donnera la force de partir.",
+      "Pour l’instant, elle négocie. Elle abandonne le mariage, « Je ne vous parle point d’un heureux hyménée », et ne demande plus que la présence. La question « Rome à ne vous plus voir m’a-t-elle condamnée ? » distingue avec finesse la loi, qui interdit d’épouser, et l’exil, que la loi n’exige pas. Le dernier vers réduit encore la demande : « Pourquoi m’enviez-vous l’air que vous respirez ? » Envier veut dire refuser. Bérénice ne réclame qu’un peu d’air commun. Cette humilité est plus difficile à repousser que les reproches, et Titus, juste après l’extrait, lui dira de demeurer."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez les propositions subordonnées complétives dans « comment souffrirons-nous, / Seigneur, que tant de mers me séparent de vous ; / Que le jour recommence, et que le jour finisse » (l. 15-17).",
+    "Réponse : le verbe principal « souffrirons », au sens de supporter, a pour sujet « nous » inversé, car la phrase est une interrogation directe introduite par l’adverbe « comment ». Il est complété par trois subordonnées conjonctives introduites par « que » : « que tant de mers me séparent de vous », « Que le jour recommence », « que le jour finisse ». Ce sont des complétives, compléments d’objet direct de « souffrirons ». Leur verbe est au subjonctif présent, visible dans « finisse », parce que le verbe principal exprime un sentiment. Les deux premières sont juxtaposées, la troisième est coordonnée par « et ». L’accumulation retarde la fin de la phrase et fait sentir la longueur des jours."
+   ],
+   "conclusion": [
+    "L’extrait oppose deux langages. Titus parle de règne, de gloire et de nécessité. Bérénice traduit cette nécessité en mois, en jours, en mers. Elle ne réfute pas la politique, elle en montre le coût dans une vie humaine.",
+    "Sa parole traverse plusieurs états, soumission ironique, rêverie douloureuse, colère, supplication. Cette mobilité fait la vérité du personnage et explique l’émotion que Racine revendique dans sa préface."
+   ],
+   "ouverture": [
+    "Dans La Princesse de Clèves de Mme de Lafayette (1678), l’héroïne, devenue veuve et libre, renonce elle aussi à l’homme qu’elle aime, le duc de Nemours. La séparation y est choisie par la femme, au nom de son devoir et de son repos. Chez Racine, elle est d’abord imposée à Bérénice, qui ne la fera sienne qu’à la dernière scène."
+   ]
+  },
+  {
+   "slug": "acte-5-scene-7",
+   "titre": "Acte V, scène 7 : le dénouement",
+   "extrait": "BÉRÉNICE, se levant.\nArrêtez, arrêtez ! Princes trop généreux,\nEn quelle extrémité me jetez-vous tous deux !\nSoit que je vous regarde, ou que je l’envisage,\nPartout du désespoir je rencontre l’image,\nJe ne vois que des pleurs, et je n’entends parler\nQue de trouble, d’horreurs, de sang prêt à couler.\n(à Titus.)\nMon cœur vous est connu, seigneur, et je puis dire\nQu’on ne l’a jamais vu soupirer pour l’empire :\nLa grandeur des Romains, la pourpre des Césars,\nN’ont point, vous le savez, attiré mes regards.\nJ’aimais, seigneur, j’aimais, je voulais être aimée.\nCe jour, je l’avoûrai, je me suis alarmée :\nJ’ai cru que votre amour allait finir son cours.\nJe connais mon erreur, et vous m’aimez toujours.\nVotre cœur s’est troublé, j’ai vu couler vos larmes :\nBérénice, seigneur, ne vaut point tant d’alarmes,\nNi que par votre amour l’univers malheureux,\nDans le temps que Titus attire tous ses vœux,\nEt que de vos vertus il goûte les prémices,\nSe voie en un moment enlever ses délices.\nJe crois, depuis cinq ans jusqu’à ce dernier jour,\nVous avoir assuré d’un véritable amour.\nCe n’est pas tout : je veux en ce moment funeste,\nPar un dernier effort couronner tout le reste :\nJe vivrai, je suivrai vos ordres absolus.\nAdieu, seigneur, régnez : je ne vous verrai plus.\n(à Antiochus.)\nPrince, après cet adieu, vous jugez bien vous-même\nQue je ne consens pas de quitter ce que j’aime\nPour aller loin de Rome écouter d’autres vœux.\nVivez, et faites-vous un effort généreux.\nSur Titus et sur moi réglez votre conduite :\nJe l’aime, je le fuis ; Titus m’aime, il me quitte ;\nPortez loin de mes yeux vos soupirs et vos fers.\nAdieu. Servons tous trois d’exemple à l’univers\nDe l’amour la plus tendre et la plus malheureuse\nDont il puisse garder l’histoire douloureuse.\nTout est prêt : on m’attend. Ne suivez point mes pas.\n(à Titus.)\nPour la dernière fois, adieu, seigneur.\nANTIOCHUS.\nHélas !",
+   "situation": "Dernière scène de la pièce. Titus vient de menacer de se tuer si Bérénice veut mourir. Antiochus, appelé comme témoin, a révélé qu’il était son rival et annoncé sa propre mort. Bérénice, assise depuis la fin de la scène 5, se lève et prend la parole. L’extrait donne toute sa tirade finale, adressée à Titus, puis à Antiochus, puis de nouveau à Titus, et le dernier mot de la tragédie.",
+   "problematique": "Comment Bérénice, victime de la décision de Titus, devient-elle l’héroïne qui donne son sens au dénouement ?",
+   "mouvements": [
+    {
+     "titre": "Bérénice arrête la catastrophe",
+     "lignes": "l. 1 à 6 (du début à « prêt à couler »)",
+     "analyse": [
+      "La didascalie est rare chez Racine, et celle-ci compte : « se levant ». Depuis la fin de la scène 5, la reine était effondrée sur un siège. Son mouvement change la scène, elle est debout et les deux hommes l’écoutent. Son premier mot est un ordre répété : « Arrêtez, arrêtez ! » Jusqu’ici elle suppliait ou accusait ; elle commande. L’apostrophe « Princes trop généreux » réunit les rivaux et leur rend justice, tout en leur reprochant un excès de noblesse : à force de vouloir mourir pour elle, ils l’accablent.",
+      "Son regard va de l’un à l’autre, « Soit que je vous regarde, ou que je l’envisage ». Le pronom « vous » désigne l’un, « l’ » désigne l’autre, et les deux moitiés du vers sont symétriques, comme les deux désespoirs. Les verbes de perception, regarder, envisager, voir, entendre, montrent qu’elle sort enfin d’elle-même. Elle voit la souffrance qu’elle provoque. Pendant quatre actes, elle ne comprenait que la sienne.",
+      "L’énumération « Que de trouble, d’horreurs, de sang prêt à couler » décrit ce que serait une fin de tragédie ordinaire. Les mots montent en intensité, du sentiment au meurtre de soi. Le sang est « prêt à couler » et ne coulera pas. Racine montre le dénouement sanglant auquel il renonce, conformément à sa préface, où il refuse que le sang et les morts soient nécessaires au genre."
+     ]
+    },
+    {
+     "titre": "L’amour reconnu, le sacrifice accepté",
+     "lignes": "l. 7 à 26 (de « Mon cœur vous est connu » à « je ne vous verrai plus »)",
+     "analyse": [
+      "Bérénice s’adresse d’abord à Titus et commence par se justifier. Elle écarte tout soupçon d’ambition : ni « l’empire », ni « La grandeur des Romains », ni « la pourpre des Césars » ne l’ont attirée. Le vers central dit l’essentiel par une triple reprise : « J’aimais, seigneur, j’aimais, je voulais être aimée. » Le passage de l’actif au passif résume toute sa demande. L’imparfait donne déjà à l’aveu la couleur du passé.",
+      "Vient ensuite la reconnaissance, au sens théâtral : elle passe de l’ignorance à la connaissance. « J’ai cru que votre amour allait finir son cours. / Je connais mon erreur, et vous m’aimez toujours. » Aucun fait nouveau n’est révélé, aucun parent retrouvé. La découverte est tout intérieure. Le malheur de Bérénice ne venait pas seulement du départ, mais de la peur de n’être plus aimée. Les larmes de Titus, « j’ai vu couler vos larmes », lui servent de preuve.",
+      "Elle peut alors adopter le point de vue de Rome. Elle parle de l’« univers malheureux » qui perdrait « ses délices ». Le mot vient de l’histoire : Suétone rapporte que Titus fut appelé les délices du genre humain. Bérénice défend donc contre elle-même la cause de l’empereur. Une expression annonce le sommet de la tirade, « Par un dernier effort couronner tout le reste » : la reine qui n’aura pas la couronne impériale couronne son amour par un renoncement. La décision est donnée au futur, en verbes très simples : « Je vivrai, je suivrai vos ordres absolus. » Vivre est ici plus difficile que mourir. L’impératif « régnez », crié avec colère à l’acte IV, devient un consentement."
+     ]
+    },
+    {
+     "titre": "Un exemple pour l’univers",
+     "lignes": "l. 27 à 39 (de « Prince, après cet adieu » à la fin)",
+     "analyse": [
+      "Bérénice se tourne vers Antiochus et lui ôte tout espoir avec netteté : elle ne quitte pas ce qu’elle aime pour « écouter d’autres vœux ». Mais elle lui offre une dignité égale à la leur. « Vivez, et faites-vous un effort généreux » : l’adjectif généreux désigne la noblesse d’âme, et le mot « effort » est celui qu’elle vient d’employer pour elle-même. Antiochus, toujours exclu du couple, est enfin admis dans un groupe, celui des renonçants.",
+      "Le vers « Je l’aime, je le fuis ; Titus m’aime, il me quitte ; » donne la règle à suivre. Quatre propositions courtes, deux par moitié de vers, sans mot de liaison : l’amour et la séparation sont posés côte à côte, comme un fait. Le parallélisme met la reine et l’empereur à égalité. Elle n’est plus celle qu’on renvoie, elle est celle qui fuit. « Servons tous trois d’exemple à l’univers » transforme ensuite la douleur privée en modèle public. À l’acte IV, Titus voulait seul laisser un exemple à la postérité. Bérénice étend cette gloire à tous les trois et change son contenu : ce sera l’exemple de l’amour « la plus tendre et la plus malheureuse ». Le mot amour est féminin, usage admis au XVIIe siècle.",
+      "La fin est d’une grande sobriété. « Tout est prêt : on m’attend. » Les phrases se raccourcissent, le quotidien du départ remplace l’éloquence. Le dernier adieu à Titus, « Pour la dernière fois, adieu, seigneur », laisse le vers incomplet, et c’est Antiochus qui l’achève par « Hélas ! ». Titus, lui, ne dit rien. L’empereur a obtenu ce qu’il voulait et reste muet. Le soupir final, sans verbe ni phrase, dit ce que l’exemple héroïque ne peut pas consoler."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez les relations entre les propositions dans le vers « Je l’aime, je le fuis ; Titus m’aime, il me quitte ; » (l. 32).",
+    "Réponse : le vers contient quatre verbes conjugués, donc quatre propositions, « Je l’aime », « je le fuis », « Titus m’aime », « il me quitte ». Elles sont toutes indépendantes et juxtaposées, séparées par des virgules et par un point-virgule. Aucun mot n’exprime leur lien logique, qui est une opposition : on pourrait écrire je l’aime et pourtant je le fuis, ou bien que je l’aime, je le fuis, avec une subordonnée de concession. L’absence de lien, appelée asyndète ou parataxe, laisse le lecteur mesurer lui-même la contradiction. Les pronoms compléments « l’ », « le », « m’ », « me » échangent les rôles : chacun est tour à tour celui qui aime et celui qui est aimé."
+   ],
+   "conclusion": [
+    "Le dénouement ne vient ni d’un dieu, ni d’un messager, ni d’une mort. Il vient d’une parole. Rassurée sur l’amour de Titus, Bérénice convertit une rupture subie en sacrifice choisi et sauve la vie de deux hommes.",
+    "La tragédie reste entière, puisque les trois personnages vont vivre séparés. Le contraste entre la grandeur de l’exemple et le simple soupir d’Antiochus crée la tristesse majestueuse dont parle la préface."
+   ],
+   "ouverture": [
+    "Dans sa préface, Racine compare Bérénice à la Didon de Virgile, abandonnée par Énée au nom de sa mission, et qui se tue. Il explique qu’il n’a pas poussé son héroïne jusque-là. Sa propre Phèdre, en 1677, choisira le poison et mourra sur scène à l’acte V, scène 7. Bérénice montre une autre issue : survivre à la passion, en gardant sa douleur."
+   ]
+  }
+ ],
+ "fiche_bac": {
+  "intro": "Bérénice se prête aux sujets sur le conflit entre l’amour et le devoir, sur la définition du tragique et sur la parole au théâtre. Voici les questions, les arguments et les exemples à retenir.",
+  "problematiques": [
+   "Comment une tragédie peut-elle émouvoir sans verser le sang ?",
+   "Titus est-il un héros ou un homme faible ?",
+   "En quoi la parole est-elle la véritable action de la pièce ?",
+   "Bérénice est-elle seulement une victime ?"
+  ],
+  "axes": [
+   {
+    "titre": "Axe 1 : un conflit entre l’amour et le pouvoir",
+    "arguments": [
+     "La loi romaine interdit le mariage. Paulin l’explique à l’acte II, scène 2, par le rejet du sang étranger et la haine des rois, avec les exemples de César, d’Antoine, de Caligula et de Néron.",
+     "Le conflit est surtout intérieur. Dans le monologue de l’acte IV, scène 4, Titus reconnaît que Rome se tait et que l’ordre de rompre vient de lui.",
+     "Le pouvoir isole. À l’acte III, scène 1, Titus peut faire et déposer les rois, mais il ne peut disposer de son cœur."
+    ]
+   },
+   {
+    "titre": "Axe 2 : une tragédie de la parole",
+    "arguments": [
+     "Chaque acte pose la même question : qui parlera ? Titus échoue à l’acte II, Antiochus parle à l’acte III, Titus à l’acte IV, Bérénice conclut à l’acte V.",
+     "Les silences sont mal interprétés. À l’acte II, scène 5, Bérénice attribue celui de Titus à la jalousie et se rassure à tort.",
+     "Le mot prononcé blesse. À l’acte IV, scène 5, Bérénice s’arrête sur la formule du départ définitif et en découvre le sens."
+    ]
+   },
+   {
+    "titre": "Axe 3 : une action simple, une émotion forte",
+    "arguments": [
+     "Racine revendique dans sa préface la simplicité des Anciens et l’art de faire quelque chose de rien. La pièce ne contient ni complot ni coup de force.",
+     "Les unités sont strictes : un cabinet entre deux appartements, une journée, une séparation.",
+     "La mort menace les trois héros à l’acte V, mais Bérénice l’écarte. L’émotion vient du renoncement, non du sang versé."
+    ]
+   }
+  ],
+  "sujets": [
+   "Racine écrit dans sa préface que la principale règle est de plaire et de toucher. En quoi Bérénice répond-elle à cette ambition ?",
+   "Peut-on dire que Bérénice est une tragédie du silence ?",
+   "Dans Bérénice, le personnage le plus fort est-il celui qui détient le pouvoir ?",
+   "La séparation des amants suffit-elle à faire une tragédie ?"
+  ],
+  "oeuvres_en_echo": [
+   "Phèdre de Racine (1677) : une passion avouée qui conduit cette fois à la mort.",
+   "Andromaque de Racine (1667) : une chaîne d’amours sans retour, plus violente que celle d’Antiochus, de Bérénice et de Titus.",
+   "Le Cid de Corneille (1637) : le choix entre l’amour et l’honneur, avec un espoir de mariage à la fin.",
+   "La Princesse de Clèves de Mme de Lafayette (1678) : une héroïne qui renonce à celui qu’elle aime.",
+   "Tite et Bérénice de Corneille (1670) : le même sujet traité la même année par le grand rival de Racine."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Où se déroule l’action ?",
+   "choix": [
+    "Au sénat",
+    "Dans un cabinet entre deux appartements",
+    "Dans un temple de Césarée",
+    "Sur le port d’Ostie"
+   ],
+   "bonne": 1,
+   "explication": "La liste des personnages précise que la scène est à Rome, dans un cabinet entre l’appartement de Titus et celui de Bérénice. Antiochus décrit ce lieu dès les premiers vers."
+  },
+  {
+   "q": "Depuis combien de temps Antiochus cache-t-il son amour ?",
+   "choix": [
+    "Huit jours",
+    "Un an",
+    "Trois ans",
+    "Cinq ans"
+   ],
+   "bonne": 3,
+   "explication": "Il le dit dans son monologue (I, 2) et le répète à Bérénice (I, 4). Trois ans est la durée de son séjour à Rome, selon Arsace (I, 3)."
+  },
+  {
+   "q": "De quel pays Bérénice est-elle reine ?",
+   "choix": [
+    "La Palestine",
+    "L’Égypte",
+    "La Comagène",
+    "La Cilicie"
+   ],
+   "bonne": 0,
+   "explication": "La liste des personnages la présente comme reine de Palestine. Antiochus est roi de Comagène et reçoit la Cilicie à l’acte III."
+  },
+  {
+   "q": "Pourquoi Titus ne peut-il pas épouser Bérénice ?",
+   "choix": [
+    "Il est déjà marié",
+    "Vespasien s’y oppose encore",
+    "Rome refuse une étrangère et une reine",
+    "Bérénice aime Antiochus"
+   ],
+   "bonne": 2,
+   "explication": "Paulin l’explique à l’acte II, scène 2 : la loi exclut le sang étranger, et Rome hait le nom de roi. Vespasien est mort depuis peu quand la pièce commence."
+  },
+  {
+   "q": "Comment Bérénice explique-t-elle le silence de Titus à la fin de l’acte II ?",
+   "choix": [
+    "Par la jalousie",
+    "Par la maladie",
+    "Par la guerre",
+    "Par la haine"
+   ],
+   "bonne": 0,
+   "explication": "Elle suppose qu’il a appris l’aveu d’Antiochus. Cette erreur lui permet de croire encore à son amour (II, 5)."
+  },
+  {
+   "q": "Qui apprend à Bérénice que Titus veut la quitter ?",
+   "choix": [
+    "Paulin",
+    "Phénice",
+    "Rutile",
+    "Antiochus"
+   ],
+   "bonne": 3,
+   "explication": "À l’acte III, scène 3, Antiochus cède à ses menaces et parle. Elle ne le croit pas et lui défend de reparaître devant elle."
+  },
+  {
+   "q": "Que fait Titus à l’acte IV, scène 4 ?",
+   "choix": [
+    "Il parle au sénat",
+    "Il s’interroge seul",
+    "Il écrit une lettre",
+    "Il renvoie Antiochus"
+   ],
+   "bonne": 1,
+   "explication": "C’est le grand monologue où il hésite une dernière fois entre l’amour et l’empire avant de se résoudre à rompre."
+  },
+  {
+   "q": "Que choisit Titus à la fin de l’acte IV ?",
+   "choix": [
+    "Aller d’abord recevoir le sénat",
+    "Courir auprès de Bérénice",
+    "Quitter Rome",
+    "Abandonner l’empire"
+   ],
+   "bonne": 0,
+   "explication": "Rutile annonce les tribuns, les consuls et le sénat. Titus dit ne pas pouvoir se défendre de ce devoir et envoie Antiochus chez la reine (IV, 8)."
+  },
+  {
+   "q": "Que découvre Titus en lisant la lettre de Bérénice ?",
+   "choix": [
+    "Qu’elle aime Antiochus",
+    "Qu’elle veut mourir",
+    "Qu’elle complote contre lui",
+    "Qu’elle a déjà quitté Rome"
+   ],
+   "bonne": 1,
+   "explication": "À l’acte V, scène 5, il comprend que le départ annoncé est un stratagème et qu’elle cherche à mourir."
+  },
+  {
+   "q": "Quelle menace Titus adresse-t-il à Bérénice à l’acte V, scène 6 ?",
+   "choix": [
+    "De l’emprisonner",
+    "De bannir Antiochus",
+    "De se tuer si elle veut mourir",
+    "De déclarer la guerre à la Palestine"
+   ],
+   "bonne": 2,
+   "explication": "Il évoque les Romains qui se sont donné la mort et la rend responsable de ses jours."
+  },
+  {
+   "q": "Comment se termine la pièce ?",
+   "choix": [
+    "Par un mariage",
+    "Par la mort de Bérénice",
+    "Par la mort d’Antiochus",
+    "Par la séparation des trois personnages"
+   ],
+   "bonne": 3,
+   "explication": "À l’acte V, scène 7, Bérénice décide de vivre et de partir, et demande à Antiochus de vivre loin d’elle. Personne ne meurt."
+  },
+  {
+   "q": "Quel personnage prononce le dernier mot ?",
+   "choix": [
+    "Titus",
+    "Antiochus",
+    "Bérénice",
+    "Paulin"
+   ],
+   "bonne": 1,
+   "explication": "Antiochus achève le dernier vers par un soupir, alors qu’il avait aussi prononcé la première réplique de la pièce."
+  }
+ ],
+ "contexte": {
+  "intro": "Bérénice est la cinquième tragédie de Racine, écrite au moment où il s’impose face à Corneille.",
+  "auteur": [
+   "Jean Racine naît en 1639 à La Ferté-Milon. Orphelin très jeune, il est élevé dans l’entourage de Port-Royal, où il reçoit une solide formation en grec et en latin. Il se tourne vers le théâtre dans les années 1660 et connaît un grand succès avec Andromaque en 1667. Suivent Les Plaideurs, sa seule comédie, puis Britannicus en 1669 et Bérénice en 1670.",
+   "Après Phèdre, en 1677, il devient historiographe de Louis XIV et s’éloigne de la scène. Il y revient pour deux pièces bibliques, Esther et Athalie, et meurt en 1699. L’épître qui ouvre Bérénice est adressée à Colbert, ministre du roi : Racine y rappelle que la tragédie a eu le bonheur de ne pas déplaire à Louis XIV."
+  ],
+  "epoque": [
+   "La pièce appartient au classicisme. Elle respecte les unités d’action, de temps et de lieu ainsi que la vraisemblance, que Racine défend dans sa préface : il juge peu croyable qu’une multitude d’événements arrive en un seul jour. Il se réclame des Anciens, Sophocle en tête, et d’une action soutenue par la violence des passions et l’élégance de l’expression.",
+   "Le sujet vient de l’Histoire. Racine cite Suétone, selon qui Titus renvoya Bérénice dès les premiers jours de son règne, malgré lui et malgré elle. Vespasien meurt en 79 et son fils lui succède ; il avait pris Jérusalem en 70, événement que la pièce rappelle à travers les récits du siège de Judée. Racine modifie la matière historique pour concentrer la rupture en une journée."
+  ],
+  "reception": [
+   "Bérénice est créée en novembre 1670 à l’Hôtel de Bourgogne, avec la Champmeslé dans le rôle de la reine. Quelques jours plus tard, la troupe de Molière joue Tite et Bérénice de Corneille, sur le même sujet. Racine l’emporte auprès du public. Il affirme dans sa préface que la trentième représentation a été aussi suivie que la première.",
+   "Des critiques lui reprochent une pièce trop peu chargée d’intrigue. L’abbé de Villars publie contre elle un texte moqueur, auquel la préface répond avec dureté. Racine y pose sa règle principale : plaire et toucher.",
+   "La pièce a marqué la littérature du XXe siècle. Louis Aragon fait d’un vers d’Antiochus, « Je demeurai longtemps errant dans Césarée », l’obsession du héros de son roman Aurélien (1944), dont l’héroïne s’appelle Bérénice. Françoise Sagan emprunte à la reine le titre de Dans un mois, dans un an (1957)."
+  ]
+ },
+ "faq_pages": {
+  "resume": [
+   {
+    "q": "Quel est le résumé court de Bérénice de Racine ?",
+    "r": "Titus, nouvel empereur de Rome, aime Bérénice, reine de Palestine, mais la loi romaine lui interdit de l’épouser. Il charge son ami Antiochus de lui annoncer la rupture, sans savoir qu’il l’aime aussi. Bérénice refuse d’y croire, affronte Titus et veut mourir. À la fin, sûre d’être aimée, elle accepte de vivre et quitte Rome."
+   },
+   {
+    "q": "Quel est le résumé de Bérénice acte par acte ?",
+    "r": "Acte I : Antiochus avoue son amour à Bérénice, qui croit épouser Titus. Acte II : Titus confie à Paulin qu’il va la quitter, mais n’ose pas le lui dire. Acte III : Antiochus annonce la rupture à la reine. Acte IV : Titus et Bérénice se font leurs adieux. Acte V : tous trois pensent à mourir, puis se séparent vivants."
+   },
+   {
+    "q": "Comment se finit Bérénice de Racine ?",
+    "r": "À l’acte V, scène 7, Antiochus révèle à Titus qu’il est son rival et veut mourir. Bérénice se lève, arrête les deux hommes et reconnaît que Titus l’aime toujours. Elle promet de vivre, quitte Rome et demande à Antiochus de vivre loin d’elle. Aucun personnage ne meurt."
+   }
+  ],
+  "resume-par-chapitre": [
+   {
+    "q": "Que se passe-t-il dans l’acte 1 de Bérénice ?",
+    "r": "Antiochus, roi de Comagène, veut quitter Rome parce qu’il croit que Titus va épouser Bérénice. Il hésite, puis avoue à la reine un amour caché depuis cinq ans. Elle se dit offensée et le laisse partir. Phénice rappelle que Rome refuse les reines étrangères, mais Bérénice, éblouie par la gloire de Titus, ne l’écoute pas."
+   },
+   {
+    "q": "Que se passe-t-il à l’acte 1, scène 2 de Bérénice ?",
+    "r": "C’est le monologue d’Antiochus. Il attend que Bérénice le reçoive et se demande s’il doit lui avouer son amour. Il pense partir sans rien dire, puis décide de parler : il n’espère plus rien, il ne risque donc rien. La scène apprend au spectateur le secret qu’il garde depuis cinq ans."
+   }
+  ],
+  "personnages": [
+   {
+    "q": "Qui sont les personnages principaux de Bérénice ?",
+    "r": "Ils sont trois : Titus, empereur de Rome, Bérénice, reine de Palestine, et Antiochus, roi de Comagène. Titus et Bérénice s’aiment ; Antiochus aime Bérénice sans être aimé. Chacun a un confident : Paulin pour Titus, Phénice pour Bérénice, Arsace pour Antiochus. Rutile, un Romain, sert de messager."
+   },
+   {
+    "q": "À quoi sert Antiochus dans Bérénice ?",
+    "r": "Antiochus ouvre et ferme la pièce. Son aveu, à l’acte I, fait entendre la plainte de l’absence avant celle de Bérénice. Il porte ensuite le message de rupture que Titus n’ose pas prononcer, puis ramène l’empereur vers la reine. Ses espoirs déçus relancent l’action, et son désir de mourir pousse Bérénice à choisir la vie."
+   }
+  ],
+  "themes-et-analyse": [
+   {
+    "q": "Que montre l’acte 4, scène 5 de Bérénice ?",
+    "r": "C’est la scène des adieux. Titus oppose le devoir de régner au désir de vivre. Bérénice lui répond en imaginant l’absence, « Dans un mois, dans un an », puis demande à rester à Rome sans l’épouser. Titus pleure, cède presque, puis invoque son serment d’empereur. La scène met face à face la raison d’État et la douleur."
+   },
+   {
+    "q": "Que montre l’acte 4, scène 4 de Bérénice ?",
+    "r": "Titus, seul, délibère avant d’annoncer la rupture. Il recule devant sa propre cruauté, imagine que Rome acceptera Bérénice, puis se reproche sa faiblesse. Le monologue montre que l’obstacle est en lui autant que dans la loi : personne ne lui ordonne de rompre, sinon l’idée qu’il se fait de son devoir."
+   }
+  ],
+  "citations": [
+   {
+    "q": "Quelle est la citation la plus connue de Bérénice ?",
+    "r": "Deux passages sont particulièrement célèbres. Antiochus dit à l’acte I, scène 4 : « Dans l’Orient désert quel devint mon ennui ! » Bérénice demande à l’acte IV, scène 5 : « Dans un mois, dans un an, comment souffrirons-nous, / Seigneur, que tant de mers me séparent de vous ». Les deux expriment la douleur de l’absence."
+   }
+  ],
+  "fiche-bac": [
+   {
+    "q": "Que retenir pour une fiche de lecture de Bérénice ?",
+    "r": "Retenez le genre, une tragédie en cinq actes et en vers créée en 1670, et l’intrigue : Titus renvoie Bérénice par devoir. Notez l’absence de mort, la simplicité de l’action défendue dans la préface et le trio amoureux. Apprenez quelques vers de l’acte I, scène 4, de l’acte IV, scène 5, et de l’acte V, scène 7."
+   }
+  ]
+ }
+}

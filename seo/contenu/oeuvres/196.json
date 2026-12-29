@@ -1,0 +1,987 @@
+{
+ "id": 196,
+ "titre_court": "Le Barbier de Séville",
+ "genre": "comédie en quatre actes et en prose",
+ "date": "1775 (création et publication)",
+ "reponse_directe": "Le Barbier de Séville est une comédie de Beaumarchais créée en 1775. À Séville, le comte Almaviva aime Rosine, que son vieux tuteur Bartholo tient enfermée et veut épouser le lendemain. Aidé par le barbier Figaro, son ancien valet, il s’introduit deux fois dans la maison sous un déguisement et épouse Rosine la nuit même.",
+ "resume_court": "Un grand seigneur se fait passer pour un pauvre étudiant, Lindor, afin d’être aimé sans son titre. Faux soldat ivre, puis faux maître de musique, il déjoue la surveillance d’un médecin jaloux qui compte jusqu’aux feuilles de papier de sa pupille. Le maître à chanter Basile se vend au plus offrant, une lettre mal expliquée manque de tout perdre, et le tuteur, parti chercher la garde, revient trop tard : le contrat de mariage est signé.",
+ "resume": [
+  "Au petit matin, dans une rue de Séville, le comte Almaviva attend sous une fenêtre grillée. Il a quitté Madrid et les plaisirs de la cour pour suivre Rosine, une jeune fille aperçue au Prado six mois plus tôt et à qui il n’a jamais parlé. Il rencontre Figaro, son ancien valet, qui a été apothicaire dans les haras, auteur sifflé à Madrid, puis barbier ambulant. Rosine paraît à la fenêtre avec son tuteur, le médecin Bartholo, et laisse tomber une chanson qui cache un billet : elle demande à l’inconnu son nom et ses intentions.",
+  "Figaro apprend au Comte que Rosine n’est pas mariée, comme on le croyait. Bartholo, chez qui il loge et dont il est le barbier, veut seulement l’épouser. Tous deux imaginent un plan : le Comte se présentera en soldat ivre muni d’un billet de logement. Bartholo sort alors en parlant tout seul, et ils découvrent que le mariage secret est prévu pour le lendemain. Le Comte chante sous la fenêtre et se dit Lindor, simple bachelier sans fortune. Rosine lui répond en chantant.",
+  "À l’acte II, dans la maison, Figaro a mis les domestiques hors d’état de surveiller en les droguant. Il parle de Lindor à Rosine, qui lui confie une lettre pour lui. Caché dans un cabinet, il entend Basile, maître à chanter de la jeune fille et complice du tuteur, annoncer que le comte Almaviva est en ville et conseiller de le calomnier. Bartholo, lui, a remarqué l’encre sur le doigt de Rosine et la feuille qui manque au cahier. Le Comte arrive déguisé en cavalier ivre, mais Bartholo est exempté de loger des soldats. Le faux Lindor réussit tout de même à glisser une lettre à Rosine. Quand le tuteur exige de la lire, elle la remplace par celle d’un cousin, feint un malaise et l’amène à lui demander pardon à genoux.",
+  "À l’acte III, le Comte revient sous le nom d’Alonzo, élève de Basile, qu’il prétend malade. Pour gagner la confiance de Bartholo, il doit lui remettre la lettre que Rosine a écrite à Lindor. Admis à donner la leçon de musique, il retrouve la jeune fille sous les yeux du tuteur, qui s’endort un instant. Figaro vient raser Bartholo et en profite pour voler la clef de la jalousie. Basile arrive alors en personne. Une bourse glissée dans sa main et le conseil répété d’aller se coucher le font repartir sans rien comprendre. Mais Bartholo surprend une phrase sur le déguisement et chasse les deux complices.",
+  "L’acte IV se passe la nuit, sous l’orage. Basile avoue qu’il ne connaît pas Alonzo ; Bartholo décide de se marier sur-le-champ, donne son passe-partout à Basile et l’envoie chercher le notaire. Puis il montre à Rosine sa lettre et lui fait croire que Lindor n’est que l’agent du comte Almaviva, qui se moque d’elle. Humiliée, elle promet d’épouser son tuteur et révèle le rendez-vous de minuit. Bartholo court chercher la garde.",
+  "Le Comte et Figaro entrent par la fenêtre. Rosine accable Lindor de reproches, mais il jette son manteau : Lindor et le comte Almaviva sont le même homme. L’échelle a été enlevée, la fuite est impossible. Basile entre à ce moment avec le notaire, qui apporte deux contrats. Le Comte fait signer le sien, et une seconde bourse décide Basile à servir de témoin. Quand Bartholo revient avec l’alcade, le mariage est conclu. Menacé de devoir rendre compte des biens de sa pupille, il cède et garde l’argent. Figaro tire la leçon : contre la jeunesse et l’amour, les précautions d’un vieillard sont inutiles."
+ ],
+ "chapitres": [
+  {
+   "titre": "Acte I, scène 1 — Le Comte sous la fenêtre",
+   "resume": "Seul dans une rue de Séville, le comte Almaviva regarde sa montre : il est trop tôt pour que la jeune fille qu’il guette paraisse derrière sa jalousie. Il imagine les moqueries des gens de la cour s’ils le voyaient, à cent lieues de Madrid, attendre une femme à qui il n’a jamais parlé. Mais il est las des conquêtes faciles et veut être aimé pour lui-même, d’où son déguisement. Un importun approche.",
+   "citation": "Il est si doux d’être aimé pour soi-même !"
+  },
+  {
+   "titre": "Acte I, scène 2 — Les retrouvailles avec Figaro",
+   "resume": "Figaro arrive en composant une chanson sur le vin et la paresse. Le Comte et lui se reconnaissent. L’ancien valet raconte sa vie : garçon apothicaire dans les haras d’Andalousie, renvoyé parce qu’il écrivait des vers, auteur dramatique sifflé à Madrid, victime de la jalousie des gens de lettres, il a pris son rasoir et parcouru l’Espagne avant de s’établir à Séville. Il se moque au passage des ministres et des maîtres. Le Comte lui demande de l’appeler Lindor et surveille la fenêtre pendant tout le récit.",
+   "citation": "Je me presse de rire de tout, de peur d’être obligé d’en pleurer."
+  },
+  {
+   "titre": "Acte I, scène 3 — La chanson tombée du balcon",
+   "resume": "La jalousie s’ouvre : Rosine et Bartholo se mettent à la fenêtre. Elle tient les couplets d’une comédie nouvelle, la Précaution inutile. Le tuteur s’emporte contre le siècle, ses drames, sa liberté de penser et son encyclopédie. Rosine laisse échapper le papier et envoie Bartholo le chercher ; pendant qu’il descend, elle fait signe au Comte de le ramasser. Le vieillard ne trouve rien, comprend trop tard sa sottise et referme la jalousie à clef.",
+   "citation": "est-ce un crime de tenter à sortir d’esclavage ?"
+  },
+  {
+   "titre": "Acte I, scène 4 — Le portrait de Bartholo et le plan",
+   "resume": "La chanson contenait un billet : Rosine demande à l’inconnu son nom, son état et ses intentions. Figaro détrompe le Comte, qui la croyait mariée : elle n’est que la pupille de Bartholo, avare, jaloux et détesté. Par chance, Figaro est à la fois son locataire, son barbier, son chirurgien et son apothicaire. Il propose une ruse : le Comte se présentera en cavalier ivre avec un billet de logement. Tous deux répètent aussitôt le rôle de l’ivrogne.",
+   "citation": "C’est un beau gros, court, jeune vieillard, gris-pommelé, rusé, rasé, blasé, qui guette, et furète, et gronde, et geint tout à la fois."
+  },
+  {
+   "titre": "Acte I, scène 5 — Bartholo se trahit",
+   "resume": "Bartholo sort de chez lui et donne l’ordre de ne laisser entrer personne. Il se reproche d’être descendu chercher la chanson et s’inquiète de ne pas voir Basile, qui devait tout préparer pour un mariage secret fixé au lendemain. Cachés, le Comte et Figaro entendent ce monologue : en croyant parler à lui seul, le tuteur vient de livrer son projet à ses adversaires.",
+   "citation": "Il devait tout arranger pour que mon mariage se fît secrètement demain"
+  },
+  {
+   "titre": "Acte I, scène 6 — La chanson de Lindor",
+   "resume": "Le délai est court : Bartholo épouse Rosine le lendemain. Figaro décrit Basile, musicien pauvre et avide d’argent. Rosine étant derrière sa jalousie, il pousse son maître à chanter. Le Comte improvise trois couplets où il se présente comme Lindor, simple bachelier sans fortune. Elle commence une réponse chantée, puis sa fenêtre se ferme avec bruit. Le Comte jure qu’elle sera sa femme. Figaro entre chez Bartholo pour préparer le terrain et réclame de l’or.",
+   "citation": "De l’or, mon Dieu, de l’or ! c’est le nerf de l’intrigue."
+  },
+  {
+   "titre": "Acte II, scène 1 — Rosine écrit en cachette",
+   "resume": "L’action passe dans l’appartement de Rosine. Seule, un bougeoir à la main, elle profite de l’absence des domestiques pour écrire à Lindor. Elle se plaint d’une surveillance qui devine ses moindres intentions. Elle cachette sa lettre sans savoir comment l’envoyer, mais elle a vu le jeune homme parler longtemps avec Figaro, qui lui a déjà montré de la pitié, et elle aimerait l’entretenir un moment.",
+   "citation": "mais je ne puis dire un mot ni faire un pas, dont il ne devine sur-le-champ l’intention"
+  },
+  {
+   "titre": "Acte II, scène 2 — Figaro messager de l’amour",
+   "resume": "Figaro, introduit dans la maison, présente Lindor comme un jeune parent sans fortune qui n’a qu’un défaut, celui d’être amoureux. Rosine brûle de savoir de qui. Il fait durer le portrait de la bien-aimée avant de la désigner : la pupille de Bartholo. Émue, elle hésite entre la prudence et l’élan, puis lui remet la lettre déjà écrite, en jurant que c’est par pure amitié. Bartholo approche, et Figaro se cache dans le cabinet du clavecin.",
+   "citation": "quand on cède à la peur du mal, on ressent déjà le mal de la peur."
+  },
+  {
+   "titre": "Acte II, scène 3 — Un court instant d’inquiétude",
+   "resume": "Restée seule, Rosine tremble tant que Figaro n’est pas dehors. Elle se félicite de sa bonté, en feignant toujours de croire à sa parenté avec Lindor. Entendant venir celui qu’elle appelle son tyran, elle souffle la bougie, s’assied et prend sa broderie : la jeune fille sage que le tuteur va trouver est déjà un rôle de comédie.",
+   "citation": "Ah ! voilà mon tyran ; reprenons mon ouvrage."
+  },
+  {
+   "titre": "Acte II, scène 4 — Bartholo furieux contre Figaro",
+   "resume": "Bartholo découvre que le barbier a mis sa maison hors de combat : narcotique à l’Éveillé, sternutatoire à la Jeunesse, saignée à Marceline, cataplasme sur les yeux de la mule aveugle. Il revient sur la chanson disparue et annonce qu’il va faire sceller la grille. Rosine réplique qu’il ferait mieux de murer les fenêtres. Poussée à bout par ses soupçons, elle avoue avoir reçu Figaro et l’avoir trouvé fort aimable.",
+   "citation": "murez les fenêtres tout d’un coup : d’une prison à un cachot, la différence est si peu de chose !"
+  },
+  {
+   "titre": "Acte II, scène 5 — La colère du maître",
+   "resume": "Resté seul après l’aveu de Rosine, Bartholo éclate contre ses domestiques, qui ont laissé entrer le barbier. Il appelle à grands cris la Jeunesse et l’Éveillé. Cette scène, réduite à une seule réplique de fureur, sert de passage : elle fait attendre l’arrivée des deux valets, dont le spectateur connaît déjà l’état depuis que Bartholo a énuméré les remèdes de Figaro.",
+   "citation": "La Jeunesse ! l’Éveillé ! l’Éveillé maudit !"
+  },
+  {
+   "titre": "Acte II, scène 6 — L’Éveillé bâille",
+   "resume": "L’Éveillé, qui porte bien mal son nom, arrive à moitié endormi. Bartholo lui demande où il était quand le barbier est entré. Le garçon répond entre deux bâillements : Figaro l’a trouvé malade, et il s’est senti des douleurs dans tous les membres rien qu’en l’écoutant parler. Le maître le contrefait et s’indigne qu’on drogue ses gens sans son ordonnance de médecin.",
+   "citation": "Droguer ce petit garçon sans mon ordonnance !"
+  },
+  {
+   "titre": "Acte II, scène 7 — La Jeunesse éternue",
+   "resume": "Le vieux valet la Jeunesse rejoint l’Éveillé, courbé sur sa canne et secoué d’éternuements. L’un éternue, l’autre bâille, et Bartholo n’obtient aucune réponse claire. Quand la Jeunesse invoque la justice, le maître s’emporte : son autorité lui donne toujours raison, même contre la vérité. Les deux valets se plaignent de leur service, que seule la présence de Rosine rend supportable. Bartholo devine que Figaro cherche aussi à effacer sa dette de cent écus.",
+   "citation": "Je suis votre maître, moi, pour avoir toujours raison."
+  },
+  {
+   "titre": "Acte II, scène 8 — La tirade de la calomnie",
+   "resume": "Basile apporte une mauvaise nouvelle : le comte Almaviva, qui faisait chercher Rosine dans tout Madrid, est à Séville et sort déguisé. Pour s’en débarrasser, il propose la calomnie et décrit, avec des termes de musique, la rumeur qui naît, circule et éclate. Bartholo préfère avancer le mariage. Basile lui reproche d’avoir été avare et obtient de l’argent. Tout sera prêt pour le lendemain. Figaro, caché dans le cabinet, a tout entendu.",
+   "citation": "Le mal est fait, il germe, il rampe, il chemine"
+  },
+  {
+   "titre": "Acte II, scène 9 — Figaro juge Basile",
+   "resume": "Figaro sort du cabinet pendant que Bartholo ferme la porte de la rue derrière Basile. Il se promet de la rouvrir au Comte en partant. Il juge le maître à chanter : un coquin, mais trop sot et trop obscur pour nuire. Selon lui, la calomnie n’a de force que si son auteur possède un nom, une famille, un rang ; personne ne croirait un Basile.",
+   "citation": "Mais un Basile ! il médirait qu’on ne le croirait pas."
+  },
+  {
+   "titre": "Acte II, scène 10 — Rosine apprend le mariage",
+   "resume": "Rosine retrouve Figaro, qu’elle croyait parti. Il lui avoue sans honte qu’il a écouté la conversation du tuteur et du maître à chanter, et lui révèle que Bartholo compte l’épouser dès le lendemain. Elle s’effraie ; il promet d’occuper si bien le vieillard qu’il n’aura plus le temps d’y penser. Bartholo revient, et le barbier s’enfuit par le petit escalier.",
+   "citation": "Apprenez que votre tuteur se dispose à vous épouser demain."
+  },
+  {
+   "titre": "Acte II, scène 11 — L’interrogatoire",
+   "resume": "Bartholo soupçonne Rosine d’avoir écrit et mène une enquête de policier. Il relève l’encre sur son doigt, compte les feuilles du cahier, où il en manque une, et examine la plume noircie. Elle a réponse à tout : une brûlure trempée dans l’encre, un cornet de bonbons pour la petite Figaro, une fleur redessinée sur une broderie. Il n’en croit rien, démonte l’une après l’autre ces excuses et promet de l’enfermer à double tour quand il sortira.",
+   "citation": "Mais le bout du doigt reste noir, la plume est tachée, le papier manque ; on ne saurait penser à tout."
+  },
+  {
+   "titre": "Acte II, scène 12 — L’entrée du faux soldat",
+   "resume": "Le Comte entre en uniforme de cavalier, chantant et titubant. Il fait semblant de ne pas distinguer Rosine du docteur et déforme le nom de Bartholo en Balordo, puis en Barque-à-l’eau. Il en profite pour souffler à la jeune fille qu’il est Lindor et lui montrer une lettre. Bartholo veut qu’elle rentre chez elle. Elle voudrait rester, sous prétexte qu’une femme en impose à un homme ivre.",
+   "citation": "Balordo, Barque-à-l’eau, je m’en moque comme de ça."
+  },
+  {
+   "titre": "Acte II, scène 13 — La satire du médecin",
+   "resume": "Resté face à Bartholo, le Comte chante un portrait moqueur en guise de signalement : tête chauve, épaule de travers, voix grondeuse. Il se dit médecin des chevaux du régiment, donc confrère du docteur. Bartholo défend la dignité de son art ; chaque phrase lui revient sous forme d’épigramme, et la médecine passe pour l’art de couvrir de terre ses erreurs. La dispute monte et le faux ivrogne feint la colère.",
+   "citation": "Et dont la terre s’empresse de couvrir les bévues."
+  },
+  {
+   "titre": "Acte II, scène 14 — La lettre et le mouchoir",
+   "resume": "Rosine revient calmer les deux hommes. Le Comte présente son billet de logement, mais Bartholo possède un brevet d’exemption : la ruse échoue. Pendant que le docteur cherche le document, les amants conviennent d’un moyen de se passer la lettre. Le Comte mime une bataille, Rosine tire son mouchoir, il laisse tomber le papier. Bartholo se baisse, le soldat le devance et rend le billet à la jeune fille comme s’il venait de sa poche, puis il s’en va.",
+   "citation": "N’êtes-vous pas médecin ? vous faites tant de choses pour elle, qu’elle n’a rien à vous refuser."
+  },
+  {
+   "titre": "Acte II, scène 15 — La lettre échangée",
+   "resume": "Bartholo feint la douceur pour voir le papier. Rosine prétend que c’est la lettre de son cousin l’officier, s’indigne qu’on ouvre son courrier et menace de fuir. Pendant qu’il ferme la porte, elle remplace le billet du Comte par celui du cousin, puis simule un évanouissement. Il lit la lettre en cachette, se croit injuste et demande pardon à genoux. Elle la lui offre alors ; il refuse de la lire, pour prouver sa confiance.",
+   "citation": "Du droit le plus universellement reconnu, celui du plus fort."
+  },
+  {
+   "titre": "Acte II, scène 16 — Une lecture trop tardive",
+   "resume": "Seule, Rosine lit enfin la lettre de Lindor. Il lui conseillait d’entretenir une querelle ouverte avec son tuteur ; elle vient justement de se réconcilier avec lui et regrette d’avoir laissé passer l’occasion. Elle s’avoue peu habituée à dissimuler, car elle a rougi en recevant le papier. Mais elle rejette la faute sur Bartholo : l’injustice apprend la ruse aux plus innocentes.",
+   "citation": "Mais un homme injuste parviendrait à faire une rusée de l’innocence même."
+  },
+  {
+   "titre": "Acte III, scène 1 — Bartholo désolé",
+   "resume": "Bartholo se lamente seul. Rosine, qu’il croyait apaisée, refuse maintenant de prendre sa leçon avec Basile, parce qu’elle sait que celui-ci s’occupe du mariage. Le spectateur comprend qu’elle suit le conseil de la lettre. Le tuteur constate qu’avec les femmes un seul oubli suffit à tout gâcher. On frappe deux fois à la porte, et il va ouvrir.",
+   "citation": "Faites tout au monde pour plaire aux femmes"
+  },
+  {
+   "titre": "Acte III, scène 2 — Le faux maître de musique",
+   "resume": "Le Comte se présente en bachelier sous le nom d’Alonzo, élève de Basile, qu’il dit souffrant. Bartholo se méfie et veut aller voir le malade. Pour ne pas être chassé, le Comte improvise : il annonce que Rosine a écrit au comte Almaviva et remet la lettre qu’il a reçue d’elle. Il propose de la faire passer pour un trophée cédé à une autre femme. Séduit par cette calomnie digne de Basile, le tuteur lui demande de remplacer le professeur.",
+   "citation": "Vous avez plus l’air d’un amant déguisé que d’un ami officieux."
+  },
+  {
+   "titre": "Acte III, scène 3 — Le Comte reprend son souffle",
+   "resume": "Seul un instant, le Comte mesure le danger auquel il vient d’échapper : sans l’idée subite de la lettre, il était mis à la porte. Il reconnaît qu’il ment mal devant un homme aussi soupçonneux et que Figaro avait raison sur son compte. Il entend une dispute, craint que Rosine refuse de venir, puis se cache dans le cabinet quand elle approche.",
+   "citation": "Ouf ! que ce diable d’homme est rude à manier !"
+  },
+  {
+   "titre": "Acte III, scène 4 — La leçon de musique",
+   "resume": "Rosine arrive décidée à renvoyer le maître, reconnaît Lindor et pousse un cri, qu’elle explique par une entorse. Elle accepte alors la leçon, mais Bartholo veut y assister. Elle chante un air de la Précaution inutile où une bergère retrouve son Lindor. Le tuteur s’endort, le Comte couvre la main de Rosine de baisers ; dès que la musique s’affaiblit, le vieillard se réveille. Il se plaint des airs modernes et danse sur une vieille chanson de son temps.",
+   "citation": "comme un esclave enfermé depuis longtemps goûte, avec plus de plaisir, le charme de la liberté qui vient de lui être offerte."
+  },
+  {
+   "titre": "Acte III, scène 5 — Figaro tient tête au docteur",
+   "resume": "Figaro surprend Bartholo en train de danser et l’imite dans son dos. Le docteur lui reproche les domestiques drogués, la mule, les cent écus impayés, puis tente de le prendre en défaut avec les bonbons de la petite Figaro ; Rosine sauve la situation. Le barbier répond à chaque attaque par une pirouette. Il vient raser son client, qui exige de l’être sur place pour surveiller la leçon, puis part lui-même chercher le nécessaire avec ses clefs.",
+   "citation": "les hommes n’ayant guère à choisir qu’entre la sottise et la folie, où je ne vois pas de profit, je veux au moins du plaisir"
+  },
+  {
+   "titre": "Acte III, scène 6 — La clef convoitée",
+   "resume": "Bartholo sorti, Figaro regrette d’avoir manqué le trousseau que le docteur allait lui confier. Il demande à Rosine si la clef de la jalousie s’y trouve ; elle lui apprend que c’est la plus neuve de toutes. En deux répliques, la scène révèle au spectateur le but réel de la visite du barbier : il ne vient pas raser, il vient ouvrir la fenêtre par laquelle les amants pourront se rejoindre.",
+   "citation": "C’est la plus neuve de toutes."
+  },
+  {
+   "titre": "Acte III, scène 7 — Le trousseau dans la main de Figaro",
+   "resume": "Bartholo revient sur ses pas : il a jugé imprudent de laisser le barbier avec Rosine. Il lui donne donc son trousseau et l’envoie dans son cabinet, en lui recommandant de ne toucher à rien. Figaro s’éloigne en se félicitant de l’aide du ciel. La précaution du tuteur produit l’effet contraire de celui qu’il cherche, comme tout au long de la pièce.",
+   "citation": "Voyez comme le ciel protège l’innocence !"
+  },
+  {
+   "titre": "Acte III, scène 8 — Un bruit de vaisselle cassée",
+   "resume": "Bartholo confie au faux Alonzo que Figaro a porté la lettre au Comte, et se croit prudent de l’avoir éloigné. Le Comte approuve avec sérieux. Rosine se plaint de leurs messes basses et réclame sa leçon. Soudain, un fracas de vaisselle retentit : le docteur craint pour son nécessaire à barbe et court voir les dégâts, laissant les amants seuls, comme Figaro l’avait voulu.",
+   "citation": "Le cruel barbier aura tout laissé tomber dans l’escalier"
+  },
+  {
+   "titre": "Acte III, scène 9 — Un moment volé",
+   "resume": "Pendant l’absence du tuteur, le Comte demande à Rosine un entretien pour le soir même, afin de la soustraire au mariage. Il peut monter jusqu’à sa jalousie. Il commence à lui expliquer ce qu’il a fait de sa lettre, mais il est interrompu avant d’avoir fini. Cet aveu coupé est décisif : c’est parce qu’elle ignore l’usage fait de sa lettre que Rosine croira Bartholo à l’acte IV.",
+   "citation": "Je puis monter à votre jalousie"
+  },
+  {
+   "titre": "Acte III, scène 10 — La clef volée",
+   "resume": "Bartholo revient furieux : tout son nécessaire est en morceaux. Figaro minimise l’accident, l’attribue à l’obscurité de l’escalier et raconte qu’il a accroché une clef en montant. En même temps, il montre au Comte celle de la jalousie, détachée du trousseau. Le docteur se moque de sa maladresse sans comprendre que le barbier parle d’un vol réussi.",
+   "citation": "Ma foi, monsieur, cherchez-en un plus subtil."
+  },
+  {
+   "titre": "Acte III, scène 11 — Basile, allez vous coucher",
+   "resume": "Le vrai Basile entre, et tout peut s’écrouler. Bartholo s’inquiète de sa santé et lui parle de son élève Alonzo, qu’il n’a jamais vu. Chacun, y compris le tuteur, lui ordonne de se taire, si bien qu’il ne sait plus qui l’on trompe. Le Comte lui glisse une bourse, et tous lui répètent qu’il est malade et doit aller se coucher. Il s’en va sous les bonsoirs, étonné mais payé.",
+   "citation": "Qui diable est-ce donc qu’on trompe ici ? Tout le monde est dans le secret !"
+  },
+  {
+   "titre": "Acte III, scène 12 — Le mot de trop",
+   "resume": "Figaro commence enfin à raser Bartholo et feint d’avoir quelque chose dans l’œil pour l’empêcher de voir. Le Comte annonce à Rosine qu’il a la clef et viendra à minuit. Il tente encore de lui parler de la lettre et regrette son déguisement inutile. Bartholo, qui s’est glissé derrière eux, l’entend et éclate. Rosine déclare tout haut qu’elle donnera sa main à celui qui la tirera de cette prison.",
+   "citation": "je donnerai mon cœur et ma main à celui qui pourra m’arracher de cette horrible prison"
+  },
+  {
+   "titre": "Acte III, scène 13 — Il est fou",
+   "resume": "Démasqués, le Comte et Figaro retournent la situation. Au tuteur qui suffoque de colère et parle de les avoir pris sur le fait, ils répondent par la pitié : une jeune femme et un grand âge troublent la tête d’un vieillard. Ils se retirent en répétant qu’il a perdu la raison. Bartholo garde le terrain, mais ses adversaires emportent la clef.",
+   "citation": "Oui, une jeune femme, et un grand âge, voilà ce qui trouble la tête d’un vieillard."
+  },
+  {
+   "titre": "Acte III, scène 14 — Bartholo appelle au secours",
+   "resume": "Seul, Bartholo poursuit de ses injures les deux complices et s’étrangle à l’idée qu’on l’ait traité de fou. Il veut faire chercher Basile, seul capable de lui expliquer ce qui s’est passé, puis se souvient que ses valets sont tous malades. Il en est réduit à appeler un voisin. Pendant l’entracte, la scène s’obscurcit et l’orchestre fait entendre un orage.",
+   "citation": "il y a de quoi perdre l’esprit !"
+  },
+  {
+   "titre": "Acte IV, scène 1 — Le mariage avancé",
+   "resume": "De nuit, une lanterne à la main, Basile avoue qu’il ne connaît pas Alonzo et soupçonne, à la richesse de la bourse, que c’était le Comte. Il conseille de ne pas épouser une femme dont on n’est pas aimé, mais Bartholo s’obstine et veut conclure la nuit même. Le notaire est retenu chez Figaro pour un prétendu mariage de nièce : le tuteur flaire le complot. Il donne son passe-partout à Basile pour ramener le notaire au plus vite.",
+   "citation": "une bourse d’or me paraît toujours un argument sans réplique."
+  },
+  {
+   "titre": "Acte IV, scène 2 — L’attente de Rosine",
+   "resume": "Rosine sort de sa chambre dans l’obscurité. Minuit est passé et Lindor n’est pas venu, alors que l’orage vide les rues et aurait dû le favoriser. Un premier doute apparaît : et s’il l’avait trompée ? Elle entend du bruit, reconnaît son tuteur et veut rentrer. Cette courte inquiétude la prépare à croire le mensonge que Bartholo va lui faire dans la scène suivante.",
+   "citation": "Ah ! Lindor ! si vous m’aviez trompée !"
+  },
+  {
+   "titre": "Acte IV, scène 3 — Le piège de la lettre",
+   "resume": "Bartholo montre à Rosine la lettre qu’elle a écrite et affirme la tenir d’une femme à qui le comte Almaviva l’a sacrifiée. Lindor ne serait que l’agent de ce séducteur. Comme elle ignore que les deux hommes n’en font qu’un, elle se croit vendue. Par dépit, elle accepte d’épouser son tuteur et révèle le rendez-vous de minuit. Il l’envoie s’enfermer chez Marceline et part chercher main-forte pour faire arrêter l’intrus comme voleur.",
+   "citation": "je la tiens d’une femme à qui il l’a sacrifiée."
+  },
+  {
+   "titre": "Acte IV, scène 4 — Le désespoir de Rosine",
+   "resume": "Seule, Rosine pleure. Au lieu d’aller s’enfermer chez Marceline, elle décide de rester et de feindre devant Lindor, pour le voir une dernière fois dans toute sa bassesse. Mais son monologue la contredit : elle évoque son air noble, sa voix tendre, et sent qu’elle aura besoin de courage pour le mépriser. La jalousie s’ouvre, et elle se sauve.",
+   "citation": "Figure noble ! air doux ! une voix si tendre !"
+  },
+  {
+   "titre": "Acte IV, scène 5 — L’entrée par la fenêtre",
+   "resume": "Le Comte et Figaro, trempés par l’orage, sautent dans la chambre. L’un trouve la nuit superbe, l’autre se plaint de son sort de confident. Le Comte craint surtout que Rosine refuse de quitter aussitôt la maison pour l’épouser chez Figaro, où attend le notaire. Le barbier le rassure : l’amour, la haine et la crainte travaillent pour lui, et il pourra enfin révéler son nom.",
+   "citation": "Nous voici enfin arrivés, malgré la pluie, la foudre et les éclairs."
+  },
+  {
+   "titre": "Acte IV, scène 6 — Lindor devient Almaviva",
+   "resume": "Rosine laisse d’abord Lindor protester de son amour, puis l’accuse de l’avoir vendue au comte Almaviva et lui montre la lettre. Il exulte, car cette colère prouve qu’elle l’aimait pauvre. Il jette son manteau, paraît en habit magnifique et se nomme. Elle s’évanouit de joie, puis avoue qu’elle a tout révélé à Bartholo. L’échelle a disparu, on ouvre la porte de la rue. Rosine demande pourtant grâce pour son tuteur.",
+   "citation": "je suis le comte Almaviva, qui meurt d’amour, et vous cherche en vain depuis six mois."
+  },
+  {
+   "titre": "Acte IV, scène 7 — Le contrat signé",
+   "resume": "Ce ne sont pas les gardes qui entrent, mais Basile avec le notaire. Celui-ci a deux contrats, l’un pour le Comte, l’autre pour Bartholo, et croit que deux sœurs portent le même prénom. Le Comte fait signer le sien sur place et demande à Basile de servir de second témoin. Le maître à chanter hésite, reçoit une bourse, la pèse et signe.",
+   "citation": "quand j’ai donné ma parole une fois, il faut des motifs d’un grand poids"
+  },
+  {
+   "titre": "Acte IV, scène 8 — La Précaution inutile",
+   "resume": "Bartholo revient avec un alcade et des gardes, et saisit au collet son propre notaire. Figaro nomme le comte Almaviva, et Rosine confirme qu’elle s’est donnée librement à lui. Le tuteur invoque son autorité et la minorité de sa pupille ; l’alcade lui rappelle qu’il devra rendre compte des biens de Rosine. Le Comte lui abandonne l’argent, et il signe. Il s’accuse d’avoir manqué de soins ; Figaro corrige : il a manqué de sens.",
+   "citation": "quand la jeunesse et l’amour sont d’accord pour tromper un vieillard, tout ce qu’il fait pour l’empêcher peut bien s’appeler à bon droit la Précaution inutile."
+  }
+ ],
+ "personnages_intro": "La pièce compte peu de rôles : deux amants, un barbier qui les aide, un tuteur qui les sépare et un maître de musique qui se vend. Autour d’eux passent deux valets malades, un notaire et un homme de justice. Les noms suivent l’orthographe de l’édition Promet, qui écrit Basile.",
+ "personnages": [
+  {
+   "nom": "Figaro",
+   "role": "barbier de Séville, ancien valet du Comte",
+   "description": "Figaro entre en scène une guitare sur le dos, en train d’écrire une chanson. Il a été valet du Comte, apothicaire dans les haras, auteur sifflé à Madrid, avant de vivre de son rasoir. Ce passé explique son mélange de gaieté et d’amertume : il rit de tout pour ne pas en pleurer. Locataire, barbier, chirurgien et apothicaire de Bartholo, à qui il doit cent écus, il a ses entrées partout. C’est lui qui drogue les valets, transmet la lettre, vole la clef de la jalousie et fournit le notaire. Il sert le Comte par intérêt autant que par amitié et ne le cache pas. Il parle aux grands sans baisser les yeux : ses répliques sur les maîtres et les ministres font entendre une critique sociale que Le Mariage de Figaro rendra plus vive. Il a aussi ses limites, puisque son plan du billet de logement échoue et que le Comte doit souvent improviser sans lui.",
+   "citation": "Je me presse de rire de tout, de peur d’être obligé d’en pleurer.",
+   "citation_source": "acte I, scène 2"
+  },
+  {
+   "nom": "Le Comte",
+   "role": "comte Almaviva, grand d’Espagne, amant de Rosine",
+   "description": "Jeune, riche et noble, le comte Almaviva s’est lassé des conquêtes que son rang lui procure. Il a vu Rosine au Prado, à Madrid, et l’a suivie jusqu’à Séville. Comme il veut être aimé pour lui-même, il se fait appeler Lindor et se dit simple bachelier. Au fil des actes, il devient cavalier ivre, puis Alonzo, maître de musique, avant de paraître en habit magnifique au dernier acte : la pièce suit ses costumes. Il a du sang-froid et de l’invention, mais aussi des imprudences. C’est lui qui livre à Bartholo la lettre de Rosine, et cet expédient manque de tout ruiner. L’or lui ouvre les consciences, surtout celle de Basile. À la fin, il se place sous la protection des lois et se montre généreux avec le vaincu. Le lecteur du Mariage de Figaro le retrouvera mari infidèle, ce qui donne à ses serments une saveur ironique.",
+   "citation": "Il est si doux d’être aimé pour soi-même !",
+   "citation_source": "acte I, scène 1"
+  },
+  {
+   "nom": "Rosine",
+   "role": "pupille de Bartholo, jeune fille noble et orpheline",
+   "description": "Rosine est d’un sang noble, orpheline, et vit enfermée chez son tuteur, qui veut l’épouser. Elle n’attend pas qu’on la délivre : c’est elle qui lance l’intrigue en laissant tomber de sa fenêtre un billet caché dans une chanson. Surveillée jusque dans l’encre de ses doigts, elle ment avec aplomb, échange deux lettres sous les yeux du docteur et feint l’évanouissement. Elle juge pourtant cette ruse avec lucidité et en rend responsable celui qui la persécute. Sa colère contre Bartholo est directe : elle parle de prison, d’esclavage, d’autorité usurpée. Elle est aussi vulnérable. Quand son tuteur lui fait croire que Lindor l’a trahie, elle promet par dépit de l’épouser et livre le secret du rendez-vous. Elle aime un homme qu’elle croit pauvre, et c’est cette preuve que le Comte cherchait. Victorieuse, elle demande grâce pour son tuteur.",
+   "citation": "Mais un homme injuste parviendrait à faire une rusée de l’innocence même.",
+   "citation_source": "acte II, scène 16"
+  },
+  {
+   "nom": "Bartholo",
+   "role": "médecin, tuteur de Rosine",
+   "description": "Bartholo est le barbon de la comédie : vieux, jaloux, avare, il veut épouser sa pupille contre son gré. Beaumarchais en fait pourtant un adversaire redoutable. Il repère l’encre, compte les feuilles, devine presque toutes les ruses et ne se laisse pas prendre au billet de logement. Ennemi des nouveautés, il déteste les drames, l’encyclopédie et la liberté de penser. Avec ses valets, il érige sa volonté en vérité. Avec Rosine, il passe de la menace aux mots doux, et ses diminutifs le rendent ridicule autant que sa danse de vieillard. Ses précautions se retournent contre lui : il donne lui-même les clefs à Figaro, le passe-partout à Basile, et enlève l’échelle qui aurait permis aux amants de s’enfuir avant d’être mariés. Sa douleur finale n’est pas feinte ; il se défend d’avoir agi pour l’argent, qu’il garde tout de même.",
+   "citation": "Je suis votre maître, moi, pour avoir toujours raison.",
+   "citation_source": "acte II, scène 7"
+  },
+  {
+   "nom": "Basile",
+   "role": "don Basile, organiste, maître à chanter de Rosine",
+   "description": "Don Basile enseigne la musique à Rosine et arrange en secret son mariage avec Bartholo. Vêtu d’une soutanelle et d’un long manteau noir, il parle latin et déguise sa bassesse en doctrine. Sa grande arme est la calomnie, dont il compose à l’acte II un éloge en forme de morceau de musique. Son seul maître est l’argent : il fait payer Bartholo, accepte une bourse du Comte sans comprendre pourquoi à l’acte III, puis une autre pour signer le contrat à l’acte IV. Il transforme même les proverbes pour justifier ce qu’il garde. Beaumarchais le rend comique autant qu’inquiétant : dans la scène où chacun l’envoie se coucher, le spécialiste de la tromperie est le seul à ne pas savoir qui est trompé. Figaro le tient pour un coquin trop sot pour être dangereux.",
+   "citation": "La calomnie, docteur, la calomnie ! Il faut toujours en venir là.",
+   "citation_source": "acte IV, scène 1"
+  },
+  {
+   "nom": "La Jeunesse",
+   "role": "vieux domestique de Bartholo",
+   "description": "Son nom est une plaisanterie : la Jeunesse est un vieillard qui marche avec une canne en guise de béquille. Figaro lui a donné un sternutatoire, une poudre qui fait éternuer, pour l’empêcher de surveiller la porte. Il paraît dans une seule scène, l’acte II, scène 7, mais il y prononce entre deux éternuements un mot important, celui de justice, que son maître balaie aussitôt. Il se plaint d’un service terrible et dit que la présence de Rosine est la seule raison de rester dans la maison.",
+   "citation": "Mais, pardi, quand une chose est vraie…",
+   "citation_source": "acte II, scène 7"
+  },
+  {
+   "nom": "L’Éveillé",
+   "role": "autre valet de Bartholo, garçon niais et endormi",
+   "description": "L’Éveillé porte lui aussi un nom contraire à sa nature : la liste des personnages le dit niais et endormi, et le narcotique de Figaro n’arrange rien. À l’acte II, scènes 6 et 7, il répond à Bartholo en bâillant, avoue avoir vu le barbier et ne comprend pas qu’on s’en inquiète. Il pleure d’être traité comme un misérable. Avec la Jeunesse, il forme un duo de farce fondé sur le corps : l’un bâille, l’autre éternue, et le maître les contrefait tous les deux.",
+   "citation": "Est-ce que c’est quelqu’un donc, monsieur Figaro ?",
+   "citation_source": "acte II, scène 7"
+  },
+  {
+   "nom": "Marceline",
+   "role": "domestique de la maison, toujours absente de la scène",
+   "description": "Marceline ne paraît jamais. On sait par Rosine qu’elle est malade et par Bartholo que Figaro l’a saignée au pied, ce qui l’éloigne de la surveillance. Sa chambre doit servir de refuge à Rosine à l’acte IV. Dans la Lettre modérée placée avant la pièce, Beaumarchais s’amuse à la présenter comme la gouvernante du docteur et la mère de Figaro, dont Bartholo serait le père. Cette plaisanterie deviendra une scène de reconnaissance dans Le Mariage de Figaro, où Marceline a cette fois un vrai rôle.",
+   "citation": "Marceline est malade ; tous les gens sont occupés",
+   "citation_source": "acte II, scène 1, Rosine"
+  },
+  {
+   "nom": "Le Notaire",
+   "role": "homme de loi chargé des deux contrats",
+   "description": "Le notaire arrive à l’acte IV, scène 7, avec Basile. Il apporte deux contrats de mariage, l’un au nom du Comte, l’autre au nom de Bartholo, et comme la mariée s’appelle Rosine dans les deux, il imagine deux sœurs du même prénom. Bartholo le prend à la gorge en le confondant avec un voleur. Ce personnage naïf est pourtant décisif : c’est lui qui rend le mariage valable. Jusqu’à la dernière page, il continue de chercher la seconde demoiselle.",
+   "citation": "Les demoiselles apparemment sont deux sœurs qui portent le même nom.",
+   "citation_source": "acte IV, scène 7"
+  },
+  {
+   "nom": "L’Alcade",
+   "role": "homme de justice, avec une longue baguette blanche",
+   "description": "L’alcade, magistrat espagnol, est amené par Bartholo à l’acte IV, scène 8, avec des alguazils, agents armés de la police, et des valets porteurs de flambeaux. Il doit arrêter des voleurs ; il trouve un grand seigneur marié devant notaire. L’homme que le tuteur a fait venir se retourne donc contre lui : l’alcade approuve le mariage et soupçonne Bartholo d’avoir mal géré les biens de sa pupille, dont il lui faudra rendre compte. C’est cette menace qui emporte la signature du vieillard.",
+   "citation": "Ce ne sont donc pas des voleurs ?",
+   "citation_source": "acte IV, scène 8"
+  }
+ ],
+ "analyse_intro": "Un vieillard veut épouser sa pupille, un jeune homme la lui enlève : le sujet est vieux comme la comédie. Ces questions, tirées de celles que posent les élèves, montrent ce que Beaumarchais en fait, exemples à l’appui.",
+ "themes": [
+  {
+   "titre": "Quels sont les thèmes principaux du Barbier de Séville ?",
+   "texte": [
+    "Le premier thème est l’amour contrarié. Rosine est enfermée, promise à un homme qu’elle hait, et la pièce raconte en moins de vingt-quatre heures comment elle échappe à ce mariage. Le vocabulaire de la prison traverse son rôle : elle parle d’esclavage dès l’acte I, de cachot à l’acte II, d’horrible prison à l’acte III. Les objets disent la même chose : jalousie grillée, double tour, trousseau de clefs, passe-partout.",
+    "Le deuxième est la ruse. Tout le monde ment. Le Comte change trois fois d’identité, Rosine invente un cornet de bonbons, Bartholo feint la douceur, Basile fabrique des rumeurs. La différence tient au but poursuivi : les uns trompent pour libérer, les autres pour enfermer.",
+    "Le troisième est l’argent. Figaro doit cent écus à son propriétaire, Bartholo garde les biens de sa pupille, Basile se vend deux fois au Comte après s’être fait payer par le docteur. L’or que réclame Figaro à la fin de l’acte I décide du dénouement autant que l’amour.",
+    "Le dernier est le rapport entre maîtres et serviteurs. Un valet donne des idées à un grand seigneur, un docteur prétend avoir raison parce qu’il est le maître. La comédie s’amuse de ces hiérarchies et montre combien elles tiennent mal."
+   ],
+   "citations": [
+    "d’une prison à un cachot, la différence est si peu de chose !",
+    "De l’or, mon Dieu, de l’or ! c’est le nerf de l’intrigue."
+   ]
+  },
+  {
+   "titre": "Pourquoi la pièce a-t-elle pour sous-titre La Précaution inutile ?",
+   "texte": [
+    "Le titre complet est Le Barbier de Séville ou la Précaution inutile. Le premier désigne celui qui mène l’intrigue, le second en donne la leçon. Beaumarchais glisse aussi ces mots dans la pièce : la Précaution inutile est la comédie nouvelle dont Rosine tient les couplets à la fenêtre (acte I, scène 3), puis l’air qu’elle chante pendant sa leçon (acte III, scène 4). Bartholo demande ce que c’est, s’en agace, et ne voit pas qu’il en est le héros.",
+    "Toute l’action vérifie la formule. Bartholo expose lui-même sa règle de conduite à l’acte II : il aime mieux craindre sans sujet que de s’exposer sans précaution. Or chaque mesure se retourne. Il descend ramasser la chanson, et le Comte s’en empare. Il envoie Figaro loin de Rosine, et lui met les clefs en main. Il confie son passe-partout à Basile pour que personne d’autre n’entre, et c’est par là que le notaire vient marier son rival. Il fait enlever l’échelle, et retient ainsi les amants dans la maison juste le temps de signer.",
+    "Bartholo conclut qu’il s’est perdu faute de soins. Figaro le corrige : faute de sens. Le problème n’est pas la quantité de verrous, c’est l’idée qu’on puisse garder un cœur sous clef. La dernière réplique de la pièce revient au sous-titre et ferme la boucle."
+   ],
+   "citations": [
+    "J’aime mieux craindre sans sujet, que de m’exposer sans précaution",
+    "Faute de sens."
+   ]
+  },
+  {
+   "titre": "En quoi Figaro est-il un valet de comédie d’un genre nouveau ?",
+   "texte": [
+    "Par sa fonction, Figaro descend des valets rusés de Molière, comme Scapin : il invente, déguise, vole une clef, fait rire. Mais il n’est plus valet. Il a une boutique peinte en bleu, un métier, des clients, et il choisit d’aider le Comte. Il lui rappelle que son intérêt répond de sa fidélité, ce qui est une manière de traiter d’égal à égal.",
+    "Il a surtout un passé, chose rare pour un rôle comique. À l’acte I, scène 2, il raconte ses emplois, ses vers, son échec au théâtre, ses dettes, son voyage à travers l’Espagne. Ce récit donne de l’épaisseur à sa gaieté : elle est une réponse au malheur, non une insouciance de naissance. Beaucoup de lecteurs y reconnaissent des échos de la vie de Beaumarchais, homme de plusieurs métiers et auteur discuté.",
+    "Enfin, il pense. Ses bons mots contiennent une critique : il demande combien de maîtres seraient dignes d’être valets et constate qu’un grand fait assez de bien quand il ne fait pas de mal. Le Comte en rit, parce que le ton reste léger. Il faut toutefois mesurer la portée de ces traits. Figaro met ici son esprit au service d’un seigneur et de ses amours ; c’est dans Le Mariage de Figaro qu’il se dressera contre lui."
+   ],
+   "citations": [
+    "l’utile revenu du rasoir est préférable aux vains honneurs de la plume",
+    "mon intérêt vous répond de moi"
+   ]
+  },
+  {
+   "titre": "Rosine est-elle une victime ou une héroïne rusée ?",
+   "texte": [
+    "Rosine a tout d’une victime. Orpheline, noble, mineure, elle dépend d’un tuteur qui l’enferme, ouvre ses lettres et prépare le mariage sans la prévenir. Quand elle demande de quel droit il exige de lire un papier, Bartholo répond par le droit du plus fort. La comédie touche ici un sujet sérieux : une jeune fille n’a presque aucun moyen légal de résister.",
+    "Elle agit pourtant dès la première occasion. Le billet caché dans la chanson, la lettre écrite avant même qu’on la lui demande, l’échange des deux papiers à l’acte II, scène 15 : ces initiatives viennent d’elle. Dans cette dernière scène, elle tient tête à un homme qui a pour lui l’âge, la force et la loi, et l’amène à genoux. Elle est aussi une comédienne, qui joue l’indignation, le malaise puis la réconciliation.",
+    "Beaumarchais prend soin de l’excuser. Rosine rougit, ment avec embarras, et accuse son tuteur d’avoir fait d’elle une rusée. Figaro dit la même chose en riant : pour donner de l’adresse à la plus ingénue, il suffit de l’enfermer. À l’acte IV, l’erreur de Rosine rappelle qu’elle reste isolée et facile à tromper. Elle se donne enfin elle-même, volontairement, et la pièce insiste sur ce mot."
+   ],
+   "citations": [
+    "est-ce un crime de tenter à sortir d’esclavage ?",
+    "voulez-vous donner de l’adresse à la plus ingénue ? enfermez-la."
+   ]
+  },
+  {
+   "titre": "Comment Beaumarchais fait-il rire dans Le Barbier de Séville ?",
+   "texte": [
+    "Le comique de situation domine. Un soldat ivre remet une lettre sous le nez du jaloux ; un tuteur aide sans le savoir son rival à faire taire Basile ; un barbier rase son client en lui cachant un tête-à-tête. Le spectateur en sait toujours plus que la victime, et le rire vient de ce décalage.",
+    "Le comique de gestes tient de la farce : bâillements de l’Éveillé, éternuements de la Jeunesse, danse de Bartholo que Figaro imite dans son dos. La répétition fait le reste, avec les mots de l’homme de loi ou l’ordre d’aller se coucher, repris par chaque personnage à l’acte III, scène 11.",
+    "Le comique de mots est la marque de l’auteur. Le Comte ivre écorche le nom de Bartholo en Balordo, Barque-à-l’eau, Barbaro. Figaro taille des répliques brèves qui frappent comme des maximes. Les échanges ressemblent à un jeu de raquette, image que Beaumarchais emploie dans la Lettre modérée à propos de la discussion entre gens d’esprit.",
+    "Le comique de caractère, enfin, repose sur l’obstination : Bartholo soupçonne, Basile compte, et chacun retombe dans son défaut. L’auteur dit avoir rendu le tuteur un peu moins sot que tous ceux qu’on trompe au théâtre. C’est ce qui rend l’intrigue plus vive : pour vaincre un homme clairvoyant, il faut inventer sans cesse."
+   ],
+   "citations": [
+    "le tuteur est un peu moins sot que tous ceux qu’on trompe au théâtre",
+    "Eh ! parbleu, je dirai à celui qui éternue, Dieu vous bénisse ; et Va te coucher à celui qui bâille."
+   ]
+  },
+  {
+   "titre": "Quelle critique de la société trouve-t-on dans la pièce ?",
+   "texte": [
+    "Sous la gaieté, Beaumarchais vise plusieurs cibles. Les grands d’abord. Figaro a perdu sa place parce qu’il écrivait, et le ministre a décidé que l’amour des lettres ne convenait pas aux affaires. Il en tire une définition ironique du bon seigneur, celui qui nous oublie. Un peu plus loin, il retourne contre les maîtres les vertus qu’ils exigent de leurs gens.",
+    "Le monde littéraire est décrit comme une république de loups, où critiques, libraires et censeurs sucent le sang des auteurs. La liste mêle les métiers aux insectes, cousins et maringouins compris.",
+    "La médecine passe un mauvais moment à l’acte II, scène 13 : le Comte félicite le docteur d’un art qui n’emporte pas le mal, mais au moins le malade. L’attaque prolonge la tradition de Molière, nommé dans la Lettre modérée.",
+    "Bartholo représente aussi un refus du siècle. À la fenêtre, il range parmi les sottises la liberté de penser, l’électricité, l’inoculation et l’encyclopédie, c’est-à-dire l’œuvre des Lumières. Placée dans la bouche d’un tyran domestique ridicule, cette condamnation devient un éloge. Et lorsqu’il refuse à ses valets le droit d’avoir raison, il livre, en caricature, la logique de tout pouvoir arbitraire. Le décor espagnol permet de dire cela sans viser ouvertement la France."
+   ],
+   "citations": [
+    "un grand nous fait assez de bien quand il ne nous fait pas de mal.",
+    "si je ne veux pas qu’elle soit vraie, je prétends bien qu’elle ne soit pas vraie."
+   ]
+  },
+  {
+   "titre": "Quelle est la morale du Barbier de Séville ?",
+   "texte": [
+    "La morale est prononcée par Figaro dans la dernière réplique : quand la jeunesse et l’amour s’accordent pour tromper un vieillard, tout ce qu’il fait pour l’empêcher est une précaution inutile. On ne retient pas quelqu’un par la contrainte, et un mariage forcé prépare sa propre ruine. Même Basile, peu suspect de délicatesse, avertit le docteur qu’épouser une femme dont on n’est point aimé, c’est s’exposer.",
+    "La pièce oppose donc deux façons d’aimer. Bartholo veut posséder : il dit qu’il vaut mieux que Rosine pleure de l’avoir que lui meure de ne pas l’avoir. Le Comte veut être choisi, et c’est pourquoi il cache son titre. Le consentement de Rosine, donné volontairement, fait la légitimité du mariage aux yeux de l’alcade.",
+    "Cette morale reste celle d’une comédie. Elle ne condamne pas le mensonge, puisque les vainqueurs ont menti autant que les vaincus, et elle montre que l’or a pesé dans la balance. Figaro qualifie en riant leur entreprise de chef-d’œuvre de morale : punir un fripon tout en se rendant heureux. La suite de l’histoire apportera une nuance, car le couple formé ici sera malheureux dans Le Mariage de Figaro."
+   ],
+   "citations": [
+    "C’est faire à la fois le bien public et particulier",
+    "épouser une femme dont on n’est point aimé, c’est s’exposer"
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "texte": "Il est si doux d’être aimé pour soi-même !",
+   "chapitre": "Acte I, scène 1, le Comte",
+   "contexte": "Seul sous la fenêtre de Rosine, le Comte justifie son déguisement. Fatigué des femmes que son rang attire, il veut une preuve d’amour qui ne doive rien au titre ni à la fortune. Cette envie explique le nom de Lindor et prépare la révélation du dernier acte."
+  },
+  {
+   "texte": "Aujourd’hui, ce qui ne vaut pas la peine d’être dit, on le chante.",
+   "chapitre": "Acte I, scène 2, Figaro",
+   "contexte": "Figaro compose une chanson et se moque des faiseurs d’opéras-comiques, peu exigeants sur les paroles. La pique est savoureuse dans une pièce remplie d’airs chantés. On cite souvent cette phrase contre les chansons creuses."
+  },
+  {
+   "texte": "un grand nous fait assez de bien quand il ne nous fait pas de mal.",
+   "chapitre": "Acte I, scène 2, Figaro",
+   "contexte": "Renvoyé par un ministre, Figaro s’estime heureux d’être oublié. La formule, faussement résignée, vise l’arbitraire des puissants : leur meilleure faveur serait l’indifférence. Elle est d’autant plus piquante qu’il l’adresse à un grand d’Espagne."
+  },
+  {
+   "texte": "Aux vertus qu’on exige dans un domestique, Votre Excellence connaît-elle beaucoup de maîtres qui fussent dignes d’être valets ?",
+   "chapitre": "Acte I, scène 2, Figaro",
+   "contexte": "Le Comte vient de reprocher à son ancien valet d’être paresseux et dérangé. Figaro répond par une question qui renverse la hiérarchie : jugés d’après ce qu’ils demandent aux autres, peu de maîtres seraient engagés. Le Comte en rit, signe que l’impertinence reste permise par l’esprit."
+  },
+  {
+   "texte": "l’utile revenu du rasoir est préférable aux vains honneurs de la plume",
+   "chapitre": "Acte I, scène 2, Figaro",
+   "contexte": "Figaro explique pourquoi il a quitté Madrid et la littérature pour devenir barbier. L’antithèse oppose le rasoir à la plume, l’utile au vain. Derrière le bon sens perce la déception d’un auteur que les critiques et les dettes ont découragé."
+  },
+  {
+   "texte": "Je me presse de rire de tout, de peur d’être obligé d’en pleurer.",
+   "chapitre": "Acte I, scène 2, Figaro",
+   "contexte": "Le Comte demande d’où vient une philosophie aussi gaie. Figaro répond que c’est l’habitude du malheur. Le rire devient une défense, prise de vitesse sur les larmes. C’est la phrase la plus connue de la pièce et la clé du personnage."
+  },
+  {
+   "texte": "Sottises de toute espèce : la liberté de penser, l’attraction, l’électricité, le tolérantisme, l’inoculation, le quinquina, l’encyclopédie, et les drames…",
+   "chapitre": "Acte I, scène 3, Bartholo",
+   "contexte": "À la fenêtre, le tuteur énumère ce que son siècle a produit de pire à ses yeux. La liste réunit les conquêtes des Lumières, en philosophie, en sciences et en médecine. Le mot drames, placé à la fin, est un clin d’œil : Beaumarchais en avait écrit deux."
+  },
+  {
+   "texte": "voulez-vous donner de l’adresse à la plus ingénue ? enfermez-la.",
+   "chapitre": "Acte I, scène 4, Figaro",
+   "contexte": "Figaro vient de voir Rosine tromper son tuteur avec une chanson. Il en tire une règle générale : c’est l’enfermement qui enseigne la ruse. L’idée revient à la fin de l’acte II, dans la bouche de Rosine elle-même."
+  },
+  {
+   "texte": "Il faut marcher si vite que le soupçon n’ait pas le temps de naître.",
+   "chapitre": "Acte I, scène 4, Figaro",
+   "contexte": "Le Comte craint la méfiance du docteur. Figaro répond par un principe d’action qui décrit aussi l’art de Beaumarchais : une intrigue menée si vivement que ni Bartholo ni le spectateur n’ont le loisir de s’arrêter."
+  },
+  {
+   "texte": "De l’or, mon Dieu, de l’or ! c’est le nerf de l’intrigue.",
+   "chapitre": "Acte I, scène 6, Figaro",
+   "contexte": "Le Comte s’étonne qu’il faille emporter de l’argent. Figaro détourne l’expression qui fait de l’argent le nerf de la guerre. La suite lui donne raison : deux bourses suffiront à neutraliser Basile, puis à faire de lui un témoin."
+  },
+  {
+   "texte": "quand on cède à la peur du mal, on ressent déjà le mal de la peur.",
+   "chapitre": "Acte II, scène 2, Figaro",
+   "contexte": "Rosine tremble à l’idée de voir Lindor chez elle. Figaro la rassure par un chiasme : la peur du mal devient le mal de la peur. La formule, équilibrée comme une maxime, sert ici à vaincre les scrupules d’une jeune fille."
+  },
+  {
+   "texte": "Quand une chose est vraie ! si je ne veux pas qu’elle soit vraie, je prétends bien qu’elle ne soit pas vraie.",
+   "chapitre": "Acte II, scène 7, Bartholo",
+   "contexte": "Le vieux la Jeunesse ose dire qu’une chose vraie reste vraie. Bartholo répond que l’autorité du maître l’emporte sur les faits. L’absurdité fait rire, mais elle montre le fonctionnement d’un pouvoir qui n’accepte aucune contradiction."
+  },
+  {
+   "texte": "calomnier à dire d’experts",
+   "chapitre": "Acte II, scène 8, Basile",
+   "contexte": "Basile conseille à Bartholo d’abîmer la réputation du Comte. L’expression vient du langage des estimations officielles : elle suppose que la calomnie est un métier, avec ses spécialistes. Elle annonce la grande tirade qui suit."
+  },
+  {
+   "texte": "Elle s’élance, étend son vol, tourbillonne, enveloppe, arrache, entraîne, éclate et tonne, et devient, grâce au Ciel, un cri général, un crescendo public, un chorus universel de haine et de proscription.",
+   "chapitre": "Acte II, scène 8, Basile",
+   "contexte": "C’est le sommet de la tirade de la calomnie. L’accumulation de verbes imite l’orage et l’orchestre qui monte. Basile, musicien, admire la rumeur comme une œuvre d’art, et remercie le ciel de ses ravages, ce qui trahit son hypocrisie."
+  },
+  {
+   "texte": "Du droit le plus universellement reconnu, celui du plus fort.",
+   "chapitre": "Acte II, scène 15, Bartholo",
+   "contexte": "Rosine demande de quel droit il veut lire sa lettre. Le tuteur abandonne tout argument et revendique la force. Quelques répliques plus loin, il est à genoux : la ruse d’une jeune fille a vaincu le droit du plus fort."
+  },
+  {
+   "texte": "Mais un homme injuste parviendrait à faire une rusée de l’innocence même.",
+   "chapitre": "Acte II, scène 16, Rosine",
+   "contexte": "Rosine vient de tromper son tuteur et s’interroge sur sa propre conduite. Elle plaide les circonstances : la tyrannie rend menteur. La phrase clôt l’acte II et donne à la comédie une portée morale."
+  },
+  {
+   "texte": "j’aimerais mieux vous les devoir toute ma vie que de les nier un seul instant.",
+   "chapitre": "Acte III, scène 5, Figaro",
+   "contexte": "Bartholo réclame ses cent écus. Figaro proteste de sa probité avec une phrase qui a l’air honnête et annonce qu’il ne paiera jamais. Au dénouement, il obtiendra la quittance de cette dette."
+  },
+  {
+   "texte": "Qui diable est-ce donc qu’on trompe ici ? Tout le monde est dans le secret !",
+   "chapitre": "Acte III, scène 11, Basile",
+   "contexte": "Basile, prié de se taire par les deux camps, ne comprend plus rien. Sa question résume la mécanique de la scène, où le trompé, Bartholo, aide ceux qui le trompent. On la cite pour toute situation où chacun fait semblant."
+  },
+  {
+   "texte": "La calomnie, docteur, la calomnie ! Il faut toujours en venir là.",
+   "chapitre": "Acte IV, scène 1, Basile",
+   "contexte": "Au moment de quitter Bartholo, Basile rappelle sa méthode. Le tuteur l’applique dans la scène 3, quand il fait croire à Rosine que Lindor l’a vendue. La calomnie a donc bien un effet, mais il ne dure que jusqu’à l’arrivée du Comte."
+  },
+  {
+   "texte": "quand la jeunesse et l’amour sont d’accord pour tromper un vieillard, tout ce qu’il fait pour l’empêcher peut bien s’appeler à bon droit la Précaution inutile.",
+   "chapitre": "Acte IV, scène 8, Figaro",
+   "contexte": "Ce sont les derniers mots de la pièce. Figaro console Bartholo en se moquant de lui et donne la morale. Il reprend le sous-titre de la comédie, qui était déjà le titre de la chanson tombée du balcon à l’acte I."
+  }
+ ],
+ "explications": [
+  {
+   "slug": "acte-1-scene-2",
+   "titre": "Acte I, scène 2 : les retrouvailles du Comte et de Figaro",
+   "extrait": "Le Comte.\nJe crois que c’est ce coquin de Figaro.\nFigaro.\nC’est lui-même, monseigneur.\nLe Comte.\nMaraud ! si tu dis un mot…\nFigaro.\nOui, je vous reconnais ; voilà les bontés familières dont vous m’avez toujours honoré.\nLe Comte.\nJe ne te reconnaissais pas, moi. Te voilà si gros et si gras…\nFigaro.\nQue voulez-vous, monseigneur, c’est la misère.\nLe Comte.\nPauvre petit ! Mais que fais-tu à Séville ? Je t’avais autrefois recommandé dans les bureaux pour un emploi.\nFigaro.\nJe l’ai obtenu, monseigneur, et ma reconnaissance…\nLe Comte.\nAppelle-moi Lindor. Ne vois-tu pas, à mon déguisement, que je veux être inconnu ?\nFigaro.\nJe me retire.\nLe Comte.\nAu contraire. J’attends ici quelque chose, et deux hommes qui jasent sont moins suspects qu’un seul qui se promène. Ayons l’air de jaser. Eh bien, cet emploi ?\nFigaro.\nLe ministre, ayant égard à la recommandation de Votre Excellence, me fit nommer sur-le-champ garçon apothicaire.\nLe Comte.\nDans les hôpitaux de l’armée ?\nFigaro.\nNon, dans les haras d’Andalousie.\nLe Comte, riant.\nBeau début !\nFigaro.\nLe poste n’était pas mauvais, parce qu’ayant le district des pansements et des drogues, je vendais souvent aux hommes de bonnes médecines de cheval…\nLe Comte.\nQui tuaient les sujets du roi !\nFigaro.\nAh ! ah ! il n’y a point de remède universel ; mais qui n’ont pas laissé de guérir quelquefois des Galiciens, des Catalans, des Auvergnats. […]\nFigaro.\nVoilà précisément la cause de mon malheur, Excellence. Quand on a rapporté au ministre que je faisais, je puis dire assez joliment, des bouquets à Chloris, que j’envoyais des énigmes aux journaux, qu’il courait des madrigaux de ma façon ; en un mot, quand il a su que j’étais imprimé tout vif, il a pris la chose au tragique, et m’a fait ôter mon emploi, sous prétexte que l’amour des lettres est incompatible avec l’esprit des affaires.\nLe Comte.\nPuissamment raisonné ! Et tu ne lui fis pas représenter…\nFigaro.\nJe me crus trop heureux d’en être oublié, persuadé qu’un grand nous fait assez de bien quand il ne nous fait pas de mal.\nLe Comte.\nTu ne dis pas tout. Je me souviens qu’à mon service tu étais un assez mauvais sujet.\nFigaro.\nEh ! mon Dieu ! monseigneur, c’est qu’on veut que le pauvre soit sans défaut.\nLe Comte.\nParesseux, dérangé…\nFigaro.\nAux vertus qu’on exige dans un domestique, Votre Excellence connaît-elle beaucoup de maîtres qui fussent dignes d’être valets ?\nLe Comte, riant.\nPas mal. Et tu t’es retiré en cette ville ? […]\nLe Comte.\nQui t’a donné une philosophie aussi gaie ?\nFigaro.\nL’habitude du malheur. Je me presse de rire de tout, de peur d’être obligé d’en pleurer.",
+   "situation": "Au lever du jour, le comte Almaviva guette Rosine sous sa fenêtre. Figaro arrive en composant une chanson, et les deux hommes finissent par se reconnaître. L’extrait montre l’échange qui suit : le Comte réclame la discrétion, son ancien valet raconte sa carrière d’apothicaire, puis répond aux reproches sur son passé. Deux coupures, signalées dans le texte, abrègent ce récit.",
+   "problematique": "Comment ces retrouvailles font-elles d’un valet de comédie l’égal de son maître par l’esprit ?",
+   "mouvements": [
+    {
+     "titre": "Une reconnaissance sous le signe du jeu",
+     "lignes": "l. 1 à 11",
+     "analyse": [
+      "Le Comte nomme Figaro avant de le saluer, avec un terme de mépris affectueux : « ce coquin de Figaro » (l. 1). L’intéressé confirme sans s’offenser : « C’est lui-même, monseigneur » (l. 2). Le nom du héros et son étiquette sont donnés ensemble au spectateur, et le titre de politesse rappelle aussitôt le rang de chacun. Le Comte enchaîne par une injure, « Maraud ! », et une menace que les points de suspension laissent en l’air.",
+      "La réponse de Figaro est la première d’une longue série de ripostes. Il traite l’insulte de « bontés familières » et se dit « honoré » : l’antiphrase transforme l’agression en faveur. Le valet n’a rien refusé, il a seulement fait entendre que la bonté des maîtres ressemble beaucoup à de la brutalité. Le procédé se répète avec le physique. Au Comte qui le trouve « si gros et si gras », il répond : « c’est la misère » (l. 6). Le paradoxe fait rire, car la misère maigrit d’ordinaire ; il interdit aussi au maître de conclure que son ancien valet se porte trop bien.",
+      "L’exposition progresse sous la plaisanterie. On apprend que le Comte a recommandé Figaro pour un emploi, qu’il est déguisé et veut être appelé Lindor. Le verbe « jaser », employé deux fois à la ligne 11, est habile : le Comte demande une conversation pour tromper d’éventuels témoins, et Beaumarchais justifie ainsi le long récit qui commence. Bavarder devient une nécessité de l’intrigue. Cette fausse conversation crée en même temps une situation neuve : pour ne pas être suspects, le grand d’Espagne et le barbier doivent avoir l’air de deux passants de même condition."
+     ]
+    },
+    {
+     "titre": "La carrière burlesque d’un apothicaire poète",
+     "lignes": "l. 12 à 21",
+     "analyse": [
+      "Figaro commence par un ton administratif : « ayant égard à la recommandation de Votre Excellence », « me fit nommer sur-le-champ » (l. 12). La phrase promet une belle place et tombe sur « garçon apothicaire ». Une seconde chute aggrave la première. Le Comte imagine les hôpitaux de l’armée, Figaro corrige : « dans les haras d’Andalousie » (l. 14). La faveur d’un grand a donc conduit un homme d’esprit chez les chevaux.",
+      "Le comique devient grinçant avec les « bonnes médecines de cheval » vendues aux hommes (l. 16). L’expression, prise au pied de la lettre, avoue une fraude. Le Comte en tire la conclusion : ces remèdes « tuaient les sujets du roi ». Figaro ne nie pas ; il s’abrite derrière une généralité, « il n’y a point de remède universel », et aligne ses rares guérisons, « des Galiciens, des Catalans, des Auvergnats ». Le dernier nom fait sourire, puisque l’Auvergne n’est pas en Espagne : le décor étranger laisse voir la France.",
+      "La satire se déplace ensuite vers le pouvoir. La longue phrase de la ligne 19 accumule les petits genres à la mode, « des bouquets à Chloris », « des énigmes », « des madrigaux », ce qui rend la faute minuscule. En face, la réaction est démesurée : le ministre « a pris la chose au tragique ». Le motif officiel, « l’amour des lettres est incompatible avec l’esprit des affaires », sonne comme une maxime creuse, introduite par « sous prétexte que ». Le Comte raille lui-même : « Puissamment raisonné ! »",
+      "Le mouvement se ferme sur une sentence : « un grand nous fait assez de bien quand il ne nous fait pas de mal » (l. 21). La symétrie de « bien » et de « mal » lui donne l’équilibre d’un proverbe. Le présent et le pronom « nous » élargissent l’expérience de Figaro à tous les petits. Dite à un grand seigneur, la phrase est une impertinence, mais sa forme générale la protège : Almaviva peut choisir de ne pas se sentir visé."
+     ]
+    },
+    {
+     "titre": "Le valet juge des maîtres",
+     "lignes": "l. 22 à 28",
+     "analyse": [
+      "Le Comte essaie de reprendre l’avantage en rappelant le passé : « tu étais un assez mauvais sujet » (l. 22). Figaro répond par une remarque sociale : « on veut que le pauvre soit sans défaut » (l. 23). Il ne se défend pas d’avoir eu des torts. Il déplace la question vers ceux qui jugent, désignés par un « on » prudent. Le mot « pauvre » remplace celui de valet : le débat passe de la conduite d’un homme à la condition d’une classe.",
+      "Le Comte insiste avec deux adjectifs, « Paresseux, dérangé… ». La phrase inachevée laisse la place à la réplique la plus audacieuse du passage. Figaro part des « vertus qu’on exige dans un domestique », puis demande si l’on trouverait « beaucoup de maîtres qui fussent dignes d’être valets » (l. 25). Le renversement repose sur l’adjectif dignes : être valet devient un honneur que peu de nobles mériteraient. La politesse reste entière, avec « Votre Excellence » et l’imparfait du subjonctif. C’est une question, non une accusation, et le Comte est invité à répondre contre les siens.",
+      "Sa réaction compte autant que l’attaque. Il rit et concède : « Pas mal » (l. 26). Le rire désarme la critique et la valide en même temps. Entre les deux hommes s’établit une complicité fondée sur l’esprit, nécessaire à l’intrigue qui va suivre.",
+      "Après une coupure, où Figaro a raconté ses échecs à Madrid, le Comte s’étonne d’une « philosophie aussi gaie ». L’alliance de mots résume le personnage. La réponse tient en deux temps : une phrase nominale, « L’habitude du malheur », puis l’aveu célèbre, « Je me presse de rire de tout, de peur d’être obligé d’en pleurer » (l. 28). Les verbes rire et pleurer s’opposent ; « Je me presse » dit l’urgence, comme si les larmes étaient toujours sur le point d’arriver. La gaieté n’est plus un trait de caractère, elle devient une discipline."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la phrase « Aux vertus qu’on exige dans un domestique, Votre Excellence connaît-elle beaucoup de maîtres qui fussent dignes d’être valets ? » (l. 25).",
+    "Réponse : c’est une interrogation totale, à laquelle on répond par oui ou par non. L’inversion est complexe : le sujet « Votre Excellence » précède le verbe et le pronom « elle » le reprend après lui. La phrase contient deux propositions subordonnées relatives. Dans la première, « qu’on exige dans un domestique », le pronom « qu’ » a pour antécédent « vertus » et il est complément d’objet direct de « exige ». Dans la seconde, « qui fussent dignes d’être valets », « qui » a pour antécédent « maîtres » et il est sujet. Le verbe y est à l’imparfait du subjonctif : l’existence de tels maîtres est mise en doute. Le groupe placé en tête, « Aux vertus », donne le critère du jugement. L’interrogation est rhétorique et suggère la réponse : presque aucun."
+   ],
+   "conclusion": [
+    "En quelques répliques, Beaumarchais expose le déguisement du Comte, fait connaître Figaro et installe leur alliance. Le barbier reste respectueux dans les formes, mais il gagne chaque échange. Son récit burlesque contient une critique des ministres, des maîtres et de la faveur, et sa gaieté se révèle être une réponse au malheur. Le valet de comédie a désormais une histoire et une pensée."
+   ],
+   "ouverture": [
+    "Dans Le Mariage de Figaro, à l’acte V, scène 3, Figaro reprend le récit de sa vie, seul et dans l’obscurité. Les métiers et les échecs sont proches, mais le Comte est devenu son rival et le ton s’est durci. Comparer les deux textes montre comment une confidence plaisante faite au maître se transforme en accusation contre lui."
+   ]
+  },
+  {
+   "slug": "acte-1-scene-4",
+   "titre": "Acte I, scène 4 : le portrait de Bartholo et l’alliance avec Figaro",
+   "extrait": "Le Comte, vivement.\nJamais ! Ah ! quelle nouvelle !\nJ’étais résolu de tout oser pour lui présenter mes regrets ; et je la trouve libre !\nIl n’y a pas un moment à perdre ; il faut m’en faire aimer, et l’arracher à l’indigne engagement qu’on lui destine.\nTu connais donc ce tuteur ?\nFigaro.\nComme ma mère.\nLe Comte.\nQuel homme est-ce ?\nFigaro, vivement.\nC’est un beau gros, court, jeune vieillard, gris-pommelé, rusé, rasé, blasé, qui guette, et furète, et gronde, et geint tout à la fois.\nLe Comte, impatienté.\nEh ! je l’ai vu. Son caractère ?\nFigaro.\nBrutal, avare, amoureux et jaloux à l’excès de sa pupille, qui le hait à la mort.\nLe Comte.\nAinsi ses moyens de plaire sont…\nFigaro.\nNuls.\nLe Comte.\nTant mieux. Sa probité ?\nFigaro.\nTout juste autant qu’il en faut pour n’être point pendu.\nLe Comte.\nTant mieux. Punir un fripon en se rendant heureux…\nFigaro.\nC’est faire à la fois le bien public et particulier : chef-d’œuvre de morale, en vérité, monseigneur.\nLe Comte.\nTu dis que la crainte des galants lui fait fermer sa porte ?\nFigaro.\nÀ tout le monde : s’il pouvait la calfeutrer…\nLe Comte.\nAh ! diable, tant pis. Aurais-tu de l’accès chez lui ?\nFigaro.\nSi j’en ai ! Primo, la maison que j’occupe appartient au docteur, qui m’y loge gratis.\nLe Comte.\nAh ! ah !\nFigaro.\nOui. Et moi, en reconnaissance, je lui promets dix pistoles d’or par an, gratis aussi.\nLe Comte, impatienté.\nTu es son locataire ?\nFigaro.\nDe plus son barbier, son chirurgien, son apothicaire ; il ne se donne pas dans sa maison un coup de rasoir, de lancette ou de piston, qui ne soit de la main de votre serviteur.\nLe Comte.\n[…] Ah ! Figaro, mon ami, tu seras mon ange, mon libérateur, mon dieu tutélaire.\nFigaro.\nPeste ! comme l’utilité vous a bientôt rapproché les distances ! Parlez-moi des gens passionnés !",
+   "situation": "Le Comte a lu le billet que Rosine a laissé tomber de sa fenêtre. Il la croyait mariée au vieux médecin Bartholo ; Figaro vient de lui apprendre qu’elle n’est encore que sa pupille, mais que le docteur compte l’épouser. L’extrait commence par sa réaction, puis fait le portrait du tuteur et dévoile les accès de Figaro dans la maison.",
+   "problematique": "Comment ce dialogue rapide fait-il à la fois le portrait d’un adversaire et la naissance d’un complot ?",
+   "mouvements": [
+    {
+     "titre": "Un portrait au galop",
+     "lignes": "l. 1 à 11",
+     "analyse": [
+      "La nouvelle déclenche chez le Comte une série d’exclamations : « Jamais ! Ah ! quelle nouvelle ! » (l. 1). L’adjectif « libre » (l. 2) change toute la situation, car l’amoureux qui n’avait à offrir que ses regrets peut désormais songer au mariage. Il se fixe un double but à l’infinitif, « m’en faire aimer, et l’arracher à l’indigne engagement ». Le verbe arracher annonce une délivrance, et « Il n’y a pas un moment à perdre » donne le tempo de toute la pièce.",
+      "À la question sur le tuteur, Figaro répond « Comme ma mère » (l. 5). La comparaison attendue aurait été celle de la poche ou de la main ; celle-ci surprend. Beaumarchais en plaisante dans la Lettre modérée, où il feint d’admirer la « piété filiale » de son héros.",
+      "Vient alors le portrait en une seule phrase (l. 7). Il commence par un oxymore, « jeune vieillard », et un terme de maquignon, « gris-pommelé », qui s’applique à la robe des chevaux : l’ancien apothicaire des haras décrit le docteur comme une bête. Trois adjectifs riment et se pressent, « rusé, rasé, blasé ». Puis quatre verbes liés par la répétition de « et » montrent le personnage en action : il « guette, et furète, et gronde, et geint ». Le même son dur ouvre guette et gronde et fait entendre sa mauvaise humeur. On voit un corps court et rond qui ne tient pas en place, un espion domestique.",
+      "Le Comte, impatient, réclame le moral après le physique. La seconde liste est plus sèche : « Brutal, avare, amoureux et jaloux à l’excès » (l. 9). L’antithèse finale oppose l’amour de Bartholo à la haine de Rosine, « qui le hait à la mort ». Le Comte pose alors une question inachevée sur ses moyens de plaire. Figaro la complète d’un mot, « Nuls » (l. 11). Après la longue phrase du portrait, cette réponse tombe comme un verdict."
+     ]
+    },
+    {
+     "titre": "Une morale bien arrangée",
+     "lignes": "l. 12 à 17",
+     "analyse": [
+      "Le Comte dit « Tant mieux » à chaque défaut de son rival (l. 12 et 14). La répétition est comique : plus l’homme est odieux, plus l’amoureux est content. La question sur la probité reçoit une réponse ironique, « Tout juste autant qu’il en faut pour n’être point pendu » (l. 13). Figaro mesure l’honnêteté comme une quantité, et la ramène au minimum exigé par la potence. Le tuteur respecte la loi sans respecter la justice, distinction qui servira au dénouement, quand l’alcade parlera des biens de Rosine.",
+      "Le Comte tient là sa bonne conscience. Il commence une maxime, « Punir un fripon en se rendant heureux… » (l. 14), et Figaro l’achève : « C’est faire à la fois le bien public et particulier » (l. 15). Les deux voix composent une seule phrase, signe que la complicité est déjà réelle. Mais l’éloge est outré. L’expression « chef-d’œuvre de morale », suivie de « en vérité, monseigneur », invite à sourire de cette vertu qui coïncide si bien avec le plaisir. Figaro sert le projet de son maître sans être dupe des grands mots.",
+      "Le dialogue revient ensuite à l’obstacle. Bartholo ferme sa porte « À tout le monde » (l. 17), et la plaisanterie sur le verbe « calfeutrer » grossit encore sa manie : il voudrait boucher les fentes comme on le fait d’un navire. La maison devient une forteresse. Le spectateur comprend le problème pratique qui commandera les actes suivants, entrer dans un lieu clos, et devine déjà que Figaro en possède la solution."
+     ]
+    },
+    {
+     "titre": "L’homme indispensable",
+     "lignes": "l. 18 à 25",
+     "analyse": [
+      "Le « tant pis » du Comte (l. 18) répond aux « Tant mieux » précédents et relance l’échange. Figaro ménage son effet. Il annonce une démonstration en forme, avec l’adverbe latin « Primo » (l. 19), et livre un premier fait : Bartholo le loge « gratis ». Un tel cadeau étonne de la part d’un avare. L’explication vient à la ligne 21, où il promet dix pistoles « gratis aussi ». L’adverbe change de sens : le locataire ne paie pas son loyer, il se contente de le promettre. Beaumarchais prépare ainsi le motif de la dette, qui reviendra jusqu’à la dernière scène.",
+      "L’énumération des métiers, « son barbier, son chirurgien, son apothicaire » (l. 23), repose sur la répétition du possessif et sur un rythme ternaire. Les trois instruments suivent dans le même ordre : « de rasoir, de lancette ou de piston ». Le rasoir appartient au barbier, la lancette sert à la saignée, le piston désigne la seringue à lavements, touche de farce. La double négation, « il ne se donne pas » et « qui ne soit », prétend à l’exclusivité. Le jaloux qui n’ouvre à personne a confié son corps et ses gens à l’allié de son rival.",
+      "Le Comte s’enflamme. Une gradation élève le barbier de « mon ami » à « mon ange », puis à « mon libérateur » et à « mon dieu tutélaire » (l. 24). La didascalie, que l’extrait coupe, précise qu’il l’embrasse. Le maître qui traitait Figaro de coquin deux scènes plus tôt le place maintenant au ciel.",
+      "La repartie de Figaro ramène l’enthousiasme à sa cause : « comme l’utilité vous a bientôt rapproché les distances ! » (l. 25). Les distances sont celles du rang. Le mot abstrait « utilité » explique cette soudaine égalité par le besoin. L’exclamation sur les « gens passionnés » adoucit la leçon, mais l’essentiel est dit : dans cette comédie, un noble amoureux dépend d’un barbier."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : étudiez la négation dans « il ne se donne pas dans sa maison un coup de rasoir, de lancette ou de piston, qui ne soit de la main de votre serviteur » (l. 23).",
+    "Réponse : la proposition principale contient une négation totale à deux éléments, « ne » et « pas », qui encadrent le verbe de la tournure impersonnelle il se donne. La proposition subordonnée relative introduite par « qui », dont l’antécédent est « un coup », contient une seconde négation, réduite à l’adverbe « ne ». Cet emploi sans pas appartient à la langue soutenue et se rencontre dans une relative au subjonctif qui dépend d’une principale négative. Les deux négations se compensent : la phrase affirme que tous les coups de rasoir, de lancette ou de piston viennent de Figaro. Le détour est plus frappant qu’une affirmation simple, car il semble avoir examiné et exclu toutes les exceptions."
+   ],
+   "conclusion": [
+    "Le passage fait avancer l’action et le rire du même pas. Il dessine un adversaire à la fois grotesque et vigilant, donne au Comte une raison morale d’agir et révèle le rôle stratégique de Figaro. Sous la vivacité des répliques, Beaumarchais glisse une observation sur les rapports sociaux : les distances s’effacent quand le puissant a besoin de quelqu’un."
+   ],
+   "ouverture": [
+    "Molière ouvrait déjà L’École des femmes par la confiance d’un homme persuadé qu’en enfermant une jeune fille il se garantissait contre toute tromperie. Arnolphe se décrit lui-même et se ridiculise. Bartholo, lui, est présenté par son ennemi, avant d’avoir pu se défendre : le portrait est une arme de guerre autant qu’un renseignement."
+   ]
+  },
+  {
+   "slug": "tirade-de-la-calomnie",
+   "titre": "Acte II, scène 8 : la tirade de la calomnie",
+   "extrait": "Basile.\nSi c’était un particulier, on viendrait à bout de l’écarter.\nBartholo.\nOui, en s’embusquant le soir, armé, cuirassé…\nBasile.\nBone Deus, se compromettre ! Susciter une méchante affaire, à la bonne heure ; et pendant la fermentation calomnier à dire d’experts ; concedo.\nBartholo.\nSingulier moyen de se défaire d’un homme !\nBasile.\nLa calomnie, monsieur ! vous ne savez guère ce que vous dédaignez ; j’ai vu les plus honnêtes gens près d’en être accablés.\nCroyez qu’il n’y a pas de plate méchanceté, pas d’horreurs, pas de conte absurde, qu’on ne fasse adopter aux oisifs d’une grande ville en s’y prenant bien : et nous avons ici des gens d’une adresse !…\nD’abord un bruit léger, rasant le sol comme hirondelle avant l’orage, pianissimo murmure et file, et sème en courant le trait empoisonné.\nTelle bouche le recueille, et piano, piano, vous le glisse en l’oreille adroitement.\nLe mal est fait, il germe, il rampe, il chemine, et, rinforzando de bouche en bouche, il va le diable ;\npuis tout à coup, ne sais comment, vous voyez calomnie se dresser, siffler, s’enfler, grandir à vue d’œil.\nElle s’élance, étend son vol, tourbillonne, enveloppe, arrache, entraîne, éclate et tonne, et devient, grâce au Ciel, un cri général, un crescendo public, un chorus universel de haine et de proscription.\nQui diable y résisterait ?\nBartholo.\nMais quel radotage me faites-vous donc là, Basile ? Et quel rapport ce piano-crescendo peut-il avoir à ma situation ?\nBasile.\nComment, quel rapport ! Ce qu’on fait partout pour écarter son ennemi, il faut le faire ici pour empêcher le vôtre d’approcher.",
+   "situation": "Don Basile, maître à chanter de Rosine et complice de son tuteur, vient d’apprendre à Bartholo que le comte Almaviva est à Séville et sort chaque jour déguisé. Les deux hommes cherchent comment se débarrasser de lui. Figaro, caché dans le cabinet, écoute. L’extrait contient la solution de Basile, son éloge de la calomnie et la réponse peu enthousiaste du docteur.",
+   "problematique": "Comment Basile transforme-t-il un conseil infâme en un morceau de musique aussi séduisant qu’effrayant ?",
+   "mouvements": [
+    {
+     "titre": "Une arme pour les lâches",
+     "lignes": "l. 1 à 6",
+     "analyse": [
+      "Basile pose d’abord une difficulté sociale : « Si c’était un particulier » (l. 1), on écarterait facilement le gêneur. Contre un grand seigneur, il faut d’autres moyens. Bartholo pense à la violence, « armé, cuirassé » (l. 2), avec un équipement de roman de cape et d’épée qui convient mal à un vieux médecin. Basile s’en effraie : « se compromettre ! » (l. 3). Il ne condamne pas le guet-apens au nom de la morale, il craint le risque.",
+      "Son langage le peint. Il invoque Dieu en latin, « Bone Deus », et conclut par « concedo », je l’accorde, terme des disputes d’école. Cet homme en soutanelle parle comme un docteur pour recommander une bassesse. L’expression « calomnier à dire d’experts » appartient au vocabulaire des estimations officielles : la médisance devient une profession réglée. Le mot « fermentation » ajoute une image de chimie, celle d’un travail lent et invisible, et prépare la suite.",
+      "Bartholo juge le procédé « Singulier » (l. 4). Ce doute sert de tremplin : l’avocat de la calomnie va devoir plaider. Il commence par une exclamation qui reprend le mot, « La calomnie, monsieur ! » (l. 5), et reproche à son interlocuteur de la dédaigner, comme s’il s’agissait d’un art méconnu. Puis il apporte un témoignage, « j’ai vu les plus honnêtes gens près d’en être accablés ». Le superlatif devrait indigner ; chez lui, il prouve l’efficacité du produit.",
+      "La ligne 6 énonce la loi générale. Trois compléments niés, « pas de plate méchanceté, pas d’horreurs, pas de conte absurde », balaient tous les degrés du mensonge. Les victimes de la crédulité sont les « oisifs d’une grande ville » ; Séville ressemble ici à Paris. La phrase s’arrête sur une admiration suspendue, « des gens d’une adresse !… », qui ouvre la porte à la démonstration."
+     ]
+    },
+    {
+     "titre": "La rumeur prend vie",
+     "lignes": "l. 7 à 9",
+     "analyse": [
+      "La tirade suit la chronologie d’une épidémie, avec « D’abord » puis « puis tout à coup » à la ligne 10. Au départ, presque rien : « un bruit léger, rasant le sol comme hirondelle avant l’orage » (l. 7). La comparaison est gracieuse, et l’absence d’article devant hirondelle lui donne un air de proverbe. Mais l’oiseau qui vole bas annonce le mauvais temps. L’orage est déjà dans l’image, et l’adjectif « empoisonné » dévoile la nature du message.",
+      "Basile est musicien, et il pense la rumeur en partition. Les indications de nuances jalonnent le texte : « pianissimo », « piano, piano », « rinforzando », en attendant le crescendo. Elles commandent aussi la voix de l’acteur, qui doit partir du murmure. Les sons s’accordent à ce volume : les consonnes douces de « murmure et file », les s de « sème en courant », donnent à entendre un chuchotement.",
+      "Le bruit n’a pas d’auteur. Il est lui-même le sujet des verbes, puis passe à « Telle bouche » anonyme (l. 8). Le corps humain se réduit à des organes de transmission, la bouche et l’oreille. Le pronom « vous » dans « vous le glisse en l’oreille » implique l’auditeur : chacun peut devenir un relais. L’adverbe « adroitement » salue l’habileté du geste.",
+      "La phrase courte « Le mal est fait » (l. 9) marque un point de non-retour. Trois verbes au présent, « il germe, il rampe, il chemine », font passer le mal du végétal au reptile, puis au voyageur. Leur brièveté égale imite une marche régulière. L’expression familière « il va le diable », c’est-à-dire à toute allure, rompt cette lenteur. Elle nomme aussi, au détour d’une locution, la puissance à laquelle Basile rend service."
+     ]
+    },
+    {
+     "titre": "L’explosion et la chute",
+     "lignes": "l. 10 à 14",
+     "analyse": [
+      "Avec « tout à coup », la rumeur change de nom et de taille. Le bruit, puis le mal, devient « calomnie », sans article, comme une personne ou une divinité (l. 10). Quatre infinitifs la montrent « se dresser, siffler, s’enfler, grandir ». Les sifflantes font surgir un serpent, que le verbe ramper avait annoncé. Le narrateur feint de ne pas savoir comment cela s’est produit, « ne sais comment », alors qu’il vient de donner la méthode.",
+      "La ligne 11 porte la tirade à son sommet. Huit verbes d’action se bousculent, de « s’élance » à « tonne ». Ils mêlent l’oiseau de proie, le tourbillon et l’orage, qui éclate enfin après la discrète hirondelle du début. Presque tous sont sans complément : la calomnie arrache et entraîne, on ne dit pas qui, comme si la victime avait déjà disparu. Le rythme ternaire s’élargit ensuite dans « un cri général, un crescendo public, un chorus universel ». Les adjectifs suivent une gradation, du général à l’universel. Le murmure d’une bouche est devenu la voix de tous.",
+      "L’incise « grâce au Ciel » est d’une ironie féroce. Un homme d’Église, ou qui en porte l’habit, remercie la Providence d’une destruction. Le mot final, « proscription », sort du salon : il rappelle les listes d’hommes à abattre de l’histoire romaine. La question « Qui diable y résisterait ? » (l. 12) clôt la plaidoirie sur une évidence, et le diable y remplace le ciel.",
+      "Beaumarchais fait alors retomber la tension. Bartholo n’a entendu qu’un « radotage » et un « piano-crescendo » (l. 13). Le public rit de ce contraste entre le virtuose et l’auditeur borné, et ce rire soulage après une page inquiétante. Basile revient au concret : il faut faire ici « Ce qu’on fait partout » (l. 14). L’adverbe banalise l’horreur et étend l’accusation bien au-delà de la pièce. L’auteur, lui-même attaqué dans sa réputation lors de ses procès, savait de quoi il parlait."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez les propositions subordonnées dans « Croyez qu’il n’y a pas de plate méchanceté, pas d’horreurs, pas de conte absurde, qu’on ne fasse adopter aux oisifs d’une grande ville en s’y prenant bien » (l. 6).",
+    "Réponse : la principale se réduit au verbe à l’impératif « Croyez ». La première subordonnée, introduite par la conjonction « qu’ », est une complétive, complément d’objet direct de ce verbe ; elle va jusqu’à la fin de la phrase étudiée. Elle contient une seconde subordonnée, « qu’on ne fasse adopter aux oisifs d’une grande ville », qui est une relative. Son pronom « qu’ » reprend les trois noms précédents et il est complément d’objet direct du groupe verbal « fasse adopter ». Le verbe est au subjonctif parce que l’antécédent est nié, et la négation y est réduite à « ne ». Les deux négations s’annulent : tout mensonge, même absurde, peut être cru. Le gérondif « en s’y prenant bien » ajoute la condition du succès, le savoir-faire."
+   ],
+   "conclusion": [
+    "La tirade montre la naissance, la croissance et le triomphe d’une rumeur en réunissant trois réseaux d’images : la musique, les animaux et l’orage. Son auteur l’admire comme une belle exécution, ce qui la rend plus inquiétante. Placée dans une comédie et suivie d’une réplique terre à terre, elle garde pourtant sa force de satire : elle décrit une société où la parole anonyme peut détruire un honnête homme."
+   ],
+   "ouverture": [
+    "Dès la scène suivante, Figaro corrige Basile : pour nuire par la calomnie, il faut un nom, un rang, de la consistance. La rumeur dépend donc aussi du pouvoir de celui qui la lance. On peut rapprocher ce texte de l’éloge de l’hypocrisie prononcé par Dom Juan chez Molière, à l’acte V, scène 2 : dans les deux cas, un vice est défendu avec éloquence par celui qui le pratique."
+   ]
+  },
+  {
+   "slug": "acte-3-scene-11",
+   "titre": "Acte III, scène 11 : Basile, « allez vous coucher »",
+   "extrait": "Rosine, effrayée, à part.\nDon Basile !…\nLe Comte, à part.\nJuste ciel !\nFigaro, à part.\nC’est le diable !\nBartholo.\n[…] Ah ! Basile, mon ami, soyez le bien rétabli. Votre accident n’a donc point eu de suites ? En vérité, le seigneur Alonzo m’avait fort effrayé sur votre état ; demandez-lui, je partais pour vous aller voir, et s’il ne m’avait point retenu…\nBasile, étonné.\nLe seigneur Alonzo ? […]\nBasile, regardant tout le monde.\nMe ferez-vous bien le plaisir de me dire, messieurs… ?\nFigaro.\nVous lui parlerez quand je serai parti.\nBasile.\nMais encore faudrait-il…\nLe Comte.\nIl faudrait vous taire, Basile. Croyez-vous apprendre à monsieur quelque chose qu’il ignore ? Je lui ai raconté que vous m’aviez chargé de venir donner une leçon de musique à votre place.\nBasile, plus étonné.\nLa leçon de musique !… Alonzo !…\nRosine, à part, à Basile.\nEh ! taisez-vous.\nBasile.\nElle aussi ! […]\nBasile, à part.\nQui diable est-ce donc qu’on trompe ici ? Tout le monde est dans le secret ! […]\nBasile, impatienté.\nEh ! non, je ne l’ai pas vu, l’homme de loi.\nLe Comte, à Bartholo, à part.\nVoulez-vous donc qu’il s’explique ici devant elle ? Renvoyez-le.\nBartholo, bas au comte.\nVous avez raison. (À Basile.) Mais quel mal vous a donc pris si subitement ?\nBasile, en colère.\nJe ne vous entends pas.\nLe Comte.\n[…] Oui, monsieur vous demande ce que vous venez faire ici, dans l’état d’indisposition où vous êtes ?\nFigaro.\nIl est pâle comme un mort !\nBasile.\nAh ! je comprends…\nLe Comte.\nAllez vous coucher, mon cher Basile : vous n’êtes pas bien, et vous nous faites mourir de frayeur. Allez vous coucher.\nFigaro.\nIl a la physionomie toute renversée. Allez vous coucher.\nBartholo.\nD’honneur, il sent la fièvre d’une lieue. Allez vous coucher.\nRosine.\nPourquoi êtes-vous donc sorti ? On dit que cela se gagne. Allez vous coucher.\nBasile, au dernier étonnement.\nQue j’aille me coucher ! […]\nBasile, les regardant tous.\nEn effet, messieurs, je crois que je ne ferai pas mal de me retirer ; je sens que je ne suis pas ici dans mon assiette ordinaire. […]\nBasile, à part.\nDiable emporte si j’y comprends rien ! et, sans cette bourse… […]\nBasile, en s’en allant.\nEh bien ! bonsoir donc, bonsoir.",
+   "situation": "Pour entrer chez Bartholo, le Comte s’est présenté comme Alonzo, élève de Basile, et l’a dit malade. La leçon de musique a eu lieu, Figaro vient de voler la clef de la jalousie : tout réussit. C’est alors qu’entre le vrai Basile, en parfaite santé. L’extrait, allégé de quelques répliques, suit la scène depuis cette arrivée jusqu’à sa sortie.",
+   "problematique": "Comment Beaumarchais fait-il d’une catastrophe annoncée un sommet du comique, en retournant la tromperie contre un trompeur ?",
+   "mouvements": [
+    {
+     "titre": "L’intrus à faire taire",
+     "lignes": "l. 1 à 13",
+     "analyse": [
+      "Trois apartés ouvrent la scène. Les complices réagissent chacun selon son caractère : Rosine nomme le danger, « Don Basile !… », le Comte invoque le « Juste ciel ! », Figaro voit « le diable » (l. 1 à 3). Ces exclamations très courtes créent la panique et avertissent le public que le mensonge sur la maladie va être découvert.",
+      "Le danger est aggravé par la politesse de Bartholo. Il félicite Basile d’être « le bien rétabli » et s’inquiète de son « accident » (l. 4), deux mots qui n’ont aucun sens pour le visiteur. En nommant « le seigneur Alonzo », il livre lui-même le faux nom. Basile le répète sous forme de question (l. 5). Dès lors, son rôle se réduit à des phrases interrompues ou incrédules : « Me ferez-vous bien le plaisir de me dire, messieurs… ? » (l. 6), « Mais encore faudrait-il… » (l. 8). Les points de suspension montrent qu’on lui coupe la parole.",
+      "Le Comte trouve la parade. Il reprend le verbe de Basile pour le retourner : « Il faudrait vous taire » (l. 9). Puis il glisse dans un reproche toutes les informations nécessaires, son nom d’emprunt excepté, déjà donné : il est venu à la place du maître pour une leçon de musique. La phrase s’adresse à Basile pour qu’il se taise et à Bartholo pour qu’il soit rassuré. Cette double destination est le ressort de toute la scène.",
+      "Rosine se joint aux hommes avec son « taisez-vous » (l. 11), d’où l’exclamation « Elle aussi ! ». Dans une réplique que l’extrait coupe, Bartholo donne le même ordre, car il croit devoir cacher à sa pupille la fausse identité d’Alonzo. La victime aide donc ses trompeurs. Basile peut poser la question qui résume la comédie : « Qui diable est-ce donc qu’on trompe ici ? » (l. 13). Le comique est complet, puisque le spectateur connaît la réponse et que la personne trompée se tient à côté de lui."
+     ]
+    },
+    {
+     "titre": "Une bourse pour toute explication",
+     "lignes": "l. 14 à 20",
+     "analyse": [
+      "La conversation tourne maintenant autour de « l’homme de loi », que Bartholo attend pour son mariage. Basile perd patience : « Eh ! non, je ne l’ai pas vu » (l. 14). La reprise du pronom par le groupe nominal en fin de phrase appartient à la langue parlée et marque l’agacement. Il dit la vérité, ce qui dans cette scène est la chose la plus dangereuse. Le Comte se sert aussitôt de la présence de Rosine : « Voulez-vous donc qu’il s’explique ici devant elle ? » (l. 15). Il fait croire au tuteur que le secret à protéger est le sien.",
+      "Bartholo tombe dans le piège avec un « Vous avez raison » (l. 16). Il se met lui-même à interroger Basile sur son mal. Le docteur, seul médecin de la scène, accrédite ainsi une maladie inventée. Basile se fâche encore : « Je ne vous entends pas » (l. 17), c’est-à-dire je ne vous comprends pas, selon le sens ancien du verbe.",
+      "Le geste décisif est indiqué par une didascalie que l’extrait supprime : le Comte « lui met à part une bourse dans la main ». En même temps, il parle de « l’état d’indisposition » du visiteur (l. 18). Les mots donnent le prétexte, l’argent donne la raison. Figaro renforce la fiction d’une comparaison funèbre, « pâle comme un mort » (l. 19).",
+      "« Ah ! je comprends… » répond Basile (l. 20). Le verbe est plaisant, car il ne comprend rien de l’intrigue. Il a seulement saisi ce qu’on attend de lui, et le poids de la bourse. À l’acte II, il conseillait de sauver les dissonances par l’or ; la leçon lui est appliquée. Son silence s’achète aussi vite que ses services, et Beaumarchais fait comprendre cette vénalité par un simple jeu de scène."
+     ]
+    },
+    {
+     "titre": "Le refrain et la sortie",
+     "lignes": "l. 21 à 28",
+     "analyse": [
+      "Le Comte lance la formule et la répète aux deux bouts de sa réplique : « Allez vous coucher » (l. 21). Figaro, Bartholo et Rosine la reprennent chacun à son tour, toujours en fin de phrase (l. 22 à 24). L’épiphore transforme le dialogue en refrain. Dans une pièce pleine de musique, le professeur de chant se trouve chassé par un chœur dont il n’a pas reçu la partition.",
+      "Chaque voix apporte pourtant sa variation. Figaro observe « la physionomie toute renversée », ce qui est exact, puisque Basile est stupéfait. Bartholo prétend qu’il « sent la fièvre d’une lieue » : l’hyperbole ridiculise la médecine, prête à flairer de loin un mal qui n’existe pas. Rosine invoque la contagion, « On dit que cela se gagne ». Ce « On dit » est savoureux. Le théoricien de la rumeur devient victime d’un bruit qui se répand de bouche en bouche, et la scène réalise en farce le crescendo de l’acte II.",
+      "Basile répète d’abord l’ordre avec incrédulité, « Que j’aille me coucher ! » (l. 25). Puis il cède, et son langage se plie à la fiction : « je sens que je ne suis pas ici dans mon assiette ordinaire » (l. 26). L’expression désigne un état de santé ou d’humeur. Elle dit aussi, au sens propre, qu’il n’est pas à sa place. La litote « je ne ferai pas mal de me retirer » sauve un reste de dignité.",
+      "L’aparté de la ligne 27 livre le fond de sa pensée : il n’a rien compris, mais la bourse le console. La phrase inachevée, « sans cette bourse… », suffit à l’expliquer. La sortie se fait sur un double « bonsoir » (l. 28), réponse aux adieux collectifs que l’extrait ne reproduit pas. Le danger est écarté dans un rire général auquel Bartholo participe, sans savoir qu’il vient de chasser le seul homme capable de le sauver. Dès la scène 14, il regrettera son absence."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : étudiez l’interrogation dans « Qui diable est-ce donc qu’on trompe ici ? » (l. 13).",
+    "Réponse : c’est une interrogation directe partielle, qui porte sur l’identité d’une personne et n’admet pas la réponse oui ou non. Elle est introduite par le pronom interrogatif « Qui », complément d’objet direct du verbe « trompe », dont le sujet est « on ». La tournure est-ce que, coupée par « donc », met ce pronom en relief et permet de garder l’ordre sujet verbe, on trompe, sans inversion. Le nom « diable », employé comme une interjection, et l’adverbe « donc » n’ont pas de fonction indispensable : ils renforcent la question et traduisent la perplexité. La valeur de « on » est indéfinie : Basile ne connaît ni la victime ni les trompeurs. Il ne pose pas cette question à quelqu’un, puisqu’il parle à part. Le public seul l’entend et peut y répondre."
+   ],
+   "conclusion": [
+    "La scène devait perdre les amants, elle les sauve. Beaumarchais y combine les apartés, la répétition et l’ignorance inégale des personnages pour faire de Bartholo le complice de sa propre défaite. Basile, expert en calomnie, est réduit au silence par un mensonge collectif et par l’argent. Dans la Lettre modérée, l’auteur parle de cette « scène de stupéfaction » comme d’une nouveauté qui a beaucoup réjoui les spectateurs."
+   ],
+   "ouverture": [
+    "Dans Le Malade imaginaire de Molière, Toinette et Béralde persuadent Argan de ce qui leur convient en jouant sur sa peur de la maladie. Ici, l’homme bien portant accepte de se dire malade, sans être convaincu, parce qu’on l’a payé. Le rapprochement montre deux usages comiques de la fausse maladie : l’un repose sur la crédulité, l’autre sur l’intérêt."
+   ]
+  }
+ ],
+ "fiche_bac": {
+  "intro": "Le Barbier de Séville permet d’étudier la comédie d’intrigue au siècle des Lumières : un schéma traditionnel, un valet qui change de statut, une satire portée par le rire. Voici des pistes pour organiser ses connaissances.",
+  "problematiques": [
+   "Comment Beaumarchais renouvelle-t-il le vieux sujet du tuteur trompé ?",
+   "Le rire du Barbier de Séville est-il seulement un divertissement ?",
+   "Qui mène vraiment l’intrigue : Figaro, le Comte ou Rosine ?",
+   "En quoi les précautions de Bartholo sont-elles le moteur de l’action ?",
+   "Quelle place la musique tient-elle dans cette comédie ?"
+  ],
+  "axes": [
+   {
+    "titre": "Axe 1 : une comédie d’intrigue menée à toute vitesse",
+    "arguments": [
+     "Le délai crée l’urgence : on apprend dès l’acte I, scène 5 que Bartholo se marie le lendemain, et l’acte IV avance encore l’échéance à la nuit même.",
+     "Chaque réussite est suivie d’un obstacle : le billet de logement se heurte au brevet d’exemption (II, 14), la leçon de musique à l’arrivée de Basile (III, 11), l’entrée par la fenêtre à l’échelle enlevée (IV, 6).",
+     "Les objets relient les scènes : la chanson (I, 3), la lettre de Rosine (II, 2 ; III, 2 ; IV, 3 et 6), la clef de la jalousie (III, 6 à 12), le passe-partout (IV, 1 et 7)."
+    ]
+   },
+   {
+    "titre": "Axe 2 : des types anciens rendus nouveaux",
+    "arguments": [
+     "Bartholo est le barbon jaloux de la tradition, mais il est perspicace : l’enquête sur l’encre et les feuilles de papier (II, 11) le montre presque toujours sur la bonne piste.",
+     "Figaro garde l’adresse du valet de comédie, avec un passé, un métier et des opinions (I, 2).",
+     "Rosine lance l’intrigue avec sa chanson et mène seule la scène de la lettre échangée (II, 15) ; elle n’est pas une ingénue passive."
+    ]
+   },
+   {
+    "titre": "Axe 3 : une gaieté qui n’exclut pas la critique",
+    "arguments": [
+     "Les traits de Figaro atteignent les ministres, les maîtres et le monde des lettres (I, 2).",
+     "La tyrannie domestique est exposée par Bartholo lui-même, qui décide de ce qui est vrai (II, 7) et invoque le droit du plus fort (II, 15).",
+     "La calomnie de Basile (II, 8) montre comment une société fabrique ses victimes, et ses bourses comment une conscience s’achète (III, 11 ; IV, 7)."
+    ]
+   }
+  ],
+  "sujets": [
+   "Peut-on dire que Bartholo est l’artisan de son propre échec ?",
+   "Dans Le Barbier de Séville, la ruse est-elle toujours condamnable ?",
+   "Figaro est-il le personnage principal du Barbier de Séville ?",
+   "La gaieté du Barbier de Séville affaiblit-elle la critique sociale ?",
+   "Le théâtre a-t-il besoin de personnages déguisés pour dire la vérité ?"
+  ],
+  "oeuvres_en_echo": [
+   "Molière, L’École des femmes (1662) : Arnolphe enferme Agnès pour l’épouser et perd tout par excès de prudence ; le schéma est celui de Bartholo et Rosine.",
+   "Molière, Les Fourberies de Scapin (1671) : un valet inventif au service de jeunes amoureux, à comparer avec Figaro.",
+   "Marivaux, Le Jeu de l’amour et du hasard (1730) : un déguisement social pour éprouver la sincérité de l’amour, comme celui de Lindor.",
+   "Beaumarchais, Le Mariage de Figaro (1784) : la suite, où le Comte devient l’adversaire de Figaro et Rosine une épouse délaissée.",
+   "Molière, Le Malade imaginaire (1673) : la satire des médecins, et déjà une fausse leçon de musique qui permet à deux amants de se parler."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Où se déroule l’acte I ?",
+   "choix": [
+    "Dans la boutique de Figaro",
+    "Dans l’appartement de Rosine",
+    "Dans une rue de Séville, sous les fenêtres de Rosine",
+    "À Madrid, au Prado"
+   ],
+   "bonne": 2,
+   "explication": "La liste des personnages et la première indication de décor placent l’acte I dans la rue ; le reste de la pièce se passe chez Bartholo."
+  },
+  {
+   "q": "Sous quel nom le Comte se fait-il connaître de Rosine ?",
+   "choix": [
+    "Lindor",
+    "Alonzo",
+    "Basile",
+    "Balordo"
+   ],
+   "bonne": 0,
+   "explication": "Il chante à l’acte I, scène 6 qu’il est Lindor, simple bachelier. Alonzo est le nom qu’il prend devant Bartholo à l’acte III."
+  },
+  {
+   "q": "Quel objet Rosine laisse-t-elle tomber du balcon ?",
+   "choix": [
+    "Un mouchoir",
+    "Une clef",
+    "Une bague",
+    "Une chanson qui cache un billet"
+   ],
+   "bonne": 3,
+   "explication": "Acte I, scène 3 : ce sont les couplets de la Précaution inutile, avec un message que le Comte lit à la scène suivante."
+  },
+  {
+   "q": "Pourquoi Figaro a-t-il perdu son emploi d’apothicaire ?",
+   "choix": [
+    "Il avait volé des remèdes",
+    "Le ministre a appris qu’il écrivait",
+    "Il s’était battu avec un soldat",
+    "Il avait refusé de soigner un noble"
+   ],
+   "bonne": 1,
+   "explication": "À l’acte I, scène 2, il raconte que l’amour des lettres a été jugé incompatible avec l’esprit des affaires."
+  },
+  {
+   "q": "Combien Figaro doit-il à Bartholo ?",
+   "choix": [
+    "Dix pistoles",
+    "Six écus",
+    "Cent écus",
+    "Rien du tout"
+   ],
+   "bonne": 2,
+   "explication": "La dette de cent écus est rappelée aux actes II et III, et Figaro en réclame la quittance à la dernière scène."
+  },
+  {
+   "q": "Quel moyen Basile propose-t-il pour éloigner le Comte ?",
+   "choix": [
+    "Un duel",
+    "La calomnie",
+    "Un procès",
+    "Une forte somme d’argent"
+   ],
+   "bonne": 1,
+   "explication": "C’est l’objet de sa tirade à l’acte II, scène 8."
+  },
+  {
+   "q": "Quel indice trahit Rosine à l’acte II, scène 11 ?",
+   "choix": [
+    "Une tache d’encre sur son doigt",
+    "Une bougie allumée",
+    "Une porte ouverte",
+    "Une larme sur sa joue"
+   ],
+   "bonne": 0,
+   "explication": "Bartholo remarque l’encre, puis la sixième feuille manquante et la plume noircie."
+  },
+  {
+   "q": "Pourquoi le faux soldat ne peut-il pas loger chez Bartholo ?",
+   "choix": [
+    "La maison est pleine",
+    "Rosine s’y oppose",
+    "Il a perdu son billet",
+    "Bartholo a un brevet d’exemption"
+   ],
+   "bonne": 3,
+   "explication": "Acte II, scène 14 : depuis son voyage à Madrid, le docteur est dispensé de loger des gens de guerre."
+  },
+  {
+   "q": "Quelle lettre Bartholo lit-il pendant le faux malaise de Rosine ?",
+   "choix": [
+    "Celle de Lindor",
+    "Celle du cousin officier",
+    "Celle de Basile",
+    "Une page blanche"
+   ],
+   "bonne": 1,
+   "explication": "Rosine a échangé les deux papiers pendant qu’il fermait la porte (acte II, scène 15)."
+  },
+  {
+   "q": "Que fait Figaro quand Bartholo l’envoie chercher le nécessaire à barbe ?",
+   "choix": [
+    "Il s’enfuit",
+    "Il drogue les valets",
+    "Il vole la clef de la jalousie",
+    "Il écrit une lettre"
+   ],
+   "bonne": 2,
+   "explication": "Acte III, scène 10 : après avoir tout cassé dans l’escalier, il montre la clef au Comte."
+  },
+  {
+   "q": "Que répètent tous les personnages à Basile à l’acte III, scène 11 ?",
+   "choix": [
+    "D’aller se coucher",
+    "De chanter plus bas",
+    "De rendre l’argent",
+    "De chercher le notaire"
+   ],
+   "bonne": 0,
+   "explication": "Le Comte lance la formule, reprise par Figaro, Bartholo et Rosine, après avoir glissé une bourse à Basile."
+  },
+  {
+   "q": "Pourquoi Rosine accepte-t-elle d’épouser Bartholo à l’acte IV ?",
+   "choix": [
+    "Il menace de la tuer",
+    "Elle apprend que Lindor est mort",
+    "Elle a pitié de lui",
+    "Elle croit que Lindor l’a trahie pour le comte Almaviva"
+   ],
+   "bonne": 3,
+   "explication": "Bartholo lui montre sa lettre à la scène 3 et prétend la tenir d’une autre femme."
+  },
+  {
+   "q": "Qui sert de témoin au mariage avec Figaro ?",
+   "choix": [
+    "L’Éveillé",
+    "L’Alcade",
+    "Basile",
+    "Bartholo"
+   ],
+   "bonne": 2,
+   "explication": "Acte IV, scène 7 : le Comte demande à Basile d’être le second témoin et le décide avec une bourse."
+  },
+  {
+   "q": "Que conserve Bartholo à la fin de la pièce ?",
+   "choix": [
+    "La main de Rosine",
+    "L’argent de sa pupille",
+    "La maison de Figaro",
+    "Rien"
+   ],
+   "bonne": 1,
+   "explication": "Le Comte ne lui demande aucun compte. Basile lui fait remarquer que l’argent lui reste, et il le garde."
+  }
+ ],
+ "contexte": {
+  "intro": "Le Barbier de Séville est joué en 1775, au début du règne de Louis XVI, après plusieurs versions et plusieurs reports.",
+  "auteur": [
+   "Beaumarchais s’appelle à sa naissance, à Paris en 1732, Pierre-Augustin Caron. Horloger comme son père, il devient ensuite maître de harpe des filles de Louis XV, homme d’affaires, plaideur et écrivain. Un voyage à Madrid, en 1764, lui fait connaître l’Espagne, qu’il choisit plus tard pour décor.",
+   "Avant cette comédie, il a donné deux drames bourgeois, Eugénie en 1767 et Les Deux Amis en 1770, mal défendus par la critique. La Lettre modérée, qu’il place en tête du Barbier de Séville, les appelle par ironie des productions monstrueuses. Ce sont ses Mémoires contre le conseiller Goëzman, en 1773 et 1774, qui le rendent célèbre.",
+   "Le succès du Barbier lui donne envie de poursuivre l’histoire. Le Mariage de Figaro est créé en 1784 et La Mère coupable en 1792 ; les trois pièces forment la trilogie de Figaro. Beaumarchais meurt à Paris en 1799."
+  ],
+  "epoque": [
+   "La pièce naît au temps des Lumières. L’Encyclopédie de Diderot et d’Alembert vient d’être achevée, l’inoculation contre la variole fait débat, l’électricité passionne les curieux. Quand Bartholo rejette tout cela en bloc à la fenêtre, le public de 1775 reconnaît des discussions de son temps.",
+   "Beaumarchais a d’abord conçu un opéra-comique, dont il reste beaucoup de traces : chansons de Figaro, couplets de Lindor, air de Rosine. Il l’a ensuite transformé en comédie pour les Comédiens-Français. Les démêlés judiciaires de l’auteur ont retardé la représentation.",
+   "L’Espagne du texte est un décor de fantaisie, avec guitare, jalousies et alguazils. Beaumarchais répond avec humour à ceux qui lui reprochaient de faire critiquer des usages français par un habitant de Séville : il aurait pensé à écrire la pièce en espagnol, mais elle y aurait perdu de la gaieté pour le public parisien."
+  ],
+  "reception": [
+   "La première a lieu à la Comédie-Française le 23 février 1775. La pièce est alors en cinq actes, et le public la trouve trop longue : c’est un échec. Beaumarchais la resserre en quatre actes en quelques jours, et la représentation suivante, le 26 février, est un triomphe.",
+   "Il raconte cette chute et ce relèvement dans la Lettre modérée sur la chute et la critique du Barbier de Séville. Il y plaisante sur le sacrifice de son quatrième acte et réplique à un journaliste de Bouillon qui jugeait la pièce sans plan et sans caractères. Il défend son tuteur, moins sot que d’ordinaire, et la scène de stupéfaction de Basile, dont il souligne la nouveauté.",
+   "La comédie a inspiré deux opéras célèbres, celui de Paisiello en 1782 et celui de Rossini, créé à Rome en 1816. La pièce, elle, est restée au répertoire de la Comédie-Française, et Figaro est devenu l’un des personnages les plus connus du théâtre français."
+  ]
+ },
+ "faq_pages": {
+  "resume": [
+   {
+    "q": "Quel est le résumé court du Barbier de Séville ?",
+    "r": "Le comte Almaviva, déguisé en Lindor, veut épouser Rosine, enfermée par son tuteur Bartholo. Le barbier Figaro l’aide à entrer dans la maison, d’abord en soldat, puis en maître de musique. Malgré la jalousie du docteur et une lettre qui les brouille un moment, les amants signent leur contrat de mariage avant le retour de Bartholo."
+   },
+   {
+    "q": "Que se passe-t-il dans l’acte 1 du Barbier de Séville ?",
+    "r": "Sous les fenêtres de Rosine, le Comte retrouve son ancien valet Figaro. La jeune fille laisse tomber un billet caché dans une chanson. Le Comte apprend qu’elle n’est pas mariée, mais que Bartholo doit l’épouser le lendemain. Il lui chante qu’il s’appelle Lindor, et Figaro imagine de le faire entrer en soldat ivre."
+   },
+   {
+    "q": "Quel est le résumé de l’acte 2 du Barbier de Séville ?",
+    "r": "Figaro drogue les valets et reçoit de Rosine une lettre pour Lindor. Basile propose de calomnier le Comte. Bartholo devine que sa pupille a écrit. Le Comte entre en cavalier ivre, ne peut pas rester, mais remet une lettre. Rosine l’échange contre celle de son cousin et trompe ainsi son tuteur, qui lui demande pardon."
+   },
+   {
+    "q": "Quel est le résumé de l’acte 3 du Barbier de Séville ?",
+    "r": "Le Comte se présente comme Alonzo, remplaçant de Basile, et livre la lettre de Rosine pour être accepté. Pendant la leçon de musique, Figaro vole la clef de la jalousie. Basile survient ; on l’achète et on l’envoie se coucher. Bartholo surprend enfin les amants et chasse les deux complices."
+   },
+   {
+    "q": "Quel est le résumé de l’acte 4 du Barbier de Séville ?",
+    "r": "Bartholo fait croire à Rosine que Lindor la trahit ; elle accepte de l’épouser et révèle le rendez-vous. Le Comte entre par la fenêtre à minuit, se nomme et la détrompe. Le notaire amené par Basile les marie sur place. Bartholo revient trop tard avec la justice et doit signer."
+   }
+  ],
+  "personnages": [
+   {
+    "q": "Quels sont les personnages principaux du Barbier de Séville ?",
+    "r": "Ils sont cinq : Figaro, barbier et ancien valet ; le comte Almaviva, qui se cache sous les noms de Lindor et d’Alonzo ; Rosine, la jeune fille enfermée ; Bartholo, son tuteur médecin, qui veut l’épouser ; don Basile, maître de musique prêt à se vendre."
+   },
+   {
+    "q": "Qui est Lindor dans Le Barbier de Séville ?",
+    "r": "Lindor est le faux nom du comte Almaviva. Il le prend à l’acte I pour se faire passer auprès de Rosine pour un simple bachelier sans fortune, afin d’être aimé pour lui-même. Rosine n’apprend sa véritable identité qu’à l’acte IV, scène 6, quand il jette son manteau."
+   },
+   {
+    "q": "Quelle relation unit Figaro et le Comte ?",
+    "r": "Figaro a été le valet du Comte, qui l’avait recommandé pour un emploi. Quand ils se retrouvent à Séville, il est devenu barbier indépendant. Il aide son ancien maître par attachement et par intérêt. Le Comte a besoin de lui, ce qui rapproche les distances, comme Figaro le remarque avec malice."
+   }
+  ],
+  "themes-et-analyse": [
+   {
+    "q": "Pourquoi Beaumarchais place-t-il sa pièce en Espagne ?",
+    "r": "L’Espagne apporte la couleur, avec guitares, jalousies et sérénades, et une distance commode : les critiques contre les ministres ou les maîtres semblent viser un autre pays. Beaumarchais connaissait Madrid pour y avoir séjourné en 1764. Dans la Lettre modérée, il s’amuse de ceux qui avaient reconnu des usages français."
+   },
+   {
+    "q": "Le Barbier de Séville est-il une comédie classique ?",
+    "r": "En partie. L’action est unique, tient en moins de vingt-quatre heures et se limite à la rue et à la maison de Bartholo. Le schéma du tuteur trompé est traditionnel. Mais la prose vive, les chansons, les jeux de scène minutieux et le passé donné à Figaro annoncent un théâtre plus moderne."
+   }
+  ],
+  "citations": [
+   {
+    "q": "Quelle est la citation la plus connue du Barbier de Séville ?",
+    "r": "C’est la réplique de Figaro au Comte, à l’acte I, scène 2 : « Je me presse de rire de tout, de peur d’être obligé d’en pleurer. » La tirade de Basile sur la calomnie, à l’acte II, scène 8, est l’autre passage célèbre. La phrase sur la liberté de blâmer vient, elle, du Mariage de Figaro."
+   }
+  ],
+  "contexte-et-auteur": [
+   {
+    "q": "Quelle est la différence entre la pièce de Beaumarchais et l’opéra de Rossini ?",
+    "r": "La pièce de Beaumarchais est une comédie française en prose de 1775, avec quelques chansons. L’opéra de Rossini, créé à Rome en 1816, est entièrement construit sur la musique et chanté en italien, sur un livret de Cesare Sterbini. Il garde l’intrigue et les personnages, mais réduit une partie de la satire sociale portée par le texte."
+   },
+   {
+    "q": "Quel est l’ordre des pièces de la trilogie de Figaro ?",
+    "r": "Le Barbier de Séville (1775) ouvre la trilogie. Le Mariage de Figaro (1784) se passe quelques années plus tard, quand Rosine est devenue comtesse et que le Comte lui est infidèle. La Mère coupable (1792) montre la même famille bien des années après, dans un drame."
+   }
+  ]
+ }
+}

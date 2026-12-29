@@ -1,0 +1,897 @@
+{
+ "id": 541,
+ "titre_court": "Britannicus",
+ "genre": "tragédie en cinq actes et en vers",
+ "date": "1669",
+ "reponse_directe": "Britannicus est une tragédie en cinq actes et en vers de Jean Racine, créée en 1669. À Rome, le jeune empereur Néron fait enlever Junie, aimée de Britannicus, son frère par adoption et son rival. Il échappe à l’autorité de sa mère Agrippine et fait empoisonner Britannicus : c’est son premier crime.",
+ "resume_court": "Une seule journée au palais impérial. À l’aube, Agrippine attend à la porte de son fils, qui l’évite et vient d’arrêter en pleine nuit une princesse. Néron la veut pour épouse ; elle aime un autre homme. Espionnage, menaces, fausse réconciliation : tiraillé entre Burrhus, qui prêche la vertu, et Narcisse, qui flatte ses désirs, l’empereur choisit le poison. Le soir, le traître est tué par la foule et Junie se réfugie chez les vestales.",
+ "resume": [
+  "Au lever du jour, Agrippine attend devant la porte de son fils Néron. Elle a tout fait pour lui donner l’empire, en écartant Britannicus, fils de l’empereur Claudius. Or Néron la fuit, et il vient de faire enlever Junie, descendante d’Auguste, que Britannicus aime et qu’Agrippine lui avait promise. Burrhus, gouverneur de l’empereur, justifie son maître et lui refuse l’entrée. Agrippine se rapproche alors de Britannicus et lui donne rendez-vous chez l’affranchi Pallas. Le jeune prince se confie à Narcisse, son gouverneur, sans savoir que celui-ci le trahit.",
+  "À l’acte II, Néron exile Pallas, puis avoue à Narcisse qu’il aime Junie depuis qu’il l’a vue arriver, la nuit, en larmes au milieu des soldats. Il veut répudier sa femme Octavie, sœur de Britannicus, mais il craint encore sa mère. Il propose le mariage à Junie, qui refuse et déclare qu’elle aime Britannicus. Néron lui impose alors une épreuve cruelle : elle doit elle-même éloigner son amant, sous peine de le perdre, pendant que l’empereur les observe en cachette. Junie parle froidement à Britannicus, qui repart en la croyant infidèle. Néron, lui, a compris la force de leur amour ; il charge Narcisse d’entretenir les soupçons de son rival.",
+  "À l’acte III, Burrhus conseille en vain à l’empereur de renoncer à Junie. Agrippine, furieuse de l’exil de Pallas, menace de présenter Britannicus à l’armée et d’avouer ses propres crimes. Junie échappe un instant à la surveillance de Néron et explique à Britannicus qu’on les épiait. Il se jette à ses pieds ; Néron, prévenu par Narcisse, les surprend. Les deux rivaux s’affrontent vers contre vers. Néron fait arrêter Britannicus, puis ordonne que sa mère soit retenue au palais.",
+  "À l’acte IV, Agrippine rappelle longuement à son fils tout ce qu’elle a fait pour lui, crimes compris, et réclame la liberté des amants, le retour de Pallas et le droit de le voir à toute heure. Néron accepte tout. Dès qu’elle est sortie, il révèle à Burrhus qu’il a menti : il va faire mourir Britannicus. Burrhus se jette à ses pieds et obtient qu’il se réconcilie avec son frère. Mais Narcisse arrive avec le poison préparé par Locuste. Il échoue d’abord, puis touche l’orgueil de l’empereur en lui disant qu’Agrippine se vante de le dominer et que ses conseillers se moquent de lui. Néron sort avec lui sans annoncer sa décision.",
+  "À l’acte V, Britannicus se rend, confiant, au festin de réconciliation, malgré les pressentiments de Junie. Agrippine se croit redevenue toute-puissante. Un tumulte éclate : Burrhus raconte que Britannicus est tombé mort après avoir bu la coupe remplie par Narcisse, sous les yeux d’un Néron impassible. Agrippine accuse son fils en face et lui prédit qu’il la tuera, puis qu’il devra verser son propre sang. Albine apporte la dernière nouvelle : Junie s’est enfuie, a embrassé la statue d’Auguste et s’est vouée aux dieux ; le peuple l’a conduite au temple des vestales et a tué Narcisse, qui voulait l’arrêter. Néron erre, égaré, en répétant le nom de Junie. Burrhus souhaite que ce crime soit le dernier, vœu que l’Histoire a démenti."
+ ],
+ "chapitres": [
+  {
+   "titre": "Acte I, scène 1 — Agrippine devant la porte de Néron",
+   "resume": "Agrippine, Albine. Le jour se lève et Agrippine attend le réveil de son fils. Albine s’étonne : Néron gouverne depuis trois ans avec sagesse et comble sa mère d’honneurs. Agrippine répond que ce respect cache une disgrâce. Elle raconte le jour où, devant les ambassadeurs, l’empereur l’a écartée du trône en l’embrassant. Elle s’inquiète surtout de l’enlèvement nocturne de Junie, aimée de Britannicus. Elle avoue sa stratégie : tenir l’équilibre entre les deux princes pour rester indispensable.",
+   "citation": "Je le craindrais bientôt, s’il ne me craignait plus."
+  },
+  {
+   "titre": "Acte I, scène 2 — Burrhus barre le passage",
+   "resume": "Agrippine, Burrhus, Albine. Burrhus sort de chez l’empereur et annonce que celui-ci n’est pas visible. Agrippine l’accuse de lui voler son fils et lui rappelle qu’il lui doit sa fortune. Le vieux soldat réplique avec franchise : Néron n’est plus un fils, c’est le maître du monde, et Rome respire sous son règne. Interrogé sur l’enlèvement de Junie, il invoque la raison d’État : le mari d’une descendante d’Auguste pourrait devenir un rebelle. Agrippine comprend qu’on veut montrer à tous que ses promesses ne valent plus rien.",
+   "citation": "Ce n’est plus votre fils, c’est le maître du monde."
+  },
+  {
+   "titre": "Acte I, scène 3 — L’alliance d’Agrippine et de Britannicus",
+   "resume": "Britannicus, Agrippine, Narcisse, Albine. Britannicus arrive bouleversé, à la recherche de Junie, que des soldats ont traînée au palais. Agrippine partage sa colère, mais juge les plaintes inutiles. Elle affirme qu’elle tiendra sa promesse et, sans s’expliquer davantage, lui donne rendez-vous chez Pallas. La scène, très brève, rapproche deux anciens ennemis que Néron vient de blesser en même temps.",
+   "citation": "Tout ce que j’ai perdu, madame, est en ces lieux."
+  },
+  {
+   "titre": "Acte I, scène 4 — La confiance aveugle de Britannicus",
+   "resume": "Britannicus, Narcisse. Le prince hésite à se fier à Agrippine, qui a épousé son père pour sa ruine et peut-être hâté sa mort. Narcisse le pousse à s’allier avec elle et à passer des plaintes à l’action. Britannicus dit sa solitude : ses amis sont vendus, tous ses secrets parviennent à Néron. Il en conclut pourtant qu’il ne doit croire que Narcisse, et l’envoie sonder ses partisans et prendre des nouvelles de Junie. Le spectateur ne découvrira la trahison qu’à l’acte suivant.",
+   "citation": "Ou plutôt je fais vœu de ne croire que toi."
+  },
+  {
+   "titre": "Acte II, scène 1 — Le premier ordre de Néron",
+   "resume": "Néron, Burrhus, Narcisse, gardes. Première apparition de l’empereur. Il ménage sa mère en paroles, mais frappe son principal appui : Pallas, accusé d’empoisonner l’esprit d’Agrippine et de séduire Britannicus, doit avoir quitté Rome avant la fin du jour. Le ton est celui d’un maître qui ne discute pas. Néron renvoie ensuite tout le monde, sauf Narcisse : le conseiller de Britannicus est donc l’homme de confiance de l’empereur.",
+   "citation": "Je le veux, je l’ordonne ; et que la fin du jour / Ne le retrouve plus dans Rome ou dans ma cour."
+  },
+  {
+   "titre": "Acte II, scène 2 — Néron avoue son amour",
+   "resume": "Néron, Narcisse. Néron confie qu’il est amoureux de Junie depuis la nuit même, et raconte l’arrivée de la captive en larmes, à la lueur des flambeaux. Il apprend de Narcisse que Britannicus l’aime et qu’il est sans doute aimé. Sa jalousie s’éveille aussitôt. Narcisse l’encourage à répudier Octavie. Néron reconnaît alors sa faiblesse : il tremble encore devant sa mère. Il décide enfin que Britannicus verra Junie, mais que ce plaisir lui coûtera cher.",
+   "citation": "Mon génie étonné tremble devant le sien."
+  },
+  {
+   "titre": "Acte II, scène 3 — Néron offre l’empire à Junie",
+   "resume": "Néron, Junie. Junie allait voir Octavie ; elle tombe sur l’empereur et demande quel est son crime. Néron lui reproche d’avoir caché sa beauté, puis lui annonce qu’il lui a choisi un époux : lui-même. Junie refuse de prendre la place d’Octavie. Pressée, elle avoue qu’elle aime Britannicus, justement parce qu’il a tout perdu. Néron lui impose alors de le renvoyer elle-même, sans rien laisser paraître : il sera caché et surveillera jusqu’à ses regards. Un signe suffira pour condamner Britannicus.",
+   "citation": "J’ose dire pourtant que je n’ai mérité / Ni cet excès d’honneur, ni cette indignité."
+  },
+  {
+   "titre": "Acte II, scène 4 — L’arrivée de Britannicus est annoncée",
+   "resume": "Néron, Junie, Narcisse. Quelques répliques seulement. Narcisse annonce que Britannicus demande à voir la princesse et qu’il approche. Junie tente un dernier appel à la pitié de l’empereur. Néron se retire pour aller se cacher, après lui avoir répété sa menace : le sort de Britannicus dépend d’elle, et il la regardera pendant toute l’entrevue.",
+   "citation": "Madame, en le voyant, songez que je vous voi."
+  },
+  {
+   "titre": "Acte II, scène 5 — Junie tente de prévenir Britannicus",
+   "resume": "Junie, Narcisse. La scène tient en deux vers. Junie, affolée, supplie Narcisse de courir au-devant de son maître pour l’avertir. Elle ignore que cet homme travaille pour Néron. Elle n’a pas le temps d’achever sa phrase : Britannicus entre déjà. Le spectateur, qui connaît le double jeu de Narcisse depuis la scène 2, mesure à quel point elle est seule.",
+   "citation": "Je suis perdue ! et je le vois paraître."
+  },
+  {
+   "titre": "Acte II, scène 6 — L’entrevue sous surveillance",
+   "resume": "Britannicus, Junie, Narcisse ; Néron est caché. Britannicus laisse éclater sa joie de revoir Junie et la croit seule avec lui. Elle répond à peine, l’avertit à mots couverts que les murs peuvent avoir des yeux, puis fait l’éloge de Néron pour l’empêcher de se compromettre. Britannicus ne comprend pas cette froideur et se demande si l’empereur plaît à Junie. Elle le presse de partir. Il s’éloigne désespéré, persuadé d’être trahi.",
+   "citation": "Ces murs mêmes, seigneur, peuvent avoir des yeux ;"
+  },
+  {
+   "titre": "Acte II, scène 7 — Junie cache mal ses larmes",
+   "resume": "Néron, Junie, Narcisse. Néron sort de sa cachette et veut parler à Junie. Elle l’interrompt aussitôt : il a été obéi, elle demande seulement la permission de pleurer maintenant que Britannicus ne peut plus la voir. En trois vers, elle montre que sa froideur était un masque et que l’obéissance forcée n’a rien changé à son amour.",
+   "citation": "Laissez couler du moins / Des larmes dont ses yeux ne seront pas témoins."
+  },
+  {
+   "titre": "Acte II, scène 8 — La joie cruelle de Néron",
+   "resume": "Néron, Narcisse. Néron a compris, au silence même de Junie, combien elle aime Britannicus. Loin de renoncer, il se réjouit de la douleur de son rival et charge Narcisse de le tourmenter par de nouveaux soupçons. Resté seul, Narcisse dévoile en quatre vers son vrai mobile : la fortune l’appelle une seconde fois, et il sacrifiera les malheureux à son ambition.",
+   "citation": "Je me fais de sa peine une image charmante ;"
+  },
+  {
+   "titre": "Acte III, scène 1 — Burrhus combat l’amour de l’empereur",
+   "resume": "Néron, Burrhus. Burrhus annonce que Pallas obéira, mais avertit son maître : Agrippine, fille de Germanicus, reste puissante auprès des soldats, et l’amour de Néron pour Junie lui donne des armes. Il l’invite à se souvenir des vertus d’Octavie et à éviter Junie quelques jours, car on n’aime que si l’on veut aimer. Néron se moque de cette sagesse : Burrhus est compétent pour la guerre et le sénat, pas pour l’amour.",
+   "citation": "On n’aime point, seigneur, si l’on ne veut aimer."
+  },
+  {
+   "titre": "Acte III, scène 2 — L’inquiétude de Burrhus",
+   "resume": "Burrhus seul. Ce court monologue marque un tournant : le gouverneur comprend que la nature de Néron, qu’il croyait avoir domptée, est en train de se libérer. Il redoute les excès à venir et se sent isolé, car Sénèque est loin de Rome. Il songe à demander l’aide d’Agrippine, quand il la voit arriver.",
+   "citation": "Enfin, Burrhus, Néron découvre son génie :"
+  },
+  {
+   "titre": "Acte III, scène 3 — Les menaces d’Agrippine",
+   "resume": "Agrippine, Burrhus, Albine. Burrhus espérait une alliée ; il trouve une femme en colère. Agrippine lui reproche l’exil de Pallas et l’affront fait à Octavie. Elle menace de présenter Britannicus à l’armée et d’avouer publiquement les crimes commis pour couronner Néron, jusqu’au poison. Burrhus répond que personne ne croira un témoin qui s’accuse par vengeance, et que l’adoption de Néron par Claudius est légitime.",
+   "citation": "Je confesserai tout, exils, assassinats, / Poison même…"
+  },
+  {
+   "titre": "Acte III, scène 4 — La vraie raison de la colère",
+   "resume": "Agrippine, Albine. Albine conseille à sa maîtresse de cacher sa colère et s’étonne qu’elle risque son repos pour les amours des autres. Agrippine s’explique : la rivale de Junie, ce n’est pas Octavie, c’est elle. Octavie n’avait qu’un titre sans pouvoir ; une épouse aimée prendrait toute l’influence. La défense des amants est donc aussi un combat pour sa propre place.",
+   "citation": "Ma place est occupée, et je ne suis plus rien."
+  },
+  {
+   "titre": "Acte III, scène 5 — Un complot qui effraie Agrippine",
+   "resume": "Britannicus, Agrippine, Narcisse, Albine. Britannicus annonce que des sénateurs importants, Sylla, Pison, Plautus, sont prêts à soutenir leur cause. Agrippine s’alarme d’un tel appui, et le jeune homme voit bien qu’elle craint d’obtenir ce qu’elle a demandé. Elle promet de tenir parole et d’assiéger Néron de tous côtés, puis lui conseille d’éviter les regards de l’empereur. L’alliance est fragile : chacun garde ses soupçons.",
+   "citation": "J’assiégerai Néron de toutes parts."
+  },
+  {
+   "titre": "Acte III, scène 6 — Britannicus veut revoir Junie",
+   "resume": "Britannicus, Narcisse. Britannicus croit Junie infidèle, mais il ne parvient pas à la haïr et cherche des excuses à sa conduite. Narcisse entretient le poison du soupçon : Junie se serait cachée pour mieux séduire l’empereur. Il cherche surtout à faire sortir le prince. Junie paraît à ce moment ; Narcisse s’éclipse aussitôt pour avertir Néron.",
+   "citation": "Je la voudrais haïr avec tranquillité."
+  },
+  {
+   "titre": "Acte III, scène 7 — Junie dit la vérité",
+   "resume": "Britannicus, Junie. Junie s’est échappée pendant qu’Agrippine retient Néron. Elle supplie Britannicus de fuir ; il l’accable de reproches amers. Elle révèle alors que l’empereur les écoutait et lui ordonnait de feindre. Elle décrit la torture de se taire devant celui qu’on aime et qu’un seul regard aurait perdu. Britannicus, honteux et heureux, se jette à ses pieds, au moment où son rival approche.",
+   "citation": "Néron nous écoutait, et m’ordonnait de feindre."
+  },
+  {
+   "titre": "Acte III, scène 8 — L’affrontement des deux rivaux",
+   "resume": "Néron, Britannicus, Junie. Néron surprend Britannicus aux genoux de Junie et le raille. Le jeune prince ne baisse pas les yeux : il l’appelle Domitius, lui reproche ses violences et le fait de se cacher pour épier. Les répliques s’échangent vers contre vers. Junie s’interpose et offre de se faire vestale pour apaiser les deux hommes. Néron la fait reconduire dans son appartement et fait garder Britannicus dans celui d’Octavie.",
+   "citation": "J’obéissais alors, et vous obéissez."
+  },
+  {
+   "titre": "Acte III, scène 9 — Néron fait retenir sa mère",
+   "resume": "Néron, Burrhus. Persuadé qu’Agrippine l’a retenu exprès pour laisser les amants se rejoindre, Néron ordonne qu’on la garde au palais et qu’on remplace ses gardes par les siens. Burrhus proteste : c’est une mère, et on ne l’a pas entendue. L’empereur le menace à son tour : s’il refuse, d’autres répondront et d’elle et de lui. Le bon conseiller perd son crédit.",
+   "citation": "Quoi ! seigneur, sans l’ouïr ! Une mère !"
+  },
+  {
+   "titre": "Acte IV, scène 1 — Les conseils de Burrhus à Agrippine",
+   "resume": "Agrippine, Burrhus. Néron accepte d’entendre sa mère. Burrhus lui recommande la prudence : qu’elle se défende sans accuser, qu’elle tende les bras à son fils, qu’elle n’oublie pas qu’elle est devenue sa sujette. À la cour, dit-il, on ne cherche l’appui d’Agrippine que pour obtenir celui de l’empereur. Elle le congédie sèchement : elle veut être seule avec Néron.",
+   "citation": "Il est votre empereur. Vous êtes, comme nous, / Sujette à ce pouvoir qu’il a reçu de vous."
+  },
+  {
+   "titre": "Acte IV, scène 2 — Le grand face-à-face de la mère et du fils",
+   "resume": "Néron, Agrippine. Agrippine s’assied et fait asseoir son fils. Dans la plus longue tirade de la pièce, elle retrace tout ce qu’elle a fait pour lui : son mariage avec Claudius, l’adoption, l’éloignement des amis de Britannicus, la mort de l’empereur cachée au peuple. Elle dénonce ensuite son ingratitude. Néron répond qu’elle n’a travaillé que pour elle-même et que Rome refuse d’obéir à une femme. Agrippine passe alors aux larmes, puis dicte ses conditions. Néron cède sur tout, trop vite pour être sincère.",
+   "citation": "Mais Rome veut un maître, et non une maîtresse."
+  },
+  {
+   "titre": "Acte IV, scène 3 — Burrhus aux pieds de Néron",
+   "resume": "Néron, Burrhus. Burrhus se félicite de la paix ; Néron le détrompe : il n’embrasse Britannicus que pour l’étouffer et veut sa mort avant la fin du jour. Horrifié, Burrhus lui montre deux chemins, celui des vertus et celui des crimes qui s’enchaînent. Il lui rappelle le temps où il hésitait à signer la condamnation d’un coupable, puis se jette à ses pieds et offre sa vie. Néron, ébranlé, accepte de recevoir son frère.",
+   "citation": "J’embrasse mon rival, mais c’est pour l’étouffer."
+  },
+  {
+   "titre": "Acte IV, scène 4 — Narcisse retourne l’empereur",
+   "resume": "Néron, Narcisse. Narcisse apporte le poison de Locuste, déjà essayé sur un esclave. Néron annonce qu’il renonce. Le confident attaque alors point par point : Britannicus se vengera, Junie lui sera abandonnée, Agrippine se vante de sa victoire. Il assure que les Romains, habitués à servir, pardonneront tout. L’empereur résiste encore ; Narcisse l’emporte en rapportant les moqueries qui le peignent en cocher et en chanteur gouverné par Burrhus et Sénèque. Néron sort avec lui, sans dire ce qu’il décide.",
+   "citation": "Viens, Narcisse : allons voir ce que nous devons faire."
+  },
+  {
+   "titre": "Acte V, scène 1 — Les adieux de Britannicus et de Junie",
+   "resume": "Britannicus, Junie. Britannicus rayonne : Néron l’attend pour l’embrasser devant toute la jeunesse de la cour. Junie, elle, a peur. Ce changement est trop rapide, à la cour les paroles ne disent pas les pensées, et Narcisse lui paraît suspect. Britannicus juge le cœur des autres d’après le sien et refuse de se défier. Il est surtout touché des larmes de Junie, qui préfère sa misère à un empire. Il part malgré ses prières.",
+   "citation": "Et si je vous parlais pour la dernière fois !"
+  },
+  {
+   "titre": "Acte V, scène 2 — Agrippine envoie Britannicus au festin",
+   "resume": "Britannicus, Agrippine, Junie. Agrippine presse le jeune prince : l’empereur s’impatiente et les invités attendent leur embrassade pour laisser éclater leur joie. L’ironie tragique est forte, car c’est elle, sa protectrice, qui le pousse vers la mort. Britannicus demande à Junie d’aller embrasser Octavie et promet de revenir bientôt. On ne le reverra plus.",
+   "citation": "Prince, que tardez-vous ? partez en diligence."
+  },
+  {
+   "titre": "Acte V, scène 3 — L’illusion d’Agrippine",
+   "resume": "Agrippine, Junie. Agrippine remarque les pleurs de Junie et s’en étonne : elle garantit elle-même la paix. Elle décrit avec orgueil les caresses de Néron, ses confidences, ses embrassements, et croit son crédit rétabli. Elle voit déjà Rome à ses genoux. Au moment où elle propose de passer chez Octavie pour finir une journée heureuse, un tumulte se fait entendre. Junie comprend la première.",
+   "citation": "Rome encore une fois va connaître Agrippine ;"
+  },
+  {
+   "titre": "Acte V, scène 4 — L’annonce de la mort",
+   "resume": "Agrippine, Junie, Burrhus. Burrhus accourt et annonce en un vers que Britannicus expire ; il se corrige aussitôt : il est déjà mort. Junie n’écoute rien d’autre et s’élance pour le secourir ou le suivre. C’est sa dernière apparition sur scène. En quelques répliques brisées, la pièce passe du triomphe d’Agrippine à la catastrophe.",
+   "citation": "Madame, c’en est fait, Britannicus expire."
+  },
+  {
+   "titre": "Acte V, scène 5 — Le récit de l’empoisonnement",
+   "resume": "Agrippine, Burrhus. Burrhus raconte le meurtre. Néron s’est levé, a embrassé son frère, a bu le premier et invoqué les dieux. Narcisse a rempli la coupe ; Britannicus y a trempé les lèvres et il est tombé sans vie. La moitié des convives s’est enfuie en criant ; les courtisans expérimentés ont réglé leur visage sur celui de l’empereur. Celui-ci, sans quitter son lit de table, a parlé d’un simple malaise d’enfance. Burrhus veut quitter la cour.",
+   "citation": "Sur les yeux de César composent leur visage."
+  },
+  {
+   "titre": "Acte V, scène 6 — Agrippine accuse et maudit son fils",
+   "resume": "Néron, Agrippine, Burrhus, Narcisse. Agrippine arrête Néron et le désigne comme l’assassin. Il nie avec insolence en rappelant la mort de Claude. Narcisse, lui, justifie presque ouvertement le crime. Agrippine prononce alors une longue prophétie : Néron tuera sa mère, vivra poursuivi par ses remords, versera toujours plus de sang, puis le sien, et son nom deviendra une insulte pour les tyrans. Néron ne lui répond pas et sort avec Narcisse.",
+   "citation": "Et ton nom paraîtra, dans la race future, / Aux plus cruels tyrans une cruelle injure."
+  },
+  {
+   "titre": "Acte V, scène 7 — Agrippine et Burrhus réconciliés trop tard",
+   "resume": "Agrippine, Burrhus. Agrippine reconnaît son erreur : elle condamnait Burrhus et écoutait Narcisse. Elle a vu dans les yeux de Néron que rien ne l’arrêtera plus et s’attend à mourir. Burrhus souhaite la mort, lui aussi. Ce qui l’épouvante n’est pas le crime, que la jalousie explique, mais le calme de l’empereur, qui a regardé mourir son frère comme un tyran endurci.",
+   "citation": "Néron l’a vu mourir sans changer de couleur,"
+  },
+  {
+   "titre": "Acte V, scène 8 — La fuite de Junie et l’égarement de Néron",
+   "resume": "Agrippine, Burrhus, Albine. Albine raconte la fin. Junie s’est enfuie du palais, a embrassé les pieds de la statue d’Auguste et s’est consacrée aux dieux. Le peuple, ému, l’a menée au temple des vestales. Narcisse a voulu l’arrêter : la foule l’a tué. Néron est rentré muet, le regard perdu, avec le seul nom de Junie aux lèvres ; on craint qu’il ne se tue. Agrippine espère encore des remords. Burrhus formule le dernier vœu de la pièce.",
+   "citation": "Plût aux dieux que ce fût le dernier de ses crimes !"
+  }
+ ],
+ "personnages_intro": "La liste de Racine compte sept rôles parlants, auxquels s’ajoutent les gardes. Tous sont liés par le sang, l’adoption ou le service de l’empereur ; Octavie et Pallas, sans cesse nommés, ne paraissent jamais.",
+ "personnages": [
+  {
+   "nom": "Néron",
+   "role": "empereur, fils d’Agrippine",
+   "description": "Néron règne depuis trois ans et passe encore pour un bon prince. Fils de Domitius Ænobarbus, adopté par Claudius, il doit le trône aux manœuvres de sa mère et supporte mal cette dette. Il n’apparaît qu’à l’acte II, après avoir été beaucoup décrit. Son amour pour Junie, né d’une scène de violence, révèle sa cruauté : il se cache pour l’épier, jouit de la douleur de Britannicus, puis ment à sa mère. Il n’est pourtant pas décidé d’avance : à l’acte IV, Burrhus le fait reculer et il faut toute l’adresse de Narcisse pour le perdre. Dans sa première préface, Racine l’appelle « un monstre naissant ». À la fin, il a le pouvoir absolu et il a perdu la femme qu’il voulait.",
+   "citation": "Las de se faire aimer, il veut se faire craindre.",
+   "citation_source": "acte I, scène 1, Agrippine à propos de Néron"
+  },
+  {
+   "nom": "Britannicus",
+   "role": "fils de l’empereur Claudius et de Messaline",
+   "description": "Britannicus était l’héritier naturel de Claudius ; l’adoption de Néron l’a privé de l’empire. Isolé, surveillé, il ne garde que l’amour de Junie. Racine lui donne dix-sept ans dans sa première préface et le décrit plein de cœur, d’amour, de franchise et de crédulité. Cette franchise le rend courageux face à Néron, qu’il ose appeler Domitius, mais elle le perd : il se confie à Narcisse, croit Junie infidèle sur de fausses apparences et se rend sans méfiance au festin. Il incarne la victime innocente, incapable d’imaginer chez les autres la dissimulation qu’il n’a pas. Il meurt hors de scène, à l’acte V, d’une coupe empoisonnée.",
+   "citation": "Je crois qu’à mon exemple, impuissant à trahir, / Il hait à cœur ouvert, ou cesse de haïr.",
+   "citation_source": "acte V, scène 1"
+  },
+  {
+   "nom": "Agrippine",
+   "role": "mère de Néron, veuve de Claudius",
+   "description": "Fille de Germanicus, elle a épousé son oncle Claudius pour donner l’empire à son fils. Elle a écarté Britannicus, exilé, corrompu, et laisse planer le doute sur la mort de son mari. Au début de la pièce, elle ouvre la scène en suppliante, à la porte de Néron. Tout son combat vise à garder du pouvoir : si elle protège Britannicus et Junie, c’est pour tenir la balance entre les deux princes. Orgueilleuse, lucide sur les autres, elle se trompe sur elle-même quand elle croit, à l’acte V, avoir reconquis son fils. Racine écrit dans la seconde préface que la tragédie est autant sa disgrâce que la mort de Britannicus. Elle termine en prophétesse, annonçant son propre meurtre.",
+   "citation": "Je vois mes honneurs croître et tomber mon crédit.",
+   "citation_source": "acte I, scène 1"
+  },
+  {
+   "nom": "Junie",
+   "role": "descendante d’Auguste, amante de Britannicus",
+   "description": "Sœur de Silanus, qui s’est tué quand on lui a retiré Octavie, Junie est la dernière d’une illustre famille. Elle vivait loin de la cour avant d’être enlevée. Sa douceur ne l’empêche pas de résister : elle refuse le trône, avoue son amour à Néron en face, puis brave le danger pour détromper Britannicus. Elle est aussi la plus clairvoyante : à l’acte V, elle devine le piège et soupçonne Narcisse, que Britannicus défend. Après le meurtre, elle échappe à l’empereur en se consacrant à Vesta. Elle est ainsi la seule à lui infliger une défaite. Racine explique dans ses préfaces qu’il s’est inspiré d’une Junia Calvina citée par Tacite.",
+   "citation": "J’aime Britannicus. Je lui fus destinée / Quand l’empire devait suivre son hyménée :",
+   "citation_source": "acte II, scène 3"
+  },
+  {
+   "nom": "Burrhus",
+   "role": "gouverneur de Néron",
+   "description": "Ancien soldat tiré de l’obscurité par Agrippine, Burrhus a élevé Néron avec Sénèque. Il se présente comme un homme qui sait mal farder la vérité. Il croit au bien public et refuse que l’empereur reste sous la tutelle de sa mère. Son erreur est d’avoir pris une bonne conduite de façade pour une vertu réelle ; il le comprend dans son monologue de l’acte III. À l’acte IV, il obtient par ses larmes un court répit. Après le meurtre, il ne désire plus que mourir. Racine dit l’avoir choisi pour opposer un honnête homme à Narcisse. C’est lui qui raconte la mort de Britannicus et qui prononce le dernier vers.",
+   "citation": "Vertueux jusqu’ici, vous pouvez toujours l’être ;",
+   "citation_source": "acte IV, scène 3"
+  },
+  {
+   "nom": "Narcisse",
+   "role": "gouverneur de Britannicus et agent secret de Néron",
+   "description": "Affranchi de Claudius, Narcisse a la confiance entière de Britannicus et le vend à Néron. Il pratique le double langage : il pousse son maître à se révolter, rapporte ses paroles, nourrit sa jalousie contre Junie. Auprès de l’empereur, il ne donne pas d’ordres ; il flatte, il suggère, il réveille l’amour-propre. Sa grande scène est la dernière de l’acte IV, où il efface en quelques répliques tout l’effet du discours de Burrhus. Son seul mobile est sa fortune, comme il le dit dans son bref monologue de l’acte II. Il remplit la coupe empoisonnée, puis meurt sous les coups du peuple en voulant arrêter Junie.",
+   "citation": "Et, pour nous rendre heureux, perdons les misérables.",
+   "citation_source": "acte II, scène 8"
+  },
+  {
+   "nom": "Albine",
+   "role": "confidente d’Agrippine",
+   "description": "Albine écoute, questionne et rassure. Dans la première scène, son étonnement permet à Agrippine d’exposer la situation : elle défend Néron, qu’elle juge encore vertueux, et représente l’opinion commune des Romains. À l’acte III, elle conseille la prudence à sa maîtresse, qui ne l’écoute pas. Son rôle grandit au dénouement : c’est elle qui fait le récit de la fuite de Junie, de la mort de Narcisse et du désespoir de Néron. Racine lui confie donc à la fois l’ouverture et la fin de l’action.",
+   "citation": "Pour accabler César d’un éternel ennui, / Madame, sans mourir elle est morte pour lui,",
+   "citation_source": "acte V, scène 8"
+  },
+  {
+   "nom": "Gardes",
+   "role": "soldats de l’empereur",
+   "description": "Personnages muets, les gardes rendent visible la force de Néron. Ils l’accompagnent à sa première entrée, à l’acte II. À l’acte III, il lui suffit de les appeler pour faire enfermer Junie et Britannicus, puis pour entourer sa mère de ses propres hommes. À l’acte IV, il leur ordonne, par feinte, d’obéir à Agrippine. Leur présence rappelle que toute discussion au palais peut finir par une arrestation."
+  },
+  {
+   "nom": "Octavie",
+   "role": "épouse de Néron et sœur de Britannicus (n’apparaît pas)",
+   "description": "Fille de Claudius, Octavie a été mariée à Néron par Agrippine pour rapprocher celui-ci du trône. Elle ne paraît jamais, mais tout le monde parle d’elle. Néron se dit las de ses pleurs, lui reproche de ne pas lui donner d’héritier et veut la répudier ; Junie refuse de lui voler sa place ; Agrippine la défend par calcul. Son appartement sert de prison à Britannicus, puis de prétexte à la fuite de Junie. Elle est la victime silencieuse de la pièce.",
+   "citation": "À peine parle-t-on de la triste Octavie.",
+   "citation_source": "acte I, scène 1, Albine à propos d’Octavie"
+  },
+  {
+   "nom": "Pallas",
+   "role": "affranchi de Claudius, allié d’Agrippine (n’apparaît pas)",
+   "description": "Pallas a persuadé l’empereur Claudius d’épouser Agrippine, puis d’adopter Néron. Resté fidèle à Agrippine, il accueille chez lui la rencontre entre elle et Britannicus. Néron le bannit au début de l’acte II : c’est le premier coup porté à sa mère. Agrippine exige son retour à l’acte IV et l’obtient en paroles. On ne le voit pas, mais son sort mesure exactement le crédit d’Agrippine à la cour.",
+   "citation": "Pallas de ses conseils empoisonne ma mère ;",
+   "citation_source": "acte II, scène 1, Néron à propos de Pallas"
+  }
+ ],
+ "analyse_intro": "Racine ne montre pas un tyran installé : il montre le jour où un prince encore estimé choisit le crime. Les questions qui suivent partent de ce basculement et s’appuient sur les scènes précises où il se joue.",
+ "themes": [
+  {
+   "titre": "Pourquoi dit-on que Néron est un monstre naissant ?",
+   "texte": [
+    "L’expression vient de Racine lui-même. Dans sa première préface, il répond à ceux qui trouvaient l’empereur trop cruel, puis à ceux qui le trouvaient trop bon : Néron est « un monstre naissant », qui « n’a pas encore mis le feu à Rome ». La pièce raconte donc une naissance, et non un règne de terreur. Au lever du rideau, Albine peut encore vanter trois années de vertu.",
+    "Le monstre se forme par étapes. L’enlèvement de Junie est une première violence. À l’acte II, l’empereur découvre le plaisir de faire souffrir : il aime les larmes de sa captive et se fait de la peine de son rival « une image charmante ». À l’acte III, il emprisonne son frère et fait garder sa mère. À l’acte IV, il ment à Agrippine avec une aisance parfaite. Le meurtre ne survient qu’ensuite.",
+    "Racine garde pourtant une hésitation jusqu’au bout. Dans l’acte IV, Burrhus arrache à Néron une promesse de réconciliation, et Narcisse doit reprendre l’attaque à plusieurs reprises. Le public voit ainsi un choix, pas une fatalité mécanique. Le signe que la transformation est achevée se lit dans le récit de Burrhus : Néron regarde mourir Britannicus « sans changer de couleur ». Le crime lui est devenu naturel."
+   ],
+   "citations": [
+    "J’embrasse mon rival, mais c’est pour l’étouffer.",
+    "Néron l’a vu mourir sans changer de couleur, / Ses yeux indifférents ont déjà la constance / D’un tyran dans le crime endurci dès l’enfance."
+   ]
+  },
+  {
+   "titre": "Comment Agrippine perd-elle son pouvoir sur Néron ?",
+   "texte": [
+    "La première image de la pièce résume sa situation : la mère de l’empereur attend, seule et sans escorte, devant une porte fermée. Elle date elle-même le début de sa chute du jour où, devant les ambassadeurs, Néron s’est levé pour l’embrasser et l’a ainsi écartée du trône. Depuis, on lui donne des titres et on lui retire toute influence : « Je vois mes honneurs croître et tomber mon crédit. »",
+    "Sa défense consiste à s’allier avec celui qu’elle a dépouillé. En promettant Junie à Britannicus, elle veut garder un moyen de pression. Ce calcul se retourne contre elle, car il fait de Britannicus un danger politique aux yeux de Néron. À l’acte IV, celui-ci le dit à Burrhus : il veut être délivré « des fureurs d’Agrippine ». En protégeant le jeune homme, elle a contribué à le condamner.",
+    "Le grand entretien de l’acte IV, scène 2, paraît lui rendre la victoire. Elle parle pendant plus de cent vers, dicte ses conditions, obtient tout. Mais elle n’a rappelé que des bienfaits et des crimes, c’est-à-dire une dette, et Néron veut justement ne plus rien devoir. Son aveuglement éclate à l’acte V, scène 3, où elle célèbre son triomphe une minute avant l’annonce du meurtre. Il ne lui reste alors que la parole : la malédiction de la scène 6."
+   ],
+   "citations": [
+    "Ah ! que de la patrie il soit, s’il veut, le père ; / Mais qu’il songe un peu plus qu’Agrippine est sa mère.",
+    "L’ombre seule m’en reste ; et l’on n’implore plus / Que le nom de Sénèque, et l’appui de Burrhus."
+   ]
+  },
+  {
+   "titre": "Quelle place l’amour occupe-t-il dans la tragédie ?",
+   "texte": [
+    "Deux amours s’opposent. Celui de Britannicus et de Junie est né du malheur commun : ils ont perdu leur famille et leur rang. Junie explique à Néron que les revers du prince, « Ses honneurs abolis, son palais déserté », sont « autant de liens » qui l’attachent à lui. Aimer, pour elle, c’est consoler. Leur lien repose sur la confiance, et c’est pourquoi le silence imposé par Néron leur fait si mal.",
+    "L’amour de Néron naît au contraire d’un spectacle de force. Il a vu Junie captive, en pleurs, entre les soldats, et il avoue : « J’aimais jusqu’à ses pleurs que je faisais couler. » Il ne cherche pas à être connu d’elle ; il veut l’obtenir, comme une preuve de sa puissance. Quand elle refuse, il passe du compliment à la menace dans la même scène. Sa jalousie se mêle d’ailleurs à la politique, puisque son rival en amour est aussi son rival pour l’empire.",
+    "L’amour agit donc comme un révélateur. Il donne à Junie le courage de parler franchement au maître du monde, et à Néron l’occasion de rompre avec sa mère, sa femme et ses gouverneurs. Mais il échappe au pouvoir : l’empereur peut tuer Britannicus, il ne peut pas se faire aimer. Au dénouement, il ne lui reste qu’un nom, celui de Junie, qui « échappe de sa bouche »."
+   ],
+   "citations": [
+    "J’aime, que dis-je, aimer ? j’idolâtre Junie.",
+    "Britannicus est seul. Quelque ennui qui le presse, / Il ne voit, dans son sort, que moi qui s’intéresse,",
+    "Mais toujours de mon cœur ma bouche est l’interprète."
+   ]
+  },
+  {
+   "titre": "Pourquoi les personnages sont-ils sans cesse épiés ?",
+   "texte": [
+    "Le palais de Néron est un lieu où personne n’est seul. Britannicus sait que ses amis sont vendus et que son rival connaît ses projets. Agrippine ne peut plus parler à son fils sans témoin : deux surveillants assistent à leurs entretiens. L’espion principal, Narcisse, se tient à côté de sa victime, qui le remercie de sa fidélité.",
+    "L’acte II, scène 6, donne à cette surveillance sa forme la plus violente. Néron, caché, contrôle les mots de Junie et jusqu’à ses yeux : « J’entendrai des regards que vous croirez muets ». Junie tente de prévenir Britannicus par une formule à double sens, « Ces murs mêmes, seigneur, peuvent avoir des yeux ». Il ne l’entend pas. Le spectateur, lui, sait tout, et cette avance rend la scène pénible à regarder.",
+    "Voir devient ainsi une forme de pouvoir, et être vu un danger. La vérité du regard sert de contrepoint aux mensonges de la parole : Junie dit à Britannicus qu’elle a évité ses yeux qu’elle cherchait toujours. À la fin, les courtisans qui « composent leur visage » sur celui de César montrent où mène ce régime : chacun surveille sa propre figure. Britannicus est le seul à reprocher franchement à Néron de se cacher, à l’acte III, scène 8."
+   ],
+   "citations": [
+    "J’entendrai des regards que vous croirez muets ;",
+    "Combien tout ce qu’on dit est loin de ce qu’on pense ! / Que la bouche et le cœur sont peu d’intelligence !"
+   ]
+  },
+  {
+   "titre": "Burrhus et Narcisse : qui influence vraiment Néron ?",
+   "texte": [
+    "Racine a construit deux conseillers opposés. Dans la seconde préface, il dit avoir choisi Burrhus « pour opposer un honnête homme à cette peste de cour ». Le premier parle au nom de Rome, du bien public et de la gloire ; le second au nom des désirs de l’empereur. Burrhus contredit son maître, Narcisse ne contredit jamais Néron de front.",
+    "L’acte IV met leurs deux discours côte à côte. À la scène 3, Burrhus mise sur l’émotion et la mémoire : il rappelle l’innocence des premières années et se jette aux pieds du prince. Il réussit. À la scène 4, Narcisse n’essaie pas de réfuter la morale. Il cherche le point sensible. La peur d’une vengeance échoue, la jalousie échoue presque, le mépris des Romains ne suffit pas. L’amour-propre l’emporte, quand il répète les moqueries : « Burrhus conduit son cœur, Sénèque son esprit. »",
+    "Narcisse ne crée donc pas le crime de toutes pièces. Il connaît Néron mieux que Burrhus et l’aide à faire ce qu’il souhaite déjà. L’empereur le reconnaît : il n’a « que trop de pente » à punir l’audace de sa mère. La responsabilité reste la sienne, comme le dit Agrippine : « Narcisse a fait le coup, vous l’avez ordonné. »"
+   ],
+   "citations": [
+    "Vivez, régnez pour vous : c’est trop régner pour elle.",
+    "Vous n’avez qu’à marcher de vertus en vertus."
+   ]
+  },
+  {
+   "titre": "Pourquoi la pièce porte-t-elle le nom de Britannicus ?",
+   "texte": [
+    "Le titre surprend, car Britannicus parle moins que Néron ou Agrippine et meurt avant la fin. Les adversaires de Racine le lui ont reproché : ils trouvaient ce héros trop jeune pour une tragédie. L’auteur répond dans sa première préface qu’un prince de dix-sept ans, avec « beaucoup de cœur, beaucoup d’amour, beaucoup de franchise et beaucoup de crédulité », est très capable d’exciter la compassion.",
+    "Britannicus est aussi le centre de toutes les intrigues. Agrippine l’utilise contre son fils, Narcisse le vend, Junie l’aime, Néron le craint. Son existence rappelle à l’empereur que le trône revenait à un autre. Chaque acte rapproche le piège : la confidence faite au traître, l’entrevue épiée, l’arrestation, la promesse trompeuse, le festin.",
+    "Son nom désigne enfin l’événement qui sépare deux époques. Avant sa mort, Néron pouvait encore reculer ; après elle, Agrippine sait que son fils n’aura plus de frein. La seconde préface précise cependant que la tragédie « n’est pas moins la disgrâce d’Agrippine que la mort de Britannicus ». Le titre désigne donc la victime, et l’action montre ce que cette mort fait à tous les autres."
+   ],
+   "citations": [
+    "Mais je suis seul encor : les amis de mon père / Sont autant d’inconnus que glace ma misère,",
+    "Non, non, Britannicus est mort empoisonné ;"
+   ]
+  },
+  {
+   "titre": "En quoi Britannicus est-il une tragédie classique ?",
+   "texte": [
+    "La pièce respecte les trois unités. Le lieu est unique : une chambre du palais de Néron, où la scène est fixée dès la liste des personnages. L’action tient en une journée : Agrippine attend le réveil de son fils à la première scène, et l’on redoute la nuit à la dernière. L’intrigue est resserrée autour d’une seule question : Néron osera-t-il ? Racine défend dans la première préface « une action simple, chargée de peu de matière », soutenue par les seules passions des personnages.",
+    "La bienséance interdit de montrer le sang. Le meurtre de Britannicus, puis la mort de Narcisse, passent par deux récits, celui de Burrhus (V, 5) et celui d’Albine (V, 8). L’alexandrin donne au dialogue sa tenue et sa violence : dans l’affrontement de l’acte III, scène 8, les rivaux se répondent d’un vers à l’autre.",
+    "Le sujet vient de l’Antiquité, comme l’exige le genre, mais de l’histoire romaine et non de la légende. Racine reconnaît sa dette envers l’historien Tacite, qu’il appelle le plus grand peintre de l’Antiquité. Il suscite la terreur par Néron, la pitié par le jeune prince et par Junie. Le dénouement ne rétablit pas l’ordre : le tyran survit, et le dernier vers ouvre sur les crimes à venir."
+   ],
+   "citations": [
+    "Plût aux dieux que ce fût le dernier de ses crimes !",
+    "Ta main a commencé par le sang de ton frère ; / Je prévois que tes coups viendront jusqu’à ta mère."
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "texte": "Las de se faire aimer, il veut se faire craindre.",
+   "chapitre": "Acte I, scène 1, Agrippine",
+   "contexte": "Agrippine explique à Albine ce qui change chez son fils. L’antithèse entre aimer et craindre résume le passage du bon prince au tyran. Néron confirmera la formule à l’acte III : peu lui importe le bonheur des autres, pourvu qu’on le craigne."
+  },
+  {
+   "texte": "Je vois mes honneurs croître et tomber mon crédit.",
+   "chapitre": "Acte I, scène 1, Agrippine",
+   "contexte": "Albine vient d’énumérer les marques de respect que Néron accorde à sa mère. Agrippine répond que ces honneurs sont creux. Le chiasme place côte à côte les deux verbes contraires, croître et tomber : plus on l’honore, moins on l’écoute."
+  },
+  {
+   "texte": "Et que derrière un voile, invisible et présente, / J’étais de ce grand corps l’âme toute-puissante,",
+   "chapitre": "Acte I, scène 1, Agrippine",
+   "contexte": "Agrippine se souvient du temps où elle assistait en cachette aux séances du sénat. L’image du corps et de l’âme dit sa conception du pouvoir : diriger sans être vue. Néron reprendra ce procédé contre Junie et Britannicus à l’acte II."
+  },
+  {
+   "texte": "Moi, fille, femme, sœur et mère de vos maîtres !",
+   "chapitre": "Acte I, scène 2, Agrippine",
+   "contexte": "Agrippine écrase Burrhus sous sa généalogie : fille de Germanicus, épouse de Claudius, sœur de Caligula, mère de Néron. L’énumération montre son orgueil, mais aussi sa faiblesse, puisqu’elle doit rappeler ses titres à un homme qui lui barre la porte."
+  },
+  {
+   "texte": "Ce n’est plus votre fils, c’est le maître du monde.",
+   "chapitre": "Acte I, scène 2, Burrhus",
+   "contexte": "Burrhus répond à Agrippine, qui réclame son fils comme un bien personnel. Le vers oppose le lien privé et la fonction politique. Pour le gouverneur, l’empereur doit des comptes à Rome, et non à sa mère."
+  },
+  {
+   "texte": "Narcisse, c’en est fait, Néron est amoureux.",
+   "chapitre": "Acte II, scène 2, Néron",
+   "contexte": "Première confidence de l’empereur, qui parle de lui à la troisième personne, comme s’il s’étonnait lui-même. L’expression c’en est fait présente l’amour comme un événement irréversible. Burrhus emploiera les mêmes mots à l’acte V pour annoncer la mort de Britannicus."
+  },
+  {
+   "texte": "J’aimais jusqu’à ses pleurs que je faisais couler.",
+   "chapitre": "Acte II, scène 2, Néron",
+   "contexte": "Néron raconte sa nuit sans sommeil, occupée par l’image de Junie. Il avoue que ses larmes l’attirent et qu’il en est la cause. Ce vers est souvent cité pour montrer la cruauté mêlée à son désir."
+  },
+  {
+   "texte": "Mon génie étonné tremble devant le sien.",
+   "chapitre": "Acte II, scène 2, Néron",
+   "contexte": "Néron explique à Narcisse pourquoi il fuit sa mère. Au XVIIe siècle, étonné signifie frappé de stupeur. L’homme le plus puissant du monde redevient un enfant devant Agrippine ; se libérer de cette peur sera l’un des motifs de son crime."
+  },
+  {
+   "texte": "J’ose dire pourtant que je n’ai mérité / Ni cet excès d’honneur, ni cette indignité.",
+   "chapitre": "Acte II, scène 3, Junie",
+   "contexte": "Junie vient d’apprendre que Néron veut l’épouser, alors qu’elle a été amenée comme une criminelle. La symétrie des deux négations rejette à la fois l’enlèvement et le trône. Elle refuse avec une politesse ferme."
+  },
+  {
+   "texte": "Ces murs mêmes, seigneur, peuvent avoir des yeux ;",
+   "chapitre": "Acte II, scène 6, Junie",
+   "contexte": "Néron est caché et Junie ne peut pas le dire. Elle avertit Britannicus par une image à double sens. Il n’y voit qu’une crainte excessive. Le vers résume l’atmosphère de surveillance qui règne au palais."
+  },
+  {
+   "texte": "Je me fais de sa peine une image charmante ;",
+   "chapitre": "Acte II, scène 8, Néron",
+   "contexte": "Néron vient d’assister à l’entrevue de Junie et de Britannicus. Il devrait souffrir d’être rejeté ; il se console en savourant la douleur de son rival. L’alliance de peine et de charmante montre un plaisir pervers."
+  },
+  {
+   "texte": "Heureux ou malheureux, il suffit qu’on me craigne.",
+   "chapitre": "Acte III, scène 8, Néron",
+   "contexte": "Britannicus rappelle que le peuple devait bénir ce règne. Néron répond que le bonheur des sujets lui est indifférent. Il énonce ouvertement la maxime du tyran, qu’Agrippine avait devinée dès la première scène."
+  },
+  {
+   "texte": "J’obéissais alors, et vous obéissez.",
+   "chapitre": "Acte III, scène 8, Néron",
+   "contexte": "Britannicus évoque leur enfance, quand il était l’héritier. Néron réplique par un vers où le même verbe passe de l’imparfait au présent. Le renversement des rôles lui sert d’argument : seul compte celui qui commande aujourd’hui."
+  },
+  {
+   "texte": "Mais Rome veut un maître, et non une maîtresse.",
+   "chapitre": "Acte IV, scène 2, Néron",
+   "contexte": "Néron répond aux reproches d’Agrippine en se cachant derrière l’opinion publique. Le jeu sur les deux genres du même mot dit que l’empire refuse d’être gouverné par une femme. C’est surtout son propre désir d’indépendance qu’il exprime."
+  },
+  {
+   "texte": "J’embrasse mon rival, mais c’est pour l’étouffer.",
+   "chapitre": "Acte IV, scène 3, Néron",
+   "contexte": "Agrippine vient de sortir, sûre de la paix. Néron révèle à Burrhus que tout était feint. Le geste d’affection se change en geste de mort à la césure du vers. L’embrassade annoncée aura bien lieu, au festin, juste avant le poison."
+  },
+  {
+   "texte": "Vertueux jusqu’ici, vous pouvez toujours l’être ; / Le chemin est tracé, rien ne vous retient plus,",
+   "chapitre": "Acte IV, scène 3, Burrhus",
+   "contexte": "Burrhus tente d’arrêter Néron en lui montrant qu’il est encore libre. L’image du chemin prépare l’opposition entre une marche de vertus en vertus et une course de crime en crime. Il gagne, mais pour une scène seulement."
+  },
+  {
+   "texte": "Combien tout ce qu’on dit est loin de ce qu’on pense !",
+   "chapitre": "Acte V, scène 1, Junie",
+   "contexte": "Junie n’a passé qu’un jour à la cour et l’a comprise. Elle met en garde Britannicus, qui croit à la sincérité de Néron. La phrase vaut pour toute la pièce, où presque tous les personnages feignent."
+  },
+  {
+   "texte": "Mais ceux qui de la cour ont un plus long usage, / Sur les yeux de César composent leur visage.",
+   "chapitre": "Acte V, scène 5, Burrhus",
+   "contexte": "Dans son récit du meurtre, Burrhus observe les courtisans. Les plus expérimentés ne manifestent rien : ils attendent de voir la réaction de l’empereur pour choisir la leur. Racine peint en deux vers la servilité et la peur."
+  },
+  {
+   "texte": "Tes remords te suivront comme autant de furies ; / Tu croiras les calmer par d’autres barbaries ;",
+   "chapitre": "Acte V, scène 6, Agrippine",
+   "contexte": "Agrippine, qui vouvoyait Néron, passe au tutoiement pour le maudire. La comparaison avec les Furies, divinités de la vengeance, donne à sa prophétie une force antique. Elle décrit un engrenage : le crime sert à oublier le crime."
+  },
+  {
+   "texte": "Néron l’a vu mourir sans changer de couleur,",
+   "chapitre": "Acte V, scène 7, Burrhus",
+   "contexte": "Burrhus dit à Agrippine ce qui le désespère le plus. Un meurtre commis par jalousie aurait pu s’expliquer. Le calme de l’empereur prouve qu’il n’éprouve plus rien et que d’autres victimes suivront."
+  },
+  {
+   "texte": "Plût aux dieux que ce fût le dernier de ses crimes !",
+   "chapitre": "Acte V, scène 8, Burrhus",
+   "contexte": "Dernier vers de la tragédie. Le subjonctif imparfait exprime un souhait, déjà sans illusion. Le public connaît la suite : l’histoire romaine attribue à Néron le meurtre de sa mère, puis d’autres morts."
+  }
+ ],
+ "explications": [
+  {
+   "slug": "acte-1-scene-1",
+   "titre": "Acte I, scène 1 : l’exposition",
+   "extrait": "ALBINE.\nQuoi ! tandis que Néron s’abandonne au sommeil,\nFaut-il que vous veniez attendre son réveil ?\nQu’errant dans le palais, sans suite et sans escorte,\nLa mère de César veille seule à sa porte ?\nMadame, retournez dans votre appartement.\nAGRIPPINE.\nAlbine, il ne faut pas s’éloigner un moment.\nJe veux l’attendre ici : les chagrins qu’il me cause\nM’occuperont assez tout le temps qu’il repose.\nTout ce que j’ai prédit n’est que trop assuré :\nContre Britannicus Néron s’est déclaré.\nL’impatient Néron cesse de se contraindre ;\nLas de se faire aimer, il veut se faire craindre.\nBritannicus le gêne, Albine ; et chaque jour\nJe sens que je deviens importune à mon tour. […]\nALBINE.\nS’il est ingrat, madame ? Ah ! toute sa conduite\nMarque dans son devoir une âme trop instruite.\nDepuis trois ans entiers, qu’a-t-il dit, qu’a-t-il fait\nQui ne promette à Rome un empereur parfait ?\nRome, depuis trois ans par ses soins gouvernée,\nAu temps de ses consuls croit être retournée :\nIl la gouverne en père. Enfin Néron naissant\nA toutes les vertus d’Auguste vieillissant.\nAGRIPPINE.\nNon, non ; mon intérêt ne me rend point injuste :\nIl commence, il est vrai, par où finit Auguste ;\nMais crains que, l’avenir détruisant le passé,\nIl ne finisse ainsi qu’Auguste a commencé.\nIl se déguise en vain : je lis sur son visage\nDes fiers Domitius l’humeur triste et sauvage ;\nIl mêle avec l’orgueil qu’il a pris dans leur sang\nLa fierté des Nérons qu’il puisa dans mon flanc.\nToujours la tyrannie a d’heureuses prémices :\nDe Rome, pour un temps, Caïus fut les délices ;\nMais sa feinte bonté se tournant en fureur,\nLes délices de Rome en devinrent l’horreur.",
+   "situation": "Ce sont les premiers vers de la tragédie. Au lever du jour, dans une chambre du palais impérial, Agrippine attend devant la porte de son fils Néron ; sa confidente Albine s’en étonne. Une coupure supprime neuf lignes, où Albine rappelle que Néron doit l’empire à sa mère. L’extrait se termine sur le portrait inquiétant qu’Agrippine fait de l’empereur, encore absent de la scène.",
+   "problematique": "Comment cette ouverture fait-elle naître la figure d’un tyran avant même que Néron n’apparaisse ?",
+   "mouvements": [
+    {
+     "titre": "Une mère d’empereur à la porte",
+     "lignes": "l. 1 à 5 (de « Quoi ! » à « votre appartement »)",
+     "analyse": [
+      "La pièce commence par une surprise : « Quoi ! ». L’interjection jette le spectateur au milieu d’une situation déjà tendue. Albine ne raconte pas, elle s’étonne, et cet étonnement rend l’exposition naturelle. Deux questions enchaînées, l. 1 à 4, posent en même temps le lieu, l’heure et les personnages.",
+      "Racine construit une opposition visuelle. D’un côté, Néron « s’abandonne au sommeil » ; de l’autre, sa mère veille. Le fils repose à l’intérieur, la mère erre dehors. Le participe « errant » et les deux compléments privatifs « sans suite et sans escorte » (l. 3) dessinent une déchéance : une femme de ce rang devrait être entourée. La périphrase « La mère de César » (l. 4) souligne le scandale, car le titre le plus haut est associé à l’adjectif « seule » et à une position de solliciteuse.",
+      "La porte est le vrai centre de ce début. Fermée, elle matérialise la distance entre Agrippine et le pouvoir. Le conseil d’Albine, « retournez dans votre appartement » (l. 5), invite sa maîtresse à rentrer dans son rang. L’impératif, adouci par « Madame », est celui du bon sens ; il montre aussi que la confidente n’a pas encore compris la gravité de la crise."
+     ]
+    },
+    {
+     "titre": "L’inquiétude d’Agrippine : Néron change",
+     "lignes": "l. 6 à 14 (de « Albine, il ne faut pas » à « importune à mon tour »)",
+     "analyse": [
+      "Agrippine refuse de partir. L’expression « pas s’éloigner un moment » dit l’urgence, et le verbe « Je veux » (l. 7) rappelle la femme habituée à commander. Mais ce qu’elle veut se réduit désormais à attendre. Le mot « chagrins » (l. 7) a au XVIIe siècle un sens fort, celui de tourments.",
+      "Elle passe ensuite au fait politique. « Contre Britannicus Néron s’est déclaré » (l. 10) : l’inversion place les deux noms côte à côte au milieu du vers et les heurte. La conséquence est une sentence, bâtie sur un parallélisme et une antithèse : « Las de se faire aimer, il veut se faire craindre » (l. 12). Tout le programme de la pièce tient dans cet alexandrin. L’adjectif « Las » suggère que la bonté de Néron était un effort, donc un masque ; l’expression « cesse de se contraindre » (l. 11) allait déjà dans ce sens.",
+      "La fin de la réplique dévoile un motif plus personnel. Après Britannicus, qui « gêne » Néron, vient Agrippine elle-même : « Je sens que je deviens importune à mon tour » (l. 14). Le verbe de perception marque une intuition, et « à mon tour » établit une chaîne de victimes. Elle ne plaint pas seulement le jeune prince : elle se voit sur la même liste. Le spectateur apprend ainsi à douter de la pureté de ses intentions."
+     ]
+    },
+    {
+     "titre": "Le plaidoyer d’Albine",
+     "lignes": "l. 15 à 22 (de « S’il est ingrat » à « Auguste vieillissant »)",
+     "analyse": [
+      "Albine défend l’empereur et donne la version officielle du règne. Elle reprend le mot « ingrat » pour le repousser, puis avance une preuve par la durée : « Depuis trois ans entiers, qu’a-t-il dit, qu’a-t-il fait » (l. 17). La question oratoire attend la réponse rien. La répétition de « trois ans », l. 17 et 19, insiste sur un bilan déjà long.",
+      "L’éloge s’appuie sur l’histoire romaine. Sous Néron, Rome « Au temps de ses consuls croit être retournée » (l. 20), c’est-à-dire à la liberté de la République. Mais le verbe « croit » introduit un doute qu’Albine ne remarque pas : il s’agit peut-être d’une illusion. De même, Néron « la gouverne en père » (l. 21), image flatteuse que la suite démentira.",
+      "La formule finale oppose à la rime deux participes et deux âges : « Néron naissant / A toutes les vertus d’Auguste vieillissant ». Un jeune homme aurait d’emblée la sagesse d’un vieil empereur. Le compliment est imprudent, car il appelle une question : que deviendra Néron en vieillissant ? L’adjectif « naissant » fait entendre, pour le lecteur des préfaces, le monstre du même nom."
+     ]
+    },
+    {
+     "titre": "Le contre-portrait : la prophétie d’Agrippine",
+     "lignes": "l. 23 à 34 (de « Non, non » à « l’horreur »)",
+     "analyse": [
+      "La double négation « Non, non » (l. 23) ouvre la réfutation. Agrippine retourne la comparaison d’Albine par un chiasme : « Il commence, il est vrai, par où finit Auguste » (l. 24), mais il pourrait finir « ainsi qu’Auguste a commencé » (l. 26), donc dans le sang des guerres civiles. Les verbes commencer et finir échangent leurs places. La concession « il est vrai » donne à l’argument une apparence d’impartialité.",
+      "Elle passe ensuite de l’histoire au corps. « Il se déguise en vain : je lis sur son visage » (l. 27) : la mère se présente comme une lectrice qui déchiffre ce que la cour ne voit pas. Le caractère de Néron s’explique par l’hérédité. Du père vient « l’humeur triste et sauvage » (l. 28), où triste signifie sombre, farouche ; de la mère, « La fierté des Nérons qu’il puisa dans mon flanc » (l. 30). Dans la même phrase, Agrippine accuse son fils et revendique sa part : elle a mis au monde ce qu’elle redoute.",
+      "Le passage s’achève sur une maxime au présent de vérité générale : « Toujours la tyrannie a d’heureuses prémices » (l. 31). L’exemple de Caïus, l’empereur Caligula, la démontre. La reprise du mot « délices », d’abord à la rime puis au début du vers, encadre la métamorphose, et la rime « fureur » / « horreur » la scelle. Le passé de Rome annonce l’avenir de Néron."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez les propositions subordonnées dans « Quoi ! tandis que Néron s’abandonne au sommeil, / Faut-il que vous veniez attendre son réveil ? / Qu’errant dans le palais, sans suite et sans escorte, / La mère de César veille seule à sa porte ? » (l. 1 à 4).",
+    "Réponse : la proposition principale est « Faut-il », tournure impersonnelle à la forme interrogative, avec inversion du pronom. La première subordonnée, « tandis que Néron s’abandonne au sommeil », est une circonstancielle introduite par la locution conjonctive « tandis que » ; elle exprime la simultanéité et, ici, l’opposition. « que vous veniez attendre son réveil » est une complétive par « que », complément du verbe impersonnel ; son verbe est au subjonctif parce que « Faut-il » exprime la nécessité. Une seconde complétive est juxtaposée à la première : « Qu’[…] La mère de César veille seule à sa porte ». Le participe « errant » s’y rapporte au sujet, « La mère de César ». Effet : la phrase retarde ce sujet jusqu’au dernier vers, ce qui met en valeur la chute de rang."
+   ],
+   "conclusion": [
+    "Cette exposition donne en trente-quatre lignes l’essentiel : un palais fermé, une mère écartée, un jeune prince menacé, un empereur dont tout le monde parle et que personne ne voit. Le débat entre Albine et Agrippine oppose l’apparence d’un bon règne à la réalité d’une nature violente.",
+    "Racine crée ainsi une attente double. Le spectateur se demande qui des deux femmes a raison et guette l’entrée de Néron, repoussée à l’acte II. Il sait aussi que l’accusatrice n’est pas désintéressée."
+   ],
+   "ouverture": [
+    "Dans Tartuffe de Molière, joué dans sa version définitive en 1669, la même année que Britannicus, le personnage principal n’entre qu’à l’acte III, après que toute la maison s’est disputée à son sujet. Racine emploie un procédé voisin : le portrait contradictoire d’un absent. Mais l’hypocrite de Molière est démasqué et arrêté, tandis que Néron jette le masque et triomphe."
+   ]
+  },
+  {
+   "slug": "acte-2-scene-2",
+   "titre": "Acte II, scène 2 : le récit de Néron amoureux",
+   "extrait": "NÉRON.\nNarcisse, c’en est fait, Néron est amoureux.\nNARCISSE.\nVous !\nNÉRON.\nDepuis un moment, mais pour toute ma vie.\nJ’aime, que dis-je, aimer ? j’idolâtre Junie.\nNARCISSE.\nVous l’aimez !\nNÉRON.\nExcité d’un désir curieux,\nCette nuit je l’ai vue arriver en ces lieux,\nTriste, levant au ciel ses yeux mouillés de larmes,\nQui brillaient au travers des flambeaux et des armes ;\nBelle sans ornement, dans le simple appareil\nD’une beauté qu’on vient d’arracher au sommeil.\nQue veux-tu ? Je ne sais si cette négligence,\nLes ombres, les flambeaux, les cris et le silence,\nEt le farouche aspect de ses fiers ravisseurs,\nRelevaient de ses yeux les timides douceurs.\nQuoi qu’il en soit, ravi d’une si belle vue,\nJ’ai voulu lui parler, et ma voix s’est perdue :\nImmobile, saisi d’un long étonnement,\nJe l’ai laissé passer dans son appartement.\nJ’ai passé dans le mien. C’est là que, solitaire,\nDe son image en vain j’ai voulu me distraire.\nTrop présente à mes yeux je croyais lui parler ;\nJ’aimais jusqu’à ses pleurs que je faisais couler.\nQuelquefois, mais trop tard, je lui demandais grâce :\nJ’employais les soupirs, et même la menace.\nVoilà comme, occupé de mon nouvel amour,\nMes yeux, sans se fermer, ont attendu le jour.\nMais je m’en fais peut-être une trop belle image :\nElle m’est apparue avec trop d’avantage :\nNarcisse, qu’en dis-tu ?",
+   "situation": "Au début de l’acte II, Néron paraît enfin. Il vient d’exiler Pallas et de renvoyer tout le monde, sauf Narcisse, qui s’étonne de le voir inquiet alors que tout lui réussit. L’empereur se confie : il aime Junie, qu’il a fait enlever cette nuit même. L’extrait va de cet aveu à la question que Néron pose à son confident, une fois son récit achevé.",
+   "problematique": "En quoi ce récit d’un coup de foudre révèle-t-il déjà la violence de Néron ?",
+   "mouvements": [
+    {
+     "titre": "L’aveu : un empereur surpris par lui-même",
+     "lignes": "l. 1 à 5 (de « Narcisse, c’en est fait » à « Vous l’aimez ! »)",
+     "analyse": [
+      "Néron annonce son amour comme une catastrophe accomplie : « c’en est fait » (l. 1). Il parle de lui à la troisième personne, « Néron est amoureux », et ce détour a deux effets. Il montre un homme qui se regarde agir, comme un acteur devant son rôle ; il rappelle aussi que l’empereur ne se sépare jamais de son nom.",
+      "Les réactions de Narcisse, « Vous ! » (l. 2) et « Vous l’aimez ! » (l. 5), brisent l’alexandrin. Ce partage du vers entre les deux voix donne au dialogue un rythme haletant. Le confident feint la surprise pour encourager la confidence. Son étonnement laisse entendre que Néron n’avait pas encore connu de passion.",
+      "La déclaration elle-même va vers l’excès. L’antithèse entre « un moment » et « toute ma vie » (l. 3) oppose la rapidité du choc à une promesse d’éternité. Puis Néron se corrige : « J’aime, que dis-je, aimer ? j’idolâtre Junie » (l. 4). Cette épanorthose, figure par laquelle on reprend un mot jugé trop faible, remplace l’amour par l’idolâtrie. Le terme est religieux : on adore une image. La suite du récit montrera en effet que Néron aime une vision plus qu’une personne."
+     ]
+    },
+    {
+     "titre": "Le tableau nocturne : une beauté captive",
+     "lignes": "l. 6 à 15 (de « Excité d’un désir curieux » à « les timides douceurs »)",
+     "analyse": [
+      "Le récit commence par un mobile peu noble : « Excité d’un désir curieux » (l. 6). Néron est venu voir sa prisonnière comme on vient à un spectacle. Le verbe « je l’ai vue » (l. 7) donne la clé du passage : tout y passe par le regard. Il voit sans être vu, comme il le refera à la scène 6.",
+      "Racine compose un tableau en clair-obscur. Junie apparaît « Triste, levant au ciel ses yeux mouillés de larmes » (l. 8), dans une attitude de prière. Ses larmes « brillaient au travers des flambeaux et des armes » (l. 9). La rime des larmes et des armes unit la douleur et la violence dans une même lumière. Néron ne s’en indigne pas : il admire.",
+      "L’expression « Belle sans ornement, dans le simple appareil / D’une beauté qu’on vient d’arracher au sommeil » (l. 10 et 11) érotise la scène avec pudeur. Mais le verbe « arracher » rappelle le rapt, et le pronom « on » efface le coupable, qui est le narrateur lui-même.",
+      "L’énumération de la l. 13, « Les ombres, les flambeaux, les cris et le silence », associe des contraires : ombre et lumière, bruit et mutisme. Néron se demande si ce décor n’a pas fait naître son trouble. Les « fiers ravisseurs », où fier garde son sens ancien de cruel, font ressortir par contraste « les timides douceurs » de la jeune fille (l. 14 et 15). Il avoue ainsi, sans le mesurer, que la peur de Junie a nourri son désir."
+     ]
+    },
+    {
+     "titre": "La nuit de l’obsession",
+     "lignes": "l. 16 à 30 (de « Quoi qu’il en soit » à « qu’en dis-tu ? »)",
+     "analyse": [
+      "Le maître du monde perd ses moyens. « J’ai voulu lui parler, et ma voix s’est perdue » (l. 17) : la parole, instrument du pouvoir, lui manque. L’adjectif « Immobile », mis en tête du vers 18, et le mot « étonnement », très fort au XVIIe siècle, peignent une paralysie. Ce sont les signes habituels du coup de foudre dans la tragédie.",
+      "Le récit bascule ensuite de la réalité à l’imagination. Seul dans sa chambre, Néron continue la scène avec une absente : « Trop présente à mes yeux je croyais lui parler » (l. 22). Le mot « image » (l. 21), repris à la l. 28, confirme qu’il s’attache à une figure mentale. L’imparfait installe la durée d’une nuit d’insomnie.",
+      "C’est dans ce rêve éveillé que la cruauté affleure. « J’aimais jusqu’à ses pleurs que je faisais couler » (l. 23) : la locution « jusqu’à » marque un degré extrême, et la relative désigne enfin le responsable. L’amour de Néron ne cherche pas à consoler, il jouit de la souffrance qu’il provoque. La gradation est inversée à la l. 25 : des « soupirs », il passe à « la menace ». Il répète en pensée la conduite qu’il aura avec Junie dès la scène suivante.",
+      "La fin ramène au dialogue. Un éclair de lucidité, « Mais je m’en fais peut-être une trop belle image » (l. 28), laisse la place à une demande d’avis : « Narcisse, qu’en dis-tu ? » L’empereur se remet au jugement de son confident. Cette dépendance ouvre la porte à toutes les manipulations."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la proposition subordonnée dans « Belle sans ornement, dans le simple appareil / D’une beauté qu’on vient d’arracher au sommeil. » (l. 10 et 11).",
+    "Réponse : « qu’on vient d’arracher au sommeil » est une proposition subordonnée relative, introduite par le pronom relatif « qu’ », forme élidée de que. Elle complète le nom « beauté », son antécédent, dont elle est l’expansion au même titre qu’un adjectif épithète. Le pronom « qu’ » est complément d’objet direct du verbe « arracher ». Le sujet est le pronom indéfini « on », et le noyau verbal est la périphrase « vient d’arracher », qui exprime un passé tout proche. Effet : la relative glisse la violence du rapt à l’intérieur d’un groupe consacré à la beauté. Le pronom « on » évite à Néron de nommer celui qui a donné l’ordre, c’est-à-dire lui-même."
+   ],
+   "conclusion": [
+    "Néron raconte une rencontre amoureuse avec tous les signes du genre : éblouissement, silence, insomnie. Mais la beauté qu’il admire est une captive en pleurs, et il l’a mise dans cet état. Racine fait entendre dans la même phrase la séduction du récit et l’inquiétude qu’il inspire.",
+    "La scène prépare toute la suite : le goût de voir sans être vu, le passage de la prière à la menace, la confiance donnée à Narcisse. Le tyran se révèle d’abord dans sa façon d’aimer."
+   ],
+   "ouverture": [
+    "Dans Phèdre (1677), Racine fait raconter à l’héroïne un autre coup de foudre : elle dit avoir vu Hippolyte, rougi, pâli, et perdu l’usage de la parole. Les mêmes symptômes frappent les deux personnages. Mais Phèdre se juge coupable et combat sa passion, alors que Néron n’éprouve aucune honte et se sert de son pouvoir pour l’assouvir."
+   ]
+  },
+  {
+   "slug": "acte-2-scene-6",
+   "titre": "Acte II, scène 6 : l’entrevue épiée par Néron",
+   "extrait": "JUNIE.\nVous êtes en des lieux tout pleins de sa puissance :\nCes murs mêmes, seigneur, peuvent avoir des yeux ;\nEt jamais l’empereur n’est absent de ces lieux.\nBRITANNICUS.\nEt depuis quand, madame, êtes-vous si craintive ?\nQuoi ! déjà votre amour souffre qu’on le captive ?\nQu’est devenu ce cœur qui me jurait toujours\nDe faire à Néron même envier nos amours ?\nMais bannissez, madame, une inutile crainte :\nLa foi dans tous les cœurs n’est pas encore éteinte ;\nChacun semble des yeux approuver mon courroux ;\nLa mère de Néron se déclare pour nous.\nRome, de sa conduite elle-même offensée…\nJUNIE.\nAh ! seigneur ! vous parlez contre votre pensée.\nVous-même vous m’avez avoué mille fois\nQue Rome le louait d’une commune voix ;\nToujours à sa vertu vous rendiez quelque hommage ;\nSans doute la douleur vous dicte ce langage.\nBRITANNICUS.\nCe discours me surprend, il le faut avouer :\nJe ne vous cherchais pas pour l’entendre louer.\nQuoi ! pour vous confier la douleur qui m’accable,\nÀ peine je dérobe un moment favorable ;\nEt ce moment si cher, madame, est consumé\nÀ louer l’ennemi dont je suis opprimé !\nQui vous rend à vous-même, en un jour, si contraire ?\nQuoi ! même vos regards ont appris à se taire ?\nQue vois-je ? Vous craignez de rencontrer mes yeux !\nNéron vous plairait-il ? Vous serais-je odieux ?\nOh ! si je le croyais… Au nom des dieux, madame,\nÉclaircissez le trouble où vous jetez mon âme.\nParlez. Ne suis-je plus dans votre souvenir ?\nJUNIE.\nRetirez-vous, seigneur ; l’empereur va venir.\nBRITANNICUS.\nAprès ce coup, Narcisse, à qui dois-je m’attendre ?",
+   "situation": "Néron a ordonné à Junie d’éloigner elle-même Britannicus et s’est caché pour surveiller l’entretien : un geste ou un soupir coûterait la vie au jeune homme. Britannicus, qui se croit seul avec elle en présence de Narcisse, vient de lui dire sa joie et s’inquiète déjà de sa froideur. L’extrait va de la première réplique de Junie à la sortie de Britannicus.",
+   "problematique": "Comment Racine fait-il d’un dialogue amoureux une scène de torture, où chaque parole a deux sens ?",
+   "mouvements": [
+    {
+     "titre": "Un avertissement que Britannicus n’entend pas",
+     "lignes": "l. 1 à 12 (de « Vous êtes en des lieux » à « elle-même offensée… »)",
+     "analyse": [
+      "La première réplique de Junie est un message codé. Elle répond à l’enthousiasme de Britannicus par trois vers sur le lieu : ces lieux sont « tout pleins de sa puissance » (l. 1), et l’empereur n’en est jamais absent (l. 3). Le vers central, « Ces murs mêmes, seigneur, peuvent avoir des yeux » (l. 2), personnifie le décor. Pour Britannicus, c’est une image ; pour Junie, pour Narcisse et pour le public, c’est la vérité. Cette double énonciation fait la tension de la scène.",
+      "Junie prend un risque, puisque Néron l’écoute. Elle choisit donc des termes qui peuvent passer pour un éloge de l’autorité impériale. L’apostrophe « seigneur » garde la distance exigée.",
+      "Britannicus se trompe d’interprétation. Il ne cherche pas de quoi elle a peur, il s’étonne qu’elle ait peur : « Et depuis quand, madame, êtes-vous si craintive ? » (l. 4). Ses questions passent vite au reproche, avec le jeu sur l’amour qui « souffre qu’on le captive » (l. 5). Il rappelle un serment, celui de rendre Néron envieux de leur bonheur (l. 6 et 7). L’ironie est cruelle, car ce souhait est exactement réalisé : Néron les envie, et il est là.",
+      "Pour rassurer Junie, il dévoile ensuite ses appuis : « La mère de Néron se déclare pour nous » (l. 11). Chaque mot l’accuse davantage aux oreilles de l’empereur. La phrase suspendue, « Rome, de sa conduite elle-même offensée… » (l. 12), signale que Junie lui coupe la parole juste à temps."
+     ]
+    },
+    {
+     "titre": "Un éloge de Néron pour sauver Britannicus",
+     "lignes": "l. 13 à 17 (de « Ah ! seigneur ! » à « ce langage »)",
+     "analyse": [
+      "L’exclamation « Ah ! seigneur ! » (l. 13) trahit l’effroi avant que la phrase ne le recouvre. Junie doit effacer les paroles imprudentes de Britannicus. Elle lui prête donc une autre opinion : « vous parlez contre votre pensée ». L’affirmation est audacieuse, car elle l’accuse de mensonge alors qu’elle seule est en train de mentir.",
+      "Elle invente ou grossit un souvenir : il lui aurait avoué « mille fois » (l. 14) que Rome louait l’empereur « d’une commune voix » (l. 15). L’hyperbole vise le spectateur caché. Ces cinq vers fonctionnent comme une plaidoirie adressée à Néron par-dessus l’épaule de Britannicus : celui qu’il prend pour un ennemi l’admire.",
+      "La dernière phrase cherche une excuse : « Sans doute la douleur vous dicte ce langage » (l. 17). Le verbe dicter est chargé d’ironie. Celle à qui l’on dicte vraiment son langage, c’est Junie. Tout ce qu’elle dit par amour doit prendre l’apparence de l’indifférence, et son habileté même va convaincre Britannicus qu’elle l’abandonne."
+     ]
+    },
+    {
+     "titre": "La douleur de Britannicus et la rupture",
+     "lignes": "l. 18 à 32 (de « Ce discours me surprend » à « m’attendre ? »)",
+     "analyse": [
+      "Britannicus passe de la surprise à la plainte. Il oppose le prix de l’instant à l’usage qu’elle en fait : ce « moment favorable » (l. 21), dérobé avec peine, est « consumé / À louer l’ennemi dont je suis opprimé » (l. 22 et 23). La rime du participe consumé et du participe opprimé réunit la perte du temps et la perte de la liberté.",
+      "Le texte devient ensuite une série de questions brèves, l. 24 à 27. Britannicus observe ce qu’on lui cache et le voit presque : « même vos regards ont appris à se taire » (l. 25). La synesthésie, qui prête une voix aux yeux, répond à la menace de Néron à la scène 3, quand il assurait entendre des regards muets. Il remarque encore : « Vous craignez de rencontrer mes yeux ! » (l. 26). L’observation est juste, la conclusion fausse. Il en déduit une infidélité : « Néron vous plairait-il ? » (l. 27). Le conditionnel exprime une hypothèse qu’il redoute.",
+      "Les points de suspension de la l. 28 arrêtent la menace avant qu’elle ne soit dite. Suivent des supplications à l’impératif, « Éclaircissez » (l. 29), « Parlez » (l. 30). Or parler est la seule chose que Junie ne puisse pas faire. L’ordre de se taire et la prière de répondre l’enferment entre deux tortures.",
+      "Elle choisit le congé : « Retirez-vous, seigneur ; l’empereur va venir » (l. 31). La phrase a, une fois encore, deux sens. Elle le chasse et elle le sauve, et elle dit presque vrai, puisque Néron est à quelques pas. Britannicus sort en se tournant vers Narcisse (l. 32) : il cherche du réconfort auprès du traître. L’ironie tragique est complète."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la négation dans « Et jamais l’empereur n’est absent de ces lieux. » (l. 3).",
+    "Réponse : la phrase est à la forme négative. La négation est composée de deux éléments, l’adverbe de temps « jamais » et l’adverbe « n’ », forme élidée de ne, placé devant le verbe « est ». C’est une négation partielle : elle ne porte pas sur toute la phrase, mais sur le moment, et signifie à aucun moment. « jamais » est placé en tête, avant le sujet, ce qui est plus expressif que l’ordre courant, l’empereur n’est jamais absent. La négation porte sur un adjectif de sens négatif, « absent » : les deux valeurs s’annulent et la phrase affirme une présence constante. Effet : Junie dit que Néron est là sans pouvoir le dire. Cette litote est un avertissement que Britannicus prend pour une généralité."
+   ],
+   "conclusion": [
+    "La scène repose sur un déséquilibre d’information. Junie, Narcisse, Néron et le public savent ; Britannicus ignore. Chaque phrase de Junie est donc à la fois une protection et une blessure, et la jeune fille est forcée de participer à la souffrance de celui qu’elle aime.",
+    "Néron n’a pas prononcé un mot, et pourtant il dirige tout. Racine montre ainsi une tyrannie qui s’exerce jusque sur les yeux. L’épreuve produira un effet inattendu : à la scène 8, l’empereur aura compris, par le silence même de Junie, combien elle aime."
+   ],
+   "ouverture": [
+    "On retrouve un témoin caché dans On ne badine pas avec l’amour (1834) de Musset : Perdican courtise Rosette en sachant que Camille l’observe. La parole y est aussi détournée pour un spectateur invisible. Mais chez Musset les amoureux organisent eux-mêmes le piège par orgueil, tandis que Junie subit la contrainte d’un tyran et ne ment que pour sauver une vie."
+   ]
+  },
+  {
+   "slug": "acte-3-scene-8",
+   "titre": "Acte III, scène 8 : l’affrontement de Néron et de Britannicus",
+   "extrait": "NÉRON.\nEt que vous montrent-ils qui ne vous avertisse\nQu’il faut qu’on me respecte et que l’on m’obéisse ?\nBRITANNICUS.\nIls ne nous ont pas vu l’un et l’autre élever,\nMoi pour vous obéir, et vous pour me braver ;\nEt ne s’attendaient pas, lorsqu’ils nous virent naître,\nQu’un jour Domitius me dût parler en maître.\nNÉRON.\nAinsi par le destin nos vœux sont traversés ;\nJ’obéissais alors, et vous obéissez.\nSi vous n’avez appris à vous laisser conduire,\nVous êtes jeune encore, et l’on peut vous instruire.\nBRITANNICUS.\nEt qui m’en instruira ?\nNÉRON.\nTout l’empire à la fois,\nRome.\nBRITANNICUS.\nRome met-elle au nombre de vos droits\nTout ce qu’a de cruel l’injustice et la force,\nLes emprisonnements, le rapt et le divorce ?\nNÉRON.\nRome ne porte point ses regards curieux\nJusque dans des secrets que je cache à ses yeux.\nImitez son respect.\nBRITANNICUS.\nOn sait ce qu’elle en pense.\nNÉRON.\nElle se tait du moins : imitez son silence.\nBRITANNICUS.\nAinsi Néron commence à ne se plus forcer.\nNÉRON.\nNéron de vos discours commence à se lasser.\nBRITANNICUS.\nChacun devait bénir le bonheur de son règne.\nNÉRON.\nHeureux ou malheureux, il suffit qu’on me craigne.\nBRITANNICUS.\nJe connais mal Junie, ou de tels sentiments\nNe mériteront pas ses applaudissements.\nNÉRON.\nDu moins, si je ne sais le secret de lui plaire,\nJe sais l’art de punir un rival téméraire.\nBRITANNICUS.\nPour moi, quelque péril qui me puisse accabler,\nSa seule inimitié peut me faire trembler.\nNÉRON.\nSouhaitez-la ; c’est tout ce que je puis vous dire.\nBRITANNICUS.\nLe bonheur de lui plaire est le seul où j’aspire.\nNÉRON.\nElle vous l’a promis, vous lui plairez toujours.\nBRITANNICUS.\nJe ne sais pas du moins épier ses discours.\nJe la laisse expliquer sur tout ce qui me touche,\nEt ne me cache point pour lui fermer la bouche.\nNÉRON.\nJe vous entends. Eh bien ! gardes !",
+   "situation": "Junie vient de révéler à Britannicus que Néron les épiait. Britannicus s’est jeté à ses pieds et l’empereur, averti par Narcisse, les a surpris. Après quelques vers d’ironie sur leur tendresse, les deux rivaux s’affrontent devant elle. L’extrait commence quand Néron exige le respect et s’arrête au moment où il appelle ses gardes.",
+   "problematique": "Comment ce duel verbal donne-t-il la victoire morale à celui qui va perdre la liberté ?",
+   "mouvements": [
+    {
+     "titre": "Qui a le droit de commander ?",
+     "lignes": "l. 1 à 10 (de « Et que vous montrent-ils » à « vous instruire »)",
+     "analyse": [
+      "Néron parle d’abord en maître des lieux. Sa question oratoire (l. 1 et 2) fait du palais lui-même une leçon d’obéissance : les murs avertissent Britannicus « qu’il faut qu’on me respecte et que l’on m’obéisse ». Le pronom « on » réduit le prince à un sujet parmi d’autres, et les deux subjonctifs martèlent l’exigence.",
+      "Britannicus reprend l’image et la retourne. Ces mêmes lieux n’ont pas vu les deux garçons grandir ainsi, « Moi pour vous obéir, et vous pour me braver » (l. 4). Le parallélisme des pronoms met les rivaux à égalité et rappelle la vérité que Néron veut effacer : l’héritier, c’était lui. Le coup le plus rude est un nom. « Qu’un jour Domitius me dût parler en maître » (l. 6) : Domitius est le nom de naissance de Néron, avant l’adoption. En l’employant, Britannicus lui retire d’un mot la famille impériale.",
+      "Néron ne discute pas le passé. Il le balaie par une formule où le même verbe change de temps et de sujet : « J’obéissais alors, et vous obéissez » (l. 8). L’imparfait contre le présent, « je » contre « vous » : le droit cède devant le fait. Il ajoute la condescendance. Britannicus est « jeune encore », et l’on peut « vous instruire » (l. 10). Le verbe, qui appartient à l’école, cache une menace."
+     ]
+    },
+    {
+     "titre": "Rome : le peuple ou la peur",
+     "lignes": "l. 11 à 25 (de « Et qui m’en instruira ? » à « qu’on me craigne »)",
+     "analyse": [
+      "La dispute s’élargit à la politique. À la question « Et qui m’en instruira ? », Néron répond par une surenchère : « Tout l’empire à la fois, / Rome » (l. 12 et 13). Le nom de la ville, rejeté seul au début du vers suivant, sonne comme un argument définitif. Britannicus s’en empare aussitôt, dans la même mesure : « Rome met-elle au nombre de vos droits […] ? » (l. 14).",
+      "Son accusation s’organise en trois termes : « Les emprisonnements, le rapt et le divorce » (l. 16). Chacun renvoie à un fait précis, le rapt à celui de Junie, le divorce au sort promis à Octavie. Face à cette liste, Néron ne nie rien. Il défend le secret : Rome « ne porte point ses regards curieux » sur ce qu’il cache (l. 17 et 18). Le mot curieux revient ici avec ironie, lui qui avouait à l’acte II son propre désir curieux.",
+      "L’échange se resserre alors. Les répliques tiennent en un vers ou un demi-vers : c’est une stichomythie, échange rapide où chacun reprend les mots de l’autre pour les lui renvoyer. « Imitez son respect » (l. 19) devient « imitez son silence » (l. 21) ; « Ainsi Néron commence » (l. 22) appelle « Néron de vos discours commence à se lasser » (l. 23). Néron se nomme lui-même à la troisième personne, comme pour opposer son nom d’empereur à celui de Domitius.",
+      "Le sommet est atteint l. 25 : « Heureux ou malheureux, il suffit qu’on me craigne. » Agrippine l’avait prédit dans la première scène, et l’empereur le proclame. Le bonheur du peuple n’est plus qu’une alternative sans importance, placée en tête du vers pour être aussitôt écartée."
+     ]
+    },
+    {
+     "titre": "Junie, terrain perdu de l’empereur",
+     "lignes": "l. 26 à 38 (de « Je connais mal Junie » à « gardes ! »)",
+     "analyse": [
+      "Britannicus ramène le débat à la jeune femme, muette témoin de la scène. Il emploie une litote élégante : de tels sentiments « Ne mériteront pas ses applaudissements » (l. 27). Le terme vient du théâtre et traite Néron comme un acteur qui aurait manqué son effet. L’empereur doit reconnaître son échec amoureux, mais il le compense par la violence : s’il ignore « le secret de lui plaire », il connaît « l’art de punir un rival téméraire » (l. 28 et 29). Plaire et punir s’opposent terme à terme, avec la même attaque de consonne.",
+      "Britannicus répond par une fierté amoureuse. Rien ne l’effraie, sauf de déplaire à Junie : « Sa seule inimitié peut me faire trembler » (l. 31). Néron réplique par une phrase énigmatique : « Souhaitez-la » (l. 32). Le conseil est une menace, puisque l’amour de Junie va coûter la vie à celui qu’elle aime. Mais Britannicus persiste : « Le bonheur de lui plaire est le seul où j’aspire » (l. 33).",
+      "La dernière attaque touche juste. « Je ne sais pas du moins épier ses discours » (l. 35) : en feignant d’avouer une incapacité, Britannicus dénonce la bassesse de l’empereur caché derrière un mur. Il précise le grief dans le vers final, où il se vante de ne pas se dissimuler « pour lui fermer la bouche » (l. 37). Deux négations suffisent à dessiner, en creux, le portrait de Néron.",
+      "Celui-ci n’a plus de réponse. « Je vous entends. Eh bien ! gardes ! » (l. 38) : la phrase se défait et l’appel à la force remplace l’argument. Néron gagne parce qu’il a des soldats, et Racine fait voir au même instant qu’il a perdu la discussion."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez les propositions subordonnées dans « Et que vous montrent-ils qui ne vous avertisse / Qu’il faut qu’on me respecte et que l’on m’obéisse ? » (l. 1 et 2).",
+    "Réponse : la principale, « Et que vous montrent-ils », est une interrogation partielle ; le pronom interrogatif « que » est complément d’objet direct de « montrent ». La proposition « qui ne vous avertisse » est une relative qui complète ce pronom. Son verbe est au subjonctif, car l’existence même de l’antécédent est mise en doute, et « ne » y nie à lui seul. De « avertisse » dépend la complétive « Qu’il faut », complément du verbe. Celle-ci commande à son tour deux complétives coordonnées par « et » : « qu’on me respecte » et « que l’on m’obéisse », au subjonctif après « il faut ». Effet : la question est rhétorique et signifie que tout, ici, rappelle le devoir d’obéir. L’emboîtement des subordonnées place le verbe obéir en fin de phrase, à la rime."
+   ],
+   "conclusion": [
+    "Le duel suit une progression nette : le rang, puis Rome, puis Junie. Sur chacun de ces terrains, Britannicus oppose le droit, l’opinion et l’amour à un adversaire qui ne connaît que la contrainte. La vivacité des répliques fait de l’alexandrin une arme partagée.",
+    "L’appel aux gardes règle le conflit sans le résoudre. Britannicus a humilié l’empereur devant la femme qu’il désire : en disant la vérité, il a hâté sa propre perte. À l’acte suivant, Néron ne parlera plus d’emprisonner son rival, mais de le tuer."
+   ],
+   "ouverture": [
+    "Dans Le Cid (1637) de Corneille, don Diègue et le comte s’affrontent aussi à l’acte I par des répliques d’un vers, à propos d’un honneur que chacun croit mériter, et la querelle s’achève par un soufflet. Racine reprend cette forme du duel verbal, mais l’inégalité est ici totale : l’un des deux adversaires peut faire arrêter l’autre d’un mot."
+   ]
+  }
+ ],
+ "fiche_bac": {
+  "intro": "Britannicus permet de travailler l’objet d’étude sur le théâtre : tragédie classique, représentation du pouvoir, mensonge et regard. Voici des problématiques, un plan détaillé et des sujets pour préparer l’écrit comme l’oral.",
+  "problematiques": [
+   "Comment Racine montre-t-il la naissance d’un tyran plutôt que son règne ?",
+   "En quoi la passion amoureuse et la passion du pouvoir se confondent-elles dans la pièce ?",
+   "Néron est-il libre de ses choix ou poussé au crime par son entourage ?",
+   "Quel rôle le regard et la surveillance jouent-ils dans la tension tragique ?",
+   "La parole est-elle, dans Britannicus, un moyen d’agir ou un piège ?"
+  ],
+  "axes": [
+   {
+    "titre": "Axe 1 : la naissance d’un tyran",
+    "arguments": [
+     "Un passé encore vertueux rend la chute visible : Albine loue trois ans de bon gouvernement (I, 1) et Burrhus rappelle que Néron répugnait à signer une condamnation à mort (IV, 3).",
+     "La violence progresse de scène en scène : enlèvement, exil de Pallas (II, 1), chantage sur Junie (II, 3), arrestation de Britannicus (III, 8), garde imposée à Agrippine (III, 9), puis poison (V, 5).",
+     "Le crime révèle une nature : au festin, Néron reste impassible, et Burrhus y reconnaît la constance d’un tyran endurci (V, 7)."
+    ]
+   },
+   {
+    "titre": "Axe 2 : un conflit de famille qui devient une affaire d’État",
+    "arguments": [
+     "Agrippine confond l’amour maternel et la politique : elle a fait de son fils un empereur pour régner derrière lui, comme le montre le souvenir du voile au sénat (I, 1).",
+     "Britannicus est à la fois un frère par adoption, un rival en amour et un prétendant au trône ; les trois motifs se mêlent dans la réponse de Néron à Burrhus : « Ma gloire, mon amour, ma sûreté, ma vie. » (IV, 3).",
+     "Octavie, épouse délaissée, sert d’argument à chacun sans être jamais entendue : la raison d’État écrase les personnes."
+    ]
+   },
+   {
+    "titre": "Axe 3 : le règne du mensonge et du regard",
+    "arguments": [
+     "Narcisse trahit celui qui lui fait confiance. Le public l’apprend au début de l’acte II, juste après avoir entendu Britannicus lui jurer sa foi (I, 4).",
+     "Néron transforme Junie en actrice malgré elle dans l’entrevue surveillée (II, 6), puis joue lui-même la réconciliation devant sa mère (IV, 2) et devant la cour (V, 5).",
+     "Les cœurs sincères sont vaincus sur scène, mais Junie échappe au tyran par la fuite et la consécration aux dieux (V, 8)."
+    ]
+   }
+  ],
+  "sujets": [
+   "Peut-on dire que Narcisse est le véritable responsable de la mort de Britannicus ?",
+   "Selon la seconde préface, la tragédie est autant la disgrâce d’Agrippine que la mort de Britannicus. Votre lecture confirme-t-elle ce jugement ?",
+   "Dans Britannicus, le pouvoir rend-il les personnages plus forts ou plus seuls ?",
+   "Le spectateur peut-il éprouver de la pitié pour Néron ?",
+   "Le théâtre est-il un bon moyen de réfléchir sur la tyrannie ? Vous vous appuierez sur Britannicus et sur d’autres pièces."
+  ],
+  "oeuvres_en_echo": [
+   "Corneille, Cinna : Auguste, menacé par un complot, choisit la clémence ; l’exact contraire du chemin suivi par Néron.",
+   "Racine, Bérénice (1670) : un autre empereur romain, Titus, sacrifie son amour à Rome, alors que Néron sacrifie Rome à ses désirs.",
+   "Musset, Lorenzaccio (1834) : Florence sous un duc débauché ; le crime politique, le masque et la corruption y sont vus du côté du meurtrier du tyran.",
+   "Camus, Caligula : un empereur romain pousse jusqu’à l’absurde la logique du pouvoir absolu ; Agrippine cite justement Caligula en exemple dans la première scène."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Où se trouve Agrippine au lever du rideau ?",
+   "choix": [
+    "Au sénat",
+    "Dans le temple de Vesta",
+    "Devant la porte de Néron",
+    "Chez Pallas"
+   ],
+   "bonne": 2,
+   "explication": "Acte I, scène 1 : Albine s’étonne de voir la mère de l’empereur attendre seule le réveil de son fils."
+  },
+  {
+   "q": "Qui a été enlevé pendant la nuit sur l’ordre de Néron ?",
+   "choix": [
+    "Octavie",
+    "Junie",
+    "Albine",
+    "Britannicus"
+   ],
+   "bonne": 1,
+   "explication": "Agrippine l’apprend à Albine dès la première scène : Néron a fait enlever Junie au milieu de la nuit."
+  },
+  {
+   "q": "De qui Britannicus est-il le fils ?",
+   "choix": [
+    "De Claudius et de Messaline",
+    "De Claudius et d’Agrippine",
+    "De Germanicus",
+    "De Domitius Ænobarbus"
+   ],
+   "bonne": 0,
+   "explication": "La liste des personnages le précise. Domitius Ænobarbus est le père de Néron, Germanicus celui d’Agrippine."
+  },
+  {
+   "q": "Quel est le vrai rôle de Narcisse ?",
+   "choix": [
+    "Il protège Junie",
+    "Il espionne pour Agrippine",
+    "Il veut le trône pour lui-même",
+    "Il trahit Britannicus au profit de Néron"
+   ],
+   "bonne": 3,
+   "explication": "Britannicus le croit seul fidèle (I, 4), mais Narcisse est le confident de l’empereur dès l’acte II."
+  },
+  {
+   "q": "Quel ordre Néron donne-t-il à l’acte II, scène 1 ?",
+   "choix": [
+    "Arrêter Britannicus",
+    "Exiler Pallas",
+    "Renvoyer Burrhus",
+    "Répudier Octavie le jour même"
+   ],
+   "bonne": 1,
+   "explication": "Pallas, soutien d’Agrippine, doit avoir quitté Rome avant la fin du jour."
+  },
+  {
+   "q": "Que doit faire Junie pendant l’entrevue de l’acte II, scène 6 ?",
+   "choix": [
+    "Repousser Britannicus sans révéler que Néron la surveille",
+    "Convaincre Britannicus de fuir Rome avec elle",
+    "Avouer son amour pour Néron",
+    "Demander pardon à Octavie"
+   ],
+   "bonne": 0,
+   "explication": "Néron le lui a imposé à la scène 3 : un geste ou un soupir suffirait à condamner Britannicus."
+  },
+  {
+   "q": "Par quel nom Britannicus blesse-t-il Néron à l’acte III, scène 8 ?",
+   "choix": [
+    "Caïus",
+    "Tibère",
+    "Claude",
+    "Domitius"
+   ],
+   "bonne": 3,
+   "explication": "C’est le nom que Néron portait avant son adoption par Claudius : il lui rappelle qu’il n’est pas l’héritier par le sang."
+  },
+  {
+   "q": "Que propose Junie pour apaiser les deux rivaux ?",
+   "choix": [
+    "D’épouser Néron",
+    "De quitter l’Italie",
+    "De devenir vestale",
+    "De se donner la mort"
+   ],
+   "bonne": 2,
+   "explication": "Acte III, scène 8 : elle offre de rejoindre les vestales. Elle le fera réellement au dénouement."
+  },
+  {
+   "q": "Qui obtient de Néron, à l’acte IV, qu’il renonce un moment au meurtre ?",
+   "choix": [
+    "Burrhus",
+    "Junie",
+    "Narcisse",
+    "Albine"
+   ],
+   "bonne": 0,
+   "explication": "À la scène 3, Burrhus se jette à ses pieds. Narcisse détruit cet effet à la scène suivante."
+  },
+  {
+   "q": "Qui a préparé le poison ?",
+   "choix": [
+    "Agrippine",
+    "Locuste",
+    "Narcisse lui-même",
+    "Sénèque"
+   ],
+   "bonne": 1,
+   "explication": "Acte IV, scène 4 : Narcisse vante le poison de la fameuse Locuste, essayé sur un esclave."
+  },
+  {
+   "q": "Qui raconte la mort de Britannicus ?",
+   "choix": [
+    "Albine",
+    "Narcisse",
+    "Burrhus",
+    "Junie"
+   ],
+   "bonne": 2,
+   "explication": "Acte V, scène 5 : Burrhus fait ce récit à Agrippine. Albine, elle, racontera la fuite de Junie à la scène 8."
+  },
+  {
+   "q": "Que devient Narcisse à la fin ?",
+   "choix": [
+    "Il est exilé",
+    "Il remplace Burrhus",
+    "Il se tue de remords",
+    "Le peuple le tue"
+   ],
+   "bonne": 3,
+   "explication": "Il a voulu arrêter Junie, protégée par la foule ; il meurt sous les coups (V, 8)."
+  }
+ ],
+ "contexte": {
+  "intro": "Britannicus est créé à Paris, à l’Hôtel de Bourgogne, le 13 décembre 1669, sous le règne de Louis XIV.",
+  "auteur": [
+   "Jean Racine naît en 1639 à La Ferté-Milon. Orphelin très jeune, il est élevé dans le milieu janséniste de Port-Royal, où il reçoit une solide formation en grec et en latin. Il se tourne vers le théâtre malgré l’hostilité de ses maîtres et connaît un grand succès avec Andromaque en 1667.",
+   "Britannicus est sa première tragédie à sujet romain. Il s’aventure ainsi sur le terrain de Pierre Corneille, maître reconnu du genre. Viendront ensuite Bérénice (1670) et Phèdre (1677). Après cette dernière pièce, Racine devient historiographe du roi et s’éloigne de la scène, avant d’écrire Esther et Athalie. Il meurt à Paris en 1699."
+  ],
+  "epoque": [
+   "Vers 1669, le théâtre classique suit des règles connues : unités de lieu, de temps et d’action, vraisemblance, bienséance. Les sujets sont pris dans l’Antiquité, qui sert de modèle et permet de parler du pouvoir à bonne distance.",
+   "Racine tire son sujet des Annales de l’historien latin Tacite. L’intrigue se situe au début du règne de Néron, empereur de 54 à 68. Le vrai Britannicus meurt en 55, Agrippine est assassinée en 59. Racine prend des libertés, qu’il défend dans ses préfaces : il vieillit Britannicus de deux ans, laisse vivre Narcisse plus longtemps et transforme une Junia Calvina en jeune fille réservée.",
+   "La pièce est dédiée au duc de Chevreuse, gendre de Colbert. Dans cette dédicace, Racine se réjouit d’avoir pu lire sa tragédie devant un homme très occupé, que les commentateurs identifient au ministre."
+  ],
+  "reception": [
+   "L’accueil est d’abord décevant. Racine le reconnaît dans la seconde préface : à peine la pièce parut-elle, « qu’il s’éleva quantité de critiques qui semblaient la devoir détruire ». Dans la première, très combative, il répond à ses censeurs un par un et vise Corneille sans le nommer.",
+   "On lui reprochait un Néron trop cruel ou trop bon, un héros trop jeune, une fin trop longue après la mort de Britannicus. Racine maintient que l’action n’est finie que lorsqu’on sait ce que deviennent tous les personnages.",
+   "La seconde préface, quelques années plus tard, constate un retournement : « les critiques se sont évanouies, la pièce est demeurée ». Britannicus est resté l’une des tragédies de Racine les plus jouées et les plus étudiées, et les rôles de Néron et d’Agrippine comptent parmi les grands rôles du répertoire."
+  ]
+ },
+ "faq_pages": {
+  "resume": [
+   {
+    "q": "Quel est le résumé court de Britannicus de Racine ?",
+    "r": "Néron, empereur depuis trois ans, enlève Junie, que Britannicus aime. Junie le repousse ; il l’oblige à feindre la froideur devant son amant. Agrippine tente de reprendre la main sur son fils, qui promet la paix. Sous l’influence de Narcisse, il fait pourtant empoisonner Britannicus. Junie se réfugie chez les vestales et le peuple tue Narcisse."
+   },
+   {
+    "q": "Que se passe-t-il dans l’acte 1 de Britannicus ?",
+    "r": "L’acte I compte quatre scènes. Agrippine, écartée par Néron, attend devant sa porte et s’inquiète de l’enlèvement de Junie. Burrhus lui interdit l’entrée et défend l’empereur. Britannicus cherche Junie ; Agrippine lui donne rendez-vous chez Pallas. Resté avec Narcisse, il lui accorde toute sa confiance, sans savoir qu’il parle à un traître."
+   },
+   {
+    "q": "Que se passe-t-il dans l’acte 2 de Britannicus ?",
+    "r": "Néron exile Pallas, puis confie à Narcisse son amour pour Junie. Il propose à celle-ci de l’épouser ; elle refuse et avoue aimer Britannicus. Il la force alors à éloigner le jeune homme pendant qu’il les surveille, caché. Britannicus sort en se croyant trahi, et Néron se réjouit de sa souffrance. L’acte compte huit scènes."
+   },
+   {
+    "q": "Combien d’actes et de scènes compte Britannicus ?",
+    "r": "La pièce compte cinq actes et trente-trois scènes : quatre à l’acte I, huit à l’acte II, neuf à l’acte III, quatre à l’acte IV et huit à l’acte V. Le nombre de pages dépend de l’édition, du format et des notes."
+   }
+  ],
+  "personnages": [
+   {
+    "q": "Quels sont les personnages de Britannicus ?",
+    "r": "Sept personnages parlent : l’empereur Néron ; Britannicus, fils de Claudius ; Agrippine, mère de Néron ; Junie, aimée de Britannicus ; Burrhus, gouverneur de Néron ; Narcisse, gouverneur de Britannicus ; Albine, confidente d’Agrippine. Des gardes les entourent. Octavie, épouse de Néron, et l’affranchi Pallas sont évoqués sans paraître."
+   },
+   {
+    "q": "Quel est le lien de parenté entre Néron et Britannicus ?",
+    "r": "Ils sont frères par adoption. Britannicus est le fils de l’empereur Claudius et de Messaline. Néron est le fils d’Agrippine et de Domitius Ænobarbus ; Claudius l’a adopté après avoir épousé Agrippine. Néron est aussi le beau-frère de Britannicus, puisqu’il a épousé sa sœur Octavie."
+   }
+  ],
+  "themes-et-analyse": [
+   {
+    "q": "Que se passe-t-il à l’acte II, scène 3 de Britannicus ?",
+    "r": "Néron, resté seul avec Junie, lui propose de l’épouser après avoir répudié Octavie. Elle refuse : « J’ose dire pourtant que je n’ai mérité / Ni cet excès d’honneur, ni cette indignité. » Elle avoue aimer Britannicus. Néron la menace alors : elle devra le repousser elle-même, tandis qu’il écoutera, caché. La scène fait passer l’empereur de la galanterie au chantage."
+   },
+   {
+    "q": "Comment analyser l’acte II, scène 2 de Britannicus ?",
+    "r": "Le passage central est le récit où Néron raconte l’arrivée nocturne de Junie. Il faut étudier le tableau en clair-obscur, le rôle du regard, les signes du coup de foudre et le vers « J’aimais jusqu’à ses pleurs que je faisais couler », qui révèle son goût de la souffrance. La fin de la scène montre sa peur d’Agrippine et l’emprise de Narcisse."
+   },
+   {
+    "q": "Quel est l’enjeu de l’acte II, scène 6 de Britannicus ?",
+    "r": "Junie doit paraître froide devant Britannicus, car Néron, caché, les observe et a menacé de le perdre au moindre signe. Le spectateur connaît le piège ; Britannicus l’ignore et se croit trahi. L’enjeu est double : la survie du jeune prince et la confiance entre les amants. La scène montre une tyrannie qui contrôle jusqu’aux regards."
+   }
+  ]
+ }
+}

@@ -28,7 +28,7 @@
 "2026-12-29"
 ],
 "citations/index.html": [
-"ba140c0b71d4cbe0",
+"ac3b44c13c62e0fb",
 "2026-12-29"
 ],
 "citations/liberte.html": [
@@ -68,11 +68,11 @@
 "2026-12-20"
 ],
 "explications-lineaires.html": [
-"b5672bf055a8fba0",
+"d695d2d8deba3248",
 "2026-12-29"
 ],
 "fiches-de-lecture.html": [
-"8de8e7e2925c6fa7",
+"a2344925b80ec8bd",
 "2026-12-29"
 ],
 "listes/classiques-de-moins-de-100-pages.html": [
@@ -880,15 +880,115 @@
 "2026-12-20"
 ],
 "livres/bel-ami-guy-de-maupassant.html": [
-"546dcd838a32c63f",
+"41b23005da6310b0",
+"2026-12-29"
+],
+"livres/bel-ami-guy-de-maupassant/citations.html": [
+"5a6c4ce8305d9517",
+"2026-12-29"
+],
+"livres/bel-ami-guy-de-maupassant/contexte-et-auteur.html": [
+"a4c237e9236fc143",
+"2026-12-29"
+],
+"livres/bel-ami-guy-de-maupassant/explication-lineaire-excipit-mariage-a-la-madeleine.html": [
+"e889f11d01a339dd",
+"2026-12-29"
+],
+"livres/bel-ami-guy-de-maupassant/explication-lineaire-incipit-duroy-sur-les-boulevards.html": [
+"9c798f9ef696b869",
+"2026-12-29"
+],
+"livres/bel-ami-guy-de-maupassant/explication-lineaire-miroir-escalier-forestier.html": [
+"e627f3655f42bf77",
+"2026-12-29"
+],
+"livres/bel-ami-guy-de-maupassant/explication-lineaire-norbert-de-varenne-la-mort.html": [
+"f13ce84a9963c632",
+"2026-12-29"
+],
+"livres/bel-ami-guy-de-maupassant/fiche-bac.html": [
+"717c65849e3fbb14",
 "2026-12-29"
 ],
 "livres/bel-ami-guy-de-maupassant/lire-en-ligne.html": [
-"b5857fe571021a3f",
+"a1d006fe81f1d4c2",
+"2026-12-29"
+],
+"livres/bel-ami-guy-de-maupassant/personnages.html": [
+"e57e0149be05b876",
+"2026-12-29"
+],
+"livres/bel-ami-guy-de-maupassant/quiz.html": [
+"357118073786fcd9",
+"2026-12-29"
+],
+"livres/bel-ami-guy-de-maupassant/resume-par-chapitre.html": [
+"2864fa12bc4b6fe6",
+"2026-12-29"
+],
+"livres/bel-ami-guy-de-maupassant/resume.html": [
+"25a8d9da37e1cafe",
+"2026-12-29"
+],
+"livres/bel-ami-guy-de-maupassant/themes-et-analyse.html": [
+"fd987a8a98b0d0a1",
 "2026-12-29"
 ],
 "livres/berenice-jean-racine.html": [
-"2ad5ba524ae48829",
+"1986bcd890c995b3",
+"2026-12-29"
+],
+"livres/berenice-jean-racine/citations.html": [
+"0664b63b5863e603",
+"2026-12-29"
+],
+"livres/berenice-jean-racine/contexte-et-auteur.html": [
+"2e45c2fa8e53333a",
+"2026-12-29"
+],
+"livres/berenice-jean-racine/explication-lineaire-acte-1-scene-4.html": [
+"c02d80a9449f3e46",
+"2026-12-29"
+],
+"livres/berenice-jean-racine/explication-lineaire-acte-4-scene-4.html": [
+"ae4835ff78b4a0d1",
+"2026-12-29"
+],
+"livres/berenice-jean-racine/explication-lineaire-acte-4-scene-5.html": [
+"fb7dff5a499cc4fb",
+"2026-12-29"
+],
+"livres/berenice-jean-racine/explication-lineaire-acte-5-scene-7.html": [
+"18f5358dae85e8f9",
+"2026-12-29"
+],
+"livres/berenice-jean-racine/fiche-bac.html": [
+"0417143514ff3a92",
+"2026-12-29"
+],
+"livres/berenice-jean-racine/lire-en-ligne.html": [
+"668897bf347ff721",
+"2026-12-29"
+],
+"livres/berenice-jean-racine/personnages.html": [
+"b09f108a1160f69e",
+"2026-12-29"
+],
+"livres/berenice-jean-racine/quiz.html": [
+"fa30baf315fd170d",
+"2026-12-29"
+],
+"livres/berenice-jean-racine/resume-par-chapitre.html": [
+"d915bf19c3854056",
+"2026-12-29"
+],
+"livres/berenice-jean-racine/resume.html": [
+"526fb266eb5a8157",
+"2026-12-29"
+],
+"livres/berenice-jean-racine/themes-et-analyse.html": [
+"802911fc39907bfa",
 "2026-12-29"
 ],
 "livres/boule-de-suif-guy-de-maupassant.html": [
@@ -952,7 +1052,59 @@
 "2026-12-20"
 ],
 "livres/britannicus-jean-racine.html": [
-"4f60686499f20c65",
+"3d0261a9fcf3a664",
+"2026-12-29"
+],
+"livres/britannicus-jean-racine/citations.html": [
+"e8b32e326d9c9df2",
+"2026-12-29"
+],
+"livres/britannicus-jean-racine/contexte-et-auteur.html": [
+"884bc1dcc65ffe93",
+"2026-12-29"
+],
+"livres/britannicus-jean-racine/explication-lineaire-acte-1-scene-1.html": [
+"53721ee9e8b20425",
+"2026-12-29"
+],
+"livres/britannicus-jean-racine/explication-lineaire-acte-2-scene-2.html": [
+"e6339942b88abd87",
+"2026-12-29"
+],
+"livres/britannicus-jean-racine/explication-lineaire-acte-2-scene-6.html": [
+"6051f224e1d653ce",
+"2026-12-29"
+],
+"livres/britannicus-jean-racine/explication-lineaire-acte-3-scene-8.html": [
+"27563086bd203de3",
+"2026-12-29"
+],
+"livres/britannicus-jean-racine/fiche-bac.html": [
+"9a46e57ece38cc39",
+"2026-12-29"
+],
+"livres/britannicus-jean-racine/lire-en-ligne.html": [
+"f60d44ec044a40f6",
+"2026-12-29"
+],
+"livres/britannicus-jean-racine/personnages.html": [
+"81de99703c3b9cf5",
+"2026-12-29"
+],
+"livres/britannicus-jean-racine/quiz.html": [
+"5ef046cb255028bb",
+"2026-12-29"
+],
+"livres/britannicus-jean-racine/resume-par-chapitre.html": [
+"4670fe2bbbe9b995",
+"2026-12-29"
+],
+"livres/britannicus-jean-racine/resume.html": [
+"7578c094785f69c2",
+"2026-12-29"
+],
+"livres/britannicus-jean-racine/themes-et-analyse.html": [
+"e5a05458621557ff",
 "2026-12-29"
 ],
 "livres/candide-ou-loptimisme-voltaire.html": [
@@ -3792,7 +3944,59 @@
 "2026-12-29"
 ],
 "livres/le-barbier-de-seville-beaumarchais.html": [
-"8e504ab8bcd55ad9",
+"d83b674db6844d71",
+"2026-12-29"
+],
+"livres/le-barbier-de-seville-beaumarchais/citations.html": [
+"397e8d4e3034a080",
+"2026-12-29"
+],
+"livres/le-barbier-de-seville-beaumarchais/contexte-et-auteur.html": [
+"a6f4ef501bb0b24e",
+"2026-12-29"
+],
+"livres/le-barbier-de-seville-beaumarchais/explication-lineaire-acte-1-scene-2.html": [
+"8114e8e011ff453e",
+"2026-12-29"
+],
+"livres/le-barbier-de-seville-beaumarchais/explication-lineaire-acte-1-scene-4.html": [
+"d02068ab2ea61c8f",
+"2026-12-29"
+],
+"livres/le-barbier-de-seville-beaumarchais/explication-lineaire-acte-3-scene-11.html": [
+"ad727dfd31b0f887",
+"2026-12-29"
+],
+"livres/le-barbier-de-seville-beaumarchais/explication-lineaire-tirade-de-la-calomnie.html": [
+"1720238192e1702f",
+"2026-12-29"
+],
+"livres/le-barbier-de-seville-beaumarchais/fiche-bac.html": [
+"cf7e6b5aee61a356",
+"2026-12-29"
+],
+"livres/le-barbier-de-seville-beaumarchais/lire-en-ligne.html": [
+"5f04eb73f1e0b91a",
+"2026-12-29"
+],
+"livres/le-barbier-de-seville-beaumarchais/personnages.html": [
+"a18ec234aeae26c8",
+"2026-12-29"
+],
+"livres/le-barbier-de-seville-beaumarchais/quiz.html": [
+"03dd4afa55f72340",
+"2026-12-29"
+],
+"livres/le-barbier-de-seville-beaumarchais/resume-par-chapitre.html": [
+"bb464cf43c5748ef",
+"2026-12-29"
+],
+"livres/le-barbier-de-seville-beaumarchais/resume.html": [
+"c366ba8547ef6f44",
+"2026-12-29"
+],
+"livres/le-barbier-de-seville-beaumarchais/themes-et-analyse.html": [
+"c159465d464f24de",
 "2026-12-29"
 ],
 "livres/le-ble-en-herbe-colette.html": [
@@ -4700,7 +4904,55 @@
 "2026-12-29"
 ],
 "livres/le-pere-goriot-honore-de-balzac.html": [
-"4f76fcc5ecdbce21",
+"eeaf47612352f174",
+"2026-12-29"
+],
+"livres/le-pere-goriot-honore-de-balzac/citations.html": [
+"1f24c871ce10ccf8",
+"2026-12-29"
+],
+"livres/le-pere-goriot-honore-de-balzac/contexte-et-auteur.html": [
+"a1f80f60777092e9",
+"2026-12-29"
+],
+"livres/le-pere-goriot-honore-de-balzac/explication-lineaire-discours-de-vautrin.html": [
+"00a2e7ba6b6c05d0",
+"2026-12-29"
+],
+"livres/le-pere-goriot-honore-de-balzac/explication-lineaire-excipit-a-nous-deux-maintenant.html": [
+"f84e0e3570599990",
+"2026-12-29"
+],
+"livres/le-pere-goriot-honore-de-balzac/explication-lineaire-incipit-pension-vauquer.html": [
+"7940a1c52d93b66d",
+"2026-12-29"
+],
+"livres/le-pere-goriot-honore-de-balzac/explication-lineaire-mort-du-pere-goriot.html": [
+"ebf67328a8490465",
+"2026-12-29"
+],
+"livres/le-pere-goriot-honore-de-balzac/fiche-bac.html": [
+"e30dafc3bad51d07",
+"2026-12-29"
+],
+"livres/le-pere-goriot-honore-de-balzac/personnages.html": [
+"a71f43afb977fc26",
+"2026-12-29"
+],
+"livres/le-pere-goriot-honore-de-balzac/quiz.html": [
+"e89ee6eab1e92c7b",
+"2026-12-29"
+],
+"livres/le-pere-goriot-honore-de-balzac/resume-par-chapitre.html": [
+"2353316e173e8f67",
+"2026-12-29"
+],
+"livres/le-pere-goriot-honore-de-balzac/resume.html": [
+"cfc88f2a542caaf8",
+"2026-12-29"
+],
+"livres/le-pere-goriot-honore-de-balzac/themes-et-analyse.html": [
+"8f52da6f26deebff",
 "2026-12-29"
 ],
 "livres/le-peril-bleu-maurice-renard.html": [
@@ -6184,7 +6436,59 @@
 "2026-12-20"
 ],
 "livres/macbeth-william-shakespeare.html": [
-"1208ce09ceefbcdc",
+"876c1ba31ada1d38",
+"2026-12-29"
+],
+"livres/macbeth-william-shakespeare/citations.html": [
+"5ce283abe1c74578",
+"2026-12-29"
+],
+"livres/macbeth-william-shakespeare/contexte-et-auteur.html": [
+"93aeac36d0a75831",
+"2026-12-29"
+],
+"livres/macbeth-william-shakespeare/explication-lineaire-acte-1-scene-3.html": [
+"89f03e48922d62c6",
+"2026-12-29"
+],
+"livres/macbeth-william-shakespeare/explication-lineaire-acte-1-scene-5.html": [
+"1c0d758c79ee30f0",
+"2026-12-29"
+],
+"livres/macbeth-william-shakespeare/explication-lineaire-acte-5-scene-1.html": [
+"1144bb28fda0f1bb",
+"2026-12-29"
+],
+"livres/macbeth-william-shakespeare/explication-lineaire-acte-5-scene-5.html": [
+"66d27a93fa1be891",
+"2026-12-29"
+],
+"livres/macbeth-william-shakespeare/fiche-bac.html": [
+"ee598530038d1839",
+"2026-12-29"
+],
+"livres/macbeth-william-shakespeare/lire-en-ligne.html": [
+"67f816db30b56e06",
+"2026-12-29"
+],
+"livres/macbeth-william-shakespeare/personnages.html": [
+"29ec9fbe06cb4cc7",
+"2026-12-29"
+],
+"livres/macbeth-william-shakespeare/quiz.html": [
+"1f031a003ac959c3",
+"2026-12-29"
+],
+"livres/macbeth-william-shakespeare/resume-par-chapitre.html": [
+"5eb7aade1bf3e378",
+"2026-12-29"
+],
+"livres/macbeth-william-shakespeare/resume.html": [
+"1436b6e74b4a1065",
+"2026-12-29"
+],
+"livres/macbeth-william-shakespeare/themes-et-analyse.html": [
+"bf4412afaf5bccfe",
 "2026-12-29"
 ],
 "livres/madame-bovary-gustave-flaubert.html": [
@@ -7652,7 +7956,7 @@
 "2026-12-29"
 ],
 "methode/vocabulaire-du-theatre.html": [
-"59aee59148887490",
+"f529fc145e9f1b6e",
 "2026-12-29"
 ],
 "oeuvres/cahier-de-douai-rimbaud.html": [
@@ -7868,7 +8172,7 @@
 "2026-12-20"
 ],
 "quiz-litterature.html": [
-"29345813fcea9de2",
+"0114c3bee8c93839",
 "2026-12-29"
 ],
 "ressources-enseignants.html": [

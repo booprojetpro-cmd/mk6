@@ -1,0 +1,1006 @@
+{
+ "id": 186,
+ "titre_court": "Macbeth",
+ "genre": "tragédie en cinq actes (vers et prose en anglais ; ici en traduction française en prose)",
+ "date": "vers 1606 (première édition : 1623)",
+ "reponse_directe": "Macbeth est une tragédie de William Shakespeare, créée vers 1606. En Écosse, le général Macbeth apprend de trois sorcières qu’il sera roi. Poussé par sa femme, il assassine le roi Duncan et prend sa couronne, puis multiplie les meurtres pour la garder. Lady Macbeth meurt rongée par le remords ; Macduff tue le tyran.",
+ "resume_court": "Un guerrier admiré rencontre des sorcières sur une lande et se met à rêver du trône. Une nuit, il poignarde son roi, qui dormait sous son toit. Devenu roi à son tour, il fait tuer son ami Banquo, dont le fantôme vient s’asseoir à sa table, puis la famille de Macduff. Il se croit protégé par des prophéties, mais elles étaient à double sens : une forêt se met en marche et un homme que nulle femme n’a mis au monde naturellement lui tranche la tête.",
+ "resume": [
+  "L’action se passe en Écosse. Sous l’orage, trois sorcières se donnent rendez-vous pour rencontrer Macbeth, général et cousin du roi Duncan. Il vient de vaincre des rebelles et une armée norvégienne avec Banquo, son compagnon d’armes. Sur une lande, elles le saluent de trois titres : thane de Glamis, thane de Cawdor, futur roi. À Banquo, elles annoncent qu’il engendrera des rois sans l’être lui-même. Un thane est un seigneur écossais. Aussitôt, des envoyés du roi apprennent à Macbeth qu’il reçoit le titre de Cawdor, confisqué à un traître. La première prédiction est accomplie, et l’idée du meurtre naît en lui.",
+  "Duncan désigne pourtant son fils Malcolm comme héritier, puis s’invite au château de Macbeth, à Inverness. Lady Macbeth, prévenue par une lettre, décide que le roi n’en sortira pas vivant. Son mari hésite : il est le parent, le sujet et l’hôte de Duncan. Elle l’accuse de lâcheté et lui expose son plan : enivrer les deux chambellans et leur faire porter le crime. Dans la nuit, Macbeth croit voir un poignard flotter devant lui, puis tue le roi endormi. Il revient épouvanté, les armes à la main. Sa femme rapporte elle-même les poignards et barbouille de sang les gardes. Au matin, Macduff découvre le corps. Macbeth abat les chambellans et prétend avoir cédé à la fureur. Malcolm et son frère Donalbain s’enfuient, l’un en Angleterre, l’autre en Irlande : on les soupçonne, et Macbeth est couronné.",
+  "Le nouveau roi ne connaît aucun repos. Il se souvient que les sorcières ont promis le trône aux descendants de Banquo et ne veut pas avoir tué pour eux. Il engage des assassins. Banquo est égorgé près du palais, mais son fils Fleance s’échappe. Le soir, pendant un banquet, Macbeth trouve sa place occupée par l’ombre sanglante de son ami, que lui seul voit. Ses cris le trahissent presque ; lady Macbeth renvoie les convives. Il décide de retourner voir les sorcières. Des seigneurs comme Lenox commencent à le traiter de tyran, et Macduff rejoint Malcolm en Angleterre.",
+  "Dans leur caverne, les sorcières font paraître trois apparitions. La première lui dit de se garder de Macduff. La deuxième assure que nul homme né d’une femme ne peut lui nuire. La troisième promet qu’il ne sera pas vaincu tant que la forêt de Birnam ne marchera pas vers la colline de Dunsinane. Macbeth se croit invincible. Une dernière vision lui montre pourtant huit rois issus de Banquo. Furieux d’apprendre la fuite de Macduff, il fait massacrer sa femme et ses enfants. En Angleterre, Malcolm met d’abord Macduff à l’épreuve en s’accusant de tous les vices, puis lui accorde sa confiance. Rosse arrive et annonce le massacre. Macduff jure de se venger, et une armée anglaise de dix mille hommes se met en route avec le vieux Siward.",
+  "À Dunsinane, lady Macbeth marche en dormant. Devant un médecin et une suivante, elle frotte ses mains pour effacer une tache de sang imaginaire et laisse échapper le secret des meurtres. Les thanes abandonnent Macbeth. On lui annonce la mort de la reine ; il répond par une méditation amère sur la vie, comparée à une ombre et à un mauvais comédien. Au même moment, un messager voit la forêt bouger : les soldats de Malcolm avancent cachés derrière des branches coupées à Birnam.",
+  "Macbeth sort se battre et tue le jeune Siward. Il affronte enfin Macduff et lui apprend qu’aucun homme né de femme ne peut l’abattre. Macduff répond qu’il a été arraché avant terme du sein de sa mère. Macbeth comprend que les sorcières l’ont trompé par des paroles à double sens, mais refuse de se rendre. Ils sortent en combattant. Macduff revient avec la tête du tyran et salue Malcolm roi d’Écosse. On apprend que la reine se serait donné la mort. Le nouveau roi rappelle les exilés, fait de ses thanes des comtes et invite chacun à son couronnement à Scone."
+ ],
+ "chapitres": [
+  {
+   "titre": "Acte I, scène 1 — Les trois sorcières",
+   "resume": "Dans un lieu découvert, sous le tonnerre et les éclairs, trois sorcières conviennent de leur prochaine réunion. Elle aura lieu sur la bruyère, avant le coucher du soleil, quand la bataille sera gagnée et perdue. Le but du rendez-vous tient en un nom : Macbeth. Un chat et un crapaud les appellent, puis elles disparaissent dans le brouillard en prononçant une formule qui renverse les valeurs. En huit répliques, Shakespeare installe l’orage, la magie et l’idée que rien, dans cette pièce, ne sera ce qu’il paraît.",
+   "citation": "Horrible est le beau, beau est l’horrible."
+  },
+  {
+   "titre": "Acte I, scène 2 — Le récit de la bataille",
+   "resume": "Dans un camp près de Fores, le roi Duncan interroge un sergent couvert de sang. Le blessé raconte comment Macbeth a affronté le rebelle Macdowald, l’a fendu du nombril à la mâchoire et a planté sa tête sur les remparts. Le chef des Norvégiens a ensuite attaqué à son tour, sans effrayer Macbeth ni Banquo. Rosse arrive de Fife et complète : le roi de Norvège, aidé par le thane de Cawdor, un traître, est battu. Duncan condamne Cawdor à mort et donne son titre à Macbeth. Le héros est loué avant d’avoir paru.",
+   "citation": "Ce qu’il a perdu, le brave Macbeth l’a gagné."
+  },
+  {
+   "titre": "Acte I, scène 3 — La prophétie sur la bruyère",
+   "resume": "Les sorcières se racontent leurs méfaits, dont la vengeance préparée contre un marin. Macbeth et Banquo traversent la lande. Elles saluent Macbeth thane de Glamis, thane de Cawdor et futur roi ; elles promettent à Banquo une lignée de rois. Puis elles s’évanouissent dans l’air. Rosse et Angus viennent annoncer à Macbeth qu’il est thane de Cawdor. Banquo se méfie : le diable dit parfois la vérité pour mieux perdre les hommes. Macbeth, à part, sent ses cheveux se dresser devant l’image d’un meurtre, puis décide de laisser faire le hasard.",
+   "citation": "Mon esprit, où le meurtre n’est encore qu’un fantôme, ébranle tellement mon individu que toutes les fonctions en sont absorbées par les conjectures"
+  },
+  {
+   "titre": "Acte I, scène 4 — Malcolm est nommé héritier",
+   "resume": "Au palais de Fores, Malcolm rapporte la mort digne de l’ancien thane de Cawdor. Duncan avoue qu’il avait en lui une confiance absolue : nul ne sait lire une âme sur un visage. Macbeth entre à cet instant précis, et le roi le couvre de remerciements. Duncan annonce ensuite que son fils aîné Malcolm, désormais prince de Cumberland, lui succédera. Il choisit de passer la nuit à Inverness. Macbeth part en avant pour prévenir sa femme. À part, il voit dans Malcolm un obstacle et demande aux étoiles de cacher ses désirs.",
+   "citation": "Étoiles, cachez vos feux ; que la lumière ne puisse voir mes profonds et sombres désirs"
+  },
+  {
+   "titre": "Acte I, scène 5 — La lettre et l’appel aux esprits",
+   "resume": "À Inverness, lady Macbeth lit la lettre où son mari raconte la rencontre avec les sorcières. Elle redoute qu’il soit trop tendre pour prendre le chemin le plus court. Un serviteur annonce l’arrivée du roi le soir même. Restée seule, elle appelle les esprits du meurtre et leur demande de changer son sexe et de remplacer son lait par du fiel. Quand Macbeth paraît, elle décide aussitôt que Duncan ne verra pas le lendemain. Elle lui apprend à composer son visage et se charge de tout. Il répond seulement qu’ils en reparleront.",
+   "citation": "ayez l’air d’une fleur innocente, mais soyez le serpent caché dessous."
+  },
+  {
+   "titre": "Acte I, scène 6 — L’arrivée de Duncan",
+   "resume": "Devant le château, Duncan trouve l’endroit agréable et l’air léger. Banquo remarque les nids de martinets suspendus aux corniches et y voit le signe d’un air pur. Lady Macbeth vient accueillir le roi et multiplie les formules de dévouement. Duncan demande où est Macbeth, qu’il n’a pas réussi à rattraper à cheval, puis prend la main de son hôtesse pour entrer. Toute la scène repose sur l’ironie tragique : le spectateur sait que cette maison accueillante est un piège, et que le roi loue celle qui a décidé sa mort.",
+   "citation": "Ce château occupe une agréable situation ; l’air, suave et léger, calme doucement les sens."
+  },
+  {
+   "titre": "Acte I, scène 7 — Macbeth hésite, sa femme le décide",
+   "resume": "Pendant le souper, Macbeth s’isole. Il pèse les raisons de renoncer : le crime retombe sur son auteur, Duncan est son parent, son roi, son hôte, et un souverain vertueux. Seule l’ambition le pousse. Il annonce à sa femme qu’il s’arrête là. Elle le traite de lâche, met en cause son amour et sa virilité, et affirme qu’elle aurait tué l’enfant qu’elle allaitait si elle l’avait juré. Puis elle donne le plan : enivrer les deux chambellans, frapper, les accuser. Macbeth admire son courage et se dit décidé.",
+   "citation": "j’ose tout ce qui convient à un homme : celui qui ose davantage n’en est pas un."
+  },
+  {
+   "titre": "Acte II, scène 1 — Le poignard imaginaire",
+   "resume": "Il est plus de minuit dans la cour du château. Banquo, troublé par de mauvaises pensées, n’arrive pas à dormir. Il remet à Macbeth un diamant offert par le roi à lady Macbeth et lui parle des sorcières. Macbeth prétend ne plus y songer, tout en lui proposant une alliance à mots couverts ; Banquo veut garder sa loyauté. Resté seul, Macbeth voit un poignard dont la poignée se tourne vers lui, puis des gouttes de sang sur la lame. Il comprend que son projet crée la vision. La cloche sonne : il va tuer Duncan.",
+   "citation": "Est-ce un poignard que je vois devant moi, la poignée tournée vers ma main ?"
+  },
+  {
+   "titre": "Acte II, scène 2 — Après le meurtre de Duncan",
+   "resume": "Lady Macbeth guette. Elle a drogué la boisson des gardes et avoue qu’elle aurait frappé elle-même si le roi endormi n’avait pas ressemblé à son père. Macbeth revient, le crime accompli. Il n’a pas pu dire amen et a cru entendre une voix annoncer qu’il ne dormirait plus. Il a gardé les poignards et refuse de retourner dans la chambre ; sa femme y va à sa place. On frappe à la porte. Il regarde ses mains : l’océan ne suffirait pas à les laver. Elle répond qu’un peu d’eau suffira.",
+   "citation": "Ne dormez plus ! Macbeth assassine le sommeil"
+  },
+  {
+   "titre": "Acte II, scène 3 — Le portier et la découverte du corps",
+   "resume": "Un portier ivre joue à garder la porte de l’enfer pendant que l’on frappe, puis plaisante sur les effets du vin. Macduff et Lenox entrent. Macduff, venu réveiller le roi, ressort en criant à l’horreur. La cloche sonne, la maison accourt. Macbeth déclare avoir tué les chambellans dans un accès de fureur, ce que Macduff lui reproche. Lady Macbeth se fait emporter hors de la salle. Banquo appelle à une enquête. Restés seuls, Malcolm et Donalbain comprennent que leur vie est menacée et fuient, l’un en Angleterre, l’autre en Irlande.",
+   "citation": "Ici je vois des poignards dans les sourires"
+  },
+  {
+   "titre": "Acte II, scène 4 — La nature déréglée",
+   "resume": "Devant le château, Rosse parle avec un vieillard de soixante-dix ans qui n’a jamais connu pareille nuit. Il fait noir en plein jour. Un hibou a tué un faucon ; les chevaux de Duncan, redevenus sauvages, se sont dévorés entre eux. Macduff apporte les nouvelles officielles : les chambellans auraient été payés par les fils du roi, dont la fuite semble prouver la faute. Macbeth, élu roi, est parti se faire couronner à Scone. Rosse s’y rend, mais Macduff rentre chez lui, à Fife. Cette absence est un premier signe de défiance.",
+   "citation": "D’après l’horloge il devrait faire jour, et cependant une nuit sombre étouffe le flambeau voyageur."
+  },
+  {
+   "titre": "Acte III, scène 1 — Macbeth décide la mort de Banquo",
+   "resume": "Au palais de Fores, Banquo soupçonne Macbeth d’avoir joué un vilain jeu, mais garde ses soupçons pour lui. Macbeth l’invite au banquet du soir et se renseigne sur sa promenade à cheval avec Fleance. Seul, il avoue sa crainte : Banquo est courageux et sage, et les sorcières ont promis le trône à ses fils. Il aurait donc damné son âme pour les enfants d’un autre. Il reçoit deux hommes ruinés, les persuade que Banquo est la cause de leurs malheurs, pique leur fierté et leur commande de tuer le père et le fils.",
+   "citation": "Elles ont placé sur ma tête une couronne sans fruit et ont placé dans mes mains un sceptre stérile"
+  },
+  {
+   "titre": "Acte III, scène 2 — Le couple royal sans repos",
+   "resume": "Lady Macbeth constate qu’ils n’ont rien gagné : leur désir est satisfait et ils ne sont pas heureux. Elle conseille pourtant à son mari d’oublier. Macbeth envie Duncan, qui dort en paix dans son tombeau, et dit avoir l’esprit rempli de scorpions. Il lui recommande d’honorer Banquo pendant le souper et laisse entendre qu’une action terrible aura lieu le soir même. Quand elle demande laquelle, il refuse de répondre. Les rôles s’inversent : c’est lui, désormais, qui décide seul des crimes, et elle qui l’apprendra après.",
+   "citation": "Nous avons blessé le serpent, mais nous ne l’avons pas tué"
+  },
+  {
+   "titre": "Acte III, scène 3 — Le meurtre de Banquo",
+   "resume": "Au crépuscule, dans un parc près du palais, un troisième assassin, envoyé par Macbeth, rejoint les deux premiers. Banquo et Fleance ont laissé leurs chevaux et approchent à pied, précédés d’un flambeau. Banquo remarque qu’il va pleuvoir ; le premier assassin l’attaque. En mourant, il crie à son fils de fuir et de le venger. Le flambeau est éteint, Fleance s’échappe dans le noir. Les tueurs reconnaissent qu’ils ont manqué la moitié la plus importante de leur mission : la lignée promise par les sorcières reste en vie.",
+   "citation": "Nous avons manqué la plus belle moitié de notre coup."
+  },
+  {
+   "titre": "Acte III, scène 4 — Le banquet et le fantôme",
+   "resume": "Macbeth accueille ses invités. Un assassin lui apprend à la porte que Banquo est mort et que Fleance a fui. Au moment de s’asseoir, Macbeth voit l’ombre de Banquo à sa place et lui parle devant tous. Lady Macbeth invente une infirmité d’enfance et le rudoie à voix basse. L’ombre part, revient quand il porte un toast à Banquo, disparaît encore. La reine renvoie les seigneurs en désordre. Macbeth note l’absence de Macduff, décide de consulter de nouveau les sorcières et choisit de continuer dans le sang.",
+   "citation": "J’ai marché si avant dans le sang que si je cessais maintenant de m’y plonger, retourner en arrière serait aussi fatigant que d’aller en avant."
+  },
+  {
+   "titre": "Acte III, scène 5 — La colère d’Hécate",
+   "resume": "Sur la bruyère, sous le tonnerre, Hécate, maîtresse des sorcières, leur reproche d’avoir traité avec Macbeth sans elle, et pour un homme qui ne cherche que son intérêt. Elle leur ordonne de la retrouver le lendemain à la caverne de l’Achéron, où il viendra apprendre sa destinée. Elle recueillera sur la lune une goutte de vapeur pour créer des visions trompeuses. Son plan est clair : lui donner une confiance excessive, qui le conduira à sa perte. Le spectateur sait donc d’avance que les prédictions de l’acte IV sont un piège.",
+   "citation": "vous savez toutes que la sécurité est la plus grande ennemie des mortels."
+  },
+  {
+   "titre": "Acte III, scène 6 — Lenox parle à demi-mot",
+   "resume": "Lenox s’entretient avec un autre seigneur. Par ironie, il fait semblant d’approuver la version officielle : Banquo s’est promené trop tard, Fleance l’a sans doute tué puisqu’il s’est enfui, et Macbeth a eu bien du chagrin de la mort de Duncan. Personne n’est dupe. Le seigneur donne des nouvelles : Malcolm est reçu avec honneur à la cour du roi Édouard, et Macduff l’a rejoint pour demander l’aide de Siward. Macbeth, furieux, prépare la guerre. Tous deux souhaitent la délivrance du pays et nomment le roi d’un seul mot : le tyran.",
+   "citation": "Il ne faut pas se promener trop tard."
+  },
+  {
+   "titre": "Acte IV, scène 1 — Les apparitions",
+   "resume": "Les sorcières jettent dans une chaudière crapaud, langue de chien et racine de ciguë. Macbeth exige des réponses. Une tête casquée l’avertit de se garder de Macduff ; un enfant ensanglanté lui dit que nul homme né d’une femme ne peut lui nuire ; un enfant couronné, un arbre à la main, lui promet la victoire tant que la forêt de Birnam ne marchera pas. Il veut savoir si la race de Banquo régnera : huit rois défilent, suivis du spectre. Lenox annonce la fuite de Macduff. Macbeth décide de faire tuer toute sa famille.",
+   "citation": "Jamais Macbeth ne sera vaincu, jusqu’à ce que la grande forêt de Birnam marche contre lui vers la haute colline de Dunsinane."
+  },
+  {
+   "titre": "Acte IV, scène 2 — Le massacre chez Macduff",
+   "resume": "À Fife, lady Macduff reproche à son mari de les avoir abandonnés ; Rosse tente de l’excuser, puis part. Elle dit à son fils que son père est mort et traître. L’enfant répond avec esprit et n’en croit rien. Un messager inconnu la supplie de fuir. Elle demande pourquoi, puisqu’elle n’a rien fait de mal, puis se rappelle qu’en ce monde l’innocence ne protège pas. Les assassins entrent. Le petit garçon défend l’honneur de son père ; on le poignarde sous les yeux de sa mère, qui s’enfuit, poursuivie.",
+   "citation": "Il a un père, et pourtant il n’a point de père."
+  },
+  {
+   "titre": "Acte IV, scène 3 — Malcolm et Macduff en Angleterre",
+   "resume": "À la cour d’Angleterre, Malcolm craint que Macduff soit un espion. Il se prétend débauché, avare et sans aucune vertu. Macduff supporte les deux premiers aveux, puis désespère de l’Écosse. Rassuré par cette douleur, Malcolm dit la vérité : il s’est calomnié pour l’éprouver, et l’armée est prête. Un médecin évoque le roi Édouard, qui guérit les malades en les touchant. Rosse arrive, tarde à parler, puis révèle le massacre. Malcolm veut changer ce deuil en colère ; Macduff répond qu’il doit d’abord le ressentir en homme.",
+   "citation": "le chagrin qui ne parle pas murmure en secret au cœur surchargé et lui ordonne de se rompre"
+  },
+  {
+   "titre": "Acte V, scène 1 — Le somnambulisme de lady Macbeth",
+   "resume": "À Dunsinane, une suivante a fait venir un médecin. Deux nuits de veille n’ont rien donné. Lady Macbeth entre enfin, endormie, un flambeau à la main, les yeux ouverts. Elle frotte ses mains, veut chasser une tache, sent une odeur de sang. Ses phrases décousues mêlent la nuit du meurtre de Duncan, la mort de la femme de Macduff et celle de Banquo. Elle retourne se coucher en réclamant la main de son mari. Le médecin juge la maladie au-dessus de son art et fait surveiller la reine.",
+   "citation": "Tous les parfums de l’Arabie ne peuvent purifier cette petite main !"
+  },
+  {
+   "titre": "Acte V, scène 2 — Les thanes changent de camp",
+   "resume": "Dans la campagne, près de Dunsinane, Menteith, Caithness, Angus et Lenox marchent avec des soldats écossais. Ils vont rejoindre l’armée anglaise de Malcolm, de Siward et de Macduff près de la forêt de Birnam. Ils décrivent Macbeth : il fortifie son château, certains le disent fou, ses hommes lui obéissent par contrainte et non par amour. Angus trouve l’image la plus frappante : sa dignité royale flotte sur lui comme un vêtement trop grand. La scène montre un roi abandonné par ses propres seigneurs.",
+   "citation": "Il commence à sentir la dignité souveraine l’embarrasser de son ampleur inutile, comme la robe d’un géant volée par un nain."
+  },
+  {
+   "titre": "Acte V, scène 3 — Macbeth assiégé",
+   "resume": "Macbeth refuse d’entendre les rapports : les prophéties le protègent. Il insulte un domestique blême qui annonce dix mille soldats anglais. Puis il laisse percer sa lassitude : il n’aura ni honneur, ni amour, ni amis dans sa vieillesse, seulement des malédictions. Il réclame son armure trop tôt et demande au médecin des nouvelles de la reine. Peut-on arracher un chagrin de la mémoire ? Le médecin répond que le malade doit se soigner lui-même. Macbeth se moque de la médecine et se répète qu’il n’a rien à craindre avant que Birnam bouge.",
+   "citation": "J’ai vécu assez longtemps, la course de ma vie est arrivée à l’automne"
+  },
+  {
+   "titre": "Acte V, scène 4 — Les branches de Birnam",
+   "resume": "Les troupes de Malcolm, renforcées par les seigneurs écossais, arrivent en vue d’une forêt. Siward demande son nom : c’est Birnam. Malcolm ordonne à chaque soldat de couper une branche et de la porter devant lui, pour dissimuler le nombre des assaillants. Il ignore tout de la prophétie qu’il est en train d’accomplir. Siward sait que Macbeth se tient enfermé dans Dunsinane ; Malcolm ajoute que le tyran n’est plus servi que par la contrainte. La ruse de guerre donne une explication simple à ce qui semblait un miracle impossible.",
+   "citation": "Que chaque soldat coupe une branche d’arbre et la porte devant lui"
+  },
+  {
+   "titre": "Acte V, scène 5 — La mort de la reine et le monologue",
+   "resume": "Macbeth attend le siège avec assurance. Des cris de femmes retentissent ; il constate que plus rien ne l’effraie. Seyton lui apprend la mort de la reine. Il ne pleure pas : il parle des jours qui se suivent, d’une vie semblable à une ombre, à un comédien, à un conte sans signification. Un messager dit avoir vu la forêt de Birnam se mettre en mouvement. Macbeth soupçonne alors le démon d’avoir joué sur les mots. Las de vivre, il donne pourtant l’alarme et veut mourir en armes.",
+   "citation": "la vie n’est qu’une ombre qui marche"
+  },
+  {
+   "titre": "Acte V, scène 6 — L’assaut",
+   "resume": "Devant le château, Malcolm fait jeter les branches : les soldats se montrent enfin. Il distribue les postes. Son oncle Siward et le fils de celui-ci mèneront le premier corps ; Macduff et lui se chargeront du reste. Siward souhaite livrer bataille le soir même, et Macduff fait sonner les trompettes. La scène, très brève, tient en trois répliques. Elle marque le passage de la ruse au combat ouvert et oppose l’ordre de cette armée, où chacun reçoit sa place, à la solitude de Macbeth.",
+   "citation": "jetez ces rideaux de feuillage, et montrez-vous pour ce que vous êtes."
+  },
+  {
+   "titre": "Acte V, scène 7 — La mort de Macbeth",
+   "resume": "Macbeth se compare à un ours attaché. Il tue le jeune Siward, né de femme. Le château se rend presque sans combat. Macduff le trouve enfin ; Macbeth, qui l’évitait, se vante de son charme. Macduff révèle qu’il a été arraché avant terme du sein de sa mère. Macbeth perd courage, puis refuse de s’agenouiller devant Malcolm et combat. Siward apprend avec fierté que son fils est mort blessé au front. Macduff rapporte la tête du tyran. Malcolm, acclamé, annonce le retour des exilés et son couronnement. D’autres éditions divisent cette fin en plusieurs scènes.",
+   "citation": "Je ne me rendrai point pour baiser la poussière devant les pas du jeune Malcolm"
+  }
+ ],
+ "personnages_intro": "La liste des personnages de l’édition distingue la famille royale, les généraux, les seigneurs écossais, les Anglais et les êtres surnaturels. Le tableau suit l’ordre d’importance dans l’intrigue.",
+ "personnages": [
+  {
+   "nom": "Macbeth",
+   "role": "général de Duncan, thane de Glamis puis de Cawdor, roi d’Écosse",
+   "description": "Macbeth est d’abord un héros de guerre, cousin du roi et loué par tous. La prophétie des sorcières réveille en lui une ambition qu’il redoute. Il voit très bien les raisons de ne pas tuer Duncan et les énumère à l’acte I, scène 7. Il cède pourtant aux reproches de sa femme. Le meurtre le détruit d’une façon inattendue : il perd le sommeil, voit un poignard, puis un spectre. Pour se rassurer, il tue encore, et de plus en plus vite. Il décide seul de la mort de Banquo, puis du massacre chez Macduff, qui ne lui sert à rien. À l’acte V, il ne craint plus rien et n’espère plus rien. Quand les prophéties se retournent contre lui, il retrouve le courage du soldat et meurt en combattant. Sa lucidité le rend tragique : il sait à chaque étape ce qu’il perd.",
+   "citation": "J’ai marché si avant dans le sang que si je cessais maintenant de m’y plonger, retourner en arrière serait aussi fatigant que d’aller en avant.",
+   "citation_source": "acte III, scène 4"
+  },
+  {
+   "nom": "Lady Macbeth",
+   "role": "épouse de Macbeth, reine d’Écosse",
+   "description": "Lady Macbeth décide du meurtre dès la lecture de la lettre. Elle craint la douceur de son mari et demande aux esprits de la débarrasser de la sienne. À l’acte I, scène 7, elle le pousse au crime en attaquant son courage et son amour, puis fournit un plan précis. Après le meurtre, elle garde son sang-froid et rapporte les poignards. Une phrase la trahit pourtant : elle n’a pas frappé parce que Duncan ressemblait à son père. Une fois reine, elle n’est pas heureuse, et son mari cesse de la consulter. Au banquet, elle sauve les apparences une dernière fois. Elle disparaît ensuite jusqu’à l’acte V, où elle marche en dormant et frotte une tache que personne ne voit. Elle meurt hors de la scène ; Malcolm rapporte qu’elle se serait tuée. Son parcours est l’inverse de celui de Macbeth : elle commence sans trouble et finit brisée.",
+   "citation": "j’ai honte d’avoir conservé un cœur si blanc",
+   "citation_source": "acte II, scène 2"
+  },
+  {
+   "nom": "Banquo",
+   "role": "général, compagnon d’armes de Macbeth, père de Fleance",
+   "description": "Banquo combat aux côtés de Macbeth et entend la même prophétie que lui. Il réagit autrement : il interroge les sorcières sans rien leur demander, et prévient son ami que les puissances des ténèbres disent parfois vrai pour perdre les hommes. Il n’est pas à l’abri de la tentation, puisqu’il prie le ciel de chasser ses mauvaises pensées et rêve des trois sœurs. Mais il refuse toute alliance qui lui coûterait son honneur. À l’acte III, il soupçonne Macbeth et se tait. Ce silence ne le sauve pas : il est égorgé en revenant au palais. Son ombre s’assied au banquet, puis accompagne le défilé des rois de l’acte IV. Il sert de contrepoint au héros : la tentation était la même, le choix fut différent.",
+   "citation": "souvent, pour nous attirer à notre perte, les ministres des ténèbres nous disent la vérité",
+   "citation_source": "acte I, scène 3"
+  },
+  {
+   "nom": "Les trois Sorcières",
+   "role": "sœurs du Destin, prophétesses",
+   "description": "Barbues, décharnées, vêtues de façon étrange, les trois sorcières ouvrent la pièce et apparaissent aux actes I, III et IV. Le texte les nomme aussi les sœurs du Destin. Elles font périr des porcs, tourmentent un marin, préparent des mélanges répugnants. Leur vrai pouvoir passe par les mots. Elles annoncent à Macbeth qu’il sera roi, mais ne lui parlent jamais de tuer : cette idée vient de lui. À l’acte IV, leurs apparitions donnent des promesses exactes et trompeuses. Elles obéissent à Hécate et ne poursuivent aucun but politique ; elles se plaisent à égarer.",
+   "citation": "Horrible est le beau, beau est l’horrible.",
+   "citation_source": "acte I, scène 1"
+  },
+  {
+   "nom": "Duncan",
+   "role": "roi d’Écosse, père de Malcolm et de Donalbain",
+   "description": "Duncan est un roi âgé, généreux et reconnaissant. Il récompense largement ses capitaines, pleure de joie et fait confiance trop facilement : il s’est trompé sur le premier thane de Cawdor et se trompe sur le second. Il loue le château où on va l’assassiner. Macbeth lui-même reconnaît qu’il a régné avec douceur et justice. Sa mort, à l’acte II, est racontée et non montrée. Elle est présentée comme un sacrilège, suivi de désordres dans toute la nature.",
+   "citation": "Il n’y a point d’art qui apprenne à découvrir sur le visage les inclinations de l’âme",
+   "citation_source": "acte I, scène 4"
+  },
+  {
+   "nom": "Macduff",
+   "role": "thane de Fife, adversaire de Macbeth",
+   "description": "Macduff découvre le corps de Duncan et demande aussitôt à Macbeth pourquoi il a tué les gardes. Il n’assiste ni au couronnement ni au banquet, puis part chercher de l’aide en Angleterre. Il y laisse sa famille sans protection et l’apprend de la pire manière. Sa douleur, à l’acte IV, scène 3, est l’un des moments les plus humains de la pièce : il refuse de cacher son chagrin et s’accuse lui-même. Arraché avant terme du sein de sa mère, il échappe à la prophétie qui protégeait Macbeth. Il le tue et salue Malcolm roi, sans rien réclamer pour lui.",
+   "citation": "il faut bien aussi que je le sente en homme",
+   "citation_source": "acte IV, scène 3"
+  },
+  {
+   "nom": "Malcolm",
+   "role": "fils aîné de Duncan, prince de Cumberland, puis roi",
+   "description": "Désigné comme héritier à l’acte I, Malcolm s’enfuit en Angleterre dès la mort de son père, car il devine que le meurtrier est tout proche. L’exil lui apprend la prudence : à l’acte IV, il s’invente des vices monstrueux pour vérifier la loyauté de Macduff. C’est lui qui ordonne de couper les branches de Birnam et qui accomplit la prophétie sans le savoir. Le dernier discours de la pièce lui revient. Il y promet de récompenser ses fidèles et de rappeler les exilés : l’ordre légitime est rétabli.",
+   "citation": "Montrer une douleur qu’on ne sent pas est un rôle aisé pour l’homme faux.",
+   "citation_source": "acte II, scène 3"
+  },
+  {
+   "nom": "Donalbain",
+   "role": "second fils de Duncan",
+   "description": "Donalbain dort dans la chambre voisine la nuit du meurtre. Quand le crime est découvert, il pousse son frère à fuir et choisit l’Irlande, afin que deux chemins séparés les protègent mieux. Cette fuite les fait accuser tous les deux d’avoir payé les assassins. Il ne revient pas : à l’acte V, Lenox précise qu’il n’est pas dans l’armée de Malcolm.",
+   "citation": "celui qui est le plus près par le sang est le plus prêt à le verser.",
+   "citation_source": "acte II, scène 3"
+  },
+  {
+   "nom": "Fleance",
+   "role": "fils de Banquo",
+   "description": "Fleance parle à peine : il apparaît la nuit du meurtre de Duncan, un flambeau devant lui, puis dans la scène de l’embuscade. Son importance est ailleurs. Les sorcières ont promis le trône aux descendants de Banquo ; tant qu’il vit, la couronne de Macbeth reste sans avenir. Il s’échappe quand la lumière s’éteint. On ne le revoit plus, mais les huit rois de l’acte IV rappellent qu’il aura une postérité.",
+   "citation": "La lune est couchée ; je n’ai point entendu sonner l’heure.",
+   "citation_source": "acte II, scène 1"
+  },
+  {
+   "nom": "Lady Macduff",
+   "role": "épouse de Macduff",
+   "description": "Elle n’a qu’une scène, à l’acte IV. Abandonnée dans son château de Fife, elle juge sévèrement la fuite de son mari et compare son propre sort à celui du roitelet qui défend son nid contre le hibou. Elle plaisante tendrement avec son fils avant l’arrivée des tueurs. Épouse et mère, innocente et sans défense, elle s’oppose en tout à lady Macbeth, qui parlait d’arracher un nourrisson de son sein.",
+   "citation": "je suis dans ce monde terrestre, où faire le mal est souvent regardé comme louable",
+   "citation_source": "acte IV, scène 2"
+  },
+  {
+   "nom": "Le fils de Macduff",
+   "role": "jeune enfant",
+   "description": "Vif et raisonneur, il s’amuse des paroles de sa mère. Si les menteurs sont plus nombreux que les honnêtes gens, dit-il, ce sont les menteurs qui devraient pendre les autres : la plaisanterie décrit assez bien l’Écosse de Macbeth. Il insulte l’assassin qui traite son père de traître, et meurt en disant à sa mère de se sauver. Son meurtre fait perdre au tyran toute excuse aux yeux du public.",
+   "citation": "Il m’a tué, ma mère : sauvez-vous, je vous en prie.",
+   "citation_source": "acte IV, scène 2"
+  },
+  {
+   "nom": "Hécate",
+   "role": "déesse de la magie, maîtresse des sorcières",
+   "description": "Hécate vient de la mythologie antique. À l’acte III, scène 5, elle reproche aux sorcières d’avoir agi sans elle et prépare la chute de Macbeth par des visions trompeuses. Elle revient brièvement à l’acte IV pour les féliciter autour de la chaudière. Elle formule la leçon du piège : celui qui se croit en sûreté ne se défend plus.",
+   "citation": "la sécurité est la plus grande ennemie des mortels",
+   "citation_source": "acte III, scène 5"
+  },
+  {
+   "nom": "Rosse",
+   "role": "seigneur écossais, messager",
+   "description": "Rosse apporte les nouvelles, bonnes ou mauvaises : la victoire et le titre de Cawdor à l’acte I, les prodiges à l’acte II, la mort des siens à Macduff à l’acte IV, celle du jeune Siward à l’acte V. Il assiste au couronnement et au banquet, puis rejoint Malcolm. Son évolution montre comment les nobles se détachent peu à peu du nouveau roi.",
+   "citation": "On ne peut l’appeler notre mère, mais notre tombeau",
+   "citation_source": "acte IV, scène 3, à propos de l’Écosse"
+  },
+  {
+   "nom": "Lenox",
+   "role": "seigneur écossais",
+   "description": "Lenox accompagne Macduff le matin de la découverte du crime et décrit la nuit de tempête. Il assiste au banquet et sert encore Macbeth au début de l’acte IV. Mais dès l’acte III, scène 6, ses propos à double sens montrent qu’il a tout compris. À l’acte V, il marche avec les troupes qui vont combattre le tyran. Il incarne la noblesse qui se tait, puis choisit son camp.",
+   "citation": "Le bon roi Duncan a été plaint de Macbeth ! vraiment je le crois bien, il était mort.",
+   "citation_source": "acte III, scène 6"
+  },
+  {
+   "nom": "Angus",
+   "role": "seigneur écossais",
+   "description": "Angus vient avec Rosse annoncer à Macbeth son nouveau titre et précise le sort de l’ancien thane de Cawdor. On le retrouve à l’acte V parmi les seigneurs qui rejoignent Malcolm. Il y prononce l’une des images les plus justes de la pièce, celle du nain perdu dans la robe volée d’un géant : Macbeth porte une grandeur qui n’est pas à sa taille.",
+   "citation": "Ceux qu’il commande n’obéissent qu’à l’autorité, et nullement à l’amour.",
+   "citation_source": "acte V, scène 2"
+  },
+  {
+   "nom": "Menteith et Caithness",
+   "role": "seigneurs écossais",
+   "description": "Ces deux thanes n’interviennent qu’à l’acte V. Avec Angus et Lenox, ils conduisent des soldats vers la forêt de Birnam pour s’unir à l’armée de Malcolm. Leurs répliques décrivent un roi que certains croient fou et un pays qui ressemble à un malade à purger. Menteith donne ensuite à Siward le nom de la forêt, ce qui fait comprendre au spectateur que la prophétie va s’accomplir.",
+   "citation": "allons porter notre obéissance à qui elle est légitimement due.",
+   "citation_source": "acte V, scène 2, Caithness"
+  },
+  {
+   "nom": "Siward",
+   "role": "comte de Northumberland, général de l’armée anglaise",
+   "description": "Vieux soldat réputé, Siward commande les dix mille hommes prêtés par le roi d’Angleterre. Malcolm l’appelle son oncle. Il parle peu et préfère les coups aux espérances. Quand on lui annonce la mort de son fils, il demande seulement si les blessures sont par devant. Rassuré sur son courage, il refuse de le pleurer davantage. Sa retenue contraste avec la douleur de Macduff.",
+   "citation": "A-t-il reçu ses blessures par devant ?",
+   "citation_source": "acte V, scène 7"
+  },
+  {
+   "nom": "Le fils de Siward",
+   "role": "jeune guerrier anglais",
+   "description": "Le jeune Siward participe à sa première bataille. Il rencontre Macbeth, lui demande son nom et ne recule pas en l’entendant. Il est tué presque aussitôt. Sa mort renforce l’illusion de Macbeth, qui croit toujours à la prophétie, puisque son adversaire était né de femme. Elle rappelle aussi que la délivrance de l’Écosse coûte des vies jeunes.",
+   "citation": "Tu mens, tyran abhorré : mon épée va prouver ton mensonge.",
+   "citation_source": "acte V, scène 7"
+  },
+  {
+   "nom": "Seyton",
+   "role": "officier attaché à Macbeth",
+   "description": "Seyton est l’un des derniers fidèles de Macbeth à Dunsinane. Le roi doit l’appeler trois fois avant qu’il n’entre. Il confirme les mauvaises nouvelles, reçoit l’ordre d’apporter l’armure et répond avec calme. C’est lui qui prononce les quelques mots annonçant la mort de lady Macbeth, juste avant le monologue le plus connu de la pièce.",
+   "citation": "La reine est morte, mon seigneur.",
+   "citation_source": "acte V, scène 5"
+  },
+  {
+   "nom": "Le Médecin écossais",
+   "role": "médecin de lady Macbeth",
+   "description": "Il observe la reine endormie, note ses paroles et comprend plus qu’il n’ose dire. Il déclare que cette maladie dépasse son art et réclame plutôt un prêtre. À la scène 3, Macbeth lui demande un remède contre les souvenirs ; il répond que le malade doit se guérir lui-même. Il ne pense plus qu’à quitter Dunsinane.",
+   "citation": "Elle a plus besoin d’un prêtre que d’un médecin.",
+   "citation_source": "acte V, scène 1"
+  },
+  {
+   "nom": "Le Médecin anglais",
+   "role": "médecin à la cour d’Angleterre",
+   "description": "Il paraît un instant à l’acte IV, scène 3, pour annoncer que le roi Édouard va recevoir des malades et les guérir en les touchant. Cette courte apparition crée un contraste entre deux royaumes : un souverain saint qui soigne ses sujets en Angleterre, un tyran qui fait saigner les siens en Écosse.",
+   "citation": "Leur maladie triomphe des plus puissants moyens de l’art",
+   "citation_source": "acte IV, scène 3"
+  },
+  {
+   "nom": "La Dame suivante",
+   "role": "suivante de lady Macbeth",
+   "description": "Elle a vu la reine se lever, écrire, cacheter une lettre et se recoucher sans se réveiller. Elle prévient le médecin, mais refuse de répéter ce qu’elle a entendu, faute de témoin pour la croire. Sa prudence montre la peur qui règne au château. Elle plaint sa maîtresse sans l’envier.",
+   "citation": "Je ne voudrais pas avoir un pareil cœur dans mon sein, pour les grandeurs de tout ce corps.",
+   "citation_source": "acte V, scène 1"
+  },
+  {
+   "nom": "Le Portier",
+   "role": "portier du château d’Inverness",
+   "description": "Encore ivre, il met longtemps à ouvrir à Macduff et à Lenox. Il s’imagine gardien de l’enfer et accueille des damnés : un fermier, un jésuite, un tailleur. Le public rit juste après le meurtre, mais la plaisanterie dit vrai, car le château est bien devenu un enfer. C’est la grande scène comique de la tragédie.",
+   "citation": "Si un homme était le portier de l’enfer, il aurait assez l’habitude de tourner la clef.",
+   "citation_source": "acte II, scène 3"
+  },
+  {
+   "nom": "Les Assassins",
+   "role": "tueurs au service de Macbeth",
+   "description": "Deux hommes usés par le malheur acceptent de tuer Banquo après que Macbeth l’a rendu responsable de leur misère. Un troisième les rejoint, preuve que le roi ne se fie à personne. Le premier vient au banquet, du sang sur le visage, rendre compte de la mission. D’autres tueurs exécutent la famille de Macduff. Avec eux, le crime devient un travail que l’on commande.",
+   "citation": "peu m’importe ce que je fais pour me venger du monde.",
+   "citation_source": "acte III, scène 1, le second assassin"
+  },
+  {
+   "nom": "Le Sergent",
+   "role": "soldat blessé",
+   "description": "Il apparaît à l’acte I, scène 2, couvert de sang. Il a sauvé Malcolm de la captivité et raconte les exploits de Macbeth contre Macdowald, puis contre les Norvégiens, avant que ses blessures ne l’obligent à s’arrêter. Par lui, le spectateur découvre d’abord Macbeth comme un combattant d’une violence extrême, admirée parce qu’elle sert le roi.",
+   "citation": "mes plaies crient au secours",
+   "citation_source": "acte I, scène 2"
+  },
+  {
+   "nom": "Le Vieillard",
+   "role": "témoin des prodiges",
+   "description": "À l’acte II, scène 4, ce vieil homme compare la nuit du meurtre à tout ce qu’il a vu en soixante-dix ans. Il rapporte qu’un hibou a tué un faucon et juge ces faits aussi contraires à la nature que l’assassinat. Il représente la mémoire et le bon sens du peuple, et sa bénédiction finale souhaite que le mal se change en bien.",
+   "citation": "Cela est contre nature, comme l’action qui a été commise.",
+   "citation_source": "acte II, scène 4"
+  },
+  {
+   "nom": "L’ombre de Banquo et les apparitions",
+   "role": "spectres et visions",
+   "description": "L’ombre de Banquo entre deux fois pendant le banquet, muette, la chevelure sanglante, visible du seul Macbeth. À l’acte IV paraissent une tête casquée, un enfant ensanglanté et un enfant couronné qui tient un arbre, puis huit rois. Les deux enfants annoncent sous forme d’énigme les causes de la défaite : la naissance de Macduff et les branches portées par l’armée de Malcolm.",
+   "citation": "Nul homme né d’une femme ne peut nuire à Macbeth.",
+   "citation_source": "acte IV, scène 1, le deuxième fantôme"
+  }
+ ],
+ "analyse_intro": "Macbeth raconte comment un homme estimé devient un tyran. L’analyse suit les questions que pose ce parcours : l’ambition, les sorcières, la liberté, le remords, le pouvoir.",
+ "themes": [
+  {
+   "titre": "Quels sont les thèmes principaux de Macbeth ?",
+   "texte": [
+    "Six thèmes dominent la pièce : l’ambition, le surnaturel, le destin, la culpabilité, la tyrannie et l’opposition entre l’être et le paraître. Ils ne se présentent pas séparément. L’ambition s’appuie sur une prophétie ; le crime entraîne le remords ; la peur d’être découvert fabrique le tyran.",
+    "Le thème du paraître traverse tous les autres. Dès l’ouverture, les sorcières confondent le beau et l’horrible, et la première réplique de Macbeth parle d’un jour à la fois sombre et beau. Duncan reconnaît qu’on ne lit pas l’âme sur un visage au moment où entre son futur meurtrier. Lady Macbeth apprend à son mari à cacher le serpent sous la fleur. Donalbain voit des poignards dans les sourires. Les prédictions elles-mêmes ont deux faces : elles sont vraies à la lettre et fausses pour celui qui les croit.",
+    "Des images reviennent d’un acte à l’autre et relient ces thèmes : le sang, la nuit, le sommeil perdu, les oiseaux de mauvais augure, les vêtements trop grands. Les repérer est un bon point de départ pour un commentaire, car elles changent de sens au fil de l’action. Le sang, glorieux dans le récit du sergent, devient une tache ineffaçable à l’acte V."
+   ],
+   "citations": [
+    "un visage perfide doit cacher ce que sait le cœur perfide.",
+    "Ici je vois des poignards dans les sourires"
+   ]
+  },
+  {
+   "titre": "Comment l’ambition détruit-elle Macbeth ?",
+   "texte": [
+    "Macbeth ne manque de rien au début : il est vainqueur, honoré, cousin du roi. L’ambition le prive de tout cela. Dans le monologue de l’acte I, scène 7, il reconnaît n’avoir aucune raison de tuer Duncan, sinon elle. Il la compare à un éperon qui s’élance et retombe : dès le départ, il prévoit l’échec.",
+    "Une fois roi, il découvre que la couronne ne suffit pas. Il veut la sécurité, puis une descendance royale, puis la certitude de l’avenir. Chaque crime est censé être le dernier et en appelle un autre. Duncan meurt pour le trône, Banquo pour la tranquillité, la famille de Macduff par simple colère. La décision va aussi de plus en plus vite : longue délibération avant le premier meurtre, préparation secrète pour le deuxième, exécution immédiate pour le troisième.",
+    "Lady Macbeth fait le même constat à l’acte III, scène 2 : ils ont tout dépensé et n’ont rien gagné. Enfin, à l’acte V, scène 3, Macbeth dresse la liste de ce qui aurait dû accompagner sa vieillesse, l’honneur, l’amour, les amis, et sait qu’il n’y a plus droit. L’ambition lui a donné un titre et retiré tout ce qui rend un titre désirable."
+   ],
+   "citations": [
+    "Je n’ai pour presser les flancs de mon projet d’autre éperon que cette ambition",
+    "On n’a rien gagné, et tout dépensé, quand on a obtenu son désir sans être plus heureux"
+   ]
+  },
+  {
+   "titre": "Quel est le rôle des sorcières et du surnaturel dans Macbeth ?",
+   "texte": [
+    "Le surnaturel ouvre la pièce et la relance à l’acte IV. Pour le public de 1606, il ne s’agit pas d’un simple décor : beaucoup croient aux sorcières, et le roi Jacques Ier a lui-même publié un traité de démonologie en 1597. Shakespeare leur donne un corps étrange, à la limite de l’humain, et une parole rythmée par le nombre trois.",
+    "Leur action reste pourtant limitée. Elles ne forcent personne et ne parlent jamais de meurtre. À l’acte I, elles énoncent un avenir ; Macbeth y ajoute aussitôt l’image du crime. À l’acte IV, sur l’ordre d’Hécate, elles l’aveuglent par des vérités à double sens. Leur arme est l’équivoque : une phrase exacte qui trompe parce que l’auditeur l’entend à sa façon.",
+    "D’autres phénomènes sont plus ambigus. Le poignard de l’acte II n’existe que pour Macbeth, qui l’attribue à son esprit fatigué. L’ombre de Banquo n’est vue que de lui : fantôme véritable ou remords ? Lady Macbeth penche pour la seconde explication et rappelle l’épisode du poignard. La didascalie, elle, fait bien entrer l’ombre. Cette hésitation rend la peur plus forte, car on ne sait plus si le mal vient du dehors ou du dedans."
+   ],
+   "citations": [
+    "C’est une vision créée par votre peur, comme ce poignard dans l’air",
+    "ces démons artificieux qui se jouent de nous par des paroles à double sens"
+   ]
+  },
+  {
+   "titre": "Macbeth est-il victime du destin ou responsable de ses crimes ?",
+   "texte": [
+    "Les prédictions se réalisent toutes. Macbeth devient thane de Cawdor puis roi, la forêt avance, un homme né d’une façon singulière le tue. Le texte appelle d’ailleurs les sorcières les sœurs du Destin. On pourrait donc croire que tout était écrit et que Macbeth n’est qu’un jouet.",
+    "Mais la pièce montre avec soin des moments de choix. À l’acte I, scène 3, il envisage de ne rien faire : si le hasard veut le couronner, qu’il s’en charge. À la scène 7, il renonce même au projet, avant de céder à sa femme. Banquo fournit la contre-épreuve. Il a entendu une promesse aussi flatteuse et il ne tue personne ; il avertit même son compagnon du danger. La prophétie propose, l’homme décide.",
+    "Macbeth se contredit d’ailleurs dans son rapport au destin. Il l’accepte quand il lui est favorable et le combat quand il promet le trône aux fils de Banquo. Il défie alors le destin en combat singulier et envoie des assassins. En voulant à la fois croire et empêcher, il précipite sa perte. La notice de l’édition propose une autre lecture : selon elle, sa grandeur tragique tient à sa destinée plus qu’à son caractère. Le débat fait un bon sujet de dissertation."
+   ],
+   "citations": [
+    "Si le hasard veut me faire roi, eh bien ! le hasard peut me couronner",
+    "je t’attends dans l’arène, destin ; viens m’y combattre à outrance."
+   ]
+  },
+  {
+   "titre": "Que symbolisent le sang et le sommeil dans Macbeth ?",
+   "texte": [
+    "Le sang dit la culpabilité. Après le meurtre, Macbeth regarde ses mains et imagine que la mer entière en serait rougie. Sa femme répond qu’un peu d’eau suffira. L’acte V lui donne tort : endormie, elle se frotte les mains sans parvenir à effacer une tache qui n’existe pas. Entre les deux scènes, les positions se sont inversées. Lui s’est habitué à l’horreur, elle ne supporte plus la mémoire.",
+    "Le sommeil dit la paix perdue. Macbeth a tué un homme endormi, et une voix lui annonce qu’il ne dormira plus. Il fait des cauchemars, envie Duncan qui repose dans son tombeau, et sa femme lui rappelle après le banquet qu’il a besoin de dormir. Elle-même dort encore, mais sans repos, puisqu’elle marche et parle. Le médecin y voit un désordre de la nature, réponse à des actes contre nature.",
+    "Ces deux motifs rendent visible une justice intérieure. Aucun tribunal ne juge le couple. Le châtiment commence dans leur corps bien avant l’arrivée de l’armée anglaise. À l’échelle du pays, le même dérèglement se répète : nuit en plein jour, chevaux qui se dévorent, Écosse comparée à un corps qui saigne."
+   ],
+   "citations": [
+    "ma main ensanglanterait plutôt l’immensité des mers",
+    "un peu d’eau va nous laver de cette action",
+    "Des actions contre nature produisent des désordres contre nature."
+   ]
+  },
+  {
+   "titre": "Pourquoi Macbeth est-il un héros tragique ?",
+   "texte": [
+    "Un héros tragique tombe de haut, par une faute qui lui appartient, et en a conscience. Macbeth remplit ces trois conditions. Il est au sommet de la gloire militaire quand la pièce commence. Il commet le crime en connaissant toutes les raisons de s’en abstenir. Et il mesure sa chute, du premier meurtre jusqu’au monologue de l’acte V, scène 5.",
+    "Shakespeare s’écarte cependant de la tragédie classique telle que la pratiquera Racine. Les années et les lieux défilent, de l’Écosse à l’Angleterre. Le comique du portier interrompt la terreur. Les morts de Banquo et de l’enfant ont lieu devant le public. Surtout, le héros est aussi le criminel : la pitié que nous ressentons pour lui est mêlée d’effroi.",
+    "Ce qui le sauve du simple rôle de méchant, c’est sa parole. Shakespeare lui confie les plus belles images de la pièce et nous fait entendre ses pensées. Nous le voyons trembler avant de le voir tuer. Quand il comprend que les prophéties l’ont trahi, il refuse la honte de la soumission et retrouve pour finir la bravoure du début. Malcolm ne voit en lui qu’un boucher ; le spectateur, qui a suivi ses monologues, sait que ce mot ne dit pas tout."
+   ],
+   "citations": [
+    "Je ne me rendrai point pour baiser la poussière devant les pas du jeune Malcolm",
+    "ce boucher défunt et de son infernale compagne"
+   ]
+  },
+  {
+   "titre": "Quelle est la morale de Macbeth ?",
+   "texte": [
+    "La pièce n’énonce pas de leçon finale, mais plusieurs phrases en tiennent lieu. La plus nette vient de Macbeth lui-même, avant le crime : les violences que l’on enseigne reviennent toujours frapper celui qui les a inventées. L’intrigue le démontre. Il a tué un roi par trahison ; ses thanes le trahissent. Il a supprimé des enfants ; il règne sans héritier et sans amis.",
+    "Une deuxième leçon concerne la crédulité. Hécate la formule à l’acte III : celui qui se croit en sûreté se perd. Macbeth n’écoute dans les prophéties que ce qui l’arrange. Banquo avait pourtant averti que le mal sait dire la vérité.",
+    "Une troisième est politique. Face au tyran, la pièce place deux modèles : Duncan, bon mais trop confiant, et le roi Édouard, qui guérit ses sujets. Malcolm devra réunir la bonté de son père et la prudence apprise en exil. La liste des qualités royales qu’il récite à Macduff, justice, tempérance, clémence, courage, dessine le portrait du bon souverain par contraste avec Macbeth. Le public de Jacques Ier pouvait y entendre un éloge de la monarchie légitime, mais aussi un avertissement."
+   ],
+   "citations": [
+    "les sanglantes leçons enseignées par nous tournent, une fois apprises, à la ruine de leur inventeur",
+    "la sécurité est la plus grande ennemie des mortels"
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "texte": "Horrible est le beau, beau est l’horrible.",
+   "chapitre": "Acte I, scène 1, les trois sorcières",
+   "contexte": "Les sorcières disparaissent sur cette formule. Elle annonce un monde où les valeurs sont renversées et les apparences trompeuses. On la connaît aussi sous la forme : le beau est laid et le laid est beau. En anglais : Fair is foul, and foul is fair."
+  },
+  {
+   "texte": "Je n’ai jamais vu de jour si sombre et si beau.",
+   "chapitre": "Acte I, scène 3, Macbeth",
+   "contexte": "Première réplique de Macbeth. Il parle du temps et de la victoire, mais il reprend sans le savoir l’alliance de mots des sorcières. Shakespeare suggère ainsi un lien entre elles et lui avant même leur rencontre."
+  },
+  {
+   "texte": "souvent, pour nous attirer à notre perte, les ministres des ténèbres nous disent la vérité",
+   "chapitre": "Acte I, scène 3, Banquo",
+   "contexte": "Banquo avertit Macbeth, qui vient de recevoir le titre de Cawdor. Une petite vérité peut servir d’appât à un grand mensonge. Toute la suite, et surtout les prédictions de l’acte IV, lui donnera raison."
+  },
+  {
+   "texte": "elle est trop pleine du lait des tendresses humaines pour te conduire par le chemin le plus court.",
+   "chapitre": "Acte I, scène 5, lady Macbeth",
+   "contexte": "Lady Macbeth parle de la nature de son mari, qu’elle juge trop douce pour tuer. L’expression est célèbre en anglais : the milk of human kindness. Elle demandera ensuite que son propre lait soit changé en fiel."
+  },
+  {
+   "texte": "ayez l’air d’une fleur innocente, mais soyez le serpent caché dessous.",
+   "chapitre": "Acte I, scène 5, lady Macbeth",
+   "contexte": "Conseil donné à Macbeth avant l’arrivée de Duncan. L’antithèse entre la fleur et le serpent, animal de la tentation biblique, résume le thème de l’hypocrisie et la méthode du couple criminel."
+  },
+  {
+   "texte": "j’ose tout ce qui convient à un homme : celui qui ose davantage n’en est pas un.",
+   "chapitre": "Acte I, scène 7, Macbeth",
+   "contexte": "Macbeth répond à sa femme qui le traite de lâche. Il définit le courage par une limite morale. Il abandonnera cette limite quelques répliques plus loin, ce qui fait de cette phrase une condamnation anticipée de lui-même."
+  },
+  {
+   "texte": "Est-ce un poignard que je vois devant moi, la poignée tournée vers ma main ?",
+   "chapitre": "Acte II, scène 1, Macbeth",
+   "contexte": "Seul dans la nuit, juste avant le meurtre, Macbeth voit une arme qu’il ne peut saisir. L’hallucination matérialise son désir et sa peur. En anglais : Is this a dagger which I see before me."
+  },
+  {
+   "texte": "Ne dormez plus ! Macbeth assassine le sommeil, l’innocent sommeil",
+   "chapitre": "Acte II, scène 2, Macbeth",
+   "contexte": "Macbeth rapporte la voix qu’il croit avoir entendue après avoir tué Duncan. En frappant un homme endormi, il a détruit son propre repos. L’insomnie sera son premier châtiment."
+  },
+  {
+   "texte": "Est-ce que tout l’océan du grand Neptune pourra laver ce sang et nettoyer ma main !",
+   "chapitre": "Acte II, scène 2, Macbeth",
+   "contexte": "Macbeth regarde ses mains après le meurtre. L’hyperbole dit une culpabilité sans mesure : c’est la mer qui deviendrait rouge. L’acte V, avec lady Macbeth, reprendra le même geste impossible."
+  },
+  {
+   "texte": "celui qui est le plus près par le sang est le plus prêt à le verser.",
+   "chapitre": "Acte II, scène 3, Donalbain",
+   "contexte": "Donalbain convainc Malcolm de fuir. Il devine que le meurtrier est un proche. La phrase joue sur le double sens du mot sang, la parenté et la violence, et vise Macbeth, cousin du roi."
+  },
+  {
+   "texte": "ce qui est fait est fait.",
+   "chapitre": "Acte III, scène 2, lady Macbeth",
+   "contexte": "Lady Macbeth veut arrêter les remords de son mari. Elle affirme que le passé est clos. Dans son sommeil, à l’acte V, elle répétera presque les mêmes mots, mais avec désespoir : ce qui est fait ne peut se défaire."
+  },
+  {
+   "texte": "O chère épouse, mon esprit est rempli de scorpions.",
+   "chapitre": "Acte III, scène 2, Macbeth",
+   "contexte": "Macbeth avoue à sa femme l’angoisse qui le ronge tant que Banquo et Fleance vivent. L’image animale traduit une douleur intérieure, multiple et venimeuse. Il est roi, et il souffre plus qu’avant."
+  },
+  {
+   "texte": "on dit que le sang veut du sang.",
+   "chapitre": "Acte III, scène 4, Macbeth",
+   "contexte": "Après le départ des invités, Macbeth pense que le meurtre se découvre toujours et appelle la vengeance. La phrase a l’allure d’un proverbe. Elle annonce sa mort et explique aussi sa fuite en avant."
+  },
+  {
+   "texte": "Redoublons, redoublons de travail et de soins : / Feu, brûle ; et chaudière, bouillonne.",
+   "chapitre": "Acte IV, scène 1, les trois sorcières",
+   "contexte": "Refrain du chaudron. La répétition imite une incantation et fait monter la tension avant l’entrée de Macbeth. En anglais : Double, double toil and trouble ; Fire burn, and cauldron bubble."
+  },
+  {
+   "texte": "Nul homme né d’une femme ne peut nuire à Macbeth.",
+   "chapitre": "Acte IV, scène 1, le deuxième fantôme",
+   "contexte": "L’enfant ensanglanté donne à Macbeth une assurance totale. La promesse contient un piège : Macduff, arraché avant terme du sein de sa mère, n’est pas né au sens ordinaire du mot."
+  },
+  {
+   "texte": "il faut bien aussi que je le sente en homme",
+   "chapitre": "Acte IV, scène 3, Macduff",
+   "contexte": "Malcolm demande à Macduff de lutter en homme contre la douleur. Macduff répond que ressentir le deuil fait partie de l’homme. Il corrige l’idée de virilité que lady Macbeth imposait à l’acte I."
+  },
+  {
+   "texte": "Va-t’en, maudite tache… ; va-t’en, te dis-je.",
+   "chapitre": "Acte V, scène 1, lady Macbeth",
+   "contexte": "Endormie, la reine essaie d’effacer un sang imaginaire. Celle qui promettait qu’un peu d’eau suffirait ne parvient plus à se laver. En anglais : Out, damned spot ! out, I say !"
+  },
+  {
+   "texte": "la vie n’est qu’une ombre qui marche ; elle ressemble à un comédien qui se pavane et s’agite sur le théâtre une heure",
+   "chapitre": "Acte V, scène 5, Macbeth",
+   "contexte": "Macbeth vient d’apprendre la mort de sa femme. Il compare la vie à un acteur bientôt oublié. L’image est d’autant plus forte qu’elle est dite par un acteur. En anglais : Life’s but a walking shadow."
+  },
+  {
+   "texte": "c’est un conte raconté par un idiot avec beaucoup de bruit et de chaleur, et qui ne signifie rien.",
+   "chapitre": "Acte V, scène 5, Macbeth",
+   "contexte": "Fin du même monologue. La forme la plus connue en français parle d’une histoire pleine de bruit et de fureur. Le romancier William Faulkner en a tiré le titre Le Bruit et la Fureur."
+  },
+  {
+   "texte": "je tenterai un dernier effort.",
+   "chapitre": "Acte V, scène 7, Macbeth",
+   "contexte": "Macbeth sait désormais que les prophéties l’ont trompé : la forêt a marché et Macduff n’est pas né de femme. Il choisit pourtant de se battre. Ce courage sans espoir lui rend une part de sa grandeur."
+  }
+ ],
+ "explications": [
+  {
+   "slug": "acte-1-scene-3",
+   "titre": "Acte I, scène 3 : les sorcières et la prophétie",
+   "extrait": "MACBETH.\n— Je n’ai jamais vu de jour si sombre et si beau.\nBANQUO.\n— Combien dit-on qu’il y a d’ici à Fores ?\n—Quelles sont ces créatures si décharnées et vêtues d’une manière si bizarre ?\nElles ne ressemblent point aux habitants de la terre, et pourtant elles y sont.\n— Êtes-vous des êtres que l’homme puisse questionner ?\nVous semblez me comprendre, puisque vous placez toutes trois à la fois votre doigt décharné sur vos lèvres de parchemin.\nJe vous prendrais pour des femmes si votre barbe ne me défendait de le supposer.\nMACBETH.\n— Parlez, si vous pouvez ; qui êtes-vous ?\nPREMIÈRE SORCIÈRE.\n— Salut, Macbeth ! salut à toi, thane de Glamis !\nDEUXIÈME SORCIÈRE.\n— Salut, Macbeth ! salut à toi, thane de Cawdor !\nTROISIÈME SORCIÈRE.\n— Salut, Macbeth, qui seras roi un jour !\nBANQUO.\n— Mon bon seigneur, pourquoi tressaillez-vous, et semblez-vous craindre des choses dont le son vous doit être si doux ?—\nAu nom de la vérité, êtes-vous des fantômes, ou êtes-vous en effet ce que vous paraissez être ?\nVous saluez mon noble compagnon d’un titre nouveau, de la haute prédiction d’une illustre fortune et de royales espérances, tellement qu’il en est comme hors de lui-même ;\net moi, vous ne me parlez pas : si vos regards peuvent pénétrer dans les germes du temps, et démêler les semences qui doivent pousser et celles qui avorteront, parlez-moi donc à moi qui ne sollicite ni ne redoute vos faveurs ou votre haine.\nPREMIÈRE SORCIÈRE.\n— Salut !\nDEUXIÈME SORCIÈRE.\n— Salut !\nTROISIÈME SORCIÈRE.\n— Salut !\nPREMIÈRE SORCIÈRE.\n— Moindre que Macbeth et plus grand.\nDEUXIÈME SORCIÈRE.\n— Moins heureux, et cependant beaucoup plus heureux.\nTROISIÈME SORCIÈRE.\n— Tu engendreras des rois, quoique tu ne le sois pas.\nAinsi salut, Macbeth et Banquo !\nPREMIÈRE SORCIÈRE.\n— Banquo et Macbeth, salut !\nMACBETH.\n— Demeurez ; vous dont les discours demeurent imparfaits, dites-m’en davantage.\nPar la mort de Sinel, je sais que je suis thane de Glamis ; mais comment le serais-je de Cawdor ?\nLe thane de Cawdor est vivant, est un seigneur prospère ; et devenir roi n’entre pas dans la perspective de ma croyance, pas plus que d’être thane de Cawdor.\nParlez, d’où tenez-vous ces étranges nouvelles, et pourquoi arrêtez-vous nos pas sur ces bruyères desséchées par vos prophétiques saluts ?—\nJe vous somme de parler.\n(Les sorcières disparaissent.)\nBANQUO.\n— De la terre comme de l’eau s’élèvent des bulles d’air ; c’est là ce que nous avons vu.\n— Où se sont-elles évanouies ?\nMACBETH.\n— Dans l’air ; et ce qui paraissait un corps s’est dissipé comme l’haleine dans les vents.\n— Plût à Dieu qu’elles eussent demeuré plus longtemps !",
+   "situation": "Macbeth et Banquo reviennent de la bataille et traversent une lande en direction de Fores, où se trouve le roi. Le spectateur, lui, a déjà vu les trois sorcières et sait qu’elles attendent Macbeth. L’extrait va de l’entrée des deux généraux à la disparition des trois femmes : elles saluent Macbeth de trois titres, puis promettent à Banquo une descendance royale.",
+   "problematique": "Comment cette rencontre fait-elle entrer le surnaturel dans l’histoire tout en révélant la différence entre Macbeth et Banquo ?",
+   "mouvements": [
+    {
+     "titre": "Une apparition inquiétante",
+     "lignes": "l. 1 à 8 (du début à « qui êtes-vous ? »)",
+     "analyse": [
+      "Macbeth entre sur une antithèse : un jour « si sombre et si beau ». La phrase peut décrire l’orage et la victoire. Mais le public vient d’entendre, à la scène 1, les sorcières mêler le beau et l’horrible. L’écho est troublant : Macbeth parle déjà leur langue avant de les avoir vues. L’adverbe d’intensité répété, « si », place les deux contraires à égalité.",
+      "C’est Banquo qui découvre les créatures et les décrit. Sur un plateau presque nu, sa parole sert de décor et de costume. Le portrait avance par contradictions : elles « ne ressemblent point aux habitants de la terre, et pourtant elles y sont » ; elles paraissent femmes, mais leur barbe l’interdit. Le lexique du corps usé domine, avec « décharnées » et les « lèvres de parchemin ». Rien ne permet de les classer, ni parmi les vivants ni parmi les morts, ni parmi les femmes ni parmi les hommes.",
+      "Les questions s’accumulent (l. 3, 5 et 8) et restent sans réponse. Le doigt posé sur les lèvres impose le silence. Quand Macbeth prend la parole, il passe à l’ordre : « Parlez, si vous pouvez ». Banquo cherche à comprendre, Macbeth veut obtenir. Cette nuance prépare la suite."
+     ]
+    },
+    {
+     "titre": "Deux prophéties, deux réactions",
+     "lignes": "l. 9 à 23 (de « Salut, Macbeth ! » à « Banquo et Macbeth, salut ! »)",
+     "analyse": [
+      "Les sorcières ne répondent pas à la question posée : elles saluent. Les trois phrases commencent par le même mot, une anaphore qui donne à la scène l’allure d’une cérémonie. Les titres forment une gradation : Glamis, que Macbeth possède ; Cawdor, qu’il a reçu sans le savoir ; roi, qu’il n’est pas encore. Passé, présent et avenir se suivent. Le futur « seras » énonce un fait et non une condition. Le spectateur, informé depuis la scène 2 de la décision de Duncan, sait que la deuxième annonce est vraie : il est tenté de croire la troisième.",
+      "La réaction de Macbeth nous parvient par Banquo : « pourquoi tressaillez-vous, et semblez-vous craindre » une si bonne nouvelle ? Ce sursaut muet est capital. On ne tremble pas devant une promesse agréable, sauf si elle réveille une pensée coupable. Un peu plus loin, Banquo le voit « comme hors de lui-même ». Shakespeare fait deviner le trouble intérieur du héros par le regard d’un ami.",
+      "Banquo, au contraire, reste maître de lui. Il emploie la métaphore du grain, avec les « germes du temps » et les « semences », image d’un avenir naturel que l’on laisse pousser. Surtout, il déclare qu’il « ne sollicite ni ne redoute » leurs faveurs ou leur haine : les deux négations parallèles dessinent un homme libre. La réponse qu’il reçoit est faite de paradoxes : « Moindre que Macbeth et plus grand », « Moins heureux, et cependant beaucoup plus heureux ». Ces énigmes seront éclairées par la pièce : Banquo mourra sans régner, mais sans crime, et ses fils auront la couronne. La troisième sorcière livre l’information décisive, « Tu engendreras des rois ». Le futur conflit entre les deux amis tient dans cette phrase."
+     ]
+    },
+    {
+     "titre": "La disparition et le désir d’en savoir plus",
+     "lignes": "l. 24 à 32 (de « Demeurez » à la fin)",
+     "analyse": [
+      "Macbeth retrouve la parole, à l’impératif : « Demeurez », « dites-m’en davantage », « Parlez ». Il réclame, puis il menace : « Je vous somme de parler. » Le ton est celui d’un chef militaire, mais il n’a aucun pouvoir ici. Ses arguments sont raisonnables : le thane de Cawdor est vivant, et devenir roi « n’entre pas dans la perspective de ma croyance ». Cette dénégation sonne faux après le sursaut que Banquo a remarqué. Il n’a d’ailleurs contesté que ces deux titres et n’a pas dit un mot des enfants de Banquo.",
+      "La didascalie met fin à l’interrogatoire. Banquo propose une explication presque scientifique : la terre a ses « bulles d’air » comme l’eau. Macbeth prolonge l’image par une comparaison, « comme l’haleine dans les vents ». Ce qui semblait un corps n’était qu’un souffle. La matière se dissout, seules restent les paroles.",
+      "Le dernier vœu de Macbeth révèle tout : « Plût à Dieu qu’elles eussent demeuré plus longtemps ! » Il invoque Dieu pour retenir des créatures du mal. L’ironie est forte. Banquo se demande ce qu’il a vu, Macbeth regrette de ne pas en avoir entendu plus. La prophétie n’a pas créé un meurtrier en quelques secondes, mais elle a trouvé un homme prêt à l’écouter."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez les propositions subordonnées dans « si vos regards peuvent pénétrer dans les germes du temps […] parlez-moi donc à moi qui ne sollicite ni ne redoute vos faveurs ou votre haine » (l. 15).",
+    "Réponse : la proposition principale est « parlez-moi donc à moi », à l’impératif. La première subordonnée est introduite par la conjonction « si » : c’est une circonstancielle de condition. Son verbe, « peuvent », est au présent de l’indicatif, car la condition est envisagée comme possible. Banquo ne tranche pas : il fait dépendre sa demande d’un pouvoir qu’il n’a pas vérifié. La seconde, « qui ne sollicite ni ne redoute vos faveurs ou votre haine », est une subordonnée relative introduite par le pronom relatif « qui ». Son antécédent est le pronom « moi », ce qui explique le verbe à la première personne du singulier. Elle apporte une précision sur celui qui parle et contient une négation coordonnée par « ni ». La phrase réunit ainsi la prudence et la dignité de Banquo."
+   ],
+   "conclusion": [
+    "Le surnaturel entre dans la pièce par des silences, des saluts rituels et des énigmes. Mais l’essentiel se joue dans les réactions des deux hommes. L’un tressaille, commande et veut retenir les sorcières ; l’autre observe et garde ses distances. La même parole tombe sur deux consciences différentes, et la tragédie naît de cet écart."
+   ],
+   "ouverture": [
+    "On peut rapprocher ce passage de l’acte IV, scène 1, où Macbeth vient lui-même chercher les sorcières : celui qui se laissait surprendre sur la lande est devenu demandeur. On peut aussi penser à Œdipe roi de Sophocle, autre tragédie où un homme comprend trop tard le sens exact d’un oracle, et où les efforts pour maîtriser l’avenir précipitent la chute."
+   ]
+  },
+  {
+   "slug": "acte-1-scene-5",
+   "titre": "Acte I, scène 5 : lady Macbeth et l’appel aux esprits",
+   "extrait": "Tu es thane de Glamis et de Cawdor, et tu seras aussi ce qu’on t’a prédit.\n— Cependant je crains ta nature, elle est trop pleine du lait des tendresses humaines pour te conduire par le chemin le plus court.\nTu voudrais être grand, tu n’es pas sans ambition ; mais tu ne la voudrais pas accompagnée du crime : ce que tu veux de grand, tu le voudrais saintement ; tu ne voudrais pas jouer malhonnêtement, et cependant tu voudrais gagner déloyalement.\nNoble Glamis, tu voudrais obtenir ce qui te crie : « Voilà ce qu’il te faut faire si tu prétends obtenir ; ce que tu crains de faire plutôt que tu ne désires que cela ne soit pas fait. »\nHâte-toi d’arriver, que je verse dans tes oreilles l’esprit qui m’anime, et dompte par l’énergie de ma langue tout ce qui pourrait arrêter ta route vers ce cercle d’or dont les destins et cette assistance surnaturelle semblent vouloir te couronner. […]\nLADY MACBETH.\n— Prends soin de lui ; il apporte de grandes nouvelles !\n(Le serviteur sort.)\nLa voix est près de manquer au corbeau lui-même, dont les croassements annoncent l’entrée fatale de Duncan entre mes remparts.\n— Venez, venez, esprits qui excitez les pensées homicides ; changez à l’instant mon sexe, et remplissez-moi jusqu’au bord, du sommet de la tête jusqu’à la plante des pieds, de la plus atroce cruauté.\nÉpaississez mon sang ; fermez tout accès, tout passage aux remords ; et que la nature, par aucun retour de componction, ne vienne ébranler mon cruel projet, ou faire trêve à son exécution. […]\nVenez dans mes mamelles changer mon lait en fiel, ministres du meurtre, quelque part que vous soyez, substances invisibles, prêtes à nuire au genre humain.\n— Viens, épaisse nuit ; enveloppe-toi des plus noires fumées de l’enfer, afin que mon poignard acéré ne voie pas la blessure qu’il va faire, et que le ciel ne puisse, perçant d’un regard ta ténébreuse couverture, me crier : Arrête ! Arrête ! —\n(Entre Macbeth.)\nIllustre Glamis, digne Cawdor, plus grand encore par le salut qui les a suivis, ta lettre m’a transportée au delà de ce présent rempli d’ignorance, et je sens déjà l’avenir exister pour moi.\nMACBETH.\n— Mon cher amour, Duncan arrive ici ce soir.\nLADY MACBETH.\n— Et quand part-il d’ici ?\nMACBETH.\n— Demain ; c’est son projet.\nLADY MACBETH.\n— Oh ! jamais le soleil ne verra ce lendemain.\n— Votre visage, mon cher thane, est un livre où l’on pourrait lire d’étranges choses.\nPour cacher vos desseins dans cette circonstance, prenez le maintien de la circonstance ; que vos yeux, vos gestes, votre langue parlent de bienvenue ; ayez l’air d’une fleur innocente, mais soyez le serpent caché dessous.",
+   "situation": "À Inverness, lady Macbeth vient de lire la lettre où son mari lui raconte la prophétie. L’extrait commence par son commentaire, qu’elle adresse à l’absent. Une coupe supprime ensuite l’échange avec le serviteur qui annonce la venue du roi. Elle appelle les esprits du meurtre, puis accueille Macbeth.",
+   "problematique": "Comment lady Macbeth prend-elle, par la seule force de sa parole, la direction du crime ?",
+   "mouvements": [
+    {
+     "titre": "Le portrait d’un mari trop tendre",
+     "lignes": "l. 1 à 5 (du début à « te couronner »)",
+     "analyse": [
+      "Lady Macbeth parle à un absent. Elle le tutoie, l’interpelle, « Noble Glamis », et répond à sa place. La première phrase reprend la prophétie avec une assurance totale : le futur « tu seras » ne laisse pas de place au doute. Elle évite pourtant de nommer la royauté et dit seulement « ce qu’on t’a prédit », comme si le mot était dangereux.",
+      "L’adverbe « Cependant » introduit l’obstacle : la nature de Macbeth, « trop pleine du lait des tendresses humaines ». La métaphore du lait associe la bonté à l’enfance et à la mère. Dans la bouche de lady Macbeth, cette qualité est un défaut, comme le montre l’adverbe « trop ». Le « chemin le plus court » est un euphémisme : elle désigne le meurtre sans le dire.",
+      "La longue phrase de la ligne 3 repose sur des oppositions. Le conditionnel « voudrais », répété, enferme Macbeth dans le désir sans action. Le parallélisme final est cruel : il ne veut pas jouer « malhonnêtement », mais il veut bien « gagner déloyalement ». Elle voit juste : son mari n’est pas innocent, il est indécis. Elle se donne alors un rôle, verser dans ses oreilles « l’esprit qui m’anime ». L’image fait penser à un poison autant qu’à un encouragement. La couronne, enfin, devient un « cercle d’or », périphrase brillante qui trahit sa fascination."
+     ]
+    },
+    {
+     "titre": "L’invocation des forces du mal",
+     "lignes": "l. 6 à 11 (de « Prends soin de lui » à « Arrête ! Arrête ! »)",
+     "analyse": [
+      "L’annonce de l’arrivée de Duncan change le ton. Devant le serviteur, lady Macbeth reste une bonne maîtresse de maison : « Prends soin de lui ». Dès qu’il est sorti, elle voit dans le messager un corbeau, oiseau de malheur, qui annonce « l’entrée fatale de Duncan ». L’adjectif est à double sens : l’entrée est voulue par le destin, et elle sera mortelle. Le possessif « mes remparts » montre qui commande dans ce château.",
+      "Suit une prière inversée. L’impératif « Venez » revient en tête de phrase, comme dans une litanie, mais il s’adresse aux « esprits qui excitez les pensées homicides » et aux « ministres du meurtre ». Elle réclame une métamorphose complète : « changez à l’instant mon sexe ». Pour elle, la pitié est attachée au corps féminin ; il faut donc transformer ce corps. Le vocabulaire est très physique : la tête, les pieds, le sang, les mamelles. Le remords est imaginé comme un liquide dont il faut boucher le « passage ». Au lait de Macbeth répond le sien, qu’elle demande de « changer […] en fiel » : la nourriture devient amertume.",
+      "La dernière phrase appelle la nuit, enveloppée des « plus noires fumées de l’enfer ». La personnification du poignard, qui ne doit pas voir la blessure, est révélatrice. On ne demande pas à l’obscurité de cacher ce dont on n’a pas honte. Le ciel, lui aussi personnifié, pourrait crier d’arrêter. En imaginant ce cri, elle avoue qu’elle l’entend déjà. Sa violence est un effort contre elle-même, et le somnambulisme de l’acte V en montrera le prix."
+     ]
+    },
+    {
+     "titre": "La leçon de dissimulation",
+     "lignes": "l. 12 à 18 (de « Illustre Glamis » à la fin)",
+     "analyse": [
+      "L’entrée de Macbeth donne lieu à un salut en trois temps : Glamis, Cawdor, « plus grand encore ». Lady Macbeth reprend la structure de la prophétie et parle comme les sorcières, dont elle devient le relais. L’hyperbole de la ligne 12 abolit le temps : elle est « transportée » hors du présent et sent « déjà l’avenir exister ». Elle vit dans le futur que son mari ose à peine imaginer.",
+      "L’échange qui suit est d’une grande économie. Macbeth annonce la visite. Elle demande quand le roi repart. « Demain ; c’est son projet », répond-il, et cette précision laisse entendre que le projet pourrait changer. Aucun des deux ne prononce le mot meurtre. La réponse tombe : « jamais le soleil ne verra ce lendemain ». La périphrase condamne Duncan à mort avec une solennité glaciale.",
+      "Elle lit ensuite le visage de son mari, comparé à « un livre où l’on pourrait lire d’étranges choses ». Lui ne sait pas mentir ; elle le lui apprend. Les yeux, les gestes, la langue : l’énumération ressemble aux consignes données à un acteur. L’antithèse finale entre la « fleur innocente » et le « serpent caché dessous » résume la leçon. Le serpent rappelle le tentateur de la Genèse et place lady Macbeth dans le rôle de celle qui pousse à la faute. En quelques répliques, elle a pris la décision, défini la méthode et distribué les rôles."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez les subordonnées dans « afin que mon poignard acéré ne voie pas la blessure qu’il va faire » (l. 11).",
+    "Réponse : la locution conjonctive « afin que » introduit une proposition subordonnée circonstancielle de but. Son verbe, « voie », est au subjonctif présent, mode obligatoire après « afin que », car le but est visé et non réalisé. Il est nié par « ne » et « pas ». Cette subordonnée complète la principale à l’impératif « enveloppe-toi des plus noires fumées de l’enfer ». Elle en contient une autre, « qu’il va faire », subordonnée relative introduite par le pronom « que ». L’antécédent est « la blessure », et « que » est complément d’objet direct de « faire ». Le verbe « va faire » est un futur proche, à l’indicatif : le subjonctif exprime un souhait, l’indicatif une certitude. Dans l’esprit de lady Macbeth, la blessure est déjà décidée."
+   ],
+   "conclusion": [
+    "Lady Macbeth juge son mari, se transforme par la parole, puis le dirige. Le crime n’a pas encore eu lieu, mais tout est dit : la victime, le moment et le masque à porter. L’insistance avec laquelle elle chasse la pitié montre pourtant que cette pitié existe en elle. Le personnage est plus fragile que son discours."
+   ],
+   "ouverture": [
+    "Ce monologue s’éclaire par l’acte V, scène 1, où la même femme, endormie, ne supporte plus l’obscurité qu’elle appelait et garde toujours une lumière près d’elle. On peut aussi la comparer à Médée, chez Euripide ou Corneille, autre héroïne qui doit faire taire en elle la mère pour accomplir un crime."
+   ]
+  },
+  {
+   "slug": "acte-5-scene-1",
+   "titre": "Acte V, scène 1 : le somnambulisme de lady Macbeth",
+   "extrait": "LE MÉDECIN.\n— Que fait-elle donc là ?\nVoyez comme elle se frotte les mains.\nLA DAME SUIVANTE.\n— C’est un geste qui lui est ordinaire : elle a toujours l’air de se laver les mains ; je l’ai vue le faire sans relâche un quart d’heure de suite.\nLADY MACBETH.\n— Il y a toujours une tache.\nLE MÉDECIN.\n— Écoutez ; elle parle.\nJe veux écrire ce qu’elle dira, afin d’en conserver plus nettement le souvenir.\nLADY MACBETH.\n— Va-t’en, maudite tache… ; va-t’en, te dis-je.\n— Une, deux heures. — Allons, il est temps de le faire.\n— L’enfer est sombre !—\nFi ! mon seigneur, fi ! un soldat avoir peur !\nQu’avons-nous besoin de nous inquiéter, qui le saura, quand personne ne pourra demander de comptes à notre puissance ?—\nMais qui aurait cru que ce vieillard eut encore tant de sang dans le corps ? […]\nLADY MACBETH.\n— Le thane de Fife avait une femme : où est-elle maintenant ?—\nQuoi ! ces mains ne seront-elles jamais propres ?—\nPlus de cela, mon seigneur, plus de cela : vous gâtez tout par ces tressaillements.\nLE MÉDECIN.\n— Allez-vous-en, allez-vous-en ; vous avez appris ce que vous ne deviez pas savoir.\nLA DAME SUIVANTE.\n— Elle a dit ce qu’elle ne devait pas dire, j’en suis sûre. Dieu sait tout ce qu’elle a su !\nLADY MACBETH.\n— Il y a toujours là une odeur de sang.\nTous les parfums de l’Arabie ne peuvent purifier cette petite main !—\nOh ! oh ! oh !\nLE MÉDECIN.\n— Quel profond soupir ! Le cœur est cruellement chargé. […]\nLADY MACBETH.\n— Lavez vos mains, mettez votre robe de nuit, ne soyez pas si pâle.\nJe vous le répète, Banquo est enterré, il ne peut pas sortir de son tombeau.\nLE MÉDECIN.\n— Et cela encore ?\nLADY MACBETH.\n— Au lit, au lit : on frappe à la porte ; venez, venez, venez, donnez-moi votre main.\nCe qui est fait ne peut se défaire.\nAu lit, au lit, au lit !",
+   "situation": "La nuit, au château de Dunsinane, un médecin et une suivante guettent la reine. Elle vient d’entrer endormie, les yeux ouverts, un flambeau à la main. L’extrait commence quand les deux témoins remarquent le mouvement de ses mains et s’achève sur ses derniers mots, juste avant sa sortie. Lady Macbeth n’avait plus paru depuis le banquet de l’acte III.",
+   "problematique": "Comment le sommeil fait-il éclater la vérité que lady Macbeth cachait à tous et à elle-même ?",
+   "mouvements": [
+    {
+     "titre": "Un geste observé comme un symptôme",
+     "lignes": "l. 1 à 6 (du début à « le souvenir »)",
+     "analyse": [
+      "La scène est vue par des spectateurs placés sur le plateau. Le médecin et la suivante commentent, le public regarde avec eux. Les verbes d’observation dominent : « Voyez », « je l’ai vue », « Écoutez ». Ce dispositif donne à lady Macbeth le statut d’une malade, elle qui dirigeait tout à l’acte I.",
+      "Le geste est décrit avant d’être expliqué : elle « se frotte les mains ». La suivante précise qu’il est « ordinaire » et peut durer « un quart d’heure de suite ». La répétition transforme un acte banal en obsession. Le spectateur, lui, comprend aussitôt. Il se rappelle l’acte II, scène 2, où la reine assurait qu’un peu d’eau suffirait. L’adverbe « toujours », employé par la suivante puis par la reine (l. 3 et 4), dit l’échec de ce lavage sans fin.",
+      "Sa première phrase est très simple : « Il y a toujours une tache. » Le présent montre qu’elle la voit vraiment. Le médecin veut « écrire ce qu’elle dira », comme un greffier. Sans l’avoir cherché, il va recueillir des aveux."
+     ]
+    },
+    {
+     "titre": "Les souvenirs qui remontent en désordre",
+     "lignes": "l. 7 à 17 (de « Va-t’en, maudite tache » à « tout ce qu’elle a su »)",
+     "analyse": [
+      "La parole se brise. Phrases courtes, exclamations, tirets, changements brusques de sujet : la syntaxe imite une pensée qui n’est plus dirigée. Cette prose hachée s’oppose aux périodes amples de l’acte I. Lady Macbeth parle à la tache comme à un être vivant : « Va-t’en, maudite tache ». La personnification et l’impératif rappellent son ancienne autorité, mais l’ordre reste sans effet.",
+      "Plusieurs moments se superposent. « Une, deux heures » renvoie à la nuit du meurtre et à l’heure d’agir. « Fi ! mon seigneur, fi ! un soldat avoir peur ! » reprend les reproches adressés jadis à Macbeth. L’exclamation « L’enfer est sombre ! » surgit entre les deux. Elle affirmait que personne ne pourrait leur « demander de comptes » ; elle est justement en train d’en rendre.",
+      "La question sur Duncan est l’une des plus terribles : « qui aurait cru que ce vieillard eut encore tant de sang dans le corps ? » Le mot « vieillard » efface le roi et ne laisse qu’un corps fragile. L’étonnement est presque enfantin. Puis vient la femme de Macduff, sous la forme d’une comptine triste : « Le thane de Fife avait une femme : où est-elle maintenant ? » La reine n’a pas commandé ce meurtre-là. Elle s’en sent pourtant coupable, comme si le premier crime contenait tous les autres.",
+      "Les deux témoins ont compris. Leurs répliques tournent autour du secret par des répétitions du verbe savoir et du verbe devoir : ce qu’il ne fallait pas apprendre, ce qu’il ne fallait pas dire. Dans l’Écosse du tyran, entendre la vérité est déjà un danger."
+     ]
+    },
+    {
+     "titre": "Une souffrance sans remède",
+     "lignes": "l. 18 à 27 (de « Il y a toujours là une odeur » à la fin)",
+     "analyse": [
+      "Après la vue vient l’odorat : « une odeur de sang ». Le souvenir envahit tous les sens. L’hyperbole des « parfums de l’Arabie » répond à l’océan que Macbeth invoquait après le meurtre. Elle disait alors que laver était aisé ; elle parle désormais comme lui. Le contraste entre ces richesses lointaines et « cette petite main » produit un effet de pitié. L’adjectif rend au personnage une fragilité que l’acte I niait. Le triple « Oh ! » n’est plus un discours, seulement un souffle.",
+      "Le médecin interprète : « Le cœur est cruellement chargé. » Le mal est moral et non physique. La reine revit ensuite la fin de l’acte II, scène 2 : les mains à laver, la robe de nuit, les coups à la porte. Elle y mêle la mort de Banquo, qu’elle dit « enterré ». Elle cherche à rassurer un mari absent. Le couple, uni dans le crime, ne se parle plus que dans ce rêve.",
+      "La phrase « Ce qui est fait ne peut se défaire » corrige celle de l’acte III, où elle déclarait que ce qui est fait est fait. La première version fermait le passé, la seconde le rend éternel. Le dernier mot, « Au lit », répété cinq fois dans la réplique, ressemble à une berceuse sans repos. C’est aussi sa dernière parole dans la pièce : on ne la reverra plus."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la négation dans « Tous les parfums de l’Arabie ne peuvent purifier cette petite main ! » (l. 19).",
+    "Réponse : la phrase est de type déclaratif, à la forme négative et exclamative. La négation porte sur le verbe « peuvent », mais elle n’est marquée que par l’adverbe « ne », sans « pas ». Cet emploi de « ne » seul est possible en langue soutenue avec quelques verbes, dont pouvoir, savoir, oser et cesser. Il s’agit d’une négation totale : elle nie l’ensemble du fait énoncé. On peut la vérifier en ajoutant « pas » sans changer le sens. Le sujet commence par le déterminant indéfini « Tous les », qui exprime la totalité ; associé à la négation, il signifie qu’aucun parfum, même en les réunissant tous, ne suffirait. L’absence de « pas » donne à la plainte une forme brève et solennelle."
+   ],
+   "conclusion": [
+    "Le sommeil supprime la maîtrise de soi et laisse parler la culpabilité. Lady Macbeth rejoue ses crimes sans pouvoir en sortir, devant des témoins impuissants. La scène inverse point par point l’acte I : celle qui voulait être sans remords n’est plus que remords. Shakespeare rend au personnage son humanité au moment où il le fait disparaître."
+   ],
+   "ouverture": [
+    "On peut comparer cette scène à celle du banquet (acte III, scène 4), où c’est Macbeth qui se trahissait devant témoins pendant que sa femme le protégeait. Dans Thérèse Raquin de Zola, les amants meurtriers sont eux aussi poursuivis, la nuit, par le souvenir de leur victime, jusqu’à en mourir."
+   ]
+  },
+  {
+   "slug": "acte-5-scene-5",
+   "titre": "Acte V, scène 5 : « la vie n’est qu’une ombre qui marche »",
+   "extrait": "MACBETH.\n— J’ai presque oublié l’impression de la crainte. […] mais je me suis rassasié d’horreurs.\nCe qu’il y a de plus sinistre, devenu familier à mes pensées meurtrières, ne saurait me surprendre.\n— D’où venaient ces cris ?\nSEYTON.\n— La reine est morte, mon seigneur.\nMACBETH.\n— Elle aurait dû mourir plus tard : il serait arrivé un moment auquel aurait convenu une semblable parole.\nDemain, demain, demain, se glisse ainsi à petits pas d’un jour à l’autre, jusqu’à la dernière syllabe du temps inscrit ; et tous nos hier n’ont travaillé, les imbéciles, qu’à nous abréger le chemin de la mort poudreuse. […]\nÉteins-toi, éteins-toi, court flambeau : la vie n’est qu’une ombre qui marche ;\nelle ressemble à un comédien qui se pavane et s’agite sur le théâtre une heure ; après quoi il n’en est plus question ;\nc’est un conte raconté par un idiot avec beaucoup de bruit et de chaleur, et qui ne signifie rien.\n— (Entre un messager.) Tu viens pour faire usage de ta langue : vite, ton histoire.\nLE MESSAGER.\n— Mon gracieux seigneur, je voudrais vous rapporter ce que je puis dire avoir vu ; mais je ne sais comment m’y prendre.\nMACBETH.\n— C’est bon, parlez, mon ami.\nLE MESSAGER.\n— J’étais de garde sur la colline, et je regardais du côté de Birnam, quand tout à l’heure il m’a semblé que la forêt se mettait en mouvement. […]\nMACBETH.\n— Si ton rapport est faux, tu seras suspendu vivant au premier arbre, jusqu’à ce que la famine te dessèche.\nSi ton récit est véritable, peu m’importe que tu m’en fasses autant : je prends mon parti résolument, et commence à douter des équivoques du démon qui ment sous l’apparence de la vérité : Ne crains rien jusqu’à ce que la forêt de Birnam marche sur Dunsinane, et voilà maintenant une forêt qui s’avance vers Dunsinane.\n— Aux armes, aux armes, et sortons !—\nS’il a vu en effet ce qu’il assure, il ne faut plus songer à s’échapper d’ici, ni à s’y renfermer plus longtemps.\n— Je commence à être las du soleil, et à souhaiter que toute la machine de l’univers périsse en ce moment. —\nSonnez la cloche d’alarme.\n— Vents, soufflez ; viens, destruction ; du moins nous mourrons le harnais sur le dos.",
+   "situation": "Macbeth attend le siège dans le château de Dunsinane, sûr des prophéties. Il vient d’entendre des cris de femmes. L’extrait contient l’annonce de la mort de la reine, la méditation de Macbeth, puis l’arrivée du messager qui a vu bouger la forêt.",
+   "problematique": "Comment l’annonce de deux catastrophes fait-elle passer Macbeth de l’indifférence au désespoir, puis à un dernier sursaut ?",
+   "mouvements": [
+    {
+     "titre": "Un homme que plus rien n’atteint",
+     "lignes": "l. 1 à 4 (du début à « La reine est morte »)",
+     "analyse": [
+      "Macbeth constate une perte : « J’ai presque oublié l’impression de la crainte. » L’adverbe « presque » laisse une fissure. L’homme qui sursautait au moindre bruit, à l’acte II, s’est endurci. Il l’explique par une métaphore de la nourriture : « je me suis rassasié d’horreurs ». Le banquet troublé par le spectre trouve ici un écho sinistre. Il a tant absorbé de violence qu’il n’a plus ni faim ni dégoût.",
+      "L’expression « devenu familier à mes pensées meurtrières » fait du mal une compagnie habituelle. Il ne s’en vante pas, il dresse un bilan. L’insensibilité n’est pas une force : c’est la dernière conséquence de ses crimes.",
+      "La nouvelle arrive aussitôt après, comme pour vérifier ce qu’il vient de dire. Seyton l’annonce en une phrase nue : « La reine est morte, mon seigneur. » Ni cause, ni commentaire. Le contraste entre la gravité du fait et la brièveté de la réplique crée un silence que Macbeth devra remplir."
+     ]
+    },
+    {
+     "titre": "La méditation sur la vie",
+     "lignes": "l. 5 à 9 (de « Elle aurait dû mourir plus tard » à « ne signifie rien »)",
+     "analyse": [
+      "La première réaction surprend : « Elle aurait dû mourir plus tard ». On peut y entendre de la froideur, ou le regret de n’avoir plus de temps pour le deuil. L’ambiguïté reste entière. De la mort d’une personne, il passe en une phrase au sort de tous les hommes.",
+      "La triple répétition de « Demain » ralentit le rythme et imite la monotonie des jours. Le temps est personnifié : il « se glisse […] à petits pas », comme un voleur ou un vieillard. L’avenir, que les sorcières rendaient si désirable, n’est plus qu’une suite de journées identiques. Le passé ne vaut pas mieux : « tous nos hier », devenus des noms et traités d’« imbéciles », n’ont servi qu’à rapprocher la mort. L’expression « la dernière syllabe du temps inscrit » compare l’histoire du monde à un texte déjà écrit.",
+      "Trois images de la vie se succèdent ensuite. Le « court flambeau » dit sa brièveté ; on pense au flambeau éteint lors du meurtre de Banquo et à celui que portait lady Macbeth endormie. L’« ombre qui marche » dit son peu de réalité. Le « comédien qui se pavane et s’agite » dit sa vanité, et l’image se retourne vers la salle : c’est un acteur qui parle, et son heure s’achève aussi. La négation restrictive ne… que réduit d’emblée l’existence à presque rien.",
+      "La dernière métaphore va plus loin. La vie est « un conte raconté par un idiot », plein de « bruit » et de « chaleur », qui « ne signifie rien ». Le verbe final est une chute dans le vide. La version la plus répandue de ce passage parle de bruit et de fureur. Il ne faut pas y lire la pensée de Shakespeare : c’est le jugement d’un homme qui a lui-même vidé sa vie de son sens."
+     ]
+    },
+    {
+     "titre": "La forêt en marche et le sursaut",
+     "lignes": "l. 10 à 20 (de « Tu viens pour faire usage » à la fin)",
+     "analyse": [
+      "L’entrée du messager rompt la méditation. Macbeth redevient brusque : « vite, ton histoire ». L’homme hésite, « je ne sais comment m’y prendre », et ce retard crée le suspense. Son récit est prudent, avec le verbe « il m’a semblé ». La forêt qui « se mettait en mouvement » réalise l’impossible. Le spectateur, qui a vu les soldats couper des branches à la scène précédente, connaît l’explication ; Macbeth l’ignore.",
+      "Il répond par deux hypothèses construites en parallèle : « Si ton rapport est faux », « Si ton récit est véritable ». Dans le premier cas il promet au messager une mort atroce, dans le second il accepte la même pour lui. Puis la lucidité vient. Il parle des « équivoques du démon qui ment sous l’apparence de la vérité ». Banquo l’avait averti dès l’acte I. La citation exacte de la prophétie, placée à côté du constat « voilà maintenant une forêt qui s’avance », montre le piège se refermer.",
+      "La fin mêle épuisement et énergie. Macbeth se dit « las du soleil » et souhaite que « toute la machine de l’univers périsse » avec lui : son désespoir devient cosmique. Mais les impératifs se bousculent, « Sonnez », « soufflez », « viens, destruction ». Il cesse de croire à sa victoire et choisit sa mort, « le harnais sur le dos », c’est-à-dire en armure. Le tyran retrouve pour finir le soldat du premier acte."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la négation dans « la vie n’est qu’une ombre qui marche » (l. 7).",
+    "Réponse : la phrase contient la locution ne… que, qui encadre le verbe « est ». Ce n’est pas une négation totale, mais une négation restrictive, aussi appelée exceptive. Elle équivaut à l’adverbe seulement : la vie est seulement une ombre. Elle nie toutes les définitions possibles de la vie, sauf une. La restriction porte sur le groupe nominal « une ombre qui marche », attribut du sujet « la vie ». Ce groupe comprend une proposition subordonnée relative, « qui marche », dont le pronom « qui » a pour antécédent « ombre » et pour fonction sujet du verbe. On peut comparer avec la fin de la phrase, « ne signifie rien », où « ne » est associé au pronom « rien » : c’est une négation partielle. Macbeth passe de la réduction au néant."
+   ],
+   "conclusion": [
+    "En une vingtaine de lignes, Macbeth perd sa femme, le sens de sa vie et sa dernière protection. L’annonce de la mort provoque la parole la plus désenchantée de la pièce, celle de la forêt un retour à l’action. Shakespeare rend ainsi au criminel une grandeur : il voit tout, ne se cache plus rien, et va se battre."
+   ],
+   "ouverture": [
+    "L’idée que le monde est un théâtre se retrouve ailleurs chez Shakespeare, dans Comme il vous plaira, sur un ton plus léger, et chez Calderón, dans La vie est un songe. Le monologue de Macbeth annonce aussi le théâtre de l’absurde au XXe siècle : Ionesco a réécrit la pièce sous le titre Macbett en 1972."
+   ]
+  }
+ ],
+ "fiche_bac": {
+  "intro": "Macbeth se prête bien à l’oral et à la dissertation sur le théâtre : la pièce est courte, l’action rapide, et chaque grande scène pose une question sur le mal, le pouvoir ou la parole. Les citations viennent de la traduction de l’édition.",
+  "problematiques": [
+   "Macbeth est-il un monstre ou un homme ordinaire que l’ambition détruit ?",
+   "Comment le théâtre rend-il visible une conscience coupable ?",
+   "Le surnaturel décide-t-il de l’action ou ne fait-il que révéler les désirs des personnages ?",
+   "En quoi la pièce fait-elle le procès de la tyrannie ?"
+  ],
+  "axes": [
+   {
+    "titre": "Axe 1 : la naissance d’un criminel",
+    "arguments": [
+     "Shakespeare présente d’abord un héros. À l’acte I, scène 2, le sergent et Rosse célèbrent la bravoure de Macbeth ; le roi lui donne le titre d’un traître exécuté, présage de ce qu’il va devenir.",
+     "Le meurtre est précédé d’un vrai débat. Dans le monologue de l’acte I, scène 7, Macbeth cite trois liens avec Duncan, celui du parent, celui du sujet et celui de l’hôte, et ne trouve que l’ambition pour les contredire.",
+     "La décision se prend à deux. Lady Macbeth attaque la virilité de son mari et apporte un plan. Après la mort de Duncan, il se passe d’elle : il lui cache le projet contre Banquo (III, 2)."
+    ]
+   },
+   {
+    "titre": "Axe 2 : un théâtre de la conscience",
+    "arguments": [
+     "Les visions donnent un corps à la peur : le poignard avant le meurtre (II, 1), l’ombre de Banquo au banquet (III, 4), la tache sur les mains de la reine (V, 1).",
+     "Le sommeil disparaît du royaume. Macbeth croit entendre qu’il ne dormira plus (II, 2) ; lady Macbeth dort sans repos ; un seigneur souhaite retrouver des nuits paisibles (III, 6).",
+     "Le monologue fait du spectateur un confident. Celui de l’acte V, scène 5 transforme la perte d’une épouse en jugement sur toute vie humaine."
+    ]
+   },
+   {
+    "titre": "Axe 3 : le pouvoir légitime contre la tyrannie",
+    "arguments": [
+     "Macbeth règne par la crainte et la surveillance : il avoue avoir un homme à ses gages dans chaque grande maison (III, 4) et fait tuer des innocents (IV, 2).",
+     "Le pays entier est malade. Rosse parle d’un tombeau où l’on ne demande plus pour qui sonne la cloche (IV, 3), et Caithness cherche le médecin de l’État (V, 2).",
+     "Le dénouement rétablit l’ordre : Malcolm, héritier désigné, remercie, récompense et rappelle les exilés. Le public peut toutefois se souvenir que les fils de Banquo doivent un jour régner."
+    ]
+   }
+  ],
+  "sujets": [
+   "Dans Macbeth, le mal vient-il des sorcières ou des hommes ?",
+   "Lady Macbeth est-elle seulement un personnage monstrueux ?",
+   "Selon vous, le spectateur de théâtre peut-il éprouver de la pitié pour un criminel ?",
+   "Le théâtre doit-il montrer la violence ou la suggérer ? Vous vous appuierez sur Macbeth et sur les pièces que vous connaissez."
+  ],
+  "oeuvres_en_echo": [
+   "Shakespeare, Hamlet : un roi assassiné par un proche et un spectre qui réclame justice ; mais le héros hésite à venger au lieu d’hésiter à tuer.",
+   "Racine, Britannicus (1669) : la naissance d’un tyran, Néron, qui passe du désir au premier crime sous l’influence de son entourage.",
+   "Jarry, Ubu roi (1896) : une parodie dans laquelle la mère Ubu pousse son mari à tuer le roi de Pologne, comme lady Macbeth.",
+   "Ionesco, Macbett (1972) : une réécriture grinçante où presque tous les personnages sont avides de pouvoir.",
+   "Camus, Caligula (1944) : un empereur lucide, meurtrier et désespéré, qui va lui aussi au-devant de sa mort."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Quel titre Macbeth porte-t-il avant la rencontre avec les sorcières ?",
+   "choix": [
+    "Thane de Cawdor",
+    "Prince de Cumberland",
+    "Thane de Glamis",
+    "Thane de Fife"
+   ],
+   "bonne": 2,
+   "explication": "Il l’a reçu à la mort de Sinel, comme il le dit à l’acte I, scène 3. Cawdor vient ensuite, et Fife appartient à Macduff."
+  },
+  {
+   "q": "Que promettent les sorcières à Banquo ?",
+   "choix": [
+    "Une mort glorieuse",
+    "Une descendance de rois",
+    "Le trône d’Angleterre",
+    "La main de lady Macbeth"
+   ],
+   "bonne": 1,
+   "explication": "Acte I, scène 3 : la troisième sorcière lui annonce qu’il engendrera des rois sans l’être lui-même."
+  },
+  {
+   "q": "Comment lady Macbeth apprend-elle la prophétie ?",
+   "choix": [
+    "Par une lettre de son mari",
+    "Par Banquo",
+    "Par un rêve",
+    "Par une sorcière"
+   ],
+   "bonne": 0,
+   "explication": "Elle entre à l’acte I, scène 5 en lisant la lettre que Macbeth lui a envoyée."
+  },
+  {
+   "q": "Où Duncan est-il assassiné ?",
+   "choix": [
+    "À Fores",
+    "À Dunsinane",
+    "À Scone",
+    "À Inverness"
+   ],
+   "bonne": 3,
+   "explication": "Le roi passe la nuit chez Macbeth, dans son château d’Inverness (actes I et II)."
+  },
+  {
+   "q": "Pourquoi lady Macbeth n’a-t-elle pas tué Duncan elle-même ?",
+   "choix": [
+    "Elle a peur du noir",
+    "Il ressemblait à son père endormi",
+    "Les gardes étaient réveillés",
+    "Macbeth le lui a interdit"
+   ],
+   "bonne": 1,
+   "explication": "Elle l’avoue à l’acte II, scène 2, seule, en attendant le retour de son mari."
+  },
+  {
+   "q": "Qui découvre le corps du roi ?",
+   "choix": [
+    "Macduff",
+    "Lenox",
+    "Le portier",
+    "Malcolm"
+   ],
+   "bonne": 0,
+   "explication": "Acte II, scène 3 : chargé d’éveiller Duncan, Macduff entre dans la chambre et ressort en criant à l’horreur."
+  },
+  {
+   "q": "Qui échappe aux assassins à l’acte III ?",
+   "choix": [
+    "Banquo",
+    "Donalbain",
+    "Le fils de Macduff",
+    "Fleance"
+   ],
+   "bonne": 3,
+   "explication": "Acte III, scène 3 : le flambeau s’éteint et le fils de Banquo s’enfuit, ce qui laisse la prophétie ouverte."
+  },
+  {
+   "q": "Que voit Macbeth pendant le banquet ?",
+   "choix": [
+    "Un poignard",
+    "Le spectre de Duncan",
+    "L’ombre de Banquo",
+    "Les trois sorcières"
+   ],
+   "bonne": 2,
+   "explication": "Acte III, scène 4 : l’ombre s’assied à sa place. Le poignard, lui, apparaît à l’acte II, scène 1."
+  },
+  {
+   "q": "De qui la première apparition dit-elle à Macbeth de se garder ?",
+   "choix": [
+    "De Malcolm",
+    "De Macduff",
+    "De Siward",
+    "De Fleance"
+   ],
+   "bonne": 1,
+   "explication": "Acte IV, scène 1 : le fantôme à la tête casquée nomme Macduff et précise le thane de Fife."
+  },
+  {
+   "q": "Comment la forêt de Birnam peut-elle avancer ?",
+   "choix": [
+    "Par la magie d’Hécate",
+    "À cause d’une tempête",
+    "Les soldats portent des branches coupées",
+    "C’est une hallucination de Macbeth"
+   ],
+   "bonne": 2,
+   "explication": "Malcolm donne cet ordre à l’acte V, scène 4 pour cacher le nombre de ses hommes."
+  },
+  {
+   "q": "Que fait lady Macbeth dans son sommeil ?",
+   "choix": [
+    "Elle se frotte les mains",
+    "Elle chante",
+    "Elle cherche un poignard",
+    "Elle appelle Duncan"
+   ],
+   "bonne": 0,
+   "explication": "Acte V, scène 1 : elle essaie d’effacer une tache de sang imaginaire."
+  },
+  {
+   "q": "Pourquoi Macduff peut-il tuer Macbeth ?",
+   "choix": [
+    "Il porte une épée magique",
+    "Il est protégé par le roi d’Angleterre",
+    "Il est un descendant de Banquo",
+    "Il a été arraché avant terme du sein de sa mère"
+   ],
+   "bonne": 3,
+   "explication": "Il le révèle pendant le combat, à l’acte V, scène 7 : la prophétie sur l’homme né d’une femme ne s’applique pas à lui."
+  },
+  {
+   "q": "Qui devient roi à la fin ?",
+   "choix": [
+    "Macduff",
+    "Malcolm",
+    "Fleance",
+    "Donalbain"
+   ],
+   "bonne": 1,
+   "explication": "Macduff salue Malcolm roi d’Écosse, et celui-ci invite tout le monde à son couronnement à Scone."
+  }
+ ],
+ "contexte": {
+  "intro": "Macbeth est écrit au début du règne de Jacques Ier, roi d’Écosse devenu roi d’Angleterre : le sujet, le lieu et les sorcières s’accordent avec ce moment.",
+  "auteur": [
+   "William Shakespeare naît en 1564 à Stratford-upon-Avon. Acteur, auteur et associé d’une troupe londonienne, il partage son temps entre la scène et l’écriture. Il meurt en 1616 dans sa ville natale. Il laisse près de quarante pièces, comédies, drames historiques et tragédies, ainsi qu’un recueil de sonnets.",
+   "Quand il compose Macbeth, il a déjà derrière lui Hamlet et Othello, et Le Roi Lear est tout proche. Ces œuvres ont en commun un héros confronté au mal, en lui-même ou chez ses proches. Macbeth est la plus courte de ces quatre tragédies.",
+   "Depuis 1603, sa compagnie porte le nom de troupe du Roi : elle est placée sous la protection de Jacques Ier et joue régulièrement devant la cour."
+  ],
+  "epoque": [
+   "Jacques VI d’Écosse hérite du trône d’Angleterre en 1603 et devient Jacques Ier. La tradition fait descendre sa famille, les Stuarts, de Banquo. La notice de l’édition juge le sujet agréable au roi, et une de ses notes explique pourquoi Shakespeare passe sous silence la complicité que la chronique attribuait à Banquo. Le défilé des huit rois, à l’acte IV, est aussi une allusion à cette lignée.",
+   "Le roi s’intéresse à la sorcellerie, sur laquelle il a écrit un traité paru en 1597. Des procès en sorcellerie ont lieu à cette époque en Écosse comme en Angleterre. En novembre 1605, la conspiration des Poudres, qui visait à faire sauter le Parlement avec le souverain, marque fortement les esprits : une pièce sur l’assassinat d’un roi touche alors un sujet brûlant.",
+   "L’intrigue vient des chroniques de Raphael Holinshed. La notice montre que Shakespeare y combine deux histoires : celle de Macbeth et celle d’un autre roi, Duffe, tué dans un château par Donwald, que sa femme encourageait. Le Macbeth historique a régné sur l’Écosse au XIe siècle ; selon la chronique, ses premières années de pouvoir furent justes. Shakespeare supprime cette période et resserre tout sur la chute."
+  ],
+  "reception": [
+   "On situe la création vers 1606. Le texte n’est imprimé qu’en 1623, sept ans après la mort de l’auteur, dans le grand recueil de ses pièces appelé le premier Folio. La scène d’Hécate et les chants des sorcières sont souvent attribués à Thomas Middleton ; une note de l’édition signale déjà que l’un de ces chants se trouve dans sa pièce La Sorcière.",
+   "L’œuvre a beaucoup inspiré les autres arts. Verdi en tire un opéra créé à Florence en 1847. Au cinéma, Orson Welles l’adapte en 1948, Akira Kurosawa la transpose dans le Japon féodal avec Le Château de l’araignée en 1957, et Roman Polanski en donne sa version en 1971.",
+   "Dans le monde du théâtre anglais, une superstition veut que prononcer le titre dans une salle porte malheur. Beaucoup de comédiens l’appellent donc la pièce écossaise. En France, l’édition lue ici donne le texte dans une traduction en prose, au vocabulaire soutenu, avec des notes sur les passages difficiles de l’anglais."
+  ]
+ },
+ "faq_pages": {
+  "resume": [
+   {
+    "q": "Comment résumer Macbeth rapidement ?",
+    "r": "Un général écossais, Macbeth, apprend de trois sorcières qu’il sera roi. Encouragé par sa femme, il tue le roi Duncan, puis Banquo et la famille de Macduff. La culpabilité rend lady Macbeth somnambule et la conduit à la mort. Trompé par des prophéties à double sens, Macbeth est tué par Macduff, et Malcolm, le fils de Duncan, monte sur le trône."
+   },
+   {
+    "q": "Quel est le résumé de Macbeth en anglais ?",
+    "r": "Three witches tell Macbeth, a Scottish general, that he will be king. Urged on by his wife, he murders King Duncan and takes the crown. Fear makes him kill again: Banquo, then Macduff’s family. Lady Macbeth, haunted by guilt, walks in her sleep and dies. Macduff finally kills Macbeth, and Malcolm becomes king of Scotland."
+   },
+   {
+    "q": "Comment meurt Macbeth ?",
+    "r": "Macbeth meurt au combat, à la dernière scène de l’acte V. Il se croit invincible parce qu’aucun homme né d’une femme ne peut lui nuire. Macduff lui révèle qu’il a été arraché avant terme du sein de sa mère. Ils sortent en se battant, puis Macduff revient avec la tête du tyran."
+   },
+   {
+    "q": "Comment meurt Lady Macbeth ?",
+    "r": "Sa mort n’est pas montrée. À l’acte V, scène 5, des cris de femmes se font entendre, puis Seyton annonce que la reine est morte. À la fin de la pièce, Malcolm rapporte qu’elle se serait détruite de ses propres mains. Quelques scènes plus tôt, son somnambulisme avait montré combien le remords la rongeait."
+   }
+  ],
+  "resume-par-chapitre": [
+   {
+    "q": "Que se passe-t-il dans l’acte 1 de Macbeth ?",
+    "r": "L’acte I compte sept scènes. Vainqueur des rebelles, Macbeth rencontre les sorcières, qui le saluent comme futur roi. Duncan le nomme thane de Cawdor mais choisit Malcolm pour héritier, puis se rend à Inverness. Lady Macbeth décide de le tuer. Macbeth hésite, renonce, et se laisse finalement convaincre par sa femme."
+   },
+   {
+    "q": "Que se passe-t-il dans l’acte 2, scène 2 de Macbeth ?",
+    "r": "Macbeth vient de tuer Duncan et rejoint sa femme. Il a entendu une voix lui annoncer qu’il ne dormirait plus et n’a pas pu dire amen. Il a emporté les poignards ; lady Macbeth les rapporte et tache de sang les gardes endormis. Des coups à la porte les obligent à regagner leur chambre."
+   },
+   {
+    "q": "Combien d’actes et de scènes compte Macbeth ?",
+    "r": "La pièce comporte cinq actes. Dans la traduction de l’édition, ils contiennent 7, 4, 6, 3 et 7 scènes, soit 27 en tout. D’autres éditions en comptent davantage, car elles partagent la dernière scène, celle de la bataille, en deux ou trois."
+   }
+  ],
+  "personnages": [
+   {
+    "q": "Quels sont les personnages principaux de Macbeth ?",
+    "r": "Les principaux sont Macbeth, général puis roi ; lady Macbeth, son épouse ; Banquo, son compagnon d’armes ; Duncan, le roi assassiné ; Malcolm, l’héritier ; Macduff, qui tue le tyran ; et les trois sorcières, dont les prédictions lancent l’action."
+   },
+   {
+    "q": "Quel est le caractère de Lady Macbeth ?",
+    "r": "Elle est décidée, intelligente et ambitieuse. Au début, elle paraît plus dure que son mari, qu’elle domine par ses reproches. Mais elle doit appeler les esprits pour chasser la pitié, et elle n’ose pas frapper un vieillard qui ressemble à son père. Le remords, étouffé longtemps, la brise à l’acte V."
+   },
+   {
+    "q": "Macbeth a-t-il des enfants ?",
+    "r": "La pièce ne lui en montre aucun. Il se plaint d’avoir une couronne sans fruit, et Macduff s’écrie, en parlant sans doute de lui, qu’il n’a pas d’enfants. Lady Macbeth dit pourtant avoir allaité. Une note de l’édition discute cette contradiction sans pouvoir la résoudre avec certitude."
+   }
+  ],
+  "themes-et-analyse": [
+   {
+    "q": "Que veut dire la fin de Macbeth ?",
+    "r": "La fin rétablit le roi légitime et montre que les prophéties étaient vraies mais piégées. Macbeth meurt en soldat, conscient d’avoir été trompé. Le discours de Malcolm promet un ordre nouveau, fondé sur la reconnaissance et le retour des exilés. Il reste une question ouverte, celle des descendants de Banquo, dont le règne est annoncé."
+   },
+   {
+    "q": "Macbeth est-elle une histoire vraie ?",
+    "r": "En partie seulement. Un roi Macbeth a bien régné sur l’Écosse au XIe siècle, après la mort de Duncan. Mais Shakespeare suit une chronique qui mêle histoire et légende, et il la modifie : il ajoute à cette mort des détails empruntés à l’assassinat d’un autre roi et efface les années de bon gouvernement."
+   }
+  ],
+  "citations": [
+   {
+    "q": "Quelle est la citation la plus connue de Macbeth ?",
+    "r": "C’est celle de l’acte V, scène 5, après la mort de la reine : « la vie n’est qu’une ombre qui marche ». Macbeth y compare aussi l’existence à un comédien et à un conte sans signification. En anglais, la phrase commence ainsi : Life’s but a walking shadow, a poor player."
+   },
+   {
+    "q": "Quelle citation de Lady Macbeth retenir ?",
+    "r": "Deux phrases se répondent. À l’acte II, scène 2, elle affirme : « un peu d’eau va nous laver de cette action ». À l’acte V, scène 1, endormie, elle constate : « Tous les parfums de l’Arabie ne peuvent purifier cette petite main ! » Ensemble, elles résument tout son parcours."
+   },
+   {
+    "q": "Quelles citations de Macbeth connaître en anglais ?",
+    "r": "Les plus utiles sont Fair is foul, and foul is fair (acte I, scène 1), Is this a dagger which I see before me (acte II, scène 1), Out, damned spot ! (acte V, scène 1) et Life’s but a walking shadow (acte V, scène 5). Indiquez toujours l’acte et la scène."
+   }
+  ]
+ }
+}
