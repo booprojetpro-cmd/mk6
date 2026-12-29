@@ -51,8 +51,9 @@ def table_chapitres(book_id):
 
 PARATEXTE = re.compile(r"\W*(préface|introduction|avant-propos|notice|avertissement|avis\b|dédicace|personnages|à |a (?:mon|ma|m\.|monsieur|madame|monseigneur)|\(?a mons|au |aux |épître|préambule|vie de|de la vie et|argument|un mot|l’auteur de|note|table|biographie|étude sur|lettre à m|prologue de l|réflexions prélim|aperçu)", re.I)
 # relu à la main le 29/12/2026 : préface, épigraphe, sommaire ou titre collé au texte, liste de personnages, OCR fautif
-INCIPIT_NON = {177, 180, 183, 188, 191, 194, 215, 220, 230, 272, 277, 289, 301, 305, 324, 327, 333, 345, 371, 374, 381, 384, 386, 394, 400, 425, 426,
-               429, 457, 492, 494, 523, 526, 539, 548, 550, 558, 572, 587, 592, 596, 608, 617, 625, 651, 653, 660, 686, 699, 703, 728, 757, 768, 776, 802, 823}
+# Le texte trouvé est une préface, une dédicace ou un résumé, pas les premières lignes de l’œuvre (relu à la main) : aucun extrait.
+INCIPIT_JAMAIS = {27, 29, 34, 45, 68, 165, 170, 210, 217, 252, 288, 315, 317, 332, 333, 340, 357, 372, 373, 377, 382, 393, 417, 423, 466, 479, 500, 525, 529, 541, 542, 563, 600, 620, 629, 636, 687, 689, 692, 719, 722, 734, 747, 761, 787, 791, 804, 828}
+INCIPIT_NON = {27, 29, 34, 45, 68, 165, 170, 177, 180, 183, 188, 191, 194, 210, 215, 217, 220, 230, 252, 272, 277, 288, 289, 301, 305, 315, 317, 324, 327, 332, 333, 340, 345, 357, 371, 372, 373, 374, 377, 381, 382, 384, 386, 393, 394, 400, 417, 423, 425, 426, 429, 457, 466, 479, 492, 494, 500, 523, 525, 526, 529, 539, 541, 542, 548, 550, 558, 563, 572, 587, 592, 596, 600, 608, 617, 620, 625, 629, 636, 651, 653, 660, 686, 687, 689, 692, 699, 703, 719, 722, 728, 734, 747, 757, 761, 768, 776, 787, 791, 802, 804, 823, 828}
 
 def _debut(texte, titre):
     """Premières phrases d'un chapitre, sans ses titres ; None si l'extraction n'est pas propre."""
@@ -106,6 +107,7 @@ def _incipit_strict(book_id):
 def incipit(book_id):
     """Premières phrases du texte (verbatim), si le découpage est fiable."""
     r = _incipit_strict(book_id)
+    if book_id in INCIPIT_JAMAIS: return None
     if r or book_id in INCIPIT_NON: return r
     d = oeuvre_cache(book_id)
     if not d or not d["promet"]: return None
@@ -217,13 +219,16 @@ def fit(cands, fallback, n=66):
     return fallback if len(fallback) <= 70 else trunc(fallback, 66)
 
 def unite_de(c):
-    t = " ".join(ch.get("titre", "") for ch in c.get("chapitres", [])[:3]).lower()
-    if "scène" in t: return "scène par scène"
-    if "lettre" in t: return "lettre par lettre"
-    if "acte" in t: return "acte par acte"
-    if "soir" in t: return "soir par soir"
-    if "partie" in t: return "partie par partie"
-    return "chapitre par chapitre"
+    """L'unité réelle du résumé détaillé, lue sur la forme majoritaire des titres (jamais sur un mot isolé)."""
+    formes = [("chapitre par chapitre", r"\b(chapitre|article)\s+[IVXLC\d]"), ("scène par scène", r"\bscène\s+([IVXLC\d]|dernière)"),
+              ("lettre par lettre", r"^lettres?\s"), ("par groupes de lettres", r"\blettres\s+\d+\s+à\s"),
+              ("soir par soir", r"^\w+\s+soir\b"), ("partie par partie", r"^(partie\s+\d|parodos|exodos|stasimon|épisode|\w+\s+(épisode|stasimon))")]
+    titres = [ch.get("titre", "").split("—")[0].strip() for ch in c.get("chapitres", [])]
+    for unite, motif in formes:
+        if titres and sum(bool(re.search(motif, t, re.I)) for t in titres) * 2 > len(titres): return unite
+    return "étape par étape"
+NOMS_UNITE = {"scène par scène": ("scènes", 1), "lettre par lettre": ("lettres", 1), "par groupes de lettres": ("étapes", 1), "soir par soir": ("soirs", 0),
+              "partie par partie": ("parties", 1), "étape par étape": ("étapes", 1), "chapitre par chapitre": ("chapitres", 0)}
 H1 = {
     "resume": "Résumé {dt}", "resume-par-chapitre": "{t} : résumé {u}", "personnages": "Les personnages {dt}",
     "themes-et-analyse": "{t} : thèmes et analyse", "citations": "Citations {dt}", "fiche-bac": "{t} : fiche bac",
@@ -285,8 +290,8 @@ def render_sub(b, c, d, reg, kind, x=None, base="livres"):
     elif kind == "resume-par-chapitre":
         nch = [ch for ch in c["chapitres"] if not re.match(r"(préface|avant-propos|notice|introduction|liste des personnages|personnages|épître|dédicace|à |au )", ch["titre"], re.I)]
         if unite == "scène par scène": nch = [ch for ch in nch if not ch["titre"].lower().startswith("prologue")] or nch
-        nom = {"scène par scène": "scènes", "lettre par lettre": "lettres", "acte par acte": "actes", "soir par soir": "soirs", "partie par partie": "parties"}.get(unite, "chapitres")
-        intro = f"{tc} {unite}, en {len(nch)} {nom} résumés dans l’ordre du texte, chacun avec une citation tirée de l’œuvre." + (" En bref : " + c["resume_court"] if c.get("resume_court") else "")
+        nom, fem = NOMS_UNITE[unite]; e = "e" if fem else ""
+        intro = f"{tc} {unite}, en {len(nch)} {nom} résumé{e}s dans l’ordre du texte, chacun{e} avec une citation tirée de l’œuvre." + (" En bref : " + c["resume_court"] if c.get("resume_court") else "")
         body += '<nav class="toc"><ol>' + "".join(f'<li><a href="#ch{k+1}">{E(ch["titre"])}</a></li>' for k, ch in enumerate(c["chapitres"])) + '</ol></nav>\n'
         for k, ch in enumerate(c["chapitres"]):
             body += f'<section id="ch{k+1}"><h2>{E(ch["titre"])}</h2>{paras(ch["resume"])}'

@@ -4,7 +4,7 @@
 "2026-12-20"
 ],
 "bac-francais-2027.html": [
-"586679f76b6e72df",
+"d48486d9fb777534",
 "2026-12-29"
 ],
 "charte-editoriale.html": [
@@ -28,7 +28,7 @@
 "2026-12-29"
 ],
 "citations/index.html": [
-"7d5ec8f8b15582a9",
+"1cf9cb4e652804f6",
 "2026-12-29"
 ],
 "citations/liberte.html": [
@@ -48,60 +48,76 @@
 "2026-12-29"
 ],
 "etudes/classiques-les-plus-faciles-et-difficiles-a-lire.html": [
-"17d5c8867fded47e",
-"2026-12-20"
+"5c5b6c1afbeccafc",
+"2026-12-29"
 ],
 "etudes/index.html": [
 "d1b82b6fad44acc9",
 "2026-12-20"
 ],
 "etudes/les-30-classiques-les-plus-longs.html": [
-"0d863bcb9fc158f6",
-"2026-12-20"
+"a41bea14b9006687",
+"2026-12-29"
 ],
 "etudes/les-50-classiques-les-plus-courts.html": [
-"4cc6d70f17757d9d",
-"2026-12-20"
+"e0d6ee3445ce48d5",
+"2026-12-29"
 ],
 "etudes/temps-de-lecture-oeuvres-bac-francais-2027.html": [
 "e6795a39d645b1e3",
 "2026-12-20"
 ],
 "explications-lineaires.html": [
-"486eb8ab94103ddb",
+"7cb4ce7f45d1da1a",
 "2026-12-29"
 ],
 "fiches-de-lecture.html": [
-"f1f42c1275b0c298",
+"a66f9c421641189e",
 "2026-12-29"
 ],
 "listes/classiques-de-moins-de-100-pages.html": [
-"d3802495e841d852",
-"2026-12-20"
+"afaf1af8427168a9",
+"2026-12-29"
+],
+"listes/classiques-faciles-a-lire.html": [
+"5d03ed1c212c98f5",
+"2026-12-29"
 ],
 "listes/classiques-les-plus-recherches.html": [
-"0f9a7f02d58a7237",
+"0cbb781f99a23e37",
+"2026-12-29"
+],
+"listes/combien-de-temps-pour-lire-un-livre.html": [
+"d848c06a343de2ad",
 "2026-12-29"
 ],
 "listes/index.html": [
-"c556c3d97802d46c",
+"83a895adf9540895",
+"2026-12-29"
+],
+"listes/lectures-cursives-bac-francais-2027.html": [
+"41d124ef3bb24199",
+"2026-12-29"
+],
+"listes/livres-a-lire-en-seconde.html": [
+"7d482fc56f365bf7",
 "2026-12-29"
 ],
 "listes/livres-audio-courts-gratuits.html": [
-"6d1265d2b2169c72",
+"bd3b33069e338f78",
 "2026-12-29"
 ],
 "listes/livres-courts-a-lire-en-une-soiree.html": [
-"8fc999cc83b60bac",
-"2026-12-20"
+"d03135993d954f2c",
+"2026-12-29"
 ],
 "listes/livres-de-philosophie-pour-debuter.html": [
-"82b9ac0116d03e59",
-"2026-12-20"
+"6ebb3a6f6d2b11f6",
+"2026-12-29"
 ],
 "listes/livres-pour-comprendre-l-argent-et-l-economie.html": [
-"14d26f3bb8543f01",
-"2026-12-20"
+"9e6357e0d5be5f75",
+"2026-12-29"
 ],
 "listes/livres-sur-le-stoicisme.html": [
 "2fc07abf8727d814",
@@ -119,8 +135,12 @@
 "73ad7c8ed2d6a89a",
 "2026-12-29"
 ],
+"listes/quel-zola-lire-en-premier.html": [
+"f2b0521e8278dd4c",
+"2026-12-29"
+],
 "livres/813-maurice-leblanc.html": [
-"875cb0f830c7c990",
+"9d30f711d6a72a5c",
 "2026-12-29"
 ],
 "livres/a-lombre-des-jeunes-filles-en-fleurs-marcel-proust.html": [
@@ -128,7 +148,7 @@
 "2026-12-29"
 ],
 "livres/a-rebours-j-k-huysmans.html": [
-"6c11797a8047ae38",
+"c75f712e8f2442a9",
 "2026-12-29"
 ],
 "livres/a-se-tordre-alphonse-allais.html": [
@@ -136,7 +156,7 @@
 "2026-12-29"
 ],
 "livres/acres-of-diamonds-russell-h-conwell.html": [
-"5ea11097d7e2fd87",
+"7e68cab1bc461be6",
 "2026-12-29"
 ],
 "livres/adolphe-benjamin-constant.html": [
@@ -144,7 +164,7 @@
 "2026-12-29"
 ],
 "livres/ainsi-parlait-zarathoustra-friedrich-nietzsche.html": [
-"f3289eddebfdc326",
+"bd9d9c76506e3b97",
 "2026-12-29"
 ],
 "livres/ainsi-parlait-zarathoustra-friedrich-nietzsche/lire-en-ligne.html": [
@@ -152,11 +172,11 @@
 "2026-12-29"
 ],
 "livres/albert-durer-a-venise-et-dans-les-pays-bas-albrecht-durer.html": [
-"66856f53fdd747fb",
+"0047e58d60061c4d",
 "2026-12-29"
 ],
 "livres/alice-au-pays-des-merveilles-lewis-carroll.html": [
-"32acb30b2a7e2b2f",
+"9640219dcfd920e3",
 "2026-12-29"
 ],
 "livres/alice-au-pays-des-merveilles-lewis-carroll/citations.html": [
@@ -216,7 +236,7 @@
 "2026-12-29"
 ],
 "livres/andromaque-jean-racine.html": [
-"050d53a379569f14",
+"3444a031ff69fcc3",
 "2026-12-29"
 ],
 "livres/andromaque-jean-racine/citations.html": [
@@ -260,7 +280,7 @@
 "2026-12-29"
 ],
 "livres/andromaque-jean-racine/resume-par-chapitre.html": [
-"d255c9874f401428",
+"8c52da6377f97445",
 "2026-12-29"
 ],
 "livres/andromaque-jean-racine/resume.html": [
@@ -312,7 +332,7 @@
 "2026-12-29"
 ],
 "livres/antigone-sophocle/resume-par-chapitre.html": [
-"a0e7801cf1c43149",
+"89bde05ea52279d2",
 "2026-12-29"
 ],
 "livres/antigone-sophocle/resume.html": [
@@ -328,7 +348,7 @@
 "2026-12-29"
 ],
 "livres/aphorismes-sur-la-sagesse-dans-la-vie-arthur-schopenhauer.html": [
-"3a9cf300458376cf",
+"7405ded9389e5d1a",
 "2026-12-29"
 ],
 "livres/aphrodite-pierre-louys.html": [
@@ -336,7 +356,7 @@
 "2026-12-29"
 ],
 "livres/apologie-de-socrate-platon.html": [
-"7fce2d8bd6b45712",
+"58b99883825c6360",
 "2026-12-29"
 ],
 "livres/apologie-de-socrate-platon/livre-audio.html": [
@@ -344,7 +364,7 @@
 "2026-12-29"
 ],
 "livres/arsene-lupin-contre-herlock-sholmes-maurice-leblanc.html": [
-"4763a6f6d362b9e1",
+"c7635de5f8812480",
 "2026-12-29"
 ],
 "livres/arsene-lupin-gentleman-cambrioleur-maurice-leblanc.html": [
@@ -352,15 +372,15 @@
 "2026-12-29"
 ],
 "livres/as-a-man-thinketh-james-allen.html": [
-"9b0b8d28d8dfe646",
+"d53998638bbeefe1",
 "2026-12-29"
 ],
 "livres/atala-francois-rene-de-chateaubriand.html": [
-"f8397a281c81edc5",
+"2e935be9bdd5856a",
 "2026-12-29"
 ],
 "livres/au-bonheur-des-dames-emile-zola.html": [
-"18e120676944bf80",
+"7ef745a5fded4fc8",
 "2026-12-29"
 ],
 "livres/au-bonheur-des-dames-emile-zola/lire-en-ligne.html": [
@@ -372,7 +392,7 @@
 "2026-12-29"
 ],
 "livres/aurelia-et-les-filles-du-feu-gerard-de-nerval.html": [
-"f5aae7b8f0862024",
+"0c707ca9eb4c1588",
 "2026-12-29"
 ],
 "livres/auteur-adam-smith.html": [
@@ -384,7 +404,7 @@
 "2026-12-25"
 ],
 "livres/auteur-alexandre-dumas.html": [
-"ff27bd0ff907b2d7",
+"42b0a2605e2ac175",
 "2026-12-29"
 ],
 "livres/auteur-alexis-de-tocqueville.html": [
@@ -420,8 +440,8 @@
 "2026-12-25"
 ],
 "livres/auteur-anonyme.html": [
-"ecd0a97c1e0ac4e6",
-"2026-12-25"
+"50043684cdfb7ff5",
+"2026-12-29"
 ],
 "livres/auteur-arthur-conan-doyle.html": [
 "228b4532f6b4db9a",
@@ -440,8 +460,8 @@
 "2026-12-25"
 ],
 "livres/auteur-benjamin-franklin.html": [
-"dc73bf73e9b1e634",
-"2026-12-27"
+"20a31f586603ad58",
+"2026-12-29"
 ],
 "livres/auteur-bossuet.html": [
 "99e45a4a4a4eb5d1",
@@ -452,7 +472,7 @@
 "2026-12-25"
 ],
 "livres/auteur-charles-baudelaire.html": [
-"c5c9cd0b4b36109c",
+"01c82fbcf5173e25",
 "2026-12-29"
 ],
 "livres/auteur-charles-dickens.html": [
@@ -480,8 +500,8 @@
 "2026-12-25"
 ],
 "livres/auteur-david-ricardo.html": [
-"f0ae9a3d7d6b185a",
-"2026-12-25"
+"6e8436c823e3e0d3",
+"2026-12-29"
 ],
 "livres/auteur-denis-diderot.html": [
 "62cf048a49d67afe",
@@ -504,8 +524,8 @@
 "2026-12-25"
 ],
 "livres/auteur-edmond-haraucourt.html": [
-"99ffc3f07c71e403",
-"2026-12-25"
+"64a8e7ae14f5e981",
+"2026-12-29"
 ],
 "livres/auteur-edmond-rostand.html": [
 "f55356a6bb0d9822",
@@ -548,8 +568,8 @@
 "2026-12-25"
 ],
 "livres/auteur-fenelon.html": [
-"e06d6010cacacf72",
-"2026-12-25"
+"279e201ef1937229",
+"2026-12-29"
 ],
 "livres/auteur-fortune-du-boisgobey.html": [
 "3900ef268fdb89f2",
@@ -572,19 +592,19 @@
 "2026-12-25"
 ],
 "livres/auteur-george-sand.html": [
-"4b197ddf4637ec49",
+"d4e4761771f15ab0",
 "2026-12-29"
 ],
 "livres/auteur-gerard-de-nerval.html": [
-"7aa2988e028c74a0",
-"2026-12-25"
+"17040891c394997f",
+"2026-12-29"
 ],
 "livres/auteur-guillaume-apollinaire.html": [
 "224e7a86b3c7e0bd",
 "2026-12-25"
 ],
 "livres/auteur-gustave-flaubert.html": [
-"0398d4ded8ee156c",
+"e88af0533a92fb42",
 "2026-12-29"
 ],
 "livres/auteur-gustave-le-bon.html": [
@@ -592,7 +612,7 @@
 "2026-12-25"
 ],
 "livres/auteur-guy-de-maupassant.html": [
-"abaa95b6f80e5c65",
+"ddbad6ecb6611d57",
 "2026-12-29"
 ],
 "livres/auteur-h-g-wells.html": [
@@ -604,8 +624,8 @@
 "2026-12-25"
 ],
 "livres/auteur-hector-malot.html": [
-"5a566bdf5247d04d",
-"2026-12-25"
+"84416863a9d0ef7f",
+"2026-12-29"
 ],
 "livres/auteur-henri-bergson.html": [
 "9479fa76f43d8500",
@@ -616,15 +636,15 @@
 "2026-12-25"
 ],
 "livres/auteur-homere.html": [
-"db30fd884a5c9b9c",
-"2026-12-25"
+"559c4775eae4af03",
+"2026-12-29"
 ],
 "livres/auteur-honore-de-balzac.html": [
 "3c1a2dced50f3289",
 "2026-12-29"
 ],
 "livres/auteur-j-h-rosny-aine.html": [
-"b3c4bb853b247970",
+"9b3f7834ab6db507",
 "2026-12-29"
 ],
 "livres/auteur-j-k-huysmans.html": [
@@ -640,8 +660,8 @@
 "2026-12-25"
 ],
 "livres/auteur-jean-baptiste-say.html": [
-"9c6bf48f525dd8ac",
-"2026-12-25"
+"6a1207a8371ca3c6",
+"2026-12-29"
 ],
 "livres/auteur-jean-henri-fabre.html": [
 "235cc0725e6aa2e7",
@@ -668,7 +688,7 @@
 "2026-12-25"
 ],
 "livres/auteur-jules-verne.html": [
-"8dcb1d5e91d1f9bf",
+"bc514d70a01f406a",
 "2026-12-29"
 ],
 "livres/auteur-laurent-tailhade.html": [
@@ -700,8 +720,8 @@
 "2026-12-25"
 ],
 "livres/auteur-marcel-schwob.html": [
-"f212423609b27efc",
-"2026-12-25"
+"c78730b1b4023b9b",
+"2026-12-29"
 ],
 "livres/auteur-marivaux.html": [
 "c7c270cfec25bfd5",
@@ -716,8 +736,8 @@
 "2026-12-25"
 ],
 "livres/auteur-maurice-maeterlinck.html": [
-"75ec8fdbf5b4db75",
-"2026-12-25"
+"408e20a068959941",
+"2026-12-29"
 ],
 "livres/auteur-maurice-renard.html": [
 "66e72f36900ee6e2",
@@ -756,8 +776,8 @@
 "2026-12-25"
 ],
 "livres/auteur-paul-feval.html": [
-"1e93be61604925c8",
-"2026-12-25"
+"40d9557eab06d599",
+"2026-12-29"
 ],
 "livres/auteur-paul-gauguin.html": [
 "2edd05cfc68f218d",
@@ -780,7 +800,7 @@
 "2026-12-25"
 ],
 "livres/auteur-prosper-merimee.html": [
-"a04807128f59f736",
+"81cc9a6b47bfe483",
 "2026-12-29"
 ],
 "livres/auteur-rachilde.html": [
@@ -816,7 +836,7 @@
 "2026-12-25"
 ],
 "livres/auteur-theophile-gautier.html": [
-"b7fdef67d8e6aa0f",
+"2fabb15cd262d68e",
 "2026-12-29"
 ],
 "livres/auteur-tristan-bernard.html": [
@@ -832,7 +852,7 @@
 "2026-12-25"
 ],
 "livres/auteur-voltaire.html": [
-"627056f4bb4d0a82",
+"c588f0268a1df79e",
 "2026-12-29"
 ],
 "livres/auteur-wilkie-collins.html": [
@@ -852,35 +872,35 @@
 "2026-12-29"
 ],
 "livres/avant-et-apres-paul-gauguin.html": [
-"ed7f7160bdfe8323",
+"6fb666e0d76811ba",
 "2026-12-29"
 ],
 "livres/avatar-et-autres-contes-fantastiques-theophile-gautier.html": [
-"94a9e404c85741b5",
+"caa969395bc1d2ae",
 "2026-12-29"
 ],
 "livres/aventures-du-baron-de-munchhausen-gottfried-august-burger.html": [
-"7d982dab4ee9444f",
+"099e581581d77dcf",
 "2026-12-29"
 ],
 "livres/aventures-merveilleuses-de-huon-de-bordeaux-anonyme.html": [
-"2d33c13397260e2c",
+"2fae9d1d646041e4",
 "2026-12-29"
 ],
 "livres/aventures-merveilleuses-mais-authentiques-du-capitaine-corcoran-alfred-assollant.html": [
-"d857972d02782c02",
+"962570a00060a130",
 "2026-12-29"
 ],
 "livres/avis-au-peuple-sur-sa-sante-samuel-auguste-tissot.html": [
-"b1f86a6b74a55b4d",
+"78541368559970a1",
 "2026-12-29"
 ],
 "livres/aziyade-pierre-loti.html": [
-"0e17ba5bb8d92d47",
+"c120808a67f836ea",
 "2026-12-29"
 ],
 "livres/bel-ami-guy-de-maupassant.html": [
-"51c53d2733aefddd",
+"9c1dbda7d42169f6",
 "2026-12-29"
 ],
 "livres/bel-ami-guy-de-maupassant/citations.html": [
@@ -924,7 +944,7 @@
 "2026-12-29"
 ],
 "livres/bel-ami-guy-de-maupassant/resume-par-chapitre.html": [
-"00a600a56a7ceaf0",
+"88ec3cb26ef54be3",
 "2026-12-29"
 ],
 "livres/bel-ami-guy-de-maupassant/resume.html": [
@@ -980,7 +1000,7 @@
 "2026-12-29"
 ],
 "livres/berenice-jean-racine/resume-par-chapitre.html": [
-"b20fa29fa0e57f3f",
+"0344209e6730be1d",
 "2026-12-29"
 ],
 "livres/berenice-jean-racine/resume.html": [
@@ -992,7 +1012,7 @@
 "2026-12-29"
 ],
 "livres/boule-de-suif-guy-de-maupassant.html": [
-"78e19e1926ca8594",
+"309d3707b92917b1",
 "2026-12-29"
 ],
 "livres/boule-de-suif-guy-de-maupassant/citations.html": [
@@ -1036,7 +1056,7 @@
 "2026-12-29"
 ],
 "livres/boule-de-suif-guy-de-maupassant/resume-par-chapitre.html": [
-"dd844d8dab69987a",
+"1278abf038261920",
 "2026-12-29"
 ],
 "livres/boule-de-suif-guy-de-maupassant/resume.html": [
@@ -1048,11 +1068,11 @@
 "2026-12-29"
 ],
 "livres/bouvard-et-pecuchet-gustave-flaubert.html": [
-"ff1a9a93f2eae5c5",
+"56db2b4c48e67aa5",
 "2026-12-29"
 ],
 "livres/britannicus-jean-racine.html": [
-"4bf0503d5c933bde",
+"13512856f5a91c8a",
 "2026-12-29"
 ],
 "livres/britannicus-jean-racine/citations.html": [
@@ -1096,7 +1116,7 @@
 "2026-12-29"
 ],
 "livres/britannicus-jean-racine/resume-par-chapitre.html": [
-"224957344b41bc53",
+"01b3a7de6a96a4c0",
 "2026-12-29"
 ],
 "livres/britannicus-jean-racine/resume.html": [
@@ -1108,7 +1128,7 @@
 "2026-12-29"
 ],
 "livres/candide-ou-loptimisme-voltaire.html": [
-"3e115d46ceeb925d",
+"e16ce54d61d5dee2",
 "2026-12-29"
 ],
 "livres/candide-ou-loptimisme-voltaire/citations.html": [
@@ -1168,23 +1188,23 @@
 "2026-12-29"
 ],
 "livres/cantique-de-noel-charles-dickens.html": [
-"61432b9c3b502f41",
+"2176d9d9bc067114",
 "2026-12-29"
 ],
 "livres/carmen-prosper-merimee.html": [
-"15da15bf92ec2408",
+"442131a6e020d017",
 "2026-12-29"
 ],
 "livres/catechisme-deconomie-politique-jean-baptiste-say.html": [
-"85ee39eb403f7bfa",
+"fd2303d82770ec72",
 "2026-12-29"
 ],
 "livres/categorie-ados.html": [
-"69a26660a254f3ed",
-"2026-12-25"
+"2e3a499e57bc96c5",
+"2026-12-29"
 ],
 "livres/categorie-anticipation.html": [
-"314c5e3b0da68f23",
+"b82562f84e3260e4",
 "2026-12-29"
 ],
 "livres/categorie-art.html": [
@@ -1192,8 +1212,8 @@
 "2026-12-29"
 ],
 "livres/categorie-aventure.html": [
-"50592d4103e43b44",
-"2026-12-25"
+"88d3b9c3e7e8cd62",
+"2026-12-29"
 ],
 "livres/categorie-biographie.html": [
 "186418d8acb8cd12",
@@ -1204,7 +1224,7 @@
 "2026-12-29"
 ],
 "livres/categorie-classiques.html": [
-"746f4bdb939baac7",
+"b2023bc82657baf0",
 "2026-12-29"
 ],
 "livres/categorie-comedie.html": [
@@ -1216,7 +1236,7 @@
 "2026-12-25"
 ],
 "livres/categorie-contes.html": [
-"f077f7cd3aadf4a5",
+"be5cae80e6d3cc22",
 "2026-12-29"
 ],
 "livres/categorie-cuisine.html": [
@@ -1224,44 +1244,44 @@
 "2026-12-25"
 ],
 "livres/categorie-developpement-personnel.html": [
-"53ebbc4c284cf1c5",
-"2026-12-25"
+"eda6393ac957a97c",
+"2026-12-29"
 ],
 "livres/categorie-developpement.html": [
-"6accda5b17a0a187",
-"2026-12-27"
+"aec6e96c4839b8c1",
+"2026-12-29"
 ],
 "livres/categorie-drame.html": [
-"7c3f8cefb861a499",
-"2026-12-25"
+"f4de689aaf84196b",
+"2026-12-29"
 ],
 "livres/categorie-dystopie.html": [
 "9914dbd1b515df30",
 "2026-12-29"
 ],
 "livres/categorie-economie.html": [
-"ebab279c3eaab039",
-"2026-12-25"
+"66ca715ca2f6ef8d",
+"2026-12-29"
 ],
 "livres/categorie-erotique.html": [
 "af8959b536f2defb",
 "2026-12-25"
 ],
 "livres/categorie-essai.html": [
-"01a3eb29086856f6",
-"2026-12-27"
+"77f85ffb1fda5438",
+"2026-12-29"
 ],
 "livres/categorie-famille.html": [
-"d8788309f2e2c4e4",
-"2026-12-25"
+"fe9a0a217fa500f3",
+"2026-12-29"
 ],
 "livres/categorie-fantastique.html": [
-"002b492294e6e22e",
-"2026-12-28"
+"ce85b3eac605f0e1",
+"2026-12-29"
 ],
 "livres/categorie-fantasy.html": [
-"5647e1dfe22310f5",
-"2026-12-25"
+"cdff4284db040890",
+"2026-12-29"
 ],
 "livres/categorie-histoire.html": [
 "8815e3acec52685c",
@@ -1272,20 +1292,20 @@
 "2026-12-25"
 ],
 "livres/categorie-horreur.html": [
-"aef1f05a89861cc5",
-"2026-12-25"
+"09228d5dafaf9486",
+"2026-12-29"
 ],
 "livres/categorie-humour.html": [
-"6dff93164d7bc5d8",
-"2026-12-25"
+"5bd3f11927ab5c09",
+"2026-12-29"
 ],
 "livres/categorie-jeunesse.html": [
-"669cde9f34dfd629",
-"2026-12-25"
+"4593c339ead7ed4b",
+"2026-12-29"
 ],
 "livres/categorie-philosophie.html": [
-"1af6a4baa84571ee",
-"2026-12-27"
+"4d1b320be1620b28",
+"2026-12-29"
 ],
 "livres/categorie-policier.html": [
 "59105a096f639e17",
@@ -1300,24 +1320,24 @@
 "2026-12-25"
 ],
 "livres/categorie-roman.html": [
-"fa79ccabde7f63ce",
-"2026-12-25"
+"df6ade19be3598dd",
+"2026-12-29"
 ],
 "livres/categorie-romance.html": [
-"0ae1ca3e23080bbc",
-"2026-12-25"
+"bafcc93247dfa3a4",
+"2026-12-29"
 ],
 "livres/categorie-sante.html": [
 "eaf92ea3ebc03c2a",
 "2026-12-25"
 ],
 "livres/categorie-science-fiction.html": [
-"2edd31af5767a4fe",
-"2026-12-25"
+"0cd04c46e77a2253",
+"2026-12-29"
 ],
 "livres/categorie-science.html": [
-"6b8732ee3136dd26",
-"2026-12-25"
+"78a6bcdf9ec443c9",
+"2026-12-29"
 ],
 "livres/categorie-spiritualite.html": [
 "8ccf738a918519b4",
@@ -1332,11 +1352,11 @@
 "2026-12-25"
 ],
 "livres/categorie-voyage.html": [
-"20bcc4f9d48dc68e",
-"2026-12-25"
+"ee09269df6bd3b1f",
+"2026-12-29"
 ],
 "livres/ce-quon-voit-et-ce-quon-ne-voit-pas-frederic-bastiat.html": [
-"cbaf8ac1d1d64bea",
+"32e9ea5aee625e44",
 "2026-12-29"
 ],
 "livres/ce-quon-voit-et-ce-quon-ne-voit-pas-frederic-bastiat/livre-audio.html": [
@@ -1356,7 +1376,7 @@
 "2026-12-29"
 ],
 "livres/chatterton-alfred-de-vigny.html": [
-"0182022f4e328d10",
+"1c7ac815b2079c07",
 "2026-12-29"
 ],
 "livres/cheri-colette.html": [
@@ -1364,23 +1384,23 @@
 "2026-12-29"
 ],
 "livres/chronique-du-regne-de-charles-ix-prosper-merimee.html": [
-"be56c906dbc847ac",
+"b4f27de0ac7071f4",
 "2026-12-29"
 ],
 "livres/cinna-ou-la-clemence-dauguste-pierre-corneille.html": [
-"cec392b732c6b853",
+"fd18674892e51d7f",
 "2026-12-29"
 ],
 "livres/cinq-mars-alfred-de-vigny.html": [
-"c17fe5d03e71fde7",
+"14fae6bf30d18be7",
 "2026-12-29"
 ],
 "livres/cinq-mille-ans-edmond-haraucourt.html": [
-"0fc347b6cf315152",
+"abf102d7b5c729b3",
 "2026-12-29"
 ],
 "livres/cinq-semaines-en-ballon-jules-verne.html": [
-"0c37ba02d90a78f3",
+"43adb69a39116541",
 "2026-12-29"
 ],
 "livres/claudine-a-lecole-colette-et-willy.html": [
@@ -1392,11 +1412,11 @@
 "2026-12-29"
 ],
 "livres/colas-breugnon-romain-rolland.html": [
-"7a1ab01ac2923a5b",
+"a633085dac2b7bd7",
 "2026-12-29"
 ],
 "livres/colomba-prosper-merimee.html": [
-"1bc10e4abe29fc46",
+"703c9dfdb5dc55bf",
 "2026-12-29"
 ],
 "livres/comment-parler-en-public-dale-carnegie.html": [
@@ -1416,7 +1436,7 @@
 "2026-12-29"
 ],
 "livres/comment-vivre-a-deux-bernard-henri-gausseron.html": [
-"0b63eccba8f8c035",
+"32dfcbd368d53327",
 "2026-12-29"
 ],
 "livres/considerations-sur-les-causes-de-la-grandeur-des-romains-et-de-leur-decadence-montesquieu.html": [
@@ -1424,11 +1444,11 @@
 "2026-12-29"
 ],
 "livres/constantinople-theophile-gautier.html": [
-"23904d653331abba",
+"c719fafc960ecd1a",
 "2026-12-29"
 ],
 "livres/contes-a-ninon-emile-zola.html": [
-"0729c852caeaab89",
+"22750b9805fe952d",
 "2026-12-29"
 ],
 "livres/contes-bruns-honore-de-balzac-philarete-chasles-et-charles-rabou.html": [
@@ -1436,7 +1456,7 @@
 "2026-12-29"
 ],
 "livres/contes-choisis-jacob-et-wilhelm-grimm.html": [
-"ecc140d1d8670023",
+"8784bdb22fb35f51",
 "2026-12-29"
 ],
 "livres/contes-cruels-villiers-de-lisle-adam.html": [
@@ -1444,31 +1464,31 @@
 "2026-12-29"
 ],
 "livres/contes-de-la-becasse-guy-de-maupassant.html": [
-"6addae714d75812b",
+"a3430090277aabe1",
 "2026-12-29"
 ],
 "livres/contes-de-la-montagne-erckmann-chatrian.html": [
-"74c9688cedcc7ac0",
+"475af4263989fd25",
 "2026-12-29"
 ],
 "livres/contes-de-ma-mere-loye-charles-perrault.html": [
-"5132fbb1ec7d83bb",
+"447c0f374c203670",
 "2026-12-29"
 ],
 "livres/contes-du-jour-et-de-la-nuit-guy-de-maupassant.html": [
-"0caa7d5a78b72bf2",
+"6e9c872cd9421680",
 "2026-12-29"
 ],
 "livres/contes-du-lundi-alphonse-daudet.html": [
-"36fdfeb232fba962",
+"e8c246c61b318a10",
 "2026-12-29"
 ],
 "livres/contes-dune-grand-mere-george-sand.html": [
-"569a3c0d184954b9",
+"3685beed801035a0",
 "2026-12-29"
 ],
 "livres/contes-fantastiques-e-t-a-hoffmann.html": [
-"8096b52fbc843e94",
+"6c4d5092d80c2a22",
 "2026-12-29"
 ],
 "livres/contes-fantastiques-erckmann-chatrian.html": [
@@ -1484,7 +1504,7 @@
 "2026-12-29"
 ],
 "livres/corinne-ou-litalie-madame-de-stael.html": [
-"9824203f29ed22f4",
+"c167638bbe1ab7b6",
 "2026-12-29"
 ],
 "livres/correspondance-de-napoleon-ier-napoleon-ier.html": [
@@ -1492,7 +1512,7 @@
 "2026-12-29"
 ],
 "livres/crime-et-chatiment-fiodor-dostoievski.html": [
-"a46efad5006f7ad4",
+"edaae458db6cf93a",
 "2026-12-29"
 ],
 "livres/crime-et-chatiment-fiodor-dostoievski/lire-en-ligne.html": [
@@ -1500,7 +1520,7 @@
 "2026-12-29"
 ],
 "livres/croc-blanc-jack-london.html": [
-"913a51b7507e7733",
+"a2d3eed70aede550",
 "2026-12-29"
 ],
 "livres/croc-blanc-jack-london/lire-en-ligne.html": [
@@ -1508,11 +1528,11 @@
 "2026-12-29"
 ],
 "livres/curiosites-esthetiques-charles-baudelaire.html": [
-"8c137ad7c99fbe31",
+"337a327832b2b835",
 "2026-12-29"
 ],
 "livres/cyrano-de-bergerac-edmond-rostand.html": [
-"ad5d3c468b0ae68b",
+"089ec977594f3fac",
 "2026-12-29"
 ],
 "livres/cyrano-de-bergerac-edmond-rostand/citations.html": [
@@ -1556,7 +1576,7 @@
 "2026-12-29"
 ],
 "livres/cyrano-de-bergerac-edmond-rostand/resume-par-chapitre.html": [
-"7a0c283aa9a9b755",
+"14d23523c89ad0ed",
 "2026-12-29"
 ],
 "livres/cyrano-de-bergerac-edmond-rostand/resume.html": [
@@ -1572,7 +1592,7 @@
 "2026-12-29"
 ],
 "livres/david-copperfield-charles-dickens.html": [
-"1dd7c1cac79edc86",
+"c21b986a21935370",
 "2026-12-29"
 ],
 "livres/de-la-brievete-de-la-vie-seneque.html": [
@@ -1588,11 +1608,11 @@
 "2026-12-29"
 ],
 "livres/de-la-democratie-en-amerique-alexis-de-tocqueville.html": [
-"46bccb79a3360c2e",
+"1139fbad5286876d",
 "2026-12-29"
 ],
 "livres/de-la-longevite-humaine-pierre-flourens.html": [
-"79e8442ae214cd1b",
+"ff1e4cd5da5942de",
 "2026-12-29"
 ],
 "livres/de-la-nature-lucrece.html": [
@@ -1604,11 +1624,11 @@
 "2026-12-29"
 ],
 "livres/de-la-terre-a-la-lune-jules-verne.html": [
-"b10cc04f501eab58",
+"78032afd71665d41",
 "2026-12-29"
 ],
 "livres/de-la-tranquillite-de-lame-seneque.html": [
-"36cac02f22af5f82",
+"77df70b04e6476ff",
 "2026-12-29"
 ],
 "livres/de-la-tranquillite-de-lame-seneque/livre-audio.html": [
@@ -1632,11 +1652,11 @@
 "2026-12-29"
 ],
 "livres/de-la-volonte-marguerite-duportal.html": [
-"35fcf3be6d1f876c",
+"4804386fd6fb902a",
 "2026-12-29"
 ],
 "livres/de-lallemagne-madame-de-stael.html": [
-"6fb5b4b28696c419",
+"54b668d339c9e908",
 "2026-12-29"
 ],
 "livres/de-lamour-stendhal.html": [
@@ -1652,7 +1672,7 @@
 "2026-12-29"
 ],
 "livres/de-lesprit-des-lois-livres-i-a-v-montesquieu.html": [
-"d7253d139b3ba0a7",
+"886f1aa12a2360e3",
 "2026-12-29"
 ],
 "livres/de-linfluence-des-passions-sur-le-bonheur-des-individus-et-des-nations-madame-de-stael.html": [
@@ -1660,11 +1680,11 @@
 "2026-12-29"
 ],
 "livres/de-lorigine-des-especes-charles-darwin.html": [
-"d1af2036f32ebdbd",
+"65bb73babd73c7d4",
 "2026-12-29"
 ],
 "livres/des-principes-de-leconomie-politique-et-de-limpot-david-ricardo.html": [
-"035f4dccdb4d1b95",
+"50264ee80bd29db0",
 "2026-12-29"
 ],
 "livres/description-de-legypte-collectif-savants-de-lexpedition-degypte.html": [
@@ -1672,7 +1692,7 @@
 "2026-12-29"
 ],
 "livres/deux-ans-de-vacances-jules-verne.html": [
-"7f8164d1039cf7ae",
+"212a4f80ba8332d2",
 "2026-12-29"
 ],
 "livres/deux-et-deux-font-cinq-alphonse-allais.html": [
@@ -1680,19 +1700,19 @@
 "2026-12-29"
 ],
 "livres/dialogues-sur-le-commerce-des-bles-ferdinando-galiani.html": [
-"b7a841893a9207c6",
+"9d9665a2d4b2bdbd",
 "2026-12-29"
 ],
 "livres/dictionnaire-des-idees-recues-gustave-flaubert.html": [
-"5a08bb754db05d60",
+"8be6ba5f21ac0a8f",
 "2026-12-29"
 ],
 "livres/discours-de-la-methode-rene-descartes.html": [
-"5651576b52da4e14",
+"da47563273994c66",
 "2026-12-29"
 ],
 "livres/discours-de-la-servitude-volontaire-etienne-de-la-boetie.html": [
-"2fcef1ffb1eeec31",
+"4179267738a1e252",
 "2026-12-29"
 ],
 "livres/discours-de-la-servitude-volontaire-etienne-de-la-boetie/citations.html": [
@@ -1736,7 +1756,7 @@
 "2026-12-29"
 ],
 "livres/discours-de-la-servitude-volontaire-etienne-de-la-boetie/resume-par-chapitre.html": [
-"d6f352f5b5f972d3",
+"5bd3f29ed9b70221",
 "2026-12-29"
 ],
 "livres/discours-de-la-servitude-volontaire-etienne-de-la-boetie/resume.html": [
@@ -1748,11 +1768,11 @@
 "2026-12-29"
 ],
 "livres/discours-sur-les-revolutions-de-la-surface-du-globe-georges-cuvier.html": [
-"12c6eb427fbd65d1",
+"437712b28a0fe656",
 "2026-12-29"
 ],
 "livres/discours-sur-lorigine-et-les-fondements-de-linegalite-parmi-les-hommes-jean-jacques-rousseau.html": [
-"a63944f4dc11460d",
+"62368c380d3e53c1",
 "2026-12-29"
 ],
 "livres/dix-heures-en-chasse-jules-verne.html": [
@@ -1764,7 +1784,7 @@
 "2026-12-29"
 ],
 "livres/dom-juan-ou-le-festin-de-pierre-moliere.html": [
-"d60564672895cc2d",
+"a21f40c4d4185da7",
 "2026-12-29"
 ],
 "livres/dom-juan-ou-le-festin-de-pierre-moliere/citations.html": [
@@ -1808,7 +1828,7 @@
 "2026-12-29"
 ],
 "livres/dom-juan-ou-le-festin-de-pierre-moliere/resume-par-chapitre.html": [
-"f2c19fd0d0dee0f3",
+"a8a50e90db7e9369",
 "2026-12-29"
 ],
 "livres/dom-juan-ou-le-festin-de-pierre-moliere/resume.html": [
@@ -1824,11 +1844,11 @@
 "2026-12-29"
 ],
 "livres/don-quichotte-miguel-de-cervantes.html": [
-"bad635e1e54f50e9",
+"184df13f53123f7a",
 "2026-12-29"
 ],
 "livres/du-contrat-social-jean-jacques-rousseau.html": [
-"da20a2a40db73556",
+"c6ac96f7c8bb7ebc",
 "2026-12-29"
 ],
 "livres/du-cote-de-chez-swann-marcel-proust.html": [
@@ -1836,11 +1856,11 @@
 "2026-12-29"
 ],
 "livres/du-diable-a-dieu-adolphe-rette.html": [
-"90ba8bdb81c8becb",
+"0dd573e0ad4720f1",
 "2026-12-29"
 ],
 "livres/echange-international-et-croissance-analyse-de-david-ricardo-david-ricardo.html": [
-"772a3be53ca9875f",
+"2f62d4f18527a22e",
 "2026-12-29"
 ],
 "livres/ecrits-spirituels-charles-de-foucauld.html": [
@@ -1852,11 +1872,11 @@
 "2026-12-29"
 ],
 "livres/elements-de-la-philosophie-de-newton-voltaire.html": [
-"363263a20d28b7e8",
+"2036e2bc4c73ddbc",
 "2026-12-29"
 ],
 "livres/eloge-de-la-folie-erasme.html": [
-"01f6bb5da9b39605",
+"996d61fcda83bf19",
 "2026-12-29"
 ],
 "livres/emile-ou-de-leducation-jean-jacques-rousseau.html": [
@@ -1864,11 +1884,11 @@
 "2026-12-29"
 ],
 "livres/en-famille-hector-malot.html": [
-"efea232a2c2be324",
+"1087eef6844bcafc",
 "2026-12-29"
 ],
 "livres/en-magellanie-jules-verne.html": [
-"af618cf1e60a9fec",
+"5a9c0fc7c12fe8f5",
 "2026-12-29"
 ],
 "livres/en-route-j-k-huysmans.html": [
@@ -1884,7 +1904,7 @@
 "2026-12-29"
 ],
 "livres/entretiens-sur-la-pluralite-des-mondes-fontenelle.html": [
-"94142dd710426f7e",
+"5dbe2ce2e034e400",
 "2026-12-29"
 ],
 "livres/entretiens-sur-la-pluralite-des-mondes-fontenelle/citations.html": [
@@ -1936,15 +1956,15 @@
 "2026-12-29"
 ],
 "livres/esclave-ou-reine-delly.html": [
-"6c64c4c9ef284d28",
+"6905e100ef31f5ec",
 "2026-12-29"
 ],
 "livres/essai-sur-la-nature-du-commerce-en-general-richard-cantillon.html": [
-"5540dc03d883af1d",
+"fb5c636f3b252c87",
 "2026-12-29"
 ],
 "livres/essai-sur-le-principe-de-population-thomas-robert-malthus.html": [
-"4686e22cf580106a",
+"03a0a148a648bf55",
 "2026-12-29"
 ],
 "livres/essais-de-psychologie-sportive-pierre-de-coubertin.html": [
@@ -1952,7 +1972,7 @@
 "2026-12-29"
 ],
 "livres/essais-michel-de-montaigne.html": [
-"1d5f23b83ba2fb5a",
+"bd7582abffea15d2",
 "2026-12-29"
 ],
 "livres/ethique-a-nicomaque-aristote.html": [
@@ -1960,7 +1980,7 @@
 "2026-12-29"
 ],
 "livres/ethique-baruch-spinoza.html": [
-"c61a8ec8fd9c3c9b",
+"58954db2692d95e6",
 "2026-12-29"
 ],
 "livres/etude-sur-les-maladies-eteintes-et-les-maladies-nouvelles-charles-anglada.html": [
@@ -1968,7 +1988,7 @@
 "2026-12-29"
 ],
 "livres/eugenie-grandet-honore-de-balzac.html": [
-"6de8fcc1912a96e5",
+"bc7a48a6eebd50c4",
 "2026-12-29"
 ],
 "livres/evenor-et-leucippe-george-sand.html": [
@@ -1976,11 +1996,11 @@
 "2026-12-29"
 ],
 "livres/experiences-et-observations-sur-lelectricite-benjamin-franklin.html": [
-"164b5f4ea172d491",
+"25d0b8814e4d4888",
 "2026-12-29"
 ],
 "livres/fables-jean-de-la-fontaine.html": [
-"c48beb5a7ce7e64a",
+"a3dd1397a0362d88",
 "2026-12-29"
 ],
 "livres/fables-jean-de-la-fontaine/a-madame-de-montespan.html": [
@@ -2972,23 +2992,23 @@
 "2026-12-29"
 ],
 "livres/file-no-113-emile-gaboriau.html": [
-"32ca13cd52714ce5",
+"c53aa99d4816c7bc",
 "2026-12-29"
 ],
 "livres/fort-comme-la-mort-guy-de-maupassant.html": [
-"0717258205d9991b",
+"5bf29fc5f08aad6d",
 "2026-12-29"
 ],
 "livres/francois-le-bossu-comtesse-de-segur.html": [
-"ae3adb7dcea963b4",
+"df6edcd6583c3303",
 "2026-12-29"
 ],
 "livres/francois-le-champi-george-sand.html": [
-"059373cb46a0e7e0",
+"189947780ba57980",
 "2026-12-29"
 ],
 "livres/frankenstein-ou-le-promethee-moderne-mary-shelley.html": [
-"47c9f9fa55c708d0",
+"88121d2cdee2c369",
 "2026-12-29"
 ],
 "livres/frankenstein-ou-le-promethee-moderne-mary-shelley/lire-en-ligne.html": [
@@ -2996,23 +3016,71 @@
 "2026-12-29"
 ],
 "livres/gargantua-et-pantagruel-francois-rabelais.html": [
-"2a485fd83955044f",
+"b820ba9efafe4e07",
 "2026-12-29"
 ],
 "livres/germinal-emile-zola.html": [
-"524121165c450b9f",
+"68b3c84f1eb9d7ac",
+"2026-12-29"
+],
+"livres/germinal-emile-zola/citations.html": [
+"7b47a02f36d43d04",
+"2026-12-29"
+],
+"livres/germinal-emile-zola/contexte-et-auteur.html": [
+"f069379208eb8127",
+"2026-12-29"
+],
+"livres/germinal-emile-zola/explication-lineaire-excipit-la-germination.html": [
+"5a7ff74aa13bba5c",
+"2026-12-29"
+],
+"livres/germinal-emile-zola/explication-lineaire-incipit-etienne-dans-la-nuit.html": [
+"bacae3a4b4796026",
+"2026-12-29"
+],
+"livres/germinal-emile-zola/explication-lineaire-la-foule-des-grevistes-du-pain.html": [
+"484db0ab0e8fd581",
+"2026-12-29"
+],
+"livres/germinal-emile-zola/explication-lineaire-le-puits-devore-les-hommes.html": [
+"00e15e3fa735199e",
+"2026-12-29"
+],
+"livres/germinal-emile-zola/fiche-bac.html": [
+"7180735ba6d11be4",
 "2026-12-29"
 ],
 "livres/germinal-emile-zola/lire-en-ligne.html": [
-"bdc0be2f4ce99c9c",
+"07124b48a2047bd2",
+"2026-12-29"
+],
+"livres/germinal-emile-zola/personnages.html": [
+"d8a5d198451ffd54",
+"2026-12-29"
+],
+"livres/germinal-emile-zola/quiz.html": [
+"5b04eacfed65e145",
+"2026-12-29"
+],
+"livres/germinal-emile-zola/resume-par-chapitre.html": [
+"a7eef977e7860700",
+"2026-12-29"
+],
+"livres/germinal-emile-zola/resume.html": [
+"0731418c5013d8a6",
+"2026-12-29"
+],
+"livres/germinal-emile-zola/themes-et-analyse.html": [
+"0ca2de00820212ef",
 "2026-12-29"
 ],
 "livres/germinie-lacerteux-edmond-et-jules-de-goncourt.html": [
-"b1271e3ff4270549",
+"10aaacc3d6299cb0",
 "2026-12-29"
 ],
 "livres/gobseck-honore-de-balzac.html": [
-"e4c7721343d70b7a",
+"3f4d056555d7f7af",
 "2026-12-29"
 ],
 "livres/gobseck-honore-de-balzac/livre-audio.html": [
@@ -3024,7 +3092,7 @@
 "2026-12-29"
 ],
 "livres/hamlet-william-shakespeare.html": [
-"d9fcdccfd24ba42b",
+"9e1251aaa06ab47f",
 "2026-12-29"
 ],
 "livres/hamlet-william-shakespeare/citations.html": [
@@ -3068,7 +3136,7 @@
 "2026-12-29"
 ],
 "livres/hamlet-william-shakespeare/resume-par-chapitre.html": [
-"a09f178899d02d62",
+"f20a1718c121fda1",
 "2026-12-29"
 ],
 "livres/hamlet-william-shakespeare/resume.html": [
@@ -3080,11 +3148,11 @@
 "2026-12-29"
 ],
 "livres/han-dislande-victor-hugo.html": [
-"bc497beddc935efe",
+"4a7c333e64403534",
 "2026-12-29"
 ],
 "livres/harmonies-economiques-frederic-bastiat.html": [
-"04f671f28e045348",
+"22d2f35328fb3afc",
 "2026-12-29"
 ],
 "livres/hector-servadac-jules-verne.html": [
@@ -3092,15 +3160,15 @@
 "2026-12-29"
 ],
 "livres/henri-iii-et-sa-cour-alexandre-dumas.html": [
-"cff8388168efc622",
+"6df248b2b10ceb53",
 "2026-12-29"
 ],
 "livres/hernani-victor-hugo.html": [
-"e26408a6afc2b8a3",
+"7e50a7b36262017f",
 "2026-12-29"
 ],
 "livres/hier-et-demain-jules-verne.html": [
-"9c350670beac8f21",
+"3744ba38d1f7ac59",
 "2026-12-29"
 ],
 "livres/histoire-comique-anatole-france.html": [
@@ -3112,7 +3180,7 @@
 "2026-12-29"
 ],
 "livres/histoire-de-don-pedre-ier-roi-de-castille-prosper-merimee.html": [
-"d12b66c492dfaf05",
+"45d79c172c3ab157",
 "2026-12-29"
 ],
 "livres/histoire-de-la-commune-de-1871-prosper-olivier-lissagaray.html": [
@@ -3120,11 +3188,11 @@
 "2026-12-29"
 ],
 "livres/histoire-de-la-guerre-de-trente-ans-friedrich-schiller.html": [
-"279c1d60bb5a5820",
+"829f5da633a2145b",
 "2026-12-29"
 ],
 "livres/histoire-de-la-peinture-en-italie-stendhal.html": [
-"65657508b41886d7",
+"6ce306ffdd102ac1",
 "2026-12-29"
 ],
 "livres/histoire-de-la-vie-et-de-la-mort-francis-bacon.html": [
@@ -3132,7 +3200,7 @@
 "2026-12-29"
 ],
 "livres/histoire-de-marie-antoinette-edmond-et-jules-de-goncourt.html": [
-"c6df86d2f1110a3e",
+"fc5d5ad696f99003",
 "2026-12-29"
 ],
 "livres/histoire-de-napoleon-et-de-la-grande-armee-pendant-lannee-1812-philippe-paul-de-segur.html": [
@@ -3140,23 +3208,23 @@
 "2026-12-29"
 ],
 "livres/histoire-du-veritable-gribouille-george-sand.html": [
-"ae61ca88f4b30f5a",
+"c0235ab12c4a7789",
 "2026-12-29"
 ],
 "livres/histoire-dun-casse-noisette-alexandre-dumas.html": [
-"9b65861083bb2d83",
+"cfe31bd9074343c9",
 "2026-12-29"
 ],
 "livres/histoire-dun-ruisseau-elisee-reclus.html": [
-"b31dc250b57c16ec",
+"3ded8ceca3f7d184",
 "2026-12-29"
 ],
 "livres/histoire-dune-ame-therese-de-lisieux.html": [
-"61a5ebd24fdd1033",
+"96874ea9928cbb54",
 "2026-12-29"
 ],
 "livres/histoire-dune-montagne-elisee-reclus.html": [
-"698bb89a516c4824",
+"de79fadccf0aa7d2",
 "2026-12-29"
 ],
 "livres/histoire-generale-polybe.html": [
@@ -3176,7 +3244,7 @@
 "2026-12-29"
 ],
 "livres/histoires-naturelles-jules-renard.html": [
-"617231abac7f1a2a",
+"02ded5f8a30bf679",
 "2026-12-29"
 ],
 "livres/histoires-naturelles-jules-renard/livre-audio.html": [
@@ -3184,7 +3252,7 @@
 "2026-12-29"
 ],
 "livres/honore-de-balzac-theophile-gautier.html": [
-"d4a4d21d0ec93151",
+"6640d96252283c30",
 "2026-12-29"
 ],
 "livres/honore-de-balzac-theophile-gautier/lire-en-ligne.html": [
@@ -3196,11 +3264,11 @@
 "2026-12-29"
 ],
 "livres/how-to-live-on-twenty-four-hours-a-day-arnold-bennett.html": [
-"183755b18ad0c692",
+"535493b6be8de694",
 "2026-12-29"
 ],
 "livres/how-to-stop-worrying-and-start-living-dale-carnegie.html": [
-"bc514576c44c0c0d",
+"d9b1452836394a75",
 "2026-12-29"
 ],
 "livres/ignis-didier-de-chousy.html": [
@@ -3220,7 +3288,7 @@
 "2026-12-29"
 ],
 "livres/index.html": [
-"0b21cec23bcded06",
+"62c1c87f455ec554",
 "2026-12-29"
 ],
 "livres/indiana-george-sand.html": [
@@ -3228,7 +3296,7 @@
 "2026-12-29"
 ],
 "livres/infernaliana-charles-nodier.html": [
-"a8d38e354a568e54",
+"c381f7ccbfeede81",
 "2026-12-29"
 ],
 "livres/institutions-militaires-vegece.html": [
@@ -3244,7 +3312,7 @@
 "2026-12-29"
 ],
 "livres/introduction-a-la-vie-devote-saint-francois-de-sales.html": [
-"7fbbd0018fec483a",
+"b5a6b4d47868becd",
 "2026-12-29"
 ],
 "livres/introduction-a-letude-de-la-medecine-experimentale-claude-bernard.html": [
@@ -3252,7 +3320,7 @@
 "2026-12-29"
 ],
 "livres/introduction-aux-phenomenes-geminos.html": [
-"83053dcce412f205",
+"393d8c1d845b7062",
 "2026-12-29"
 ],
 "livres/introduction-aux-phenomenes-geminos/livre-audio.html": [
@@ -3272,15 +3340,15 @@
 "2026-12-29"
 ],
 "livres/jaccuse-emile-zola.html": [
-"8960ded6f6229236",
+"0531f1943ebfbda5",
 "2026-12-29"
 ],
 "livres/jack-alphonse-daudet.html": [
-"497fbeb1e1214f57",
+"bffa578856d8f04e",
 "2026-12-29"
 ],
 "livres/jacques-le-fataliste-et-son-maitre-denis-diderot.html": [
-"d8aa14904dd9271f",
+"6c960ca88b9fca0c",
 "2026-12-29"
 ],
 "livres/jane-eyre-charlotte-bronte.html": [
@@ -3288,7 +3356,7 @@
 "2026-12-29"
 ],
 "livres/jean-qui-grogne-et-jean-qui-rit-comtesse-de-segur.html": [
-"275f2d01f3ec6b6b",
+"2fc7f32027930747",
 "2026-12-29"
 ],
 "livres/jerusalem-pierre-loti.html": [
@@ -3308,15 +3376,15 @@
 "2026-12-29"
 ],
 "livres/journaux-intimes-charles-baudelaire.html": [
-"4b4e3c34a8fe2412",
+"aa5e981c6da71f3f",
 "2026-12-29"
 ],
 "livres/julia-de-trecur-octave-feuillet.html": [
-"9b83068addb9297b",
+"8a0181075fb22e60",
 "2026-12-29"
 ],
 "livres/keraban-le-tetu-jules-verne.html": [
-"346b8f10e0c19ef2",
+"23969c37ca043916",
 "2026-12-29"
 ],
 "livres/la-bas-j-k-huysmans.html": [
@@ -3324,11 +3392,11 @@
 "2026-12-29"
 ],
 "livres/la-belle-nivernaise-alphonse-daudet.html": [
-"2720851de5425a8d",
+"d60ce5f2465da6c5",
 "2026-12-29"
 ],
 "livres/la-bete-humaine-emile-zola.html": [
-"d124c411f5899391",
+"988f6ee897a4e822",
 "2026-12-29"
 ],
 "livres/la-bhagavad-gita-tradition-hindoue.html": [
@@ -3336,19 +3404,19 @@
 "2026-12-29"
 ],
 "livres/la-chanson-de-roland-anonyme.html": [
-"9b10f1dd2e9006b4",
+"e65c107719659dfa",
 "2026-12-29"
 ],
 "livres/la-chartreuse-de-parme-stendhal.html": [
-"6f4a9cf52054d3bf",
+"bbee0369131b235e",
 "2026-12-29"
 ],
 "livres/la-chasse-au-meteore-jules-verne.html": [
-"03c0743f8c3c6db6",
+"43d688da6cc43380",
 "2026-12-29"
 ],
 "livres/la-chatte-blanche-madame-daulnoy-marie-catherine-daulnoy.html": [
-"2dcd4fe3d9dcf93b",
+"d111d91ffd717910",
 "2026-12-29"
 ],
 "livres/la-cite-antique-numa-denis-fustel-de-coulanges.html": [
@@ -3356,7 +3424,7 @@
 "2026-12-29"
 ],
 "livres/la-clique-doree-emile-gaboriau.html": [
-"262917ef3093ecc7",
+"b88e6cfe85362521",
 "2026-12-29"
 ],
 "livres/la-comtesse-de-cagliostro-maurice-leblanc.html": [
@@ -3364,7 +3432,7 @@
 "2026-12-29"
 ],
 "livres/la-conquete-de-plassans-emile-zola.html": [
-"dc8131effdb0f6bf",
+"b74806113cd05115",
 "2026-12-29"
 ],
 "livres/la-conquete-du-pain-pierre-kropotkine.html": [
@@ -3376,15 +3444,15 @@
 "2026-12-29"
 ],
 "livres/la-cousine-bette-honore-de-balzac.html": [
-"cd2f52aed54a5678",
+"29645a898397da09",
 "2026-12-29"
 ],
 "livres/la-cuisine-des-pauvres-varenne-de-beost.html": [
-"9a1f323cc60984f2",
+"486621c5e6f383a9",
 "2026-12-29"
 ],
 "livres/la-curee-emile-zola.html": [
-"1ef0da17abc40b66",
+"5e2c23b08c33789d",
 "2026-12-29"
 ],
 "livres/la-curee-emile-zola/lire-en-ligne.html": [
@@ -3392,15 +3460,15 @@
 "2026-12-29"
 ],
 "livres/la-dame-aux-camelias-alexandre-dumas-fils.html": [
-"4a7393f96af622bb",
+"b4fed1875fdd5f62",
 "2026-12-29"
 ],
 "livres/la-dame-de-monsoreau-alexandre-dumas.html": [
-"c79c9620816ec0d7",
+"35610e4b094a16e9",
 "2026-12-29"
 ],
 "livres/la-dame-de-pique-alexandre-pouchkine.html": [
-"d58228a843dd160e",
+"64a4c7bc3d80b7a6",
 "2026-12-29"
 ],
 "livres/la-dame-de-pique-alexandre-pouchkine/livre-audio.html": [
@@ -3408,11 +3476,11 @@
 "2026-12-29"
 ],
 "livres/la-debacle-emile-zola.html": [
-"93a1999233d7a63d",
+"fa268738f1cf1a8c",
 "2026-12-29"
 ],
 "livres/la-decouverte-du-docteur-auguerand-edmond-haraucourt.html": [
-"0eb80074e32b8283",
+"fda43e479712597a",
 "2026-12-29"
 ],
 "livres/la-degringolade-emile-gaboriau.html": [
@@ -3420,11 +3488,11 @@
 "2026-12-29"
 ],
 "livres/la-derniere-aldini-george-sand.html": [
-"d8efaa149cdc0cb4",
+"d42519f1fb896ed0",
 "2026-12-29"
 ],
 "livres/la-faute-de-labbe-mouret-emile-zola.html": [
-"ecce16f911e34249",
+"055b9a8e1d008d2a",
 "2026-12-29"
 ],
 "livres/la-fee-aux-miettes-charles-nodier.html": [
@@ -3432,7 +3500,7 @@
 "2026-12-29"
 ],
 "livres/la-femme-au-collier-de-velours-alexandre-dumas.html": [
-"7ae568d7048fdc38",
+"15006bab95e309d7",
 "2026-12-29"
 ],
 "livres/la-femme-au-xviiie-siecle-edmond-et-jules-de-goncourt.html": [
@@ -3456,11 +3524,11 @@
 "2026-12-29"
 ],
 "livres/la-fin-dilla-jose-moselli.html": [
-"b5b8a5c477af8506",
+"7ef36be3975e1e00",
 "2026-12-29"
 ],
 "livres/la-fin-du-monde-camille-flammarion.html": [
-"837b0735ba031c46",
+"15fb0f3a979549ce",
 "2026-12-29"
 ],
 "livres/la-foi-qui-guerit-jean-martin-charcot.html": [
@@ -3468,7 +3536,7 @@
 "2026-12-29"
 ],
 "livres/la-force-mysterieuse-j-h-rosny-aine.html": [
-"c09008aab5858131",
+"7ce3a5764a84f757",
 "2026-12-29"
 ],
 "livres/la-guerre-au-vingtieme-siecle-albert-robida.html": [
@@ -3476,7 +3544,7 @@
 "2026-12-29"
 ],
 "livres/la-guerre-des-boutons-louis-pergaud.html": [
-"62763c74475d9bc1",
+"b202a6cbe6e30f0e",
 "2026-12-29"
 ],
 "livres/la-guerre-des-gaules-jules-cesar.html": [
@@ -3488,7 +3556,7 @@
 "2026-12-29"
 ],
 "livres/la-guerre-du-feu-j-h-rosny-aine.html": [
-"f18b529eda625476",
+"13c2f2c501ee8001",
 "2026-12-29"
 ],
 "livres/la-guerre-du-peloponnese-thucydide.html": [
@@ -3496,11 +3564,11 @@
 "2026-12-29"
 ],
 "livres/la-guerre-et-la-paix-leon-tolstoi.html": [
-"7c164a4a08b429a2",
+"cd3d47c6751f7850",
 "2026-12-29"
 ],
 "livres/la-jangada-jules-verne.html": [
-"2aa8dada8151094d",
+"4aac83e303db95e1",
 "2026-12-29"
 ],
 "livres/la-liberte-et-le-determinisme-alfred-fouillee.html": [
@@ -3524,7 +3592,7 @@
 "2026-12-29"
 ],
 "livres/la-machine-a-explorer-le-temps-h-g-wells.html": [
-"9411a424f878cf2a",
+"9bb3d24b9463af80",
 "2026-12-29"
 ],
 "livres/la-main-froide-fortune-du-boisgobey.html": [
@@ -3532,15 +3600,15 @@
 "2026-12-29"
 ],
 "livres/la-main-gauche-guy-de-maupassant.html": [
-"f2803a8427360e57",
+"3f351783c01a3946",
 "2026-12-29"
 ],
 "livres/la-maison-blanche-leon-werth.html": [
-"c48ad4ab38d98526",
+"76e01d50b1db0fe7",
 "2026-12-29"
 ],
 "livres/la-maison-de-claudine-colette.html": [
-"a4b0c74a2e153969",
+"f8255323b4d0ba94",
 "2026-12-29"
 ],
 "livres/la-maison-du-chat-qui-pelote-honore-de-balzac.html": [
@@ -3552,15 +3620,15 @@
 "2026-12-29"
 ],
 "livres/la-maitrise-de-soi-meme-par-lautosuggestion-consciente-emile-coue.html": [
-"ca987ff59b66e95c",
+"eecfc23ebbb5183c",
 "2026-12-29"
 ],
 "livres/la-maniere-damollir-les-os-denis-papin.html": [
-"82ca3a8c23687728",
+"4f82d7828cd6b659",
 "2026-12-29"
 ],
 "livres/la-mare-au-diable-george-sand.html": [
-"5f28792413c3d9a4",
+"c6c7fd68af6cd5c7",
 "2026-12-29"
 ],
 "livres/la-marquise-de-sade-rachilde.html": [
@@ -3568,15 +3636,15 @@
 "2026-12-29"
 ],
 "livres/la-maternelle-leon-frapie.html": [
-"97573a6bd284befc",
+"558ccfe0d18ed617",
 "2026-12-29"
 ],
 "livres/la-mer-jules-michelet.html": [
-"0597d630c0d7941b",
+"ce60cd054bf0d62f",
 "2026-12-29"
 ],
 "livres/la-mere-coupable-beaumarchais.html": [
-"8ee016fcbc0452d2",
+"ada66fffca2de3fe",
 "2026-12-29"
 ],
 "livres/la-mere-et-lenfant-charles-louis-philippe.html": [
@@ -3584,7 +3652,7 @@
 "2026-12-29"
 ],
 "livres/la-mort-de-la-terre-j-h-rosny-aine.html": [
-"02a7b1ae7e646893",
+"ec1f82dfa7c087b6",
 "2026-12-29"
 ],
 "livres/la-mort-de-phil-pierre-loti.html": [
@@ -3592,11 +3660,11 @@
 "2026-12-29"
 ],
 "livres/la-morte-amoureuse-suivi-de-arria-marcella-theophile-gautier.html": [
-"f07901231fabd077",
+"80524caea4873cd8",
 "2026-12-29"
 ],
 "livres/la-naissance-et-levanouissement-de-la-matiere-gustave-le-bon.html": [
-"24a78fe7811d553a",
+"04d56e7bd0a10f5e",
 "2026-12-29"
 ],
 "livres/la-noire-idole-laurent-tailhade.html": [
@@ -3608,11 +3676,11 @@
 "2026-12-29"
 ],
 "livres/la-nouvelle-cuisiniere-bourgeoise-franc-nohain.html": [
-"46623d6d3a99125e",
+"d547f7ba9b7dbd18",
 "2026-12-29"
 ],
 "livres/la-peau-de-chagrin-honore-de-balzac.html": [
-"29fadb5d1fe44e2a",
+"5139105d0d460f21",
 "2026-12-29"
 ],
 "livres/la-peau-de-chagrin-honore-de-balzac/citations.html": [
@@ -3660,7 +3728,7 @@
 "2026-12-29"
 ],
 "livres/la-peau-de-chagrin-honore-de-balzac/resume-par-chapitre.html": [
-"bbd826d866b4bf04",
+"c4192eae8810801c",
 "2026-12-29"
 ],
 "livres/la-peau-de-chagrin-honore-de-balzac/resume.html": [
@@ -3676,11 +3744,11 @@
 "2026-12-29"
 ],
 "livres/la-petite-fadette-george-sand.html": [
-"bd51e2fabf9ea4b6",
+"8ba315f44aa15ae0",
 "2026-12-29"
 ],
 "livres/la-petite-roque-guy-de-maupassant.html": [
-"1e310f308a27b3f2",
+"555ffc60bb4d8d9d",
 "2026-12-29"
 ],
 "livres/la-pierre-de-lune-wilkie-collins.html": [
@@ -3696,7 +3764,7 @@
 "2026-12-29"
 ],
 "livres/la-princesse-de-cleves-madame-de-la-fayette.html": [
-"b9b14d93da94385b",
+"1a70a32209a6dced",
 "2026-12-29"
 ],
 "livres/la-race-future-edward-bulwer-lytton.html": [
@@ -3712,7 +3780,7 @@
 "2026-12-29"
 ],
 "livres/la-reine-margot-alexandre-dumas.html": [
-"5c523efe45e9e8c1",
+"ed7b943872fc6cbc",
 "2026-12-29"
 ],
 "livres/la-reine-margot-alexandre-dumas/lire-en-ligne.html": [
@@ -3720,7 +3788,7 @@
 "2026-12-29"
 ],
 "livres/la-religieuse-denis-diderot.html": [
-"d9bc4016b6c8e8a9",
+"89baefa68019e147",
 "2026-12-29"
 ],
 "livres/la-republique-platon.html": [
@@ -3728,7 +3796,7 @@
 "2026-12-29"
 ],
 "livres/la-revolte-des-anges-anatole-france.html": [
-"18306af522ba5751",
+"fbe6be12404f4bb2",
 "2026-12-29"
 ],
 "livres/la-revolution-francaise-et-la-psychologie-des-revolutions-gustave-le-bon.html": [
@@ -3736,11 +3804,11 @@
 "2026-12-29"
 ],
 "livres/la-richesse-des-nations-adam-smith-37.html": [
-"354f23b942f5a9fc",
+"f515fa6e6f3b8bfa",
 "2026-12-29"
 ],
 "livres/la-richesse-des-nations-adam-smith.html": [
-"d136df80bc50f5bb",
+"8b5af38fe724c545",
 "2026-12-29"
 ],
 "livres/la-rotisserie-de-la-reine-pedauque-anatole-france.html": [
@@ -3748,7 +3816,7 @@
 "2026-12-29"
 ],
 "livres/la-sagesse-et-la-destinee-maurice-maeterlinck.html": [
-"bdfffcb191f5d474",
+"9ccdabac3d1fb5b0",
 "2026-12-29"
 ],
 "livres/la-science-de-la-richesse-wallace-d-wattles.html": [
@@ -3756,7 +3824,7 @@
 "2026-12-29"
 ],
 "livres/la-science-et-lhypothese-henri-poincare.html": [
-"f50a665389b2cc30",
+"ac2ac2b8efa60688",
 "2026-12-29"
 ],
 "livres/la-solitude-johann-georg-zimmermann.html": [
@@ -3764,7 +3832,7 @@
 "2026-12-29"
 ],
 "livres/la-sorciere-jules-michelet.html": [
-"675424b84e9a8692",
+"8e639731da5c8e30",
 "2026-12-29"
 ],
 "livres/la-suggestibilite-alfred-binet.html": [
@@ -3776,27 +3844,27 @@
 "2026-12-29"
 ],
 "livres/la-tentation-de-saint-antoine-gustave-flaubert.html": [
-"d2cdffe71486363c",
+"451bf377ff5417ba",
 "2026-12-29"
 ],
 "livres/la-terre-emile-zola.html": [
-"347e2f0a76d35eaa",
+"0036a1d12dfd2c14",
 "2026-12-29"
 ],
 "livres/la-tosca-victorien-sardou.html": [
-"489055143961f799",
+"8849b37a974a5004",
 "2026-12-29"
 ],
 "livres/la-tulipe-noire-alexandre-dumas.html": [
-"d134e068d8d265fd",
+"c13d14454747a7a1",
 "2026-12-29"
 ],
 "livres/la-valeur-de-la-science-henri-poincare.html": [
-"511cfefd2b52d8d6",
+"69d47bd58af76b3d",
 "2026-12-29"
 ],
 "livres/la-vampire-paul-feval.html": [
-"78076520ee18d44f",
+"deb8c5b7d65cdd3a",
 "2026-12-29"
 ],
 "livres/la-venus-a-la-fourrure-leopold-von-sacher-masoch.html": [
@@ -3804,7 +3872,7 @@
 "2026-12-29"
 ],
 "livres/la-venus-dille-prosper-merimee.html": [
-"2dccaab9f6a8aaec",
+"d59063eaaeab9a49",
 "2026-12-29"
 ],
 "livres/la-venus-dille-prosper-merimee/livre-audio.html": [
@@ -3812,11 +3880,11 @@
 "2026-12-29"
 ],
 "livres/la-vie-des-abeilles-maurice-maeterlinck.html": [
-"1624c5d68ae231b9",
+"abd12c0b8b91106e",
 "2026-12-29"
 ],
 "livres/la-vie-des-termites-maurice-maeterlinck.html": [
-"dfd085343ccf86e5",
+"1751bf9d198dabf1",
 "2026-12-29"
 ],
 "livres/la-vie-electrique-albert-robida.html": [
@@ -3824,7 +3892,7 @@
 "2026-12-29"
 ],
 "livres/la-vie-errante-guy-de-maupassant.html": [
-"911220901aa9ab7e",
+"5a6b201ea66d51de",
 "2026-12-29"
 ],
 "livres/la-vie-infernale-emile-gaboriau.html": [
@@ -3836,7 +3904,7 @@
 "2026-12-29"
 ],
 "livres/labbe-jules-octave-mirbeau.html": [
-"80f586bee5436ca5",
+"2a1203c2633db7b1",
 "2026-12-29"
 ],
 "livres/laffaire-lerouge-emile-gaboriau.html": [
@@ -3848,7 +3916,7 @@
 "2026-12-29"
 ],
 "livres/laiguille-creuse-maurice-leblanc.html": [
-"2605e498a343715b",
+"b1bc9c90843ef316",
 "2026-12-29"
 ],
 "livres/lami-charles-wagner.html": [
@@ -3860,7 +3928,7 @@
 "2026-12-29"
 ],
 "livres/lan-2440-louis-sebastien-mercier.html": [
-"2a503fefe89f70ec",
+"5fee2ac56009bba6",
 "2026-12-29"
 ],
 "livres/lancien-regime-et-la-revolution-alexis-de-tocqueville.html": [
@@ -3868,15 +3936,15 @@
 "2026-12-29"
 ],
 "livres/langlais-mangeur-dopium-thomas-de-quincey.html": [
-"c48d9a185b662372",
+"7133dc3e9fcff2fd",
 "2026-12-29"
 ],
 "livres/lappel-de-la-foret-jack-london.html": [
-"e1c29390fa1514c0",
+"1a5376c4ff98a68f",
 "2026-12-29"
 ],
 "livres/larchipel-en-feu-jules-verne.html": [
-"c7a0cde65a03ac54",
+"57c06cc8448b59f3",
 "2026-12-29"
 ],
 "livres/largent-des-autres-emile-gaboriau.html": [
@@ -3884,7 +3952,7 @@
 "2026-12-29"
 ],
 "livres/largent-emile-zola.html": [
-"f2bd823308730751",
+"23d85be34f9ed60a",
 "2026-12-29"
 ],
 "livres/larlesienne-alphonse-daudet.html": [
@@ -3964,19 +4032,19 @@
 "2026-12-29"
 ],
 "livres/lassommoir-emile-zola.html": [
-"440dc516adbc1aa2",
+"7e5c7cbcfd316a82",
 "2026-12-29"
 ],
 "livres/lauberge-de-lange-gardien-comtesse-de-segur.html": [
-"3eb130a2c7f54924",
+"ac22050c4d7a0c3b",
 "2026-12-29"
 ],
 "livres/lautre-monde-ou-les-etats-et-empires-de-la-lune-cyrano-de-bergerac.html": [
-"157e6bc53d8cd4f7",
+"bf9351237b3425e7",
 "2026-12-29"
 ],
 "livres/lavare-moliere.html": [
-"c01590c27c367c8b",
+"f0d7b827d8439d9f",
 "2026-12-29"
 ],
 "livres/lavare-moliere/citations.html": [
@@ -4020,7 +4088,7 @@
 "2026-12-29"
 ],
 "livres/lavare-moliere/resume-par-chapitre.html": [
-"894c87fcd88577f1",
+"a68537a4f57bc58b",
 "2026-12-29"
 ],
 "livres/lavare-moliere/resume.html": [
@@ -4040,7 +4108,7 @@
 "2026-12-29"
 ],
 "livres/le-barbier-de-seville-beaumarchais.html": [
-"49a7c8f084941c94",
+"2f37ec6f31e7d070",
 "2026-12-29"
 ],
 "livres/le-barbier-de-seville-beaumarchais/citations.html": [
@@ -4084,7 +4152,7 @@
 "2026-12-29"
 ],
 "livres/le-barbier-de-seville-beaumarchais/resume-par-chapitre.html": [
-"ba8f9139d0c63e25",
+"b8e3443a0ee20720",
 "2026-12-29"
 ],
 "livres/le-barbier-de-seville-beaumarchais/resume.html": [
@@ -4096,11 +4164,11 @@
 "2026-12-29"
 ],
 "livres/le-ble-en-herbe-colette.html": [
-"f53712910d425c30",
+"de0d5e2fab4cb8eb",
 "2026-12-29"
 ],
 "livres/le-bossu-paul-feval.html": [
-"24865b934bb9844a",
+"ecb897e216430b75",
 "2026-12-29"
 ],
 "livres/le-bouchon-de-cristal-maurice-leblanc.html": [
@@ -4152,7 +4220,7 @@
 "2026-12-29"
 ],
 "livres/le-bourgeois-gentilhomme-moliere/resume-par-chapitre.html": [
-"5d6a38b8f3497d88",
+"f5fee7907243bee6",
 "2026-12-29"
 ],
 "livres/le-bourgeois-gentilhomme-moliere/resume.html": [
@@ -4164,7 +4232,7 @@
 "2026-12-29"
 ],
 "livres/le-calendrier-gastronomique-pour-lannee-1867-baron-brisse.html": [
-"4c5b7f317c323578",
+"092bdc807163a133",
 "2026-12-29"
 ],
 "livres/le-calvaire-octave-mirbeau.html": [
@@ -4172,15 +4240,15 @@
 "2026-12-29"
 ],
 "livres/le-capitaine-fracasse-theophile-gautier.html": [
-"68ab009a02b34435",
+"6c4d74065135087c",
 "2026-12-29"
 ],
 "livres/le-capitaine-pamphile-alexandre-dumas.html": [
-"8f43aac9ecd25cd6",
+"f69a88f1c791a020",
 "2026-12-29"
 ],
 "livres/le-capital-karl-marx.html": [
-"c52f33483a456fbc",
+"39ee310a2da2d909",
 "2026-12-29"
 ],
 "livres/le-cardinal-mazarin-hyacinthe-corne.html": [
@@ -4188,7 +4256,7 @@
 "2026-12-29"
 ],
 "livres/le-chandelier-alfred-de-musset.html": [
-"1fc0016dc62f341c",
+"e2e038d78f7d49db",
 "2026-12-29"
 ],
 "livres/le-chateau-des-carpathes-jules-verne.html": [
@@ -4196,11 +4264,11 @@
 "2026-12-29"
 ],
 "livres/le-chateau-dotrante-horace-walpole.html": [
-"3bddbb8ce7a3960a",
+"fd1255728d10cb93",
 "2026-12-29"
 ],
 "livres/le-chef-duvre-inconnu-honore-de-balzac.html": [
-"c62a0c9a3501b815",
+"b4fb29083cfbbb98",
 "2026-12-29"
 ],
 "livres/le-chef-duvre-inconnu-honore-de-balzac/livre-audio.html": [
@@ -4208,19 +4276,19 @@
 "2026-12-29"
 ],
 "livres/le-chevalier-de-maison-rouge-alexandre-dumas.html": [
-"d1b3543e5331d640",
+"245cef0670e44361",
 "2026-12-29"
 ],
 "livres/le-chevalier-des-touches-jules-barbey-daurevilly.html": [
-"c82a6cbe61e952a8",
+"e7294445bc3103ba",
 "2026-12-29"
 ],
 "livres/le-chevalier-dharmental-alexandre-dumas.html": [
-"2ff56bea572d8335",
+"11867076239d7939",
 "2026-12-29"
 ],
 "livres/le-chien-des-baskerville-arthur-conan-doyle.html": [
-"2e429cf99e1586bb",
+"d9c309e91c5fd637",
 "2026-12-29"
 ],
 "livres/le-chien-des-baskerville-arthur-conan-doyle/lire-en-ligne.html": [
@@ -4228,7 +4296,7 @@
 "2026-12-29"
 ],
 "livres/le-cid-pierre-corneille.html": [
-"d671c7e60425fb72",
+"9d53dc3883e4f3cc",
 "2026-12-29"
 ],
 "livres/le-cid-pierre-corneille/citations.html": [
@@ -4272,7 +4340,7 @@
 "2026-12-29"
 ],
 "livres/le-cid-pierre-corneille/resume-par-chapitre.html": [
-"509975e7cbb48a6c",
+"0ea6e42c4db9b20e",
 "2026-12-29"
 ],
 "livres/le-cid-pierre-corneille/resume.html": [
@@ -4284,11 +4352,11 @@
 "2026-12-29"
 ],
 "livres/le-collier-de-la-reine-alexandre-dumas.html": [
-"14ef73e349cafca0",
+"13d8b70b57651a5b",
 "2026-12-29"
 ],
 "livres/le-colonel-chabert-honore-de-balzac.html": [
-"2ae4db230eb9d39d",
+"9b27027205d96c5c",
 "2026-12-29"
 ],
 "livres/le-colonel-chabert-honore-de-balzac/citations.html": [
@@ -4332,7 +4400,7 @@
 "2026-12-29"
 ],
 "livres/le-colonel-chabert-honore-de-balzac/resume-par-chapitre.html": [
-"5988b6c81d1832bd",
+"17152d2b5ac7b7df",
 "2026-12-29"
 ],
 "livres/le-colonel-chabert-honore-de-balzac/resume.html": [
@@ -4344,7 +4412,7 @@
 "2026-12-29"
 ],
 "livres/le-commerce-et-le-gouvernement-consideres-relativement-lun-a-lautre-etienne-bonnot-de-condillac.html": [
-"f1b919f0c736c519",
+"8f81e3ffa10f2e1c",
 "2026-12-29"
 ],
 "livres/le-comte-de-chanteleine-jules-verne.html": [
@@ -4352,15 +4420,15 @@
 "2026-12-29"
 ],
 "livres/le-comte-de-monte-cristo-alexandre-dumas.html": [
-"29e49768dc7bb701",
+"2b3fd935e07a16e2",
 "2026-12-29"
 ],
 "livres/le-comte-de-moret-alexandre-dumas.html": [
-"595a4e2b9b8024c7",
+"9ddc0b8ff1e7a909",
 "2026-12-29"
 ],
 "livres/le-crime-de-jean-malory-ernest-daudet.html": [
-"9006781f484f6a2f",
+"8224afcc6119200c",
 "2026-12-29"
 ],
 "livres/le-crime-de-lopera-fortune-du-boisgobey.html": [
@@ -4376,23 +4444,23 @@
 "2026-12-29"
 ],
 "livres/le-crime-du-pont-de-chatou-charles-joliet.html": [
-"5d9f56fa7118d043",
+"97e34667f2a03c2e",
 "2026-12-29"
 ],
 "livres/le-crime-du-vieux-blas-catulle-mendes.html": [
-"16834172d5ed5f5d",
+"124e00b3b1a9d4b3",
 "2026-12-29"
 ],
 "livres/le-decameron-boccace.html": [
-"6fa77a18b869c2ca",
+"ccc1724d27d55e9c",
 "2026-12-29"
 ],
 "livres/le-dernier-des-mohicans-james-fenimore-cooper.html": [
-"a9dcb5cb0d4a5921",
+"e3a29da422d09ccb",
 "2026-12-29"
 ],
 "livres/le-dernier-jour-dun-condamne-victor-hugo.html": [
-"7725d192716abcba",
+"0ff0db00506bb0e2",
 "2026-12-29"
 ],
 "livres/le-dernier-jour-dun-condamne-victor-hugo/citations.html": [
@@ -4452,7 +4520,7 @@
 "2026-12-29"
 ],
 "livres/le-dernier-vivant-paul-feval.html": [
-"933462151f9b1c3b",
+"ce61209d385c73b8",
 "2026-12-29"
 ],
 "livres/le-dhammapada-tradition-bouddhique.html": [
@@ -4460,15 +4528,15 @@
 "2026-12-29"
 ],
 "livres/le-diable-amoureux-jacques-cazotte.html": [
-"f8aab2d42bec4f64",
+"5d163e9c21bd6b1d",
 "2026-12-29"
 ],
 "livres/le-diable-au-corps-raymond-radiguet.html": [
-"e504c9f5aa3fb9f9",
+"2e106b06a6389c38",
 "2026-12-29"
 ],
 "livres/le-diable-boiteux-alain-rene-lesage.html": [
-"05bd10d2e7cd7a49",
+"19ab48b0aef42628",
 "2026-12-29"
 ],
 "livres/le-dimanche-avec-paul-cezanne-leo-larguier.html": [
@@ -4476,7 +4544,7 @@
 "2026-12-29"
 ],
 "livres/le-disciple-paul-bourget.html": [
-"7f5952b7362ba9e2",
+"e5066b712ab2ad2e",
 "2026-12-29"
 ],
 "livres/le-docteur-lerne-sous-dieu-maurice-renard.html": [
@@ -4488,11 +4556,11 @@
 "2026-12-29"
 ],
 "livres/le-docteur-pascal-emile-zola.html": [
-"b1281c85187b2b4f",
+"3376887b8a26b342",
 "2026-12-29"
 ],
 "livres/le-double-jardin-maurice-maeterlinck.html": [
-"0b633972bc9c0176",
+"8c69c20fc5de9dd6",
 "2026-12-29"
 ],
 "livres/le-dragon-imperial-judith-gautier.html": [
@@ -4516,7 +4584,7 @@
 "2026-12-29"
 ],
 "livres/le-fauteuil-hante-gaston-leroux.html": [
-"c779b0504dedaeec",
+"cee5d9ffc5c6069c",
 "2026-12-29"
 ],
 "livres/le-feu-henri-barbusse.html": [
@@ -4528,11 +4596,11 @@
 "2026-12-29"
 ],
 "livres/le-general-dourakine-comtesse-de-segur.html": [
-"5742071741e95f5d",
+"c1b4623c91641391",
 "2026-12-29"
 ],
 "livres/le-grand-meaulnes-alain-fournier.html": [
-"d170d32e8141f887",
+"0b554f0ca3d26cc4",
 "2026-12-29"
 ],
 "livres/le-grand-meaulnes-alain-fournier/lire-en-ligne.html": [
@@ -4544,7 +4612,7 @@
 "2026-12-29"
 ],
 "livres/le-horla-guy-de-maupassant.html": [
-"7ce5b4ea1ea3d275",
+"10ec463ab02adb32",
 "2026-12-29"
 ],
 "livres/le-horla-guy-de-maupassant/citations.html": [
@@ -4588,7 +4656,7 @@
 "2026-12-29"
 ],
 "livres/le-horla-guy-de-maupassant/resume-par-chapitre.html": [
-"a0b50a8c63038b62",
+"8779e1fa68519a3c",
 "2026-12-29"
 ],
 "livres/le-horla-guy-de-maupassant/resume.html": [
@@ -4600,7 +4668,7 @@
 "2026-12-29"
 ],
 "livres/le-jardin-depicure-anatole-france.html": [
-"859132ea3064382c",
+"c8d194645977f39c",
 "2026-12-29"
 ],
 "livres/le-jardin-des-supplices-octave-mirbeau.html": [
@@ -4608,7 +4676,7 @@
 "2026-12-29"
 ],
 "livres/le-jeu-de-lamour-et-du-hasard-marivaux.html": [
-"9b71f2b61296639b",
+"8678d174d3a35834",
 "2026-12-29"
 ],
 "livres/le-jeu-de-lamour-et-du-hasard-marivaux/citations.html": [
@@ -4652,7 +4720,7 @@
 "2026-12-29"
 ],
 "livres/le-jeu-de-lamour-et-du-hasard-marivaux/resume-par-chapitre.html": [
-"9bd6e0a618f3e407",
+"4772e672f1acf5c7",
 "2026-12-29"
 ],
 "livres/le-jeu-de-lamour-et-du-hasard-marivaux/resume.html": [
@@ -4668,31 +4736,31 @@
 "2026-12-29"
 ],
 "livres/le-livre-de-la-jungle-rudyard-kipling.html": [
-"cd6d57b08165e68b",
+"397414574de943cd",
 "2026-12-29"
 ],
 "livres/le-livre-de-mon-ami-anatole-france.html": [
-"8f182095347c80bc",
+"85fc5e5c6668c42d",
 "2026-12-29"
 ],
 "livres/le-livre-de-monelle-marcel-schwob.html": [
-"adc16d896bb5a954",
+"4f4062a38d8e8ddd",
 "2026-12-29"
 ],
 "livres/le-livre-de-patisserie-jules-gouffe.html": [
-"f2428695b06a8361",
+"e3ce30a801bb8dbc",
 "2026-12-29"
 ],
 "livres/le-livre-de-tous-les-menages-nicolas-appert.html": [
-"06782f14f8b029b1",
+"a0f22c137d029c4e",
 "2026-12-29"
 ],
 "livres/le-livre-des-esprits-allan-kardec.html": [
-"c0c9f502219b7fe3",
+"e11b0d484d81537d",
 "2026-12-29"
 ],
 "livres/le-loup-blanc-paul-feval.html": [
-"0ed21f469e2b0394",
+"48b917b86c6ac5c8",
 "2026-12-29"
 ],
 "livres/le-lys-dans-la-vallee-honore-de-balzac.html": [
@@ -4700,7 +4768,7 @@
 "2026-12-29"
 ],
 "livres/le-malade-imaginaire-moliere.html": [
-"7dada9f732959487",
+"483a4ec631b70bd2",
 "2026-12-29"
 ],
 "livres/le-malade-imaginaire-moliere/citations.html": [
@@ -4744,7 +4812,7 @@
 "2026-12-29"
 ],
 "livres/le-malade-imaginaire-moliere/resume-par-chapitre.html": [
-"4120e2c15e51b2fb",
+"931be3452332604e",
 "2026-12-29"
 ],
 "livres/le-malade-imaginaire-moliere/resume.html": [
@@ -4760,7 +4828,7 @@
 "2026-12-29"
 ],
 "livres/le-mariage-de-figaro-beaumarchais.html": [
-"2c73806307fe610d",
+"75c51c46248bb28f",
 "2026-12-29"
 ],
 "livres/le-mariage-de-figaro-beaumarchais/citations.html": [
@@ -4804,7 +4872,7 @@
 "2026-12-29"
 ],
 "livres/le-mariage-de-figaro-beaumarchais/resume-par-chapitre.html": [
-"6ec376674936df0a",
+"1fc37b8c48dcbbf0",
 "2026-12-29"
 ],
 "livres/le-mariage-de-figaro-beaumarchais/resume.html": [
@@ -4820,7 +4888,7 @@
 "2026-12-29"
 ],
 "livres/le-mauvais-genie-comtesse-de-segur.html": [
-"cfd2048ba867dc77",
+"e7a6731b2d1b143a",
 "2026-12-29"
 ],
 "livres/le-medecin-des-pauvres-dr-henri-alberic-beauvillard.html": [
@@ -4832,7 +4900,7 @@
 "2026-12-29"
 ],
 "livres/le-medecin-malgre-lui-moliere.html": [
-"b74f26572154a8af",
+"83aabaa86c2f07da",
 "2026-12-29"
 ],
 "livres/le-medecin-malgre-lui-moliere/citations.html": [
@@ -4876,7 +4944,7 @@
 "2026-12-29"
 ],
 "livres/le-medecin-malgre-lui-moliere/resume-par-chapitre.html": [
-"005956c8957e67b4",
+"1aa29b1ce13df4ab",
 "2026-12-29"
 ],
 "livres/le-medecin-malgre-lui-moliere/resume.html": [
@@ -4888,19 +4956,19 @@
 "2026-12-29"
 ],
 "livres/le-menagier-de-paris-anonyme.html": [
-"3fea8ed8c10dad4f",
+"51e41d65491d9628",
 "2026-12-29"
 ],
 "livres/le-merveilleux-voyage-de-nils-holgersson-a-travers-la-suede-selma-lagerlof.html": [
-"26d21ca81efbccff",
+"fbb652ec0be1c8a7",
 "2026-12-29"
 ],
 "livres/le-meunier-dangibault-george-sand.html": [
-"3fcc32e599bd7bfa",
+"a16960c205e971a0",
 "2026-12-29"
 ],
 "livres/le-misanthrope-moliere.html": [
-"355d981221daec45",
+"98217b8b5f963330",
 "2026-12-29"
 ],
 "livres/le-misanthrope-moliere/citations.html": [
@@ -4944,7 +5012,7 @@
 "2026-12-29"
 ],
 "livres/le-misanthrope-moliere/resume-par-chapitre.html": [
-"bec1b7079dcd91f9",
+"5fb6216e70f9d51f",
 "2026-12-29"
 ],
 "livres/le-misanthrope-moliere/resume.html": [
@@ -4956,7 +5024,7 @@
 "2026-12-29"
 ],
 "livres/le-moine-matthew-gregory-lewis.html": [
-"479942dec9709d49",
+"c981561a1c1059f4",
 "2026-12-29"
 ],
 "livres/le-monde-tel-quil-sera-emile-souvestre.html": [
@@ -4980,11 +5048,11 @@
 "2026-12-29"
 ],
 "livres/le-paradis-perdu-john-milton.html": [
-"2f9073a7f194cffd",
+"32b754b8c38fa588",
 "2026-12-29"
 ],
 "livres/le-parfum-de-la-dame-en-noir-gaston-leroux.html": [
-"84d365d3a4b4893e",
+"513815e81055aabe",
 "2026-12-29"
 ],
 "livres/le-parricide-adolphe-belot-et-jules-dautin.html": [
@@ -4996,11 +5064,11 @@
 "2026-12-29"
 ],
 "livres/le-peintre-de-la-vie-moderne-charles-baudelaire.html": [
-"4b9c45b8a85e84bb",
+"1875d73aaaf53df3",
 "2026-12-29"
 ],
 "livres/le-pere-goriot-honore-de-balzac.html": [
-"4e1833eb9bdeee77",
+"5863e11b1bb64c48",
 "2026-12-29"
 ],
 "livres/le-pere-goriot-honore-de-balzac/citations.html": [
@@ -5040,7 +5108,7 @@
 "2026-12-29"
 ],
 "livres/le-pere-goriot-honore-de-balzac/resume-par-chapitre.html": [
-"f191bfb87af2d700",
+"4eed8ff3382d7d23",
 "2026-12-29"
 ],
 "livres/le-pere-goriot-honore-de-balzac/resume.html": [
@@ -5056,7 +5124,7 @@
 "2026-12-29"
 ],
 "livres/le-petit-chose-alphonse-daudet.html": [
-"aaec11336654db2e",
+"cade2b40e3057104",
 "2026-12-29"
 ],
 "livres/le-petit-vieux-des-batignolles-emile-gaboriau.html": [
@@ -5068,7 +5136,7 @@
 "2026-12-29"
 ],
 "livres/le-portrait-de-dorian-gray-oscar-wilde.html": [
-"db1be56db0307bcf",
+"901105ace5100d77",
 "2026-12-29"
 ],
 "livres/le-portrait-de-dorian-gray-oscar-wilde/lire-en-ligne.html": [
@@ -5076,7 +5144,7 @@
 "2026-12-29"
 ],
 "livres/le-prince-nicolas-machiavel.html": [
-"10e5b7ee7a860a84",
+"1d2bd8e9af1586d8",
 "2026-12-29"
 ],
 "livres/le-prince-nicolas-machiavel/citations.html": [
@@ -5132,7 +5200,7 @@
 "2026-12-29"
 ],
 "livres/le-reve-emile-zola.html": [
-"02f619cdf5e82b32",
+"b7fe715d8ae4897e",
 "2026-12-29"
 ],
 "livres/le-rire-henri-bergson.html": [
@@ -5140,15 +5208,15 @@
 "2026-12-29"
 ],
 "livres/le-robinson-suisse-johann-david-wyss.html": [
-"d5aa317a3fb83568",
+"a4c8e0bbffb209c3",
 "2026-12-29"
 ],
 "livres/le-roi-au-masque-dor-marcel-schwob.html": [
-"d6e0c1fd923aff04",
+"c2ca748083f9cb66",
 "2026-12-29"
 ],
 "livres/le-roi-des-montagnes-edmond-about.html": [
-"e9a7c780f95df133",
+"f99290b8a0b93d24",
 "2026-12-29"
 ],
 "livres/le-roi-lear-william-shakespeare.html": [
@@ -5156,7 +5224,7 @@
 "2026-12-29"
 ],
 "livres/le-roi-samuse-victor-hugo.html": [
-"0b2e7966d9382583",
+"2584be7efe933433",
 "2026-12-29"
 ],
 "livres/le-roman-comique-paul-scarron.html": [
@@ -5164,11 +5232,11 @@
 "2026-12-29"
 ],
 "livres/le-roman-de-la-momie-theophile-gautier.html": [
-"6d612485e9ec39b7",
+"41d808ed9ee40669",
 "2026-12-29"
 ],
 "livres/le-roman-de-lavenir-felix-bodin.html": [
-"44e2384e66a5ce07",
+"626a9f70a146c393",
 "2026-12-29"
 ],
 "livres/le-roman-de-miraut-chien-de-chasse-louis-pergaud.html": [
@@ -5176,11 +5244,11 @@
 "2026-12-29"
 ],
 "livres/le-roman-de-renart-anonyme.html": [
-"47e5fbbb972e3501",
+"76f8b34f7e5af500",
 "2026-12-29"
 ],
 "livres/le-roman-de-tristan-et-iseut-joseph-bedier.html": [
-"73c09ab83c1d63d4",
+"fe69b307cb0c46b9",
 "2026-12-29"
 ],
 "livres/le-roman-dun-enfant-pierre-loti.html": [
@@ -5192,7 +5260,7 @@
 "2026-12-29"
 ],
 "livres/le-rouge-et-le-noir-stendhal.html": [
-"89b419bb3c21883a",
+"9cd1aa1affa9e60a",
 "2026-12-29"
 ],
 "livres/le-rouge-et-le-noir-stendhal/lire-en-ligne.html": [
@@ -5216,11 +5284,11 @@
 "2026-12-29"
 ],
 "livres/le-siecle-de-louis-xiv-voltaire.html": [
-"cb415c32ce2f8a3b",
+"8ff01d526d6cc617",
 "2026-12-29"
 ],
 "livres/le-songe-dune-nuit-dete-william-shakespeare.html": [
-"9dbad3feec948ec3",
+"ec48269893b0a1e3",
 "2026-12-29"
 ],
 "livres/le-sopha-crebillon-fils.html": [
@@ -5228,7 +5296,7 @@
 "2026-12-29"
 ],
 "livres/le-speronare-alexandre-dumas.html": [
-"b2ea298cf359af68",
+"d47fce315e7e231f",
 "2026-12-29"
 ],
 "livres/le-talon-de-fer-jack-london.html": [
@@ -5240,11 +5308,11 @@
 "2026-12-29"
 ],
 "livres/le-tour-de-la-france-par-deux-enfants-g-bruno.html": [
-"e8bcdd6a0b19287b",
+"4a46318282b05126",
 "2026-12-29"
 ],
 "livres/le-tour-du-monde-en-quatre-vingts-jours-jules-verne.html": [
-"b63af3d5987fdde8",
+"70efce31eb430f93",
 "2026-12-29"
 ],
 "livres/le-tour-du-monde-en-quatre-vingts-jours-jules-verne/lire-en-ligne.html": [
@@ -5252,15 +5320,15 @@
 "2026-12-29"
 ],
 "livres/le-tresor-des-humbles-maurice-maeterlinck.html": [
-"8fcdffd8eabe93de",
+"ab62f9ed0517c964",
 "2026-12-29"
 ],
 "livres/le-vagabond-des-etoiles-jack-london.html": [
-"6b94dbe17e5deecb",
+"ad97d68b92c17fa9",
 "2026-12-29"
 ],
 "livres/le-ventre-de-paris-emile-zola.html": [
-"5de32f86ab1ac988",
+"881f412b9d55517b",
 "2026-12-29"
 ],
 "livres/le-ventre-de-paris-emile-zola/lire-en-ligne.html": [
@@ -5272,7 +5340,7 @@
 "2026-12-29"
 ],
 "livres/le-village-aerien-jules-verne.html": [
-"36d9d10367ccfe49",
+"b442692f1a84410e",
 "2026-12-29"
 ],
 "livres/le-vingtieme-siecle-albert-robida.html": [
@@ -5284,19 +5352,19 @@
 "2026-12-29"
 ],
 "livres/le-voyage-de-monsieur-perrichon-eugene-labiche-et-edouard-martin.html": [
-"3179d00e7edee2ff",
+"144e7cc8e0c848cc",
 "2026-12-29"
 ],
 "livres/le-voyage-immobile-maurice-renard.html": [
-"dd027ae8a4113373",
+"6e2e2f133ed46d25",
 "2026-12-29"
 ],
 "livres/leclat-dobus-maurice-leblanc.html": [
-"1ef5345a6b00e019",
+"1071b372f86b633f",
 "2026-12-29"
 ],
 "livres/lecole-des-femmes-moliere.html": [
-"07d469f1e3a2fc3d",
+"1f9deda776f09e66",
 "2026-12-29"
 ],
 "livres/lecole-des-femmes-moliere/citations.html": [
@@ -5340,7 +5408,7 @@
 "2026-12-29"
 ],
 "livres/lecole-des-femmes-moliere/resume-par-chapitre.html": [
-"8bf7e2b81707dc2e",
+"2273d6f4d9ed3869",
 "2026-12-29"
 ],
 "livres/lecole-des-femmes-moliere/resume.html": [
@@ -5352,7 +5420,7 @@
 "2026-12-29"
 ],
 "livres/leconomique-xenophon.html": [
-"b3f2b02de13ab795",
+"4390851e54b433e6",
 "2026-12-29"
 ],
 "livres/lecornifleur-jules-renard.html": [
@@ -5360,11 +5428,11 @@
 "2026-12-29"
 ],
 "livres/leducation-sentimentale-gustave-flaubert.html": [
-"7afd04f88d4473ab",
+"0a3b80d85601db30",
 "2026-12-29"
 ],
 "livres/leneide-virgile.html": [
-"f42f2682d2b17abd",
+"4677a744f7556248",
 "2026-12-29"
 ],
 "livres/lenfant-jules-valles.html": [
@@ -5376,11 +5444,11 @@
 "2026-12-29"
 ],
 "livres/lensorcelee-jules-barbey-daurevilly.html": [
-"a3089ec94b3ea0b4",
+"e3a510acf1673c7c",
 "2026-12-29"
 ],
 "livres/lepouvante-maurice-level.html": [
-"a1964a998b53937d",
+"1a6f73a3703f18ba",
 "2026-12-29"
 ],
 "livres/les-affaires-sont-les-affaires-octave-mirbeau.html": [
@@ -5400,7 +5468,7 @@
 "2026-12-29"
 ],
 "livres/les-aventures-de-monsieur-pickwick-charles-dickens.html": [
-"8442fb89cec9be86",
+"7819d2aa9d858d17",
 "2026-12-29"
 ],
 "livres/les-aventures-de-sherlock-holmes-arthur-conan-doyle.html": [
@@ -5408,15 +5476,15 @@
 "2026-12-29"
 ],
 "livres/les-aventures-de-telemaque-fenelon.html": [
-"8446fabe4386b713",
+"fde7e485609a9c61",
 "2026-12-29"
 ],
 "livres/les-aventures-de-tom-sawyer-mark-twain.html": [
-"55feebdbc1161921",
+"e63b4e3afc483563",
 "2026-12-29"
 ],
 "livres/les-aventures-du-roi-pausole-pierre-louys.html": [
-"3524c289403eec22",
+"5779ca1d723d1e27",
 "2026-12-29"
 ],
 "livres/les-beaux-messieurs-de-bois-dore-george-sand.html": [
@@ -5432,15 +5500,15 @@
 "2026-12-29"
 ],
 "livres/les-caracteres-jean-de-la-bruyere.html": [
-"ef9e6ae94d83f922",
+"87dad5970fe1c4b8",
 "2026-12-29"
 ],
 "livres/les-caravanes-dun-chirurgien-dambulances-desire-joulin.html": [
-"18463f3f14da5d4c",
+"291ca05b91ec64de",
 "2026-12-29"
 ],
 "livres/les-causeries-du-docteur-desire-joulin.html": [
-"cf6ac493b23d44a0",
+"2d0f38ec8ba47814",
 "2026-12-29"
 ],
 "livres/les-caves-du-vatican-andre-gide.html": [
@@ -5464,11 +5532,11 @@
 "2026-12-29"
 ],
 "livres/les-compagnons-de-jehu-alexandre-dumas.html": [
-"f3e5e93e41164da4",
+"cf4d0b97a7c5734c",
 "2026-12-29"
 ],
 "livres/les-confessions-jean-jacques-rousseau.html": [
-"7104a938b8c02c35",
+"c643fde1fc9287de",
 "2026-12-29"
 ],
 "livres/les-confessions-jean-jacques-rousseau/lire-en-ligne.html": [
@@ -5500,15 +5568,15 @@
 "2026-12-29"
 ],
 "livres/les-deux-nigauds-comtesse-de-segur.html": [
-"6da7af1c0b439ce5",
+"2d9a19cad2f809d7",
 "2026-12-29"
 ],
 "livres/les-diaboliques-jules-barbey-daurevilly.html": [
-"0418b1d873caed07",
+"4338a2b2d408e7bf",
 "2026-12-29"
 ],
 "livres/les-dieux-et-les-demi-dieux-de-la-peinture-theophile-gautier.html": [
-"79f79959ad1e19b6",
+"2996f3aa9300f64c",
 "2026-12-29"
 ],
 "livres/les-dieux-ont-soif-anatole-france.html": [
@@ -5516,7 +5584,7 @@
 "2026-12-29"
 ],
 "livres/les-droits-de-la-femme-olympe-de-gouges.html": [
-"3baef3bf1ead5f08",
+"4301ca4bddff69bf",
 "2026-12-29"
 ],
 "livres/les-droits-de-la-femme-olympe-de-gouges/livre-audio.html": [
@@ -5528,7 +5596,7 @@
 "2026-12-29"
 ],
 "livres/les-enfants-du-capitaine-grant-jules-verne.html": [
-"dd1038342edffe63",
+"23f056dca21441e7",
 "2026-12-29"
 ],
 "livres/les-esclaves-de-paris-emile-gaboriau.html": [
@@ -5544,7 +5612,7 @@
 "2026-12-29"
 ],
 "livres/les-fausses-confidences-marivaux.html": [
-"c5f56f88f732dc6d",
+"038613367e980452",
 "2026-12-29"
 ],
 "livres/les-femmes-de-la-revolution-jules-michelet.html": [
@@ -5556,7 +5624,7 @@
 "2026-12-29"
 ],
 "livres/les-fleurs-du-mal-charles-baudelaire.html": [
-"a9394a6101487859",
+"0fc18f9226a61654",
 "2026-12-29"
 ],
 "livres/les-fleurs-du-mal-charles-baudelaire/a-une-dame-creole.html": [
@@ -6068,7 +6136,7 @@
 "2026-12-20"
 ],
 "livres/les-fourberies-de-scapin-moliere.html": [
-"0cf27c9681d67af9",
+"7fa3b91ccc435338",
 "2026-12-29"
 ],
 "livres/les-fourberies-de-scapin-moliere/citations.html": [
@@ -6112,7 +6180,7 @@
 "2026-12-29"
 ],
 "livres/les-fourberies-de-scapin-moliere/resume-par-chapitre.html": [
-"2c3f9acdac778ea6",
+"1c0566be7f394894",
 "2026-12-29"
 ],
 "livres/les-fourberies-de-scapin-moliere/resume.html": [
@@ -6124,7 +6192,7 @@
 "2026-12-29"
 ],
 "livres/les-gens-de-bureau-emile-gaboriau.html": [
-"e38b8aecf537950c",
+"d8d31ea787ff5a3b",
 "2026-12-29"
 ],
 "livres/les-grotesques-de-la-musique-hector-berlioz.html": [
@@ -6132,27 +6200,75 @@
 "2026-12-29"
 ],
 "livres/les-habits-noirs-paul-feval.html": [
-"b6d926315aff8437",
+"744818efd7e6e30c",
 "2026-12-29"
 ],
 "livres/les-hauts-de-hurlevent-emily-bronte.html": [
-"6eb9e6a2aecb028d",
+"b1d58b312cd1728f",
 "2026-12-29"
 ],
 "livres/les-indes-noires-jules-verne.html": [
-"7c704dd48677b3bb",
+"d75c3f352f5ba858",
 "2026-12-29"
 ],
 "livres/les-jeunes-france-theophile-gautier.html": [
-"79fdc886c835a8ce",
+"2ea06a53c7200459",
 "2026-12-29"
 ],
 "livres/les-liaisons-dangereuses-choderlos-de-laclos.html": [
-"60a2a16d07886b37",
+"0fea027e50afdf00",
+"2026-12-29"
+],
+"livres/les-liaisons-dangereuses-choderlos-de-laclos/citations.html": [
+"b7270eb320d0d947",
+"2026-12-29"
+],
+"livres/les-liaisons-dangereuses-choderlos-de-laclos/contexte-et-auteur.html": [
+"a484c7f6e0b0399c",
+"2026-12-29"
+],
+"livres/les-liaisons-dangereuses-choderlos-de-laclos/explication-lineaire-lettre-4-valmont-projet-de-conquete.html": [
+"187c078e5a86403b",
+"2026-12-29"
+],
+"livres/les-liaisons-dangereuses-choderlos-de-laclos/explication-lineaire-lettre-48-la-table-et-l-amour.html": [
+"4bb0e27a96981649",
+"2026-12-29"
+],
+"livres/les-liaisons-dangereuses-choderlos-de-laclos/explication-lineaire-lettre-56-je-reste-a-terre.html": [
+"9da2fcf770efc94c",
+"2026-12-29"
+],
+"livres/les-liaisons-dangereuses-choderlos-de-laclos/explication-lineaire-lettre-81-je-suis-mon-ouvrage.html": [
+"df43afdf4e224576",
+"2026-12-29"
+],
+"livres/les-liaisons-dangereuses-choderlos-de-laclos/fiche-bac.html": [
+"1c876f771e1897c4",
 "2026-12-29"
 ],
 "livres/les-liaisons-dangereuses-choderlos-de-laclos/lire-en-ligne.html": [
-"b4bdefc56d13152f",
+"8dceaf13e6157789",
+"2026-12-29"
+],
+"livres/les-liaisons-dangereuses-choderlos-de-laclos/personnages.html": [
+"219ae2ae190c62b7",
+"2026-12-29"
+],
+"livres/les-liaisons-dangereuses-choderlos-de-laclos/quiz.html": [
+"6e4d5d520799a6d8",
+"2026-12-29"
+],
+"livres/les-liaisons-dangereuses-choderlos-de-laclos/resume-par-chapitre.html": [
+"68a5080a4b1ca677",
+"2026-12-29"
+],
+"livres/les-liaisons-dangereuses-choderlos-de-laclos/resume.html": [
+"932177ed1c490bea",
+"2026-12-29"
+],
+"livres/les-liaisons-dangereuses-choderlos-de-laclos/themes-et-analyse.html": [
+"bf9396390a96cb9e",
 "2026-12-29"
 ],
 "livres/les-maitres-dautrefois-eugene-fromentin.html": [
@@ -6160,11 +6276,11 @@
 "2026-12-29"
 ],
 "livres/les-maitres-mosaistes-george-sand.html": [
-"37a394a078da5ad2",
+"e3004353d8c5b9c6",
 "2026-12-29"
 ],
 "livres/les-maitres-sonneurs-george-sand.html": [
-"7f42a11a84871940",
+"216d0e0f548bb3da",
 "2026-12-29"
 ],
 "livres/les-maladies-de-la-volonte-theodule-ribot.html": [
@@ -6172,7 +6288,7 @@
 "2026-12-29"
 ],
 "livres/les-malheurs-de-sophie-comtesse-de-segur.html": [
-"5a1fc42ac076c3e2",
+"54f897fdd02b3fda",
 "2026-12-29"
 ],
 "livres/les-malheurs-de-sophie-comtesse-de-segur/lire-en-ligne.html": [
@@ -6184,15 +6300,15 @@
 "2026-12-29"
 ],
 "livres/les-mille-et-un-fantomes-alexandre-dumas.html": [
-"e8b42da2d80247c8",
+"97fa121895750232",
 "2026-12-29"
 ],
 "livres/les-mille-et-une-nuits-antoine-galland-traduction.html": [
-"224b49d27d8ff056",
+"654d9097cf24afff",
 "2026-12-29"
 ],
 "livres/les-miserables-victor-hugo.html": [
-"040a5bc44812224d",
+"f9d99a9cd271f4dd",
 "2026-12-29"
 ],
 "livres/les-morticoles-leon-daudet.html": [
@@ -6204,7 +6320,7 @@
 "2026-12-29"
 ],
 "livres/les-navigateurs-de-linfini-j-h-rosny-aine.html": [
-"1d208ffc8003f3d2",
+"a76e66b7375c73b9",
 "2026-12-29"
 ],
 "livres/les-nourritures-terrestres-andre-gide.html": [
@@ -6212,7 +6328,7 @@
 "2026-12-29"
 ],
 "livres/les-opinions-de-m-jerome-coignard-anatole-france.html": [
-"1156a839d26c38f8",
+"132d6a93d54a47d0",
 "2026-12-29"
 ],
 "livres/les-opinions-et-les-croyances-gustave-le-bon.html": [
@@ -6220,23 +6336,23 @@
 "2026-12-29"
 ],
 "livres/les-paradis-artificiels-charles-baudelaire.html": [
-"aafe03969de7d72a",
+"98202339043094f9",
 "2026-12-29"
 ],
 "livres/les-paradoxes-du-seigneur-de-malestroit-jean-de-malestroit.html": [
-"5e1cae9cafed319e",
+"8c939596f2ce8ade",
 "2026-12-29"
 ],
 "livres/les-pardaillan-michel-zevaco.html": [
-"ca3190c749793bee",
+"4e95ae8340ca3c05",
 "2026-12-29"
 ],
 "livres/les-peintres-cubistes-guillaume-apollinaire.html": [
-"89b1b7ce1c180f3a",
+"82322e793451bbe5",
 "2026-12-29"
 ],
 "livres/les-petites-filles-modeles-comtesse-de-segur.html": [
-"8efbddd46ccdc622",
+"d668f0f47330c5c4",
 "2026-12-29"
 ],
 "livres/les-plaisirs-et-les-jours-marcel-proust.html": [
@@ -6256,7 +6372,7 @@
 "2026-12-29"
 ],
 "livres/les-quarante-cinq-alexandre-dumas.html": [
-"293635c854186441",
+"88e0bc78a2222a6a",
 "2026-12-29"
 ],
 "livres/les-quatre-livres-confucius-et-mencius.html": [
@@ -6280,7 +6396,7 @@
 "2026-12-29"
 ],
 "livres/les-romans-de-la-table-ronde-paulin-paris.html": [
-"b5590c3e21ca41e8",
+"070723cf7eaadccb",
 "2026-12-29"
 ],
 "livres/les-ruines-de-paris-en-4908-alfred-franklin.html": [
@@ -6296,15 +6412,15 @@
 "2026-12-29"
 ],
 "livres/les-travailleurs-de-la-mer-victor-hugo.html": [
-"66f8c48cb907e1f1",
+"97491e73d6a1ec95",
 "2026-12-29"
 ],
 "livres/les-tribulations-dun-chinois-en-chine-jules-verne.html": [
-"aad88512c2ee534d",
+"461256e8b2acef09",
 "2026-12-29"
 ],
 "livres/les-trois-mousquetaires-alexandre-dumas.html": [
-"68df77b844221039",
+"58a3c98c4798fefe",
 "2026-12-29"
 ],
 "livres/les-trois-mousquetaires-alexandre-dumas/lire-en-ligne.html": [
@@ -6320,11 +6436,11 @@
 "2026-12-29"
 ],
 "livres/les-vacances-comtesse-de-segur.html": [
-"2ee72d4275bf59b0",
+"93c1c268310a75cd",
 "2026-12-29"
 ],
 "livres/les-veillees-du-chauffeur-tristan-bernard.html": [
-"f4e57780e49c0889",
+"aa4828a1d68e947e",
 "2026-12-29"
 ],
 "livres/les-vignes-du-seigneur-charles-monselet.html": [
@@ -6332,11 +6448,11 @@
 "2026-12-29"
 ],
 "livres/les-voyages-de-milord-ceton-dans-les-sept-planetes-marie-anne-de-roumier-robert.html": [
-"67a54e4d2e30cd6a",
+"f77e48ef0c676230",
 "2026-12-29"
 ],
 "livres/les-xipehuz-j-h-rosny-aine.html": [
-"3d60601efe3c170c",
+"2f63ec4fbb1591d2",
 "2026-12-29"
 ],
 "livres/les-xipehuz-j-h-rosny-aine/livre-audio.html": [
@@ -6348,7 +6464,7 @@
 "2026-12-29"
 ],
 "livres/letonnante-aventure-de-la-mission-barsac-jules-verne.html": [
-"69b7be65a269a9bb",
+"d9c5a4e11120c46d",
 "2026-12-29"
 ],
 "livres/letrange-cas-du-docteur-jekyll-et-de-m-hyde-robert-louis-stevenson.html": [
@@ -6356,11 +6472,11 @@
 "2026-12-29"
 ],
 "livres/lettres-de-mon-moulin-alphonse-daudet.html": [
-"d2c41acc063fd240",
+"00f139d117dbca73",
 "2026-12-29"
 ],
 "livres/lettres-persanes-montesquieu.html": [
-"9303ae9b7b554776",
+"d22c07fb7a6d42a8",
 "2026-12-29"
 ],
 "livres/lettres-philosophiques-voltaire.html": [
@@ -6368,7 +6484,7 @@
 "2026-12-29"
 ],
 "livres/leve-future-auguste-de-villiers-de-lisle-adam.html": [
-"68379256a36d3d11",
+"e0e3064f6771a51e",
 "2026-12-29"
 ],
 "livres/levolution-creatrice-henri-bergson.html": [
@@ -6380,11 +6496,11 @@
 "2026-12-29"
 ],
 "livres/lheresiarque-et-cie-guillaume-apollinaire.html": [
-"aa171eea56c40e15",
+"b233982b6bf427c5",
 "2026-12-29"
 ],
 "livres/lhomme-a-loreille-cassee-edmond-about.html": [
-"c84ae4e6c02af469",
+"9a12e7bdf357aa7b",
 "2026-12-29"
 ],
 "livres/lhomme-de-cour-baltasar-gracian.html": [
@@ -6408,19 +6524,19 @@
 "2026-12-29"
 ],
 "livres/lhomme-truque-maurice-renard.html": [
-"cd5a68b65ab74d21",
+"3e10c2662f341bcc",
 "2026-12-29"
 ],
 "livres/lhonneur-du-nom-emile-gaboriau.html": [
-"25553cb4f277cbad",
+"940bc4f3ac4fe55d",
 "2026-12-29"
 ],
 "livres/lhotel-hante-wilkie-collins.html": [
-"169b63eb4b908cb3",
+"53259952f38c00e6",
 "2026-12-29"
 ],
 "livres/life-of-p-t-barnum-p-t-barnum.html": [
-"134a4e434fb39bc7",
+"18a846e1ea31a920",
 "2026-12-29"
 ],
 "livres/lile-a-helice-jules-verne.html": [
@@ -6428,7 +6544,7 @@
 "2026-12-29"
 ],
 "livres/lile-au-tresor-robert-louis-stevenson.html": [
-"841d47294936d299",
+"2af45392174ab667",
 "2026-12-29"
 ],
 "livres/lile-au-tresor-robert-louis-stevenson/lire-en-ligne.html": [
@@ -6448,11 +6564,11 @@
 "2026-12-29"
 ],
 "livres/lile-mysterieuse-jules-verne.html": [
-"d658081051edbe6d",
+"54ee3c6e85b8bb93",
 "2026-12-29"
 ],
 "livres/liliade-homere.html": [
-"b71fc6a841fd83f4",
+"287ed3bbc6cbb849",
 "2026-12-29"
 ],
 "livres/limitation-de-jesus-christ-thomas-a-kempis.html": [
@@ -6464,11 +6580,11 @@
 "2026-12-29"
 ],
 "livres/lincoln-the-unknown-dale-carnegie.html": [
-"41f696b5c251295d",
+"3f5f529ae64464d4",
 "2026-12-29"
 ],
 "livres/lingenu-voltaire.html": [
-"ed1084def470a37d",
+"86fd144ffcc317e2",
 "2026-12-29"
 ],
 "livres/lingenue-libertine-colette.html": [
@@ -6476,7 +6592,7 @@
 "2026-12-29"
 ],
 "livres/lintelligence-des-fleurs-maurice-maeterlinck.html": [
-"41adb7bccf55f83f",
+"81a802a8160018ef",
 "2026-12-29"
 ],
 "livres/livres-audio.html": [
@@ -6484,27 +6600,27 @@
 "2026-12-29"
 ],
 "livres/lodyssee-homere.html": [
-"ed650ce84881d9c3",
+"0e95dad8f320b4af",
 "2026-12-29"
 ],
 "livres/lois-psychologiques-de-levolution-des-peuples-gustave-le-bon.html": [
-"8d62b5a0585bd001",
+"29ff351fe6a38229",
 "2026-12-29"
 ],
 "livres/loiseau-bleu-madame-daulnoy-marie-catherine-daulnoy.html": [
-"2ef6a10182c91c20",
+"5e801d98ab81beb6",
 "2026-12-29"
 ],
 "livres/loiseau-jules-michelet.html": [
-"b458d7dc56a9b165",
+"88401c87156dc50e",
 "2026-12-29"
 ],
 "livres/lokis-prosper-merimee.html": [
-"631de0eb76a06fff",
+"75955720e148a927",
 "2026-12-29"
 ],
 "livres/lorenzaccio-alfred-de-musset.html": [
-"a0f66f57a7797106",
+"daf5f1dbaed63240",
 "2026-12-29"
 ],
 "livres/lorenzaccio-alfred-de-musset/lire-en-ligne.html": [
@@ -6512,15 +6628,15 @@
 "2026-12-29"
 ],
 "livres/lucien-leuwen-stendhal.html": [
-"b12048dccd98e474",
+"e77f3ad7d00bf2a1",
 "2026-12-29"
 ],
 "livres/lutopie-thomas-more.html": [
-"670c5b2d04fae694",
+"8c56337355d07f34",
 "2026-12-29"
 ],
 "livres/luvre-emile-zola.html": [
-"83cf572966840871",
+"bbd09e17f75bbfc3",
 "2026-12-29"
 ],
 "livres/ma-confession-leon-tolstoi.html": [
@@ -6528,11 +6644,11 @@
 "2026-12-29"
 ],
 "livres/ma-cuisine-auguste-escoffier.html": [
-"3c56f0b83cd7476f",
+"1322bcab2cd9a007",
 "2026-12-29"
 ],
 "livres/macbeth-william-shakespeare.html": [
-"65c9c49ee08952bd",
+"439eada1bd992ef7",
 "2026-12-29"
 ],
 "livres/macbeth-william-shakespeare/citations.html": [
@@ -6576,7 +6692,7 @@
 "2026-12-29"
 ],
 "livres/macbeth-william-shakespeare/resume-par-chapitre.html": [
-"432203a72ae28eba",
+"484cb3ce4821ad45",
 "2026-12-29"
 ],
 "livres/macbeth-william-shakespeare/resume.html": [
@@ -6588,7 +6704,7 @@
 "2026-12-29"
 ],
 "livres/madame-bovary-gustave-flaubert.html": [
-"dc5eb052e985d310",
+"0c867a4387c14fa1",
 "2026-12-29"
 ],
 "livres/madame-bovary-gustave-flaubert/citations.html": [
@@ -6632,7 +6748,7 @@
 "2026-12-29"
 ],
 "livres/madame-bovary-gustave-flaubert/resume-par-chapitre.html": [
-"b1cf32df364d0ab8",
+"c58f0d564b639207",
 "2026-12-29"
 ],
 "livres/madame-bovary-gustave-flaubert/resume.html": [
@@ -6644,7 +6760,7 @@
 "2026-12-29"
 ],
 "livres/madame-chrysantheme-pierre-loti.html": [
-"8a0b2a08e9ca6559",
+"803d7b483f84a652",
 "2026-12-29"
 ],
 "livres/madame-therese-erckmann-chatrian.html": [
@@ -6656,11 +6772,11 @@
 "2026-12-29"
 ],
 "livres/mademoiselle-de-maupin-theophile-gautier.html": [
-"053bc1e896213e74",
+"0cd80324c656612f",
 "2026-12-29"
 ],
 "livres/mademoiselle-fifi-guy-de-maupassant.html": [
-"8fc14abc3223e998",
+"e3334efeea76c4e3",
 "2026-12-29"
 ],
 "livres/mahatma-gandhi-romain-rolland.html": [
@@ -6680,15 +6796,15 @@
 "2026-12-29"
 ],
 "livres/manon-lescaut-abbe-prevost.html": [
-"58022f0171f95bc1",
+"cf8ef26bf5f7130d",
 "2026-12-29"
 ],
 "livres/manuel-de-la-politesse-des-usages-du-monde-et-du-savoir-vivre-madame-j-j-lambert.html": [
-"ed961d664fa96865",
+"4b1350fc54fc3e49",
 "2026-12-29"
 ],
 "livres/manuel-epictete.html": [
-"8af683fc3d48da5c",
+"283138d55bc5732d",
 "2026-12-29"
 ],
 "livres/maria-chapdelaine-louis-hemon.html": [
@@ -6708,7 +6824,7 @@
 "2026-12-29"
 ],
 "livres/maximes-francois-de-la-rochefoucauld.html": [
-"9375fe490f10914a",
+"f49c637eebfa0cda",
 "2026-12-29"
 ],
 "livres/meditations-metaphysiques-rene-descartes.html": [
@@ -6728,7 +6844,7 @@
 "2026-12-29"
 ],
 "livres/memoires-dun-ane-comtesse-de-segur.html": [
-"3c486ed631ceb566",
+"80dcd97aa923b60b",
 "2026-12-29"
 ],
 "livres/memoires-dun-cambrioleur-retire-des-affaires-arnould-galopin.html": [
@@ -6736,7 +6852,7 @@
 "2026-12-29"
 ],
 "livres/memoires-dun-jeune-homme-range-tristan-bernard.html": [
-"ccc3667bc2be8eb2",
+"632699fae7b69029",
 "2026-12-29"
 ],
 "livres/memoires-hector-berlioz.html": [
@@ -6748,11 +6864,11 @@
 "2026-12-29"
 ],
 "livres/michel-strogoff-jules-verne.html": [
-"82b02d80fecbc255",
+"87e085891077626f",
 "2026-12-29"
 ],
 "livres/micromegas-voltaire.html": [
-"24d7d844dcc6c103",
+"5b4eccda971ec4ac",
 "2026-12-29"
 ],
 "livres/micromegas-voltaire/livre-audio.html": [
@@ -6760,7 +6876,7 @@
 "2026-12-29"
 ],
 "livres/miss-rovel-victor-cherbuliez.html": [
-"7c695ae22e63ca14",
+"545659012c894330",
 "2026-12-29"
 ],
 "livres/mistress-branican-jules-verne.html": [
@@ -6772,11 +6888,11 @@
 "2026-12-29"
 ],
 "livres/mon-oncle-et-mon-cure-jean-de-la-brete.html": [
-"1a7cadc30e998ba9",
+"16eee5809e82e5dc",
 "2026-12-29"
 ],
 "livres/monsieur-de-phocas-jean-lorrain.html": [
-"e427f5e9f3adb8de",
+"e032e0298bdd3f96",
 "2026-12-29"
 ],
 "livres/monsieur-lecoq-emile-gaboriau.html": [
@@ -6784,7 +6900,7 @@
 "2026-12-29"
 ],
 "livres/monsieur-venus-rachilde.html": [
-"9655a7021e49fe56",
+"2c84906fb0c5cc44",
 "2026-12-29"
 ],
 "livres/moyens-infaillibles-de-devenir-riche-antoine-de-nossy.html": [
@@ -6796,15 +6912,15 @@
 "2026-12-29"
 ],
 "livres/musiciens-dautrefois-romain-rolland.html": [
-"cbc483d8830b4d44",
+"9ce2075e473dbe29",
 "2026-12-29"
 ],
 "livres/my-life-and-work-henry-ford-avec-samuel-crowther.html": [
-"b6aa4db260b4b7b0",
+"02146ccbf8237ae6",
 "2026-12-29"
 ],
 "livres/nana-emile-zola.html": [
-"f83f1ccf5f35b985",
+"9b374c31642cde18",
 "2026-12-29"
 ],
 "livres/nana-emile-zola/lire-en-ligne.html": [
@@ -6816,19 +6932,19 @@
 "2026-12-29"
 ],
 "livres/napoleons-maxims-of-war-napoleon-ier.html": [
-"e0bb6ffaaf9f9552",
+"6b819c2df2c612aa",
 "2026-12-29"
 ],
 "livres/noa-noa-paul-gauguin.html": [
-"77e3b5f1a25bdf24",
+"f0153b70c8e592e9",
 "2026-12-29"
 ],
 "livres/nord-contre-sud-jules-verne.html": [
-"acf18d73fde4183b",
+"83172a85baa44681",
 "2026-12-29"
 ],
 "livres/notes-dune-mere-louise-dalq.html": [
-"a4743667e38e3fa3",
+"1f2794caa7fb8858",
 "2026-12-29"
 ],
 "livres/notes-on-nursing-florence-nightingale.html": [
@@ -6836,7 +6952,7 @@
 "2026-12-29"
 ],
 "livres/notre-dame-de-paris-victor-hugo.html": [
-"cf9861cf00aab5d3",
+"ae2528642c5363f7",
 "2026-12-29"
 ],
 "livres/notre-dame-de-paris-victor-hugo/lire-en-ligne.html": [
@@ -6844,7 +6960,7 @@
 "2026-12-29"
 ],
 "livres/nouveaux-contes-cruels-villiers-de-lisle-adam.html": [
-"c0a74ccf719080fb",
+"96ca591d1de5adb3",
 "2026-12-29"
 ],
 "livres/nouveaux-contes-de-fees-comtesse-de-segur.html": [
@@ -6852,11 +6968,11 @@
 "2026-12-29"
 ],
 "livres/nouveaux-souvenirs-entomologiques-jean-henri-fabre.html": [
-"ed3f918704c58290",
+"ccb8139c104b169d",
 "2026-12-29"
 ],
 "livres/nouvelles-histoires-extraordinaires-edgar-allan-poe.html": [
-"3cb95266e5b62af4",
+"980f4376cb67454b",
 "2026-12-29"
 ],
 "livres/numa-roumestan-alphonse-daudet.html": [
@@ -6864,11 +6980,11 @@
 "2026-12-29"
 ],
 "livres/nymphee-j-h-rosny-aine-et-j-h-rosny-jeune.html": [
-"08e4781f384e87f0",
+"d332233a7973de55",
 "2026-12-29"
 ],
 "livres/oliver-twist-charles-dickens.html": [
-"ab175adc9f79b27d",
+"0dfe90c4a402d867",
 "2026-12-29"
 ],
 "livres/oliver-twist-charles-dickens/lire-en-ligne.html": [
@@ -6876,7 +6992,7 @@
 "2026-12-29"
 ],
 "livres/on-ne-badine-pas-avec-lamour-alfred-de-musset.html": [
-"469a6e16e900b2ae",
+"db4ecd5242de4b1c",
 "2026-12-29"
 ],
 "livres/on-ne-badine-pas-avec-lamour-alfred-de-musset/citations.html": [
@@ -6916,7 +7032,7 @@
 "2026-12-29"
 ],
 "livres/on-ne-badine-pas-avec-lamour-alfred-de-musset/resume-par-chapitre.html": [
-"50225d6cb2cbc2cf",
+"0db4ffee26a734c3",
 "2026-12-29"
 ],
 "livres/on-ne-badine-pas-avec-lamour-alfred-de-musset/resume.html": [
@@ -6940,7 +7056,7 @@
 "2026-12-29"
 ],
 "livres/orgueil-et-prejuges-jane-austen.html": [
-"88b8acd0457a0924",
+"5de114690120cffb",
 "2026-12-29"
 ],
 "livres/orgueil-et-prejuges-jane-austen/lire-en-ligne.html": [
@@ -6948,7 +7064,7 @@
 "2026-12-29"
 ],
 "livres/othello-william-shakespeare.html": [
-"22e8bdedc450f89e",
+"ef3784170c2f1f06",
 "2026-12-29"
 ],
 "livres/par-dela-le-bien-et-le-mal-friedrich-nietzsche.html": [
@@ -6956,7 +7072,7 @@
 "2026-12-29"
 ],
 "livres/par-les-champs-et-par-les-greves-gustave-flaubert.html": [
-"06daa8d467124f0d",
+"62ef542162f4d81f",
 "2026-12-29"
 ],
 "livres/parler-en-public-banque-royale-du-canada.html": [
@@ -6972,11 +7088,11 @@
 "2026-12-29"
 ],
 "livres/pastiches-et-melanges-marcel-proust.html": [
-"6c06cedee5b60f93",
+"00c75ebe210ecbab",
 "2026-12-29"
 ],
 "livres/paul-et-virginie-bernardin-de-saint-pierre.html": [
-"be96d95141161a40",
+"bb2571edb5dd4f61",
 "2026-12-29"
 ],
 "livres/paula-monti-eugene-sue.html": [
@@ -6984,7 +7100,7 @@
 "2026-12-29"
 ],
 "livres/pauvre-blaise-comtesse-de-segur.html": [
-"32f4db70553bca9f",
+"e443da54f1464f99",
 "2026-12-29"
 ],
 "livres/pecheur-dislande-pierre-loti.html": [
@@ -6992,7 +7108,7 @@
 "2026-12-29"
 ],
 "livres/pensees-blaise-pascal.html": [
-"fb508ad8d84f0ab6",
+"4730da012a4c9b9f",
 "2026-12-29"
 ],
 "livres/pensees-maximes-et-fragments-arthur-schopenhauer.html": [
@@ -7000,7 +7116,7 @@
 "2026-12-29"
 ],
 "livres/pensees-pour-moi-meme-marc-aurele.html": [
-"d7dcde41ffad5c15",
+"7c83694fa0f083c8",
 "2026-12-29"
 ],
 "livres/pensees-pour-moi-meme-marc-aurele/livre-audio.html": [
@@ -7016,11 +7132,11 @@
 "2026-12-29"
 ],
 "livres/phedon-platon.html": [
-"088a139ae641648b",
+"3ddcb0f5d6c08d25",
 "2026-12-29"
 ],
 "livres/phedre-jean-racine.html": [
-"98443dbbaf419b10",
+"64b9f153be3af055",
 "2026-12-29"
 ],
 "livres/phedre-jean-racine/citations.html": [
@@ -7064,7 +7180,7 @@
 "2026-12-29"
 ],
 "livres/phedre-jean-racine/resume-par-chapitre.html": [
-"f036ca9a39f5781f",
+"e936345ab1684c71",
 "2026-12-29"
 ],
 "livres/phedre-jean-racine/resume.html": [
@@ -7084,7 +7200,7 @@
 "2026-12-29"
 ],
 "livres/pierre-et-jean-guy-de-maupassant.html": [
-"b33b37c33f0e8788",
+"697c8d74b2ccaf7a",
 "2026-12-29"
 ],
 "livres/pierre-et-jean-guy-de-maupassant/citations.html": [
@@ -7128,7 +7244,7 @@
 "2026-12-29"
 ],
 "livres/pierre-et-jean-guy-de-maupassant/resume-par-chapitre.html": [
-"b24bff92fa9a64c7",
+"626de15fc9c93e72",
 "2026-12-29"
 ],
 "livres/pierre-et-jean-guy-de-maupassant/resume.html": [
@@ -7144,7 +7260,7 @@
 "2026-12-29"
 ],
 "livres/poil-de-carotte-jules-renard.html": [
-"5754ccbbbab07a98",
+"819d2595d263d8ff",
 "2026-12-29"
 ],
 "livres/poil-de-carotte-jules-renard/lire-en-ligne.html": [
@@ -7152,7 +7268,7 @@
 "2026-12-29"
 ],
 "livres/point-de-lendemain-vivant-denon.html": [
-"5249c707dc63d2a7",
+"78ea1cfaa17be4b4",
 "2026-12-29"
 ],
 "livres/political-arithmetick-william-petty.html": [
@@ -7160,7 +7276,7 @@
 "2026-12-29"
 ],
 "livres/polyeucte-pierre-corneille.html": [
-"24dd072f9e7863d1",
+"1c6ff4d93adddb9a",
 "2026-12-29"
 ],
 "livres/port-tarascon-alphonse-daudet.html": [
@@ -7168,7 +7284,7 @@
 "2026-12-29"
 ],
 "livres/pot-bouille-emile-zola.html": [
-"4659a38701361795",
+"6443701d2c6136f8",
 "2026-12-29"
 ],
 "livres/pot-bouille-emile-zola/citations.html": [
@@ -7208,7 +7324,7 @@
 "2026-12-29"
 ],
 "livres/pot-bouille-emile-zola/resume-par-chapitre.html": [
-"ba9142410fbec83f",
+"fd8c50d0bda8ee86",
 "2026-12-29"
 ],
 "livres/pot-bouille-emile-zola/resume.html": [
@@ -7228,7 +7344,7 @@
 "2026-12-29"
 ],
 "livres/pretextes-andre-gide.html": [
-"b4b55d414bbdf354",
+"caa7493a86714580",
 "2026-12-29"
 ],
 "livres/principes-de-la-philosophie-de-lhistoire-giambattista-vico.html": [
@@ -7280,7 +7396,7 @@
 "2026-12-29"
 ],
 "livres/reflexions-sur-la-formation-et-la-distribution-des-richesses-anne-robert-jacques-turgot.html": [
-"779df60d3ca98ddc",
+"3b0cbccc15815580",
 "2026-12-29"
 ],
 "livres/restaurateurs-et-restaures-eugene-chavette.html": [
@@ -7300,19 +7416,19 @@
 "2026-12-29"
 ],
 "livres/roland-furieux-larioste.html": [
-"0fb81628c58fdd35",
+"36f4fb50d05b668e",
 "2026-12-29"
 ],
 "livres/romain-kalbris-hector-malot.html": [
-"c6ffb3a440d99537",
+"5bd67c1370755cd7",
 "2026-12-29"
 ],
 "livres/rome-naples-et-florence-stendhal.html": [
-"0c6086c1e445989d",
+"6c042c1de1a65857",
 "2026-12-29"
 ],
 "livres/romeo-et-juliette-william-shakespeare.html": [
-"6a44e3352f051552",
+"0ca1833a27ff7224",
 "2026-12-29"
 ],
 "livres/romeo-et-juliette-william-shakespeare/citations.html": [
@@ -7356,7 +7472,7 @@
 "2026-12-29"
 ],
 "livres/romeo-et-juliette-william-shakespeare/resume-par-chapitre.html": [
-"161a9b16f2dddc9e",
+"dbe9fe9f72d5ba1b",
 "2026-12-29"
 ],
 "livres/romeo-et-juliette-william-shakespeare/resume.html": [
@@ -7372,7 +7488,7 @@
 "2026-12-29"
 ],
 "livres/ruy-blas-victor-hugo.html": [
-"7bb0290ee3084d5a",
+"d48fcd4e3e2c23df",
 "2026-12-29"
 ],
 "livres/ruy-blas-victor-hugo/citations.html": [
@@ -7416,7 +7532,7 @@
 "2026-12-29"
 ],
 "livres/ruy-blas-victor-hugo/resume-par-chapitre.html": [
-"1287d74b5106d881",
+"dce333c9ed02c8c7",
 "2026-12-29"
 ],
 "livres/ruy-blas-victor-hugo/resume.html": [
@@ -7432,15 +7548,15 @@
 "2026-12-29"
 ],
 "livres/salammbo-gustave-flaubert.html": [
-"5924462dc8d6876b",
+"562ca42cf440d478",
 "2026-12-29"
 ],
 "livres/sans-dessus-dessous-jules-verne.html": [
-"ca23f34decd0086d",
+"4e196467416af912",
 "2026-12-29"
 ],
 "livres/sans-famille-hector-malot.html": [
-"ce7859144a26d0b1",
+"f3b3158d336b3a9a",
 "2026-12-29"
 ],
 "livres/sapho-alphonse-daudet.html": [
@@ -7452,11 +7568,11 @@
 "2026-12-29"
 ],
 "livres/scenes-de-la-vie-de-boheme-henri-murger.html": [
-"8400f73a788a6f77",
+"4be77e716553f2d9",
 "2026-12-29"
 ],
 "livres/scientific-advertising-claude-c-hopkins.html": [
-"009282da0fc78836",
+"2ec6d22e6a798b3d",
 "2026-12-29"
 ],
 "livres/servitude-et-grandeur-militaires-alfred-de-vigny.html": [
@@ -7468,15 +7584,15 @@
 "2026-12-29"
 ],
 "livres/smarra-ou-les-demons-de-la-nuit-charles-nodier.html": [
-"d81fc02c8387139f",
+"5ee51ed588ba095a",
 "2026-12-29"
 ],
 "livres/son-excellence-eugene-rougon-emile-zola.html": [
-"149ca57ed8c0450a",
+"e78867df6c65e961",
 "2026-12-29"
 ],
 "livres/sophismes-economiques-frederic-bastiat.html": [
-"3e791abd2f591fe9",
+"fe7a4e92e25a64ac",
 "2026-12-29"
 ],
 "livres/souvenirs-degotisme-stendhal.html": [
@@ -7492,7 +7608,7 @@
 "2026-12-29"
 ],
 "livres/souvenirs-entomologiques-jean-henri-fabre.html": [
-"58b75a93dd24ef4c",
+"424437cf9f870a41",
 "2026-12-29"
 ],
 "livres/souvenirs-militaires-de-1804-a-1814-duc-de-fezensac.html": [
@@ -7500,43 +7616,43 @@
 "2026-12-29"
 ],
 "livres/spirite-theophile-gautier.html": [
-"4f2ed0208c6dbad2",
+"e673bd29b7f58ef8",
 "2026-12-29"
 ],
 "livres/stello-alfred-de-vigny.html": [
-"f1b0b54b32e0c7b6",
+"dd34d3f3f7b95b74",
 "2026-12-29"
 ],
 "livres/supplement-au-voyage-de-bougainville-denis-diderot.html": [
-"3d7b9eff23c622e7",
+"4695b26a973d1bc6",
 "2026-12-29"
 ],
 "livres/sur-la-pierre-blanche-anatole-france.html": [
-"d93d3364659876cb",
+"cce3323652246199",
 "2026-12-29"
 ],
 "livres/sur-leau-guy-de-maupassant.html": [
-"de2d9a188e2eee30",
+"72f7b6e96ae7d723",
 "2026-12-29"
 ],
 "livres/tableau-economique-francois-quesnay.html": [
-"0e7a1ff6b6e1f47d",
+"2f40f90d8fa8dfa1",
 "2026-12-29"
 ],
 "livres/tao-te-king-lao-tseu.html": [
-"bb64f4e7b244ab41",
+"c9746af0123b5da4",
 "2026-12-29"
 ],
 "livres/tartarin-de-tarascon-alphonse-daudet.html": [
-"3cb5849241c39ea6",
+"3a64942848d2dfbd",
 "2026-12-29"
 ],
 "livres/tartarin-sur-les-alpes-alphonse-daudet.html": [
-"2b91548ae20ee7cb",
+"c0b543a24b0e0717",
 "2026-12-29"
 ],
 "livres/tartuffe-ou-limposteur-moliere.html": [
-"d788fdf394a7f107",
+"edb8833d79a47ab0",
 "2026-12-29"
 ],
 "livres/tartuffe-ou-limposteur-moliere/citations.html": [
@@ -7580,7 +7696,7 @@
 "2026-12-29"
 ],
 "livres/tartuffe-ou-limposteur-moliere/resume-par-chapitre.html": [
-"46a357791785407c",
+"382d6e658f57aac6",
 "2026-12-29"
 ],
 "livres/tartuffe-ou-limposteur-moliere/resume.html": [
@@ -7592,11 +7708,11 @@
 "2026-12-29"
 ],
 "livres/thais-anatole-france.html": [
-"8a422e613555cd22",
+"d16425ce244bc9b3",
 "2026-12-29"
 ],
 "livres/the-art-of-money-getting-p-t-barnum.html": [
-"60cb2c196644e65e",
+"ea7232f6cc68fc60",
 "2026-12-29"
 ],
 "livres/the-art-of-war-antoine-henri-de-jomini.html": [
@@ -7604,31 +7720,31 @@
 "2026-12-29"
 ],
 "livres/the-meditations-marc-aurele.html": [
-"2bba7e6968873c32",
+"ee002ad685398146",
 "2026-12-29"
 ],
 "livres/the-principles-of-scientific-management-frederick-winslow-taylor.html": [
-"99c03c44f1e30337",
+"d2f464ecaad9b431",
 "2026-12-29"
 ],
 "livres/the-theory-of-the-leisure-class-thorstein-veblen.html": [
-"b9c555ac3d18fb4d",
+"9dbbb238028bbb6e",
 "2026-12-29"
 ],
 "livres/the-way-to-wealth-poor-richard-benjamin-franklin.html": [
-"b3476dd0cbffe202",
+"f472fd84e56c00ec",
 "2026-12-29"
 ],
 "livres/the-way-to-wealth-poor-richard-benjamin-franklin/livre-audio.html": [
-"050b747c7fd95f2c",
+"09fda04c57e7002b",
 "2026-12-29"
 ],
 "livres/theorie-de-la-grande-guerre-carl-von-clausewitz.html": [
-"266b79ffe5ea02b6",
+"72f3f5d829e5cbbe",
 "2026-12-29"
 ],
 "livres/therese-raquin-emile-zola.html": [
-"af3e9bf7afeb6733",
+"e0e246001256c2b2",
 "2026-12-29"
 ],
 "livres/therese-raquin-emile-zola/citations.html": [
@@ -7684,15 +7800,15 @@
 "2026-12-29"
 ],
 "livres/traite-de-la-premiere-invention-des-monnaies-nicole-oresme.html": [
-"e653058bc503861f",
+"b9a15504f9303a66",
 "2026-12-29"
 ],
 "livres/traite-de-leducation-des-filles-fenelon.html": [
-"73dfe60e63aaa6c7",
+"eef1da64700e84ee",
 "2026-12-29"
 ],
 "livres/traite-deconomie-politique-jean-baptiste-say.html": [
-"808e88f463e5e012",
+"b1bd8bfbad345d15",
 "2026-12-29"
 ],
 "livres/traite-du-gouvernement-civil-john-locke.html": [
@@ -7700,7 +7816,7 @@
 "2026-12-29"
 ],
 "livres/traite-elementaire-de-chimie-antoine-lavoisier.html": [
-"701eed8cd495e11f",
+"845a0583ee1cbb60",
 "2026-12-29"
 ],
 "livres/traite-general-de-la-cuisine-maigre-auguste-helie.html": [
@@ -7708,35 +7824,35 @@
 "2026-12-29"
 ],
 "livres/traite-sur-la-tolerance-voltaire.html": [
-"bb15c150ce416a29",
+"e7074cafcd206b56",
 "2026-12-29"
 ],
 "livres/trois-contes-gustave-flaubert.html": [
-"c199e243087d3adb",
+"0232d27a61f7963b",
 "2026-12-29"
 ],
 "livres/trois-hommes-dans-un-bateau-jerome-k-jerome.html": [
-"fe90d1230338f94f",
+"e82f12a67d19efa2",
 "2026-12-29"
 ],
 "livres/ubu-roi-alfred-jarry.html": [
-"df387a195b196039",
+"fd1c15d4ee3d0ff1",
 "2026-12-29"
 ],
 "livres/un-autre-monde-j-h-rosny-aine.html": [
-"ed0033757b7c809c",
+"6fa0c6cadb993771",
 "2026-12-29"
 ],
 "livres/un-autre-monde-j-h-rosny-aine/livre-audio.html": [
-"5408fd579e6a24d6",
+"cfb24d7af805f42b",
 "2026-12-29"
 ],
 "livres/un-billet-de-loterie-jules-verne.html": [
-"c9d1381845146969",
+"e1e85d8c407fe49b",
 "2026-12-29"
 ],
 "livres/un-bon-petit-diable-comtesse-de-segur.html": [
-"6eaaffb677b8ec2c",
+"621172f5c3d837ca",
 "2026-12-29"
 ],
 "livres/un-capitaine-de-quinze-ans-jules-verne.html": [
@@ -7764,11 +7880,11 @@
 "2026-12-29"
 ],
 "livres/un-philosophe-sous-les-toits-emile-souvestre.html": [
-"410cc902046b314b",
+"9552d49f6f9d21f0",
 "2026-12-29"
 ],
 "livres/une-etude-en-rouge-arthur-conan-doyle.html": [
-"2e0ab31b06025b4f",
+"92329036992cb005",
 "2026-12-29"
 ],
 "livres/une-exploration-polaire-aux-ruines-de-paris-octave-beliard.html": [
@@ -7780,15 +7896,15 @@
 "2026-12-29"
 ],
 "livres/une-femme-dargent-hector-malot.html": [
-"7b0796bac85213ab",
+"0dad267e7f97343e",
 "2026-12-29"
 ],
 "livres/une-page-damour-emile-zola.html": [
-"8bd44b67b5ce8e02",
+"c06e4047e8b5e3d4",
 "2026-12-29"
 ],
 "livres/une-saison-en-enfer-arthur-rimbaud.html": [
-"995b9237c0ab769c",
+"a02bce427185938f",
 "2026-12-29"
 ],
 "livres/une-saison-en-enfer-arthur-rimbaud/livre-audio.html": [
@@ -7796,11 +7912,11 @@
 "2026-12-29"
 ],
 "livres/une-tenebreuse-affaire-honore-de-balzac.html": [
-"762e7852076f651e",
+"88a8907f1f453401",
 "2026-12-29"
 ],
 "livres/une-vie-guy-de-maupassant.html": [
-"60f6740282a50bca",
+"12cac225298287e6",
 "2026-12-29"
 ],
 "livres/une-vie-guy-de-maupassant/citations.html": [
@@ -7860,15 +7976,15 @@
 "2026-12-29"
 ],
 "livres/uranie-camille-flammarion.html": [
-"84b218c386292347",
+"afb63c9d9f30afa3",
 "2026-12-29"
 ],
 "livres/ursule-mirouet-honore-de-balzac.html": [
-"afa32baac4f50181",
+"e9ef8101564c3a59",
 "2026-12-29"
 ],
 "livres/vaillance-charles-wagner.html": [
-"9a5965faf4f49160",
+"00ee726a2cf0b5de",
 "2026-12-29"
 ],
 "livres/valentine-george-sand.html": [
@@ -7884,7 +8000,7 @@
 "2026-12-29"
 ],
 "livres/vie-de-beethoven-romain-rolland.html": [
-"04fe5e412f68478d",
+"27c8a047ed3af43e",
 "2026-12-29"
 ],
 "livres/vie-de-christophe-colomb-pierre-marie-joseph-de-bonnefoux.html": [
@@ -7908,11 +8024,11 @@
 "2026-12-29"
 ],
 "livres/vie-de-rance-francois-rene-de-chateaubriand.html": [
-"7b165c6287b3d85e",
+"def89647ab1f4e12",
 "2026-12-29"
 ],
 "livres/vie-de-tolstoi-romain-rolland.html": [
-"d974dc05e14a3c5a",
+"0437f50b60f8eace",
 "2026-12-29"
 ],
 "livres/vies-des-dames-galantes-brantome.html": [
@@ -7920,19 +8036,19 @@
 "2026-12-29"
 ],
 "livres/vies-imaginaires-marcel-schwob.html": [
-"b706141470c2ce8f",
+"a2885672d8eaf6c4",
 "2026-12-29"
 ],
 "livres/vingt-ans-apres-alexandre-dumas.html": [
-"9f9cd556b6adf61e",
+"a86436453e7c2de3",
 "2026-12-29"
 ],
 "livres/vingt-mille-lieues-sous-les-mers-jules-verne.html": [
-"f9b85ddc0e69ed03",
+"b10a4e1d833bc01e",
 "2026-12-29"
 ],
 "livres/voyage-au-centre-de-la-terre-jules-verne.html": [
-"9f76ee8a451d1d79",
+"dbff1ddf5e380d9c",
 "2026-12-29"
 ],
 "livres/voyage-au-centre-de-la-terre-jules-verne/lire-en-ligne.html": [
@@ -7944,7 +8060,7 @@
 "2026-12-29"
 ],
 "livres/voyage-autour-de-ma-chambre-xavier-de-maistre.html": [
-"c743fd26883c2f94",
+"d681b9863b71adbf",
 "2026-12-29"
 ],
 "livres/voyage-autour-du-monde-louis-antoine-de-bougainville.html": [
@@ -7952,23 +8068,23 @@
 "2026-12-29"
 ],
 "livres/voyage-aux-pyrenees-hippolyte-taine.html": [
-"210076cb4c333432",
+"fac1db18d374e174",
 "2026-12-29"
 ],
 "livres/voyage-en-espagne-theophile-gautier.html": [
-"e89d2bd628730405",
+"d8f8d8c1c3e8b9b9",
 "2026-12-29"
 ],
 "livres/voyage-en-orient-gerard-de-nerval.html": [
-"11f8852237102a71",
+"db287abe76e3ddc2",
 "2026-12-29"
 ],
 "livres/voyages-de-gulliver-jonathan-swift.html": [
-"c0a79faafcad4e90",
+"1c9ee18b4df1998d",
 "2026-12-29"
 ],
 "livres/voyages-et-aventures-du-capitaine-hatteras-jules-verne.html": [
-"22672307765d9a3d",
+"32000ad1fb47fefa",
 "2026-12-29"
 ],
 "livres/werther-johann-wolfgang-von-goethe.html": [
@@ -8308,7 +8424,7 @@
 "2026-12-29"
 ],
 "oeuvres/le-menteur-corneille/resume-par-chapitre.html": [
-"57e2196765726cc7",
+"00509b3d874e9e7f",
 "2026-12-29"
 ],
 "oeuvres/le-menteur-corneille/resume.html": [
@@ -8356,7 +8472,7 @@
 "2026-12-29"
 ],
 "oeuvres/lettres-d-une-peruvienne-graffigny/resume-par-chapitre.html": [
-"224458651950adbf",
+"0c9824607b6e8cad",
 "2026-12-29"
 ],
 "oeuvres/lettres-d-une-peruvienne-graffigny/resume.html": [
@@ -8368,7 +8484,7 @@
 "2026-12-29"
 ],
 "quiz-litterature.html": [
-"cf5f8929543a7617",
+"d836f5b6df57b560",
 "2026-12-29"
 ],
 "ressources-enseignants.html": [

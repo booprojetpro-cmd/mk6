@@ -16,6 +16,14 @@ MOTS_PAGE, MOTS_MIN_LECTURE, MOTS_MIN_ECOUTE = 250, 230, 150
 # Durées réelles des livres audio (minutes), relevées sur les mp3 publiés (voir index.html / commits).
 AUDIO_MIN = {149: 53, 535: 123, 312: 114, 487: 156, 73: 56, 811: 57, 544: 122, 809: 54, 418: 52, 469: 73, 334: 82, 5: 53, 46: 21, 822: 57, 80: 36, 646: 41, 359: 51, 341: 38, 365: 170, 616: 50, 607: 65, 316: 62, 367: 59, 310: 79, 528: 89, 606: 60, 478: 58, 292: 40}
 SECTION_SEULE = {316: "Discours de la servitude volontaire", 521: "Boule de Suif"}  # 316 : + introduction, Mémoire de 1562, lettre
+# Volumes dont le PDF est incomplet, doublé ou trop mêlé : aucun chiffre publié (relevé à la main le 29/12/2026).
+SANS_CHIFFRES = {27: "volume en double et chapitres manquants (XL à LV, XCVIII, XCIX)", 29: "chants V à VIII seulement, édition scolaire grec-français",
+                 68: "s'arrête à la fin du tome III", 45: "tome III seul", 34: "chapitres I à XVI seulement (premier fichier de deux)",
+                 619: "texte ancien et traduction en plusieurs versions", 333: "Maximes répétées dans plusieurs états, suivies d'autres textes"}
+# L'œuvre est suivie d'autres textes dans un fichier sans chapitres : on s'arrête à ce repère.
+FIN_OEUVRE = {101: r"ARS[EÈ]NE GUILLOT\s+2", 145: r"CHAPITRE PRÉLIMINAIRE\s+QUI RESUME"}
+# Première section sans titre qui est bien l'œuvre (et non une préface d'éditeur) : on la compte.
+DEBUT_COMPTE = {206, 243, 244, 254, 279, 303, 401, 447, 462, 507, 508, 525, 552, 572, 656, 657, 668, 671, 672, 675, 683, 685, 742, 744, 785, 807, 810, 811}
 EXCLUS = re.compile(r"^(\(début\)|notes?\b|note de l|préface de l.éditeur|introduction\b|avant-propos de l|notice|"
                     r"avertissement de l.éditeur|table\b|index\b|bibliographie|appendice|glossaire|errata|"
                     r"notes? du traducteur|vie de |essai sur la vie)", re.I)
@@ -50,7 +58,12 @@ def _cle(s):
     return re.sub(r"[^a-z]", "", "".join(c for c in s if not unicodedata.combining(c)))
 
 def corps(d):
-    ch = [c for c in d["chapitres"] if not EXCLUS.match(c["titre"].strip())]
+    i = d.get("id")
+    if i in FIN_OEUVRE:
+        c = d["chapitres"][-1]; m = re.search(FIN_OEUVRE[i], c["texte"])
+        if not m: raise SystemExit(f"donnees.py : repère de fin introuvable pour {i}")
+        return [{**c, "texte": c["texte"][:m.start()]}]
+    ch = [c for c in d["chapitres"] if not EXCLUS.match(c["titre"].strip()) or (i in DEBUT_COMPTE and c["titre"].startswith("(début)"))]
     if not ch or sum(len(c["texte"]) for c in ch) < 0.3 * len(d["texte"]): ch = d["chapitres"]
     # Volumes qui contiennent l'œuvre + d'autres textes : on ne compte que l'œuvre (liste vérifiée à la main).
     seul = SECTION_SEULE.get(d.get("id"))
@@ -82,6 +95,9 @@ def main():
         raw = open(os.path.join(CACHE, "textes", f"{i}.txt"), encoding="utf-8").read()
         pages_pdf = raw.count("\f") + 1
         densite = len(raw.split()) / pages_pdf
+        if i in SANS_CHIFFRES:
+            anomalies[i] = {"titre": b["title"], "pages_pdf": pages_pdf, "mots_extraits": n, "cause": SANS_CHIFFRES[i] + " (aucun chiffre publié)"}
+            continue
         if densite < 60 or n < 300:
             anomalies[i] = {"titre": b["title"], "pages_pdf": pages_pdf, "mots_extraits": len(raw.split()),
                             "cause": "PDF scanné sans texte (ou presque)" if densite < 60 else "texte trop court"}

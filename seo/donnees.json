@@ -1312,80 +1312,6 @@
 "langue": "fr",
 "source": "pdf-promet"
 },
-"27": {
-"mots": 577353,
-"pages": 2309,
-"lecture_min": 2510,
-"ecoute_min": 3849,
-"ecoute_reelle": false,
-"chapitres": 0,
-"phrases": 36385,
-"mots_par_phrase": 15.9,
-"indice": "Kandel-Moles",
-"lisibilite": 81,
-"niveau": "très facile",
-"vocabulaire_rare": [
-"ention",
-"omson",
-"moccole",
-"oresque",
-"brucine",
-"romaïque",
-"endit",
-"endez",
-"tavole",
-"moccoli",
-"échit",
-"derousse",
-"ectivement",
-"endaient",
-"parlez-m"
-],
-"noms": [
-[
-"Villefort",
-1351
-],
-[
-"Morrel",
-1192
-],
-[
-"Danglars",
-1117
-],
-[
-"Mais",
-1065
-],
-[
-"Oui",
-942
-],
-[
-"Valentine",
-929
-],
-[
-"Albert",
-926
-],
-[
-"Dantès",
-905
-],
-[
-"Vous",
-777
-],
-[
-"Franz",
-754
-]
-],
-"langue": "fr",
-"source": "pdf-tiers"
-},
 "28": {
 "mots": 115006,
 "pages": 460,
@@ -1455,80 +1381,6 @@
 [
 "Eudème",
 12
-]
-],
-"langue": "fr",
-"source": "pdf-tiers"
-},
-"29": {
-"mots": 80161,
-"pages": 321,
-"lecture_min": 349,
-"ecoute_min": 534,
-"ecoute_reelle": false,
-"chapitres": 0,
-"phrases": 3148,
-"mots_par_phrase": 25.5,
-"indice": "Kandel-Moles",
-"lisibilite": 73,
-"niveau": "facile",
-"vocabulaire_rare": [
-"dit-à",
-"yaïav",
-"jeune-fille",
-"à-son-tour",
-"yaîav",
-"très-patient",
-"aùxàp",
-"àvopwv",
-"aux-yeux-bleus",
-"yatav",
-"aux-beaux-cheveux",
-"meurtrier-d",
-"quelque-part",
-"xoûpr",
-"autre-part"
-],
-"noms": [
-[
-"Ulysse",
-225
-],
-[
-"Jupiter",
-84
-],
-[
-"Minerve",
-68
-],
-[
-"Alcinoûs",
-53
-],
-[
-"Calypso",
-47
-],
-[
-"Nausicaa",
-37
-],
-[
-"Démodocus",
-32
-],
-[
-"Neptune",
-28
-],
-[
-"Mars",
-28
-],
-[
-"Vulcain",
-27
 ]
 ],
 "langue": "fr",
@@ -1677,80 +1529,6 @@
 [
 "Poissons",
 18
-]
-],
-"langue": "fr",
-"source": "pdf-tiers"
-},
-"34": {
-"mots": 96348,
-"pages": 385,
-"lecture_min": 419,
-"ecoute_min": 642,
-"ecoute_reelle": false,
-"chapitres": 0,
-"phrases": 3215,
-"mots_par_phrase": 30.0,
-"indice": "Kandel-Moles",
-"lisibilite": 61,
-"niveau": "assez facile",
-"vocabulaire_rare": [
-"surhaussement",
-"approvision",
-"exportait",
-"circulants",
-"sionnement",
-"échangera",
-"exportera",
-"prohi",
-"middlemen",
-"nivelleront",
-"empirera",
-"dépenseraient",
-"salai",
-"renché",
-"bonifications"
-],
-"noms": [
-[
-"Angleterre",
-117
-],
-[
-"Smith",
-87
-],
-[
-"Ricardo",
-54
-],
-[
-"Adam",
-46
-],
-[
-"État",
-38
-],
-[
-"Portugal",
-38
-],
-[
-"Espagne",
-18
-],
-[
-"Hambourg",
-15
-],
-[
-"France",
-14
-],
-[
-"Europe",
-14
 ]
 ],
 "langue": "fr",
@@ -2192,146 +1970,6 @@
 [
 "Antoninus",
 11
-]
-],
-"langue": "en",
-"source": "pdf-tiers"
-},
-"45": {
-"mots": 101570,
-"pages": 406,
-"lecture_min": 442,
-"ecoute_min": 677,
-"ecoute_reelle": false,
-"chapitres": 0,
-"phrases": 5200,
-"mots_par_phrase": 19.5,
-"indice": "Kandel-Moles",
-"lisibilite": 72,
-"niveau": "facile",
-"vocabulaire_rare": [
-"reproductivement",
-"conside",
-"socie",
-"denre",
-"reproductives",
-"buable",
-"povir",
-"xxxij",
-"improduc",
-"sommateur",
-"oduit",
-"ductivement",
-"ussissent",
-"sommateurs",
-"tovites"
-],
-"noms": [
-[
-"France",
-90
-],
-[
-"Angleterre",
-71
-],
-[
-"Smith",
-29
-],
-[
-"Europe",
-26
-],
-[
-"Louis",
-19
-],
-[
-"Ricardo",
-15
-],
-[
-"Paris",
-14
-],
-[
-"Amérique",
-12
-],
-[
-"Evaluation",
-11
-],
-[
-"Chine",
-9
-]
-],
-"langue": "fr",
-"source": "pdf-tiers"
-},
-"46": {
-"mots": 18506,
-"pages": 74,
-"lecture_min": 80,
-"ecoute_min": 21,
-"ecoute_reelle": true,
-"chapitres": 0,
-"phrases": 850,
-"mots_par_phrase": 21.8,
-"indice": "Flesch",
-"lisibilite": 66,
-"niveau": "assez facile",
-"vocabulaire_rare": [
-"amerique",
-"bonliomme",
-"societe",
-"etats",
-"frugality",
-"pauvrete",
-"sifilet",
-"echecs",
-"lecons",
-"qiielque",
-"bonbomme",
-"vous-meme",
-"moi-meme",
-"almanack",
-"proverbs"
-],
-"noms": [
-[
-"Richard",
-67
-],
-[
-"Europe",
-12
-],
-[
-"Franklin",
-8
-],
-[
-"Passy",
-7
-],
-[
-"Auteuil",
-6
-],
-[
-"Fran",
-5
-],
-[
-"Dieu",
-5
-],
-[
-"Ies",
-5
 ]
 ],
 "langue": "en",
@@ -3577,80 +3215,6 @@
 [
 "Juliette",
 70
-]
-],
-"langue": "fr",
-"source": "pdf-tiers"
-},
-"68": {
-"mots": 109553,
-"pages": 438,
-"lecture_min": 476,
-"ecoute_min": 730,
-"ecoute_reelle": false,
-"chapitres": 0,
-"phrases": 10506,
-"mots_par_phrase": 10.4,
-"indice": "Kandel-Moles",
-"lisibilite": 88,
-"niveau": "très facile",
-"vocabulaire_rare": [
-"zague",
-"rolles",
-"capédébiou",
-"gardère",
-"sandiéou",
-"couquin",
-"sepoil",
-"cardasse",
-"gitanita",
-"pisloles",
-"eslafiers",
-"evers",
-"pelil",
-"bandouliers",
-"verny"
-],
-"noms": [
-[
-"Gonzague",
-389
-],
-[
-"Passepoil",
-224
-],
-[
-"Henri",
-215
-],
-[
-"Cocardasse",
-203
-],
-[
-"Lagardère",
-160
-],
-[
-"Peyrolles",
-157
-],
-[
-"Cruz",
-130
-],
-[
-"Vous",
-110
-],
-[
-"Dieu",
-101
-],
-[
-"Caylus",
-94
 ]
 ],
 "langue": "fr",
@@ -5137,16 +4701,16 @@
 "source": "pdf-tiers"
 },
 "101": {
-"mots": 74437,
-"pages": 298,
-"lecture_min": 324,
-"ecoute_min": 496,
+"mots": 23900,
+"pages": 96,
+"lecture_min": 104,
+"ecoute_min": 159,
 "ecoute_reelle": false,
 "chapitres": 0,
-"phrases": 5576,
-"mots_par_phrase": 13.3,
+"phrases": 1533,
+"mots_par_phrase": 15.6,
 "indice": "Kandel-Moles",
-"lisibilite": 87,
+"lisibilite": 85,
 "niveau": "très facile",
 "vocabulaire_rare": [
 "rommani",
@@ -5161,50 +4725,48 @@
 "payllo",
 "presidio",
 "braltar",
-"navarraise",
-"contmua",
-"niadame"
+"navarraise"
 ],
 "noms": [
 [
-"Piennes",
-118
-],
-[
-"Max",
-98
-],
-[
 "Carmen",
-86
+84
 ],
 [
-"Hermann",
-66
+"José",
+21
 ],
 [
-"Arsène",
-62
+"Garcia",
+18
 ],
 [
-"Dieu",
-62
+"Séville",
+15
+],
+[
+"Cordoue",
+14
+],
+[
+"Dancaïre",
+14
 ],
 [
 "Oui",
-38
+13
 ],
 [
-"Non",
-38
+"Gibraltar",
+13
 ],
 [
-"Khlestakof",
-35
+"Espagne",
+10
 ],
 [
-"Lisabeta",
-33
+"Antonio",
+9
 ]
 ],
 "langue": "fr",
@@ -6249,6 +5811,7 @@
 "auto-mitrailleuse",
 "olver",
 "bardement",
+"ficier",
 "enferme-le"
 ],
 "noms": [
@@ -7508,74 +7071,70 @@
 "source": "pdf-tiers"
 },
 "145": {
-"mots": 118711,
-"pages": 475,
-"lecture_min": 516,
-"ecoute_min": 791,
+"mots": 58708,
+"pages": 235,
+"lecture_min": 255,
+"ecoute_min": 391,
 "ecoute_reelle": false,
 "chapitres": 0,
-"phrases": 7476,
-"mots_par_phrase": 15.9,
+"phrases": 3356,
+"mots_par_phrase": 17.5,
 "indice": "Kandel-Moles",
 "lisibilite": 72,
 "niveau": "facile",
 "vocabulaire_rare": [
 "bicane",
-"jectile",
 "bushman",
-"brisantes",
+"jectile",
 "bar-rooms",
-"choll",
-"nomètre",
-"sélénographes",
-"jectoires",
-"chets",
-"rails-roads",
-"tarté",
-"sélénogra",
 "occultées",
-"lestons"
+"lestons",
+"très-brisante",
+"choll",
+"floridiens",
+"tliermomètre",
+"réfracteurs"
 ],
 "noms": [
 [
 "Barbicane",
-606
+234
 ],
 [
 "Lune",
-503
-],
-[
-"Michel",
-454
+185
 ],
 [
 "Ardan",
-297
+122
 ],
 [
-"Nicholl",
-226
+"Michel",
+104
 ],
 [
 "Gun-Club",
-107
+83
 ],
 [
-"Non",
-73
+"Nicholl",
+54
 ],
 [
 "Columbiad",
-72
+50
 ],
 [
-"Oui",
-70
+"Floride",
+38
 ],
 [
 "Page",
-67
+37
+],
+[
+"Vous",
+31
 ]
 ],
 "langue": "fr",
@@ -9767,9 +9326,7 @@
 "indice": "Kandel-Moles",
 "lisibilite": 98,
 "niveau": "très facile",
-"vocabulaire_rare": [
-"carolus"
-],
+"vocabulaire_rare": [],
 "noms": [
 [
 "Sol",
@@ -11303,16 +10860,16 @@
 "source": "pdf-promet"
 },
 "206": {
-"mots": 48647,
-"pages": 195,
-"lecture_min": 212,
-"ecoute_min": 324,
+"mots": 56929,
+"pages": 228,
+"lecture_min": 248,
+"ecoute_min": 380,
 "ecoute_reelle": false,
 "chapitres": 13,
-"phrases": 2820,
-"mots_par_phrase": 17.3,
+"phrases": 3362,
+"mots_par_phrase": 16.9,
 "indice": "Kandel-Moles",
-"lisibilite": 83,
+"lisibilite": 84,
 "niveau": "très facile",
 "vocabulaire_rare": [
 "mangouste",
@@ -11320,37 +10877,45 @@
 "keddah",
 "cobras",
 "tikki",
+"sambhur",
 "holluschickie",
 "lion-de-mer",
 "barrissements",
 "keddahs",
 "pilonnement",
+"dewanee",
 "veloux",
 "flétan",
-"lions-de-mer",
-"oiseau-tailleur",
-"rat-musqué"
+"lions-de-mer"
 ],
 "noms": [
 [
 "Mowgli",
-159
+211
+],
+[
+"Bagheera",
+125
 ],
 [
 "Nag",
 106
 ],
 [
+"Baloo",
+98
+],
+[
 "Rikki-tikki",
 87
 ],
 [
-"Baloo",
-86
+"Shere",
+84
 ],
 [
-"Bagheera",
-86
+"Khan",
+84
 ],
 [
 "Toomai",
@@ -11361,16 +10926,8 @@
 78
 ],
 [
-"Kala",
+"Akela",
 60
-],
-[
-"Kaa",
-57
-],
-[
-"Sea",
-45
 ]
 ],
 "langue": "fr",
@@ -13062,8 +12619,7 @@
 "bousin",
 "bibelotait",
 "lâcha-t-elle",
-"costières",
-"foutez-moi"
+"costières"
 ],
 "noms": [
 [
@@ -13133,11 +12689,11 @@
 "gecko",
 "vise-le",
 "verseuse",
-"translucidité",
 "smaragdines",
 "dévoratrices",
 "embryologist",
-"miouséum"
+"miouséum",
+"cedrèles"
 ],
 "noms": [
 [
@@ -13772,14 +13328,14 @@
 "source": "pdf-promet"
 },
 "243": {
-"mots": 136418,
-"pages": 546,
-"lecture_min": 593,
-"ecoute_min": 909,
+"mots": 165989,
+"pages": 664,
+"lecture_min": 722,
+"ecoute_min": 1107,
 "ecoute_reelle": false,
 "chapitres": 16,
-"phrases": 6592,
-"mots_par_phrase": 20.7,
+"phrases": 7965,
+"mots_par_phrase": 20.8,
 "indice": "Kandel-Moles",
 "lisibilite": 74,
 "niveau": "facile",
@@ -13788,6 +13344,9 @@
 "isiaques",
 "odelette",
 "pindariques",
+"dissertais",
+"recomposons",
+"consécrations",
 "papaws",
 "sérapéons",
 "préchantre",
@@ -13795,15 +13354,16 @@
 "feuilleton-roman",
 "oiselier",
 "prêtasses",
-"versifiées",
-"larronnerie",
-"drapier-chaussetier",
-"drapiers-chaussetiers"
+"versifiées"
 ],
 "noms": [
 [
 "Paris",
-104
+111
+],
+[
+"Dieu",
+85
 ],
 [
 "Toffel",
@@ -13811,7 +13371,7 @@
 ],
 [
 "Eustache",
-78
+79
 ],
 [
 "Sylvie",
@@ -13819,11 +13379,11 @@
 ],
 [
 "France",
-70
+71
 ],
 [
 "Bucquoy",
-68
+69
 ],
 [
 "Desroches",
@@ -13834,10 +13394,6 @@
 61
 ],
 [
-"Dieu",
-55
-],
-[
 "Ronsard",
 50
 ]
@@ -13846,13 +13402,13 @@
 "source": "pdf-promet"
 },
 "244": {
-"mots": 77751,
-"pages": 311,
-"lecture_min": 338,
-"ecoute_min": 518,
+"mots": 111556,
+"pages": 446,
+"lecture_min": 485,
+"ecoute_min": 744,
 "ecoute_reelle": false,
 "chapitres": 9,
-"phrases": 2539,
+"phrases": 3640,
 "mots_par_phrase": 30.6,
 "indice": "Kandel-Moles",
 "lisibilite": 62,
@@ -13860,24 +13416,28 @@
 "vocabulaire_rare": [
 "jettature",
 "fascino",
+"bournous",
 "facchini",
 "serre-papier",
+"sannyâsi",
 "hachichins",
+"pandits",
 "corricolo",
 "jettatori",
 "ghazel",
 "hachichin",
-"padron",
-"cream-lead",
-"pampilles",
-"forestiere",
-"aquatintes",
-"duettino"
+"ray-grass",
+"petillants",
+"mesmérique"
 ],
 "noms": [
 [
 "Paul",
-167
+169
+],
+[
+"Octave",
+155
 ],
 [
 "Alicia",
@@ -13892,6 +13452,14 @@
 78
 ],
 [
+"Vous",
+73
+],
+[
+"Cherbonneau",
+71
+],
+[
 "Octavien",
 66
 ],
@@ -13900,20 +13468,8 @@
 65
 ],
 [
-"Mahmoud-Ben-Ahmed",
-59
-],
-[
-"Vous",
-45
-],
-[
-"Naples",
-40
-],
-[
-"Pompeï",
-32
+"Olaf",
+64
 ]
 ],
 "langue": "fr",
@@ -14553,14 +14109,14 @@
 "source": "pdf-promet"
 },
 "254": {
-"mots": 86279,
-"pages": 345,
-"lecture_min": 375,
-"ecoute_min": 575,
+"mots": 92219,
+"pages": 369,
+"lecture_min": 401,
+"ecoute_min": 615,
 "ecoute_reelle": false,
 "chapitres": 9,
-"phrases": 6554,
-"mots_par_phrase": 13.2,
+"phrases": 6954,
+"mots_par_phrase": 13.3,
 "indice": "Kandel-Moles",
 "lisibilite": 77,
 "niveau": "facile",
@@ -14571,9 +14127,9 @@
 "contre-espaliers",
 "celticisme",
 "baptismal",
+"dégouttelaient",
 "bouillerie",
 "déprécia",
-"cuscute",
 "semoir",
 "abonnèrent",
 "banneau",
@@ -14584,11 +14140,11 @@
 "noms": [
 [
 "Bouvard",
-558
+618
 ],
 [
 "Pécuchet",
-548
+598
 ],
 [
 "Mme",
@@ -14596,7 +14152,7 @@
 ],
 [
 "Dieu",
-72
+73
 ],
 [
 "Bordin",
@@ -14612,7 +14168,7 @@
 ],
 [
 "Vous",
-43
+44
 ],
 [
 "Faverges",
@@ -14620,7 +14176,7 @@
 ],
 [
 "Chavignolles",
-33
+37
 ]
 ],
 "langue": "fr",
@@ -16090,16 +15646,16 @@
 "source": "pdf-promet"
 },
 "279": {
-"mots": 24557,
-"pages": 98,
-"lecture_min": 107,
-"ecoute_min": 164,
+"mots": 29913,
+"pages": 120,
+"lecture_min": 130,
+"ecoute_min": 199,
 "ecoute_reelle": false,
 "chapitres": 9,
-"phrases": 1353,
-"mots_par_phrase": 18.2,
+"phrases": 1540,
+"mots_par_phrase": 19.4,
 "indice": "Kandel-Moles",
-"lisibilite": 75,
+"lisibilite": 74,
 "niveau": "facile",
 "vocabulaire_rare": [
 "autosuggestion",
@@ -16108,6 +15664,10 @@
 "fibrome",
 "sinusite",
 "métrite",
+"tomberez-vous",
+"autosuggère",
+"kleptomane",
+"suggestionneur",
 "fibromes",
 "variqueuses",
 "absaloniennes",
@@ -16116,12 +15676,8 @@
 ],
 "noms": [
 [
-"Vous",
-25
-],
-[
 "Une",
-22
+23
 ],
 [
 "Nancy",
@@ -16129,7 +15685,7 @@
 ],
 [
 "Tous",
-13
+16
 ],
 [
 "Émile",
@@ -17685,13 +17241,13 @@
 "source": "pdf-promet"
 },
 "303": {
-"mots": 69559,
-"pages": 278,
-"lecture_min": 302,
-"ecoute_min": 464,
+"mots": 71316,
+"pages": 285,
+"lecture_min": 310,
+"ecoute_min": 475,
 "ecoute_reelle": false,
 "chapitres": 9,
-"phrases": 3957,
+"phrases": 4055,
 "mots_par_phrase": 17.6,
 "indice": "Kandel-Moles",
 "lisibilite": 76,
@@ -17723,7 +17279,7 @@
 ],
 [
 "Rose",
-48
+49
 ],
 [
 "Vous",
@@ -17739,7 +17295,7 @@
 ],
 [
 "Non",
-34
+35
 ],
 [
 "Bonvalot",
@@ -18303,6 +17859,7 @@
 "lisibilite": 73,
 "niveau": "facile",
 "vocabulaire_rare": [
+"juge-commissaire",
 "affiez",
 "carminative",
 "palles",
@@ -18316,8 +17873,7 @@
 "réhabilitable",
 "rescision",
 "hassiatique",
-"habbardements",
-"iffires"
+"habbardements"
 ],
 "noms": [
 [
@@ -19546,72 +19102,6 @@
 "langue": "fr",
 "source": "pdf-promet"
 },
-"333": {
-"mots": 67344,
-"pages": 269,
-"lecture_min": 293,
-"ecoute_min": 449,
-"ecoute_reelle": false,
-"chapitres": 317,
-"phrases": 3598,
-"mots_par_phrase": 18.7,
-"indice": "Kandel-Moles",
-"lisibilite": 84,
-"niveau": "très facile",
-"vocabulaire_rare": [
-"prétendons-nous",
-"récusons",
-"endormissement",
-"désapprouvons",
-"déguisons",
-"tricotets",
-"arquise"
-],
-"noms": [
-[
-"Les",
-121
-],
-[
-"Nous",
-77
-],
-[
-"Mme",
-69
-],
-[
-"Sablé",
-47
-],
-[
-"Rien",
-44
-],
-[
-"Rochefoucauld",
-41
-],
-[
-"Dieu",
-29
-],
-[
-"Ceux",
-25
-],
-[
-"Ire",
-21
-],
-[
-"Fin",
-19
-]
-],
-"langue": "fr",
-"source": "pdf-promet"
-},
 "334": {
 "mots": 10832,
 "pages": 43,
@@ -20359,6 +19849,7 @@
 "vocabulaire_rare": [
 "oxide",
 "salifiables",
+"oxigène",
 "oxides",
 "alkool",
 "acéteux",
@@ -20370,8 +19861,7 @@
 "malique",
 "acidifiable",
 "binaires",
-"acidifiables",
-"oxigéné"
+"acidifiables"
 ],
 "noms": [
 [
@@ -20976,12 +20466,18 @@
 "lisibilite": 71,
 "niveau": "facile",
 "vocabulaire_rare": [
+"annulaires",
 "brisantes",
 "selenographica",
+"sélénographique",
 "sélénographes",
+"obturateurs",
+"dévissés",
 "octants",
 "attérage",
 "hippogryphe",
+"éloignait-il",
+"rapprochait-il",
 "étoilement"
 ],
 "noms": [
@@ -21044,6 +20540,7 @@
 "vocabulaire_rare": [
 "méli-mélonite",
 "mélonite",
+"trillion",
 "silicates",
 "surviendraient",
 "krone",
@@ -24008,19 +23505,18 @@
 "source": "pdf-promet"
 },
 "401": {
-"mots": 330020,
-"pages": 1320,
-"lecture_min": 1435,
-"ecoute_min": 2200,
+"mots": 341857,
+"pages": 1367,
+"lecture_min": 1486,
+"ecoute_min": 2279,
 "ecoute_reelle": false,
 "chapitres": 13,
-"phrases": 13632,
-"mots_par_phrase": 24.2,
+"phrases": 14054,
+"mots_par_phrase": 24.3,
 "indice": "Kandel-Moles",
 "lisibilite": 70,
 "niveau": "assez facile",
 "vocabulaire_rare": [
-"druse",
 "druses",
 "barbarin",
 "habbarah",
@@ -24034,12 +23530,13 @@
 "akkals",
 "hakem",
 "khamsin",
-"kaïmakam"
+"kaïmakam",
+"arabas"
 ],
 "noms": [
 [
 "Dieu",
-204
+207
 ],
 [
 "Soliman",
@@ -24047,7 +23544,7 @@
 ],
 [
 "Caire",
-189
+190
 ],
 [
 "Adoniram",
@@ -24055,15 +23552,15 @@
 ],
 [
 "Égypte",
-168
+170
 ],
 [
 "Vous",
-145
+147
 ],
 [
 "Europe",
-113
+115
 ],
 [
 "Constantinople",
@@ -24074,8 +23571,8 @@
 83
 ],
 [
-"Nil",
-75
+"France",
+76
 ]
 ],
 "langue": "fr",
@@ -24308,7 +23805,6 @@
 "vocabulaire_rare": [
 "burnouss",
 "jelfa",
-"bordj",
 "kalifat",
 "diffa",
 "djebira",
@@ -24320,7 +23816,8 @@
 "fondouk",
 "zabite",
 "atatiches",
-"zmala"
+"zmala",
+"betoum"
 ],
 "noms": [
 [
@@ -24599,7 +24096,6 @@
 "nestoriens",
 "royaume-là",
 "caliphe",
-"quartiers-là",
 "audanic",
 "tatie",
 "plantage",
@@ -27191,14 +26687,14 @@
 "source": "pdf-promet"
 },
 "447": {
-"mots": 71458,
-"pages": 286,
-"lecture_min": 311,
-"ecoute_min": 476,
+"mots": 76670,
+"pages": 307,
+"lecture_min": 333,
+"ecoute_min": 511,
 "ecoute_reelle": false,
 "chapitres": 13,
-"phrases": 3959,
-"mots_par_phrase": 18.0,
+"phrases": 4221,
+"mots_par_phrase": 18.2,
 "indice": "Kandel-Moles",
 "lisibilite": 78,
 "niveau": "facile",
@@ -27213,7 +26709,7 @@
 ],
 [
 "Rosalie",
-111
+115
 ],
 [
 "Paul",
@@ -27225,7 +26721,7 @@
 ],
 [
 "Dieu",
-32
+33
 ],
 [
 "Oui",
@@ -27399,7 +26895,6 @@
 "viiie",
 "monorime",
 "vespétro",
-"molaire",
 "paraphrasait",
 "cinglées",
 "sarcanthus",
@@ -28098,13 +27593,13 @@
 "source": "pdf-promet"
 },
 "462": {
-"mots": 186707,
-"pages": 747,
-"lecture_min": 812,
-"ecoute_min": 1245,
+"mots": 189594,
+"pages": 758,
+"lecture_min": 824,
+"ecoute_min": 1264,
 "ecoute_reelle": false,
 "chapitres": 42,
-"phrases": 8742,
+"phrases": 8875,
 "mots_par_phrase": 21.4,
 "indice": "Kandel-Moles",
 "lisibilite": 77,
@@ -28116,6 +27611,7 @@
 "biroulade",
 "causses",
 "essimplage",
+"palpée",
 "garrigues",
 "sospire",
 "jettare",
@@ -28132,7 +27628,7 @@
 ],
 [
 "Barberin",
-353
+379
 ],
 [
 "Vitalis",
@@ -28160,7 +27656,7 @@
 ],
 [
 "Rémi",
-98
+99
 ],
 [
 "Vous",
@@ -28592,6 +28088,7 @@
 "lisibilite": 80,
 "niveau": "facile",
 "vocabulaire_rare": [
+"gagnantes",
 "gagnans",
 "dentschik"
 ],
@@ -29879,11 +29376,11 @@
 "amodiation",
 "productibles",
 "inconsommable",
+"retomberons",
 "gastrosophique",
 "capitalisant",
 "propriétairement",
-"inassocié",
-"lèse-société"
+"inassocié"
 ],
 "noms": [
 [
@@ -31045,54 +30542,58 @@
 "source": "pdf-promet"
 },
 "507": {
-"mots": 56230,
-"pages": 225,
-"lecture_min": 244,
-"ecoute_min": 375,
+"mots": 60931,
+"pages": 244,
+"lecture_min": 265,
+"ecoute_min": 406,
 "ecoute_reelle": false,
 "chapitres": 13,
-"phrases": 1700,
+"phrases": 1843,
 "mots_par_phrase": 33.1,
 "indice": "Kandel-Moles",
 "lisibilite": 58,
 "niveau": "standard",
 "vocabulaire_rare": [
 "essaimage",
-"couvain",
 "butineuses",
-"propolis",
 "apiculteurs",
 "spermathèque",
+"apicole",
 "spermatozoaires",
 "triongulin",
+"apidologues",
+"mellifères",
 "ventileuses",
 "sculpteuses",
 "expulsent",
 "cité-mère",
 "triongulins",
-"pilleur",
-"chitine"
+"mellifica"
 ],
 "noms": [
+[
+"Réaumur",
+11
+],
+[
+"Huber",
+10
+],
 [
 "Apis",
 9
 ],
 [
-"Réaumur",
+"Lubbock",
 8
 ],
 [
-"Lubbock",
+"Langstroth",
 7
 ],
 [
-"Huber",
-6
-],
-[
 "John",
-6
+7
 ],
 [
 "Darwin",
@@ -31103,7 +30604,11 @@
 6
 ],
 [
-"Langstroth",
+"Cheshire",
+5
+],
+[
+"Prosopis",
 5
 ]
 ],
@@ -31111,24 +30616,47 @@
 "source": "pdf-promet"
 },
 "508": {
-"mots": 31160,
-"pages": 125,
-"lecture_min": 135,
-"ecoute_min": 208,
+"mots": 47595,
+"pages": 190,
+"lecture_min": 207,
+"ecoute_min": 317,
 "ecoute_reelle": false,
 "chapitres": 10,
-"phrases": 1022,
-"mots_par_phrase": 30.5,
+"phrases": 1587,
+"mots_par_phrase": 30.0,
 "indice": "Kandel-Moles",
 "lisibilite": 61,
 "niveau": "assez facile",
 "vocabulaire_rare": [
+"nectaire",
+"anthère",
+"auto-fécondation",
+"labellum",
+"rostellum",
+"demi-vasque",
+"polliniques",
 "latex",
+"légumineuse",
+"pivotants",
+"pédicelle",
+"macrantha",
 "imperfectibles",
 "égotique",
 "nidifications"
 ],
 "noms": [
+[
+"Sauge",
+15
+],
+[
+"Orchidées",
+15
+],
+[
+"Orchidée",
+13
+],
 [
 "Roi",
 8
@@ -31146,7 +30674,15 @@
 7
 ],
 [
-"Jasmin",
+"Orchis",
+6
+],
+[
+"Midi",
+5
+],
+[
+"Genêt",
 5
 ]
 ],
@@ -32225,13 +31761,13 @@
 "source": "pdf-promet"
 },
 "525": {
-"mots": 135813,
-"pages": 543,
-"lecture_min": 590,
-"ecoute_min": 905,
+"mots": 140642,
+"pages": 563,
+"lecture_min": 611,
+"ecoute_min": 938,
 "ecoute_reelle": false,
 "chapitres": 17,
-"phrases": 5176,
+"phrases": 5361,
 "mots_par_phrase": 26.2,
 "indice": "Kandel-Moles",
 "lisibilite": 71,
@@ -32244,11 +31780,11 @@
 "noms": [
 [
 "Télémaque",
-510
+532
 ],
 [
 "Mentor",
-395
+423
 ],
 [
 "Idoménée",
@@ -32256,7 +31792,7 @@
 ],
 [
 "Ulysse",
-167
+187
 ],
 [
 "Adraste",
@@ -32264,7 +31800,7 @@
 ],
 [
 "Ithaque",
-81
+86
 ],
 [
 "Philoclès",
@@ -32275,12 +31811,12 @@
 70
 ],
 [
-"Nestor",
-60
+"Calypso",
+67
 ],
 [
-"Minerve",
-59
+"Troie",
+63
 ]
 ],
 "langue": "fr",
@@ -33665,7 +33201,6 @@
 "lisibilite": 61,
 "niveau": "assez facile",
 "vocabulaire_rare": [
-"évolutif",
 "mécanistique",
 "évolutionisme",
 "spatialité",
@@ -33679,7 +33214,8 @@
 "physico-chimique",
 "pigmentaire",
 "chlorophyllienne",
-"évolutifs"
+"évolutifs",
+"imprévisibilité"
 ],
 "noms": [
 [
@@ -33966,20 +33502,21 @@
 "source": "pdf-promet"
 },
 "552": {
-"mots": 52753,
-"pages": 211,
-"lecture_min": 229,
-"ecoute_min": 352,
+"mots": 54500,
+"pages": 218,
+"lecture_min": 237,
+"ecoute_min": 363,
 "ecoute_reelle": false,
 "chapitres": 12,
-"phrases": 1947,
-"mots_par_phrase": 27.1,
+"phrases": 1995,
+"mots_par_phrase": 27.3,
 "indice": "Kandel-Moles",
 "lisibilite": 62,
 "niveau": "assez facile",
 "vocabulaire_rare": [
 "dawamesk",
 "rapsodique",
+"parcheminées",
 "opium-eater",
 "archididascalus",
 "tarent",
@@ -33999,11 +33536,11 @@
 16
 ],
 [
-"Quincey",
-11
+"Angleterre",
+12
 ],
 [
-"Angleterre",
+"Quincey",
 11
 ],
 [
@@ -34269,12 +33806,12 @@
 "thaïm",
 "bâcha",
 "amman",
-"hospodar",
 "fictices",
 "houssards",
 "coinquinat",
 "provisionnellement",
-"czarafis"
+"czarafis",
+"conventa"
 ],
 "noms": [
 [
@@ -34605,7 +34142,6 @@
 "triptyques",
 "exécutans",
 "luminariste",
-"ressemblans",
 "persistans",
 "miroitans",
 "pictor",
@@ -35030,7 +34566,6 @@
 "vocabulaire_rare": [
 "fiançons",
 "viticulteur",
-"raccrochais",
 "célestielle",
 "dépoétisation",
 "régniez"
@@ -35283,74 +34818,74 @@
 "source": "pdf-promet"
 },
 "572": {
-"mots": 28707,
-"pages": 115,
-"lecture_min": 125,
-"ecoute_min": 191,
+"mots": 72230,
+"pages": 289,
+"lecture_min": 314,
+"ecoute_min": 482,
 "ecoute_reelle": false,
 "chapitres": 5,
-"phrases": 1951,
-"mots_par_phrase": 14.7,
+"phrases": 2913,
+"mots_par_phrase": 24.8,
 "indice": "Kandel-Moles",
-"lisibilite": 78,
-"niveau": "facile",
+"lisibilite": 66,
+"niveau": "assez facile",
 "vocabulaire_rare": [
 "tantalus",
 "palæotheriums",
+"héliaque",
+"géologistes",
 "plâtrières",
-"anoplotheriums",
-"gavial",
+"ruminans",
 "molasses",
+"anoplotheriums",
+"verseau",
+"gavial",
 "tapirs",
 "numenius",
-"verseau",
-"géologistes",
-"hannès",
-"ruminans",
-"ardea",
-"émydes",
-"mégalosaurus"
+"coquillières",
+"atterrissemens",
+"hannès"
 ],
 "noms": [
 [
 "Égypte",
-46
-],
-[
-"Hérodote",
-22
-],
-[
-"France",
-19
-],
-[
-"Mém",
-16
-],
-[
-"Angleterre",
-15
-],
-[
-"Paris",
-15
-],
-[
-"Deucalion",
-15
-],
-[
-"Calcutta",
-14
-],
-[
-"Buffon",
-12
+83
 ],
 [
 "Jésus-Christ",
-12
+49
+],
+[
+"Hérodote",
+46
+],
+[
+"France",
+24
+],
+[
+"Deucalion",
+24
+],
+[
+"Paris",
+23
+],
+[
+"Indiens",
+22
+],
+[
+"Indes",
+21
+],
+[
+"Angleterre",
+21
+],
+[
+"Sirius",
+21
 ]
 ],
 "langue": "fr",
@@ -36440,7 +35975,6 @@
 "niveau": "facile",
 "vocabulaire_rare": [
 "swedenborgiste",
-"mesmérien",
 "claveciniste",
 "anti-mesmérien",
 "forté",
@@ -38271,80 +37805,6 @@
 "langue": "fr",
 "source": "pdf-promet"
 },
-"619": {
-"mots": 127759,
-"pages": 511,
-"lecture_min": 555,
-"ecoute_min": 852,
-"ecoute_reelle": false,
-"chapitres": 10,
-"phrases": 9462,
-"mots_par_phrase": 13.5,
-"indice": "Kandel-Moles",
-"lisibilite": 92,
-"niveau": "très facile",
-"vocabulaire_rare": [
-"emperere",
-"ferir",
-"granz",
-"espee",
-"respunt",
-"empereres",
-"escut",
-"arcevesque",
-"colps",
-"aveir",
-"chevaler",
-"olifant",
-"osberc",
-"amiralz",
-"voelt"
-],
-"noms": [
-[
-"Roland",
-386
-],
-[
-"Rollant",
-372
-],
-[
-"Charles",
-350
-],
-[
-"France",
-345
-],
-[
-"Dieu",
-238
-],
-[
-"Carles",
-222
-],
-[
-"Ganelon",
-172
-],
-[
-"Marsile",
-154
-],
-[
-"Oliver",
-138
-],
-[
-"Deus",
-122
-]
-],
-"langue": "fr",
-"source": "pdf-promet"
-},
 "620": {
 "mots": 80277,
 "pages": 321,
@@ -38367,12 +37827,12 @@
 "gelinier",
 "gaber",
 "pelerins",
-"aumusse",
 "meulon",
 "flamans",
 "allemans",
 "harengers",
-"pensoit-il"
+"pensoit-il",
+"faudesteuil"
 ],
 "noms": [
 [
@@ -38915,6 +38375,7 @@
 "lisibilite": 72,
 "niveau": "facile",
 "vocabulaire_rare": [
+"oxigène",
 "hachards",
 "citrate",
 "scalopes",
@@ -40774,14 +40235,14 @@
 "source": "pdf-promet"
 },
 "656": {
-"mots": 53698,
-"pages": 215,
-"lecture_min": 233,
-"ecoute_min": 358,
+"mots": 55966,
+"pages": 224,
+"lecture_min": 243,
+"ecoute_min": 373,
 "ecoute_reelle": false,
 "chapitres": 21,
-"phrases": 3510,
-"mots_par_phrase": 15.3,
+"phrases": 3640,
+"mots_par_phrase": 15.4,
 "indice": "Kandel-Moles",
 "lisibilite": 76,
 "niveau": "facile",
@@ -40795,25 +40256,25 @@
 "obturation",
 "lutage",
 "brawnie",
+"remblayeurs",
+"boiseurs",
 "oueensferry",
 "granitoïdes",
 "gailleteries",
-"ichthyosaures",
-"contre-nef",
-"hotchpotch"
+"ichthyosaures"
 ],
 "noms": [
 [
 "Harry",
-424
+427
 ],
 [
 "Starr",
-260
+286
 ],
 [
 "James",
-250
+279
 ],
 [
 "Jack",
@@ -40825,11 +40286,11 @@
 ],
 [
 "Simon",
-190
+206
 ],
 [
 "Ford",
-167
+179
 ],
 [
 "Ryan",
@@ -40840,46 +40301,47 @@
 73
 ],
 [
-"Oui",
-55
+"Aberfoyle",
+67
 ]
 ],
 "langue": "fr",
 "source": "pdf-promet"
 },
 "657": {
-"mots": 48108,
-"pages": 192,
-"lecture_min": 209,
-"ecoute_min": 321,
+"mots": 50473,
+"pages": 202,
+"lecture_min": 219,
+"ecoute_min": 336,
 "ecoute_reelle": false,
 "chapitres": 19,
-"phrases": 3497,
-"mots_par_phrase": 13.8,
+"phrases": 3688,
+"mots_par_phrase": 13.7,
 "indice": "Kandel-Moles",
-"lisibilite": 82,
+"lisibilite": 83,
 "niveau": "très facile",
 "vocabulaire_rare": [
 "kariol",
 "gaards",
 "fiord",
+"skydskarl",
 "soeter",
 "gaard",
-"skydskarl",
+"soeters",
+"kariols",
+"aften",
 "filigrané",
 "dolknif",
-"kariols",
-"soeters",
 "rayonnerai"
 ],
 "noms": [
 [
 "Hulda",
-335
+359
 ],
 [
 "Joël",
-279
+288
 ],
 [
 "Sylvius",
@@ -40891,19 +40353,19 @@
 ],
 [
 "Hansen",
-178
+196
 ],
 [
 "Ole",
-178
+189
 ],
 [
 "Dal",
-95
+102
 ],
 [
 "Oui",
-92
+101
 ],
 [
 "Sandgoïst",
@@ -40911,7 +40373,7 @@
 ],
 [
 "Viken",
-79
+84
 ]
 ],
 "langue": "fr",
@@ -41589,17 +41051,17 @@
 "source": "pdf-promet"
 },
 "668": {
-"mots": 32226,
-"pages": 129,
-"lecture_min": 140,
-"ecoute_min": 215,
+"mots": 36756,
+"pages": 147,
+"lecture_min": 160,
+"ecoute_min": 245,
 "ecoute_reelle": false,
 "chapitres": 17,
-"phrases": 2074,
-"mots_par_phrase": 15.5,
+"phrases": 2248,
+"mots_par_phrase": 16.4,
 "indice": "Kandel-Moles",
-"lisibilite": 81,
-"niveau": "très facile",
+"lisibilite": 79,
+"niveau": "facile",
 "vocabulaire_rare": [
 "aimerrrai",
 "réveillonnerai"
@@ -41607,7 +41069,7 @@
 "noms": [
 [
 "Vous",
-25
+27
 ],
 [
 "Mme",
@@ -41622,12 +41084,12 @@
 22
 ],
 [
-"Courville",
+"Non",
 16
 ],
 [
-"Non",
-15
+"Courville",
+16
 ],
 [
 "Poittevin",
@@ -41642,8 +41104,8 @@
 13
 ],
 [
-"Jean",
-10
+"Mlle",
+11
 ]
 ],
 "langue": "fr",
@@ -41728,7 +41190,6 @@
 "kirsch-wasser",
 "drayen",
 "büchen",
-"mérovingiennes",
 "mecklembourg",
 "recoquillées",
 "markobrünner",
@@ -41782,20 +41243,22 @@
 "source": "pdf-promet"
 },
 "671": {
-"mots": 40851,
-"pages": 163,
-"lecture_min": 178,
-"ecoute_min": 272,
+"mots": 52515,
+"pages": 210,
+"lecture_min": 228,
+"ecoute_min": 350,
 "ecoute_reelle": false,
 "chapitres": 8,
-"phrases": 2063,
-"mots_par_phrase": 19.8,
+"phrases": 2607,
+"mots_par_phrase": 20.1,
 "indice": "Kandel-Moles",
 "lisibilite": 77,
 "niveau": "facile",
 "vocabulaire_rare": [
 "ostrea",
+"sarclette",
 "mardelle",
+"favasses",
 "arcuata",
 "oedulis",
 "sarong",
@@ -41806,6 +41269,10 @@
 "nepticula"
 ],
 "noms": [
+[
+"Emmi",
+118
+],
 [
 "Elsie",
 52
@@ -41823,6 +41290,14 @@
 37
 ],
 [
+"Catiche",
+36
+],
+[
+"Vincent",
+21
+],
+[
 "Sanadoire",
 20
 ],
@@ -41832,37 +41307,26 @@
 ],
 [
 "Oui",
-15
-],
-[
-"Chanturgue",
-13
-],
-[
-"Non",
-11
-],
-[
-"William",
-10
+17
 ]
 ],
 "langue": "fr",
 "source": "pdf-promet"
 },
 "672": {
-"mots": 28321,
-"pages": 113,
-"lecture_min": 123,
-"ecoute_min": 189,
+"mots": 36210,
+"pages": 145,
+"lecture_min": 157,
+"ecoute_min": 241,
 "ecoute_reelle": false,
 "chapitres": 10,
-"phrases": 1945,
-"mots_par_phrase": 14.6,
+"phrases": 2385,
+"mots_par_phrase": 15.2,
 "indice": "Kandel-Moles",
-"lisibilite": 85,
+"lisibilite": 84,
 "niveau": "très facile",
 "vocabulaire_rare": [
+"moussié",
 "manicure",
 "ordureux",
 "araraca",
@@ -41872,7 +41336,15 @@
 "noms": [
 [
 "Oui",
-55
+72
+],
+[
+"Mohammed",
+28
+],
+[
+"Non",
+27
 ],
 [
 "Hautot",
@@ -41883,32 +41355,24 @@
 25
 ],
 [
-"Non",
-21
+"Vous",
+24
 ],
 [
 "Dieu",
-20
+24
 ],
 [
-"Vous",
-19
-],
-[
-"Boitelle",
-15
+"Allouma",
+21
 ],
 [
 "Mon",
-12
+15
 ],
 [
 "Pour",
-12
-],
-[
-"Antoine",
-12
+15
 ]
 ],
 "langue": "fr",
@@ -42031,60 +41495,60 @@
 "source": "pdf-promet"
 },
 "675": {
-"mots": 19546,
-"pages": 78,
-"lecture_min": 85,
-"ecoute_min": 130,
+"mots": 21610,
+"pages": 86,
+"lecture_min": 94,
+"ecoute_min": 144,
 "ecoute_reelle": false,
 "chapitres": 33,
-"phrases": 1481,
-"mots_par_phrase": 13.2,
+"phrases": 1574,
+"mots_par_phrase": 13.7,
 "indice": "Kandel-Moles",
-"lisibilite": 88,
+"lisibilite": 87,
 "niveau": "très facile",
 "vocabulaire_rare": [
 "guisard"
 ],
 "noms": [
 [
-"Dieu",
-62
+"Saint-Mégrin",
+68
 ],
 [
-"Saint-Mégrin",
-61
+"Dieu",
+64
 ],
 [
 "Mais",
-54
+61
 ],
 [
 "Elle",
-31
+34
 ],
 [
 "Majesté",
-28
+33
 ],
 [
 "Joyeuse",
-21
+24
 ],
 [
 "Henri",
-21
-],
-[
-"Arthur",
-20
+24
 ],
 [
 "Epernon",
-19
+22
 ],
 [
 "France",
-19
+21
+],
+[
+"Ruggieri",
+20
 ]
 ],
 "langue": "fr",
@@ -42667,22 +42131,23 @@
 "source": "pdf-promet"
 },
 "685": {
-"mots": 22537,
-"pages": 90,
-"lecture_min": 98,
-"ecoute_min": 150,
+"mots": 24844,
+"pages": 99,
+"lecture_min": 108,
+"ecoute_min": 166,
 "ecoute_reelle": false,
 "chapitres": 19,
-"phrases": 1102,
-"mots_par_phrase": 20.5,
+"phrases": 1202,
+"mots_par_phrase": 20.7,
 "indice": "Kandel-Moles",
 "lisibilite": 75,
 "niveau": "facile",
 "vocabulaire_rare": [
+"hurone",
 "interrogant",
 "sous-ministre",
+"baptiserons",
 "apédeutes",
-"hurone",
 "linostoles",
 "pastophores",
 "arrière-cabinet",
@@ -42691,19 +42156,19 @@
 "noms": [
 [
 "Saint-Yves",
-101
+110
 ],
 [
 "Gordon",
 35
 ],
 [
-"Dieu",
-24
+"Kerkabon",
+34
 ],
 [
-"Kerkabon",
-20
+"Dieu",
+25
 ],
 [
 "Versailles",
@@ -42719,14 +42184,14 @@
 ],
 [
 "Basse-Bretagne",
-13
+14
 ],
 [
 "Louvois",
 13
 ],
 [
-"Montagne",
+"France",
 12
 ]
 ],
@@ -43096,7 +42561,6 @@
 "acceptâtes",
 "ex-cordonnier",
 "pomard",
-"carolus",
 "bemin",
 "rassortiment"
 ],
@@ -45151,13 +44615,13 @@
 "emménagements",
 "protozoaire",
 "myrmécologues",
-"couvain",
 "champignonnistes",
 "protéines",
 "champignonnières",
 "fongicoles",
 "coprophagie",
-"caissette"
+"caissette",
+"substitutives"
 ],
 "noms": [
 [
@@ -46336,18 +45800,19 @@
 "source": "pdf-promet"
 },
 "742": {
-"mots": 46401,
-"pages": 186,
-"lecture_min": 202,
-"ecoute_min": 309,
+"mots": 58926,
+"pages": 236,
+"lecture_min": 256,
+"ecoute_min": 393,
 "ecoute_reelle": false,
 "chapitres": 16,
-"phrases": 2596,
-"mots_par_phrase": 17.9,
+"phrases": 3110,
+"mots_par_phrase": 18.9,
 "indice": "Kandel-Moles",
-"lisibilite": 80,
+"lisibilite": 78,
 "niveau": "facile",
 "vocabulaire_rare": [
+"taratantaleo",
 "frédérics",
 "quintetti",
 "démanchés",
@@ -46357,6 +45822,10 @@
 [
 "Hoffmann",
 545
+],
+[
+"Nodier",
+182
 ],
 [
 "Arsène",
@@ -46375,24 +45844,20 @@
 55
 ],
 [
-"Oui",
-41
-],
-[
 "Vous",
-41
+51
 ],
 [
 "Paris",
-40
+50
+],
+[
+"Oui",
+42
 ],
 [
 "Dieu",
-34
-],
-[
-"Mannheim",
-33
+37
 ]
 ],
 "langue": "fr",
@@ -46473,14 +45938,14 @@
 "source": "pdf-promet"
 },
 "744": {
-"mots": 18746,
-"pages": 75,
-"lecture_min": 82,
-"ecoute_min": 125,
+"mots": 21499,
+"pages": 86,
+"lecture_min": 93,
+"ecoute_min": 143,
 "ecoute_reelle": false,
 "chapitres": 19,
-"phrases": 1413,
-"mots_par_phrase": 13.3,
+"phrases": 1623,
+"mots_par_phrase": 13.2,
 "indice": "Kandel-Moles",
 "lisibilite": 87,
 "niveau": "très facile",
@@ -46491,12 +45956,12 @@
 ],
 "noms": [
 [
-"Ilsée",
-60
+"Monelle",
+80
 ],
 [
-"Monelle",
-59
+"Ilsée",
+60
 ],
 [
 "Bûchette",
@@ -49221,19 +48686,20 @@
 "source": "pdf-promet"
 },
 "785": {
-"mots": 31025,
-"pages": 124,
-"lecture_min": 135,
-"ecoute_min": 207,
+"mots": 43781,
+"pages": 175,
+"lecture_min": 190,
+"ecoute_min": 292,
 "ecoute_reelle": false,
 "chapitres": 9,
-"phrases": 1962,
-"mots_par_phrase": 15.8,
+"phrases": 2658,
+"mots_par_phrase": 16.5,
 "indice": "Kandel-Moles",
-"lisibilite": 84,
+"lisibilite": 83,
 "niveau": "très facile",
 "vocabulaire_rare": [
-"sais-t-il"
+"sais-t-il",
+"ébrancheur"
 ],
 "noms": [
 [
@@ -49241,16 +48707,20 @@
 38
 ],
 [
+"Oui",
+36
+],
+[
 "Césaire",
 33
 ],
 [
-"Oui",
-29
-],
-[
 "Victor",
 24
+],
+[
+"Mme",
+22
 ],
 [
 "Céleste",
@@ -49261,20 +48731,16 @@
 21
 ],
 [
-"Mme",
-21
+"Médéric",
+20
+],
+[
+"Non",
+18
 ],
 [
 "Amable",
 17
-],
-[
-"Paris",
-15
-],
-[
-"Non",
-12
 ]
 ],
 "langue": "fr",
@@ -49618,6 +49084,7 @@
 "défenseur-né",
 "austro-bavaroise",
 "mayençaise",
+"très-réduite",
 "hessois",
 "suédo-saxonne",
 "margraviat",
@@ -50653,22 +50120,24 @@
 "source": "pdf-promet"
 },
 "807": {
-"mots": 14357,
-"pages": 57,
-"lecture_min": 62,
-"ecoute_min": 96,
+"mots": 16668,
+"pages": 67,
+"lecture_min": 72,
+"ecoute_min": 111,
 "ecoute_reelle": false,
 "chapitres": 6,
-"phrases": 847,
-"mots_par_phrase": 17.0,
+"phrases": 924,
+"mots_par_phrase": 18.0,
 "indice": "Kandel-Moles",
-"lisibilite": 69,
+"lisibilite": 68,
 "niveau": "assez facile",
 "vocabulaire_rare": [
 "pantogramme",
+"macrobiens",
 "birbes",
 "surpopulation",
 "hémérale",
+"hospitalisés",
 "quinquagénaires",
 "paumelle",
 "carvol"
@@ -50676,27 +50145,27 @@
 "noms": [
 [
 "Auguérand",
-64
+73
 ],
 [
 "Neuilly",
-19
+22
+],
+[
+"France",
+12
 ],
 [
 "Graunerr",
 12
 ],
 [
-"France",
+"Patrice",
 11
 ],
 [
 "Allemagne",
 11
-],
-[
-"Patrice",
-9
 ],
 [
 "Alboches",
@@ -50707,11 +50176,11 @@
 7
 ],
 [
-"Londres",
-5
+"Académie",
+6
 ],
 [
-"Berlin",
+"Institut",
 5
 ]
 ],
@@ -50831,14 +50300,14 @@
 "source": "pdf-promet"
 },
 "810": {
-"mots": 10794,
-"pages": 43,
-"lecture_min": 47,
-"ecoute_min": 72,
+"mots": 12826,
+"pages": 51,
+"lecture_min": 56,
+"ecoute_min": 86,
 "ecoute_reelle": false,
 "chapitres": 5,
-"phrases": 343,
-"mots_par_phrase": 31.5,
+"phrases": 404,
+"mots_par_phrase": 31.7,
 "indice": "Kandel-Moles",
 "lisibilite": 58,
 "niveau": "standard",
@@ -50848,33 +50317,53 @@
 "noms": [
 [
 "Paris",
-16
+21
 ],
 [
 "Europe",
-10
+12
 ],
 [
 "Montmartre",
-10
+11
 ],
 [
 "Nord",
+7
+],
+[
+"Sud",
 6
+],
+[
+"Ouest",
+6
+],
+[
+"Tahiti",
+5
+],
+[
+"Occident",
+5
+],
+[
+"France",
+5
 ]
 ],
 "langue": "fr",
 "source": "pdf-promet"
 },
 "811": {
-"mots": 8717,
-"pages": 35,
-"lecture_min": 38,
+"mots": 10707,
+"pages": 43,
+"lecture_min": 47,
 "ecoute_min": 57,
 "ecoute_reelle": true,
 "chapitres": 9,
-"phrases": 519,
-"mots_par_phrase": 16.8,
+"phrases": 607,
+"mots_par_phrase": 17.6,
 "indice": "Kandel-Moles",
 "lisibilite": 73,
 "niveau": "facile",
@@ -50883,12 +50372,16 @@
 ],
 "noms": [
 [
+"Vous",
+10
+],
+[
 "Moedigen",
 9
 ],
 [
-"Vous",
-9
+"Non",
+6
 ],
 [
 "Bornéo",
@@ -50897,10 +50390,6 @@
 [
 "Oui",
 6
-],
-[
-"Non",
-5
 ],
 [
 "Van",

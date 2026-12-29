@@ -14,6 +14,7 @@ from commun import *
 import pages_contenu as PC
 import pages_site as PS
 import pages_methode as PM
+import pages_listes as PL
 
 OUT = os.path.join(ROOT, "livres")
 STOP_NOMS = {"Dieu", "Roi", "Monsieur", "Madame", "Mademoiselle", "Mon", "Ma", "Ciel", "Mort", "Ange", "Chœur", "Seigneur",
@@ -361,6 +362,7 @@ def main():
     listing("livres/livres-audio.html", f"{len(al)} livres audio gratuits à écouter en ligne | Éditions Promet", "Livres audio",
             f"{len(al)} livres à écouter gratuitement, sans inscription, lus par des voix de synthèse. Du plus court au plus long, avec la durée mesurée sur le fichier.",
             sorted(al, key=lambda x: durees_audio().get(x["id"], 9999)), data, reg, audio=True)
+    PS.QUOI_LIRE[:] = PL.generate(books, data, reg)
     PS.generate(books, data, pct, contenus, textes, cats, auths, cat_slug, auth_slug, reg)
     PC.generate_hors_catalogue(books, data, reg)
     PM.generate(books, data, contenus, textes, reg)

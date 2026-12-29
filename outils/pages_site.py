@@ -4,6 +4,8 @@ import json, os, re
 from commun import *
 import pages_contenu as PC
 
+QUOI_LIRE = []   # pages de conseil (pages_listes.py), en tête de l’index des listes
+
 def table_livres(p, rows, cols):
     """rows : [(livre, données)] ; cols : [(entête, fonction(livre, données) -> html)]"""
     h = '<div class="defile"><table class="faits classement"><tr><th scope="col">#</th>' + "".join(f'<th scope="col">{E(c)}</th>' for c, _ in cols) + "</tr>"
@@ -77,7 +79,7 @@ def generate(books, data, pct, contenus, textes, cats, auths, cat_slug, auth_slu
               f'<li><a href="{p.rel("methode/explication-lineaire.html")}">L’explication linéaire</a>, et nos <a href="{p.rel("explications-lineaires.html")}">explications rédigées</a>.</li>'
               f'<li><a href="{p.rel("methode/commentaire-de-texte.html")}">Le commentaire de texte</a> et <a href="{p.rel("methode/dissertation-francais.html")}">la dissertation</a>.</li>'
               f'<li><a href="{p.rel("methode/question-de-grammaire.html")}">La question de grammaire</a> et <a href="{p.rel("methode/figures-de-style.html")}">les figures de style</a>.</li>'
-              f'<li><a href="{p.rel("quiz-litterature.html")}">Les quiz</a> pour vérifier sa lecture.</li></ul></section>\n')
+              f'<li><a href="{p.rel("quiz-litterature.html")}">Les quiz</a> pour vérifier sa lecture.</li><li><a href="{p.rel("listes/lectures-cursives-bac-francais-2027.html")}">Les lectures cursives</a> : que lire avec chaque œuvre, d’un autre siècle.</li></ul></section>\n')
         h += ('<section><h2>Sources</h2><p>Listes établies d’après les notes de service publiées au Bulletin officiel de l’Éducation nationale '
               '(<a href="https://www.education.gouv.fr/bo/2025/Hebdo30/MENE2518792N">BO n° 30 du 24 juillet 2025</a>, '
               '<a href="https://www.education.gouv.fr/bo/2026/Hebdo41/MENE2626341N">BO n° 41 du 29 octobre 2026</a>). '
@@ -155,10 +157,10 @@ def generate(books, data, pct, contenus, textes, cats, auths, cat_slug, auth_slu
               pop, [col_t, col_a, ("Vues Wikipédia", lambda b, d: nb(vues[b["id"]])), col_temps],
               "Nombre de consultations de l’article Wikipédia en français de chaque œuvre sur douze mois, relevé en décembre 2026. Une adaptation au cinéma peut faire monter une œuvre. " + M_MOTS)
     def idx_listes(p):
-        return '<p class="reponse">Des listes de lecture construites à partir de nos mesures sur le texte intégral : longueur, temps de lecture, lisibilité.</p><ul class="puces">' + "".join(
+        return '<p class="reponse">Des listes de lecture construites à partir de nos mesures sur le texte intégral : longueur, temps de lecture, lisibilité.</p><h2>Quoi lire ? Nos conseils</h2><ul class="puces">' + "".join(f'<li><a href="{s}.html">{E(h)}</a></li>' for s, h, n in QUOI_LIRE) + '</ul><h2>Classements par longueur et par sujet</h2><ul class="puces">' + "".join(
             f'<li><a href="{s}.html">{E(h)}</a> ({n} livres)</li>' for s, h, n in listes) + '<li><a href="morales-des-fables-de-la-fontaine.html">Morales des Fables de La Fontaine</a></li><li><a href="poemes-courts-a-apprendre.html">Poèmes courts à apprendre par cœur</a></li></ul>\n'
-    simple_page("listes/index.html", "Listes de lecture : classiques courts, philo, stoïcisme",
-                "Listes de lecture fondées sur des données : classiques courts, livres de philosophie pour débuter, stoïcisme, économie.", "Listes de lecture", idx_listes, reg)
+    simple_page("listes/index.html", "Quoi lire ? Listes de classiques avec durée et difficulté",
+                "Quoi lire parmi les classiques : lectures cursives du bac, livres pour la seconde, classiques faciles, ordre des Zola, livres courts. Durées mesurées.", "Quoi lire ? Nos listes de lecture", idx_listes, reg)
 
     # ---- Études de données ----
     etudes = []
@@ -350,6 +352,7 @@ def sitemaps_robots_llms(books, reg, lastmod):
          f"- [Morales des Fables de La Fontaine]({SITE}/listes/morales-des-fables-de-la-fontaine.html)",
          f"- [Livres audio]({SITE}/livres/livres-audio.html)",
          f"- [Listes de lecture]({SITE}/listes/index.html)",
+         *[f"- [{h}]({SITE}/listes/{s}.html)" for s, h, n in QUOI_LIRE],
          f"- [Études de données]({SITE}/etudes/index.html)",
          f"- [Charte éditoriale]({SITE}/charte-editoriale.html)",
          f"- [À propos]({SITE}/a-propos.html)",
