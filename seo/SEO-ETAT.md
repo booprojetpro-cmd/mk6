@@ -18,13 +18,16 @@ Plan, objectifs et calcul à rebours : [PLAN.md](PLAN.md). Règles des agents : 
 | 1e | 7dee081 | Andromaque, Le Misanthrope, Le Bourgeois gentilhomme, Le Malade imaginaire, Le Médecin malgré lui, Le Jeu de l'amour et du hasard, Cyrano de Bergerac, Le Dernier Jour d'un condamné, Boule de suif, Pierre et Jean ; numérotation théâtre corrigée (didascalies et indications de jeu non numérotées, références recalées) |
 | 2a | 6ca63176 | 29 pages figures de style (105 exemples), 9 guides de méthode du bac, pages livre audio enrichies, carrefours (fiches de lecture, explications linéaires, quiz), morales des fables, 3 listes, pages « lire en ligne » de niveau A ; Le Prince, Le Horla, Alice, Antigone, Roméo et Juliette, Hamlet ; vraies dates de mise à jour |
 | 2b | 9aa8eca0, b9ed3b29, 97fcd596 | Ruy Blas, Le Colonel Chabert, Tartuffe, L'Avare, L'École des femmes, Le Mariage de Figaro ; citations par thème (8 thèmes) ; intros de 22 auteurs ; Bel-Ami, Le Père Goriot, Britannicus, Bérénice, Macbeth, Le Barbier de Séville ; guides points de vue, types de discours, vocabulaire du théâtre, schéma narratif |
-| 2c | (commit du 29/12, 10 h) | Madame Bovary, La Peau de chagrin, Une vie, L'Art de la guerre ; « lire en ligne » de Tartuffe et d'Une vie corrigés |
+| 2c | 2857f143 | Madame Bovary, La Peau de chagrin, Une vie, L'Art de la guerre ; « lire en ligne » de Tartuffe et d'Une vie corrigés |
+| 3a | 9ed89e76 | Titres, descriptions et premières réponses de toutes les pages livres refaits ; liens « livres proches » ; 24 fiches, 22 auteurs et 4 guides vérifiés en ligne, erreurs corrigées, sources citées ; L'Art de la guerre réécrit sur la traduction Amiot de 1772 ; durées audio mesurées sur les fichiers ; espace presse |
+| 3b | a8d0c349 | Cinq guides « quoi lire » (lectures cursives du bac 2027, temps de lecture avec calculateur, livres pour la seconde, classiques faciles, ordre des Zola) ; Germinal, Les Liaisons dangereuses ; 29 longueurs et 47 extraits corrigés |
+| 3c | commit « troisième envoi » du 29/12 | 7 fiches complètes : Le Rouge et le Noir (224), Au Bonheur des Dames (307), Frankenstein (238), Les Hauts de Hurlevent (103), Apologie de Socrate (367), Dorian Gray (239), Le Tour du monde (166) ; 5 explications linéaires (Barbier, Figaro, Britannicus) ; listes « une soirée » et « moins de 100 pages » refaites ; vrai nombre de chapitres sur les pages livre ; faux noms (« Vous ») retirés des noms les plus cités |
 
-2 094 pages publiées, 2 114 URL dans les sitemaps, 439 fiches de contenu validées ; verifier_seo : 0 erreur.
+Après la vague 3c : 2 213 pages générées, 2 233 URL dans les sitemaps, 51 œuvres avec fiche, 448 fichiers de contenu validés, 0 erreur, 1 avertissement (doublon Richesse des nations).
 
 ### À faire ensuite (œuvres)
-Dans l'ordre : Germinal (227), Les Liaisons dangereuses (228), Le Rouge et le Noir (224), Au Bonheur des Dames (307), Les Hauts de Hurlevent (103), Frankenstein (238), Le Tour du monde en quatre-vingts jours (166), Apologie de Socrate (367), Dorian Gray (239), Les Misérables (222, par tranches). Manon Lescaut (96) : source OCR inutilisable, reprendre le texte sur Wikisource avant d'écrire.
-Explications linéaires demandées dans les recherches et pas encore écrites : Le Mariage de Figaro I, 8 ; Britannicus II, 3 ; Le Barbier de Séville I, 1, II, 11 et III, 4.
+Dans l'ordre : Les Misérables (222, par tranches), puis le niveau A de `seo/mots-cles.csv`. Manon Lescaut (96) : source OCR inutilisable, reprendre le texte sur Wikisource avant d'écrire.
+Ne pas écrire de fiche sur un livre de la liste `SANS_CHIFFRES` (`outils/donnees.py`) avant d'avoir contrôlé son fichier.
 
 ## Chaîne de production (toujours dans cet ordre)
 1. `seo-venv/bin/python outils/extraire_textes.py`, puis `texte.py` et `donnees.py` (uniquement si les PDF changent)
@@ -38,7 +41,7 @@ Clone de travail : `~/Desktop/Promet/App/mk6-seo` (sparse, sans audio/ ; faire `
 
 ## Prochaines étapes
 1. Finir les œuvres listées plus haut, puis le niveau A de `seo/mots-cles.csv`, en commençant par les moins de 60 000 mots.
-2. Lire l'export Search Console d'Oscar : retravailler d'abord les pages classées entre la 5e et la 20e place.
+2. Lire l'export Search Console (aucun chiffre de clics ni de positions au 29/12/2026, le site vient d'être soumis) : retravailler d'abord les pages classées entre la 5e et la 20e place.
 3. Nouvelle évaluation qualité sur un échantillon (fable, poème Baudelaire, Le Cid, Candide résumé) : objectif ≥ 8/10.
 4. Bac 2028 : Poèmes saturniens (Verlaine, Wikisource, hors catalogue).
 5. Pages notions (registres, genres, mouvements littéraires), sur le modèle de `outils/pages_methode.py`.
@@ -56,7 +59,12 @@ Clone de travail : `~/Desktop/Promet/App/mk6-seo` (sparse, sans audio/ ; faire `
 - La date « mise à jour » ne bouge que si le contenu de la page change (`write_page` dans `outils/commun.py`). Ne pas la forcer.
 - Tout nouveau dossier de pages doit être ajouté au `git add` (oubli possible : `citations/`, `methode/`).
 - « Lire en ligne » : les textes qui commencent par une préface sont exclus à la main (`DEBUT_DOUTEUX` dans `outils/pages_contenu.py`).
-- Dates et adaptations du contexte des fiches 2a à 2c : écrites de mémoire par les rédacteurs, à relire en ligne.
+- Dates, adaptations et œuvres citées en écho : toujours vérifiées en ligne, avec 3 à 6 sources dans `contexte.sources` (affichées en bas de page). Les fiches 2a à 2c ont été reprises le 29/12/2026.
+- Mesurer ce qu'un rédacteur a vraiment lu (part du texte source affichée dans son journal) au lieu de le croire sur parole : les fiches de la vague 3 sont entre 97 et 100 %.
+- « Combien de pages » : toujours le nombre de mots de `donnees.json` divisé par 250, écrit « l'équivalent de N pages de 250 mots ». Sinon la fiche et la page du livre se contredisent.
+- L'unité du résumé détaillé (chapitre, scène, lettre, étape) est lue sur la forme majoritaire des titres (`unite_de`). Écrire « Étape N » quand l'œuvre n'a pas de chapitres.
+- Un texte propre dans `seo/sources/oeuvres/<id>.txt` remplace l'OCR du PDF (fait pour Les Hauts de Hurlevent, 103). Relancer ensuite `donnees.py`.
+- Une liste de lecture n'est utile que si elle trie et conseille : ranger par durée, genre ou niveau, jamais un simple tableau de plus.
 
 - Demander à chaque rédacteur s'il a lu l'œuvre EN ENTIER : pour La Peau de chagrin, la première version contenait quatre erreurs sur les passages survolés, alors que le contrôle automatique était au vert (il ne vérifie que les citations).
 - Relire les premières lignes de chaque page « lire en ligne » d'une nouvelle œuvre (préface, placet, chapitre II…).
@@ -84,8 +92,8 @@ Clone de travail : `~/Desktop/Promet/App/mk6-seo` (sparse, sans audio/ ; faire `
 - URL des réseaux sociaux de la marque (pour sameAs et VideoObject).
 
 ## Points de vigilance
-- L'Art de la guerre (2) : le texte du catalogue est présenté comme la traduction Amiot (1772), mais il semble mêlé à une traduction plus récente (il cite Mei Yao-tchen, passe du « vous » au « tu »). Les pages disent « attribuée au père Amiot ». Vérifier l'origine et les droits du texte.
-- Carmen (101) : le texte du catalogue contient d'autres nouvelles et n'est pas découpé ; isoler Carmen avant d'écrire la fiche.
+- L'Art de la guerre (2) : les fiches citent uniquement la traduction Amiot de 1772 (`seo/sources/oeuvres/2.txt`). Le texte de l'application est une version remaniée : ne jamais le citer.
+- Carmen (101) et De la Terre à la Lune (145) : le volume contient d'autres textes ; les longueurs sont mesurées sur la seule œuvre (`FIN_OEUVRE` dans `outils/donnees.py`).
 - `locuteur()` (pages_contenu.py) prend un vers comme « Narcisse, c'en est fait, … » pour un nom de personnage : contourné dans Britannicus par une espace insécable, à garder.
 - Lettres d'une Péruvienne : Wikisource n'a que l'édition de 1747 (38 lettres), alors que les classes utilisent celle de 1752 (41 lettres). Les pages le précisent.
 - Thérèse Raquin : le PDF de l'app est un OCR de mauvaise qualité ; la source de référence est `seo/sources/oeuvres/108.txt` (Wikisource).

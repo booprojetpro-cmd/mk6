@@ -21,4 +21,4 @@ print(len(urls), "URL à soumettre")
 for i in range(0, len(urls), 9000):
     body = json.dumps({"host": HOST, "key": K, "keyLocation": f"https://{HOST}/{K}.txt", "urlList": urls[i:i + 9000]}).encode()
     q = urllib.request.Request("https://api.indexnow.org/indexnow", body, {"Content-Type": "application/json; charset=utf-8"})
-    print(len(urls[i:i + 9000]), "URL ->", urllib.request.urlopen(q).status)
+    print(len(urls[i:i + 9000]), "URL ->", urllib.request.urlopen(q, timeout=60).status)

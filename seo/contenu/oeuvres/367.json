@@ -1,0 +1,829 @@
+{
+ "id": 367,
+ "titre_court": "L’Apologie de Socrate",
+ "genre": "dialogue philosophique (plaidoyer en trois discours)",
+ "date": "années 390 av. J.-C.",
+ "reponse_directe": "L’Apologie de Socrate est le discours de défense que Platon prête à son maître Socrate, jugé à Athènes en 399 av. J.-C. pour impiété et corruption de la jeunesse. Socrate explique sa mission, refuse de supplier ses juges, puis, condamné à mort, soutient que la mort n’est pas un mal pour l’homme de bien.",
+ "resume_court": "Un homme de plus de soixante-dix ans parle pour la première fois devant un tribunal. Il répond aux vieilles rumeurs, puis à l’accusateur Mélitus, qu’il met en contradiction avec lui-même. Déclaré coupable de peu, il réclame par provocation d’être nourri aux frais de l’État, avant d’offrir une amende. Les juges votent la mort. Il leur prédit d’autres censeurs, console ceux qui l’ont soutenu et recommande ses enfants à leur sévérité.",
+ "these_plan": [
+  "Thèse. Socrate soutient qu’il n’a corrompu personne et qu’il obéit au dieu de Delphes en examinant les hommes : il leur montre qu’ils croient savoir ce qu’ils ignorent, pour les ramener au soin de leur âme. Commettre l’injustice est pire que mourir ; il préfère donc la condamnation au silence.",
+  "Premier discours (17a à 35d, parties 1 à 12), environ les trois quarts du texte : la défense. Socrate réfute d’abord les anciennes calomnies, en racontant l’enquête née de l’oracle, puis interroge Mélitus sur la jeunesse et sur les dieux. Il justifie enfin sa vie : le danger méprisé, l’absence de carrière politique, le refus des larmes.",
+  "Deuxième discours (35e à 38b, parties 13 et 14) : la peine. Reconnu coupable, Socrate doit proposer un châtiment. Il demande d’abord une récompense, écarte la prison et l’exil, puis offre une mine, portée à trente par ses amis.",
+  "Troisième discours (38c à 42a, parties 15 à 17) : l’adieu. Condamné à mort, il s’adresse séparément à ceux qui ont voté contre lui, auxquels il fait une prédiction, et à ceux qui voulaient l’acquitter, avec qui il réfléchit à ce que peut être la mort."
+ ],
+ "resume": [
+  "Socrate prend la parole après ses accusateurs. Ils ont été persuasifs, dit-il, mais « ils n’ont pas dit un mot qui soit véritable ». Lui parlera comme il parle sur la place publique, sans apprêt. Il distingue deux groupes d’adversaires : les anciens, anonymes, qui répètent depuis des années qu’il étudie le ciel et la terre et rend bonnes les mauvaises causes ; les récents, Mélitus, Anytus et Lycon, qui l’ont cité devant le tribunal. Il commence par les anciens, les plus redoutables à ses yeux.",
+  "Il nie s’occuper de ces recherches que lui prête la comédie d’Aristophane, et nie se faire payer comme les sophistes. D’où vient alors sa réputation ? D’un oracle. Son ami Chérephon a demandé à Delphes s’il existait un homme plus sage que Socrate ; la Pythie a répondu que non. Étonné, Socrate a voulu vérifier. Il a interrogé un homme politique, puis des poètes, puis des artisans : tous croyaient savoir ce qu’ils ignoraient. Il en conclut que sa seule supériorité est de ne pas croire savoir. Cette enquête lui a valu la haine de ceux qu’il démasquait, et des jeunes gens l’imitent, ce qui aggrave les rancunes.",
+  "Il se tourne ensuite vers Mélitus et l’interroge. Mélitus affirme que tous les Athéniens rendent les jeunes gens meilleurs, sauf Socrate : absurde, répond celui-ci, car pour les chevaux c’est l’inverse, seuls quelques écuyers savent les dresser. Puis Mélitus déclare que Socrate ne reconnaît aucun dieu, alors que sa plainte lui reproche de croire à des démons. Or les démons sont des dieux ou des enfants des dieux : l’accusation se contredit.",
+  "Socrate élargit alors sa défense. Un homme de bien ne calcule pas ses chances de mourir. Il a gardé son poste à la guerre ; il gardera celui que le dieu lui a donné, philosopher. Même acquitté à condition de se taire, il continuerait. Il se compare à l’éperon dont a besoin un grand cheval alourdi. S’il n’a pas fait de politique, c’est qu’une voix divine l’en a détourné ; il cite deux occasions où il a risqué sa vie pour ne pas commettre d’injustice, le procès des généraux des Arginuses et l’arrestation de Léon le Salaminien. Enfin, il refuse de faire pleurer ses juges : on doit les éclairer, non les supplier.",
+  "Le tribunal le déclare coupable, à une faible majorité. Mélitus réclame la mort ; Socrate doit proposer une autre peine. Il répond qu’il mérite « d’être nourri au Prytanée », comme les vainqueurs olympiques. Il refuse la prison et l’exil, explique qu’il ne pourra se taire nulle part, puis propose une mine d’argent, enfin trente mines, dont se portent garants Platon, Criton, Critobule et Apollodore.",
+  "Il est condamné à mort. À ceux qui l’ont condamné, il annonce que des censeurs plus jeunes et plus nombreux viendront leur demander des comptes. À ceux qui l’ont absous, il confie que sa voix divine ne l’a pas arrêté de la journée : ce qui lui arrive est donc sans doute un bien. La mort est ou bien un sommeil sans rêve, ou bien un voyage vers un lieu où il pourra interroger Homère, Ulysse et les vrais juges. Il demande qu’on tourmente ses fils comme il a tourmenté les Athéniens, s’ils préfèrent la richesse à la vertu. Puis il les quitte, « moi pour mourir, et vous pour vivre »."
+ ],
+ "chapitres": [
+  {
+   "titre": "Partie 1 — L’exorde : parler vrai sans éloquence (17a-18a)",
+   "resume": "Socrate commence par saluer, avec ironie, le talent de ses accusateurs : ils l’ont presque fait douter de lui-même. Mais rien de ce qu’ils ont dit n’est vrai. Le plus effronté de leurs mensonges est d’avoir mis les juges en garde contre son éloquence. S’ils appellent éloquent celui qui dit la vérité, il accepte le mot ; sinon, il n’a aucun art. Il demande une seule faveur : pouvoir employer son langage habituel, celui de la place publique et des comptoirs des banquiers. À plus de soixante-dix ans, il paraît pour la première fois devant un tribunal ; il s’y sent comme un étranger dont il faudrait excuser l’accent. Il fixe enfin le partage des rôles : au juge de regarder si ce qu’il dit est juste, à l’orateur de dire la vérité.",
+   "citation": "c’est en cela que consiste toute la vertu du juge ; celle de l’orateur est de dire la vérité."
+  },
+  {
+   "titre": "Partie 2 — Deux sortes d’accusateurs (18a-19a)",
+   "resume": "Socrate annonce son plan. Avant Anytus et ses alliés, il doit répondre à des accusateurs plus anciens. Ceux-là ont raconté aux juges, quand ils étaient enfants ou très jeunes, qu’un certain Socrate étudie le ciel et le monde souterrain et fait triompher les mauvaises causes. Le public en conclut que de tels chercheurs ne croient pas aux dieux. Ces adversaires sont nombreux, ils parlent depuis longtemps, ils n’ont jamais trouvé de contradicteur et l’on ignore leurs noms, à l’exception d’un auteur de comédies. Socrate ne peut ni les citer ni les réfuter en face. Il doute de pouvoir effacer en si peu de temps une calomnie si ancienne, mais la loi oblige à se défendre : il obéit.",
+   "citation": "je me vois réduit à combattre des fantômes, et à me défendre sans que personne m’attaque."
+  },
+  {
+   "titre": "Partie 3 — Ni savant du ciel, ni sophiste (19a-20c)",
+   "resume": "Socrate résume la vieille rumeur comme s’il s’agissait d’une plainte en bonne forme : il chercherait à percer les secrets du ciel et de la terre, ferait une bonne cause d’une mauvaise et enseignerait cela aux autres. C’est le personnage de la comédie d’Aristophane, qui se promène dans les airs. Il ne méprise pas ces connaissances, mais il n’y entend rien, et prend à témoin tous ceux qui l’ont écouté. Il ne fait pas non plus payer de leçons, contrairement à Gorgias, Prodicus et Hippias, qui attirent les jeunes gens de ville en ville. Il raconte sa conversation avec le riche Callias, qui a confié ses deux fils à Évène de Paros pour cinq mines. Socrate serait fier de posséder un tel savoir ; il ne l’a pas.",
+   "citation": "je serais bien fier et bien glorieux, si j’avais cette habileté ; mais malheureusement je ne l’ai point, Athéniens."
+  },
+  {
+   "titre": "Partie 4 — L’oracle de Delphes et l’enquête (20c-22e)",
+   "resume": "Pourquoi parle-t-on tant de lui ? Socrate invoque un témoin, le dieu de Delphes. Chérephon, ami d’enfance aujourd’hui mort, a demandé à l’oracle s’il existait un homme plus sage que Socrate. La Pythie a répondu qu’il n’y en avait aucun. Socrate, qui ne se connaît aucune sagesse, décide de mettre cette réponse à l’épreuve. Il va voir un homme politique réputé : celui-ci croit savoir et ne sait rien. Il interroge des poètes : ils composent par inspiration, sans pouvoir expliquer leurs propres œuvres. Il passe aux artisans, que le texte appelle artistes : eux connaissent réellement leur métier, mais ils se croient compétents sur tout le reste. À chaque étape, l’enquêteur se fait des ennemis. Il conclut qu’il préfère rester tel qu’il est, sans leur savoir et sans leur ignorance.",
+   "citation": "lui, il croit savoir, quoiqu’il ne sache rien ; et que moi, si je ne sais rien, je ne crois pas non plus savoir."
+  },
+  {
+   "titre": "Partie 5 — D’où viennent les haines (22e-24b)",
+   "resume": "Socrate tire la leçon de l’enquête. Le public croit qu’il possède le savoir dont il montre l’absence chez les autres. En réalité, seul Apollon est sage ; l’oracle s’est servi du nom de Socrate comme d’un exemple, pour dire que la sagesse humaine vaut peu de chose. Il poursuit donc son examen auprès des citoyens et des étrangers, au service du dieu, et cela l’a laissé dans une grande pauvreté. Des jeunes gens riches l’accompagnent, s’amusent de ces interrogatoires et les imitent. Leurs victimes s’en prennent à lui et reprennent les reproches adressés d’ordinaire aux philosophes. Trois accusateurs portent ces rancunes : Mélitus pour les poètes, Anytus pour les politiques et les artisans, Lycon pour les orateurs.",
+   "citation": "Le plus sage d’entre vous, c’est celui qui, comme Socrate, reconnaît que sa sagesse n’est rien."
+  },
+  {
+   "titre": "Partie 6 — Mélitus interrogé : qui corrompt la jeunesse ? (24b-26b)",
+   "resume": "Socrate rappelle la plainte récente : il corromprait les jeunes gens, ne reconnaîtrait pas la religion de l’État et introduirait des extravagances démoniaques. Il fait venir Mélitus et lui demande qui rend la jeunesse meilleure. Mélitus se tait, puis répond : les lois. Pressé de nommer des hommes, il cite les juges, les auditeurs, les sénateurs, l’assemblée, donc tous les Athéniens sauf un. Socrate réplique par l’exemple des chevaux, que peu d’hommes savent dresser et que la plupart gâtent. Second argument : les méchants font du mal à leurs proches ; corrompre exprès ses compagnons serait donc se nuire à soi-même. S’il l’a fait sans le vouloir, il fallait l’avertir en particulier, et non le traîner en justice.",
+   "citation": "Ainsi, selon toi, tous les Athéniens peuvent être utiles à la jeunesse, hors moi ; il n’y a que moi qui la corrompe : n’est-ce pas là ce que tu dis ?"
+  },
+  {
+   "titre": "Partie 7 — Mélitus se contredit sur les dieux (26b-28a)",
+   "resume": "Socrate demande de préciser le second reproche : croit-il à d’autres dieux que ceux de l’État, ou à aucun ? Mélitus choisit la version extrême : aucun. Il assure que, pour Socrate, le soleil est une pierre et la lune une terre. C’est confondre avec Anaxagore, répond l’accusé, dont chacun peut entendre les idées pour une drachme. Puis il démonte la plainte. Personne ne croit aux airs de flûte sans croire aux joueurs de flûte ; personne ne peut donc admettre des choses démoniaques sans admettre des démons. Or Mélitus reconnaît que les démons sont des dieux ou des enfants des dieux. L’accusation revient à dire que Socrate ne croit pas aux dieux et qu’il y croit. C’est une énigme ou une plaisanterie, pas une plainte sérieuse.",
+   "citation": "Socrate est coupable en ce qu’il ne reconnaît pas de dieux, et en ce qu’il reconnaît des dieux ; vraiment c’est là se moquer."
+  },
+  {
+   "titre": "Partie 8 — Garder son poste : la mission avant la vie (28a-30c)",
+   "resume": "Si Socrate est perdu, ce sera par l’envie et la calomnie, non par Mélitus. On pourrait lui reprocher d’avoir choisi une activité dangereuse. Il répond par l’exemple du fils de Thétis, qui préféra mourir plutôt que de ne pas venger Patrocle, et par le sien : à Potidée, à Amphipolis et à Délium, il est resté où ses chefs l’avaient placé. Déserter le poste que le dieu lui confie, philosopher, serait bien pire. Craindre la mort, c’est d’ailleurs croire savoir ce qu’on ignore. Même si on l’acquittait en lui interdisant ses recherches, il désobéirait. Il continuerait à demander à chaque passant pourquoi il s’occupe de sa fortune et de ses honneurs, et si peu de la vérité et de son âme.",
+   "citation": "craindre la mort, Athéniens, ce n’est autre chose que se croire sage sans l’être"
+  },
+  {
+   "titre": "Partie 9 — L’éperon d’Athènes (30c-31c)",
+   "resume": "Le public murmure ; Socrate demande le silence et affirme que sa mort nuirait plus à la ville qu’à lui. Un méchant ne peut pas faire de mal à un homme de bien : il peut le tuer, l’exiler, le priver de ses droits, mais le vrai mal est de faire périr un innocent. Il parle donc pour les Athéniens plus que pour lui-même. Il se compare à l’éperon qui réveille un cheval puissant et généreux, alourdi par sa propre taille. Irrités comme des dormeurs qu’on secoue, ils risquent de le frapper et de se rendormir pour toujours. La preuve que le dieu l’a donné à la cité : il a négligé ses affaires pour celles des autres, sans jamais réclamer de salaire. Son témoin est sa pauvreté.",
+   "citation": "C’est ainsi que le dieu semble m’avoir choisi pour vous exciter et vous aiguillonner"
+  },
+  {
+   "titre": "Partie 10 — Pourquoi il est resté à l’écart de la politique (31c-32e)",
+   "resume": "Pourquoi conseiller chacun en privé et ne jamais parler à l’assemblée ? À cause d’une voix qu’il entend depuis l’enfance : elle le détourne parfois d’agir, sans jamais le pousser. Elle l’a écarté des affaires publiques, avec raison, car celui qui combat l’injustice devant un peuple en colère ne vit pas longtemps. Deux faits le prouvent. Sous la démocratie, alors qu’il était sénateur et que sa tribu siégeait, il fut le seul des prytanes à s’opposer au procès collectif et illégal des dix généraux des Arginuses. Sous les Trente, il reçut avec quatre autres l’ordre d’aller chercher Léon à Salamine pour qu’on le mette à mort. Les quatre obéirent ; il rentra chez lui.",
+   "citation": "je fus le seul des prytanes qui osai m’opposer à la violation des lois, et voter contre vous."
+  },
+  {
+   "titre": "Partie 11 — Ni maître, ni disciples : où sont les victimes ? (33a-34b)",
+   "resume": "Socrate affirme être le même en public et en privé. Il n’a jamais été le maître de personne : il laisse riches et pauvres l’interroger, ne vend rien, ne promet aucun enseignement. Il ne peut donc être félicité ou blâmé de ce que deviennent ses auditeurs. On vient l’écouter parce qu’il est plaisant de voir confondre de faux sages. S’il avait corrompu des jeunes gens, ceux-ci, devenus adultes, ou leurs parents viendraient l’accuser. Or il en voit beaucoup dans la salle : Criton, père de Critobule, Lysanias, père d’Eschine, Antiphon, Nicostrate, Parale, Adimante, frère de Platon, et d’autres. Mélitus n’en a cité aucun comme témoin ; tous sont prêts à défendre l’accusé.",
+   "citation": "Je n’ai jamais été le maître de personne"
+  },
+  {
+   "titre": "Partie 12 — Le refus des larmes (34b-35d)",
+   "resume": "Certains juges s’irriteront peut-être de ne pas le voir pleurer ni amener sa famille. Socrate reconnaît qu’il a trois enfants, un adolescent et deux petits, mais il ne les fera pas venir. Ce n’est ni orgueil ni mépris. D’abord, ces scènes déshonoreraient un homme réputé supérieur aux autres et feraient mal juger la ville par les étrangers. Ensuite, elles seraient injustes : le juge a prêté serment de suivre les lois, pas d’accorder des faveurs. Enfin, elles seraient impies : pousser un juge à trahir son serment, ce serait prouver soi-même qu’on ne croit pas aux dieux. Il termine sa défense en s’en remettant aux juges et au dieu de Delphes.",
+   "citation": "le juge ne siège pas ici pour sacrifier la justice au désir de plaire, mais pour la suivre religieusement"
+  },
+  {
+   "titre": "Partie 13 — Coupable : la récompense du Prytanée (35e-37a)",
+   "resume": "Les juges ont voté : Socrate est coupable. Il se dit peu ému, et surtout surpris que l’écart soit si mince ; dans cette traduction, trois voix de plus l’auraient fait absoudre. Il estime même avoir échappé à Mélitus, qui sans Anytus et Lycon aurait payé une amende pour avoir réuni trop peu de suffrages. Mélitus demande la mort ; l’accusé doit proposer sa propre peine. Que mérite un homme pauvre qui a négligé ses intérêts pour exhorter chacun à devenir meilleur ? Une récompense. Socrate demande à être nourri au Prytanée, honneur réservé notamment aux vainqueurs des jeux Olympiques. Eux ne donnent aux Athéniens que l’apparence du bonheur ; lui leur apprend à être vraiment heureux.",
+   "citation": "Il n’y a rien qui lui convienne plus, Athéniens, que d’être nourri dans le Prytanée"
+  },
+  {
+   "titre": "Partie 14 — Quelle peine choisir ? (37a-38b)",
+   "resume": "Socrate assure qu’il ne parle pas par arrogance : il est certain de n’avoir jamais été injuste volontairement, et ne va donc pas commencer envers lui-même. Il examine les peines possibles. La mort est peut-être un bien, peut-être un mal ; pourquoi choisir à la place un mal certain ? La prison ferait de lui un esclave des Onze. L’exil le conduirait de ville en ville, chassé partout pour les mêmes raisons. Se taire serait désobéir au dieu, et renoncer au plus grand bien de l’homme, s’entretenir chaque jour de la vertu. Reste une amende, puisque perdre de l’argent n’est pas un vrai dommage. Il peut payer une mine ; Platon, Criton, Critobule et Apollodore l’engagent à en proposer trente, dont ils répondent.",
+   "citation": "une vie sans examen n’est pas une vie"
+  },
+  {
+   "titre": "Partie 15 — À ceux qui l’ont condamné (38c-39d)",
+   "resume": "La peine de mort est votée. Socrate dit aux juges qui l’ont voulue qu’ils ont gagné bien peu de temps, puisqu’il est vieux, et qu’on leur reprochera d’avoir tué un sage. Il n’a pas perdu faute d’arguments, mais faute d’impudence : il a refusé de gémir. À la guerre comme au tribunal, on peut toujours sauver sa vie en s’abaissant. Le difficile n’est pas d’éviter la mort, c’est d’éviter le crime, qui court plus vite. Lui, vieux et lent, est rattrapé par la première ; ses accusateurs, plus agiles, par le second. Il leur prédit enfin que d’autres censeurs, plus jeunes et plus durs, qu’il retenait jusque-là, viendront les interroger. Tuer ne sert à rien : il faut devenir meilleur.",
+   "citation": "c’est, au lieu de fermer la bouche aux autres, de se rendre meilleur soi-même"
+  },
+  {
+   "titre": "Partie 16 — À ceux qui l’ont absous : qu’est-ce que la mort ? (39e-41c)",
+   "resume": "Pendant que les magistrats sont occupés, Socrate converse avec ceux qui ont voté pour lui, les seuls à mériter le nom de juges. Il leur confie un fait étonnant : sa voix divine, qui l’arrête d’habitude pour des riens, s’est tue toute la journée. Il en déduit que ce qui lui arrive est un bien. Il ajoute un raisonnement. Ou bien la mort supprime toute conscience, et elle ressemble à une nuit sans rêve, plus douce que presque tous nos jours. Ou bien elle est un passage vers un autre lieu : il y trouverait de vrais juges, Minos ou Rhadamanthe, des poètes comme Homère et Hésiode, des victimes de procès injustes comme Palamède et Ajax. Il pourrait y continuer ses interrogatoires sans risquer d’être condamné.",
+   "citation": "Il faut qu’elle soit de deux choses l’une, ou l’anéantissement absolu, et la destruction de toute conscience, ou, comme on le dit, un simple changement, le passage de l’âme d’un lieu dans un autre."
+  },
+  {
+   "titre": "Partie 17 — Les derniers mots (41c-42a)",
+   "resume": "Socrate tire la conclusion pour ses amis : aucun mal ne peut atteindre l’homme de bien, vivant ou mort, et les dieux ne l’abandonnent pas. Mourir maintenant est ce qui lui convenait le mieux, puisque la voix s’est tue. Il n’en veut donc ni à ses accusateurs ni à ceux qui l’ont condamné, même s’ils voulaient lui nuire. Il leur adresse une seule prière, inattendue : quand ses fils seront grands, qu’on les tourmente comme il a tourmenté les Athéniens, s’ils recherchent la richesse plus que la vertu ou se croient quelque chose sans rien être. Puis il prend congé. Lui va mourir, eux vont vivre ; qui a la meilleure part ? Il laisse la question ouverte.",
+   "citation": "Mais il est temps que nous nous quittions, moi pour mourir, et vous pour vivre."
+  }
+ ],
+ "personnages_intro": "L’Apologie n’est pas une fiction : elle nomme des Athéniens réels, présents au procès ou évoqués par Socrate, et quelques figures d’Homère. Les noms sont ceux de la traduction de Victor Cousin ; les traductions récentes écrivent Mélétos pour Mélitus et Anytos pour Anytus.",
+ "personnages": [
+  {
+   "nom": "Socrate",
+   "role": "l’accusé, seul orateur ou presque de tout le texte",
+   "description": "Socrate a plus de soixante-dix ans et n’a jamais comparu devant un tribunal. Il se présente comme un homme pauvre, père de trois enfants, ancien soldat de Potidée, d’Amphipolis et de Délium, sénateur une seule fois. Son occupation est d’interroger ceux qui passent pour sages et de leur montrer leur ignorance ; il y voit un ordre du dieu de Delphes. Il manie l’ironie, surtout avec Mélitus, qu’il appelle « excellent Mélitus » au moment de le réfuter. Son attitude ne change pas d’un vote à l’autre : il refuse de supplier, réclame une récompense quand on attend une peine, console ceux qui l’ont soutenu quand il est lui-même condamné. Le lecteur voit ainsi un homme dont la conduite prouve le discours : il dit que l’injustice est pire que la mort, et il agit en conséquence.",
+   "citation": "j’aime beaucoup mieux mourir après m’être défendu comme je l’ai fait que de devoir la vie à une lâche apologie",
+   "citation_source": "partie 15, Socrate"
+  },
+  {
+   "nom": "Mélitus",
+   "role": "accusateur en titre, porte-parole des poètes",
+   "description": "C’est lui qui a déposé la plainte et qui réclame la mort. Il est le seul, avec Socrate, à prendre la parole : dix-huit répliques très courtes, arrachées par les questions. Socrate le traite d’homme jeune et léger, qui se mêle d’éducation sans y avoir jamais pensé. L’interrogatoire le montre d’abord muet, puis entraîné à des affirmations intenables : tous les Athéniens éduquent bien la jeunesse sauf un seul ; Socrate ne croit à aucun dieu, mais enseigne des choses relatives aux démons. Il finit par ne plus répondre que lorsque les juges l’y forcent. Après le premier vote, Socrate estime que, sans l’appui d’Anytus et de Lycon, Mélitus n’aurait pas réuni le cinquième des suffrages et aurait payé mille drachmes.",
+   "citation": "Je t’accuse de ne reconnaître aucun dieu.",
+   "citation_source": "partie 7, Mélitus"
+  },
+  {
+   "nom": "Anytus",
+   "role": "accusateur, représentant des politiques et des artisans",
+   "description": "Anytus ne parle pas, mais Socrate le nomme souvent, et le tient pour l’adversaire de poids. D’après lui, Anytus a déclaré aux juges qu’il fallait ou ne pas poursuivre Socrate, ou le mettre à mort : acquitté, il achèverait de corrompre leurs fils. C’est à ce raisonnement que Socrate répond quand il imagine un acquittement sous condition et le refuse. Il retourne aussi l’accusation : le plus grand des maux n’est pas de mourir, c’est ce que fait Anytus en cherchant à faire périr un innocent. Les notes de Cousin le décrivent comme un artisan riche et un démocrate zélé, qui avait aidé à chasser les Trente ; ce portrait ne vient pas du texte de Platon.",
+   "citation": "Anytus et les autres prennent sans doute cela pour de très grands maux ; mais moi je ne suis pas de leur avis",
+   "citation_source": "partie 9, Socrate"
+  },
+  {
+   "nom": "Lycon",
+   "role": "accusateur, représentant des orateurs",
+   "description": "Lycon est le plus effacé des trois accusateurs. Socrate ne le nomme que dans deux passages. À la fin du récit de l’oracle, il lui attribue la rancune des orateurs, comme il attribue à Mélitus celle des poètes et à Anytus celle des politiques et des artisans : chaque plaignant représente ainsi un milieu hostile à Socrate. Après le premier vote, il rappelle que Mélitus aurait échoué si Anytus et Lycon ne s’étaient levés pour l’accuser. Lycon ne dit rien et aucun de ses arguments n’est rapporté."
+  },
+  {
+   "nom": "Les Athéniens",
+   "role": "les juges, auxquels tout le discours s’adresse",
+   "description": "Socrate les appelle « Athéniens » une cinquantaine de fois. Ce sont des citoyens ordinaires, que l’on a prévenus contre lui dès l’enfance et qui murmurent quand il les choque : il doit leur demander plusieurs fois de l’écouter calmement. Il leur rappelle leurs devoirs, suivre les lois et leur serment, et leurs fautes, comme le procès des généraux des Arginuses. Après la condamnation, il les sépare en deux groupes. À ceux qui ont voté la mort, il annonce des critiques plus rudes que les siennes. À ceux qui voulaient l’acquitter, il parle comme à des amis et accorde le titre de juges, qu’ils ont mérité. Leur vote fait d’eux, autant que Socrate, les personnages que le texte met à l’épreuve.",
+   "citation": "vous qui aimez la gloire",
+   "citation_source": "partie 12, Socrate aux Athéniens"
+  },
+  {
+   "nom": "Chérephon",
+   "role": "ami d’enfance de Socrate, à l’origine de l’oracle",
+   "description": "Chérephon est mort au moment du procès ; son frère, présent dans la salle, peut confirmer son récit. Socrate rappelle qu’il a partagé l’exil des Athéniens et leur retour, façon de souligner qu’il était du côté du peuple. Il le peint comme un homme ardent en tout ce qu’il entreprenait. C’est cette ardeur qui le pousse, à Delphes, à demander si quelqu’un est plus sage que Socrate. Toute l’enquête, et donc toutes les haines, partent de cette question. Il joue le rôle de déclencheur, et de garant : Socrate n’a pas inventé la réponse du dieu.",
+   "citation": "il eut la hardiesse de demander à l’oracle",
+   "citation_source": "partie 4, Socrate à propos de Chérephon"
+  },
+  {
+   "nom": "Le dieu de Delphes (Apollon)",
+   "role": "le témoin et le maître que Socrate invoque",
+   "description": "Apollon n’apparaît qu’à travers la réponse de la Pythie, mais il commande toute la défense. Accusé d’impiété, Socrate répond que sa vie entière est un service rendu au dieu. Il commence par vouloir vérifier l’oracle, ce qui peut sembler hardi, puis se fait son interprète : la sagesse humaine ne vaut presque rien. Il compare ensuite l’ordre du dieu à celui d’un général, qu’on ne peut abandonner sans déserter. À la fin de sa première défense, il s’en remet aux juges et au dieu de Delphes. Le texte ne confond pas ce dieu avec la voix intérieure, qui se contente de retenir Socrate.",
+   "citation": "Car enfin il ne ment point ; un dieu ne saurait mentir.",
+   "citation_source": "partie 4, Socrate"
+  },
+  {
+   "nom": "Aristophane",
+   "role": "auteur de comédies, source des anciennes calomnies",
+   "description": "Socrate l’évoque d’abord sans le nommer, comme « un certain faiseur de comédies », le seul de ses vieux accusateurs qu’on puisse identifier. Il le cite ensuite par son nom : dans sa pièce, un personnage appelé Socrate se promène dans les airs et débite des extravagances sur des sujets dont le vrai Socrate dit ne rien savoir. La pièce est Les Nuées. L’accusé ne s’attarde pas à protester contre la moquerie ; il montre comment une caricature, répétée pendant des années, finit par passer pour un témoignage et par peser sur des juges.",
+   "citation": "un certain Socrate, qui dit qu’il se promène dans les airs",
+   "citation_source": "partie 3, Socrate sur la comédie d’Aristophane"
+  },
+  {
+   "nom": "Gorgias, Prodicus et Hippias",
+   "role": "sophistes célèbres, professeurs payés",
+   "description": "Socrate cite ces trois maîtres venus de Léontium, de Céos et d’Élis pour montrer ce qu’il n’est pas. Ils parcourent la Grèce, persuadent les jeunes gens de quitter leurs concitoyens pour les suivre et se font payer, tout en étant remerciés. L’éloge est ironique : Socrate trouve très beau de savoir instruire les hommes, mais ne prétend pas en être capable. La comparaison sert sa défense, car une partie du public le confondait avec eux. Deux différences l’en séparent : il ne promet aucun enseignement et ne réclame aucun salaire."
+  },
+  {
+   "nom": "Callias et Évène",
+   "role": "un riche père de famille et le professeur qu’il paie",
+   "description": "Callias, fils d’Hipponicus, dépense plus pour les sophistes que tous les autres citoyens réunis. Socrate lui demande à qui il confiera l’éducation de ses deux fils : pour des chevaux ou des taureaux, on prendrait un spécialiste ; pour des hommes, qui connaît la vertu humaine ? Callias répond aussitôt : Évène de Paros, pour cinq mines. Socrate félicite Évène d’enseigner un tel art à si bon marché. La petite scène montre sa méthode, partir d’un exemple simple pour faire apparaître une difficulté, et annonce la comparaison avec les chevaux qu’il opposera à Mélitus.",
+   "citation": "C’est Évène, Socrate, me répondit Callias ; il est de Paros, et prend cinq mines.",
+   "citation_source": "partie 3, Callias rapporté par Socrate"
+  },
+  {
+   "nom": "Platon",
+   "role": "disciple présent au procès, auteur du texte",
+   "description": "Platon se nomme deux fois dans l’Apologie. Il est d’abord cité avec son frère Adimante, fils d’Ariston, parmi les proches qui pourraient se plaindre de Socrate et qui viennent au contraire le soutenir. Il réapparaît au moment de la peine : avec Criton, Critobule et Apollodore, il presse Socrate de proposer trente mines et se porte garant du paiement. Il ne dit pas un mot lui-même. Cette discrétion a un effet : l’auteur se donne comme un témoin du procès, sans expliquer jusqu’où il reconstitue les paroles prononcées.",
+   "citation": "Platon, que voilà, Criton, Critobule et Apollodore veulent que je me condamne à trente mines, dont ils répondent.",
+   "citation_source": "partie 14, Socrate"
+  },
+  {
+   "nom": "Criton, Critobule et Apollodore",
+   "role": "amis de Socrate, garants de l’amende",
+   "description": "Criton est du même bourg et du même âge que Socrate ; Critobule est son fils. Apollodore est cité avec son frère Acéantodore, présent dans la salle. Socrate les range d’abord parmi les témoins que Mélitus aurait dû appeler s’il disait vrai : aucun ne l’accuse. Au moment de fixer la peine, ils promettent avec Platon de payer trente mines, alors que Socrate ne peut en offrir qu’une. Leur présence montre l’entourage que l’accusation présente comme corrompu, et leur fidélité répond pour lui. Criton donne son nom à un autre dialogue de Platon, qui se passe dans la prison."
+  },
+  {
+   "nom": "Le fils de Thétis (Achille)",
+   "role": "héros d’Homère, modèle de courage",
+   "description": "Socrate ne prononce pas le nom d’Achille : il dit le fils de Thétis. Sa mère, une déesse, l’avertit que s’il tue Hector pour venger Patrocle, il mourra aussitôt après. Il choisit la vengeance et la mort plutôt que la honte. Socrate cite à peu près les vers de l’Iliade pour répondre à ceux qui lui reprochent de se mettre en danger. L’exemple est habile, car aucun Athénien n’oserait traiter ce héros d’insensé. Il est aussi déplacé : l’un tue pour un ami, l’autre risque sa vie en interrogeant ses concitoyens. Socrate garde du héros la règle, préférer l’honneur à la vie.",
+   "citation": "craignant beaucoup plus de vivre comme un lâche, sans venger ses amis",
+   "citation_source": "partie 8, Socrate à propos du fils de Thétis"
+  },
+  {
+   "nom": "Anaxagore",
+   "role": "philosophe avec lequel Mélitus confond Socrate",
+   "description": "Quand Mélitus affirme que, pour Socrate, le soleil est une pierre et la lune une terre, l’accusé lui répond qu’il croit accuser Anaxagore de Clazomènes. Les livres de ce philosophe sont connus, et ses opinions s’entendent à l’orchestre pour une drachme au plus. Les jeunes gens n’auraient donc pas besoin de Socrate pour les apprendre, et riraient de lui s’il se les attribuait. L’erreur de Mélitus illustre l’amalgame dont Socrate est victime depuis longtemps : on lui prête les idées de tous les savants à la fois.",
+   "citation": "Tu crois accuser Anaxagore, mon cher Mélitus",
+   "citation_source": "partie 7, Socrate"
+  },
+  {
+   "nom": "Les Trente et Léon le Salaminien",
+   "role": "le pouvoir oligarchique et l’une de ses victimes",
+   "description": "Les Trente gouvernent Athènes après la chute de la démocratie. Ils convoquent Socrate et quatre autres citoyens au Tholos et leur ordonnent de ramener Léon de Salamine pour le faire mourir. Selon Socrate, ils distribuaient ces ordres afin de compromettre le plus de monde possible. Les quatre autres obéissent ; lui rentre chez lui, et n’échappe sans doute à la mort que parce que ce gouvernement tombe peu après. L’épisode équilibre celui des Arginuses : Socrate a dit non à la foule démocratique, puis non aux oligarques. Il répond aussi à ceux qui le soupçonnent d’avoir formé des tyrans.",
+   "citation": "Toute la puissance des Trente, si terrible alors, n’obtint rien de moi contre la justice.",
+   "citation_source": "partie 10, Socrate"
+  }
+ ],
+ "analyse_intro": "Sous la forme d’un plaidoyer, Platon expose une manière de vivre : examiner ce que l’on croit savoir. Les références entre parenthèses, comme 21d, renvoient à la pagination de Stephanus, employée dans les éditions modernes de Platon et présente dans le texte lu ici ; elle apparaît aussi entre crochets dans les extraits.",
+ "themes": [
+  {
+   "titre": "Que veut dire Socrate quand il affirme ne rien savoir ?",
+   "texte": [
+    "La formule célèbre, je sais que je ne sais rien, ne figure pas telle quelle dans l’Apologie. Socrate dit quelque chose de plus précis, après sa visite à l’homme politique (21d) : cet homme croit savoir et ne sait rien, tandis que « moi, si je ne sais rien, je ne crois pas non plus savoir ». L’avantage est mince, « un peu plus sage », mais décisif. L’ignorance n’est pas honteuse ; ce qui l’est, c’est l’ignorance qui s’ignore.",
+    "L’enquête distingue trois cas. Le politique ne sait rien et se croit sage. Les poètes disent de belles choses sans les comprendre, comme des devins. Les artisans possèdent un vrai savoir, leur métier, mais en tirent la prétention de juger de tout. Socrate ne nie donc pas toute connaissance : il reconnaît que les artisans savent bien des choses qu’il ignore. Il attaque l’abus de compétence.",
+    "Il affirme d’ailleurs quelques certitudes. Il sait « qu’être injuste, et désobéir à ce qui est meilleur que soi, dieu ou homme, est contraire au devoir et à l’honneur » (29b). Son ignorance porte sur les grandes questions, ce qui suit la mort par exemple, pas sur la conduite à tenir. Reconnaître qu’on ne sait pas est un point de départ : on ne cherche que ce que l’on croit ne pas posséder encore."
+   ],
+   "citations": [
+    "lui, il croit savoir, quoiqu’il ne sache rien ; et que moi, si je ne sais rien, je ne crois pas non plus savoir.",
+    "n’est-ce pas l’ignorance la plus honteuse que de croire connaître ce que l’on ne connaît point ?"
+   ]
+  },
+  {
+   "titre": "De quoi Socrate est-il accusé, et ses réponses sont-elles convaincantes ?",
+   "texte": [
+    "La plainte de Mélitus contient deux reproches (24b) : Socrate corrompt les jeunes gens ; il « ne reconnaît pas la religion de l’état » et introduit à sa place des croyances étranges liées aux démons. Mais Socrate commence par une accusation que personne n’a déposée, la rumeur qui fait de lui un savant du ciel et un professeur de mauvaise foi. Pour lui, la plainte officielle n’est que la suite de cette calomnie.",
+    "Sur la jeunesse, il use de deux arguments. Le premier est une analogie : peu de gens savent dresser un cheval, donc il est invraisemblable que tous les Athéniens sachent éduquer. Le second est un dilemme : corrompre volontairement ses compagnons, c’est se préparer des ennemis ; si c’est involontaire, il faut instruire le coupable et non le punir. Sur les dieux, il enferme Mélitus dans une contradiction.",
+    "Sa défense garde un point faible. Il démontre qu’il n’est pas athée, mais il ne dit jamais nettement qu’il honore les dieux reconnus par la cité ; il assure seulement croire aux dieux plus qu’aucun de ses accusateurs (35d). Il réfute ce que Mélitus a dit en répondant, plus que la plainte écrite. Victor Cousin le relève dans son argument introductif et juge le plaidoyer faible du point de vue du droit. On peut répondre que Socrate vise autre chose qu’un acquittement : il veut faire comprendre sa vie, et une grande partie de son premier discours y est consacrée."
+   ],
+   "citations": [
+    "Socrate est coupable, en ce qu’il corrompt les jeunes gens, ne reconnaît pas la religion de l’état",
+    "Si c’est malgré moi que je corromps la jeunesse, la loi ne veut pas qu’on appelle en justice pour des fautes involontaires"
+   ]
+  },
+  {
+   "titre": "Pourquoi Socrate n’a-t-il pas peur de la mort ?",
+   "texte": [
+    "Socrate donne une première raison dès sa défense (29a) : craindre la mort, c’est croire savoir qu’elle est un mal, alors que personne ne sait ce qu’elle est, ni si elle n’est pas « le plus grand de tous les biens pour l’homme ». La peur de mourir est donc un cas particulier de la fausse sagesse. En revanche, il sait que commettre une injustice est un mal. Entre un danger incertain et un mal certain, le choix est clair.",
+    "Il en donne une seconde après la condamnation (40a). Sa voix divine, qui l’arrête d’ordinaire au moindre faux pas, ne s’est pas manifestée de la journée. Il y voit le signe que cette mort est un bien. L’argument relève de la confiance religieuse, et il le présente comme une vraisemblance.",
+    "Vient alors l’alternative la plus connue du texte (40c). Si la mort éteint toute conscience, elle ressemble à une nuit sans rêve, et combien de nos journées valent une telle nuit ? Si elle est un passage, elle mène vers les poètes et les héros, avec qui la conversation pourra continuer. Socrate ne tranche pas : il montre seulement que, dans les deux cas, la peur n’est pas justifiée. On peut lui objecter qu’il oublie d’autres hypothèses, comme un au-delà malheureux ; il le tient pour exclu, parce qu’« il n’y a aucun mal pour l’homme de bien ». Ses dernières lignes restent prudentes : personne ne sait qui a la meilleure part."
+   ],
+   "citations": [
+    "personne ne connaît ce que c’est que la mort, et si elle n’est pas le plus grand de tous les biens pour l’homme.",
+    "un sommeil sans aucun songe, quel merveilleux avantage n’est-ce pas que de mourir ?"
+   ]
+  },
+  {
+   "titre": "Qu’est-ce que la voix divine, ou démon, de Socrate ?",
+   "texte": [
+    "Socrate en parle à deux moments. Pour expliquer qu’il n’ait jamais fait de politique (31d), il évoque un « je ne sais quoi de divin et de démoniaque » apparu dès son enfance. C’est une voix, et elle a une particularité : « jamais elle ne m’exhorte à rien entreprendre ». Elle retient, elle ne commande pas. Après sa condamnation (40a), il s’étonne au contraire de son silence, et l’interprète comme une approbation.",
+    "Le mot démon prête à confusion pour un lecteur d’aujourd’hui. Dans le texte, les démons ne sont pas des êtres malfaisants : ce sont « des dieux, ou des enfants des dieux » (27d). Le mot désigne une puissance intermédiaire, et Socrate se garde de dire laquelle lui parle. C’est cette voix que la plainte vise en parlant d’extravagances démoniaques ; il note lui-même que Mélitus en « a fait un chef d’accusation ».",
+    "Il faut la distinguer de l’oracle. L’oracle vient d’Apollon, il est public, il a été rendu à Chérephon, dont le frère peut confirmer le récit, et il fonde une mission. La voix est privée et négative. Elle ne remplace pas la raison : Socrate donne ensuite des preuves, l’affaire des Arginuses et celle de Léon, qu’elle avait bien fait de l’éloigner des assemblées. Pour un Athénien attaché au culte public, une relation directe et personnelle avec le divin pouvait pourtant paraître suspecte."
+   ],
+   "citations": [
+    "c’est une voix qui ne se fait entendre que pour me détourner de ce que j’ai résolu ; car jamais elle ne m’exhorte à rien entreprendre",
+    "cette voix divine a gardé le silence"
+   ]
+  },
+  {
+   "titre": "Pourquoi Socrate refuse-t-il de cesser de philosopher ?",
+   "texte": [
+    "Socrate imagine un marché (29c) : on l’acquitte, à condition qu’il renonce à ses recherches. Sa réponse ne laisse aucune place à la négociation : « j’obéirai plutôt au dieu qu’à vous ». La philosophie n’est pas pour lui un métier ou un passe-temps, mais un poste reçu, comparable à celui du soldat. L’abandonner serait la vraie impiété.",
+    "Que fait-il exactement ? Il arrête un passant et lui demande s’il ne rougit pas de penser à l’argent, au crédit et aux honneurs plus qu’à la vérité et à son âme. Si l’autre proteste, il l’interroge, l’examine et le confond. L’ordre des valeurs est donné sans détour : avant le corps et les richesses vient l’âme. Il ne méprise pas pour autant les biens, puisqu’il ajoute que « c’est la vertu qui fait la richesse ».",
+    "Après le verdict, il reprend l’idée sous une forme devenue célèbre : « une vie sans examen n’est pas une vie » (38a). Le mot examen désigne l’interrogatoire de soi et des autres, mené chaque jour. La phrase explique son refus de l’exil comme du silence : vivre sans questionner reviendrait à ne plus vivre. Elle a aussi un sens collectif. L’image de l’éperon (30e) fait du philosophe un homme désagréable mais utile, qui empêche une cité puissante de s’endormir dans la satisfaction d’elle-même."
+   ],
+   "citations": [
+    "tant que je respirerai et que j’aurai un peu de force, je ne cesserai de m’appliquer à la philosophie",
+    "car une vie sans examen n’est pas une vie"
+   ]
+  },
+  {
+   "titre": "Socrate respecte-t-il les lois d’Athènes ?",
+   "texte": [
+    "Le texte semble contenir une tension. Socrate déclare qu’« il faut obéir à la loi, et se défendre » (19a) et, plus loin, qu’il désobéirait à un tribunal qui lui interdirait la philosophie (29d). Les deux phrases ne visent pas la même chose. La loi impose de comparaître, de répondre, de juger selon son serment : il s’y soumet et rappelle les autres à ce devoir. L’interdiction qu’il imagine serait une décision injuste, contraire à l’ordre du dieu.",
+    "Deux épisodes éclairent sa position (32b-d). Dans l’affaire des Arginuses, la foule veut juger dix généraux ensemble, ce que la loi défend : il vote contre, malgré les menaces. Sous les Trente, il refuse d’arrêter Léon. Il désobéit donc à la majorité au nom de la loi, puis à un pouvoir illégitime au nom de la justice. Dans les deux cas il ne conspire pas, il refuse seulement de participer, et il en accepte le risque.",
+    "La même exigence règle son attitude devant les juges. Supplier, c’est leur demander de violer leur serment ; il préfère perdre. Et quand la peine tombe, il ne conteste pas la compétence du tribunal, il dit : « je m’en tiens à ma peine, et eux à la leur ». Le Criton, qui se passe dans la prison, prolongera ce débat en posant la question de l’évasion."
+   ],
+   "citations": [
+    "il faut obéir à la loi, et se défendre",
+    "il a juré, non de faire grâce à qui bon lui semble, mais de juger suivant les lois"
+   ]
+  },
+  {
+   "titre": "En quoi l’Apologie est-elle un anti-plaidoyer ?",
+   "texte": [
+    "Le mot apologie désigne ici une défense devant un tribunal, et non un éloge. Socrate en connaît les règles et les détourne une à une. Un avocat gagne la bienveillance des juges : lui les avertit qu’il va leur déplaire. Un accusé s’excuse : lui demande une récompense. On amène ses enfants en larmes : il annonce qu’il en a trois et qu’il ne les montrera pas.",
+    "Son discours est pourtant construit. Il annonce un plan, réfute les accusations dans l’ordre, prévoit les objections : « Mais quelqu’un me dira peut-être » (28b), « Mais peut-être se trouvera-t-il quelqu’un parmi vous » (34c). Il raconte, interroge un témoin, cite Homère. L’homme qui se disait incapable d’éloquence sait donc conduire un discours, et il faut lire avec prudence sa modestie du commencement.",
+    "La différence tient au but. Ses adversaires veulent persuader, lui veut éclairer, et il renvoie les juges à une seule question : ce que je dis est-il juste ? L’ironie est son arme principale. Il félicite Mélitus d’avoir découvert « un grand nombre de bons précepteurs », ou Évène d’enseigner la vertu « à si bon marché ». Cette liberté de ton amuse le lecteur ; elle a pu exaspérer ceux qui jugeaient. Socrate le dit sans regret : il succombe pour n’avoir pas voulu dire ce qu’on aimait entendre."
+   ],
+   "citations": [
+    "Non, ce ne sont pas les paroles qui m’ont manqué, Athéniens, mais l’impudence",
+    "À merveille, par Junon ; tu nous as trouvé un grand nombre de bons précepteurs."
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "texte": "c’est en cela que consiste toute la vertu du juge ; celle de l’orateur est de dire la vérité.",
+   "chapitre": "Partie 1 (18a), Socrate",
+   "contexte": "Fin de l’exorde. Socrate demande qu’on oublie la forme de son discours pour ne regarder que sa justice. Il distribue les devoirs : à celui qui parle, la vérité ; à celui qui juge, l’attention à ce qui est juste. La phrase servira de mesure à tout le procès."
+  },
+  {
+   "texte": "je me vois réduit à combattre des fantômes, et à me défendre sans que personne m’attaque.",
+   "chapitre": "Partie 2 (18d), Socrate",
+   "contexte": "Socrate parle des anciennes calomnies, répandues par des inconnus. L’image dit la difficulté de répondre à une rumeur : elle n’a pas d’auteur, donc pas de contradicteur qu’on puisse interroger. On peut la citer dans un devoir sur l’opinion ou la calomnie."
+  },
+  {
+   "texte": "lui, il croit savoir, quoiqu’il ne sache rien ; et que moi, si je ne sais rien, je ne crois pas non plus savoir.",
+   "chapitre": "Partie 4 (21d), Socrate",
+   "contexte": "Socrate sort de chez l’homme politique qu’il a interrogé. Il formule la seule supériorité qu’il se reconnaisse : ne pas se tromper sur son ignorance. C’est la source la plus proche de la formule populaire, je sais que je ne sais rien."
+  },
+  {
+   "texte": "Le plus sage d’entre vous, c’est celui qui, comme Socrate, reconnaît que sa sagesse n’est rien.",
+   "chapitre": "Partie 5 (23b), Socrate faisant parler l’oracle",
+   "contexte": "Socrate traduit ce que le dieu a voulu dire. Il n’est pas désigné comme un être exceptionnel, mais comme un exemple. La sagesse humaine consiste d’abord à mesurer ses limites, face à un dieu seul vraiment sage."
+  },
+  {
+   "texte": "ce qui me perdra si je succombe, ce ne sera ni Mélitus ni Anytus, mais l’envie et la calomnie",
+   "chapitre": "Partie 8 (28a), Socrate",
+   "contexte": "Après avoir réfuté Mélitus, Socrate désigne ses vrais ennemis. Il généralise aussitôt : ces deux forces ont déjà fait périr beaucoup de gens de bien et continueront. Son cas devient celui de tous les hommes condamnés par la rumeur."
+  },
+  {
+   "texte": "craindre la mort, Athéniens, ce n’est autre chose que se croire sage sans l’être",
+   "chapitre": "Partie 8 (29a), Socrate",
+   "contexte": "Socrate applique à la mort la leçon de l’oracle. Personne ne sait ce qu’elle est ; la redouter comme un mal certain, c’est donc prétendre à un savoir qu’on n’a pas. L’argument relie sa méthode et son courage."
+  },
+  {
+   "texte": "Athéniens, je vous honore et je vous aime, mais j’obéirai plutôt au dieu qu’à vous",
+   "chapitre": "Partie 8 (29d), Socrate",
+   "contexte": "Réponse à l’acquittement conditionnel que Socrate imagine. L’affection et le refus tiennent dans la même phrase. Il ne rejette pas la cité ; il place au-dessus d’elle une obligation que le vote d’un tribunal ne peut supprimer."
+  },
+  {
+   "texte": "Je ne cesse de vous dire que ce n’est pas la richesse qui fait la vertu ; mais, au contraire, que c’est la vertu qui fait la richesse",
+   "chapitre": "Partie 8 (30b), Socrate",
+   "contexte": "Socrate résume ce qu’il répète à tous. La symétrie de la phrase inverse l’ordre habituel des priorités. Il en profite pour demander aux juges si une telle leçon peut vraiment empoisonner la jeunesse."
+  },
+  {
+   "texte": "une vie sans examen n’est pas une vie",
+   "chapitre": "Partie 14 (38a), Socrate",
+   "contexte": "Socrate explique pourquoi il ne pourrait pas se taire en exil. Examiner, c’est s’interroger soi-même et interroger les autres sur la vertu. Dans d’autres traductions, la phrase devient : une vie sans examen ne mérite pas d’être vécue."
+  },
+  {
+   "texte": "ce n’est pas là ce qui est difficile, Athéniens, que d’éviter la mort ; [39b] mais il l’est beaucoup d’éviter le crime ; il court plus vite que la mort.",
+   "chapitre": "Partie 15 (39a-b), Socrate",
+   "contexte": "Condamné, Socrate parle à ceux qui ont voté la mort. Il imagine deux poursuivants : la mort, lente, a rattrapé le vieillard ; le crime, rapide, a rattrapé les accusateurs. Le vaincu du procès n’est pas celui qu’on croit."
+  },
+  {
+   "texte": "il n’y a aucun mal pour l’homme de bien, ni pendant sa vie ni après sa mort",
+   "chapitre": "Partie 17 (41c-d), Socrate",
+   "contexte": "Socrate s’adresse aux juges qui l’ont absous et leur demande de garder cette seule vérité. Le mal dont il parle n’est pas la souffrance ou la mort, mais ce qui abîme l’âme. Un homme juste en est protégé par sa propre conduite."
+  },
+  {
+   "texte": "Mais il est temps que nous nous quittions, moi pour mourir, et vous pour vivre. Qui de nous a le meilleur partage ? Personne ne le sait, excepté Dieu.",
+   "chapitre": "Partie 17 (42a), Socrate",
+   "contexte": "Ce sont les derniers mots du texte. Après avoir donné des raisons d’espérer, Socrate retrouve son point de départ : il ne prétend pas savoir. La parole s’arrête sur une question à laquelle aucun homme ne peut répondre."
+  }
+ ],
+ "explications": [
+  {
+   "slug": "exorde",
+   "titre": "L’exorde : la vérité contre l’éloquence (17a-18a)",
+   "extrait": "Je ne sais, Athéniens, quelle impression mes accusateurs ont faite sur vous.\nPour moi, en les entendant, peu s’en est fallu que je ne me méconnusse moi-même, tant ils ont parlé d’une manière persuasive ; et cependant, à parler franchement, ils n’ont pas dit un mot qui soit véritable.\nMais, parmi tous les mensonges qu’ils ont débités, ce qui m’a le plus surpris, c’est lorsqu’ils vous ont recommandé de vous bien [17b] tenir en garde contre mon éloquence ; car, de n’avoir pas craint la honte du démenti que je vais leur donner tout-à-l’heure, en faisant voir que je ne suis point du tout éloquent, voilà ce qui m’a paru le comble de l’impudence, à moins qu’ils n’appellent éloquent celui qui dit la vérité.\nSi c’est là ce qu’ils veulent dire, j’avoue alors que je suis un habile orateur, mais non pas à leur manière ; car, encore une fois, ils n’ont pas dit un mot qui soit véritable ; et de ma bouche vous entendrez la vérité toute entière, non pas, il est vrai, Athéniens, dans les discours étudiés, comme ceux de mes adversaires, et brillants de [17c] tous les artifices du langage, mais au contraire dans les termes qui se présenteront à moi les premiers ; en effet, j’ai la confiance que je ne dirai rien qui ne soit juste.\nAinsi que personne n’attende de moi autre chose.\nVous sentez bien qu’il ne me siérait guère, à mon âge, de paraître devant vous comme un jeune homme qui s’exerce à bien parler.\nC’est pourquoi la seule grâce que je vous demande, c’est que, si vous m’entendez employer pour ma défense le même langage dont j’ai coutume de me servir dans la place publique, aux comptoirs des banquiers, où vous m’avez souvent entendu, ou partout ailleurs, vous n’en soyez pas surpris, et ne vous emportiez pas contre moi ; car c’est aujourd’hui la première fois de ma vie que je parais devant un tribunal, [17d] à l’âge de plus de soixante-dix ans ; véritablement donc je suis étranger au langage qu’on parle ici.\nEh bien ! de même que, si j’étais réellement un étranger, vous me laisseriez parler dans [18a] la langue et à la manière de mon pays, je vous conjure, et je ne crois pas vous faire une demande injuste, de me laisser maître de la forme de mon discours, bonne ou mauvaise, et de considérer seulement, mais avec attention, si ce que je dis est juste ou non : c’est en cela que consiste toute la vertu du juge ; celle de l’orateur est de dire la vérité.",
+   "situation": "Le texte s’ouvre au milieu du procès : les accusateurs viennent de parler, et l’on n’entendra pas leurs discours. Dans ces premières lignes, Socrate réagit à ce qu’ils ont dit de son éloquence, explique le langage qu’il va employer et demande aux juges de ne considérer que la justice de ses paroles. Les repères entre crochets sont ceux de la pagination de Stephanus.",
+   "problematique": "Comment Socrate transforme-t-il un aveu d’ignorance de la rhétorique en attaque contre ses adversaires et en leçon pour ses juges ?",
+   "mouvements": [
+    {
+     "titre": "Un mensonge plus effronté que les autres : l’éloquence de Socrate",
+     "lignes": "l. 1 à 3",
+     "analyse": [
+      "Socrate commence par une formule d’incertitude, « Je ne sais » : avant même l’exposé de sa philosophie, il se présente comme quelqu’un qui ignore. L’apostrophe « Athéniens » s’adresse à des citoyens plutôt qu’à des juges ; à la fin du texte, il dira que ceux qui l’ont absous méritent seuls ce second nom. La deuxième phrase paraît rendre hommage aux adversaires. Ils ont parlé « d’une manière persuasive », au point qu’il a failli se méconnaître lui-même. L’hyperbole est ironique : si un homme doute de sa propre identité en écoutant son portrait, c’est que le portrait est faux.",
+      "La chute vient après le point-virgule : « ils n’ont pas dit un mot qui soit véritable ». La négation est totale, et l’opposition entre persuader et dire vrai organise dès lors tout le passage. On peut être cru et mentir : le public vient d’en faire l’expérience sans le savoir.",
+      "La ligne 3 choisit un mensonge parmi tous les autres. Le superlatif « ce qui m’a le plus surpris » crée une attente, et l’accusation retenue surprend en effet : ce n’est ni l’impiété ni la corruption, mais l’habileté à parler. Socrate anticipe un effet ; si les juges le croient bon orateur, ils se méfieront de chaque argument. Il retourne le reproche en « comble de l’impudence », puisque la suite va le démentir. Puis il ouvre une porte par une restriction, « à moins qu’ils n’appellent éloquent celui qui dit la vérité ». Le mot éloquent change alors de sens : il ne désigne plus un art, mais une fidélité au réel."
+     ]
+    },
+    {
+     "titre": "Deux manières de parler",
+     "lignes": "l. 4 à 6",
+     "analyse": [
+      "Socrate accepte à présent le titre qu’il refusait : « j’avoue alors que je suis un habile orateur ». Le verbe avouer, dans la bouche d’un accusé, est piquant : il avoue une qualité. La correction suit aussitôt, « mais non pas à leur manière ». La phrase reprend mot pour mot l’affirmation de la ligne 2, « ils n’ont pas dit un mot qui soit véritable » ; cette répétition, soulignée par « encore une fois », montre qu’il tient là son idée principale.",
+      "Une longue antithèse oppose ensuite deux styles. D’un côté, « les discours étudiés », ornés de « tous les artifices du langage » : le vocabulaire est celui du travail et de l’éclat trompeur. De l’autre, « les termes qui se présenteront à moi les premiers ». La parole de Socrate serait spontanée, sans préparation. Le lecteur peut sourire, car la phrase qui le dit est longue, équilibrée et bien conduite : Platon fait preuve d’art en faisant parler un homme qui dit n’en avoir aucun.",
+      "La confiance de l’orateur ne repose donc pas sur son talent, mais sur le contenu : « je ne dirai rien qui ne soit juste ». La brève ligne 5 en tire la conséquence et prévient toute déception. La ligne 6 ajoute un argument de convenance. L’âge interdit à Socrate de se présenter « comme un jeune homme qui s’exerce à bien parler ». La comparaison vise les élèves des maîtres de rhétorique ; elle range discrètement les accusateurs du côté des écoliers appliqués, et l’accusé du côté des hommes mûrs."
+     ]
+    },
+    {
+     "titre": "L’étranger au tribunal et le devoir du juge",
+     "lignes": "l. 7 et 8",
+     "analyse": [
+      "La demande arrive enfin, présentée comme minime : « la seule grâce que je vous demande ». Un accusé réclame d’ordinaire la pitié ; Socrate réclame le droit de parler comme il parle tous les jours. Les lieux cités, « la place publique » et les « comptoirs des banquiers », rappellent que ses conversations étaient publiques et que les juges l’y ont souvent entendu. Il se défend déjà, sans en avoir l’air, d’enseigner des secrets.",
+      "Il donne une raison biographique : c’est la première fois qu’il paraît devant un tribunal, « à l’âge de plus de soixante-dix ans ». Le détail prouve une vie sans procès. Il prépare aussi l’image de l’étranger, d’abord affirmée, « je suis étranger au langage qu’on parle ici », puis développée en comparaison. On pardonnerait à un étranger sa langue ; qu’on pardonne donc à Socrate la sienne. L’image va plus loin qu’elle ne le dit : dans sa propre ville, le philosophe n’est pas chez lui.",
+      "La dernière phrase s’achève sur une maxime à deux volets. Les verbes à l’infinitif, laisser, considérer, dictent aux juges leur conduite, sous la politesse de « je vous conjure ». La forme du discours, « bonne ou mauvaise », ne compte plus ; seule importe la question « si ce que je dis est juste ou non ». Le mot vertu appliqué au juge, puis à l’orateur, clôt l’exorde sur une définition. L’accusé vient de fixer les règles d’après lesquelles on le jugera, et d’après lesquelles le lecteur jugera ses juges."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Analysez l’expression de l’hypothèse dans « si j’étais réellement un étranger, vous me laisseriez parler ». La phrase associe une proposition subordonnée circonstancielle de condition, introduite par la conjonction si, et une principale. Le verbe de la subordonnée est à l’imparfait de l’indicatif, celui de la principale au conditionnel présent. Ce système exprime l’irréel du présent : Socrate n’est pas un étranger au moment où il parle, l’adverbe réellement le souligne. L’hypothèse sert de base à un raisonnement par analogie, annoncé par la locution « de même que » : ce que les juges accorderaient à un étranger de fait, ils doivent l’accorder à un homme étranger aux usages du tribunal. La grammaire porte ici l’argument."
+   ],
+   "conclusion": [
+    "Cet exorde remplit sa fonction traditionnelle, rendre l’auditoire attentif, mais il en déplace les moyens. Socrate ne flatte pas, il avertit. Il oppose une parole qui persuade à une parole qui dit vrai, se fait étranger dans sa propre cité et définit le devoir de chacun. Tout le procès pourra être lu à la lumière de la dernière phrase : si les juges se trompent, ce ne sera pas l’accusé qui aura manqué à sa tâche."
+   ],
+   "ouverture": [
+    "Après la condamnation, Socrate revient sur ce thème (38d) : il n’a pas manqué de paroles, dit-il, mais d’impudence. Le début et la fin du texte se répondent. On peut aussi rapprocher ce passage de L’Étranger d’Albert Camus (1942) : au tribunal, Meursault parle sans feindre l’émotion qu’on attend de lui, et cette franchise pèse contre lui."
+   ]
+  },
+  {
+   "slug": "oracle-de-delphes",
+   "titre": "L’oracle de Delphes et l’homme politique (21b-21e)",
+   "extrait": "Quand je sus la réponse de l’oracle, je me dis en moi-même : que veut dire le dieu ?\nQuel sens cachent ses paroles ?\nCar je sais bien qu’il n’y a en moi aucune sagesse, ni petite ni grande ; que veut-il donc dire, en me déclarant le plus sage des hommes ?\nCar enfin il ne ment point ; un dieu ne saurait mentir.\nJe fus long-temps dans une extrême perplexité sur le sens de l’oracle, jusqu’à ce qu’enfin, après bien des incertitudes, je pris le parti que vous allez entendre pour [21c] connaître l’intention du dieu.\nJ’allai chez un de nos concitoyens, qui passe pour un des plus sages de la ville ; et j’espérais que là, mieux qu’ailleurs, je pourrais confondre l’oracle, et lui dire : tu as déclaré que je suis le plus sage des hommes, et celui-ci est plus sage que moi.\nExaminant donc cet homme, dont je n’ai que faire de vous dire le nom, il suffit que c’était un de nos plus grands politiques, et m’entretenant avec lui, je trouvai qu’il passait pour sage aux yeux de tout le monde, surtout aux siens, et qu’il ne l’était point.\nAprès cette découverte, je m’efforçai de lui faire voir qu’il n’était nullement ce qu’il croyait être ; et voilà déjà ce qui me rendit odieux [21d] à cet homme et à tous ses amis, qui assistaient à notre conversation.\nQuand je l’eus quitté, je raisonnai ainsi en moi-même : je suis plus sage que cet homme.\nIl peut bien se faire que ni lui ni moi ne sachions rien de fort merveilleux ; mais il y a cette différence que lui, il croit savoir, quoiqu’il ne sache rien ; et que moi, si je ne sais rien, je ne crois pas non plus savoir.\nIl me semble donc qu’en cela du moins je suis un peu plus sage, que je ne crois pas savoir [21e] ce que je ne sais point.",
+   "situation": "Socrate vient de rapporter la question posée à Delphes par Chérephon : la Pythie a répondu qu’aucun homme n’était plus sage que lui. L’extrait raconte sa perplexité, puis sa première vérification, auprès d’un homme politique dont il tait le nom, et la conclusion qu’il en tire sur sa propre sagesse. Les repères entre crochets sont ceux de la pagination de Stephanus.",
+   "problematique": "Comment le récit d’une enquête fait-il naître une nouvelle définition de la sagesse ?",
+   "mouvements": [
+    {
+     "titre": "Une énigme venue du dieu",
+     "lignes": "l. 1 à 5",
+     "analyse": [
+      "Le passage est un récit au passé simple, « je me dis en moi-même », qui fait entrer le lecteur dans une conversation intérieure. Deux questions se suivent, « que veut dire le dieu ? » et « Quel sens cachent ses paroles ? ». Socrate, qui interroge d’habitude les autres, s’interroge ici lui-même. Le verbe cacher suppose que l’oracle ne se livre pas d’emblée : il faut l’interpréter.",
+      "La ligne 3 pose le premier terme du problème. « Car je sais bien qu’il n’y a en moi aucune sagesse, ni petite ni grande » : l’adverbe bien et le couple d’adjectifs ferment toutes les issues. La ligne 4 pose le second terme : « un dieu ne saurait mentir ». La phrase, au présent, a valeur de vérité générale. Les deux certitudes sont incompatibles en apparence, et c’est de leur choc que part la recherche. Il faut noter que Socrate ne met pas en doute la parole du dieu ; il doute de l’avoir comprise. Pour un homme accusé d’impiété, la nuance a son importance.",
+      "La ligne 5 ralentit le récit. Les mots « long-temps », « extrême perplexité », « bien des incertitudes » insistent sur la durée de l’embarras. Socrate ne tire aucune vanité de l’oracle, il en est troublé. Le « parti » qu’il prend enfin est présenté comme un acte d’obéissance, pris pour « connaître l’intention du dieu ». Le lecteur apprend ainsi que ses interrogatoires, tant reprochés, sont nés d’un scrupule religieux."
+     ]
+    },
+    {
+     "titre": "L’épreuve d’un sage officiel",
+     "lignes": "l. 6 à 8",
+     "analyse": [
+      "L’enquête commence par un choix logique : pour montrer que l’oracle ne peut se comprendre au premier degré, il suffit de trouver un homme plus sage. Socrate va chez quelqu’un qui « passe pour un des plus sages de la ville ». Le verbe passer pour annonce la suite ; il s’agit d’une réputation. L’expression « confondre l’oracle » étonne par sa hardiesse, et le petit discours préparé pour le dieu, au tutoiement, donne à la scène un tour presque comique.",
+      "La ligne 7 mêle la discrétion et la pointe. Socrate dit ne pas donner le nom, puis ajoute que c’était « un de nos plus grands politiques » : l’anonymat protège l’individu et élargit la critique à tout un milieu. Le résultat de l’examen tient en une progression. L’homme passe pour sage « aux yeux de tout le monde, surtout aux siens », et il ne l’est pas. La restriction « surtout aux siens » désigne le vrai défaut, l’illusion sur soi.",
+      "La ligne 8 montre ce que coûte la vérité. Socrate ne se contente pas de constater, il s’efforce de « faire voir » à l’autre son erreur. L’intention est bonne, l’effet désastreux : voilà « ce qui me rendit odieux » à cet homme et à ses amis, dit-il. La présence de témoins aggrave l’humiliation. La formule « voilà déjà » rattache l’anecdote au procès : Socrate est en train d’expliquer aux juges d’où viennent les calomnies. Le récit philosophique est donc aussi un argument de défense."
+     ]
+    },
+    {
+     "titre": "La sagesse de ne pas croire savoir",
+     "lignes": "l. 9 à 11",
+     "analyse": [
+      "Seul de nouveau, Socrate raisonne « en moi-même », comme au début : l’extrait se referme en boucle, mais la perplexité a laissé place à un jugement. « Je suis plus sage que cet homme » pourrait passer pour de l’orgueil. La ligne 10 corrige aussitôt cette impression par une concession : « Il peut bien se faire que ni lui ni moi ne sachions rien de fort merveilleux ». Les deux hommes sont à égalité quant au savoir.",
+      "La différence tient dans un parallélisme. D’un côté, « il croit savoir, quoiqu’il ne sache rien » ; de l’autre, « si je ne sais rien, je ne crois pas non plus savoir ». Les mêmes verbes, savoir et croire, reviennent dans les deux membres ; seule change la négation de croire. Le verbe savoir est nié pour tous les deux, si bien que toute la distance vient du regard que chacun porte sur lui-même. La sagesse n’est plus une quantité de connaissances, elle devient une lucidité.",
+      "La ligne 11 conclut avec prudence. « Il me semble », « en cela du moins », « un peu plus sage » : chaque mot réduit la prétention. Socrate applique à sa propre conclusion la règle qu’il vient de découvrir, ne pas affirmer plus qu’il ne sait. L’oracle est donc vrai, mais dans un sens que personne n’attendait, et l’enquêteur qui voulait le confondre se retrouve son témoin. On comprend aussi pourquoi l’enquête ne peut s’arrêter : il faut vérifier auprès d’autres hommes que cette illusion est générale."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Étudiez la négation dans « quoiqu’il ne sache rien ; et que moi, si je ne sais rien, je ne crois pas non plus savoir ». Les deux premières négations associent l’adverbe ne au pronom indéfini rien, complément d’objet direct du verbe savoir : elles sont partielles, car elles portent sur l’objet du savoir. La troisième, ne… pas, porte sur le verbe croire et nie la proposition entière : elle est totale. La locution non plus la relie à ce qui précède. La subordonnée « quoiqu’il ne sache rien » exprime la concession et demande le subjonctif. Socrate n’a donc rien de plus que l’autre ; il a une erreur en moins, celle de croire qu’il sait."
+   ],
+   "conclusion": [
+    "Le passage raconte comment naît une vocation. Une réponse obscure, une visite décevante, un raisonnement simple : Socrate passe de l’embarras à une idée neuve, la sagesse comme conscience de ses limites. Le récit sert en même temps sa défense, puisqu’il montre que son activité vient du dieu et que la haine dont il souffre vient de l’amour-propre blessé."
+   ],
+   "ouverture": [
+    "Plus loin (29a), Socrate applique la même règle à la mort : la craindre, c’est croire connaître ce qu’on ne connaît pas. Dans Les Nuées, comédie jouée en 423 av. J.-C., Aristophane avait montré un Socrate tout différent, maître d’école ridicule suspendu dans un panier. Comparer les deux portraits fait mesurer l’écart entre la légende combattue ici et l’image que Platon veut laisser."
+   ]
+  },
+  {
+   "slug": "mission-de-socrate",
+   "titre": "« J’obéirai plutôt au dieu qu’à vous » : la mission (29d-30c)",
+   "extrait": "Athéniens, je vous honore et je vous aime, mais j’obéirai plutôt au dieu qu’à vous ; et tant que je respirerai et que j’aurai un peu de force, je ne cesserai de m’appliquer à la philosophie, de vous donner des avertissements et des conseils, et de tenir à tous ceux que je rencontrerai mon langage ordinaire : ô mon ami ! comment, étant Athénien, de la plus grande ville et la plus renommée pour les lumières et la puissance, ne rougis-tu pas de ne penser qu’à amasser des richesses, à acquérir du crédit et [29e] des honneurs, sans t’occuper de la vérité et de la sagesse, de ton âme et de son perfectionnement ?\nEt si quelqu’un de vous prétend le contraire, et me soutient qu’il s’en occupe, je ne l’en croirai point sur sa parole, je ne le quitterai point ; mais je l’interrogerai, je l’examinerai, je le confondrai, et si je trouve qu’il ne soit pas vertueux, [30a] mais qu’il fasse semblant de l’être, je lui ferai honte de mettre si peu de prix aux choses les plus précieuses, et d’en mettre tant à celles qui n’en ont aucun.\nVoilà de quelle manière je parlerai à tous ceux que je rencontrerai, jeunes et vieux, concitoyens et étrangers, mais plutôt à vous, Athéniens, parce que vous me touchez de plus près, et sachez que c’est là ce que le dieu m’ordonne, et je suis persuadé qu’il ne peut y avoir rien de plus avantageux à la république que mon zèle à remplir l’ordre du dieu : car toute mon occupation est de vous persuader, [30b] jeunes et vieux, qu’avant le soin du corps et des richesses, avant tout autre soin, est celui de l’âme et de son perfectionnement.\nJe ne cesse de vous dire que ce n’est pas la richesse qui fait la vertu ; mais, au contraire, que c’est la vertu qui fait la richesse, et que c’est de là que naissent tous les autres biens publics et particuliers.\nSi, en parlant ainsi, je corromps la jeunesse, il faut que ces maximes soient un poison, car si on prétend que je dis autre chose, on se trompe, ou l’on vous en impose.\nAinsi donc, je n’ai qu’à vous dire : Faites ce que demande Anytus, ou ne le faites pas ; renvoyez-moi, ou ne me renvoyez pas ; je ne ferai jamais autre chose, quand je devrais [30c] mourir mille fois…",
+   "situation": "Socrate vient d’imaginer que les juges lui proposent la liberté, à condition qu’il cesse de philosopher, sous peine de mort. L’extrait donne sa réponse. Il y décrit les questions qu’il pose aux passants, l’ordre des biens qu’il défend, et défie enfin le tribunal de le faire changer. Les repères entre crochets sont ceux de la pagination de Stephanus.",
+   "problematique": "Comment Socrate fait-il d’un refus d’obéir la preuve de son dévouement à la cité ?",
+   "mouvements": [
+    {
+     "titre": "Le refus et le portrait du questionneur",
+     "lignes": "l. 1 et 2",
+     "analyse": [
+      "La réponse commence par deux verbes d’affection, « je vous honore et je vous aime », avant le mais qui renverse tout : « mais j’obéirai plutôt au dieu qu’à vous ». Le comparatif établit une hiérarchie sans mépris. Socrate ne nie pas l’autorité des Athéniens, il en reconnaît une plus haute. Le futur de l’indicatif, repris dans « je ne cesserai », donne à la phrase la fermeté d’un engagement, et la subordonnée « tant que je respirerai » fixe la seule limite possible, la mort.",
+      "Philosopher reçoit ici un contenu concret : donner « des avertissements et des conseils » et tenir son « langage ordinaire ». Pour le faire comprendre, Socrate rejoue la scène. Le discours direct, « ô mon ami ! », transforme les juges en passants interpellés sur la place. L’éloge d’Athènes, « la plus grande ville et la plus renommée », sert de levier au reproche : plus la cité est grande, plus la faute est honteuse. La question « ne rougis-tu pas » oppose alors deux listes. Aux richesses, au crédit et aux honneurs répondent la vérité, la sagesse et l’âme.",
+      "La ligne 2 imagine un interlocuteur qui se défend. Socrate accumule les verbes au futur : « je l’interrogerai, je l’examinerai, je le confondrai ». La gradation reproduit les étapes de sa méthode, de la question à la réfutation. L’obstination est marquée par « je ne le quitterai point ». Le but n’est pas d’humilier, mais de dénoncer une apparence : si l’homme n’est pas vertueux et ne fait que « semblant de l’être », il aura honte. Le reproche final porte sur une erreur d’évaluation, mettre peu de prix aux choses précieuses et beaucoup à celles qui n’en ont pas."
+     ]
+    },
+    {
+     "titre": "Le soin de l’âme, service de la cité",
+     "lignes": "l. 3 et 4",
+     "analyse": [
+      "Après l’exemple, la généralisation. « Voilà de quelle manière je parlerai à tous » : les couples « jeunes et vieux, concitoyens et étrangers » montrent que personne n’est exclu, et rappellent qu’il ne vise pas particulièrement les jeunes gens, comme l’accusation le prétend. Une préférence se glisse pourtant, « plutôt à vous, Athéniens, parce que vous me touchez de plus près ». Celui qu’on accuse d’être un mauvais citoyen se réclame d’une proximité particulière avec les siens.",
+      "Socrate rattache aussitôt cette conduite au dieu, « c’est là ce que le dieu m’ordonne », puis à l’intérêt public : rien n’est « plus avantageux à la république » que son zèle. L’argument répond d’un coup aux deux chefs d’accusation. L’homme qu’on dit impie obéit à un ordre divin ; celui qu’on dit corrupteur rend service à la ville.",
+      "Vient la thèse. La répétition d’avant, « avant le soin du corps et des richesses, avant tout autre soin », retarde le mot attendu, « celui de l’âme et de son perfectionnement ». La ligne 4 la redit sous forme d’antithèse croisée : non pas la richesse qui fait la vertu, mais « la vertu qui fait la richesse ». Le chiasme inverse les priorités ordinaires. Socrate ne condamne pas les biens matériels, il les fait dépendre d’autre chose, et il les étend aux « biens publics et particuliers ». Le soin de l’âme concerne l’individu, mais la cité entière en dépend."
+     ]
+    },
+    {
+     "titre": "Le défi aux juges",
+     "lignes": "l. 5 et 6",
+     "analyse": [
+      "La ligne 5 revient au procès par un raisonnement ironique. « Si, en parlant ainsi, je corromps la jeunesse, il faut que ces maximes soient un poison ». Socrate reprend les mots de la plainte et en montre la conséquence absurde, puisque l’auditoire vient d’entendre ces maximes et qu’elles invitent à la vertu. Le mot poison frappe d’autant plus le lecteur moderne qu’il connaît la suite : Socrate mourra en buvant la ciguë. Il s’agit d’un effet produit par l’histoire, que le texte de l’Apologie n’annonce pas.",
+      "Il ferme ensuite la porte aux rumeurs : si l’on prétend qu’il dit autre chose, « on se trompe, ou l’on vous en impose ». L’alternative ne laisse à ses adversaires que l’erreur ou la tromperie.",
+      "La dernière ligne est la plus tendue. Les impératifs vont par paires contraires : « Faites ce que demande Anytus, ou ne le faites pas ; renvoyez-moi, ou ne me renvoyez pas ». Le balancement met les deux décisions sur le même plan, comme si le verdict n’avait pas de prise sur lui. L’accusé, qui devrait attendre une décision, la rend indifférente. La conclusion, « je ne ferai jamais autre chose », oppose à ces hésitations une volonté sans condition, et l’hyperbole « mourir mille fois » pousse à l’extrême la menace qu’on agite contre lui. Les points de suspension marquent une interruption : la phrase suivante demande aux Athéniens de ne pas murmurer. Le discours a donc touché, et choqué."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Analysez l’interrogation dans « ne rougis-tu pas de ne penser qu’à amasser des richesses ». L’interrogation est directe et totale : on pourrait y répondre par oui, non ou si. Elle est marquée par l’inversion du verbe et du pronom sujet, rougis-tu. Elle est aussi à la forme négative, ne… pas, ce qui oriente la réponse : le locuteur suggère que l’autre devrait rougir. C’est une question rhétorique, équivalente à un reproche. Le groupe infinitif contient une seconde tournure, ne… que, qui n’est pas une vraie négation mais une restriction : ne penser qu’à amasser signifie penser seulement à amasser. Socrate blâme donc l’exclusivité de ce souci, non le souci lui-même."
+   ],
+   "conclusion": [
+    "Le refus d’obéir se change en déclaration de service. Socrate reste à son poste parce que le dieu l’ordonne et parce que la cité en a besoin. En décrivant sa pratique, il répond à l’accusation mieux que par une dénégation : il fait entendre ce qu’il dit aux jeunes gens. En défiant les juges, il prend cependant le risque de les perdre."
+   ],
+   "ouverture": [
+    "L’image de l’éperon, quelques lignes plus bas (30e), prolonge ce passage : le philosophe pique une cité endormie. Hors de Platon, le Manuel d’Épictète s’achève sur une phrase prêtée à Socrate, selon laquelle Anytus et Mélitus peuvent le tuer mais non lui nuire. Le philosophe stoïcien a retenu de l’Apologie (30c-d) la leçon d’une liberté intérieure que le tribunal n’atteint pas."
+   ]
+  },
+  {
+   "slug": "derniers-mots",
+   "titre": "La fin : les adieux de Socrate (41c-42a)",
+   "extrait": "C’est pourquoi, mes juges, soyez pleins d’espérance dans la mort, et ne pensez qu’à [41d] cette vérité, qu’il n’y a aucun mal pour l’homme de bien, ni pendant sa vie ni après sa mort, et que les dieux ne l’abandonnent jamais ; car ce qui m’arrive n’est point l’effet du hasard, et il est clair pour moi que mourir dès à présent, et être délivré des soucis de la vie, était ce qui me convenait le mieux ; aussi la voix céleste s’est tue aujourd’hui, et je n’ai aucun ressentiment contre mes accusateurs, ni contre ceux qui m’ont condamné, quoique leur intention n’ait pas été de me faire du bien, et qu’ils n’aient cherché qu’à me nuire ; en quoi j’aurais bien quelque raison de me plaindre d’eux.\n[41e] Je ne leur ferai qu’une seule prière.\nLorsque mes enfants seront grands, si vous les voyez rechercher les richesses ou toute autre chose plus que la vertu, punissez-les, en les tourmentant comme je vous ai tourmentés ; et, s’ils se croient quelque chose, quoiqu’ils ne soient rien, faites-les rougir de leur insouciance et de leur présomption : c’est ainsi que je me suis conduit avec vous.\nSi vous faites cela, moi et mes enfants nous n’aurons qu’à nous louer de votre justice.\n[42a] Mais il est temps que nous nous quittions, moi pour mourir, et vous pour vivre.\nQui de nous a le meilleur partage ?\nPersonne ne le sait, excepté Dieu.",
+   "situation": "Condamné à mort, Socrate parle à ceux des juges qui avaient voté pour lui. Il vient de comparer la mort à un sommeil sans rêve ou à un voyage vers les grands hommes du passé. L’extrait contient sa dernière leçon, la prière qu’il fait à propos de ses enfants et les mots par lesquels il prend congé. Les repères entre crochets sont ceux de la pagination de Stephanus.",
+   "problematique": "Comment Socrate fait-il de ses adieux une dernière leçon, sans prétendre à un savoir qu’il n’a pas ?",
+   "mouvements": [
+    {
+     "titre": "Une espérance sans rancune",
+     "lignes": "l. 1",
+     "analyse": [
+      "« C’est pourquoi » tire la conséquence de tout ce qui précède. L’adresse « mes juges » n’est pas une politesse : Socrate a expliqué qu’il réservait ce nom à ceux qui l’ont absous. Les deux impératifs, soyez et pensez, renversent les rôles. Celui qui va mourir réconforte ceux qui vont vivre.",
+      "La vérité annoncée est une formule absolue : « il n’y a aucun mal pour l’homme de bien, ni pendant sa vie ni après sa mort ». La double négation, ni… ni, couvre la totalité du temps. Elle paraît démentie par la situation, puisque l’orateur vient d’être condamné. Il faut donc comprendre le mot mal autrement que ses adversaires : la mort n’en est pas un, seule l’injustice abîme un homme. L’affirmation s’appuie sur une confiance religieuse, « les dieux ne l’abandonnent jamais », remarquable chez un homme condamné pour impiété.",
+      "Socrate passe ensuite au cas particulier. Rien n’est dû au « hasard » ; mourir était « ce qui me convenait le mieux ». La preuve est le silence de la voix, qui « s’est tue aujourd’hui ». Il en déduit une attitude morale : « je n’ai aucun ressentiment ». La concession qui suit évite toute naïveté. Les accusateurs voulaient lui nuire, et il aurait « quelque raison de me plaindre d’eux ». Il distingue l’effet, qui est bon, de l’intention, qui était mauvaise. Le pardon n’efface pas le jugement."
+     ]
+    },
+    {
+     "titre": "Une prière paradoxale pour ses enfants",
+     "lignes": "l. 2 à 4",
+     "analyse": [
+      "La brève ligne 2 crée une attente : « Je ne leur ferai qu’une seule prière ». L’homme qui refusait de supplier pour lui-même demanderait-il enfin une faveur ? Le pronom leur surprend, puisqu’il désigne ceux qui l’ont condamné. Quand il évoquait ses trois fils pendant sa défense, il refusait de les montrer pour attendrir le tribunal ; il en parle maintenant que le vote est acquis et qu’il n’a plus rien à gagner.",
+      "La demande est l’inverse de ce qu’un père souhaite d’ordinaire. « Punissez-les, en les tourmentant comme je vous ai tourmentés » : la répétition du verbe tourmenter reprend le reproche que les Athéniens lui adressaient et en fait un bienfait. Deux conditions sont posées. La première concerne l’ordre des biens, « rechercher les richesses ou toute autre chose plus que la vertu ». La seconde vise la fausse opinion de soi, « s’ils se croient quelque chose, quoiqu’ils ne soient rien ». Ce sont les deux défauts combattus dans tout le discours, l’amour de l’argent et l’ignorance qui s’ignore. En une phrase, Socrate résume son œuvre.",
+      "Il en transmet aussi la charge. « C’est ainsi que je me suis conduit avec vous » : les Athéniens qu’il piquait de ses questions deviendraient à leur tour des questionneurs. La ligne 4 surprend encore par le mot « justice ». S’ils traitent ainsi ses fils, le père et les enfants auront reçu ce qui leur est dû. L’examen, vécu comme une agression, est désigné comme un acte de justice."
+     ]
+    },
+    {
+     "titre": "La séparation et la question ouverte",
+     "lignes": "l. 5 à 7",
+     "analyse": [
+      "« Mais il est temps que nous nous quittions » : la phrase est d’une grande simplicité, comme la fin d’une conversation. La symétrie, « moi pour mourir, et vous pour vivre », place les deux destins en balance. Les deux infinitifs, brefs et opposés, ne reçoivent aucun adjectif. L’auteur se garde de toute plainte.",
+      "On attendrait que la vie l’emporte. La question « Qui de nous a le meilleur partage ? » suspend cette évidence. Le mot partage appartient au vocabulaire de l’héritage et du sort : chacun reçoit une part, et l’on ignore laquelle est la bonne. Pour des juges qui croyaient infliger le pire des maux, l’incertitude est une réponse redoutable.",
+      "« Personne ne le sait, excepté Dieu. » La dernière phrase fait écho à l’oracle. Au début, Socrate se distinguait en refusant de croire savoir ce qu’il ignorait ; il reste fidèle à cette règle devant sa propre mort. Il vient de dire son espérance, il ne la transforme pas en certitude. La sagesse complète appartient au divin, comme il l’avait dit d’Apollon. Le nom Dieu, au singulier et avec une majuscule, est un choix de Victor Cousin ; la traduction de Maurice Croiset écrit la divinité. Le texte s’arrête là, sans narrateur, sans réaction du public : la dernière voix entendue est celle de l’homme qu’on voulait faire taire."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Analysez les propositions subordonnées dans « Lorsque mes enfants seront grands, si vous les voyez rechercher les richesses ou toute autre chose plus que la vertu, punissez-les ». La principale est « punissez-les », à l’impératif, qui exprime une prière. La première subordonnée, introduite par la conjonction lorsque, est circonstancielle de temps ; son verbe est au futur. La seconde, introduite par si, est circonstancielle de condition ; son verbe est au présent, car si de condition n’est pas suivi du futur, même quand le fait est à venir. Cette seconde proposition contient une proposition infinitive, « rechercher les richesses », dont le pronom les est le sujet. Le temps est certain, la faute seulement possible : Socrate demande une vigilance, pas un châtiment annoncé."
+   ],
+   "conclusion": [
+    "Ces adieux condensent l’Apologie. On y retrouve la confiance de l’homme juste, la critique de la richesse et de la présomption, la mission d’éveiller les autres, et surtout la prudence de celui qui ne prétend pas savoir. Socrate ne gagne pas son procès, mais il garde le dernier mot, et ce mot est une question."
+   ],
+   "ouverture": [
+    "Platon raconte la suite dans deux autres dialogues : le Criton, où Socrate refuse de s’évader de sa prison, et le Phédon, qui rapporte son dernier jour et sa mort. En 1787, le peintre Jacques-Louis David représente cet instant dans La Mort de Socrate : le philosophe, un doigt levé, tend la main vers la coupe de ciguë au milieu de ses amis affligés."
+   ]
+  }
+ ],
+ "fiche_bac": {
+  "intro": "L’Apologie de Socrate s’étudie surtout en philosophie : Platon figure dans la liste d’auteurs du programme de terminale. En français, le texte peut nourrir une réflexion sur la parole, la justice et l’engagement.",
+  "problematiques": [
+   "Socrate cherche-t-il vraiment à être acquitté ?",
+   "En quoi reconnaître son ignorance est-il une forme de sagesse ?",
+   "Peut-on désobéir à la cité par fidélité à la justice ?",
+   "Comment Platon fait-il d’un procès perdu une victoire morale ?",
+   "Quelle différence l’Apologie établit-elle entre persuader et dire la vérité ?"
+  ],
+  "axes": [
+   {
+    "titre": "Axe 1 : un accusé qui juge ses juges",
+    "arguments": [
+     "Dès l’exorde (18a), Socrate rappelle au juge son devoir : regarder si ce qu’on lui dit est juste.",
+     "L’interrogatoire de Mélitus (24c-27e) inverse les places : l’accusateur doit répondre, se tait, se contredit.",
+     "Après la condamnation (39c-d), il annonce aux votants qu’ils devront à leur tour rendre compte de leur vie."
+    ]
+   },
+   {
+    "titre": "Axe 2 : la philosophie comme mission",
+    "arguments": [
+     "L’oracle de Delphes (21a) donne à l’enquête une origine divine, ce qui répond au reproche d’impiété.",
+     "La comparaison avec le poste du soldat (28e) fait du silence une désertion.",
+     "L’image de l’éperon (30e) montre un philosophe utile parce qu’il dérange.",
+     "La pauvreté de Socrate (31c) prouve qu’il ne tire aucun profit de son activité."
+    ]
+   },
+   {
+    "titre": "Axe 3 : l’injustice est pire que la mort",
+    "arguments": [
+     "Le fils de Thétis (28c) choisit de mourir plutôt que de vivre en lâche.",
+     "Aux Arginuses et devant les Trente (32b-d), Socrate a risqué sa vie pour ne pas participer à une faute.",
+     "La mort et le crime poursuivent les hommes, et le crime court plus vite (39b).",
+     "Socrate conclut qu’aucun mal n’atteint l’homme de bien (41d)."
+    ]
+   },
+   {
+    "titre": "Axe 4 : une parole de vérité, mais pas sans art",
+    "arguments": [
+     "Il dit parler comme sur la place publique (17c), sans discours étudié.",
+     "Il annonce pourtant un plan (18a-b), prévoit les objections et cite Homère.",
+     "Son ironie, par exemple lorsqu’il félicite Mélitus d’avoir trouvé tant de précepteurs (24e), ridiculise sans insulter.",
+     "Il refuse la mise en scène des enfants et des larmes (34c), tout en faisant savoir qu’il aurait pu y recourir."
+    ]
+   }
+  ],
+  "sujets": [
+   "Suffit-il de dire la vérité pour être cru ? Vous répondrez en vous appuyant sur l’Apologie de Socrate et sur d’autres textes.",
+   "Le philosophe doit-il déranger la cité ?",
+   "Une vie sans examen est-elle encore une vie humaine ?",
+   "Peut-on perdre un procès et avoir raison ?"
+  ],
+  "oeuvres_en_echo": [
+   "Platon, Criton : Socrate, en prison, refuse l’évasion que son ami lui a préparée. À lire pour la question de l’obéissance aux lois.",
+   "Platon, Phédon : le dernier jour de Socrate, avec un long entretien sur l’immortalité de l’âme. Il donne une réponse là où l’Apologie laisse une alternative.",
+   "Xénophon, Apologie de Socrate : un autre récit du procès, par un disciple absent d’Athènes. Socrate y préfère la mort aux misères de la vieillesse et refuse de proposer une peine.",
+   "Aristophane, Les Nuées (423 av. J.-C.) : la comédie que Socrate accuse d’avoir répandu sa mauvaise réputation.",
+   "Montaigne, Essais, livre III, chapitre 12 : Montaigne y fait parler Socrate devant ses juges, en reprenant l’Apologie, et admire la simplicité de son langage.",
+   "Albert Camus, L’Étranger (1942) : un accusé y est jugé sur son attitude autant que sur son acte, parce qu’il ne joue pas l’émotion attendue."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Quel âge Socrate dit-il avoir au moment du procès ?",
+   "choix": [
+    "Cinquante ans",
+    "Soixante ans",
+    "Plus de soixante-dix ans",
+    "Plus de quatre-vingts ans"
+   ],
+   "bonne": 2,
+   "explication": "Dans l’exorde (17d), il précise que c’est la première fois qu’il paraît devant un tribunal, à plus de soixante-dix ans."
+  },
+  {
+   "q": "Qui sont, pour Socrate, ses accusateurs les plus redoutables ?",
+   "choix": [
+    "Les anciens, qui répandent des rumeurs depuis des années",
+    "Les généraux des Arginuses",
+    "Mélitus et Lycon",
+    "Les Trente"
+   ],
+   "bonne": 0,
+   "explication": "En 18b, il les dit plus à craindre qu’Anytus et ses alliés : ils ont prévenu les juges contre lui dès l’enfance."
+  },
+  {
+   "q": "Qui a interrogé l’oracle de Delphes sur la sagesse de Socrate ?",
+   "choix": [
+    "Platon",
+    "Criton",
+    "Socrate lui-même",
+    "Chérephon"
+   ],
+   "bonne": 3,
+   "explication": "Chérephon, ami d’enfance de Socrate, mort au moment du procès, a posé la question (21a). Son frère peut en témoigner."
+  },
+  {
+   "q": "Dans quel ordre Socrate mène-t-il son enquête ?",
+   "choix": [
+    "Poètes, artisans, politiques",
+    "Politiques, poètes, artisans",
+    "Artisans, politiques, poètes",
+    "Sophistes, poètes, juges"
+   ],
+   "bonne": 1,
+   "explication": "Il va d’abord chez un homme politique, puis chez les poètes, enfin chez les artisans, que Cousin appelle artistes (21c-22e)."
+  },
+  {
+   "q": "Que reproche Socrate aux artisans ?",
+   "choix": [
+    "De ne pas connaître leur métier",
+    "De se faire payer trop cher",
+    "De croire tout savoir parce qu’ils connaissent leur métier",
+    "De composer sans comprendre"
+   ],
+   "bonne": 2,
+   "explication": "Ils ont un savoir réel, mais leur présomption sur le reste gâte leur habileté (22d-e). Composer sans comprendre est le défaut des poètes."
+  },
+  {
+   "q": "Selon Mélitus, qui rend les jeunes Athéniens meilleurs ?",
+   "choix": [
+    "Tous les Athéniens, sauf Socrate",
+    "Les seuls sénateurs",
+    "Les sophistes",
+    "Les pères de famille"
+   ],
+   "bonne": 0,
+   "explication": "Pressé de questions, il cite les lois, les juges, les auditeurs, les sénateurs, puis l’assemblée (24e-25a)."
+  },
+  {
+   "q": "À quel philosophe Socrate renvoie-t-il l’idée que le soleil est une pierre ?",
+   "choix": [
+    "Gorgias",
+    "Évène",
+    "Hippias",
+    "Anaxagore"
+   ],
+   "bonne": 3,
+   "explication": "Il répond à Mélitus que ces opinions remplissent les livres d’Anaxagore de Clazomènes (26d)."
+  },
+  {
+   "q": "À quoi Socrate se compare-t-il dans cette traduction, pour décrire son rôle dans la cité ?",
+   "choix": [
+    "À un médecin",
+    "À un éperon qui réveille un cheval",
+    "À un berger",
+    "À un pilote de navire"
+   ],
+   "bonne": 1,
+   "explication": "Athènes est un coursier puissant mais alourdi, qui a besoin d’un éperon (30e). D’autres traductions parlent d’un taon."
+  },
+  {
+   "q": "Que fait la voix divine de Socrate ?",
+   "choix": [
+    "Elle lui dicte ses discours",
+    "Elle lui annonce l’avenir de la cité",
+    "Elle le détourne parfois d’agir, sans jamais l’y pousser",
+    "Elle lui ordonne de faire de la politique"
+   ],
+   "bonne": 2,
+   "explication": "Il le dit en 31d : la voix le retient, elle ne l’exhorte à rien. Elle l’a justement écarté des affaires publiques."
+  },
+  {
+   "q": "Que fait Socrate quand les Trente lui ordonnent d’aller chercher Léon ?",
+   "choix": [
+    "Il rentre chez lui",
+    "Il obéit avec les quatre autres",
+    "Il s’enfuit à Salamine",
+    "Il prévient Léon"
+   ],
+   "bonne": 0,
+   "explication": "Les quatre autres partent pour Salamine ; Socrate se retire dans sa maison (32d), au risque d’être mis à mort."
+  },
+  {
+   "q": "Que propose d’abord Socrate quand il doit fixer sa peine ?",
+   "choix": [
+    "L’exil",
+    "Une amende de cent mines",
+    "Une année de prison",
+    "D’être nourri au Prytanée"
+   ],
+   "bonne": 3,
+   "explication": "Il estime mériter une récompense (36d-37a). Il propose ensuite une mine, puis trente mines garanties par ses amis (38b)."
+  },
+  {
+   "q": "Quelles sont les deux hypothèses de Socrate sur la mort ?",
+   "choix": [
+    "Une punition ou une récompense",
+    "Un sommeil sans rêve ou un passage vers un autre lieu",
+    "Une renaissance ou un oubli",
+    "Un châtiment des dieux ou un hasard"
+   ],
+   "bonne": 1,
+   "explication": "En 40c, il envisage l’anéantissement de toute conscience ou le voyage de l’âme. Dans les deux cas, il y voit un bien."
+  },
+  {
+   "q": "Que demande Socrate pour ses enfants ?",
+   "choix": [
+    "Qu’on leur verse une pension",
+    "Qu’on les confie à Platon",
+    "Qu’on les tourmente s’ils préfèrent la richesse à la vertu",
+    "Qu’on les éloigne d’Athènes"
+   ],
+   "bonne": 2,
+   "explication": "C’est la seule prière qu’il adresse à ceux qui l’ont condamné (41e) : traiter ses fils comme il a traité les Athéniens."
+  }
+ ],
+ "contexte": {
+  "intro": "L’Apologie met en scène un procès réel, tenu à Athènes en 399 av. J.-C., et a été écrite après la mort de Socrate par l’un de ses disciples.",
+  "auteur": [
+   "Platon naît vers 428 ou 427 av. J.-C. et meurt vers 348 ou 347 av. J.-C. Il a une vingtaine d’années quand il rencontre Socrate et passe environ huit ans auprès de lui. Vers 387 av. J.-C., il fonde à Athènes une école, l’Académie. Socrate apparaît dans tous ses dialogues, sauf Les Lois.",
+   "Socrate, né vers 470 av. J.-C. d’un sculpteur et d’une sage-femme, n’a laissé aucun écrit. On le connaît par trois contemporains, Aristophane, Platon et Xénophon, dont les portraits ne concordent pas. L’Apologie n’est donc pas la transcription du procès : c’est le discours tel que Platon, qui se dit présent, a voulu le transmettre.",
+   "La traduction citée ici est celle de Victor Cousin (1792-1867), philosophe français, publiée dans le premier tome de ses Œuvres de Platon en 1822. L’argument philosophique placé en tête et les notes placées à la fin sont de lui, non de Platon ; les indications entre crochets sur le vote des juges ne font pas partie du discours de Socrate."
+  ],
+  "epoque": [
+   "Athènes sort alors de la guerre du Péloponnèse, commencée en 431 av. J.-C. et perdue contre Sparte. En 404, une oligarchie, les Trente, renverse la démocratie, qui est rétablie peu après. Critias, l’un des Trente, avait fréquenté Socrate, ce qui pèse sur la réputation de l’accusé.",
+   "Le procès a lieu devant l’Héliée, tribunal populaire dont les juges sont des citoyens tirés au sort. Victor Cousin parle de l’Aréopage dans son argument : ce n’est pas le tribunal du procès. Quand la loi ne fixait pas la peine, l’accusateur et l’accusé en proposaient chacun une, et les juges choisissaient. C’est ce qui explique le deuxième discours.",
+   "Le nombre exact des voix reste discuté. Platon ne donne pas de total. La traduction de Cousin dit qu’il aurait suffi de trois voix de plus pour absoudre Socrate ; celle de Maurice Croiset, en 1920, parle de trente voix.",
+   "L’affaire des Arginuses date de 406 av. J.-C. : malgré leur victoire navale, des généraux athéniens furent condamnés à mort pour n’avoir pas recueilli les corps des naufragés. Les Nuées d’Aristophane avaient été jouées en 423 av. J.-C., vingt-quatre ans avant le procès."
+  ],
+  "reception": [
+   "L’Apologie est généralement datée des années 390 av. J.-C. Xénophon a écrit lui aussi une Apologie de Socrate, à partir du témoignage d’Hermogène, car il était loin d’Athènes au moment du procès. La tradition range l’œuvre de Platon dans un ensemble de quatre dialogues sur la fin de Socrate, avec l’Euthyphron, le Criton et le Phédon.",
+   "Montaigne, dans le chapitre 12 du livre III des Essais, fait parler Socrate devant ses juges en reprenant plusieurs passages de l’Apologie, dont la demande d’être nourri au Prytanée et le refus de supplier. Le peintre Jacques-Louis David expose La Mort de Socrate au Salon de 1787.",
+   "En 1917 et 1918, Erik Satie compose Socrate, œuvre pour voix et piano ou orchestre, sur des extraits du Banquet, du Phèdre et du Phédon. Il choisit les traductions de Victor Cousin, l’auteur de la version de l’Apologie étudiée ici."
+  ],
+  "sources": [
+   {
+    "titre": "Apologie de Socrate, traduction de Victor Cousin (Wikisource)",
+    "url": "https://fr.wikisource.org/wiki/Apologie_de_Socrate_(trad._Cousin)"
+   },
+   {
+    "titre": "Socrate (encyclopédie Larousse)",
+    "url": "https://www.larousse.fr/encyclopedie/personnage/Socrate/144665"
+   },
+   {
+    "titre": "Apologie de Socrate (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Apologie_de_Socrate_(Platon)"
+   },
+   {
+    "titre": "Procès de Socrate (Wikipédia)",
+    "url": "https://fr.wikipedia.org/wiki/Proc%C3%A8s_de_Socrate"
+   },
+   {
+    "titre": "Apologie de Socrate, traduction de Maurice Croiset, 1920 (Wikisource)",
+    "url": "https://fr.wikisource.org/wiki/Apologie_de_Socrate_(trad._Croiset)"
+   },
+   {
+    "titre": "Montaigne, Essais, livre III, chapitre 12 (Wikisource)",
+    "url": "https://fr.wikisource.org/wiki/Essais/Livre_III/Chapitre_12"
+   }
+  ]
+ },
+ "faq_pages": {
+  "resume": [
+   {
+    "q": "Combien de pages fait l’Apologie de Socrate ?",
+    "r": "Le texte de Platon compte environ 12 700 mots dans la traduction de Victor Cousin, l’équivalent de 51 pages de 250 mots. Ce total ne comprend ni l’argument philosophique ni les notes du traducteur. Le nombre de pages d’un livre imprimé varie selon le format, la préface et l’appareil de notes. Comptez un peu moins d’une heure de lecture."
+   },
+   {
+    "q": "Que se passe-t-il à la fin de l’Apologie de Socrate ?",
+    "r": "Condamné à mort, Socrate prédit à ses adversaires qu’ils auront d’autres censeurs, puis explique à ceux qui l’ont soutenu que la mort est sans doute un bien. Il demande qu’on corrige ses fils s’ils négligent la vertu. Le texte s’achève au tribunal, avant l’exécution : « moi pour mourir, et vous pour vivre »."
+   },
+   {
+    "q": "Que contient la première partie de l’Apologie de Socrate ?",
+    "r": "Le premier discours, de 17a à 35d, occupe environ les trois quarts du texte. Socrate y répond aux anciennes rumeurs par le récit de l’oracle de Delphes, interroge Mélitus sur la jeunesse et sur les dieux, puis défend sa manière de vivre. Il finit en refusant de supplier les juges, qui le déclarent coupable."
+   }
+  ],
+  "personnages": [
+   {
+    "q": "Quels sont les personnages de l’Apologie de Socrate ?",
+    "r": "Deux personnes seulement parlent directement : Socrate, l’accusé, et Mélitus, qui répond à ses questions. Les autres sont présents ou évoqués : les accusateurs Anytus et Lycon, les juges athéniens, les amis Platon, Criton, Critobule et Apollodore, Chérephon, qui interrogea l’oracle, et Aristophane, auteur d’une comédie contre Socrate."
+   }
+  ],
+  "themes-et-analyse": [
+   {
+    "q": "Quels sont les thèmes de l’Apologie de Socrate ?",
+    "r": "Les principaux sont la conscience de son ignorance, la vérité face à l’art de persuader, la calomnie, la mission du philosophe dans la cité, le soin de l’âme avant les richesses, la justice et l’obéissance, enfin la mort, que Socrate refuse de craindre parce que personne ne sait ce qu’elle est."
+   },
+   {
+    "q": "Quelles citations retenir de l’Apologie de Socrate ?",
+    "r": "Trois phrases résument le texte : « une vie sans examen n’est pas une vie » (38a), « craindre la mort, Athéniens, ce n’est autre chose que se croire sage sans l’être » (29a) et « j’obéirai plutôt au dieu qu’à vous » (29d). Elles sont données ici dans la traduction de Victor Cousin ; d’autres éditions les formulent autrement."
+   },
+   {
+    "q": "Quelle est l’explication philosophique de l’Apologie de Socrate ?",
+    "r": "Platon y montre que philosopher consiste à examiner les opinions, les siennes comme celles des autres. Reconnaître son ignorance libère de la fausse sagesse et permet de chercher. De là vient une morale : l’injustice nuit à l’âme, alors que la mort n’est peut-être pas un mal. Socrate préfère donc mourir plutôt que renoncer à questionner."
+   }
+  ]
+ }
+}

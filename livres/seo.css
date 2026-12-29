@@ -108,3 +108,5 @@ h2.quoi{font-size:clamp(20px,2.6vw,26px);margin:22px 0 8px}.fiche .reponse{font-
 .net.cartes tr{border:1px solid #2a2a2a;padding:12px 14px;margin:0 0 12px}.net.cartes td{border:0;padding:4px 0}.net.cartes td:before{content:attr(data-l) " : ";color:var(--gris)}.net.cartes td:has(a):before{content:none}}
 .net:not(.cartes) td:not(:first-child){white-space:nowrap}
 @media(max-width:720px){.net.cartes td{display:inline-block;width:auto;margin-right:18px}.net.cartes td:has(a),.net.cartes td[data-l^="Lien"],.net.cartes td[data-l="Sujet"]{display:block;margin-right:0}}
+.classement td{overflow-wrap:normal}.classement th,.classement td:first-child,.classement td:last-child{white-space:nowrap;overflow-wrap:normal;word-break:normal}
+.classement small{color:#9a9a9a}

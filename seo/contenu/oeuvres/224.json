@@ -1,0 +1,1278 @@
+{
+ "id": 224,
+ "titre_court": "Le Rouge et le Noir",
+ "genre": "roman en deux livres",
+ "date": "1830",
+ "reponse_directe": "Le Rouge et le Noir est un roman de Stendhal paru en novembre 1830. Julien Sorel, fils d’un charpentier de Franche-Comté, veut s’élever dans une société fermée aux pauvres. Précepteur, séminariste, puis secrétaire d’un marquis, il aime Mme de Rênal et Mathilde de La Mole, avant de finir sur l’échafaud à vingt-trois ans.",
+ "resume_court": "Sous la Restauration, un jeune paysan nourri de Napoléon entre comme précepteur chez le maire de Verrières et devient l’amant de sa femme. Le scandale l’envoie au séminaire de Besançon, puis à Paris, où la fille du marquis de La Mole s’éprend de lui. Il va l’épouser quand une lettre de Mme de Rênal le dénonce. Il tire sur elle dans une église, la blesse seulement, refuse de sauver sa tête et découvre en prison qu’il n’a aimé qu’elle.",
+ "resume": [
+  "À Verrières, petite ville de Franche-Comté, tout se mesure en argent. Pour humilier son rival Valenod, le maire, M. de Rênal, engage un précepteur : Julien Sorel, dix-huit ou dix-neuf ans, fils d’un scieur de planches qui le bat parce qu’il lit. Julien admire Napoléon en secret, mais il a compris que, sous la Restauration, les places vont aux prêtres. Il apprend donc le Nouveau Testament en latin et cache ce qu’il pense.",
+  "Mme de Rênal attendait un prêtre brutal ; elle découvre un adolescent en larmes. Elle s’attache à lui sans savoir nommer ce qu’elle éprouve. Julien, lui, traite l’amour comme une bataille : un soir, à la campagne de Vergy, il s’impose de lui prendre la main avant dix heures. Il devient son amant, d’abord par orgueil, puis avec une passion sincère. La maladie du plus jeune fils persuade Mme de Rênal que Dieu la punit. La femme de chambre Élisa, jalouse, révèle tout ; des lettres anonymes arrivent chez le mari. Mme de Rênal détourne les soupçons avec adresse, mais Julien doit partir.",
+  "Au séminaire de Besançon, il découvre des camarades qui rêvent surtout de bien manger et qui détestent son intelligence. Seul le directeur, l’abbé Pirard, homme dur et droit, l’estime. Chassé par les intrigues du grand vicaire de Frilair, Pirard recommande son élève au marquis de La Mole. Avant de gagner Paris, Julien monte de nuit chez Mme de Rênal avec une échelle ; il doit fuir sous les coups de fusil.",
+  "À l’hôtel de La Mole, le secrétaire se rend indispensable, apprend les usages et reçoit même une décoration. Mathilde, la fille du marquis, s’ennuie parmi ses prétendants trop parfaits. Elle admire un ancêtre décapité pour une conspiration et croit retrouver chez Julien l’énergie du XVIe siècle. Elle lui écrit, l’attend une nuit dans sa chambre, puis le méprise de s’être donnée à lui. Julien souffre, saisit un jour une vieille épée pour la tuer et se retient. Après une mission secrète au service d’un complot royaliste, il applique la recette du prince Korasoff : rendre Mathilde jalouse en courtisant la maréchale de Fervaques. La jeune fille cède, aime enfin et se trouve enceinte.",
+  "Le marquis, furieux, finit par donner à Julien des terres, un nom noble et un brevet de lieutenant de hussards. Julien croit son roman terminé. C’est alors que Mme de Rênal, poussée par son confesseur, écrit au marquis que Julien séduit les femmes pour s’enrichir. Le mariage est rompu. Julien court à Verrières, entre dans l’église pendant la messe et tire deux coups de pistolet sur elle. Elle tombe, blessée à l’épaule.",
+  "En prison, il apprend qu’elle vit, et son repentir commence. L’ambition meurt en lui ; l’héroïsme bruyant de Mathilde le fatigue. Pendant que celle-ci et le fidèle Fouqué achètent des appuis, il répète qu’il a prémédité son acte. Au procès, il accuse les jurés de punir en lui le jeune pauvre instruit qui a voulu changer de classe. Le jury, dont Valenod est le porte-parole, le condamne à mort.",
+  "Mme de Rênal vient le voir chaque jour. Ils se pardonnent, et Julien connaît dans son cachot le seul bonheur complet de sa vie. Il refuse de jouer le converti pour sauver sa tête et meurt simplement, sans pose. Fouqué rachète le corps. Mathilde, comme la reine Marguerite avec son ancêtre, emporte la tête de son amant et l’enterre de ses mains dans la grotte qu’il aimait, au-dessus de Verrières. Trois jours après Julien, Mme de Rênal meurt en embrassant ses enfants."
+ ],
+ "chapitres": [
+  {
+   "titre": "Livre premier, chapitre 1 : Une petite ville",
+   "resume": "Le narrateur fait visiter Verrières, petite ville de Franche-Comté au bord du Doubs, à un voyageur venu de Paris. Tout y parle d’industrie : les scies à bois, les toiles peintes et une fabrique de clous assourdissante. Celle-ci appartient au maire, M. de Rênal, homme satisfait de lui-même et borné, qui rougit d’être industriel depuis 1815. Pour agrandir ses jardins en terrasses, il a dû acheter au prix fort le terrain de la scie du père Sorel et lui verser en plus 6 000 francs. Le sourire du paysan, un dimanche, lui a fait comprendre qu’il avait été dupé. Le chapitre se ferme sur la tyrannie de l’opinion dans les petites villes.",
+   "citation": "La tyrannie de l’opinion, et quelle opinion ! est aussi bête dans les petites villes de France, qu’aux États-Unis d’Amérique."
+  },
+  {
+   "titre": "Livre premier, chapitre 2 : Un maire",
+   "resume": "M. de Rênal est fier du grand mur qui soutient la promenade publique, le Cours de la Fidélité. Il fait tailler les platanes deux fois par an, car un arbre doit être utile. Le narrateur livre alors le mot qui décide de tout dans la ville : rapporter du revenu. Un jour d’automne, le maire se promène avec sa femme et leurs trois garçons. Il s’emporte contre M. Appert, un Parisien qui a visité la prison, l’hôpital et le dépôt de mendicité, et qui pourrait renseigner les journaux libéraux. Mme de Rênal demande timidement quel mal il peut faire. Son mari jure de ne jamais pardonner au curé.",
+   "citation": "Voilà le grand mot qui décide de tout à Verrières : RAPPORTER DU REVENU."
+  },
+  {
+   "titre": "Livre premier, chapitre 3 : Le bien des pauvres",
+   "resume": "Retour en arrière : le curé Chélan, quatre-vingts ans, a ouvert à M. Appert les portes de la prison et du dépôt de mendicité, malgré l’ordre du préfet. M. de Rênal et M. Valenod, directeur du dépôt, sont venus lui faire des reproches ; il a répondu qu’on pouvait le destituer. Sur la promenade, le deuxième fils des Rênal monte sur le parapet et effraie sa mère. Le maire annonce alors qu’il veut engager comme précepteur Julien, le fils du scieur de planches, qui sait le latin. Son vrai motif est la vanité : Valenod a de beaux chevaux, mais pas de précepteur. Le portrait de Mme de Rênal montre une âme naïve qui s’ennuie sans le savoir.",
+   "citation": "C’était une âme naïve, qui jamais ne s’était élevée même jusqu’à juger son mari, et à s’avouer qu’il l’ennuyait."
+  },
+  {
+   "titre": "Livre premier, chapitre 4 : Un père et un fils",
+   "resume": "À six heures du matin, M. de Rênal propose au père Sorel de prendre Julien pour trois cents francs par an. Le vieux paysan cache sa joie et flaire une bonne affaire. Il cherche son fils à la scie et le trouve à cheval sur une poutre, en train de lire au lieu de surveiller la machine. Il fait voler le livre dans le ruisseau d’un coup, puis frappe Julien, qui manque de tomber dans les rouages. Le livre perdu est le Mémorial de Sainte-Hélène, son préféré. Stendhal trace alors le portrait du héros : dix-huit ou dix-neuf ans, mince, pâle, de grands yeux noirs, méprisé et battu par les siens.",
+   "citation": "Objet des mépris de tous à la maison, il haïssait ses frères et son père ; dans les jeux du dimanche, sur la place publique, il était toujours battu."
+  },
+  {
+   "titre": "Livre premier, chapitre 5 : Une négociation",
+   "resume": "Interrogé par son père, Julien ne pose qu’une condition : ne pas manger avec les domestiques. Le vieux Sorel marchande deux heures avec M. de Rênal et obtient quatre cents francs payés d’avance. Julien met en sûreté ses livres et sa croix chez son ami Fouqué, puis part. Le récit remonte à son enfance : il a rêvé d’être soldat comme Bonaparte, avant de comprendre que, sous la Restauration, le pouvoir appartient aux prêtres. Dans l’église de Verrières, tendue de rouge, il trouve un papier racontant l’exécution d’un certain Louis Jenrel et croit voir du sang près du bénitier. Chez elle, Mme de Rênal redoute l’arrivée d’un précepteur grossier.",
+   "citation": "Qui a pu mettre ce papier là ? dit Julien. Pauvre malheureux, ajouta-t-il avec un soupir, son nom finit comme le mien… et il froissa le papier."
+  },
+  {
+   "titre": "Livre premier, chapitre 6 : L’ennui",
+   "resume": "Mme de Rênal, qui s’attendait à un prêtre sale et brutal, découvre à sa porte un jeune paysan en larmes, si pâle qu’elle le prend pour une fille déguisée. Elle l’appelle monsieur, ce que personne n’avait jamais fait. Rassurée pour ses enfants, elle est frappée de la beauté de Julien ; lui se force à lui baiser la main, pour ne pas être lâche. M. de Rênal l’habille de noir et lui interdit de revoir les siens. Devant toute la maison, Julien récite par cœur des pages du Nouveau Testament en latin. Le succès est tel que le maire lui propose un engagement de deux ans, qu’il refuse parce qu’il ne lierait que lui.",
+   "citation": "Mme de Rênal avait répété sa question. — Je viens pour être précepteur, madame, lui dit-il enfin, tout honteux de ses larmes qu’il essuyait de son mieux."
+  },
+  {
+   "titre": "Livre premier, chapitre 7 : Les affinités électives",
+   "resume": "Bon précepteur, Julien garde sa haine pour la haute société et s’indigne de voir Valenod enrichi sur le bien des pauvres. Ses frères, jaloux de son habit, le battent jusqu’au sang. Élisa, la femme de chambre, tombe amoureuse de lui. Mme de Rênal, touchée par sa pauvreté, lui offre quelques louis en secret : il refuse avec colère, car il est petit, mais pas bas. Informé par sa femme, le maire donne cent francs à Julien. Elle s’en désole et achète pour ses fils des livres que Julien désirait. Celui-ci obtient par ruse un abonnement chez le libraire libéral. Elle s’occupe sans cesse de lui et, dans son ignorance de l’amour, ne se reproche rien.",
+   "citation": "Je suis petit, madame mais je ne suis pas bas"
+  },
+  {
+   "titre": "Livre premier, chapitre 8 : Petits événements",
+   "resume": "Élisa, qui vient d’hériter, veut épouser Julien. Il refuse, et le curé Chélan s’inquiète : il devine chez lui une ardeur sombre qui n’est pas celle d’un prêtre. Mme de Rênal tombe malade à l’idée du mariage, puis revit en apprenant le refus. Elle se charge de plaider la cause d’Élisa pour le plaisir d’entendre Julien dire non, et se demande enfin si elle l’aime. Au printemps, la famille s’installe au château de Vergy. On y chasse les papillons avec Mme Derville, et Julien y est heureux pour la première fois. Un soir, sous le tilleul, sa main touche celle de Mme de Rênal, qui la retire : il se fait un devoir de l’obtenir.",
+   "citation": "Aurais-je de l’amour pour Julien ? se dit-elle enfin."
+  },
+  {
+   "titre": "Livre premier, chapitre 9 : Une soirée à la campagne",
+   "resume": "Toute la journée, Julien se prépare comme pour un duel : ce soir, la main de Mme de Rênal devra rester dans la sienne. Il se donne jusqu’à dix heures, faute de quoi il se brûlera la cervelle. Au dernier coup de l’horloge, il la saisit, la perd, la reprend ; elle finit par la lui laisser. Elle est comblée ; lui n’éprouve que le soulagement d’un devoir accompli et l’oublie dès le lendemain. M. de Rênal lui reproche alors de négliger les enfants. Apprenant que le maire refait les paillasses, Julien supplie Mme de Rênal d’aller chercher une boîte cachée dans son lit. Elle croit tenir le portrait d’une rivale : c’était celui de Napoléon, qu’il brûle aussitôt.",
+   "citation": "Il avait fait son devoir, et un devoir héroïque."
+  },
+  {
+   "titre": "Livre premier, chapitre 10 : Un grand cœur et une petite fortune",
+   "resume": "Quand M. de Rênal entre dans la chambre des enfants, Julien, blême, lui demande compte de ses paroles humiliantes. Le maire croit qu’il a reçu une offre de Valenod et, pour le garder, porte ses gages à cinquante francs par mois. Julien voulait des excuses, il reçoit de l’argent : il est stupéfait et méprise l’homme davantage. Il demande quelques heures pour voir le curé et monte dans les bois. Debout sur un rocher, loin de tous, il se répète qu’il a gagné une bataille. Sous le soleil d’août, il suit des yeux un épervier, envie sa force et son isolement, et se demande si la destinée de Napoléon sera la sienne.",
+   "citation": "C’était la destinée de Napoléon, serait-ce un jour la sienne ?"
+  },
+  {
+   "titre": "Livre premier, chapitre 11 : Une soirée",
+   "resume": "De retour à Vergy, Julien retrouve les deux cousines dans l’obscurité du jardin. M. de Rênal vient parler politique à quatre pas : Julien trouve plaisant de prendre la main de sa femme en sa présence, puis il est troublé pour de bon et couvre cette main de baisers. Mme de Rênal, qui le croit épris d’une autre, découvre qu’elle est amoureuse. Rentré dans sa chambre, Julien retourne pourtant à son livre favori : ce qu’il a ressenti était un plaisir, pas une passion. Elle passe une nuit affreuse entre l’idée de l’adultère et la jalousie, crie, demande à Élisa si c’est elle qu’il aime, et décide enfin d’être froide avec lui.",
+   "citation": "Mais cette émotion était un plaisir et non une passion."
+  },
+  {
+   "titre": "Livre premier, chapitre 12 : Un voyage",
+   "resume": "Au matin, Mme de Rênal reçoit Julien avec froideur ; blessé dans son orgueil, il part sans la prévenir pour un congé de trois jours. Elle le croit perdu et s’alite. Lui traverse gaiement la montagne, s’installe dans une grotte et y écrit ses pensées, qu’il brûle avant de repartir : jamais il ne s’est senti aussi libre. À une heure du matin, il arrive chez Fouqué, marchand de bois, qui lui propose de devenir son associé. Julien pourrait gagner quatre mille francs par an, mais il refuse, sous prétexte de vocation : à vingt-huit ans, Bonaparte avait déjà fait ses plus grandes choses. Ce choix entre l’aisance et l’héroïsme le laisse inquiet sur sa propre fermeté.",
+   "citation": "Ici, dit-il avec des yeux brillants de joie, les hommes ne sauraient me faire de mal."
+  },
+  {
+   "titre": "Livre premier, chapitre 13 : Les bas à jour",
+   "resume": "Pendant l’absence de Julien, Mme de Rênal s’est rendue malade et s’est fait couper une robe neuve : Mme Derville comprend qu’elle aime. À son retour, Julien laisse entendre qu’il pourrait partir. Le soir, il abandonne sa main sans y penser ; elle la reprend elle-même. Il en conclut qu’il se doit d’être son amant, par revanche contre ceux qui l’ont méprisé à table. Les confidences de Fouqué sur ses maîtresses l’ont enhardi. À minuit, il lui dit qu’il l’aime avec passion et qu’il lui faut partir. Il a menti par calcul ; elle passe la nuit la plus heureuse de sa vie et se promet de ne rien lui accorder.",
+   "citation": "Cette femme ne peut plus me mépriser : dans ce cas, se dit-il, je dois être sensible à sa beauté ; je me dois à moi-même d’être son amant !"
+  },
+  {
+   "titre": "Livre premier, chapitre 14 : Les ciseaux anglais",
+   "resume": "Julien rédige un plan de campagne pour séduire Mme de Rênal, et chaque manœuvre échoue. Elle lui demande son autre prénom : il reste muet, faute de l’avoir prévu. Il l’embrasse entre deux portes et l’effraie. Au salon, devant le sous-préfet, il avance sa botte pour presser son pied ; elle laisse tomber ses ciseaux anglais, et l’accident sauve les apparences. Vexé qu’elle lui ait ordonné d’être prudent, Julien se perd en réflexions sur l’égalité. Il va passer la soirée à Verrières et y trouve le curé Chélan destitué, remplacé par le vicaire Maslon. Il écrit à Fouqué pour garder ouverte la voie du commerce.",
+   "citation": "On ne peut aimer sans égalité…"
+  },
+  {
+   "titre": "Livre premier, chapitre 15 : Le chant du coq",
+   "resume": "Au jardin, Julien annonce à Mme de Rênal qu’il ira dans sa chambre à deux heures. Elle le repousse avec indignation, et lui redoute surtout d’être pris au mot. À l’heure dite, il se lève pourtant, plus tremblant que s’il allait à la mort, et souhaiterait que le mari ne dorme pas. Reçu durement, il oublie son plan, se jette à ses pieds et fond en larmes : ce naturel obtient ce que ses calculs manquaient. Mais il gâche son bonheur en voulant encore paraître un homme habitué aux femmes. Elle se croit damnée ; lui, rentré dans sa chambre, repasse sa conduite comme un soldat après la parade.",
+   "citation": "Mon Dieu ! être heureux, être aimé, n’est-ce que ça ?"
+  },
+  {
+   "titre": "Livre premier, chapitre 16 : Le lendemain",
+   "resume": "Au déjeuner, Julien est si prudent que Mme de Rênal s’inquiète : elle a dix ans de plus que lui et craint déjà de ne plus être aimée. La nuit suivante, il songe moins à son rôle et trouve plus de plaisir. En peu de jours, il est éperdument amoureux, même si son amour reste mêlé d’ambition : il jouit de posséder, lui si pauvre, une femme si noble. Il lui avoue ses inquiétudes et jure que le portrait était celui d’un homme. Elle lui apprend les usages qu’il ignore et regrette de n’avoir pas pu l’épouser. Mme Derville, dont les avis ne sont plus supportés, quitte Vergy.",
+   "citation": "Son amour était encore de l’ambition : c’était de la joie de posséder, lui pauvre être si malheureux et si méprisé, une femme aussi noble et aussi belle."
+  },
+  {
+   "titre": "Livre premier, chapitre 17 : Le premier adjoint",
+   "resume": "Au verger, Julien laisse échapper son admiration pour Napoléon, seul espoir des jeunes gens instruits et sans fortune. Mme de Rênal fronce le sourcil : il se rattrape en prêtant ces mots à d’autres, mais comprend qu’elle a été élevée dans le camp ennemi. Il cesse de rêver tout haut. Elle lui sert pourtant de guide : grâce à elle, il déchiffre les intrigues de Verrières, comme le choix d’un premier adjoint complaisant, M. de Moirod, pour épargner les maisons qui devraient reculer. Elle l’aime tour à tour comme un enfant et comme un maître, et l’imagine pape ou premier ministre.",
+   "citation": "Elle est bonne et douce, son goût pour moi est vif, mais elle a été élevée dans le camp ennemi."
+  },
+  {
+   "titre": "Livre premier, chapitre 18 : Un roi à Verrières",
+   "resume": "Un roi traverse Verrières pour vénérer la relique de saint Clément à Bray-le-Haut. Mme de Rênal fait nommer Julien garde d’honneur, au scandale de la ville : le fils du charpentier parade en bel habit bleu sur un cheval de Valenod et se sent un héros. Il reprend vite l’habit noir et suit l’abbé Chélan à l’abbaye, ses éperons dépassant de la soutane. Il y surprend un tout jeune évêque, celui d’Agde, qui répète ses bénédictions devant un miroir. Ébloui, il oublie Napoléon et se demande ce que rapporte un évêché. Il aperçoit aussi le marquis de La Mole, vêtu simplement, l’air hautain.",
+   "citation": "Si jeune, pensait-il, être évêque d’Agde ! mais où est Agde ? et combien cela rapporte-t-il ?"
+  },
+  {
+   "titre": "Livre premier, chapitre 19 : Penser fait souffrir",
+   "resume": "La nomination de Julien dans la garde d’honneur fait jaser toute la ville. Puis Stanislas-Xavier, le plus jeune des Rênal, tombe gravement malade. Sa mère y voit une punition divine et découvre l’horreur de son adultère. Une nuit, elle se jette aux pieds de son mari pour tout avouer ; il n’y entend que des idées romanesques et va se recoucher. Touché par la grandeur de ce remords, Julien l’aime désormais autrement. L’enfant guérit, mais elle se croit damnée et leur bonheur prend quelquefois l’allure du crime. Élisa raconte tout à Valenod, furieux d’avoir été dédaigné pendant six ans. Le soir même, M. de Rênal reçoit une lettre anonyme.",
+   "citation": "Sa vie fut le ciel et l’enfer : l’enfer quand elle ne voyait pas Julien, le ciel quand elle était à ses pieds."
+  },
+  {
+   "titre": "Livre premier, chapitre 20 : Les lettres anonymes",
+   "resume": "Julien devine que son hôte a reçu une lettre anonyme et refuse d’ouvrir sa porte à Mme de Rênal. Elle lui fait parvenir, épinglée dans un livre, une longue lettre baignée de larmes. Elle y crie son amour, soupçonne Valenod et expose un plan : Julien collera sur du papier bleuâtre des mots découpés dans un livre, pour fabriquer une seconde lettre anonyme, adressée à elle. Elle la montrera à son mari et demandera le renvoi du précepteur, afin de détourner les soupçons. Si l’affaire tourne bien, un mouchoir blanc flottera au colombier. La femme naïve des premiers chapitres se révèle stratège, sans cesser de se croire mauvaise mère.",
+   "citation": "Dis-lui que je t’aime ; mais non, ne prononce pas un tel blasphème ; dis-lui que je t’adore, que la vie n’a commencé pour moi que le jour où je t’ai vu"
+  },
+  {
+   "titre": "Livre premier, chapitre 21 : Dialogue avec un maître",
+   "resume": "M. de Rênal a passé une nuit affreuse : sans un ami à consulter, il envisage de tuer, de chasser, d’épier, puis songe à l’héritage que sa femme attend d’une tante de Besançon. Au matin, elle lui remet la fausse lettre et réclame le départ de Julien. En le contredisant avec sang-froid, elle le mène où elle veut : elle lui apprend que Valenod lui a écrit autrefois ; il brise le secrétaire et constate que le papier est le même. Le coupable est tout trouvé. Du colombier, elle agite le mouchoir blanc. Julien passera quelque temps à Verrières, officiellement en congé. Il admire sa maîtresse, mais s’étonne de son art de tromper.",
+   "citation": "C’est à coups de mépris public qu’un mari tue sa femme au XIXe siècle ; c’est en lui fermant tous les salons."
+  },
+  {
+   "titre": "Livre premier, chapitre 22 : Façons d’agir en 1830",
+   "resume": "À Verrières, Julien range les livres du curé Chélan, puis apprend à parler sans rien dire face au sous-préfet, venu lui proposer une place à huit cents francs. L’employeur caché est Valenod, qui l’invite à dîner. Tout y sent l’argent volé ; quand le directeur fait taire un détenu qui chantait, Julien ne peut retenir une larme. Il traduit pourtant du latin et triomphe. En sortant, il insulte tout bas ces convives. Mme de Rênal vient le voir avec ses enfants, et le petit Stanislas propose de vendre son couvert d’argent pour que Julien ne perde rien à rester. L’arrivée du père glace ce bonheur : M. de Rênal se sent de trop dans sa famille.",
+   "citation": "Voilà donc, se disait la conscience de Julien, la sale fortune à laquelle tu parviendras, et tu n’en jouiras qu’à cette condition et en pareille compagnie !"
+  },
+  {
+   "titre": "Livre premier, chapitre 23 : Chagrins d’un fonctionnaire",
+   "resume": "M. de Rênal doit laisser adjuger à bas prix une maison de la commune à un protégé de la congrégation : Julien voit de près la corruption. Un chanteur napolitain, Geronimo, égaie la soirée. Mais Élisa a tout révélé aux deux curés, et Chélan ordonne à Julien de partir sous trois jours. Mme de Rênal accepte la séparation et empêche son mari de se battre avec Valenod. Le maire offre six cents francs pour la pension au séminaire ; au dernier moment, Julien refuse, et M. de Rênal lui saute au cou. Trois nuits plus tard, Julien revient en secret : glacée par l’idée d’un adieu définitif, Mme de Rênal ne lui répond que par des larmes. Il part l’âme navrée.",
+   "citation": "Il est impossible d’être plus malheureuse… j’espère que je vais mourir… je sens mon cœur se glacer…"
+  },
+  {
+   "titre": "Livre premier, chapitre 24 : Une capitale",
+   "resume": "Arrivé à Besançon, Julien visite la citadelle et regrette de ne pas y entrer comme sous-lieutenant. Il ose pousser la porte d’un grand café, où la demoiselle du comptoir, Amanda Binet, le protège des moqueries. Il lui récite par cœur des phrases de La Nouvelle Héloïse en guise de déclaration. Un amant de la jeune femme entre et le toise : Julien, prêt au duel, marche vers le billard, et elle doit ruser pour le faire sortir. Il gardera sur lui l’adresse qu’elle a écrite sur une carte. Il confie ses habits bourgeois à la patronne de l’hôtel des Ambassadeurs, reprend son habit noir et s’achemine vers le séminaire comme vers une prison.",
+   "citation": "il n’y aura pas grande différence entre un séminaire et une prison"
+  },
+  {
+   "titre": "Livre premier, chapitre 25 : Le séminaire",
+   "resume": "Un portier au regard de chat conduit Julien, sans un mot, dans une pièce nue où écrit un homme en soutane usée : l’abbé Pirard, directeur du séminaire. Sous son regard terrible, Julien s’évanouit. Pirard lit la lettre de l’abbé Chélan, qui demande une bourse et s’interroge sur la sincérité de cette vocation. L’examen dure trois heures, en latin : Julien connaît la Bible par cœur mais ignore les Pères de l’Église. L’abbé, austère et droit, est conquis sans le montrer, et lui accorde une cellule particulière. Julien n’a rien compris à cette bonté et se croit déjà habile en cachant son argent. Épuisé, il s’endort et se réveille au matin sur le plancher.",
+   "citation": "Voilà donc cet enfer sur la terre, dont je ne pourrai sortir !"
+  },
+  {
+   "titre": "Livre premier, chapitre 26 : Le monde ou ce qui manque au riche",
+   "resume": "Au séminaire, Julien traite ses trois cent vingt et un camarades en ennemis. Il choisit pour confesseur l’abbé Pirard, soupçonné de jansénisme, et s’attire l’hostilité du clan de l’abbé Castanède. Ses bonnes notes le perdent : on veut de la soumission, pas de l’intelligence. Même son indifférence devant la choucroute paraît un crime. Il découvre la misère de ces fils de paysans et finit par les plaindre. Pirard brûle sans le lui dire les lettres de Mme de Rênal, dont une lettre d’adieu. Fouqué, venu le voir, lui apprend qu’elle est tombée dans une dévotion exaltée. La carte d’Amanda, volée par des espions, manque de le faire renvoyer ; il s’en tire par un récit habile.",
+   "citation": "il était convaincu de ce vice énorme, il pensait, il jugeait par lui-même, au lieu de suivre aveuglément l’autorité et l’exemple."
+  },
+  {
+   "titre": "Livre premier, chapitre 27 : Première expérience de la vie",
+   "resume": "Le narrateur dit abréger une époque trop noire. Julien échoue dans son rôle de faux dévot et songe à tout quitter, mais ce serait renoncer à son avenir. Un élève réputé saint, qu’il courtisait depuis huit jours, le repousse pendant l’orage, de peur d’être foudroyé à côté d’un impie. L’abbé Castanède enseigne qu’une bonne cure récompense l’obéissance, et les conversations roulent sur les saucisses et les places qui rapportent. En citant trop bien le livre du Pape, Julien aggrave son cas : raisonner est une offense. On le surnomme Martin Luther. Menacé de coups, il doit s’armer d’un compas de fer. Il en tire une loi sur la haine que suscite toute différence.",
+   "citation": "Eh bien, j’ai assez vécu pour voir que différence engendre haine"
+  },
+  {
+   "titre": "Livre premier, chapitre 28 : Une procession",
+   "resume": "L’abbé Chas-Bernard, maître des cérémonies de la cathédrale, emploie Julien le jour de la Fête-Dieu. Il court sur une corniche peut-être vermoulue, à quarante pieds du sol, pour poser cinq bouquets de plumes que les tapissiers parisiens n’osaient placer. Quand la grosse cloche sonne, il rêve au lieu de calculer le salaire des sonneurs : le narrateur en conclut qu’il ne fera jamais un bon prêtre. Chargé de surveiller une nef déserte, il approche de deux femmes agenouillées. L’une se retourne, pousse un cri et s’évanouit : c’est Mme de Rênal. Mme Derville, furieuse, lui ordonne de fuir. Il reste anéanti, incapable même d’être présenté à l’évêque.",
+   "citation": "Les âmes qui s’émeuvent aussi sont bonnes tout au plus à produire un artiste."
+  },
+  {
+   "titre": "Livre premier, chapitre 29 : Le premier avancement",
+   "resume": "L’abbé Pirard avoue son affection à Julien et le nomme répétiteur. Un cerf et un sanglier envoyés par Fouqué, au nom de sa famille, imposent le respect. À l’examen, un piège sur Horace le fait classer 198e, par la volonté du grand vicaire de Frilair, ennemi de Pirard. Frilair est aussi en procès avec le marquis de La Mole, dont Pirard défend la cause ; le marquis envoie anonymement cinq cents francs à Julien et offre à l’abbé une cure près de Paris. Pirard démissionne. Julien porte la lettre à l’évêché, éblouit le vieil évêque en récitant Horace et reçoit les œuvres de Tacite. Aussitôt, ses camarades le flattent, ce qui le dégoûte.",
+   "citation": "Je vois en toi quelque chose qui offense le vulgaire. La jalousie et la calomnie te poursuivront."
+  },
+  {
+   "titre": "Livre premier, chapitre 30 : Un ambitieux",
+   "resume": "Le marquis de La Mole cherche un secrétaire ; l’abbé Pirard lui recommande Julien, que l’on fait venir à Paris. En route, le jeune homme passe par Verrières. Chélan lui interdit d’y voir personne ; il achète une échelle et monte la nuit chez Mme de Rênal, après quatorze mois de séparation. Elle le repousse au nom de son repentir. Il pleure sincèrement, puis calcule ses effets et annonce son départ définitif : elle cède. Elle le cache tout un jour, le nourrit en secret, brave les domestiques avec une gaieté retrouvée. La seconde nuit, M. de Rênal frappe à la porte, croyant à des voleurs. Julien saute par la fenêtre et s’enfuit sous les coups de fusil.",
+   "citation": "Un peu plus tôt arrivés, le retour aux sentiments tendres, l’éclipse des remords chez Mme de Rênal eussent été un bonheur divin, ainsi obtenus avec art, ce ne fut plus qu’un triomphe."
+  },
+  {
+   "titre": "Livre second, chapitre 1 : Les plaisirs de la campagne",
+   "resume": "Dans la malle-poste de Paris, Julien écoute deux voyageurs, Falcoz et Saint-Giraud. Le second a cru trouver la paix en achetant une terre près du Rhône ; prêtres, nobles et libéraux l’en ont chassé parce qu’il ne voulait servir aucun parti. Pour l’un, Napoléon a donné de la grandeur à la France ; pour l’autre, il a rendu possible le règne des Valenod. Arrivé à Paris, Julien court pleurer à la Malmaison. L’abbé Pirard lui décrit ensuite l’hôtel de La Mole : un marquis capricieux, une marquise hautaine, un fils moqueur. Il lui prédit la fortune ou la persécution, sans milieu, et lui offre son aide. Julien reconnaît en lui un père.",
+   "citation": "si vous ne faites pas fortune vous serez persécuté ; il n’y a pas de moyen terme pour vous."
+  },
+  {
+   "titre": "Livre second, chapitre 2 : Entrée dans le monde",
+   "resume": "Julien entre à l’hôtel de La Mole. Le marquis, petit homme vif à perruque blonde, le traite avec une politesse qu’il n’a jamais connue, le fait habiller et lui offre même des chemises. Dans la bibliothèque, la vue des quatre-vingts volumes de Voltaire le rend fou de joie. Il fait pourtant une faute d’orthographe et marche sur les pieds du marquis. Au dîner, il découvre le comte Norbert, qu’il admire, et Mathilde, très blonde, dont les beaux yeux lui paraissent froids. Elle ne lui plaît pas. Interrogé sur Horace, il répond avec des idées neuves et gagne l’estime de la table, qui s’ennuyait.",
+   "citation": "Elle ne lui plut point ; cependant en la regardant attentivement, il pensa qu’il n’avait jamais vu des yeux aussi beaux ; mais ils annonçaient une grande froideur d’âme."
+  },
+  {
+   "titre": "Livre second, chapitre 3 : Les premiers pas",
+   "resume": "Mathilde, venue voler en cachette un volume de Voltaire dans la bibliothèque paternelle, tombe sur Julien au travail : il lui trouve l’air dur et presque masculin. Le comte Norbert l’emmène à cheval ; Julien se vante de n’en rien savoir et tombe dans la boue, rue du Bac. À table, il raconte lui-même sa chute avec simplicité, ce qui amuse Mathilde et charme le marquis. Le lendemain, il remonte aussitôt, au risque de se rompre le cou. Un rival, le jeune Tanbeau, tente de lui prendre sa place et se fait chasser. Malgré ces succès, Julien ignore tous les usages et se sent isolé, d’autant que l’abbé Pirard a rejoint sa cure.",
+   "citation": "Malgré tant de bonté, Julien se sentit bientôt parfaitement isolé au milieu de cette famille."
+  },
+  {
+   "titre": "Livre second, chapitre 4 : L’hôtel de La Mole",
+   "resume": "Chaque soir, le salon de La Mole réunit des nobles et des complaisants. On peut y parler de tout, sauf de ce qui compte : Dieu, le roi, la politique, Voltaire. Il en résulte un ennui que la politesse ne cache pas. Julien demande à l’abbé Pirard la permission de dîner ailleurs ; Mathilde l’entend et commence à l’estimer, car il n’est pas né à genoux. Derrière la bergère de sa mère, elle se moque des invités avec Croisenois, Caylus et Luz. Julien voit défiler espions, intrigants et tricheurs électoraux, et s’indigne quand Tanbeau réclame la prison pour un grand poète. Le comte de Thaler, immensément riche et moqué de tous, le guérit de l’envie.",
+   "citation": "Celui-là n’est pas né à genoux pensa-t-elle, comme ce vieil abbé."
+  },
+  {
+   "titre": "Livre second, chapitre 5 : La sensibilité et une grande dame dévote",
+   "resume": "Plusieurs mois ont passé. Julien gère la correspondance du marquis, suit ses terres de Bretagne et de Normandie et le procès contre Frilair. Il a perdu ses couleurs de province. Chez les jansénistes où l’introduit l’abbé Pirard, il découvre avec surprise des croyants sincères et rencontre le comte Altamira, libéral condamné à mort dans son pays, et dévot. À l’hôtel, on reste poli, mais il est en froid avec Norbert et ne parle plus à Mathilde ; certains soirs, il a envie de pleurer. Il s’étourdit au tir, aux armes et au manège. Le marquis, lui, ne peut plus se passer de son travail obstiné.",
+   "citation": "A Paris, on a l’attention de se cacher pour rire, mais vous êtes toujours un étranger."
+  },
+  {
+   "titre": "Livre second, chapitre 6 : Manière de prononcer",
+   "resume": "Dans un café de la rue Saint-Honoré, un homme insulte Julien et lui jette des cartes de visite au nom de Beauvoisis. Le lendemain matin, il va demander réparation avec un ancien lieutenant, Liévin, et découvre un jeune diplomate élégant, qui n’a rien fait : le coupable est son cocher, voleur de cartes. Julien rosse le domestique, et un duel poli s’ensuit avec le maître. Il en sort avec une balle dans le bras et le regret que ce ne soit que cela. Gêné de s’être battu contre un simple secrétaire, le chevalier répand le bruit que Julien est le fils naturel d’un gentilhomme. Le marquis de La Mole juge cette fable commode et l’adopte.",
+   "citation": "Mon Dieu ! un duel, n’est-ce que ça ? pensait Julien."
+  },
+  {
+   "titre": "Livre second, chapitre 7 : Une attaque de goutte",
+   "resume": "Cloué chez lui par la goutte, le marquis découvre l’esprit de Julien. Il lui offre un habit bleu : le soir, quand il le porte, Julien est traité en fils de duc ; le matin, en habit noir, il redevient secrétaire. Julien met de l’ordre dans les comptes et refuse un cadeau d’argent au nom de l’homme en noir. Envoyé à Londres, il apprend la froideur des dandys auprès du prince Korasoff et rend visite au philosophe emprisonné Philippe Vane. Il revient décoré. Devenu influent, il obtient une place pour le vieux Cholin et découvre trop tard qu’il en a privé un homme généreux, M. Gros. Il se dit que parvenir exigera bien d’autres injustices.",
+   "citation": "il faudra en venir à bien d’autres injustices, si je veux parvenir, et encore savoir les cacher sous de belles paroles sentimentales"
+  },
+  {
+   "titre": "Livre second, chapitre 8 : Quelle est la décoration qui distingue ?",
+   "resume": "Mathilde revient d’Hyères et retrouve un Julien devenu dandy, froid avec elle. Elle lui ordonne presque de venir au bal du duc de Retz. Reine de la fête, elle s’y ennuie : ses prétendants sont parfaits et interchangeables, et l’avenir que lui promet le marquis de Croisenois ressemble à une calèche bien tenue. La vue du comte Altamira, conspirateur condamné à mort à Naples, lui inspire un mot sur la seule distinction qui ne s’achète pas. Elle cherche des yeux lequel de ces jeunes nobles pourrait se faire condamner. Seul Julien l’intrigue : il lui a répondu à peine, en traitant Rousseau de laquais parvenu, et ne revient pas la voir.",
+   "citation": "Je ne vois que la condamnation à mort qui distingue un homme, pensa Mathilde, c’est la seule chose qui ne s’achète pas."
+  },
+  {
+   "titre": "Livre second, chapitre 9 : Le bal",
+   "resume": "Au bal, Mathilde aperçoit Julien, l’œil en feu, en grande conversation avec le comte Altamira sur Danton. Elle l’interroge ; il répond avec un mépris à peine voilé. Fascinée, elle les suit et les écoute parler d’extradition, de têtes à faire tomber et de crimes commis sans plaisir. Altamira, qui a échoué pour avoir refusé de verser le sang, modère un Julien prêt à tout. Julien ne la regarde pas : elle rentre triste et humiliée. Lui passe la nuit à lire l’histoire de la Révolution. Le lendemain, dans la bibliothèque, il brise une glace sans presque la voir, puis lui lance des questions si violentes sur le crime utile qu’elle recule et s’enfuit.",
+   "citation": "Elle avait été méprisée par Julien, et ne pouvait le mépriser."
+  },
+  {
+   "titre": "Livre second, chapitre 10 : La reine Marguerite",
+   "resume": "Au dîner, Mathilde paraît en grand deuil. Un académicien explique la chose à Julien : le 30 avril 1574, Boniface de La Mole, amant de la reine Marguerite de Navarre, fut décapité en place de Grève, et la reine fit demander sa tête au bourreau pour l’enterrer elle-même. Mathilde, seule de sa famille, porte ce deuil chaque année. Julien commence à la voir autrement. Au printemps, ils se promènent et parlent des guerres de la Ligue, qu’elle préfère à son époque. Il lui avoue sa pauvreté et défend sa dignité au moindre ton de grande dame. Il la croit tantôt amoureuse, tantôt moqueuse, et se promet de la conquérir, puis de partir.",
+   "citation": "Quelle femme actuellement vivante n’aurait horreur de toucher à la tête de son amant décapité ?"
+  },
+  {
+   "titre": "Livre second, chapitre 11 : L’empire d’une jeune fille",
+   "resume": "Le narrateur s’arrête sur Mathilde. Dans le salon, elle règne par ses épigrammes : quiconque lui déplaît est puni d’une plaisanterie qui blesse longtemps. Elle a échangé des lettres imprudentes avec ses prétendants, mais les juge tous semblables. Riche, belle et titrée, elle regarde l’avenir avec dégoût. Ses promenades avec Julien l’occupent davantage, parce qu’il lui résiste. Une idée l’illumine un jour : elle aime. Elle repasse dans sa tête les passions lues dans les romans et n’accorde le nom d’amour qu’au sentiment héroïque d’autrefois. Aimer un homme placé si bas lui paraît une preuve d’audace, à condition qu’il ne montre aucune faiblesse.",
+   "citation": "J’aime, j’aime, c’est clair ! A mon âge, une fille jeune, belle, spirituelle, où peut-elle trouver des sensations, si ce n’est dans l’amour ?"
+  },
+  {
+   "titre": "Livre second, chapitre 12 : Serait-ce un Danton ?",
+   "resume": "Mathilde se raconte son amour comme une page d’histoire : Julien sera son La Mole. Son frère la met en garde contre un homme si énergique, qui les ferait tous guillotiner si la Révolution recommençait ; le mot l’effraie, puis l’enchante. Elle compare Julien, prêt à se défendre, à ses amis nobles qui se laisseraient égorger par bon ton. Quand Caylus, Croisenois et Norbert se liguent contre le secrétaire, elle les crible de sarcasmes et suppose à Julien un père noble. Cette passion, décidée plus qu’éprouvée, chasse son ennui. Julien, lui, lit dans ses yeux du calcul et de la méchanceté, et s’éloigne d’un groupe qui se tait à son arrivée.",
+   "citation": "Prenez bien garde à ce jeune homme qui a tant d’énergie, s’écria son frère ; si la révolution recommence, il nous fera tous guillotiner."
+  },
+  {
+   "titre": "Livre second, chapitre 13 : Un complot",
+   "resume": "Les silences répétés de Norbert et de sa sœur persuadent Julien qu’on veut le ridiculiser. Il devient glacial, ce qui achève d’enflammer Mathilde, et il prépare un voyage en Languedoc pour en finir. La veille du départ, elle lui annonce une lettre d’une voix altérée et lui ordonne de rester. La lettre est une déclaration d’amour. Fou de joie, il y voit surtout sa victoire sur le marquis de Croisenois. Un scrupule envers M. de La Mole, qui vient de lui dire son plaisir de le garder, s’efface vite. Craignant toujours un piège, il fait copier la lettre, cache l’original dans une bible qu’il expédie chez Fouqué, et répond avec prudence.",
+   "citation": "Enfin moi, s’écria-t-il tout à coup, la passion étant trop forte pour être contenue, moi, pauvre paysan, j’ai donc une déclaration d’amour d’une grande dame !"
+  },
+  {
+   "titre": "Livre second, chapitre 14 : Pensées d’une jeune fille",
+   "resume": "Retour en arrière sur les combats de Mathilde. Elle a lutté deux mois, voulu fuir à Villequier, tremblé à l’idée d’écrire la première à un homme placé si bas : découverte, elle serait déshonorée pour toujours. Mais elle méprise la bravoure convenue de ses amis et rêve au siècle de Henri III, où la vie était faite de hasards. Le départ annoncé de Julien a tout précipité. Le lendemain, il feint d’avoir quitté l’hôtel, puis remet sa réponse, froide et moqueuse. D’autres lettres se croisent dans la bibliothèque et l’escalier. La troisième, longue de huit lignes, le fait pâlir : elle l’attend à une heure du matin dans sa chambre, où il montera par l’échelle du jardinier, malgré le clair de lune.",
+   "citation": "Maintenant la civilisation et le préfet de police ont chassé le hasard, plus d’imprévu."
+  },
+  {
+   "titre": "Livre second, chapitre 15 : Est-ce un complot ?",
+   "resume": "Julien passe la journée à peser le rendez-vous. Monter à une échelle de vingt-cinq pieds sous un clair de lune lui semble un piège tendu par les jeunes nobles pour le perdre. Il boucle sa malle, puis s’arrête : si Mathilde est sincère, il sera un lâche à ses propres yeux. Le buste de Richelieu paraît lui reprocher son hésitation. L’idée de devenir le rival heureux d’un futur duc et la peur de se mépriser le décident. Il renouvelle l’amorce de ses pistolets, envoie les lettres en lieu sûr et confie à Fouqué un récit à publier s’il lui arrive malheur. Au dîner, il croit voir des assassins parmi les domestiques. Il a peur et l’avoue.",
+   "citation": "Au fond, il y a de la lâcheté à ne pas aller. Ce mot décide tout, s’écria Julien en se levant… d’ailleurs elle est bien jolie !"
+  },
+  {
+   "titre": "Livre second, chapitre 16 : Une heure du matin",
+   "resume": "Pistolet à la main, Julien grimpe jusqu’à la fenêtre de Mathilde, inspecte la chambre et regarde même sous le lit. Tous deux sont gênés : elle parle de cordes et de vitres, lui d’armes. Quand il avoue ses soupçons, elle admire sa bravoure et le tutoie sans tendresse. Il récite des phrases de La Nouvelle Héloïse. Elle avait décidé de se donner à lui s’il osait venir ; elle tient parole comme on remplit un devoir, déjà pleine de remords et choquée de son air de triomphe. Il s’échappe au matin et va chevaucher dans le bois de Meudon, plus étonné qu’heureux. Mathilde se demande si elle ne s’est pas trompée et si elle l’aime vraiment.",
+   "citation": "L’amour passionné était bien plutôt un modèle qu’on imitait qu’une réalité."
+  },
+  {
+   "titre": "Livre second, chapitre 17 : Une vieille épée",
+   "resume": "Trois jours durant, Mathilde ignore Julien : elle redoute de s’être donné un maître. Il la suit dans la salle de billard, et ils se brouillent pour toujours. Cette rupture lui apprend qu’il l’aime. Désespéré, il retient une place pour Toulouse, puis la croise dans la bibliothèque et lui demande tendrement si elle ne l’aime plus. Elle répond qu’elle a horreur de s’être livrée au premier venu. Il arrache du mur une vieille épée, la tire, pense au marquis, craint de paraître ridicule, examine la lame et la raccroche tranquillement. Mathilde, éblouie d’avoir failli être tuée comme au temps de Henri III, s’enfuit pour ne pas céder. Le marquis interdit à Julien de partir.",
+   "citation": "J’ai horreur de m’être livrée au premier venu, dit Mathilde, en pleurant de rage"
+  },
+  {
+   "titre": "Livre second, chapitre 18 : Moments cruels",
+   "resume": "Ravie d’avoir vu une épée levée sur elle, Mathilde retrouve un peu d’amour, se promène avec Julien et lui raconte longuement ce qu’elle a éprouvé jadis pour Croisenois et Caylus. Elle jouit de sa douleur, qui la rassure ; lui, torturé de jalousie, se met à mépriser ses propres mérites et à vanter ses rivaux. Huit jours passent ainsi. Quand il s’écrie qu’il l’adore et qu’elle ne l’aime plus, il commet la pire maladresse : sûre d’être aimée, elle le méprise aussitôt. Il se cache alors et la guette derrière une persienne des combles. L’annonce de son voyage ranime l’intérêt de Mathilde, qui se rêve compagne d’un homme promis à un grand rôle.",
+   "citation": "Mathilde, sûre d’être aimée, le méprisa parfaitement."
+  },
+  {
+   "titre": "Livre second, chapitre 19 : L’Opéra bouffe",
+   "resume": "Mathilde trace sans y penser le profil de Julien et y voit un signe. À l’Opéra, un air sur l’excès d’amour la bouleverse ; elle le joue une partie de la nuit, puis se croit guérie. Le narrateur s’interrompt pour défendre son roman, simple miroir promené sur une route. Désespéré au point de songer au suicide, Julien brise la chaîne de l’échelle et monte une seconde fois. Mathilde tombe dans ses bras, se dit son esclave et lui jette par la fenêtre tout un côté de ses cheveux. Le lendemain, elle l’appelle son maître devant tous. Le jour suivant, bien coiffée et polie, elle est lasse d’aimer. Julien galope dans les bois pour épuiser son chagrin.",
+   "citation": "Hé, monsieur, un roman est un miroir qui se promène sur une grande route. Tantôt il reflète à vos yeux l’azur des cieux, tantôt la fange des bourbiers de la route."
+  },
+  {
+   "titre": "Livre second, chapitre 20 : Le vase du Japon",
+   "resume": "Au salon, personne n’adresse plus la parole à Julien, et Mathilde se rapproche de ses amis nobles. Un matin, elle vient dans la bibliothèque lui déclarer qu’elle ne l’aime plus et l’accable de mépris avec tant d’esprit qu’il finit par lui donner raison. Elle se croit libérée ; lui sent qu’il l’aimera toujours. Le lendemain, il renverse un vieux vase du Japon auquel Mme de La Mole tenait beaucoup. Il s’en excuse devant Mathilde en comparant le vase détruit à son sentiment. La marquise le trouve fier de son geste, et cette remarque trouble sa fille. Mais Julien a menti : son amour grandit, et il devient l’un des hommes les plus malheureux.",
+   "citation": "Ce vase, lui dit-il, est à jamais détruit, ainsi en est-il d’un sentiment qui fut autrefois le maître de mon cœur"
+  },
+  {
+   "titre": "Livre second, chapitre 21 : La note secrète",
+   "resume": "Le marquis éprouve la mémoire de Julien, qui lui récite une page de journal sans une faute, et lui confie une mission : assister à une réunion clandestine, prendre des notes, les réduire à quatre pages, les apprendre par cœur et les réciter à un grand personnage à l’étranger. Des espions pourraient le tuer en route. En l’envoyant s’habiller en pauvre commis, le marquis songe avec amertume que son fils Norbert, courageux, serait incapable d’un tel service. Dans un salon triste au tapis vert taché d’encre, Julien taille des plumes pendant que les conjurés arrivent, parmi lesquels l’évêque d’Agde. On parle devant lui sans se gêner, et il ne sait où poser les yeux.",
+   "citation": "Norbert saurait se faire tuer comme ses aïeux, c’est aussi le mérite d’un conscrit…"
+  },
+  {
+   "titre": "Livre second, chapitre 22 : La discussion",
+   "resume": "Douze personnages siègent autour du tapis vert, présidés par un petit homme au regard de sanglier, en présence d’un duc de haut rang. Avant de rapporter leurs discours, le narrateur se dispute avec son éditeur sur la place de la politique dans un roman. Un orateur aux trois gilets explique que l’Angleterre ruinée ne paiera plus de guerre contre la France. M. de La Mole réclame deux camps bien tranchés, des troupes de nobles et de paysans dans chaque département, puis une armée étrangère pour sauver la monarchie. Un ancien général de Napoléon l’interrompt et se fait remettre à sa place. Julien, qui note tout, comprend qu’il devra partir dans la nuit.",
+   "citation": "La politique au milieu des intérêts d’imagination, c’est un coup de pistolet au milieu d’un concert."
+  },
+  {
+   "titre": "Livre second, chapitre 23 : Le clergé, les bois, la liberté",
+   "resume": "Un cardinal soutient que rien ne se fera sans le clergé, seul écouté du peuple, et qu’il faut lui rendre ses bois. Le ministre Nerval se croit chargé d’une mission divine ; l’évêque d’Agde réclame la destruction de Paris. À trois heures du matin, le marquis, honteux, demande à Julien le secret. Après Metz, dans une auberge où l’on retient les courriers, Julien retrouve le chanteur Geronimo, que l’on endort au laudanum. Il feint de dormir pendant que l’abbé Castanède fouille ses affaires et ne trouve rien. Il parvient enfin auprès du grand personnage, récite la note dans une auberge misérable et reçoit l’ordre de revenir le vingt-deux du mois, après un détour par Strasbourg.",
+   "citation": "Avec un grand courage, cet homme n’avait pas de sens."
+  },
+  {
+   "titre": "Livre second, chapitre 24 : Strasbourg",
+   "resume": "Obligé d’attendre huit jours à Strasbourg, Julien se croit coupable de tout et ne pense qu’à Mathilde. Près du Rhin, il retrouve le prince Korasoff, qui lui reproche son air triste et devine son chagrin d’amour. Le prince lui prescrit un traitement : revoir sa belle chaque jour, sans froideur ni dépit, faire la cour à une autre femme de son entourage et lui envoyer deux lettres d’amour par jour. Il lui en fait copier cinquante-trois, déjà écrites pour une dame vertueuse. Julien choisit la maréchale de Fervaques, dont les yeux rappellent ceux de Mme de Rênal. Il refuse la riche cousine que Korasoff lui propose, mais il suivra ses conseils.",
+   "citation": "Elle se regarde au lieu de vous regarder, donc elle ne vous connaît pas."
+  },
+  {
+   "titre": "Livre second, chapitre 25 : Le ministère de la vertu",
+   "resume": "De retour à Paris, Julien consulte le comte Altamira et l’Espagnol don Diego Bustos, qui a courtisé en vain la maréchale de Fervaques. Il apprend que cette prude est orgueilleuse, dévote et vindicative, honteuse de son père marchand, et emporte quatre lettres de sa main pour étudier son style. Avant le dîner, seul au salon, il embrasse le canapé où Mathilde s’appuyait. Puis il joue son rôle : habit de voyage, fatigue, conversation soutenue avec la maréchale. Mathilde, qui s’était résignée à épouser Croisenois, change d’avis en le voyant et attend au jardin une explication qui ne vient pas. Julien tient bon, au prix d’un effort qui l’épuise.",
+   "citation": "si je reviens de bonne foi aux idées de sagesse, c’est évidemment lui que je dois épouser."
+  },
+  {
+   "titre": "Livre second, chapitre 26 : L’amour moral",
+   "resume": "Julien étudie la maréchale de Fervaques, modèle de calme aristocratique que la moindre émotion scandaliserait. Placé près d’elle, il aperçoit soudain les yeux de Mathilde sous le bord d’un chapeau : cela le tire de sa torpeur et le rend brillant. Il s’adresse à l’une pour toucher l’autre. Le soir, il recopie la première lettre de Korasoff, si ennuyeuse qu’elle l’endort, et suit les instructions notées en marge jusqu’à la cravate et l’air contrit. Mathilde quitte sa place habituelle pour se rapprocher, au grand chagrin de Croisenois. La maréchale, elle, croit reconnaître dans cette prose un futur grand prédicateur et songe à diriger ce jeune homme.",
+   "citation": "Oui couvrir de ridicule cet être si odieux, que j’appelle moi, m’amusera."
+  },
+  {
+   "titre": "Livre second, chapitre 27 : Les plus belles places de l’Église",
+   "resume": "La maréchale, nièce d’un évêque qui distribue les bénéfices, commence à voir en Julien un futur prélat. Lui n’en a cure. Pendant quinze jours, il copie des lettres vides, les porte à cheval, puis brille le soir quand les yeux de Mathilde sont en vue. Il comprend que plus il parle faux, mieux il réussit. Invité à dîner chez Mme de Fervaques, il découvre un salon doré où l’on a fait repeindre des tableaux jugés indécents, et des convives prétentieux et ignorants. Il mesure le chemin parcouru sans en tirer de joie. Le petit Tanbeau l’envie et espère le voir placé dans l’Église ; l’abbé Pirard le sermonne.",
+   "citation": "Au milieu des plus hautes pensées sur le néant, sur la mort, sur l’infini, etc., je ne vois de réel qu’une peur abominable du ridicule."
+  },
+  {
+   "titre": "Livre second, chapitre 28 : Manon Lescaut",
+   "resume": "À l’Opéra, la maréchale compare un ballet au roman de Manon Lescaut et reproche à Julien d’aimer Bonaparte. Il a copié une lettre en oubliant de remplacer Londres et Richmond par Paris et Saint-Cloud ; il s’en tire par une phrase emphatique qui la séduit. Le narrateur reconnaît que cet épisode est monotone et le compare aux landes d’un voyage. De son côté, Mathilde admire la fausseté parfaite de Julien, dont elle connaît les vraies pensées, et se laisse captiver. Lui voit approcher le mariage avec Croisenois, regarde ses pistolets avec envie et songe à disparaître. Il tient bon en comptant les lettres qui restent, mais ne croit pas mériter d’être aimé.",
+   "citation": "Souvenez-vous, monsieur, lui dit-elle, qu’il ne faut pas aimer Bonaparte quand on m’aime"
+  },
+  {
+   "titre": "Livre second, chapitre 29 : L’ennui",
+   "resume": "Mme de Fervaques, que ces lettres distraient d’une vie vide, se décide à répondre, tout en souffrant d’écrire un nom aussi roturier que celui de Sorel : Julien doit lui fournir des enveloppes déjà adressées. Il jette ses réponses sans les ouvrir. Un matin, Mathilde surprend une de ces lettres, éclate et se dit son épouse. Fou de joie, Julien se rappelle Korasoff et reste de glace. Elle ouvre le tiroir, y trouve huit ou dix lettres intactes, comprend qu’il méprise une maréchale de France, lui reproche son audace, puis tombe à ses genoux, le supplie de l’aimer et s’évanouit. Julien voit enfin l’orgueilleuse à ses pieds.",
+   "citation": "La voilà donc, cette orgueilleuse, à mes pieds ! se dit Julien."
+  },
+  {
+   "titre": "Livre second, chapitre 30 : Une loge aux Bouffes",
+   "resume": "Mathilde pleure sur le divan et demande si Mme de Fervaques lui a pris le cœur de Julien. Il se retient de l’embrasser et lui explique, d’une voix presque éteinte, qu’il pourrait aimer la maréchale. Puis il exige une garantie : qui lui prouve que ce retour durera plus de deux jours ? Il part en refermant les portes. Mathilde, tout à l’amour, s’accuse et le trouve sage. Lui regrette déjà sa dureté. Le soir, au théâtre des Bouffes, il pleure en écoutant le Matrimonio segreto, et la maréchale, touchée, lui apprend que les dames de La Mole sont là. Mathilde est venue l’épier d’une loge modeste, les yeux brillants de larmes.",
+   "citation": "Quelle garantie, quel dieu me répondra que la position que vous semblez disposée à me rendre en cet instant vivra plus de deux jours ?"
+  },
+  {
+   "titre": "Livre second, chapitre 31 : Lui faire peur",
+   "resume": "Dans la loge, Mathilde en larmes ne dit qu’un mot : des garanties. Julien se tait pour ne pas se trahir. Rentré chez lui, il ouvre les Mémoires de Napoléon et trouve la règle de sa conduite : la tenir par la peur. Le lendemain, elle lui propose de l’enlever et de la déshonorer, preuve qu’il jugera suffisante. Il refuse, d’un ton glacial, tout en mourant d’envie de céder. Peu après, au jardin, il lui avoue en pleurant ses heures de désespoir devant sa persienne, puis prend peur et prétend avoir menti. Mathilde accepte jusqu’à un reproche imaginaire au sujet d’une fleur laissée à M. de Luz.",
+   "citation": "L’ennemi ne m’obéira qu’autant que je lui ferai peur, alors il n’osera me mépriser."
+  },
+  {
+   "titre": "Livre second, chapitre 32 : Le tigre",
+   "resume": "Comme un voyageur qui caresse un tigre un pistolet à portée de main, Julien mêle à son bonheur quelques paroles dures. Mathilde aime enfin pour de bon et s’affiche avec témérité. Enceinte, elle y voit la garantie qu’il réclamait et décide de tout dire à son père. Julien obtient une semaine de délai et avoue qu’il redoute surtout d’être séparé d’elle. Le mardi suivant, à minuit, le marquis reçoit une longue lettre où sa fille s’accuse d’avoir séduit Julien et demande une petite pension pour vivre avec lui. Pendant qu’il lit, Julien pèse au jardin ce qu’il doit à son bienfaiteur. Un valet vient le chercher : le marquis est furieux.",
+   "citation": "Elle se trouva enceinte et l’apprit avec joie à Julien."
+  },
+  {
+   "titre": "Livre second, chapitre 33 : L’enfer de la faiblesse",
+   "resume": "Le marquis accable Julien d’injures et pleure le titre de duchesse que sa fille n’aura pas. Julien rappelle qu’il avait voulu partir pour le Languedoc, puis lui tend un billet annonçant son suicide, afin qu’on puisse le tuer sans risque. En marchant dans le jardin, il pense soudain à son fils et veut vivre. Il se confie à l’abbé Pirard, qui avait deviné cet amour. Mathilde menace son père de porter le deuil de Julien et exige un mariage public. Le marquis, touché, donne une rente de dix mille livres. Pirard plaide pour la même solution, mais M. de La Mole ne se résout pas à perdre son rêve.",
+   "citation": "Quoi ! ma fille s’appellera Mme Sorel ! quoi ! ma fille ne sera pas duchesse !"
+  },
+  {
+   "titre": "Livre second, chapitre 34 : Un homme d’esprit",
+   "resume": "Un mois passe sans que le marquis choisisse. Il hésite entre enrichir Julien, le faire disparaître et lui bâtir une carrière. Il donne des terres en Languedoc aux deux jeunes gens, puis, pressé par une lettre où Mathilde annonce qu’elle se mariera chez l’abbé Pirard, il envoie un brevet de lieutenant de hussards au nom de Julien Sorel de La Vernaye. Mais il refuse de fixer la date du mariage et reconnaît ne pas savoir qui est Julien : ambition ou amour ? Quelque chose l’effraie dans ce caractère. Mathilde cache ces doutes à Julien, qui, fou de joie, pense à son fils et croit son roman achevé.",
+   "citation": "Après tout, pensait-il, mon roman est fini, et à moi seul tout le mérite."
+  },
+  {
+   "titre": "Livre second, chapitre 35 : Un orage",
+   "resume": "L’abbé Pirard remet à Julien vingt mille francs et l’informe qu’on lui reconnaîtra une naissance noble. À Strasbourg, sur le plus beau cheval d’Alsace, le nouveau chevalier de La Vernaye impose sa froideur au régiment et rêve de commander en chef. Une lettre de Mathilde le rappelle : tout est perdu. Le marquis a interrogé Mme de Rênal, dont la réponse peint Julien en hypocrite qui séduit les femmes pour s’emparer des maisons. Julien juge le père dans son droit, quitte Mathilde et court à Verrières. Un dimanche matin, il fait charger des pistolets, entre dans l’église et, pendant l’élévation, tire deux fois sur Mme de Rênal. Au second coup, elle tombe.",
+   "citation": "Julien ne la reconnaissait plus aussi bien ; il tira sur elle un coup de pistolet et la manqua ; il tira un second coup, elle tomba."
+  },
+  {
+   "titre": "Livre second, chapitre 36 : Détails tristes",
+   "resume": "Arrêté sans résistance, Julien avoue aussitôt la préméditation et demande la mort. Mme de Rênal n’est blessée qu’à l’épaule ; elle regrette de survivre, elle qui trouverait doux de mourir de sa main, et fait donner de l’argent au geôlier. C’est son confesseur qui lui avait imposé la lettre. Julien écrit à Mathilde de l’oublier, puis, un an après sa mort, d’épouser Croisenois. En apprenant par le geôlier que Mme de Rênal vivra, il tombe à genoux en pleurant, et son repentir commence. Transféré à Besançon, dans une tour, il n’a plus d’ambition ; il pense à elle et à Vergy, où il était heureux sans le savoir.",
+   "citation": "Grand Dieu ! elle n’est pas morte ! s’écria Julien, et il tomba à genoux, pleurant à chaudes larmes."
+  },
+  {
+   "titre": "Livre second, chapitre 37 : Un donjon",
+   "resume": "Le vieux curé Chélan, affaibli et presque sans voix, vient embrasser Julien et rapporter l’argent envoyé pour les pauvres. Cette image de la vieillesse abat le prisonnier plus que la guillotine ; il mesure sur un thermomètre imaginaire son courage, qui baisse. Fouqué accourt, prêt à vendre tous ses biens pour le faire évader. Ce dévouement d’un provincial économe rend à Julien ses forces. Il refuse la fuite et répète au juge qu’il a prémédité son acte. Fouqué va voir l’abbé de Frilair, qui cherche dans cette affaire mystérieuse un avantage personnel. Reste une visite que Julien redoute plus que tout : celle de son père.",
+   "citation": "Ce sera là mon thermomètre, se dit-il. Ce soir, je suis à dix degrés au-dessous du courage qui me conduit de niveau à la guillotine."
+  },
+  {
+   "titre": "Livre second, chapitre 38 : Un homme puissant",
+   "resume": "Habillée en paysanne, Mathilde se jette dans les bras de Julien. Elle se fait passer pour sa femme, voit dans son crime une vengeance héroïque et croit retrouver Boniface de La Mole. Elle court Besançon à pied, paie les avocats et finit par obtenir une audience de l’abbé de Frilair. Elle lui révèle son nom et sa liaison avec la maréchale de Fervaques, nièce de l’évêque qui choisit les autres évêques. Ébloui par cette chance de carrière, Frilair se vante de tenir les jurés. Pour reprendre l’avantage, il lui apprend que Mme de Rênal a jadis aimé Julien et insinue que celui-ci a tiré par jalousie. Mathilde est bouleversée.",
+   "citation": "Boniface de La Mole lui semblait ressuscité, mais plus héroïque."
+  },
+  {
+   "titre": "Livre second, chapitre 39 : L’intrigue",
+   "resume": "Mathilde écrit même à sa rivale, la maréchale, pour obtenir l’appui de l’évêque. Elle rêve de se jeter devant la voiture du roi et jette l’or à pleines mains, ce qui stupéfie Fouqué. Julien a honte de rester froid : cet héroïsme, qui a toujours besoin d’un public, le fatigue. L’ambition est morte en lui ; il ne vit plus que du souvenir de Mme de Rênal et des jours de Vergy. Mathilde devine cette rivale et songe au suicide. Il lui demande de confier leur enfant à Mme de Rênal, puis d’épouser Croisenois, car dans quinze ans, dit-il, elle regardera cet amour comme une folie et aura oublié leur fils.",
+   "citation": "L’ambition était morte en son cœur, une autre passion y était sortie de ses cendres ; il l’appelait le remords d’avoir assassiné Mme de Rênal."
+  },
+  {
+   "titre": "Livre second, chapitre 40 : La tranquillité",
+   "resume": "Julien répète au juge et à son avocat qu’il a prémédité son acte et s’emporte quand on lui propose de plaider la jalousie. Il refuse d’entendre les bruits de la ville, fume sur la terrasse du donjon et s’étonne de n’avoir appris à jouir de la vie que si près de sa fin. Mathilde et Frilair poursuivent leurs manœuvres ; au tirage des jurés sortent les noms de Valenod, Moirod et Cholin, dont l’abbé se croit sûr. Mme de Rênal vient à Besançon malgré son mari. Elle promet de ne pas paraître au procès, mais écrit de sa main aux trente-six jurés pour défendre l’accusé et les supplier de l’épargner.",
+   "citation": "Laissez-moi ma vie idéale."
+  },
+  {
+   "titre": "Livre second, chapitre 41 : Le jugement",
+   "resume": "Toute la province accourt au procès. Frilair, fort de ses alliés parmi les jurés, garantit l’acquittement. Dans la salle, les femmes pleurent, l’avocat plaide bien et Julien, qui voulait se taire, change d’avis à minuit. Il reconnaît un crime atroce et prémédité, puis accuse les jurés de vouloir punir en lui les jeunes gens pauvres et instruits qui osent se mêler à la bonne société. Mme Derville s’évanouit. Après une longue délibération, Valenod annonce que l’accusé est coupable de meurtre avec préméditation : c’est la mort. Un cri part d’une tribune, où Mathilde était cachée. Julien pense à Mme de Rênal, qu’il croit ne plus revoir.",
+   "citation": "Messieurs, je n’ai point l’honneur d’appartenir à votre classe, vous voyez en moi un paysan qui s’est révolté"
+  },
+  {
+   "titre": "Livre second, chapitre 42 : Le cachot (sans titre dans le roman)",
+   "resume": "Dans la cellule des condamnés, Julien plaisante avec lui-même sur la guillotine, craint le Dieu vengeur de la Bible et espère celui de Fénelon. Il se demande s’il a beaucoup aimé et répond : oui, Mme de Rênal. Au matin, Mathilde, méconnaissable, accuse Frilair de l’avoir trahie. Il joue avec elle le rôle du héros, incapable de paroles simples. Quand elle amène l’avocat pour l’appel, il refuse : il se sent le courage de mourir maintenant et l’aurait peut-être moins dans deux mois. Elle l’accable alors de reproches, comme autrefois dans la bibliothèque. Lui imagine Mme de Rênal lisant dans le journal l’heure de sa mort et pleurant.",
+   "citation": "Et la personne à qui j’ai voulu ôter la vie sera la seule qui sincèrement pleurera ma mort."
+  },
+  {
+   "titre": "Livre second, chapitre 43 : Le pardon de Mme de Rênal (sans titre dans le roman)",
+   "resume": "Des larmes sur sa main réveillent Julien : c’est Mme de Rênal. Ils se demandent pardon, et elle obtient aussitôt ce qu’il a refusé à Mathilde, qu’il fasse appel, contre la promesse de le voir tous les jours. Il lui dit n’avoir jamais aimé qu’elle. Elle avoue que la lettre à M. de La Mole a été rédigée par son confesseur ; elle l’a recopiée en l’adoucissant. Il lui fait jurer de ne pas se tuer et de veiller sur l’enfant de Mathilde. Au bout de trois jours, son mari la rappelle. Un prêtre avide de réclame s’installe sous la pluie devant la prison ; sa visite laisse Julien effrayé par la mort.",
+   "citation": "Sache que je t’ai toujours aimée, que je n’ai aimé que toi."
+  },
+  {
+   "titre": "Livre second, chapitre 44 : La visite du père (sans titre dans le roman)",
+   "resume": "Mathilde raconte que Valenod, déjà nommé préfet, a trahi Frilair pour condamner Julien. Seul, celui-ci pleure et se trouve lâche. Son père vient le sermonner ; il n’a qu’à évoquer ses économies pour que le vieillard change de ton et réclame le remboursement de son éducation. Deux forçats, invités à boire, lui racontent leur vie : il conclut que les gens honorés sont des fripons non pris sur le fait. Il cherche une vérité au-delà de l’hypocrisie, imagine un vrai prêtre, un Dieu bon, puis se reprend. Ce n’est ni la mort ni le cachot qui l’accable, mais l’absence de Mme de Rênal. Au retour de Fouqué, il est calme.",
+   "citation": "Parlant seul avec moi-même, à deux pas de la mort, je suis encore hypocrite…"
+  },
+  {
+   "titre": "Livre second, chapitre 45 : La grotte (sans titre dans le roman)",
+   "resume": "Mme de Rênal s’est enfuie de Verrières et voit Julien deux fois par jour. Il lui avoue n’avoir connu le bonheur qu’en prison. Mathilde, dévorée de jalousie, apprend que Croisenois est mort en duel pour elle. Julien refuse de se convertir avec éclat, comme le lui conseille son confesseur, et interdit à Mme de Rênal d’aller implorer le roi. Un jour de beau soleil, il marche à la mort sans aucune affectation. Fouqué rachète son corps. Mathilde baise au front la tête de son amant et l’enterre elle-même dans la grotte de la montagne. Trois jours après Julien, Mme de Rênal meurt en embrassant ses enfants.",
+   "citation": "Jamais cette tête n’avait été aussi poétique qu’au moment où elle allait tomber."
+  }
+ ],
+ "personnages_intro": "Le roman suit un seul héros, mais lui fait traverser trois mondes : la petite ville de Verrières, le séminaire de Besançon et l’hôtel de La Mole à Paris. Chaque milieu a son maître, ses rivaux et ses juges. Deux femmes que tout oppose se partagent le cœur de Julien. Voici les personnages principaux, puis les figures secondaires qui comptent dans l’intrigue.",
+ "personnages": [
+  {
+   "nom": "Julien Sorel",
+   "role": "héros du roman, fils d’un scieur de planches",
+   "description": "Mince, pâle, avec de grands yeux noirs, Julien a dix-huit ou dix-neuf ans au début du livre et vingt-trois à sa mort. Battu par son père et ses frères, instruit par un vieux chirurgien de l’armée, il vénère Napoléon et le cache. Il se fait une règle de ne jamais se montrer lâche : prendre une main, monter à une échelle ou se battre en duel devient pour lui un devoir. Cette fierté nourrit une hypocrisie appliquée, souvent maladroite, car son émotion le trahit : il pleure en entendant faire taire un détenu et se jette aux pieds de Mme de Rênal en oubliant son plan. Il réussit partout sans se sentir chez lui nulle part. La prison le délivre de l’ambition. Il y comprend que son bonheur était à Vergy, avec la femme qu’il a voulu tuer, et il choisit de dire la vérité à ses juges plutôt que de se sauver.",
+   "citation": "C’était la destinée de Napoléon, serait-ce un jour la sienne ?",
+   "citation_source": "livre premier, chapitre 10, narrateur"
+  },
+  {
+   "nom": "Mme de Rênal (Louise)",
+   "role": "femme du maire de Verrières, premier et dernier amour de Julien",
+   "description": "Riche héritière élevée au couvent du Sacré-Cœur, mariée à seize ans, Mme de Rênal a une trentaine d’années et ne vit que pour ses trois fils. Elle n’a pas lu de romans : elle aime Julien longtemps avant de comprendre ce qui lui arrive. Naturelle et timide, elle devient pourtant audacieuse dès qu’il est en danger, invente une fausse lettre anonyme, brave les domestiques et trompe son mari avec sang-froid. Sa foi la déchire ; quand son plus jeune fils tombe malade, elle se croit punie. C’est aussi par la religion qu’elle fait le mal, en recopiant la lettre dictée par son confesseur. Blessée par Julien, elle le défend auprès des jurés, le retrouve en prison et ne lui survit que trois jours. Le roman oppose sa tendresse sans calcul à l’amour de tête de Mathilde.",
+   "citation": "je ne suis plus qu’amour pour toi",
+   "citation_source": "livre second, chapitre 43, Mme de Rênal"
+  },
+  {
+   "nom": "Mathilde de La Mole",
+   "role": "fille du marquis, amante de Julien à Paris",
+   "description": "Dix-neuf ans, très blonde, de beaux yeux bleus, une grande fortune et beaucoup d’esprit : Mathilde a tout et s’ennuie. Ses prétendants, polis et semblables, ne risquent rien. Elle regrette le temps de Henri III et porte chaque année le deuil de Boniface de La Mole, décapité en 1574. En Julien, elle croit aimer un futur Danton, puis un maître. Son amour passe d’abord par des raisonnements : elle s’enflamme quand il lui résiste, le méprise dès qu’il avoue sa passion. Après la comédie jouée avec la maréchale de Fervaques, elle aime pour de bon et sacrifie son rang. Lors du procès, elle se dépense avec un courage réel, mais elle a toujours besoin d’un public. La dernière scène la montre portant sur ses genoux la tête de Julien, comme l’avait fait la reine Marguerite pour son amant.",
+   "citation": "Je ne vois que la condamnation à mort qui distingue un homme",
+   "citation_source": "livre second, chapitre 8, Mathilde"
+  },
+  {
+   "nom": "M. de Rênal",
+   "role": "maire de Verrières, mari de Louise",
+   "description": "Grand propriétaire et fabricant de clous, M. de Rênal est maire depuis 1815 et rougit de devoir sa richesse à l’industrie. Il engage Julien pour avoir un précepteur là où Valenod n’a que des chevaux. Sa vanité et son avarice le rendent facile à manœuvrer : il prend la colère de Julien pour une demande d’augmentation et la nuit des lettres anonymes montre un homme sans ami, qui songe à se venger puis à l’héritage de sa femme. Le narrateur le raille sans le noircir tout à fait, car il garde des restes d’honneur que Valenod n’a pas. Ce dernier le supplante. À la fin du roman, l’ancien ultra a perdu sa mairie et passe pour libéral, renversement qui dit combien les convictions suivent ici les intérêts.",
+   "citation": "C’est à coups de mépris public qu’un mari tue sa femme au XIXe siècle",
+   "citation_source": "livre premier, chapitre 21, M. de Rênal"
+  },
+  {
+   "nom": "Le marquis de La Mole",
+   "role": "grand seigneur, pair de France, protecteur de Julien",
+   "description": "Petit homme vif à perruque blonde, le marquis mène de front ses procès, ses terres et la politique des ultras. Il traite Julien avec une politesse que celui-ci n’a jamais connue et s’attache à lui pendant une crise de goutte. Un habit bleu lui sert de fiction : quand le secrétaire le porte, il le reçoit comme le fils d’un duc. Ce libéral de manières reste un homme de caste. Dans la réunion secrète, il réclame une armée étrangère pour sauver la monarchie, et la grossesse de Mathilde ruine son rêve de la voir duchesse. Il cède pourtant, donne un nom, un grade et des terres, mais ne parvient pas à savoir qui est Julien. La lettre de Mme de Rênal confirme sa crainte et lui fait rompre le mariage.",
+   "citation": "Quoi ! ma fille s’appellera Mme Sorel ! quoi ! ma fille ne sera pas duchesse !",
+   "citation_source": "livre second, chapitre 33, le marquis de La Mole"
+  },
+  {
+   "nom": "L’abbé Pirard",
+   "role": "directeur du séminaire de Besançon, second père de Julien",
+   "description": "Austère, soupçonné de jansénisme, l’abbé Pirard terrifie Julien au point de le faire s’évanouir à leur première rencontre. Il l’interroge trois heures en latin, reconnaît sa valeur et le lui cache, car il se méfie de ses propres préférences. Dans une maison où règne la délation, il est le seul à juger sur le mérite. Le grand vicaire de Frilair l’oblige à démissionner ; le marquis de La Mole, dont il défendait la cause, lui offre une cure près de Paris. Il y fait venir Julien et l’avertit de ce qui l’attend dans le grand monde. Quand Mathilde est enceinte, il plaide pour un mariage public. Le roman, très dur pour le clergé intrigant, réserve à cet homme rude un respect sans ironie.",
+   "citation": "La vérité est austère, monsieur.",
+   "citation_source": "livre premier, chapitre 25, l’abbé Pirard"
+  },
+  {
+   "nom": "L’abbé Chélan",
+   "role": "vieux curé de Verrières",
+   "description": "Âgé de quatre-vingts ans, curé de Verrières depuis cinquante-six ans, Chélan a baptisé presque toute la ville. Il enseigne la théologie à Julien et devine en lui une ambition qui l’inquiète. Pour avoir ouvert la prison et le dépôt de mendicité à un visiteur parisien, il s’attire la haine du maire et de Valenod, qui obtiennent sa destitution. Il répond aux menaces avec simplicité. C’est lui qui éloigne Julien quand Élisa a parlé, puis qui l’adresse à l’abbé Pirard. Il reparaît dans la prison de Besançon, affaibli et presque muet ; sa vieillesse effraie Julien plus que la guillotine. Avec Pirard, il représente dans le roman une foi honnête, sans profit.",
+   "citation": "soyez un bon bourgeois de campagne, estimable et instruit, plutôt qu’un prêtre sans vocation",
+   "citation_source": "livre premier, chapitre 8, l’abbé Chélan"
+  },
+  {
+   "nom": "Fouqué",
+   "role": "marchand de bois, ami de Julien",
+   "description": "Fouqué vit seul dans la montagne et gagne bien sa vie. Grand, mal bâti, généreux, il propose à Julien de devenir son associé : quatre mille francs par an, la liberté et l’amitié. Julien refuse, faute de pouvoir avouer qu’il vise plus haut. Cette offre reste, dans tout le livre, la vie heureuse qu’il n’a pas choisie. L’ami ne se fâche jamais. Il garde les papiers dangereux, envoie du gibier au séminaire et accourt à la prison, prêt à vendre ses biens pour préparer une évasion. Après l’exécution, il négocie le rachat du corps et veille seul près de lui. Ce provincial économe offre à Julien l’un des rares sentiments du roman qui ne demande rien en échange.",
+   "citation": "cet homme simple et bon était éperdu de douleur",
+   "citation_source": "livre second, chapitre 37, narrateur"
+  },
+  {
+   "nom": "Valenod",
+   "role": "directeur du dépôt de mendicité, puis maire et préfet",
+   "description": "Grand, fort, bruyant et sans scrupules, Valenod s’enrichit sur le bien des pauvres dont il a la charge. Il a fait la cour à Mme de Rênal sans succès et ne pardonne pas à Julien d’avoir été préféré : tout indique qu’il est l’auteur de la première lettre anonyme. Son dîner, où il fait taire un détenu qui chantait, donne à Julien l’image de la fortune qui l’attend s’il réussit à ce prix. Son ascension est constante : baron, maire à la place de M. de Rênal, enfin préfet. Chef du jury, il annonce lui-même la condamnation à mort et trahit Frilair, qui se croyait sûr de lui. Il est l’arriviste qui réussit, là où Julien échoue parce qu’il lui reste une conscience.",
+   "citation": "j’ai fait imposer silence aux gueux",
+   "citation_source": "livre premier, chapitre 22, Valenod"
+  },
+  {
+   "nom": "Le père Sorel",
+   "role": "scieur de planches, père de Julien",
+   "description": "Paysan rusé et illettré, le père Sorel méprise ce fils trop mince qui lit au lieu de surveiller la scie. Il le frappe, puis le négocie comme une marchandise et arrache à M. de Rênal cent francs de plus que prévu. Avant même l’arrivée de Julien au château, il a déjà vendu très cher un terrain au maire. Sa dernière visite, dans le cachot, est la scène que Julien redoutait le plus. Le vieillard vient faire des reproches ; dès que son fils parle de ses économies, il réclame le prix de sa nourriture et de son éducation. L’amour paternel manque à Julien du premier au dernier chapitre, ce qui explique qu’il cherche des pères chez le chirurgien-major, Chélan et Pirard.",
+   "citation": "ce reste m’est dû",
+   "citation_source": "livre second, chapitre 44, le père Sorel"
+  },
+  {
+   "nom": "Élisa",
+   "role": "femme de chambre de Mme de Rênal",
+   "description": "Élisa tombe vite amoureuse du précepteur. Un petit héritage lui permet de songer au mariage, et le curé Chélan soutient ce projet raisonnable. Julien refuse. Sa maîtresse, chargée de plaider pour elle, le fait en espérant échouer, et découvre ainsi son propre amour. La femme de chambre finit par tout deviner. Elle se venge en parlant à Valenod, puis aux deux curés de la ville. Son rôle est bref, mais décisif : sans elle, ni lettre anonyme ni départ pour le séminaire. Elle montre aussi que les domestiques, que l’on oublie dans les salons, voient et entendent tout.",
+   "citation": "n’avait pas manqué de devenir amoureuse du jeune précepteur",
+   "citation_source": "livre premier, chapitre 7, narrateur"
+  },
+  {
+   "nom": "Mme Derville",
+   "role": "amie et cousine de Mme de Rênal",
+   "description": "Élevée au même couvent que Mme de Rênal, Mme Derville passe la belle saison à Vergy et partage les soirées sous le tilleul. Plus fine que son amie, elle comprend avant elle ce qui se prépare et juge Julien avec méfiance. Ses conseils finissent par déplaire, et elle s’en va. Elle est présente quand Mme de Rênal s’évanouit dans la cathédrale de Besançon, et elle ordonne alors à Julien de s’enfuir. Au procès, il croit voir dans la salle une ennemie. Or elle pleure pendant son discours et s’évanouit quand il parle de son respect pour Mme de Rênal. Son évolution annonce le pardon des derniers chapitres.",
+   "citation": "C’est un sournois.",
+   "citation_source": "livre premier, chapitre 14, Mme Derville"
+  },
+  {
+   "nom": "L’abbé de Frilair",
+   "role": "grand vicaire de Besançon",
+   "description": "Vrai maître du diocèse, l’abbé de Frilair tient les places, les procès et la congrégation, association religieuse et politique qui surveille la province. Il plaide contre le marquis de La Mole et fait payer cette querelle à l’abbé Pirard, puis à Julien, relégué à la 198e place par un examen truqué. Son visage de renard s’éclaire quand Mathilde lui parle d’un évêché possible. Il promet alors l’acquittement et se vante de disposer des jurés. Valenod, déjà nommé préfet, le trahit. Le grand manipulateur est donc manipulé à son tour, et son calcul coûte la vie à Julien. À travers lui, Stendhal montre une Église devenue une machine à distribuer du pouvoir.",
+   "citation": "Presque toujours, j’aurais la majorité",
+   "citation_source": "livre second, chapitre 38, l’abbé de Frilair"
+  },
+  {
+   "nom": "Le comte Norbert de La Mole",
+   "role": "frère de Mathilde, officier",
+   "description": "À dix-neuf ans, Norbert est un jeune officier élégant, courageux et sans idées. Il accueille Julien avec bonne humeur, l’emmène à cheval et rit de sa chute sans méchanceté. Plus tard, il s’allie aux amis de sa sœur contre le secrétaire. Il sent pourtant mieux que d’autres le danger que représente cet homme énergique, et sa mise en garde a l’effet contraire de celui qu’il cherche, car Mathilde y voit la plus belle des louanges. Son propre père le juge brave mais incapable d’une mission délicate. Il incarne une noblesse aimable, qui saurait mourir avec grâce et ne sait plus agir.",
+   "citation": "Prenez bien garde à ce jeune homme qui a tant d’énergie",
+   "citation_source": "livre second, chapitre 12, le comte Norbert"
+  },
+  {
+   "nom": "Le marquis de Croisenois",
+   "role": "prétendant de Mathilde",
+   "description": "Riche, bien né, spirituel et doux, Croisenois est le mari que la famille de La Mole destine à Mathilde ; ce mariage lui apporterait un jour le titre de duchesse. Avec le comte de Caylus et le vicomte de Luz, il forme autour d’elle une petite cour parfaite et ennuyeuse. Julien le jalouse et le croit toujours préféré. Le roman ne se moque pas de lui jusqu’au bout. Quand le riche M. de Thaler plaisante sur la disparition de Mathilde, Croisenois se bat en duel pour elle et meurt à moins de vingt-quatre ans. Ce prétendant jugé incapable de risque se fait donc tuer pour l’honneur d’une femme qui ne l’aimait pas.",
+   "citation": "l’un des hommes de Paris les plus dignes d’être aimés",
+   "citation_source": "livre second, chapitre 45, narrateur"
+  },
+  {
+   "nom": "La maréchale de Fervaques",
+   "role": "veuve dévote et influente",
+   "description": "Belle étrangère, veuve d’un maréchal, Mme de Fervaques cache avec soin qu’elle est fille de marchand. Elle prêche la vertu, fait la carrière des évêques et ne pardonne aucune moquerie. Julien la choisit parce qu’elle fréquente le salon de La Mole et que ses yeux rappellent ceux de Mme de Rênal. Il lui recopie les lettres fournies par le prince Korasoff, si vides qu’il s’endort en les écrivant, et elle y découvre une âme de grand prédicateur. Elle finit par lui répondre, tout en souffrant d’écrire un nom si roturier. La satire vise en elle une dévotion qui sert d’abord l’orgueil et l’influence. Sans le vouloir, elle ramène Mathilde à Julien.",
+   "citation": "il ne faut pas aimer Bonaparte quand on m’aime",
+   "citation_source": "livre second, chapitre 28, la maréchale de Fervaques"
+  },
+  {
+   "nom": "Le prince Korasoff",
+   "role": "dandy russe, conseiller amoureux de Julien",
+   "description": "Julien rencontre Korasoff à Londres, où ce jeune Russe lui enseigne l’art de paraître froid et imprévisible. Il le retrouve à Strasbourg au moment où Mathilde le désespère. Le prince traite le chagrin d’amour comme une maladie : il prescrit une fausse cour à une autre femme et fournit cinquante-trois lettres toutes faites, avec la manière de les porter. La méthode est absurde et elle réussit. Le personnage est comique, mais sa leçon est sérieuse : dans un monde de vanité, on aime ce que d’autres désirent, et la passion sincère perd contre la comédie bien réglée.",
+   "citation": "Faites toujours le contraire de ce qu’on attend de vous.",
+   "citation_source": "livre second, chapitre 7, Korasoff"
+  },
+  {
+   "nom": "Le comte Altamira",
+   "role": "conspirateur napolitain condamné à mort",
+   "description": "Fils d’un prince napolitain, Altamira a pris part à une conspiration libérale et vit à Paris sous la menace d’une condamnation à mort. Il est à la fois dévot et révolutionnaire, ce qui étonne Julien. Au bal du duc de Retz, il lui explique que les salons détestent les idées. Sa conspiration a échoué parce qu’il a refusé de faire tomber quelques têtes, et il pose ainsi au jeune homme la question du crime utile. Sa seule présence inspire à Mathilde son mot célèbre sur la condamnation à mort. Il aide ensuite Julien à approcher la maréchale de Fervaques, sans connaître le vrai but de la manœuvre.",
+   "citation": "Il y manque la pensée",
+   "citation_source": "livre second, chapitre 9, Altamira"
+  },
+  {
+   "nom": "L’abbé Castanède et l’abbé Maslon",
+   "role": "prêtres au service de la congrégation",
+   "description": "Castanède, sous-directeur du séminaire, est l’adversaire de l’abbé Pirard. Il promet aux élèves de bonnes cures en échange d’une obéissance totale et fait espionner Julien. On le retrouve sur la route du Rhin, chef d’une police secrète : il fouille les affaires du voyageur sans rien trouver et se trompe sur son compte. Maslon, envoyé à Verrières pour surveiller le vieux Chélan, prend sa place et partage le pouvoir local avec M. de Rênal et Valenod. Ces deux ecclésiastiques forment l’envers de Chélan et de Pirard. Pour eux, la religion est un métier de surveillance qui rapporte des places.",
+   "citation": "soyez comme un bâton entre ses mains",
+   "citation_source": "livre premier, chapitre 27, l’abbé Castanède, à propos du pape"
+  },
+  {
+   "nom": "L’évêque d’Agde",
+   "role": "jeune prélat, neveu du marquis de La Mole",
+   "description": "Julien le surprend à Bray-le-Haut, en robe violette, en train de répéter ses bénédictions devant un miroir avant la visite du roi. Cet homme à peine plus âgé que lui préside une cérémonie magnifique et adresse aux jeunes filles un discours qui touche l’assistance. Pour Julien, la scène vaut une révélation : la gloire a quitté les champs de bataille pour les autels. Il se demande aussitôt où est Agde et combien rapporte un évêché. Le prélat reparaît à Paris, à la table du marquis, puis parmi les conjurés de la note secrète, où il réclame la destruction de la capitale. L’élégance des manières cache alors une politique violente.",
+   "citation": "Si jeune, pensait-il, être évêque d’Agde !",
+   "citation_source": "livre premier, chapitre 18, Julien"
+  },
+  {
+   "nom": "La marquise de La Mole",
+   "role": "mère de Mathilde et de Norbert",
+   "description": "Fille du duc de Chaulnes, la marquise est grande, blonde, dévote et pleine de respect pour les princes, dont elle ne prononce le nom qu’en baissant la voix. Elle règne sur un salon où il est défendu de parler de ce qui compte. Elle voit d’abord en Julien un inférieur, puis fait son éloge quand il s’affiche auprès de la maréchale de Fervaques. Le vieux vase du Japon qu’il casse lui tenait à cœur. L’abbé Pirard, qui la décrit à Julien avant son arrivée à Paris, la prend pour le modèle des femmes de son rang.",
+   "citation": "une grande femme blonde, dévote, hautaine, parfaitement polie, et encore plus insignifiante",
+   "citation_source": "livre second, chapitre 1, l’abbé Pirard"
+  },
+  {
+   "nom": "Geronimo",
+   "role": "chanteur napolitain",
+   "description": "Geronimo apparaît trois fois, toujours comme une bouffée de gaieté. À Verrières, il égaie une soirée lugubre chez les Rênal en racontant comment il s’est fait renvoyer de son conservatoire pour chanter au théâtre. À Paris, Julien le revoit à l’Opéra avec le chevalier de Beauvoisis. Il le croise enfin dans une auberge, pendant la mission secrète, et le chanteur y est endormi avec du laudanum parce qu’on le prend pour le courrier. Cet artiste vit de son talent, sans maître et sans hypocrisie. Il représente l’Italie heureuse, contre-modèle d’une société française où chacun surveille sa position.",
+   "citation": "homme de bonne compagnie, et cependant fort gai",
+   "citation_source": "livre premier, chapitre 23, narrateur"
+  },
+  {
+   "nom": "Boniface de La Mole et la reine Marguerite",
+   "role": "ancêtre de Mathilde et reine de Navarre, figures du XVIe siècle",
+   "description": "Ils n’appartiennent pas au présent du récit, mais ils en dessinent la fin. L’académicien raconte à Julien que Boniface de La Mole, amant de Marguerite de Navarre, fut décapité en place de Grève en 1574. La reine fit demander sa tête au bourreau et alla l’enterrer elle-même la nuit. Mathilde, qui porte aussi le prénom de Marguerite, garde le deuil de cet aïeul chaque 30 avril. Elle cherche un amant digne d’une telle histoire. Quand Julien est emprisonné, elle croit voir Boniface revenu, et elle rejoue à la lettre le geste de la reine dans le dernier chapitre.",
+   "citation": "Quelle femme actuellement vivante n’aurait horreur de toucher à la tête de son amant décapité ?",
+   "citation_source": "livre second, chapitre 10, Mathilde"
+  }
+ ],
+ "analyse_intro": "Le Rouge et le Noir raconte une ascension et une chute, mais son vrai sujet est l’écart entre ce que Julien montre et ce qu’il sent. Les thèmes principaux du roman tournent autour de cet écart : l’ambition, l’amour, l’hypocrisie, la politique, le souvenir de Napoléon. Le style de Stendhal, rapide et ironique, laisse au lecteur le soin de juger.",
+ "themes": [
+  {
+   "titre": "Pourquoi le roman s’appelle-t-il Le Rouge et le Noir ?",
+   "texte": [
+    "Le titre n’est expliqué nulle part dans le livre, et il faut donc le lire à partir du texte. La lecture la plus courante oppose deux carrières : l’armée, qui a donné sa chance à la génération de Napoléon, et l’Église, qui offre la sienne sous la Restauration. Le noir est facile à suivre. C’est l’habit que M. de Rênal fait tailler à Julien, puis celui du séminariste et du secrétaire. Le rouge demande plus de prudence, car l’uniforme que Julien porte dans la garde d’honneur est bleu de ciel. La couleur militaire est donc surtout un symbole.",
+    "Dans le récit lui-même, le rouge apparaît ailleurs : dans les églises. Au chapitre 5 du premier livre, des étoffes cramoisies couvrent les fenêtres de l’église de Verrières et donnent à l’eau bénite la couleur du sang. Les mêmes rideaux cramoisis voilent les fenêtres le jour où Julien tire sur Mme de Rênal. Le rouge peut alors évoquer la passion, le crime et l’échafaud ; le noir, la soutane, le calcul et le deuil que Mathilde porte chaque année.",
+    "Ces lectures ne s’excluent pas. Julien rêve de l’uniforme sous l’habit noir, et il croit avoir trouvé la bonne solution en prenant le vêtement qui rapporte à son époque. Le titre dit cette division intérieure plus qu’il ne propose un code à déchiffrer."
+   ],
+   "citations": [
+    "moi, condamné à porter toujours ce triste habit noir ! Hélas ! vingt ans plus tôt, j’aurais porté l’uniforme comme eux !",
+    "je sais choisir l’uniforme de mon siècle",
+    "le reflet des rideaux rouges qui couvraient les fenêtres la faisait paraître du sang"
+   ],
+   "citations_refs": [
+    "livre second, chapitre 13, Julien",
+    "livre second, chapitre 13, Julien",
+    "livre premier, chapitre 5, narrateur"
+   ]
+  },
+  {
+   "titre": "Julien Sorel est-il un ambitieux ou un révolté ?",
+   "texte": [
+    "Julien veut réussir, et le roman suit les degrés de cette réussite : précepteur, répétiteur au séminaire, secrétaire, chevalier et lieutenant de hussards. Il compte ses gages, compare les carrières et se demande combien rapporte un évêché. Pourtant, l’argent seul ne le satisfait jamais. Il refuse les louis de Mme de Rênal, la fortune tranquille que propose Fouqué, puis le mariage avec la riche cousine de Korasoff. Ce qu’il cherche est l’estime. Quand M. de Rênal répond à sa colère par une augmentation, il se sent vainqueur et déçu.",
+    "Sa révolte naît de l’humiliation. Il souffre d’être traité en domestique et range le monde en deux camps, les riches insolents et les autres. Mais il ne propose aucun projet politique, et l’injustice cesse parfois de le choquer dès qu’elle le sert. Ayant obtenu une place pour un protégé, il découvre qu’il en a privé un homme généreux et se console vite. Le narrateur note chacune de ces petites trahisons.",
+    "Le procès réunit les deux faces du personnage. Devant les jurés, Julien parle au nom des jeunes gens pauvres et instruits, ce qu’il n’avait jamais fait. L’ambitieux se change en accusateur au moment précis où il n’a plus rien à gagner. C’est peut-être le seul rôle qu’il ne joue pas par intérêt."
+   ],
+   "citations": [
+    "Je suis petit, madame mais je ne suis pas bas",
+    "il faudra en venir à bien d’autres injustices, si je veux parvenir",
+    "L’ambition était morte en son cœur"
+   ],
+   "citations_refs": [
+    "livre premier, chapitre 7, Julien",
+    "livre second, chapitre 7, Julien",
+    "livre second, chapitre 39, narrateur"
+   ]
+  },
+  {
+   "titre": "Mme de Rênal ou Mathilde : quelles sont les deux formes de l’amour ?",
+   "texte": [
+    "Stendhal construit les deux intrigues amoureuses en parallèle : une échelle, une chambre la nuit, un mari ou un père dans la maison, une lettre qui dénonce. Ces ressemblances font ressortir la différence des cœurs. Mme de Rênal ne sait pas qu’elle aime ; Mathilde le décide. La première n’a presque rien lu, la seconde repasse dans sa tête les grandes passions des romans avant de nommer la sienne. L’une craint Dieu, l’autre craint l’ennui.",
+    "Le narrateur appelle la passion de Mathilde un amour de tête. Elle obéit à une loi que Julien met longtemps à comprendre : dès qu’elle se croit aimée, elle méprise ; dès qu’on lui échappe, elle désire. Avec elle, l’amour ressemble à un siège, et la recette de Korasoff fonctionne parce qu’elle agit sur l’orgueil. Avec Mme de Rênal, c’est l’inverse : les plans de Julien échouent et ses larmes réussissent.",
+    "Julien apporte lui aussi beaucoup de vanité dans ses conquêtes. Après sa première nuit avec Mme de Rênal, il se demande si le bonheur n’est que cela. Il faudra la prison pour qu’il cesse de se regarder aimer. Mathilde devient alors sa femme aux yeux du monde ; Mme de Rênal reste la seule qu’il aime. Le choix final ne condamne pas Mathilde, dont le courage est réel. Il donne raison au sentiment qui n’a pas besoin de témoins."
+   ],
+   "citations": [
+    "L’amour de tête a plus d’esprit sans doute que l’amour vrai, mais il n’a que des instants d’enthousiasme",
+    "Mathilde, sûre d’être aimée, le méprisa parfaitement.",
+    "Sache que je t’ai toujours aimée, que je n’ai aimé que toi."
+   ],
+   "citations_refs": [
+    "livre second, chapitre 19, narrateur",
+    "livre second, chapitre 18, narrateur",
+    "livre second, chapitre 43, Julien, à Mme de Rênal"
+   ]
+  },
+  {
+   "titre": "Pourquoi l’hypocrisie est-elle partout dans le roman ?",
+   "texte": [
+    "Dès l’enfance, Julien apprend que la franchise coûte cher. Son admiration pour Napoléon ruinerait sa carrière ; il cache donc un portrait dans une boîte, sous la paille de son lit. Il récite le Nouveau Testament sans y croire et prend Tartuffe pour maître. Au séminaire, il avoue que l’hypocrisie est sa seule arme. Il s’en sert mal. Ses camarades devinent qu’il pense par lui-même, et son regard, ses larmes ou sa colère démentent sans cesse son rôle.",
+    "Le mensonge n’est pas le défaut d’un seul homme. À Verrières, une maison communale est adjugée par arrangement ; à Paris, on s’ennuie avec politesse et l’on évite tout sujet sérieux. Valenod parle de probité et vole les pauvres. La maréchale de Fervaques prêche la vertu et distribue les évêchés. Au milieu de ces gens, Julien paraît presque honnête, puisqu’il sait au moins qu’il joue.",
+    "La fin du livre renverse le problème. Dans son cachot, seul, il s’aperçoit qu’il pose encore devant lui-même et cherche où se trouve la vérité. Il la trouve moins dans une doctrine que dans un attachement : ce qui l’accable, reconnaît-il, est l’absence de Mme de Rênal. Il refuse ensuite la conversion spectaculaire qui pourrait lui valoir sa grâce. Mourir sans affectation est sa dernière victoire contre le théâtre social."
+   ],
+   "citations": [
+    "Hélas ! c’est ma seule arme !",
+    "Parlant seul avec moi-même, à deux pas de la mort, je suis encore hypocrite…"
+   ],
+   "citations_refs": [
+    "livre premier, chapitre 26, Julien, à propos de l’hypocrisie",
+    "livre second, chapitre 44, Julien"
+   ]
+  },
+  {
+   "titre": "Quelle image de la société de 1830 Stendhal donne-t-il ?",
+   "texte": [
+    "Le sous-titre annonce une chronique, et le roman passe en revue la France de Charles X. En province, trois hommes se partagent le pouvoir : le maire, le directeur du dépôt de mendicité et le curé Maslon. Une phrase résume leur morale, celle du revenu. À Besançon, le grand vicaire distribue les places et se vante de tenir les jurés. À Paris, les nobles vivent dans la peur d’une nouvelle Révolution et préparent en secret l’appel à une armée étrangère.",
+    "Chaque milieu a sa langue, que Julien doit apprendre. Chez Valenod, on dit le prix du vin ; chez le marquis, on rit en se cachant. Les opinions suivent les places : M. de Rênal, ultra convaincu, devient libéral après avoir perdu sa mairie, et Valenod obtient une préfecture. Entre ces camps, l’homme indépendant n’a pas d’abri, comme le raconte Saint-Giraud dans la malle-poste.",
+    "Le narrateur plaisante sur l’intrusion de la politique dans un roman, puis laisse son éditeur répondre que, sans elle, les personnages ne seraient plus les Français de 1830. La réplique vaut comme programme. Le destin de Julien dépend de ces forces : un curé destitué, une préfecture promise, un jury que l’on croit tenir. Son crime est personnel, mais le tribunal qui le juge est celui d’une classe."
+   ],
+   "citations": [
+    "Voilà le grand mot qui décide de tout à Verrières : RAPPORTER DU REVENU.",
+    "La politique au milieu des intérêts d’imagination, c’est un coup de pistolet au milieu d’un concert."
+   ],
+   "citations_refs": [
+    "livre premier, chapitre 2, narrateur",
+    "livre second, chapitre 22, l’auteur, répondant à son éditeur"
+   ]
+  },
+  {
+   "titre": "Que représente Napoléon pour Julien Sorel ?",
+   "texte": [
+    "Napoléon est mort quand le roman commence, mais il accompagne Julien partout. Le livre que son père jette dans le ruisseau est le Mémorial de Sainte-Hélène. Un vieux chirurgien-major lui a raconté les batailles d’Italie et légué sa croix. Pour ce fils de charpentier, l’Empereur prouve qu’un inconnu pauvre peut devenir le maître du monde par son seul mérite. Le regret d’être né trop tard revient comme un refrain.",
+    "Faute de guerre, Julien transporte le combat dans la vie privée. Il parle de victoire quand il obtient une augmentation, dresse un plan de campagne pour séduire Mme de Rênal, rapproche Mathilde d’un ennemi à qui il faut faire peur. Le vocabulaire militaire est à la fois héroïque et comique : prendre une main sous un tilleul demande autant de courage que monter à l’assaut. Stendhal sourit, sans retirer à son héros sa vraie qualité, l’énergie.",
+    "Cette énergie explique l’attrait de Julien. Mathilde l’oppose à ses amis bien élevés, qu’elle juge éteints ; elle le compare à Danton. Mais le modèle a aussi ses torts. Il pousse le jeune homme à traiter les êtres en places fortes et à manquer le bonheur présent. En prison, il en vient même à soupçonner son idole de charlatanisme. Il peut alors se passer de modèle."
+   ],
+   "citations": [
+    "Napoléon était bien l’homme envoyé de Dieu pour les jeunes Français",
+    "Dans ce siècle, où toute énergie est morte, son énergie leur fait peur."
+   ],
+   "citations_refs": [
+    "livre premier, chapitre 17, Julien",
+    "livre second, chapitre 12, Mathilde"
+   ]
+  },
+  {
+   "titre": "Quel est le style de Stendhal : un roman miroir et un narrateur ironique ?",
+   "texte": [
+    "Deux fois, le livre compare le roman à un miroir. La première formule sert d’épigraphe au chapitre 13 du premier livre ; elle est attribuée à Saint-Réal. La seconde vient du narrateur, qui se défend dans une parenthèse d’avoir inventé une héroïne immorale : le miroir montre la boue du chemin, il ne la crée pas. Cette image a fait du roman un repère du réalisme. Prix, gages, noms de rues, dessous d’une adjudication : tout ancre l’histoire dans une époque précise.",
+    "Mais ce miroir a une voix. Le narrateur interrompt son récit, s’adresse au lecteur, feint de blâmer Julien là où il l’admire. Il traite de faiblesse la larme versée au dîner de Valenod, alors que la scène prouve le contraire. Il fait aussi entrer dans les pensées des personnages sans prévenir, en passant de la troisième personne au monologue intérieur. Le lecteur sait donc ce que chacun cache aux autres.",
+    "La phrase est courte, sans décor inutile. Les moments les plus graves sont les plus brefs : deux lignes pour le coup de pistolet, une seule pour l’exécution. Ce refus de l’éloquence oblige à imaginer ce qui n’est pas dit. Il convient à un héros qui se méfie lui-même des grands mots et meurt en faisant peu de bruit."
+   ],
+   "citations": [
+    "Un roman : c’est un miroir qu’on promène le long d’un chemin.",
+    "Tout se passa simplement, convenablement, et de sa part sans aucune affectation."
+   ],
+   "citations_refs": [
+    "livre premier, chapitre 13, épigraphe attribuée à Saint-Réal",
+    "livre second, chapitre 45, narrateur"
+   ]
+  },
+  {
+   "titre": "Quelle est la morale du Rouge et le Noir ?",
+   "texte": [
+    "Stendhal ne tire aucune leçon à la fin de son livre, et la mort de Julien n’est pas présentée comme une simple punition. Lui-même reconnaît sa faute : il a prémédité un meurtre et dit mériter la mort. Mais il est condamné par un homme bien pire que lui. Valenod vole, calomnie, trahit, et devient préfet. Si l’on cherche une morale, elle se trouve moins dans le verdict que dans ce contraste.",
+    "Une autre idée se dégage du parcours du héros : il a cherché le bonheur là où il n’était pas. Tant qu’il monte, il pense à l’étape suivante, à ce que l’on dira de lui, au rôle qu’il doit tenir. Enfermé, privé d’avenir, il se rappelle Vergy et comprend ce qu’il a manqué. Il fume sur la terrasse du donjon, attend une visite et se dit heureux. La vraie vie commence quand la carrière s’arrête.",
+    "Le dénouement laisse pourtant le lecteur libre. On peut y voir la défaite d’un jeune homme doué dans une société bloquée, ou sa délivrance. On peut admirer Mathilde et la trouver théâtrale, plaindre Mme de Rênal et se rappeler sa lettre. Aucun personnage n’est tout à fait innocent. Le livre invite à se méfier des jugements rapides, surtout de ceux des gens honorés."
+   ],
+   "citations": [
+    "Il est singulier pourtant que je n’aie connu l’art de jouir de la vie que depuis que j’en vois le terme si près de moi.",
+    "Non, je serais mort sans connaître le bonheur, si vous n’étiez venue me voir dans cette prison."
+   ],
+   "citations_refs": [
+    "livre second, chapitre 40, Julien",
+    "livre second, chapitre 45, Julien, à Mme de Rênal"
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "texte": "La tyrannie de l’opinion, et quelle opinion ! est aussi bête dans les petites villes de France, qu’aux États-Unis d’Amérique.",
+   "chapitre": "Livre premier, chapitre 1, narrateur",
+   "contexte": "Dernière phrase du premier chapitre. Après la visite de Verrières, le narrateur dévoile ce que cachent les jolies façades. Il annonce le poids des regards et des ragots, qui sépareront Julien et Mme de Rênal. Utile pour une dissertation sur la satire de la province."
+  },
+  {
+   "texte": "Je viens pour être précepteur, madame, lui dit-il enfin, tout honteux de ses larmes qu’il essuyait de son mieux.",
+   "chapitre": "Livre premier, chapitre 6, Julien",
+   "contexte": "Première parole de Julien à Mme de Rênal, sur le seuil de la maison. Celui qu’elle redoutait comme un prêtre brutal pleure devant elle. La rencontre se fait dans la vérité des émotions, avant que le jeune homme ait eu le temps de composer un rôle."
+  },
+  {
+   "texte": "Aurais-je de l’amour pour Julien ? se dit-elle enfin.",
+   "chapitre": "Livre premier, chapitre 8, Mme de Rênal",
+   "contexte": "Elle vient de plaider la cause d’Élisa et de se réjouir du refus de Julien. La question arrive après les preuves : le lecteur a compris avant elle. Le mot enfin souligne avec tendresse le retard de cette femme sans expérience de l’amour."
+  },
+  {
+   "texte": "Il avait fait son devoir, et un devoir héroïque.",
+   "chapitre": "Livre premier, chapitre 9, narrateur",
+   "contexte": "Le lendemain du soir où il a pris la main de Mme de Rênal, Julien se félicite. Le mot devoir montre qu’il a vécu la scène comme une épreuve de courage. L’adjectif, trop grand pour un tel geste, fait entendre l’ironie du narrateur."
+  },
+  {
+   "texte": "Ses mouvements tranquilles et puissants le frappaient, il enviait cette force, il enviait cet isolement.",
+   "chapitre": "Livre premier, chapitre 10, narrateur",
+   "contexte": "Du haut d’un rocher, Julien suit des yeux un épervier au-dessus de la vallée. L’oiseau est l’image de ce qu’il voudrait être : seul, haut placé, redoutable. La phrase suivante rapproche ce vol de la destinée de Napoléon."
+  },
+  {
+   "texte": "Ici, dit-il avec des yeux brillants de joie, les hommes ne sauraient me faire de mal.",
+   "chapitre": "Livre premier, chapitre 12, Julien",
+   "contexte": "En route vers la maison de Fouqué, Julien découvre une grotte et s’y sent libre pour la première fois. Ce refuge deviendra son tombeau au dernier chapitre. La citation éclaire son goût des hauteurs et de la solitude, loin du regard des autres."
+  },
+  {
+   "texte": "Mon Dieu ! être heureux, être aimé, n’est-ce que ça ?",
+   "chapitre": "Livre premier, chapitre 15, Julien",
+   "contexte": "Rentré dans sa chambre après sa première nuit avec Mme de Rênal, Julien est surpris de ne pas être transporté. Il a trop surveillé son rôle pour goûter son bonheur. La même formule reviendra après son duel avec le chevalier de Beauvoisis."
+  },
+  {
+   "texte": "Eh bien, j’ai assez vécu pour voir que différence engendre haine",
+   "chapitre": "Livre premier, chapitre 27, Julien",
+   "contexte": "Au séminaire, tout ce qui distingue Julien l’expose : ses notes, ses mains blanches, sa manière de raisonner. Il tire de ces persécutions une loi générale. La formule, brève comme une maxime, vaut aussi pour Paris et pour le jury de Besançon."
+  },
+  {
+   "texte": "Je ne vois que la condamnation à mort qui distingue un homme, pensa Mathilde, c’est la seule chose qui ne s’achète pas.",
+   "chapitre": "Livre second, chapitre 8, Mathilde",
+   "contexte": "Au bal du duc de Retz, Mathilde regarde le comte Altamira, conspirateur menacé de l’échafaud. Lasse de prétendants riches et titrés, elle cherche une valeur que l’argent ne donne pas. Le lecteur comprendra plus tard que ce mot d’esprit annonçait la fin de Julien."
+  },
+  {
+   "texte": "J’ai horreur de m’être livrée au premier venu",
+   "chapitre": "Livre second, chapitre 17, Mathilde",
+   "contexte": "Julien vient de lui demander si elle ne l’aime plus. Mathilde répond par une insulte qui la blesse elle-même, car elle pleure de rage. Le mépris de classe et la honte s’y mêlent. La réplique déclenche le geste de la vieille épée."
+  },
+  {
+   "texte": "Hé, monsieur, un roman est un miroir qui se promène sur une grande route. Tantôt il reflète à vos yeux l’azur des cieux, tantôt la fange des bourbiers de la route.",
+   "chapitre": "Livre second, chapitre 19, narrateur",
+   "contexte": "Le narrateur interrompt le récit des folies de Mathilde pour répondre à un lecteur choqué. L’écrivain, dit-il, montre la boue mais ne la fabrique pas. C’est la citation la plus utile pour parler du réalisme de Stendhal ; à distinguer de l’épigraphe du livre premier, chapitre 13."
+  },
+  {
+   "texte": "L’ennemi ne m’obéira qu’autant que je lui ferai peur, alors il n’osera me mépriser.",
+   "chapitre": "Livre second, chapitre 31, Julien",
+   "contexte": "Mathilde est revenue à lui, mais Julien se souvient de ses mépris. Il trouve dans les Mémoires de Napoléon la règle de sa conduite. L’être aimé devient un adversaire : l’amour de vanité ne connaît que des vainqueurs et des vaincus."
+  },
+  {
+   "texte": "Après tout, pensait-il, mon roman est fini, et à moi seul tout le mérite.",
+   "chapitre": "Livre second, chapitre 34, Julien",
+   "contexte": "Julien vient de recevoir un nom noble et un brevet de lieutenant. Il se croit l’auteur de sa réussite et la pense définitive. L’ironie est cruelle, car le chapitre suivant contient la lettre de Mme de Rênal, le voyage à Verrières et les coups de pistolet."
+  },
+  {
+   "texte": "Laissez-moi ma vie idéale.",
+   "chapitre": "Livre second, chapitre 40, Julien",
+   "contexte": "Julien écarte ses amis qui lui rapportent les intrigues de la ville et les bruits du procès. Dans sa tour, il préfère ses souvenirs aux affaires. L’expression résume le bonheur étrange des derniers chapitres, fait de rêverie, de soleil et de solitude."
+  },
+  {
+   "texte": "Messieurs, je n’ai point l’honneur d’appartenir à votre classe, vous voyez en moi un paysan qui s’est révolté",
+   "chapitre": "Livre second, chapitre 41, Julien",
+   "contexte": "Début du discours aux jurés. Julien reprend une formule de politesse, l’honneur, et la retourne contre ceux qui l’écoutent. Il cesse de cacher son origine au moment où cet aveu peut lui coûter la vie. Phrase centrale pour parler de la révolte sociale."
+  },
+  {
+   "texte": "Et la personne à qui j’ai voulu ôter la vie sera la seule qui sincèrement pleurera ma mort.",
+   "chapitre": "Livre second, chapitre 42, Julien",
+   "contexte": "Condamné, Julien se demande qui le regrettera. Il pense à sa victime plutôt qu’à Mathilde, pourtant si active pour le sauver. L’opposition entre le meurtre et les larmes prépare la visite de Mme de Rênal, au chapitre suivant."
+  },
+  {
+   "texte": "Jamais cette tête n’avait été aussi poétique qu’au moment où elle allait tomber.",
+   "chapitre": "Livre second, chapitre 45, narrateur",
+   "contexte": "Seule phrase, ou presque, consacrée à l’exécution. Le narrateur passe de l’admiration à la mort en une ligne et ne décrit pas l’échafaud. La tête de Julien rappelle celle de Boniface de La Mole et prépare le geste de Mathilde."
+  }
+ ],
+ "explications": [
+  {
+   "slug": "julien-et-son-pere-scierie",
+   "titre": "Livre premier, chapitre 4 : Julien, son père et le livre perdu",
+   "extrait": "En approchant de son usine, le père Sorel appela Julien de sa voix de stentor, personne ne répondit.\nIl ne vit que ses fils aînés, espèces de géants qui, armés de lourdes haches, équarrissaient les troncs de sapin, qu’ils allaient porter à la scie.\nTout occupés à suivre exactement la marque noire tracée sur la pièce de bois, chaque coup de leur hache en séparait des copeaux énormes.\nIls n’entendirent pas la voix de leur père.\nCelui-ci se dirigea vers le hangar en y entrant, il chercha vainement Julien à la place qu’il aurait dû occuper, à côté de la scie.\nIl l’aperçut à cinq ou six pieds plus haut, à cheval sur l’une des pièces de la toiture.\nAu lieu de surveiller attentivement l’action de tout le mécanisme, Julien lisait.\nRien n’était plus antipathique au vieux Sorel ; il eût peut-être pardonné à Julien sa taille mince peu propre aux travaux de force, et si différente de celle de ses aînés ; mais cette manie de lecture lui était odieuse, il ne savait pas lire lui-même.\nCe fut en vain qu’il appela Julien deux ou trois fois.\nL’attention que le jeune homme donnait à son livre […] bien plus que le bruit de la scie l’empêcha d’entendre la terrible voix de son père.\nEnfin, malgré son âge, celui-ci sauta lestement sur l’arbre soumis à l’action de la scie, et de là sur la poutre transversale qui soutenait le toit.\nUn coup violent fit voler dans le ruisseau le livre que tenait Julien, un second coup aussi violent, donné sur la tête, en forme de calotte, lui fit perdre l’équilibre.\nIl allait tomber à douze ou quinze pieds plus bas, au milieu des leviers de la machine en action, qui l’eussent brisé, mais son père le retint de la main gauche, comme il tombait.\n— Eh bien, paresseux ! tu liras donc toujours tes maudits livres, pendant que tu es de garde à la scie ?\nLis-les le soir, quand tu vas perdre ton temps chez le curé, à la bonne heure.\nJulien, quoiqu’étourdi par la force du coup, et tout sanglant, se rapprocha de son poste officiel, à côté de la scie.\nIl avait les larmes aux yeux, moins à cause de la douleur physique, que pour la perte de son livre qu’il adorait.\n— Descends, animal, que je te parle.\nLe bruit de la machine empêcha encore Julien d’entendre cet ordre.\nSon père qui était descendu, ne voulant pas se donner la peine de remonter sur le mécanisme, alla chercher une longue perche pour abattre des noix, et l’en frappa sur l’épaule.\nA peine Julien fut-il à terre, que le vieux Sorel, le chassant rudement devant lui, le poussa vers la maison.\nDieu sait ce qu’il va me faire ! se disait le jeune homme.\nEn passant, il regarda tristement le ruisseau où était tombé son livre ; c’était celui de tous qu’il affectionnait le plus, le Mémorial de Sainte-Hélène.",
+   "situation": "Le père Sorel vient d’apprendre que M. de Rênal veut engager Julien. Il retourne à sa scie pour parler à ce fils dont, jusque-là, il ne pensait rien tirer. Le lecteur ne connaît encore le héros que par ouï-dire. L’extrait le montre pour la première fois, perché sous le toit, un livre à la main, au milieu du bruit et des haches.",
+   "problematique": "Comment cette première apparition fait-elle de la lecture un acte de rébellion et annonce-t-elle le destin de Julien ?",
+   "mouvements": [
+    {
+     "titre": "Un lecteur au milieu des machines",
+     "lignes": "l. 1 à 10",
+     "analyse": [
+      "La scène s’ouvre sur une voix : le père appelle « de sa voix de stentor » (l. 1), référence au guerrier à la voix puissante de l’épopée grecque. Le contraste avec le silence qui suit est comique. Les frères apparaissent d’abord, sous le signe de la force. Ce sont des « espèces de géants » (l. 2) armés de haches, et la phrase s’attarde sur leurs « copeaux énormes » (l. 3). Tout, dans ce monde, est démesuré, sonore et utile. Les frères suivent « exactement la marque noire » (l. 3) : ils obéissent à un tracé.",
+      "Julien, lui, n’est pas « à la place qu’il aurait dû occuper » (l. 5). Le conditionnel passé marque la faute, et tout le roman tient dans cette formule. Il est plus haut que les autres, « à cinq ou six pieds plus haut » (l. 6), « à cheval » sur une poutre comme un cavalier. Cette hauteur annonce le rocher du chapitre 10 et l’ambition du personnage. La proposition la plus courte arrive au bout de l’attente : « Julien lisait. » (l. 7). L’imparfait installe une occupation paisible, à l’opposé de l’agitation générale.",
+      "Le narrateur passe alors dans l’esprit du père. L’adjectif « antipathique » (l. 8), puis « odieuse », donnent la mesure d’un rejet qui vise le corps autant que l’esprit : la « taille mince » pourrait encore être pardonnée, la « manie de lecture » jamais. La chute de la phrase explique tout avec une simplicité cruelle : « il ne savait pas lire lui-même » (l. 8). La haine du livre est une humiliation cachée. Enfin, l’attention de Julien l’emporte sur le vacarme (l. 10) ; lire, pour lui, c’est quitter la scierie."
+     ]
+    },
+    {
+     "titre": "La violence du père",
+     "lignes": "l. 11 à 17",
+     "analyse": [
+      "Le récit s’accélère. Le vieil homme « sauta lestement » (l. 11) sur un arbre en train d’être scié : son agilité surprend et inquiète. Le premier coup vise le livre, le second l’enfant. L’ordre compte. En jetant l’ouvrage « dans le ruisseau » (l. 12), le père détruit ce qui sépare son fils de lui. La comparaison familière avec une « calotte » atténue à peine la brutalité, puisque Julien perd l’équilibre au-dessus des machines.",
+      "La phrase 13 imagine sa mort au conditionnel passé deuxième forme : les leviers « l’eussent brisé ». Un même homme le frappe et le retient, « de la main gauche ». Ce geste sauve, mais il ressemble plus à un réflexe qu’à une preuve de tendresse. Dès sa première scène, Julien frôle donc l’exécution par une machine en mouvement ; un lecteur qui connaît la fin peut y entendre un présage.",
+      "Au discours direct, le père réduit la lecture à un vice : « paresseux », « tes maudits livres » (l. 14). Il ne connaît qu’une valeur, être « de garde à la scie ». Même la permission qu’il accorde est méprisante, car lire le soir revient à « perdre ton temps » (l. 15). Julien ne répond pas. Il est « tout sanglant » (l. 16) mais regagne son « poste officiel », expression administrative qui fait sourire dans un tel moment. Ses larmes viennent « moins à cause de la douleur physique » (l. 17) que du livre « qu’il adorait » : le verbe, religieux, place Napoléon au rang d’une divinité."
+     ]
+    },
+    {
+     "titre": "Un fils chassé comme une bête, un livre comme un trésor",
+     "lignes": "l. 18 à 23",
+     "analyse": [
+      "« — Descends, animal, que je te parle. » (l. 18) : l’ordre fait redescendre Julien au niveau commun, et l’insulte lui retire son humanité. Le bruit couvre une seconde fois la voix paternelle, comme au début. Entre ces deux êtres, aucune parole ne passe. Le père choisit alors un instrument, « une longue perche pour abattre des noix » (l. 20), et frappe son fils comme il frapperait un arbre. L’outil de récolte dit bien ce qu’il attend de lui : un produit.",
+      "Les verbes de la ligne 21 gardent cette brutalité : « chassant rudement », « poussa ». Julien n’est plus sujet de ses mouvements. Il ne lui reste que la pensée, rapportée sans guillemets : « Dieu sait ce qu’il va me faire ! » (l. 22). C’est la première fois que nous l’entendons, et cette voix est secrète. Ainsi naît l’habitude de dissimuler qui sera la sienne dans tout le livre.",
+      "Le dernier regard va au ruisseau, « tristement » (l. 23). Le titre du livre a été retenu jusqu’au bout de la phrase, si bien que « le Mémorial de Sainte-Hélène » éclate comme une révélation. L’enfant battu lisait les souvenirs d’un empereur déchu. L’image est double : un modèle de grandeur, et déjà une chute. Le lecteur comprend que ce garçon maigre cache un rêve plus vaste que Verrières."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez les propositions dans la phrase « Au lieu de surveiller attentivement l’action de tout le mécanisme, Julien lisait. » (l. 7).",
+    "Réponse : la phrase ne contient qu’un verbe conjugué, lisait, à l’imparfait de l’indicatif. Elle est donc formée d’une seule proposition indépendante, dont Julien est le sujet. Le groupe placé en tête, introduit par la locution prépositive au lieu de, a pour noyau l’infinitif surveiller, suivi de son complément d’objet direct, l’action de tout le mécanisme. Il est complément circonstanciel d’opposition ; on peut le déplacer ou le supprimer. L’adverbe attentivement modifie l’infinitif. Le verbe lire est ici employé sans complément. Cette construction absolue concentre l’attention sur l’activité elle-même : peu importe le titre, l’essentiel est que Julien lise là où il devrait travailler."
+   ],
+   "conclusion": [
+    "Cette scène tient lieu de portrait. Julien y est défini par une différence, celle d’un lecteur parmi des bûcherons, et par une solitude que chaque coup renforce. La lecture apparaît comme une désobéissance, presque comme un crime de famille. Le livre tombé à l’eau révèle le modèle caché du héros et explique son besoin de fuir.",
+    "La violence du père fera comprendre bien des choses par la suite : la fierté ombrageuse de Julien, sa surprise d’être appelé monsieur par Mme de Rênal, et sa recherche de pères de remplacement."
+   ],
+   "ouverture": [
+    "On peut rapprocher cette page des Confessions de Rousseau, autre livre aimé de Julien. L’auteur y raconte ses lectures d’enfant avec son père, passées parfois à veiller toute la nuit. Le livre unit chez Rousseau ce qu’il sépare chez Stendhal : la même passion naît d’un côté dans la tendresse, de l’autre sous les coups."
+   ]
+  },
+  {
+   "slug": "julien-rocher-epervier",
+   "titre": "Livre premier, chapitre 10 : Julien sur le rocher et l’épervier",
+   "extrait": "Julien prenait haleine un instant à l’ombre de ces grandes roches, et puis se remettait à monter.\nBientôt par un étroit sentier à peine marqué et qui sert seulement aux gardiens des chèvres, il se trouva debout sur un roc immense et bien sûr d’être séparé de tous les hommes.\nCette position physique le fit sourire, elle lui peignait la position qu’il brûlait d’atteindre au moral.\nL’air pur de ces montagnes élevées communiqua la sérénité et même la joie à son âme.\nLe maire de Verrières était bien toujours, à ses yeux, le représentant de tous les riches et de tous les insolents de la terre ; mais Julien sentait que la haine qui venait de l’agiter, malgré la violence de ses mouvements, n’avait rien de personnel.\nS’il eût cessé de voir M. de Rênal, en huit jours il l’eût oublié, lui, son château, ses chiens, ses enfants et toute sa famille.\nJe l’ai forcé je ne sais comment, à faire le plus grand sacrifice.\nQuoi ! plus de cinquante écus par an ! un instant auparavant je m’étais tiré du plus grand danger.\nVoilà deux victoires en un jour ; la seconde est sans mérite, il faudrait en deviner le comment.\nMais à demain les pénibles recherches.\nJulien, debout sur son grand rocher regardait le ciel embrasé par un soleil d’août.\nLes cigales chantaient dans le champ au-dessous du rocher ; quand elles se taisaient tout était silence autour de lui.\nIl voyait à ses pieds vingt lieues de pays.\nQuelque épervier parti des grandes roches au-dessus de sa tête était aperçu par lui, de temps à autre, décrivant en silence ses cercles immenses.\nL’œil de Julien suivait machinalement l’oiseau de proie.\nSes mouvements tranquilles et puissants le frappaient, il enviait cette force, il enviait cet isolement.\nC’était la destinée de Napoléon, serait-ce un jour la sienne ?",
+   "situation": "Humilié par M. de Rênal, Julien lui a demandé des comptes. Le maire, qui craint de le voir partir chez Valenod, lui a accordé cinquante francs par mois. Julien a obtenu quelques heures de liberté et grimpe seul dans la montagne. L’extrait suit son ascension, sa réflexion sur cette victoire inattendue, puis sa contemplation d’un oiseau de proie.",
+   "problematique": "Comment ce paysage de montagne devient-il le miroir de l’ambition et de la solitude de Julien ?",
+   "mouvements": [
+    {
+     "titre": "L’ascension : un corps qui monte, une âme qui respire",
+     "lignes": "l. 1 à 4",
+     "analyse": [
+      "L’imparfait de la première ligne décrit un effort répété : Julien « prenait haleine », puis « se remettait à monter ». La marche ressemble à sa vie, faite d’élans et de pauses. Le sentier est « étroit », « à peine marqué », réservé aux « gardiens des chèvres » (l. 2). Il quitte la route commune. Le passé simple « se trouva debout » marque l’arrivée soudaine au sommet, et l’adjectif « immense » agrandit le rocher aux dimensions du rêve.",
+      "L’attitude compte autant que le lieu. Julien est debout, lui que l’on fait si souvent s’incliner. Il est surtout « bien sûr d’être séparé de tous les hommes » (l. 2). Le mot séparé dirait ailleurs une souffrance ; ici, il dit un soulagement. Le pluriel absolu « tous les hommes » montre que son malaise dépasse M. de Rênal : la société entière lui pèse.",
+      "La ligne 3 donne la clé de la page. Stendhal explique lui-même le symbole en opposant « physique » et « moral ». La montagne figure la place que Julien « brûlait d’atteindre ». Ce verbe de passion contraste avec le sourire et la fraîcheur du décor. Le narrateur prête à son héros la conscience de la métaphore : Julien se regarde, s’interprète, se met en scène. L’effet du lieu est pourtant réel. L’« air pur » lui donne « la sérénité et même la joie » (l. 4), et l’adverbe même signale combien ce dernier sentiment lui est rare."
+     ]
+    },
+    {
+     "titre": "Le bilan d’une bataille gagnée",
+     "lignes": "l. 5 à 10",
+     "analyse": [
+      "La pensée de Julien revient à son adversaire. M. de Rênal n’est plus un individu : il est « le représentant de tous les riches et de tous les insolents de la terre » (l. 5). La répétition de tous élargit la querelle à une lutte entre deux mondes. Le narrateur précise que cette haine n’a « rien de personnel ». La nuance est importante pour la suite, car elle annonce le discours du procès, où Julien accusera une classe plutôt que des personnes.",
+      "L’énumération de la ligne 6 est drôle dans son désordre : « lui, son château, ses chiens, ses enfants et toute sa famille ». Les chiens passent avant les enfants. Mme de Rênal n’est même pas nommée, alors que Julien lui a pris la main la veille au soir. L’ambition occupe encore toute la place, et le lecteur mesure l’aveuglement du jeune homme.",
+      "À partir de la ligne 7, le récit glisse sans guillemets dans son monologue intérieur : « Je l’ai forcé je ne sais comment ». Les phrases se raccourcissent, avec une exclamation, « Quoi ! », et un compte précis, « plus de cinquante écus par an ». Le vocabulaire est celui de la guerre : « sacrifice », « danger », « deux victoires en un jour » (l. 9). Mais ce vainqueur est honnête. Il juge la seconde victoire « sans mérite », puisqu’il n’en comprend pas la cause. L’ironie vient de là : le lecteur, lui, sait que le maire a seulement craint Valenod. Remettre à demain les « pénibles recherches » (l. 10) revient à choisir, pour une heure, le plaisir contre le calcul."
+     ]
+    },
+    {
+     "titre": "L’épervier : une image du destin",
+     "lignes": "l. 11 à 17",
+     "analyse": [
+      "Le héros redevient une silhouette : « debout sur son grand rocher » (l. 11). Le possessif indique qu’il a pris possession des lieux. Le ciel est « embrasé », mot qui répond au verbe brûler de la ligne 3. Le paysage se construit ensuite par les sens. On entend les cigales, puis un « silence » que leurs pauses rendent plus profond (l. 12). La vue s’ouvre enfin sur « vingt lieues de pays » étendues « à ses pieds » (l. 13), comme un royaume offert.",
+      "L’oiseau entre par une phrase longue et souple, dont le rythme imite le vol. Le participe « décrivant » et les « cercles immenses » (l. 14) prolongent le mouvement. L’épervier est au-dessus de Julien : même au sommet, il existe plus haut que lui. Son regard suit « machinalement » (l. 15). Pour une fois, il ne calcule pas ; la rêverie dit la vérité que la volonté cache.",
+      "Deux adjectifs définissent l’idéal, « tranquilles et puissants » (l. 16). Julien n’est encore ni l’un ni l’autre. L’anaphore « il enviait cette force, il enviait cet isolement » lie le pouvoir et la solitude. Le terme « oiseau de proie » rappelle toutefois que cette grandeur vit de ses victimes. La dernière ligne donne le nom attendu depuis le début, Napoléon. La question finale, au conditionnel, reste ouverte : « serait-ce un jour la sienne ? » (l. 17). Le lecteur peut penser à la gloire de l’Empereur, mais aussi à sa fin solitaire. La destinée comprend les deux."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez l’interrogation dans la phrase « C’était la destinée de Napoléon, serait-ce un jour la sienne ? » (l. 17).",
+    "Réponse : la phrase juxtapose une affirmation et une question. La seconde partie est une interrogation directe et totale, car elle porte sur l’ensemble de la proposition et appelle une réponse par oui ou par non. Elle est marquée par le point d’interrogation et par l’inversion du verbe et du pronom sujet ce. Le verbe être est au conditionnel présent, qui exprime ici un futur imaginé depuis le passé : dans l’esprit de Julien, la question serait au futur. L’attribut est le pronom possessif la sienne, qui reprend la destinée. On reconnaît le discours indirect libre, puisque la question appartient au personnage alors que rien ne l’introduit. Le doute reste sans réponse à la fin du chapitre."
+   ],
+   "conclusion": [
+    "Le paysage n’est pas un décor : il donne une forme visible au désir de Julien. La hauteur dit l’ambition, l’espace dit la liberté, l’oiseau dit la force solitaire. Ce moment de paix révèle aussi une contradiction, car le jeune homme est heureux quand il échappe à la société où il veut pourtant s’élever.",
+    "Le roman reprendra ce motif. La grotte du chapitre 12, puis la tour de la prison, seront d’autres lieux élevés où Julien se sentira libre."
+   ],
+   "ouverture": [
+    "Baudelaire place lui aussi un oiseau au cœur d’une image de soi dans L’Albatros. Son oiseau, magnifique en vol, devient ridicule une fois posé sur le pont du navire. L’épervier de Stendhal reste au ciel et fait rêver ; l’albatros montre ce que devient un être des hauteurs parmi les hommes. Les deux textes associent la grandeur à la solitude."
+   ]
+  },
+  {
+   "slug": "vieille-epee-mathilde",
+   "titre": "Livre second, chapitre 17 : Mathilde et la vieille épée",
+   "extrait": "Emporté par son malheur, égaré par la surprise, Julien eut la faiblesse de lui dire, du ton le plus tendre et qui venait de l’âme :\n— Ainsi, vous ne m’aimez plus ?\n— J’ai horreur de m’être livrée au premier venu, dit Mathilde, en pleurant de rage contre elle-même.\n—Au premier venu ! s’écria Julien, et il s’élança sur une vieille épée du Moyen Âge, qui était conservée dans la bibliothèque comme une curiosité.\nSa douleur, qu’il croyait extrême au moment où il avait adressé la parole à Mlle de La Mole, venait d’être centuplée par les larmes de honte qu’il lui voyait répandre.\nIl eût été le plus heureux des hommes de pouvoir la tuer.\nAu moment où il venait de tirer l’épée, avec quelque peine, de son fourreau antique, Mathilde, heureuse d’une sensation si nouvelle, s’avança fièrement vers lui ; ses larmes s’étaient taries.\nL’idée du marquis de La Mole, son bienfaiteur, se présenta vivement à Julien.\nJe tuerais sa fille ! se dit-il, quelle horreur !\nIl fit un mouvement pour jeter l’épée.\nCertainement, pensa-t-il, elle va éclater de rire à la vue de ce mouvement de mélodrame : il dut à cette idée le retour de tout son sang-froid.\nIl regarda la lame de la vieille épée curieusement et comme s’il y eût cherché quelque tache de rouille, puis il la remit dans le fourreau, et avec la plus grande tranquillité la replaça au clou de bronze doré qui la soutenait.\nTout ce mouvement, fort lent sur la fin, dura bien une minute, Mlle de La Mole le regardait étonnée : J’ai donc été sur le point d’être tuée par mon amant ! se disait-elle.\nCette idée la transportait dans les plus belles années du siècle de Charles IX et de Henri III.\nElle était immobile, debout devant Julien qui venait de replacer l’épée, elle le regardait avec des yeux d’où la haine s’était envolée.\nIl faut convenir qu’elle était bien séduisante en ce moment, certainement jamais femme n’avait moins ressemblé à une poupée parisienne (Ce mot était la grande objection de Julien contre les femmes de ce pays).\nJe vais retomber dans quelque faiblesse pour lui pensa Mathilde ; c’est bien pour le coup qu’il se croirait mon seigneur et maître, après une rechute, et au moment précis où je viens de lui parler si ferme.\nElle s’enfuit.",
+   "situation": "Après leur première nuit, Mathilde s’est mise à craindre d’avoir un maître et a rompu avec Julien. Il a découvert, en la perdant, qu’il l’aimait. Prêt à partir, il la trouve par hasard dans la bibliothèque. L’extrait va de sa question maladroite à la fuite de la jeune fille, en passant par le geste de l’épée.",
+   "problematique": "Comment Stendhal mêle-t-il le tragique et l’ironie pour montrer un amour nourri d’orgueil et d’imagination ?",
+   "mouvements": [
+    {
+     "titre": "De la tendresse à la fureur",
+     "lignes": "l. 1 à 6",
+     "analyse": [
+      "Deux participes, « Emporté » et « égaré » (l. 1), présentent Julien comme un homme qui ne se gouverne plus. Le narrateur qualifie sa tendresse de « faiblesse » : le mot reprend le point de vue des personnages, pour qui aimer revient à perdre. Sa question est pourtant d’une grande simplicité : « Ainsi, vous ne m’aimez plus ? » (l. 2). Aucun calcul, aucune formule apprise. Pour une fois, il parle à Mathilde sans se défendre, et c’est au plus mauvais moment.",
+      "La réponse est une gifle. Mathilde ne dit pas qu’elle ne l’aime plus ; elle dit avoir « horreur de m’être livrée au premier venu » (l. 3). Le verbe livrer parle de défaite, « premier venu » efface le nom et le mérite de Julien. Mais la fin de la phrase corrige l’insulte : elle pleure « de rage contre elle-même ». Sa colère vise sa propre conduite. L’orgueil parle, et les larmes le démentent.",
+      "Julien répète l’expression sous forme de cri (l. 4), puis le geste remplace la parole. L’arme est « une vieille épée du Moyen Âge », conservée « comme une curiosité ». Ce détail est à la fois romanesque et moqueur, car le grand geste s’accomplit avec un objet de musée. La douleur, « centuplée » (l. 5), a pour cause les « larmes de honte » de Mathilde, qui lui semblent la preuve de son mépris. La ligne 6 pousse la logique à bout dans une phrase paradoxale : tuer ferait de lui « le plus heureux des hommes ». La passion et la destruction se touchent."
+     ]
+    },
+    {
+     "titre": "Le geste suspendu",
+     "lignes": "l. 7 à 12",
+     "analyse": [
+      "Le danger transforme Mathilde. Tandis que Julien tire l’épée « avec quelque peine » (l. 7), détail prosaïque, elle avance au lieu de reculer. Elle est « heureuse d’une sensation si nouvelle », et ses larmes « s’étaient taries ». L’ennui, son grand mal, disparaît devant le risque. Stendhal inverse les attentes : la menace de mort rend la jeune fille plus amoureuse qu’un aveu.",
+      "Une pensée arrête Julien, celle du marquis, désigné comme « son bienfaiteur » (l. 8). Le devoir de reconnaissance intervient avant la pitié. Le monologue intérieur tient en deux exclamations : « Je tuerais sa fille ! se dit-il, quelle horreur ! » (l. 9). Mathilde y est nommée par rapport à son père. Le mot horreur, qu’elle vient d’employer contre lui, change de camp.",
+      "Le second frein est moins noble. Julien craint qu’elle n’éclate « de rire à la vue de ce mouvement de mélodrame » (l. 11). La peur du ridicule fait ce que la morale n’avait pas tout à fait achevé et lui rend « tout son sang-froid ». Commence alors une petite comédie : il examine la lame « curieusement », comme s’il cherchait « quelque tache de rouille » (l. 12). La phrase, longue et ralentie, suit chaque étape jusqu’au « clou de bronze doré ». La précision du dernier détail est comique ; elle montre aussi une maîtrise de soi retrouvée. Le meurtrier possible s’est changé en amateur d’antiquités."
+     ]
+    },
+    {
+     "titre": "Mathilde éblouie par son propre roman",
+     "lignes": "l. 13 à 18",
+     "analyse": [
+      "Le point de vue passe à Mathilde, qui regarde Julien « étonnée » (l. 13). Une minute « bien » comptée a suffi. Elle se formule l’événement comme une phrase de roman : « J’ai donc été sur le point d’être tuée par mon amant ! » L’exclamation est ravie. Elle ne pense ni au danger ni à la souffrance de Julien, mais à l’histoire qu’elle pourrait raconter. L’idée la « transportait » au temps « de Charles IX et de Henri III » (l. 14), l’époque de Boniface de La Mole. Le présent n’a de valeur que s’il ressemble au passé qu’elle admire.",
+      "Le tableau s’immobilise. Elle est « debout devant Julien », avec des yeux « d’où la haine s’était envolée » (l. 15). Le narrateur intervient alors, « Il faut convenir », et loue sa beauté en jouant sur le superlatif : jamais femme n’avait moins ressemblé « à une poupée parisienne » (l. 16). La parenthèse attribue l’expression à Julien et ramène une pointe d’humour au moment le plus tendu.",
+      "L’élan retombe aussitôt. Dans la phrase 17, Mathilde craint une « rechute », comme si l’amour était une maladie. Julien deviendrait « mon seigneur et maître » : la formule médiévale l’attire et l’effraie. Son dernier souci est de cohérence, puisqu’elle vient de lui parler « si ferme ». Trois mots closent la scène : « Elle s’enfuit. » (l. 18). La fuite dit le contraire de l’indifférence, mais Julien ne le comprend pas. Chacun reste enfermé dans ses pensées, et l’occasion est perdue."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez les propositions subordonnées dans la phrase « Il regarda la lame de la vieille épée curieusement et comme s’il y eût cherché quelque tache de rouille, puis il la remit dans le fourreau, et avec la plus grande tranquillité la replaça au clou de bronze doré qui la soutenait. » (l. 12).",
+    "Réponse : la phrase coordonne trois propositions, autour des verbes regarda, remit et replaça. Elle contient deux subordonnées. La première, comme s’il y eût cherché quelque tache de rouille, est une subordonnée circonstancielle de comparaison hypothétique, introduite par comme si. Elle complète le verbe regarda et se trouve coordonnée à l’adverbe curieusement. Son verbe est au plus-que-parfait du subjonctif, tour littéraire là où l’on dirait aujourd’hui avait cherché : l’action est imaginée, et Julien fait semblant. La seconde, qui la soutenait, est une relative introduite par le pronom qui, sujet du verbe ; elle complète le nom clou. La première traduit la comédie, la seconde fixe un détail matériel."
+   ],
+   "conclusion": [
+    "La scène commence comme une tragédie et s’achève en comédie de l’orgueil. L’épée n’a frappé personne, mais elle a révélé les deux personnages : Julien, capable de violence et retenu par la peur du ridicule ; Mathilde, plus sensible au danger qu’à la tendresse.",
+    "Le passage prépare aussi la suite. Le geste arrêté dans la bibliothèque s’accomplira dans l’église de Verrières, contre une autre femme, et cette fois rien ne le retiendra."
+   ],
+   "ouverture": [
+    "Dans On ne badine pas avec l’amour, Musset montre aussi deux jeunes gens qui s’aiment et se blessent par fierté. Camille et Perdican mettent un tiers en danger au lieu de s’avouer ce qu’ils sentent. Chez Stendhal, l’orgueil prend une forme plus étrange : il faut une arme levée pour que Mathilde se croie vraiment aimée."
+   ]
+  },
+  {
+   "slug": "discours-julien-proces",
+   "titre": "Livre second, chapitre 41 : le discours de Julien à son procès",
+   "extrait": "Bientôt il se sentit enflammé par l’idée du devoir.\nIl avait dominé jusque-là son attendrissement, et gardé sa résolution de ne point parler ; mais quand le président des assises lui demanda s’il avait quelque chose à ajouter, il se leva.\nIl voyait devant lui les yeux de Mme Derville qui, aux lumières, lui semblèrent bien brillants.\nPleurerait-elle, par hasard ? pensa-t-il.\n« Messieurs les jurés, l’horreur du mépris, que je croyais pouvoir braver au moment de la mort, me fait prendre la parole.\nMessieurs, je n’ai point l’honneur d’appartenir à votre classe, vous voyez en moi un paysan qui s’est révolté […].\nJe ne vous demande aucune grâce […].\nJe ne me fais point illusion, la mort m’attend : elle sera juste.\nJ’ai pu attenter aux jours de la femme la plus digne de tous les respects, de tous les hommages.\nMme de Rênal avait été pour moi comme une mère.\nMon crime est atroce, et il fut prémédité.\nJ’ai donc mérité la mort, messieurs les jurés.\nQuand je serais moins coupable, je vois des hommes qui, sans s’arrêter à ce que ma jeunesse peut mériter de pitié, voudront punir en moi et décourager à jamais cette classe de jeunes gens qui, nés dans un ordre inférieur, et en quelque sorte opprimés par la pauvreté, ont le bonheur de se procurer une bonne éducation, et l’audace de se mêler à ce que l’orgueil des gens riches appelle la société.\nVoilà mon crime, messieurs, et il sera puni avec d’autant plus de sévérité, que, dans le fait, je ne suis point jugé par mes pairs.\nJe ne vois point sur les bancs des jurés quelque paysan enrichi, mais uniquement des bourgeois indignés… »",
+   "situation": "Julien est jugé à Besançon pour avoir tiré sur Mme de Rênal. Les intrigues de Mathilde et de l’abbé de Frilair semblent garantir l’acquittement, et il s’était promis de se taire. Minuit vient de sonner. L’extrait raconte sa décision de parler et reproduit le début de son discours aux jurés.",
+   "problematique": "Comment Julien transforme-t-il sa défense en accusation, au risque de se condamner lui-même ?",
+   "mouvements": [
+    {
+     "titre": "La décision de parler",
+     "lignes": "l. 1 à 5",
+     "analyse": [
+      "Le premier verbe surprend : Julien se sent « enflammé par l’idée du devoir » (l. 1). Ce mot l’accompagne depuis Vergy, quand il s’imposait de prendre la main de Mme de Rênal. Il désignait alors un défi d’orgueil ; il prend ici un sens plus haut, celui de la vérité à dire. La deuxième phrase retarde l’action. Deux verbes au plus-que-parfait, « avait dominé » et « gardé », rappellent la résolution de se taire. Le passé simple la brise d’un geste sec : « il se leva » (l. 2). Le mouvement du corps précède la voix.",
+      "Le regard de Julien ne va pas aux juges, mais à Mme Derville, l’amie de sa victime. Ses yeux « lui semblèrent bien brillants » (l. 3). Le verbe sembler et la question intérieure, « Pleurerait-elle, par hasard ? » (l. 4), trahissent une émotion qu’il n’ose croire. Le conditionnel exprime un doute, presque une espérance : il croyait trouver une ennemie. Ce détail muet donne au discours son vrai destinataire, Mme de Rênal absente.",
+      "L’adresse officielle, « Messieurs les jurés », ouvre la prise de parole (l. 5). L’orateur en donne aussitôt le motif, et ce n’est pas la peur. Il oppose deux forces dans une même phrase : la « mort », qu’il accepte, et « l’horreur du mépris », qui le « fait prendre la parole ». Le mépris est sujet du verbe. Il commande toute la vie de Julien ; il commande aussi ce discours."
+     ]
+    },
+    {
+     "titre": "Un aveu sans excuse",
+     "lignes": "l. 6 à 12",
+     "analyse": [
+      "La phrase la plus célèbre commence par une politesse : « je n’ai point l’honneur d’appartenir à votre classe » (l. 6). L’honneur est une antiphrase ; derrière la formule de salon perce le dédain. Julien nomme ensuite ce qu’il cachait depuis le premier livre : « vous voyez en moi un paysan ». L’expression « en moi » le change en exemple. Il se dit révolté contre « la bassesse de sa fortune » : le mot fortune désigne sa condition, et sa faute devient d’abord une faute sociale.",
+      "Vient le renoncement. « Je ne vous demande aucune grâce » (l. 7) retire aux jurés le pouvoir de pardonner. Le narrateur note qu’il continue « en affermissant sa voix » : le calme se conquiert. La mort est annoncée par un présent certain, « m’attend », et jugée d’un mot, « juste » (l. 8). Aucun avocat ne parlerait ainsi. Julien détruit sa propre défense avec méthode.",
+      "L’éloge de Mme de Rênal élargit la faute au lieu de la réduire. Le superlatif « la plus digne » porte sur « tous les respects » et « tous les hommages » (l. 9). La comparaison « comme une mère » (l. 10) aggrave le crime et cache la liaison. Dernière délicatesse, elle protège l’honneur de la victime devant un public avide de scandale. Deux adjectifs suffisent enfin à qualifier l’acte : « atroce », jugement moral, et « prémédité » (l. 11), terme juridique qui entraîne la mort. La ligne 12 conclut comme un raisonnement, avec « donc ». L’accusé vient de prononcer sa sentence avant le tribunal."
+     ]
+    },
+    {
+     "titre": "Le procès d’une classe",
+     "lignes": "l. 13 à 15",
+     "analyse": [
+      "Le discours se retourne sur une concession : « Quand je serais moins coupable » (l. 13). Quand signifie ici même si. La culpabilité ne change rien au verdict, puisque les jurés ont une autre raison de condamner. La période, très longue, accumule les compléments avant d’atteindre son dernier mot. Deux verbes décrivent l’intention des juges, « punir » et « décourager à jamais ». Le premier vise un homme, le second « cette classe de jeunes gens ».",
+      "Le portrait de ce groupe est construit sur des oppositions. D’un côté, un « ordre inférieur », la « pauvreté » ; de l’autre, le « bonheur » de l’instruction et l’« audace » de l’ambition. L’éducation, promesse d’ascension, devient le motif de la peine. La fin désigne le vrai coupable : « ce que l’orgueil des gens riches appelle la société ». Par cette périphrase, Julien refuse aux privilégiés le droit de confondre leur monde avec le monde.",
+      "« Voilà mon crime » (l. 14) déplace le sens du mot. Le crime n’est plus le coup de pistolet, mais l’audace d’avoir changé de place. Julien conteste alors la légitimité du tribunal : il n’est « point jugé par mes pairs ». Son regard parcourt les bancs et ne rencontre pas même un « paysan enrichi » (l. 15), seulement « des bourgeois indignés… ». Les points de suspension laissent l’accusation résonner. L’adjectif indignés est amer, car le lecteur connaît Valenod, qui siège parmi eux. L’orateur a raison sur ses juges, et cette lucidité va le perdre."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la négation dans la phrase « Je ne vois point sur les bancs des jurés quelque paysan enrichi, mais uniquement des bourgeois indignés… » (l. 15).",
+    "Réponse : la négation est formée de deux éléments, l’adverbe ne et l’adverbe point, qui encadrent le verbe vois. Point est un équivalent soutenu de pas, fréquent dans le discours de Julien. La négation est ici partielle, car elle ne nie pas le fait de voir ; elle porte sur le complément d’objet, quelque paysan enrichi. La suite le prouve : la conjonction de coordination mais introduit un second complément, des bourgeois indignés, que le même verbe, sous-entendu, affirme. L’adverbe uniquement renforce l’opposition en excluant toute autre présence. La phrase corrige donc une attente : à la place d’un égal, même enrichi, l’accusé ne trouve que des adversaires."
+   ],
+   "conclusion": [
+    "Julien parle contre son intérêt. Il avoue tout ce qui le condamne, puis dénonce ce que chacun voulait taire : le lien entre la justice et la richesse. Son discours est un acte de vérité, le premier qu’il accomplisse en public.",
+    "L’abbé de Frilair dira ensuite qu’il a lui-même cherché sa mort. La remarque est à moitié juste. Julien préfère perdre la vie que d’être sauvé par ceux qu’il méprise."
+   ],
+   "ouverture": [
+    "Le Dernier Jour d’un condamné, de Victor Hugo, paraît en 1829, un an avant le roman de Stendhal. Hugo donne aussi la parole à un homme que la guillotine attend, mais il cache son nom et son crime pour attaquer la peine de mort elle-même. Julien, au contraire, avoue sa faute et accuse l’inégalité de ceux qui le jugent."
+   ]
+  }
+ ],
+ "fiche_bac": {
+  "intro": "Pour réviser Le Rouge et le Noir, retenez d’abord un parcours en quatre lieux : Verrières, Besançon, Paris, puis de nouveau Besançon, où Julien meurt. Chaque étape correspond à un milieu et à un rôle. Les pistes ci-dessous servent à la dissertation comme à l’oral ; chaque argument renvoie à des chapitres précis, à relire avant l’épreuve.",
+  "problematiques": [
+   "En quoi Julien Sorel est-il à la fois un héros et la cible de l’ironie du narrateur ?",
+   "Comment le roman fait-il de l’énergie une qualité admirable et dangereuse ?",
+   "L’amour est-il, pour Julien, un moyen de réussir ou une découverte de soi ?",
+   "Pourquoi le héros ne trouve-t-il le bonheur qu’en prison, une fois son ambition morte ?",
+   "Dans quelle mesure Le Rouge et le Noir fait-il le portrait de la France de 1830 à travers un destin individuel ?"
+  ],
+  "axes": [
+   {
+    "titre": "Axe 1 : un héros d’énergie et de volonté",
+    "arguments": [
+     "Julien se fixe des épreuves et les accomplit malgré sa peur. Il prend la main de Mme de Rênal au dernier coup de dix heures (I, 9), monte l’échelle pistolet à la main (II, 16) et se bat en duel pour une carte de visite (II, 6).",
+     "Napoléon lui sert de modèle. Le Mémorial perdu dans le ruisseau (I, 4), l’épervier (I, 10) et la règle tirée des Mémoires de l’Empereur (II, 31) montrent comment ce modèle guide son regard, puis sa conduite amoureuse.",
+     "Mathilde reconnaît en lui une force que ses prétendants n’ont plus. Son frère redoute un futur révolutionnaire (II, 12), et elle l’en aime davantage. L’énergie séduit et menace à la fois."
+    ]
+   },
+   {
+    "titre": "Axe 2 : un apprenti hypocrite trahi par son cœur",
+    "arguments": [
+     "Julien veut jouer Tartuffe, mais il s’évanouit devant l’abbé Pirard (I, 25), pleure chez Valenod (I, 22) et rêve en entendant sonner la cloche (I, 28). Son corps dit la vérité.",
+     "Ses plans échouent et son naturel réussit. Avec Mme de Rênal, la manœuvre de la botte tourne au ridicule (I, 14), alors que ses larmes obtiennent tout (I, 15).",
+     "Avec Mathilde, la loi s’inverse. L’aveu sincère provoque le mépris (II, 18), tandis que la fausse cour à la maréchale la ramène à lui (II, 29). Le mensonge n’est efficace que dans un monde de vanité."
+    ]
+   },
+   {
+    "titre": "Axe 3 : une chronique critique de la société de 1830",
+    "arguments": [
+     "La province vit du revenu et de la peur de l’opinion (I, 1 et 2). Valenod, voleur du bien des pauvres, y devient maire, puis préfet (II, 44).",
+     "Le clergé intrigant distribue les carrières. L’examen truqué (I, 29) et l’audience de Frilair (II, 38) montrent une Église qui négocie, à laquelle s’opposent Chélan et Pirard.",
+     "La noblesse parisienne s’ennuie et a peur. La réunion secrète (II, 21 à 23) envisage une intervention étrangère. Le procès (II, 41) révèle enfin une justice de classe."
+    ]
+   },
+   {
+    "titre": "Axe 4 : la chute comme délivrance",
+    "arguments": [
+     "Le crime arrive au sommet de la réussite, juste après que Julien a cru son roman achevé (II, 34). Le récit ne donne presque aucune explication, ce qui laisse au geste sa part d’énigme (II, 35).",
+     "En prison, le héros renonce aux rôles. L’héroïsme de Mathilde le fatigue (II, 39) et il retrouve auprès de Mme de Rênal une tendresse sans témoin (II, 43).",
+     "Sa mort est racontée sans pathétique (II, 45). Par contraste, les funérailles organisées par Mathilde redonnent au dénouement une grandeur théâtrale que Julien n’avait pas voulue."
+    ]
+   }
+  ],
+  "sujets": [
+   "Julien Sorel est-il un personnage admirable ? Vous répondrez en vous appuyant sur des épisodes précis du roman.",
+   "Le Rouge et le Noir est-il surtout un roman d’amour ou un roman politique ?",
+   "Un personnage de roman doit-il réussir pour intéresser le lecteur ?",
+   "Peut-on dire que, dans Le Rouge et le Noir, la sincérité est plus dangereuse que le mensonge ?",
+   "Stendhal compare le roman à un miroir. Cette image suffit-elle à définir Le Rouge et le Noir ?"
+  ],
+  "oeuvres_en_echo": [
+   "Balzac, Le Père Goriot (1835) : Rastignac, jeune provincial pauvre, découvre lui aussi les règles de Paris, mais il choisit de s’y adapter.",
+   "Balzac, Illusions perdues (1837-1843) : Lucien de Rubempré monte à Paris avec du talent et peu de fermeté ; un contrepoint à la volonté de Julien.",
+   "Victor Hugo, Le Dernier Jour d’un condamné (1829) : la pensée d’un homme qui attend la guillotine, à comparer avec les derniers chapitres.",
+   "Flaubert, L’Éducation sentimentale (1869) : un héros rêveur qui laisse passer les occasions, à l’inverse de Julien qui les force.",
+   "Maupassant, Bel-Ami (1885) : Georges Duroy s’élève grâce aux femmes et sans remords. Il réussit là où Julien se perd."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Quel livre le père Sorel fait-il tomber dans le ruisseau ?",
+   "choix": [
+    "Le Mémorial de Sainte-Hélène",
+    "Les Confessions",
+    "Le Nouveau Testament",
+    "Tartuffe"
+   ],
+   "bonne": 0,
+   "explication": "Au livre premier, chapitre 4, Julien perd le Mémorial de Sainte-Hélène, celui de ses livres qu’il aime le plus. Il pleure ce livre plus que les coups reçus."
+  },
+  {
+   "q": "Pourquoi M. de Rênal engage-t-il un précepteur ?",
+   "choix": [
+    "Ses fils sont en retard dans leurs études",
+    "Le curé Chélan le lui ordonne",
+    "Il veut prendre l’avantage sur Valenod",
+    "Sa femme le réclame depuis longtemps"
+   ],
+   "bonne": 2,
+   "explication": "Au chapitre 3, le maire pense surtout à l’effet produit en ville : Valenod a de beaux chevaux, mais pas de précepteur pour ses enfants."
+  },
+  {
+   "q": "Que cache Julien dans la paillasse de son lit, au livre premier, chapitre 9 ?",
+   "choix": [
+    "Une lettre de Mme de Rênal",
+    "Un portrait de Napoléon",
+    "Un pistolet",
+    "Ses économies"
+   ],
+   "bonne": 1,
+   "explication": "La boîte contient le portrait de Napoléon. Mme de Rênal, qui va la chercher sans l’ouvrir, croit à celui d’une rivale. Julien le brûle ensuite."
+  },
+  {
+   "q": "Quel métier Fouqué propose-t-il à Julien ?",
+   "choix": [
+    "Maître de latin",
+    "Officier",
+    "Libraire",
+    "Associé dans son commerce de bois"
+   ],
+   "bonne": 3,
+   "explication": "Au chapitre 12, Fouqué lui offre quatre mille francs par an pour devenir son associé. Julien refuse en prétextant sa vocation."
+  },
+  {
+   "q": "De quelle couleur est l’uniforme que Julien porte pour la visite du roi ?",
+   "choix": [
+    "Rouge",
+    "Bleu de ciel",
+    "Noir",
+    "Vert"
+   ],
+   "bonne": 1,
+   "explication": "Au chapitre 18, il quitte son bel habit bleu de ciel pour reprendre l’habit noir. L’uniforme n’est donc pas rouge, contrairement à ce que le titre pourrait faire croire."
+  },
+  {
+   "q": "Qui dirige le séminaire de Besançon à l’arrivée de Julien ?",
+   "choix": [
+    "L’abbé Castanède",
+    "L’abbé de Frilair",
+    "L’abbé Pirard",
+    "L’abbé Maslon"
+   ],
+   "bonne": 2,
+   "explication": "L’abbé Pirard interroge Julien pendant trois heures au chapitre 25. Castanède n’est que sous-directeur, et Frilair est grand vicaire."
+  },
+  {
+   "q": "Quel ancêtre Mathilde honore-t-elle en portant le deuil chaque année ?",
+   "choix": [
+    "Boniface de La Mole",
+    "Guy de Croisenois",
+    "Le duc de Chaulnes",
+    "Annibal de Coconasso"
+   ],
+   "bonne": 0,
+   "explication": "Au livre second, chapitre 10, un académicien raconte la mort de Boniface de La Mole, amant de la reine Marguerite de Navarre, décapité en 1574."
+  },
+  {
+   "q": "Que fait Julien avec la vieille épée de la bibliothèque ?",
+   "choix": [
+    "Il blesse Croisenois",
+    "Il la brise devant le marquis",
+    "Il la remet dans son fourreau après avoir songé à tuer Mathilde",
+    "Il la jette dans le jardin"
+   ],
+   "bonne": 2,
+   "explication": "Au livre second, chapitre 17, il tire l’épée, pense au marquis, craint d’être ridicule, puis examine la lame et la raccroche."
+  },
+  {
+   "q": "Quel conseil le prince Korasoff donne-t-il à Julien ?",
+   "choix": [
+    "Écrire chaque jour à Mathilde",
+    "Faire la cour à une autre femme",
+    "Quitter la France",
+    "Provoquer Croisenois en duel"
+   ],
+   "bonne": 1,
+   "explication": "À Strasbourg, au livre second, chapitre 24, le prince lui recommande de courtiser une femme de la société de Mathilde et lui fournit cinquante-trois lettres."
+  },
+  {
+   "q": "Où Julien tire-t-il sur Mme de Rênal ?",
+   "choix": [
+    "Dans le jardin de Vergy",
+    "Dans sa chambre",
+    "À la prison",
+    "Dans l’église de Verrières"
+   ],
+   "bonne": 3,
+   "explication": "Au livre second, chapitre 35, il tire deux fois pendant la messe, au moment de l’élévation. Le premier coup la manque, le second la blesse."
+  },
+  {
+   "q": "Qui annonce la décision du jury ?",
+   "choix": [
+    "Valenod",
+    "M. de Rênal",
+    "L’abbé de Frilair",
+    "M. de Moirod"
+   ],
+   "bonne": 0,
+   "explication": "Au livre second, chapitre 41, le baron de Valenod déclare Julien coupable de meurtre avec préméditation. Il a trahi Frilair, qui comptait sur lui."
+  },
+  {
+   "q": "Comment finit Mme de Rênal ?",
+   "choix": [
+    "Elle entre au couvent",
+    "Elle épouse Valenod",
+    "Elle meurt trois jours après Julien",
+    "Elle part pour Paris"
+   ],
+   "bonne": 2,
+   "explication": "La dernière phrase du roman raconte sa mort. Elle n’attente pas à sa vie, comme elle l’avait promis, et s’éteint en embrassant ses enfants."
+  },
+  {
+   "q": "Où Julien est-il enterré ?",
+   "choix": [
+    "Au cimetière de Besançon",
+    "Dans une grotte au-dessus de Verrières",
+    "À l’hôtel de La Mole",
+    "Dans l’église de Vergy"
+   ],
+   "bonne": 1,
+   "explication": "Il avait choisi la petite grotte de la montagne découverte au livre premier, chapitre 12. Mathilde y ensevelit elle-même sa tête."
+  }
+ ],
+ "contexte": {
+  "intro": "Le Rouge et le Noir paraît en novembre 1830, quelques mois après la révolution de Juillet qui a chassé Charles X. Stendhal a 47 ans, un seul roman publié avant celui-ci et une vie déjà longue de soldat, de voyageur et de critique. Pour comprendre le livre, il faut connaître la Restauration et un fait divers survenu dans l’Isère.",
+  "auteur": [
+   "Stendhal est le pseudonyme d’Henri Beyle, né à Grenoble le 23 janvier 1783. Il perd sa mère à sept ans et s’entend mal avec son père, avocat. Comme beaucoup de jeunes gens de sa génération, il doit à Bonaparte sa première aventure : il découvre l’Italie avec l’armée en 1800. Il travaille ensuite dans l’administration militaire et suit la campagne de Russie en 1812.",
+   "La chute de l’Empire met fin à cette carrière. Il s’installe à Milan de 1814 à 1821, se passionne pour l’opéra et la peinture, puis revient à Paris. Il publie De l’amour en 1822 et son premier roman, Armance, en 1827. Le Rouge et le Noir est donc son deuxième roman.",
+   "Peu après la révolution de 1830, il est nommé consul à Trieste. L’Autriche le refuse, et il obtient le poste de Civitavecchia, près de Rome, en 1831. La Chartreuse de Parme paraît en 1839 ; Balzac en fait un grand éloge l’année suivante. Stendhal meurt à Paris le 23 mars 1842 et repose au cimetière de Montmartre."
+  ],
+  "epoque": [
+   "Le roman se déroule sous la Restauration, période qui va de la chute de Napoléon en 1815 à la révolution de 1830. Les rois Louis XVIII puis Charles X, sur le trône à partir de 1824, gouvernent avec l’appui des ultras, partisans d’un retour à l’ancienne monarchie. En 1825, une loi indemnise les nobles dépossédés par la Révolution et une autre punit le sacrilège. L’Église retrouve une forte influence. C’est ce monde que Julien doit affronter avec ses souvenirs de l’Empire.",
+   "L’intrigue s’inspire d’une affaire réelle. Antoine Berthet, ancien séminariste d’origine modeste, avait été précepteur dans la famille Michoud, à Brangues, en Isère. Le 22 juillet 1827, il tire sur Mme Michoud dans l’église du village. Jugé en décembre, il est exécuté à Grenoble en février 1828. Stendhal reprend le canevas, mais invente l’hôtel de La Mole, Mathilde et presque toute la vie intérieure de Julien. Une autre affaire, celle de l’ouvrier Lafargue, jugé en 1829, l’a également intéressé.",
+   "La première édition paraît chez Levavasseur, en deux volumes datés de 1831. Elle porte deux sous-titres, Chronique du XIXe siècle et Chronique de 1830. Quelques mois plus tôt, les journées des 27, 28 et 29 juillet 1830 avaient renversé le régime que le livre décrit."
+  ],
+  "reception": [
+   "À sa sortie, le roman a peu de succès. Des critiques reconnaissent sa vérité, mais beaucoup sont choqués par son héros. Dans le Journal des Débats, en décembre 1830, Jules Janin lui reproche sa froideur. Au début de 1831, Balzac le range dans une école du désenchantement. Mérimée, pourtant ami de l’auteur, lui écrit que Julien a des traits atroces. L’œuvre est mieux comprise à la fin du siècle, notamment grâce à l’étude que Paul Bourget consacre à Stendhal en 1882.",
+   "Le cinéma et la télévision ont souvent repris l’histoire. Claude Autant-Lara réalise en 1954 un film présenté en deux époques, avec Gérard Philipe et Danielle Darrieux. En 1997, Jean-Daniel Verhaeghe tourne un téléfilm avec Kim Rossi Stuart, Carole Bouquet et Judith Godrèche. Une mini-série de Gaël Morel, en quatre épisodes, avec Victor Belmondo, Virginie Ledoyen et Camille Razat, a été diffusée sur France 2 à partir du 31 août 2026."
+  ],
+  "sources": [
+   {
+    "titre": "Wikipédia, Stendhal",
+    "url": "https://fr.wikipedia.org/wiki/Stendhal"
+   },
+   {
+    "titre": "Wikipédia, Le Rouge et le Noir",
+    "url": "https://fr.wikipedia.org/wiki/Le_Rouge_et_le_Noir"
+   },
+   {
+    "titre": "Éduscol, Le Rouge et le Noir (dossier En français dans le texte)",
+    "url": "https://eduscol.education.fr/document/7874/download"
+   },
+   {
+    "titre": "Académie de Versailles, extraits de la réception critique (PDF)",
+    "url": "https://lettres.ac-versailles.fr/IMG/pdf/extraits-divers.pdf"
+   },
+   {
+    "titre": "Encyclopédie Larousse, la Restauration",
+    "url": "https://www.larousse.fr/encyclopedie/divers/Restauration/138702"
+   },
+   {
+    "titre": "Unifrance, Le Rouge et le Noir de Claude Autant-Lara",
+    "url": "https://www.unifrance.org/film/1680/le-rouge-et-le-noir"
+   },
+   {
+    "titre": "L’Éclaireur Fnac, la mini-série de 2026",
+    "url": "https://leclaireur.fnac.com/article/689041-le-rouge-et-le-noir-encore-une-nouvelle-adaptation/"
+   }
+  ]
+ },
+ "faq_pages": {
+  "resume": [
+   {
+    "q": "Comment finit Le Rouge et le Noir ?",
+    "r": "Julien Sorel est condamné à mort pour avoir tiré sur Mme de Rênal, qui a survécu et lui a pardonné. Il refuse de jouer le repenti pour obtenir sa grâce et meurt avec calme. Mathilde enterre elle-même sa tête dans une grotte au-dessus de Verrières. Mme de Rênal meurt trois jours après lui, en embrassant ses enfants."
+   },
+   {
+    "q": "Combien de pages fait Le Rouge et le Noir ?",
+    "r": "Le texte de l’édition Promet compte environ 182 500 mots, soit l’équivalent de 730 pages de 250 mots. Une édition imprimée peut en compter moins ou plus selon le format, la taille des caractères et les notes. Le premier livre a 30 chapitres, le second en a 45, et tous sont assez courts."
+   },
+   {
+    "q": "Quel est le résumé rapide du Rouge et le Noir ?",
+    "r": "Fils d’un charpentier, Julien devient précepteur, amant de Mme de Rênal, séminariste, puis secrétaire à Paris. Il séduit Mathilde de La Mole et obtient un titre d’officier. Une lettre de Mme de Rênal ruine son mariage. Il tire sur elle, est jugé et guillotiné, après avoir retrouvé en prison son premier amour."
+   },
+   {
+    "q": "Pourquoi Julien tire-t-il sur Mme de Rênal ?",
+    "r": "Sa lettre au marquis de La Mole vient de détruire son mariage et sa carrière. Il parlera lui-même de vengeance, et se demandera plus tard s’il a agi par ambition ou par amour pour Mathilde. Le narrateur, lui, n’explique presque rien : il raconte le voyage, l’achat des pistolets, l’entrée dans l’église et les deux coups de feu."
+   }
+  ],
+  "personnages": [
+   {
+    "q": "Quels sont les personnages principaux du Rouge et le Noir ?",
+    "r": "Julien Sorel est au centre du roman. Autour de lui comptent surtout Mme de Rênal et Mathilde de La Mole, les deux femmes qu’il aime, M. de Rênal et le marquis de La Mole, ses employeurs, l’abbé Chélan et l’abbé Pirard, ses protecteurs, Fouqué, son ami, ainsi que Valenod et l’abbé de Frilair, qui contribuent à le perdre."
+   },
+   {
+    "q": "Quel âge a Julien Sorel ?",
+    "r": "Il a dix-huit ou dix-neuf ans quand il entre chez M. de Rênal ; il répond lui-même qu’il aura bientôt dix-neuf ans. Au livre second, chapitre 33, il dit en avoir vingt-deux. En prison, il pense qu’il va mourir à vingt-trois ans. L’histoire dure donc environ quatre ans."
+   },
+   {
+    "q": "Mathilde ou Mme de Rênal : qui Julien aime-t-il vraiment ?",
+    "r": "Il éprouve de la passion pour les deux, mais il tranche en prison. À Mme de Rênal, il affirme n’avoir aimé qu’elle. Mathilde l’a surtout blessé et flatté dans son orgueil. Il l’estime et admire son dévouement, sans plus parvenir à répondre à son amour. Le bonheur de Vergy l’emporte sur la conquête de Paris."
+   },
+   {
+    "q": "Julien Sorel a-t-il existé ?",
+    "r": "Non, mais Stendhal s’est inspiré d’Antoine Berthet, ancien séminariste et précepteur qui tira sur la mère de ses élèves dans une église de l’Isère, en juillet 1827, et fut exécuté l’année suivante. Le romancier garde la trame du fait divers. Le caractère de Julien, son culte de Napoléon et l’épisode parisien viennent de lui."
+   }
+  ],
+  "themes-et-analyse": [
+   {
+    "q": "Quels sont les thèmes principaux du Rouge et le Noir ?",
+    "r": "Les plus importants sont l’ambition d’un jeune homme pauvre, l’amour partagé entre tendresse et orgueil, l’hypocrisie, la critique de la société de la Restauration et le souvenir de Napoléon. On peut y ajouter l’ennui, qui touche aussi bien Verrières que Paris, et la recherche du bonheur, que Julien ne trouve qu’à la veille de mourir."
+   },
+   {
+    "q": "Quel passage choisir pour une analyse linéaire du Rouge et le Noir ?",
+    "r": "Quatre pages se prêtent bien à l’exercice : la scène de la scierie (livre premier, chapitre 4), Julien face à l’épervier (livre premier, chapitre 10), la vieille épée (livre second, chapitre 17) et le discours du procès (livre second, chapitre 41). Vérifiez toujours le découpage donné par votre professeur."
+   },
+   {
+    "q": "Quelle citation du Rouge et le Noir utiliser en dissertation ?",
+    "r": "Pour le réalisme, prenez la phrase du roman comparé à un miroir qui se promène sur une grande route (livre second, chapitre 19). Pour la révolte sociale, le début du discours aux jurés (livre second, chapitre 41). Pour l’amour, l’aveu de Julien à Mme de Rênal dans la prison (livre second, chapitre 43)."
+   },
+   {
+    "q": "Le Rouge et le Noir est-il un roman réaliste ou romantique ?",
+    "r": "Il tient des deux. Les prix, les métiers, les élections et les querelles de clergé relèvent d’une observation réaliste. La passion, la solitude sur les hauteurs et la tête emportée par Mathilde appartiennent à l’imaginaire romantique. L’ironie du narrateur empêche de s’installer dans l’un ou l’autre : il sourit souvent de ce qui l’émeut."
+   }
+  ]
+ }
+}

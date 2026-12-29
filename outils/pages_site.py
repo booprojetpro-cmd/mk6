@@ -1,9 +1,11 @@
 """Pages transversales : bac 2027, listes, études de données, confiance (à propos, charte),
 sitemaps par type + index, robots.txt (robots des IA autorisés), llms.txt."""
-import json, os, re
+import csv, json, os, re
 from commun import *
 import pages_contenu as PC
 
+PIECES = {471, 605}   # pièces rangées ailleurs que dans Drame ou Comédie (Ubu roi, Les affaires sont les affaires)
+RECITS = {22, 80, 418, 487, 685, 777}   # récits rangés dans une catégorie d’idées
 QUOI_LIRE = []   # pages de conseil (pages_listes.py), en tête de l’index des listes
 
 def table_livres(p, rows, cols):
@@ -91,10 +93,12 @@ def generate(books, data, pct, contenus, textes, cats, auths, cat_slug, auth_slu
 
     # ---- Listes ----
     listes = []
-    def liste(slug, title, h1, desc, intro, rows, cols, methode):
+    def liste(slug, title, h1, desc, intro, rows, cols, methode, groupes=None):
+        """groupes : [(titre, phrase, lignes)] pour découper le tableau ; rows garde l’ordre d’affichage complet"""
         listes.append((slug, h1, len(rows)))
         def body(p):
-            return f'<p class="reponse">{intro}</p>\n' + table_livres(p, rows, cols) + f'<section><h2>Méthode</h2><p>{methode}</p></section>\n'
+            tab = "".join(f"<section><h2>{E(t)}</h2><p>{ph}</p>{table_livres(p, r, cols)}</section>\n" for t, ph, r in groupes) if groupes else table_livres(p, rows, cols)
+            return f'<p class="reponse">{intro}</p>\n' + tab + f'<section><h2>Méthode</h2><p>{methode}</p></section>\n'
         il = {"@context": "https://schema.org", "@type": "ItemList", "name": h1, "numberOfItems": len(rows), "itemListElement": [
             {"@type": "ListItem", "position": k + 1, "url": f"{SITE}/livres/{b['slug']}.html", "name": b["title"]} for k, (b, d) in enumerate(rows)]}
         simple_page(f"listes/{slug}.html", title, desc, h1, body, reg, [("Listes de lecture", SITE + "/listes/index.html")], [il])
@@ -106,15 +110,28 @@ def generate(books, data, pct, contenus, textes, cats, auths, cat_slug, auth_slu
     courts = sorted([x for x in fr if x[1]["lecture_min"] <= 120 and x[1]["mots"] >= 3000], key=lambda x: x[1]["mots"])
     global p_dummy
     p_dummy = Page("listes/x.html")
+    # Vues Wikipédia de l’œuvre : une biographie hérite des vues de la personne, on ne la classe donc pas par notoriété.
+    vues_mc = {int(r["id"]): int(r["vues_wiki_12m"] or 0) for r in csv.DictReader(open(os.path.join(ROOT, "seo", "mots-cles.csv"), encoding="utf-8"))}
+    connu = lambda x: (-(0 if x[0]["id"] in (803, 713) else vues_mc.get(x[0]["id"], 0)), x[1]["mots"])
+    col_tg = ("Livre", lambda b, d: f'{lien(p_dummy, b)}<br><small>{E(b["category"])}</small>')
+    tranches = [("Moins de 45 minutes", 0, 45), ("De 45 minutes à 1 heure", 45, 60), ("De 1 heure à 1 h 30", 60, 90), ("De 1 h 30 à 2 heures", 90, 121)]
+    gr = [(t, sorted([x for x in courts if a <= x[1]["lecture_min"] < z], key=connu)) for t, a, z in tranches]
+    gr = [(t, f"{len(r)} titres, du plus connu au moins connu.", r) for t, r in gr if r]
     liste("livres-courts-a-lire-en-une-soiree", "Livres courts à lire en une soirée : " + str(len(courts)) + " classiques de moins de 2 h",
-          "Livres courts à lire en une soirée", f"{len(courts)} classiques français qui se lisent en moins de 2 heures, mesurés mot par mot.",
-          f"Ces {len(courts)} classiques se lisent en moins de deux heures à vitesse moyenne : de quoi finir un grand livre en une soirée. Le plus court, {courts[0][0]['title']}, demande environ {duree(courts[0][1]['lecture_min'])}.",
-          courts, [col_t, col_a, col_mots, col_temps], M_MOTS)
+          "Livres courts à lire en une soirée", f"{len(courts)} classiques qui se lisent en 2 heures ou moins, rangés par durée : moins de 45 minutes, 1 heure, 1 h 30 ou 2 heures. Temps mesurés sur le texte.",
+          f"Combien de temps avez-vous ce soir ? Ces {len(courts)} classiques se lisent en deux heures ou moins à vitesse moyenne. Ils sont rangés par durée, avec les titres les plus connus en tête de chaque tableau : Antigone de Sophocle demande {duree(data[187]['lecture_min'])}, Boule de suif {duree(data[521]['lecture_min'])}, La Mare au diable {duree(data[449]['lecture_min'])}.",
+          [x for _, _, r in gr for x in r], [col_tg, col_a, col_temps], M_MOTS + " Dans chaque tableau, l’ordre suit le nombre de consultations de l’article Wikipédia de l’œuvre sur douze mois, relevé en décembre 2026.", gr)
     moins100 = sorted([x for x in fr if x[1]["pages"] < 100 and x[1]["mots"] >= 3000], key=lambda x: x[1]["pages"])
+    THEATRE = ("Drame", "Comédie"); IDEES = ("Philosophie", "Essai", "Politique", "Économie", "Business", "Développement", "Développement personnel", "Spiritualité", "Science", "Santé", "Stratégie", "Art", "Biographie", "Cuisine", "Voyage", "Histoire", "Psychologie")
+    est_piece = lambda b: (b["category"] in THEATRE and b["id"] != 805) or b["id"] in PIECES
+    est_idees = lambda b: b["category"] in IDEES and b["id"] not in RECITS
+    g3 = [("Romans, contes, nouvelles et poésie", "Les récits et les recueils, du plus court au plus long.", [x for x in moins100 if not est_piece(x[0]) and not est_idees(x[0])]),
+          ("Pièces de théâtre", "Le compte inclut les noms des personnages et les didascalies : la lecture va donc un peu plus vite.", [x for x in moins100 if est_piece(x[0])]),
+          ("Essais, philosophie et histoire", "Des textes brefs, mais souvent plus denses qu’un récit de même longueur.", [x for x in moins100 if not est_piece(x[0]) and est_idees(x[0])])]
     liste("classiques-de-moins-de-100-pages", f"Classiques de moins de 100 pages : {len(moins100)} livres courts à lire",
-          "Classiques de moins de 100 pages", f"{len(moins100)} classiques de la littérature de moins de 100 pages (250 mots par page), avec le nombre de mots exact.",
-          f"{len(moins100)} œuvres du catalogue tiennent en moins de 100 pages de 250 mots. Idéal pour reprendre goût à la lecture ou préparer un exposé.",
-          moins100, [col_t, col_a, ("Pages (équiv.)", lambda b, d: str(d["pages"])), col_temps], M_MOTS)
+          "Classiques de moins de 100 pages", f"{len(moins100)} classiques de moins de 100 pages (250 mots par page), classés par genre : récits, théâtre, essais. Nombre de pages et temps de lecture mesurés.",
+          f"{len(moins100)} œuvres du catalogue tiennent en moins de 100 pages de 250 mots : {len(g3[0][2])} récits et recueils, {len(g3[1][2])} pièces de théâtre et {len(g3[2][2])} essais. Une édition de poche avec préface et notes peut dépasser ce nombre ; ici, seul le texte compte.",
+          [x for _, _, r in g3 for x in r], [col_t, col_a, ("Pages", lambda b, d: str(d["pages"])), col_temps], M_MOTS, g3)
     stoi_ids = [5, 10, 31, 478, 479, 606, 607, 783, 498]
     stoi = [(byid[i], data[i]) for i in stoi_ids if i in byid and i in data]
     stoi.sort(key=lambda x: x[1]["mots"])
@@ -146,7 +163,6 @@ def generate(books, data, pct, contenus, textes, cats, auths, cat_slug, auth_slu
               f"{len(th)} pièces de théâtre classiques de Molière, Racine, Corneille, Marivaux ou Shakespeare, classées par longueur, avec le temps de lecture.",
               f"{len(th)} pièces de Molière, Racine, Corneille, Shakespeare et d’autres auteurs étudiés en classe, de la plus courte à la plus longue. La plus brève se lit en {duree(th[0][1]['lecture_min'])}.",
               th, [("Pièce", lambda b, d: lien(p_dummy, b)), col_a, col_mots, col_temps], M_MOTS + " Le compte inclut les noms des personnages et les didascalies.")
-    import csv
     vues = {int(r["id"]): int(r["vues_wiki_12m"] or 0) for r in csv.DictReader(open(os.path.join(ROOT, "seo", "mots-cles.csv"), encoding="utf-8"))} if os.path.exists(os.path.join(ROOT, "seo", "mots-cles.csv")) else {}
     pop = sorted([(b, data[b["id"]]) for b in books if vues.get(b["id"], 0) > 40000 and b["id"] in data and b["category"] in ("Roman", "Classiques", "Drame", "Aventure", "Historique", "Comédie", "Fantastique", "Policier", "Romance", "Contes", "Science-fiction", "Jeunesse", "Poésie", "Thriller", "Philosophie", "Politique")
                   and not re.match(r"(Honoré de|Victor Hugo|Vie de|Histoire de)", b["title"])], key=lambda x: -vues[x[0]["id"]])[:50]
@@ -198,16 +214,16 @@ def generate(books, data, pct, contenus, textes, cats, auths, cat_slug, auth_slu
                 + f'<section><h2>Méthode</h2><p>{M_MOTS} Liste officielle : <a href="{p.rel("bac-francais-2027.html")}">œuvres du bac de français 2027</a>.</p></section>\n')
     etude("temps-de-lecture-oeuvres-bac-francais-2027", "Combien de temps pour lire les œuvres du bac de français 2027 ?",
           "Combien de temps pour lire les œuvres du bac 2027 ?", "Temps de lecture mesuré de chaque œuvre du bac de français 2027 disponible dans le domaine public, et planning de lecture.", b_bac)
-    lisibles = sorted([x for x in fr if x[1]["mots"] > 5000 and x[0]["category"] not in ("Drame", "Comédie")], key=lambda x: -x[1]["lisibilite"])
+    lisibles = sorted([x for x in fr if x[1]["mots"] > 5000 and x[0]["category"] not in ("Drame", "Comédie") and x[0]["id"] not in PIECES], key=lambda x: -x[1]["lisibilite"])
     def b_lisib(p):
         top, bas = lisibles[:20], lisibles[-20:][::-1]
         cols = [("Livre", lambda b, d: lien(p, b)), ("Auteur", lambda b, d: E(b["author"])), ("Indice", lambda b, d: str(d["lisibilite"])), ("Mots/phrase", lambda b, d: nb(d["mots_par_phrase"]))]
         return (f'<p class="reponse">Selon l’indice de Kandel-Moles calculé sur le texte intégral, le classique le plus facile à lire du catalogue est {E(top[0][0]["title"])} ({top[0][1]["lisibilite"]}/100) et le plus difficile {E(bas[0][0]["title"])} ({bas[0][1]["lisibilite"]}/100).</p>\n'
                 + '<h2>Les 20 classiques les plus faciles à lire</h2>' + table_livres(p, top, cols)
                 + '<h2>Les 20 classiques les plus difficiles à lire</h2>' + table_livres(p, bas, cols)
-                + f'<section><h2>Méthode</h2><p>Indice de Kandel-Moles = 207 − 1,015 × (mots par phrase) − 73,6 × (syllabes par mot), borné entre 0 et 100. Syllabes estimées par groupes de voyelles avec e muet final. Corpus : {len(lisibles)} œuvres françaises de plus de 5 000 mots, théâtre exclu (les répliques courtes faussent l’indice). L’indice mesure la difficulté de surface (phrases et mots longs), pas la difficulté des idées.</p></section>\n')
+                + f'<section><h2>Méthode</h2><p>Indice de Kandel-Moles = 207 − 1,015 × (mots par phrase) − 73,6 × (syllabes par mot), borné entre 0 et 100. Syllabes estimées par groupes de voyelles avec e muet final. Corpus : {len(lisibles)} œuvres en français (traductions comprises) de plus de 5 000 mots, théâtre exclu (les répliques courtes faussent l’indice). L’indice mesure la difficulté de surface (phrases et mots longs), pas la difficulté des idées.</p></section>\n')
     etude("classiques-les-plus-faciles-et-difficiles-a-lire", "Classiques les plus faciles et difficiles à lire (données)",
-          "Les classiques les plus faciles et les plus difficiles à lire", "Classement de lisibilité des classiques français en prose et en vers (indice Kandel-Moles calculé sur le texte intégral, théâtre exclu).", b_lisib)
+          "Les classiques les plus faciles et les plus difficiles à lire", "Classement de lisibilité des classiques lus en français (indice Kandel-Moles calculé sur le texte intégral, théâtre exclu).", b_lisib)
     def idx_etudes(p):
         return '<p class="reponse">Nos études s’appuient sur le texte intégral des œuvres du catalogue, mesuré par nos scripts. Les chiffres sont libres de réutilisation (CC BY 4.0) avec un lien vers la page source.</p><ul class="puces">' + "".join(
             f'<li><a href="{s}.html">{E(h)}</a></li>' for s, h in etudes) + "</ul>\n"

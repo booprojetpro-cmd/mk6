@@ -1,0 +1,979 @@
+{
+ "id": 239,
+ "titre_court": "Le Portrait de Dorian Gray",
+ "genre": "roman fantastique, roman philosophique",
+ "date": "1890-1891",
+ "reponse_directe": "Le Portrait de Dorian Gray est l’unique roman d’Oscar Wilde, paru en 1890 puis augmenté en 1891. Un jeune Londonien très beau souhaite que son portrait vieillisse à sa place. Le vœu se réalise : son visage reste pur, tandis que la toile garde la trace de ses fautes, jusqu’au meurtre du peintre et à sa propre mort.",
+ "resume_court": "Le peintre Basil Hallward achève le portrait de Dorian Gray. Influencé par lord Henry, le jeune homme souhaite rester jeune pendant que la toile vieillira. Il séduit puis rejette l’actrice Sibyl Vane, qui se tue : la bouche peinte devient cruelle. Dorian cache le tableau et mène dix-huit ans de plaisirs. Il assassine Basil, échappe au frère de Sibyl, puis veut détruire le portrait. C’est lui qu’on retrouve mort, vieux et méconnaissable.",
+ "resume": [
+  "À Londres, un jour de juin, le peintre Basil Hallward termine le portrait en pied de Dorian Gray, un orphelin riche et d’une grande beauté. Il refuse de l’exposer, car il y a mis trop de lui-même. Son ami lord Henry Wotton rencontre le modèle et lui tient un discours nouveau : il faut céder à ses tentations, et la jeunesse est le seul bien qui compte. Devant la toile achevée, Dorian comprend qu’il vieillira et que son image ne changera pas. Il souhaite l’inverse et offre son âme en échange.",
+  "Lord Henry s’attache à dominer le jeune homme. Un mois plus tard, Dorian s’éprend de Sibyl Vane, une actrice de dix-sept ans qui joue Shakespeare dans un théâtre misérable. Il promet de l’épouser. Elle ne connaît pas son nom et l’appelle le Prince Charmant. Son frère James, qui part en mer, jure de tuer cet inconnu s’il la fait souffrir. Un soir, Dorian amène ses amis au théâtre. Sibyl joue très mal : l’amour réel lui a fait perdre sa foi dans les rôles. Dorian lui déclare qu’elle a tué son amour et l’abandonne.",
+  "En rentrant, il voit un pli cruel sur la bouche du portrait. Le vœu a été exaucé. Il décide de réparer sa faute et écrit à Sibyl, mais lord Henry lui apprend qu’elle s’est empoisonnée dans sa loge. Dorian choisit alors les plaisirs : le tableau portera sa honte. Il empêche Basil de revoir la toile, puis la fait monter dans son ancienne salle d’étude, dont il garde la clef. Le même jour, il lit un livre à couverture jaune envoyé par lord Henry, qui va marquer toute son existence.",
+  "Des années passent. Dorian collectionne les parfums, les bijoux, les étoffes, et fréquente aussi les bas quartiers sous un faux nom. Son visage ne change pas ; celui du portrait se dégrade. Des rumeurs circulent. La veille de ses trente-huit ans, Basil vient lui demander si elles sont vraies et dit qu’il faudrait voir son âme. Dorian lui montre le tableau. Le peintre, horrifié, l’invite à prier. Pris de haine, Dorian le poignarde. Le lendemain, il force par le chantage un ancien ami chimiste, Alan Campbell, à faire disparaître le corps.",
+  "La nuit suivante, dans une fumerie d’opium, une femme l’appelle Prince Charmant. James Vane, devenu matelot, l’entend et veut venger sa sœur. Dorian lui montre son visage de vingt ans et s’en tire. James comprend trop tard, le suit jusqu’à son château de Selby et l’épie par la vitre de la serre. Mais pendant une chasse, sir Geoffrey Clouston tire sur un lièvre et tue par accident un homme caché dans le fourré : c’est James. Dorian se croit sauvé.",
+  "Au printemps, il annonce à lord Henry qu’il veut devenir bon : il a renoncé à séduire Hetty, une fille de village. Son ami en sourit et refuse de croire qu’il pourrait être un assassin. Rentré chez lui, Dorian monte voir si le portrait s’est embelli. Il y découvre au contraire l’hypocrisie et une tache de sang qui s’étend. Il saisit le couteau du meurtre et frappe la toile. Un cri réveille la maison. Les domestiques trouvent au mur un portrait splendide, intact, et sur le plancher un mort en habit de soirée, ridé, repoussant, qu’ils ne reconnaissent qu’à ses bagues."
+ ],
+ "chapitres": [
+  {
+   "titre": "Chapitre 1 — L’atelier de Basil Hallward",
+   "resume": "Dans un atelier londonien envahi par l’odeur des roses, lord Henry Wotton fume sur un divan et admire le portrait en pied d’un jeune homme très beau. Le peintre, Basil Hallward, refuse de l’exposer : il y a mis trop de lui-même. Dans le jardin, il raconte sa rencontre avec Dorian Gray, deux mois plus tôt, au salon de lady Brandon, et avoue que ce modèle lui a inspiré une nouvelle manière de peindre. Lord Henry se souvient que sa tante, lady Agathe, lui a déjà parlé du jeune homme. Quand le majordome annonce Dorian, Basil supplie son ami de ne pas l’influencer.",
+   "citation": "J’ai mis trop de moi-même là-dedans."
+  },
+  {
+   "titre": "Chapitre 2 — Le vœu de Dorian",
+   "resume": "Dorian Gray, assis au piano, insiste pour que lord Henry assiste à la séance de pose. Celui-ci lui expose ses idées : toute influence est immorale, il faut réaliser sa propre nature et céder à la tentation. Le jeune homme, bouleversé, prend sans le savoir l’expression que Basil cherchait. Au jardin, lord Henry lui annonce que sa beauté ne durera que quelques années. Devant le tableau achevé, Dorian découvre qu’il est beau, puis souffre à l’idée de vieillir : il donnerait son âme pour que la toile vieillisse à sa place. Basil veut la détruire au couteau ; Dorian l’en empêche et part au théâtre avec lord Henry.",
+   "citation": "Le seul moyen de se débarrasser d’une tentation est d’y céder."
+  },
+  {
+   "titre": "Chapitre 3 — Lord Henry enquête et séduit",
+   "resume": "Le lendemain, lord Henry interroge son oncle, lord Fermor, sur la famille de Dorian. Le jeune homme est le petit-fils de lord Kelso. Sa mère, Margaret Devereux, s’était enfuie avec un militaire sans fortune, tué en duel peu après, sans doute à l’instigation de Kelso ; elle est morte dans l’année. Ce passé tragique excite la curiosité de lord Henry, qui se promet de dominer Dorian. Au déjeuner de lady Agathe, il éblouit la duchesse de Harley et M. Erskine par ses paradoxes sur la folie et la jeunesse. Dorian, sous le charme, renonce à sa visite chez Basil pour le suivre au Parc.",
+   "citation": "Il essaierait de le dominer, il l’avait même déjà fait."
+  },
+  {
+   "titre": "Chapitre 4 — Sibyl Vane, l’actrice aimée",
+   "resume": "Un mois plus tard, Dorian attend lord Henry dans sa bibliothèque de Mayfair et y croise lady Henry. Il annonce ensuite à son ami qu’il est amoureux de Sibyl Vane, une actrice de dix-sept ans à peine, découverte dans un petit théâtre misérable de l’est de Londres. Elle joue Juliette, Rosalinde, Imogène et l’appelle le prince Charmant. Il veut la montrer à ses deux amis, puis la lancer dans un grand théâtre. Resté seul, lord Henry étudie Dorian comme un sujet d’expérience et le considère comme sa création. Dans la nuit, un télégramme lui apprend que Dorian a promis le mariage à Sibyl.",
+   "citation": "L’adolescent était en quelque sorte sa propre création."
+  },
+  {
+   "titre": "Chapitre 5 — La famille Vane",
+   "resume": "Dans leur pauvre logement d’Euston Road, Sibyl confie son bonheur à sa mère, actrice vieillie qui songe surtout à l’argent et à M. Isaacs, le directeur. Son frère James, seize ans, part le jour même pour l’Australie. Il l’emmène au Parc et s’inquiète de ce gentleman dont elle ignore le nom et qu’elle appelle le Prince Charmant. Elle aperçoit Dorian dans une voiture, trop tard pour le montrer. James jure de le tuer s’il lui fait du mal. Avant de partir, il oblige sa mère à avouer qu’elle n’était pas mariée avec leur père, un gentleman déjà lié ailleurs.",
+   "citation": "Je frémis à l’idée d’être libre !"
+  },
+  {
+   "titre": "Chapitre 6 — Le dîner à l’hôtel Bristol",
+   "resume": "À l’hôtel Bristol, lord Henry apprend à Basil que Dorian va se marier avec une actrice. Le peintre s’alarme de cette union avec une fille sans rang ; lord Henry y voit une expérience à observer. Dorian arrive, rayonnant, et raconte comment il a embrassé Sibyl dans les coulisses après l’avoir vue en Rosalinde. Il affirme qu’auprès d’elle il oublie les théories de son ami. La conversation oppose le plaisir, défendu par lord Henry, au remords, évoqué par Basil. En partant au théâtre, Dorian monte avec lord Henry ; Basil suit seul et sent que Dorian ne sera plus jamais à lui comme avant.",
+   "citation": "La vie était survenue entre eux…"
+  },
+  {
+   "titre": "Chapitre 7 — Juliette joue mal",
+   "resume": "Devant ses amis, Dorian voit Sibyl jouer Juliette de façon fausse et mécanique. Le public siffle, Basil et lord Henry s’en vont. Dans les coulisses, elle rayonne pourtant : depuis qu’elle connaît l’amour vrai, le théâtre lui paraît menteur. Dorian, qui aimait en elle les héroïnes de Shakespeare, lui répond qu’elle a tué son amour et l’abandonne en larmes. Après une nuit d’errance jusqu’au marché de Covent Garden, il rentre et remarque sur son portrait un pli cruel à la bouche. Il se rappelle son vœu, s’effraie, se promet d’éviter lord Henry et d’épouser Sibyl, puis cache la toile derrière un paravent.",
+   "citation": "Vous n’êtes rien sans votre art…"
+  },
+  {
+   "titre": "Chapitre 8 — La mort de Sibyl",
+   "resume": "Réveillé après midi, Dorian vérifie que le portrait a changé. Pris de remords, il écrit à Sibyl une longue lettre d’excuses et décide de l’épouser. Lord Henry arrive et lui apprend qu’elle est morte la nuit même, dans sa loge, après avoir avalé un poison. Dorian s’accuse de l’avoir tuée, puis s’étonne de souffrir si peu. Son ami l’invite à regarder ce suicide comme une belle scène de théâtre. Seul devant la toile, le jeune homme fait son choix : il gardera la jeunesse et les plaisirs, et le portrait portera sa honte. Une heure plus tard, il est à l’Opéra.",
+   "citation": "Le portrait assumerait le poids de sa honte, voilà tout !…"
+  },
+  {
+   "titre": "Chapitre 9 — La confession de Basil",
+   "resume": "Basil vient consoler Dorian et découvre qu’il a passé la soirée à l’Opéra. Le jeune homme refuse de s’attarder sur un chagrin et présente la mort de Sibyl comme une tragédie romantique. Quand le peintre veut revoir son tableau, qu’il compte exposer à Paris, Dorian s’interpose devant le paravent et menace de rompre. Pour détourner le danger, il demande à Basil pourquoi il refusait autrefois de le montrer. Celui-ci avoue l’adoration qu’il a eue pour son modèle et la peur de l’avoir trahie sur la toile. Dorian, soulagé, refuse de poser encore et décide de cacher le portrait.",
+   "citation": "Il y a quelque chose de fatal dans un portrait. Il a sa vie propre…"
+  },
+  {
+   "titre": "Chapitre 10 — La salle d’étude et le livre jaune",
+   "resume": "Méfiant envers son valet Victor, Dorian demande à la gouvernante, Mme Leaf, la clef de l’ancienne salle d’étude, tout en haut de la maison. L’encadreur Hubbard et son aide y montent le portrait, enveloppé dans une étoffe pourpre et or. La pièce lui rappelle son enfance solitaire auprès d’un grand-père qui le haïssait. Il imagine la toile vieillir et s’enlaidir, puis garde la clef. En bas l’attendent un journal annonçant que l’enquête conclut à la mort accidentelle de Sibyl, et un livre à couverture jaune, envoyé par lord Henry. Ce roman d’un jeune Parisien l’absorbe au point de le mettre en retard au dîner.",
+   "citation": "C’était un livre empoisonné."
+  },
+  {
+   "titre": "Chapitre 11 — Des années de plaisirs",
+   "resume": "Des années passent. Dorian vit sous l’influence du livre jaune, dont il possède neuf exemplaires reliés de couleurs différentes. Son visage reste pur ; en haut de la maison, un miroir à la main, il compare ses traits à ceux de la toile, qui se flétrit. Il se passionne tour à tour pour les parfums, la musique, les pierres précieuses, les broderies et les ornements d’église, autant de moyens d’oublier sa peur. Il fréquente aussi, sous un faux nom, les tavernes des Docks. Des rumeurs circulent, d’anciens amis le fuient. Devant les portraits de ses ancêtres, il se demande de qui il tient ses penchants.",
+   "citation": "Il devint de plus en plus enamouré de sa propre beauté, de plus en plus intéressé à la déliquescence de son âme."
+  },
+  {
+   "titre": "Chapitre 12 — La dernière visite de Basil",
+   "resume": "Un 9 novembre, la veille de ses trente-huit ans, Dorian croise Basil dans le brouillard. Le peintre part pour Paris par le train de minuit et tient à lui parler. Dans la bibliothèque, il énumère les rumeurs : des jeunes gens perdus, un suicide, des familles déshonorées, la réputation ruinée de lady Gwendoline, la sœur de lord Henry. Il ne peut y croire, car le vice, dit-il, se lit sur un visage. Pour juger, il faudrait voir l’âme de Dorian. À ces mots, celui-ci pâlit, puis saisit la lampe avec un rire amer et propose de la lui montrer : il l’invite à monter au dernier étage.",
+   "citation": "Le vice s’inscrit lui-même sur la figure d’un homme. Il ne peut être caché."
+  },
+  {
+   "titre": "Chapitre 13 — Le meurtre du peintre",
+   "resume": "Dans la salle d’étude poussiéreuse, Dorian arrache le rideau. Basil découvre avec horreur une figure ravagée, reconnaît son pinceau et sa signature en vermillon. Dorian lui rappelle le vœu prononcé autrefois à l’atelier. Le peintre comprend que la corruption vient du dedans et supplie son ami de prier avec lui. Mais une haine soudaine, comme soufflée par le portrait, saisit Dorian : il prend un couteau oublié sur un coffre et tue Basil. Très calme, il ferme la chambre, cache la valise, ressort sans bruit puis sonne pour réveiller son valet Francis et se fabriquer un alibi. Il cherche enfin l’adresse d’Alan Campbell.",
+   "citation": "Chacun de nous porte en lui le ciel et l’enfer, Basil"
+  },
+  {
+   "titre": "Chapitre 14 — Le chantage d’Alan Campbell",
+   "resume": "Dorian s’éveille reposé, puis le souvenir du meurtre le rattrape. Pour ne pas y penser, il lit Émaux et Camées de Gautier. Il a fait appeler Alan Campbell, un chimiste qui fut son ami intime et ne lui parle plus. Il lui demande de faire disparaître le corps. Campbell refuse avec dégoût, jusqu’à ce que Dorian lui montre une lettre dont l’envoi le perdrait. Le narrateur ne dit pas ce qu’elle contient. En entrant dans la chambre, Dorian voit une tache rouge luire sur la main du portrait. Le soir, il ne reste qu’une odeur d’acide nitrique : le cadavre a disparu, et Campbell part en souhaitant ne plus jamais le revoir.",
+   "citation": "comme si la toile eût suinté du sang"
+  },
+  {
+   "titre": "Chapitre 15 — Le dîner de lady Narborough",
+   "resume": "Une heure après la disparition du corps, Dorian dîne chez lady Narborough, élégant, des violettes à la boutonnière. Il goûte un instant le plaisir terrible d’une vie double, mais il ne mange rien et boit trop. Lord Henry multiplie les bons mots sur le mariage, puis lui demande ce qu’il a fait la veille au soir. Dorian se contredit, s’irrite et rentre. Il brûle le manteau et la valise de Basil dans sa cheminée. Un tiroir secret contient une pâte verte à l’odeur forte ; il la regarde, la range, puis sort à minuit, mal vêtu, et promet double pourboire à un cocher pour le conduire vers le fleuve.",
+   "citation": "le terrible plaisir d’avoir une vie double"
+  },
+  {
+   "titre": "Chapitre 16 — La fumerie d’opium",
+   "resume": "Sous la pluie, Dorian roule vers les quais en se répétant la formule de lord Henry : guérir l’âme par les sens. Dans une fumerie d’opium, il retrouve Adrien Singleton, un jeune homme qu’il a contribué à perdre. Une femme l’interpelle sous le nom de Prince Charmant. Un matelot endormi bondit : c’est James Vane, qui cherche le responsable de la mort de sa sœur depuis dix-huit ans. Il plaque Dorian contre un mur, revolver au poing. Dorian lui fait regarder son visage sous une lanterne ; trompé par sa jeunesse, James le relâche. La femme lui révèle trop tard que l’homme n’a pas changé depuis près de dix-huit ans.",
+   "citation": "On dit qu’il s’est vendu au diable pour garder sa belle figure !"
+  },
+  {
+   "titre": "Chapitre 17 — Les invités de Selby Royal",
+   "resume": "Une semaine après, Dorian reçoit douze invités dans son château de Selby Royal. Dans la serre, lord Henry et la duchesse de Monmouth, qui est sa cousine, échangent des répliques brillantes sur les noms, la beauté, l’Angleterre et l’amour. Dorian déclare n’avoir jamais cherché le bonheur, seulement le plaisir. Il s’éloigne pour cueillir des orchidées ; on entend un gémissement et la chute d’un corps. Lord Henry le trouve évanoui. Revenu à lui, il refuse de rester seul et descend dîner avec une gaieté forcée. La dernière phrase donne la cause de sa terreur : il a vu contre la vitre le visage de James Vane.",
+   "citation": "Définir est limiter."
+  },
+  {
+   "titre": "Chapitre 18 — La partie de chasse",
+   "resume": "Dorian reste enfermé, hanté par le visage entrevu, puis se persuade qu’il a rêvé. Le troisième jour, il rejoint la chasse. Sir Geoffrey Clouston, le frère de la duchesse, vise un lièvre que Dorian voudrait épargner, et tue un homme caché dans le fourré. On croit à la mort d’un rabatteur. Dorian y voit un mauvais présage et décide de quitter Selby. Le garde-chasse vient alors lui dire que personne ne connaît la victime : un marin tatoué, armé d’un revolver. Dorian galope jusqu’à la ferme, fait soulever le mouchoir et reconnaît James Vane. Il rentre en pleurant de soulagement.",
+   "citation": "C’est l’imagination qui met le remords à la piste du péché…"
+  },
+  {
+   "titre": "Chapitre 19 — Le dernier entretien avec lord Henry",
+   "resume": "Dorian annonce à lord Henry qu’il veut devenir bon : il vient de renoncer à enlever Hetty, une jeune villageoise qui ressemblait à Sibyl. Son ami se moque de ce sacrifice. On apprend en passant le divorce de lord Henry, le suicide d’Alan Campbell et les recherches sur la disparition de Basil. Dorian demande ce qu’il dirait s’il avait assassiné le peintre ; lord Henry n’y croit pas, car le crime lui semble vulgaire. Pendant que Dorian joue Chopin, il lui demande ce que gagne un homme qui perd son âme, puis envie sa jeunesse intacte. Dorian lui reproche de l’avoir empoisonné avec un livre et rentre tôt.",
+   "citation": "L’âme est une terrible réalité. On peut l’acheter, la vendre, en trafiquer."
+  },
+  {
+   "titre": "Chapitre 20 — Le couteau et la toile",
+   "resume": "Rentré chez lui par une nuit douce, Dorian regrette sa pureté perdue, maudit sa beauté et brise le miroir offert par lord Henry. Il se rassure pourtant : James Vane est enterré, Campbell s’est tué, l’affaire Basil s’apaise. Espérant que sa bonne action a embelli le portrait, il monte le voir. La toile est pire : l’hypocrisie plisse la bouche et le sang s’est étendu. Il décide de détruire cette preuve et cette conscience, et frappe le tableau avec le couteau du meurtre. Un cri réveille la maison. Les domestiques découvrent au mur un portrait splendide et, par terre, un vieillard repoussant, reconnu à ses bagues.",
+   "citation": "Comme il avait tué le peintre, il tuerait l’œuvre du peintre"
+  }
+ ],
+ "personnages_intro": "Les personnages du Portrait de Dorian Gray forment d’abord un trio : le modèle, le peintre qui l’adore et l’ami qui le façonne. Autour d’eux, Wilde oppose deux mondes. D’un côté, les salons de Mayfair et le château de Selby, où l’on parle pour briller. De l’autre, un théâtre pauvre, un logement d’Euston Road et une fumerie des quais, où l’on meurt des caprices des premiers.",
+ "personnages": [
+  {
+   "nom": "Dorian Gray",
+   "role": "jeune aristocrate, modèle du portrait, héros du roman",
+   "description": "Petit-fils de lord Kelso, orphelin, riche, blond aux yeux bleus, il a un peu plus de vingt ans quand Basil le peint. Il est d’abord boudeur et naïf. Lord Henry lui révèle sa beauté et, en même temps, la peur de la perdre. Son vœu le coupe en deux : le corps reste intact, l’âme se lit sur la toile. Après la mort de Sibyl, il choisit le plaisir en connaissance de cause. Il collectionne les objets rares, ruine des réputations, fréquente les bouges des quais, tue Basil et fait chanter Alan Campbell. Il n’est pourtant jamais tranquille : il voyage peu, fait mettre des barres à la porte de la salle d’étude, retourne sans cesse devant le tableau. Son désir de devenir bon, à la fin, est mêlé de vanité et de curiosité. Il meurt à plus de trente-huit ans en voulant supprimer la seule preuve de ce qu’il est.",
+   "citation": "Je n’ai cherché que le plaisir.",
+   "citation_source": "chapitre XVII, Dorian"
+  },
+  {
+   "nom": "Lord Henry Wotton",
+   "role": "dandy, ami de Basil, mentor de Dorian",
+   "description": "Appelé Harry par ses amis, il a dix ans de plus que Dorian. Il fume des cigarettes opiacées, arrive souvent en retard et parle par paradoxes. Dès le premier jour, il s’intéresse à Dorian comme un savant à une expérience et décide de le dominer. Il lui fournit une doctrine, le nouvel hédonisme, puis un livre. Mais il ne pratique guère ce qu’il prêche : Basil remarque dès le premier chapitre qu’il ne dit rien de moral et ne fait rien de mal. Sa limite est là. Il croit tout comprendre et ne voit rien : il admire jusqu’au bout la vie de son élève, trouve le crime vulgaire et n’envisage pas une seconde que Dorian ait tué. À la fin, sa femme l’a quitté, il se dit flétri et usé, et sa maison lui paraît triste.",
+   "citation": "Je vous représente tous les péchés que vous n’avez eu le courage de commettre.",
+   "citation_source": "chapitre VI, Henry"
+  },
+  {
+   "nom": "Basil Hallward",
+   "role": "peintre, auteur du portrait",
+   "description": "Artiste reconnu et travailleur, il voit en Dorian plus qu’un modèle : une manière nouvelle de peindre, qui unirait la passion romantique et la perfection grecque. Il refuse d’exposer la toile parce qu’elle trahit son adoration, qu’il finit par avouer au chapitre IX. Il est aussi la voix morale du trio. Il met lord Henry en garde, s’indigne que Dorian aille à l’Opéra après la mort de Sibyl et vient, des années plus tard, lui répéter les rumeurs. Il croit que le vice se lit sur les visages, ce qui l’aveugle. Devant la toile dégradée, il se sent responsable, s’accuse de l’avoir trop adoré et propose de prier. Dorian le tue à ce moment. Le narrateur avait annoncé sa disparition dès la première page.",
+   "citation": "tout portrait peint compréhensivement est un portrait de l’artiste, non du modèle",
+   "citation_source": "chapitre I, Basil"
+  },
+  {
+   "nom": "Sibyl Vane",
+   "role": "actrice de dix-sept ans, premier amour de Dorian",
+   "description": "Elle joue tour à tour les héroïnes de Shakespeare dans un petit théâtre de l’est de Londres, où elle est engagée pour trois ans. Elle ne connaît rien de la vie et prend Dorian pour un prince de conte. Lui l’aime pour ses rôles : quand lord Henry demande à quel moment elle est Sibyl Vane, il répond qu’elle ne l’est jamais. Le malentendu éclate au chapitre VII. L’amour lui a révélé que les décors étaient laids et que Roméo était vieux et grimé ; elle joue mal, et elle en est heureuse. Dorian ne lui pardonne pas de redevenir une simple jeune fille. Elle s’empoisonne dans sa loge. La cruauté de cette rupture donne au portrait sa première marque, et sa mort poursuivra Dorian sous les traits de son frère.",
+   "citation": "avant de vous connaître, je croyais que la seule réalité de la vie était le théâtre",
+   "citation_source": "chapitre VII, Sibyl"
+  },
+  {
+   "nom": "James Vane",
+   "role": "marin, frère de Sibyl",
+   "description": "À seize ans, il a une allure lourde, de grandes mains et un caractère ombrageux. Il s’embarque pour l’Australie, inquiet de laisser sa sœur courtisée par un gentleman dont personne ne sait le nom. Il apprend de sa mère qu’elle n’était pas mariée, et cette histoire d’homme bien né redouble sa méfiance. Dix-huit ans après la mort de Sibyl, il retrouve Dorian près des quais et manque de l’abattre. Le visage trop jeune le trompe. Il le suit alors jusqu’à Selby et meurt par erreur, pris dans une battue. Il représente la vengeance, mais une vengeance que le hasard et la richesse détournent. Wilde a ajouté ce personnage dans la version de 1891.",
+   "citation": "s’il vous fait quelque tort, je le tuerai !…",
+   "citation_source": "chapitre V, James"
+  },
+  {
+   "nom": "Alan Campbell",
+   "role": "chimiste, ancien ami intime de Dorian",
+   "description": "Jeune homme très intelligent, savant et musicien, il a été inséparable de Dorian pendant dix-huit mois, cinq ans avant le meurtre. Puis ils ont cessé de se parler sans que personne sache pourquoi. Dorian le convoque pour détruire le corps de Basil. Campbell refuse avec mépris à plusieurs reprises. Il ne cède qu’en lisant un billet, puis en voyant une lettre dont l’envoi le perdrait. Le narrateur ne révèle pas le secret. Il travaille environ cinq heures dans la salle fermée et repart en souhaitant ne plus revoir Dorian. Son suicide est mentionné au chapitre XIX comme une simple nouvelle mondaine. Il montre ce que coûte l’amitié de Dorian.",
+   "citation": "Je ne me soucie guère de la honte qui vous attend.",
+   "citation_source": "chapitre XIV, Alan Campbell"
+  },
+  {
+   "nom": "Mme Vane",
+   "role": "mère de Sibyl et de James, actrice vieillie",
+   "description": "Fanée, fardée, chargée de faux bijoux, elle vit comme si elle était encore en scène. Une réplique émue lui plaît plus qu’une émotion. Elle doit cinquante livres à M. Isaacs, le directeur du théâtre, et voit surtout dans le prétendant de Sibyl un parti possible, puisqu’il a l’air riche. Quand James lui demande si elle était mariée avec leur père, elle avoue que non, presque déçue par la simplicité de la question. Elle n’est pas méchante, mais elle ne protège pas sa fille. Avec elle, Wilde montre la face comique et triste du thème du théâtre : à force de jouer, on ne sait plus ce qu’on ressent.",
+   "citation": "je ne suis contente, Sibyl, que lorsque je vous vois jouer",
+   "citation_source": "chapitre V, Mme Vane"
+  },
+  {
+   "nom": "Gladys, duchesse de Monmouth",
+   "role": "cousine de lord Henry, invitée de Selby",
+   "description": "Jolie, vive, mariée à un duc de soixante ans qui l’ennuie et qui collectionne les scarabées, elle est la seule à répondre à lord Henry sur son propre terrain. Leurs échanges des chapitres XVII et XVIII ressemblent à une partie d’escrime. Elle est attirée par Dorian, et son cousin l’avertit qu’elle flirte de trop près avec lui. Elle ne sait rien du danger réel. Sa présence crée un contraste : on plaisante sur l’amour et la beauté pendant qu’un homme armé rôde derrière les vitres. Son frère, sir Geoffrey Clouston, causera la mort de cet homme sans le savoir.",
+   "citation": "Vous mettez la beauté trop haut.",
+   "citation_source": "chapitre XVII, la duchesse"
+  },
+  {
+   "nom": "Lady Henry (Victoria)",
+   "role": "épouse de lord Henry",
+   "description": "On la voit surtout au chapitre IV, où elle tient compagnie à Dorian dans la bibliothèque. Elle a des yeux de myosotis, un rire nerveux, des robes mal choisies et le goût des pianistes. Elle a reconnu Dorian grâce aux dix-sept ou dix-huit photographies que son mari possède de lui, détail léger qui en dit long. Le couple se croise plus qu’il ne vit ensemble. Au chapitre XIX, on apprend qu’elle est partie avec un musicien qui jouait bien Chopin et que lord Henry a divorcé. Il avoue alors, avec une ironie moins assurée, que la maison est triste sans elle.",
+   "citation": "J’aime Wagner mieux que personne. Cela est si bruyant qu’on peut causer tout le temps sans être entendu.",
+   "citation_source": "chapitre IV, lady Henry"
+  },
+  {
+   "nom": "Lord Fermor",
+   "role": "oncle de lord Henry",
+   "description": "Vieux garçon bourru et bon vivant, l’oncle Georges a quitté la diplomatie par dépit de n’avoir pas obtenu l’ambassade de Paris. Il s’occupe désormais à ne rien faire. Lord Henry lui rend visite au chapitre III pour obtenir des renseignements sur la famille de Dorian. C’est donc par lui que le lecteur apprend l’histoire de Margaret Devereux, du duel de Spa et du rôle de lord Kelso. Il sert de mémoire à l’aristocratie : il connaît tout le monde, se souvient des scandales et les raconte sans s’indigner beaucoup.",
+   "citation": "Les jeunes gens, aujourd’hui, s’imaginent que l’argent est tout.",
+   "citation_source": "chapitre III, lord Fermor"
+  },
+  {
+   "nom": "Lady Agathe",
+   "role": "tante de lord Henry, dame charitable",
+   "description": "Elle s’occupe des pauvres de l’East-End et compte sur Dorian pour jouer du piano dans ses œuvres. Lord Henry a entendu le nom du jeune homme chez elle avant de le rencontrer. Au chapitre III, elle donne à Berkeley square un déjeuner où se retrouvent la duchesse de Harley, sir Thomas Burdon, M. Erskine et Mme Vandeleur. Son neveu y tourne en ridicule la philanthropie et charme toute la table. Elle proteste, mais avec indulgence. Elle représente une bonne volonté sociale que Dorian abandonne dès qu’il suit lord Henry.",
+   "citation": "Ne faites pas attention à lui, ma chère",
+   "citation_source": "chapitre III, lady Agathe"
+  },
+  {
+   "nom": "Lady Margaret Devereux",
+   "role": "mère de Dorian, morte jeune",
+   "description": "Elle n’apparaît que dans les souvenirs de lord Fermor et dans un portrait. Fille de lord Kelso, très belle et très courtisée, elle s’est enfuie avec un jeune militaire sans fortune. Son père aurait payé un aventurier pour provoquer le mari en duel à Spa. Le jeune homme fut tué, elle rentra, ne parla plus à son père et mourut dans l’année, laissant un fils. Ce roman familial explique l’enfance solitaire de Dorian auprès d’un grand-père qui le détestait. Au chapitre XI, devant le portrait de sa mère en bacchante, il pense tenir d’elle sa beauté et son goût de la beauté des autres.",
+   "citation": "C’était une extraordinairement belle fille, cette Margaret Devereux.",
+   "citation_source": "chapitre III, lord Fermor"
+  },
+  {
+   "nom": "Adrien Singleton",
+   "role": "jeune homme ruiné, opiomane",
+   "description": "Son nom figure d’abord dans la liste des victimes que Basil dresse au chapitre XII. Dorian se défend alors en disant qu’il n’est pas le gardien de ce garçon. Le lecteur rencontre Adrien au chapitre XVI, dans une fumerie d’opium, les cheveux blonds et lisses, occupé à allumer une longue pipe mince. Sa famille et ses anciens camarades ne veulent plus le voir. Il ne demande rien, sinon la drogue. Dorian lui offre à boire, puis s’éloigne, car cette présence le gêne : il a devant lui, sur un visage vivant, une partie de ce que le portrait lui montre.",
+   "citation": "Tant qu’on a cette drogue, on n’a pas besoin d’amis.",
+   "citation_source": "chapitre XVI, Adrien Singleton"
+  },
+  {
+   "nom": "Hetty Merton",
+   "role": "jeune villageoise épargnée par Dorian",
+   "description": "On ne la voit jamais : Dorian parle d’elle à lord Henry au chapitre XIX. Il l’a rencontrée pendant un mois de mai très doux et l’a aimée, dit-il, parce qu’elle ressemblait à Sibyl Vane. Ils devaient partir ensemble à l’aube ; il a renoncé la veille. Il tient cette décision pour sa première bonne action. Lord Henry lui objecte qu’elle ne pourra plus se contenter d’un mari de son rang et qu’elle s’est peut-être noyée comme Ophélie. Le portrait tranche : loin de s’adoucir, il prend un air d’hypocrisie. Hetty sert donc à mesurer la sincérité du héros.",
+   "citation": "c’était une simple fille de village",
+   "citation_source": "chapitre XIX, Dorian"
+  },
+  {
+   "nom": "Sir Geoffrey Clouston",
+   "role": "frère de la duchesse de Monmouth, chasseur",
+   "description": "Invité de Selby Royal, il est l’auteur involontaire de la mort de James Vane. Au chapitre XVIII, un lièvre part devant lui. Dorian lui crie de le laisser vivre, il rit et tire dans le fourré. Deux cris répondent, celui de l’animal et celui d’un homme. Sa première réaction est de s’emporter contre celui qui s’est mis devant les fusils. Personne ne songe à l’inquiéter : on parle d’un accident regrettable et de la chasse interrompue. Par sa légèreté, il incarne une classe pour laquelle un rabatteur compte peu.",
+   "citation": "J’ai atteint un rabatteur",
+   "citation_source": "chapitre XVIII, sir Geoffrey"
+  },
+  {
+   "nom": "Lady Narborough",
+   "role": "hôtesse mondaine, veuve d’un ambassadeur",
+   "description": "Après avoir enterré son mari et marié ses filles à des hommes riches et mûrs, elle se consacre aux plaisirs de l’art, de la cuisine et de l’esprit français. Elle reçoit Dorian au chapitre XV, le lendemain du meurtre, et le gronde gentiment de ne rien manger. Elle rit des audaces de lord Henry et voudrait marier le jeune homme. On la retrouve parmi les invités de Selby. Son salon permet à Wilde de placer la comédie mondaine juste après l’horreur, et de montrer qu’aucun convive ne devine quoi que ce soit.",
+   "citation": "une femme qui avait gardé de beaux restes d’une remarquable laideur",
+   "citation_source": "chapitre XV, narrateur citant lord Henry"
+  },
+  {
+   "nom": "Mme Leaf",
+   "role": "gouvernante de la maison de Dorian",
+   "description": "Vieille domestique en robe de soie noire et mitaines, elle a connu Dorian enfant et l’appelle encore M. Dorian. Au chapitre X, il lui réclame la clef de la salle d’étude, fermée depuis la mort de lord Kelso. Elle s’inquiète de la poussière et des toiles d’araignées, sans soupçonner ce qu’il veut y enfermer. Elle est encore là au dernier chapitre et sanglote dans les communs avant qu’on force l’entrée de la pièce. Avec les valets Victor puis Francis, elle rappelle que le secret de Dorian se garde au milieu de gens qui le servent et dont il se méfie.",
+   "citation": "La vieille salle d’étude M. Dorian ? […] mais elle est toute pleine de poussière !",
+   "citation_source": "chapitre X, Mme Leaf"
+  }
+ ],
+ "analyse_intro": "Pour analyser Le Portrait de Dorian Gray, il faut suivre trois fils à la fois : un objet impossible, le tableau qui vieillit ; une influence, celle de lord Henry ; une question, celle du rapport entre l’art et la morale. Wilde les noue sans jamais donner de leçon directe. La préface dit une chose, l’intrigue en montre souvent une autre, et l’intérêt du livre tient à cet écart.",
+ "themes": [
+  {
+   "titre": "Que représente le portrait de Dorian ?",
+   "texte": [
+    "Le tableau est d’abord une œuvre d’art, peinte par un homme amoureux de la beauté de son modèle. Après le vœu du chapitre II, il devient autre chose : un visage de rechange. Tout ce qui devrait marquer Dorian, l’âge, la cruauté, la débauche, se dépose sur la toile. Le premier signe, au chapitre VII, est presque invisible, un pli de la bouche. Au chapitre XIII, Basil reconnaît à peine son travail. Au chapitre XX, une tache de sang s’élargit sur les mains.",
+    "Wilde multiplie les noms de cette image. Elle est un miroir, un journal intime, une âme, une conscience. Elle juge Dorian, et c’est pourquoi il la cache puis la hait. Mais elle le tente aussi : il prend plaisir à comparer, une glace à la main, ses traits lisses et les traits flétris. Le portrait ne le corrige donc pas. Il lui donne au contraire l’illusion de pouvoir pécher sans payer, jusqu’au moment où il devient une preuve qu’il faut détruire."
+   ],
+   "citations": [
+    "Sa propre âme le regardait de cette toile et le jugeait.",
+    "ce portrait lui serait le plus magique des miroirs",
+    "c’était la mort vivante de son âme"
+   ],
+   "citations_refs": [
+    "chapitre X, narrateur",
+    "chapitre VIII, pensée de Dorian",
+    "chapitre XX, narrateur"
+   ]
+  },
+  {
+   "titre": "Lord Henry est-il responsable de la chute de Dorian ?",
+   "texte": [
+    "Il en est au moins l’origine. Avant de le rencontrer, Dorian ignore sa beauté et ne craint pas de vieillir. Quelques phrases dites au jardin suffisent à lui donner cette peur. Lord Henry sait ce qu’il fait : il compare son élève à un sujet d’expérience et le regarde comme sa création. Il fournit ensuite les excuses, en transformant la mort de Sibyl en beau spectacle, puis le livre jaune. Plus tard, Dorian parle avec ses formules.",
+    "Mais le roman ne permet pas d’innocenter le disciple. À chaque étape, Dorian choisit. Il pourrait épouser Sibyl, écouter Basil, prier devant la toile. Il cherche d’ailleurs sans cesse un coupable : le peintre, le livre, le tableau. Lord Henry, de son côté, parle beaucoup et agit peu. Il ne soupçonne même pas le meurtre. L’influence existe, et elle est grave, parce que celui qui l’exerce s’en amuse ; elle ne remplace pas la volonté de celui qui la reçoit."
+   ],
+   "citations": [
+    "influencer une personne, c’est lui donner un peu de sa propre âme",
+    "Il essaierait de le dominer, il l’avait même déjà fait.",
+    "L’adolescent était en quelque sorte sa propre création."
+   ],
+   "citations_refs": [
+    "chapitre II, lord Henry",
+    "chapitre III, narrateur",
+    "chapitre IV, narrateur"
+   ]
+  },
+  {
+   "titre": "Pourquoi la jeunesse et la beauté obsèdent-elles Dorian ?",
+   "texte": [
+    "La beauté est la première chose que l’on dit de lui, et presque la seule que l’on voie. Basil la peint, lord Henry y voit la plus haute forme du génie, les salons lui ouvrent leurs portes à cause d’elle. Dorian apprend donc sa propre valeur comme on apprend un prix, et découvre en même temps qu’elle va baisser. Son vœu naît de cette panique. Il est jaloux d’une image, qui gardera ce que lui perdra.",
+    "La jeunesse conservée devient ensuite une protection. Au chapitre XVI, elle lui sauve la vie : James Vane ne peut croire qu’un visage de vingt ans soit celui du séducteur de sa sœur. Elle trompe aussi Basil et la bonne société. Mais elle fige Dorian. Il ne mûrit pas, il répète. Au dernier chapitre, il comprend que ce don l’a perdu et brise le miroir que lord Henry lui avait offert. La beauté sans changement ressemble alors à un masque, et le masque finit par tomber d’un coup."
+   ],
+   "citations": [
+    "Il n’y a que les gens bornés qui ne jugent pas sur l’apparence.",
+    "Je suis jaloux de toute chose dont la beauté ne meurt pas.",
+    "Sa beauté ne lui avait été qu’un masque, sa jeunesse qu’une raillerie."
+   ],
+   "citations_refs": [
+    "chapitre II, lord Henry",
+    "chapitre II, Dorian",
+    "chapitre XX, narrateur"
+   ]
+  },
+  {
+   "titre": "Quel lien le roman établit-il entre l’art et la vie ?",
+   "texte": [
+    "Les personnages ne cessent de confondre les deux. Dorian aime Sibyl parce qu’elle est Juliette ou Rosalinde. Le jour où elle préfère l’amour réel au jeu, il la rejette. Il traite ensuite sa mort comme un dernier acte réussi. Lord Henry lui répète que ses jours sont ses sonnets : la vie doit être arrangée comme une œuvre. Le chapitre XI pousse cette idée à l’extrême, avec ses listes de parfums, de pierres et d’étoffes, où les choses remplacent les êtres.",
+    "Basil commet l’erreur inverse. Il met sa passion dans un tableau, puis espère que l’on n’y verra que des formes et des couleurs. La préface affirme que l’art ne prouve rien et ne sert à rien. Pourtant, dans l’histoire, une toile accuse et un livre empoisonne. Wilde ne tranche pas. Il montre surtout le danger de vivre en spectateur : on échappe peut-être à la douleur, mais on cesse de voir celle des autres."
+   ],
+   "citations": [
+    "J’adore le théâtre. C’est tellement plus réel que la vie.",
+    "L’Art est tout à fait inutile.",
+    "Vos jours sont vos sonnets."
+   ],
+   "citations_refs": [
+    "chapitre VI, lord Henry",
+    "préface, Oscar Wilde",
+    "chapitre XIX, lord Henry"
+   ]
+  },
+  {
+   "titre": "Quelle est la morale du Portrait de Dorian Gray ?",
+   "texte": [
+    "Lue comme une fable, l’histoire est sévère. Un homme échange son âme contre une jeunesse sans rides, fait le mal en secret et meurt de sa propre main. Les fautes ne disparaissent pas parce qu’on les cache : elles s’accumulent ailleurs. Dorian lui-même finit par penser qu’une punition rapide lui aurait mieux valu que cette impunité. Basil énonce la solution au chapitre XIII, le repentir, et il est tué pour l’avoir proposée.",
+    "Cette morale reste cependant sans prédicateur. Le narrateur commente peu, donne les meilleures répliques à lord Henry et ne lui inflige aucun châtiment. La préface refuse même que l’on juge un livre selon la vertu. Le lecteur doit donc tirer la leçon lui-même. On peut y voir une condamnation de l’égoïsme plus que du plaisir : Dorian se perd moins par ses goûts que par son refus de répondre des vies qu’il abîme. Sa dernière tentative de bonté échoue parce qu’il en attend un avantage."
+   ],
+   "citations": [
+    "Un livre n’est point moral ou immoral. Il est bien ou mal écrit. C’est tout.",
+    "Il n’est jamais trop tard, Dorian !",
+    "Il y a une purification dans le châtiment."
+   ],
+   "citations_refs": [
+    "préface, Oscar Wilde",
+    "chapitre XIII, Basil",
+    "chapitre XX, narrateur"
+   ]
+  },
+  {
+   "titre": "Comment Wilde peint-il l’hypocrisie et la double vie ?",
+   "texte": [
+    "Le roman passe sans cesse d’un Londres à l’autre. Le soir où le corps de Basil a disparu, Dorian dîne chez lady Narborough, des violettes à la boutonnière. À minuit, il roule vers les quais. Il porte un faux nom dans les tavernes et un sourire dans les salons. Sa maison elle-même est double : des pièces brillantes où il reçoit, une chambre fermée où il vérifie sa ruine.",
+    "Cette duplicité n’est pas seulement la sienne. La bonne société soupçonne, murmure, puis accepte l’invitation, car l’hôte est riche et sa table excellente. Dorian se défend devant Basil en accusant l’Angleterre entière d’hypocrisie, et l’argument n’est pas tout à fait faux. Le portrait agit alors comme un révélateur social : il montre ce que chacun sait et préfère taire. Au dernier chapitre, le mot s’applique au héros lui-même, quand la toile garde la ride de l’hypocrite après sa prétendue bonne action."
+   ],
+   "citations": [
+    "le terrible plaisir d’avoir une vie double",
+    "nous sommes dans le pays natal de l’hypocrisie",
+    "La société, la société civilisée tout au moins, croit difficilement du mal de ceux qui sont riches et beaux."
+   ],
+   "citations_refs": [
+    "chapitre XV, narrateur",
+    "chapitre XII, Dorian",
+    "chapitre XI, narrateur"
+   ]
+  },
+  {
+   "titre": "Comment expliquer la fin du roman ?",
+   "texte": [
+    "Dorian monte dans la salle d’étude avec un espoir : avoir épargné Hetty a peut-être adouci la toile. Il n’y trouve qu’une grimace nouvelle et davantage de sang. Il examine alors ses motifs et découvre la vanité, la curiosité, le désir de jouer un rôle. Avouer le meurtre serait la seule issue honnête ; il y renonce. Il décide plutôt de supprimer le témoin, avec le couteau qui a tué le peintre.",
+    "Le geste se retourne contre lui parce que le tableau et lui ne font qu’un. En frappant son âme peinte, il se frappe. L’échange du chapitre II s’annule aussitôt : la toile retrouve la jeunesse, le corps reçoit les années et les fautes. Le narrateur ne montre pas la scène, il fait entendre un cri puis laisse entrer les domestiques. L’œuvre de Basil survit, splendide, tandis que son modèle n’est plus identifiable que par des bijoux. L’art dure, la personne non, et la vérité apparaît enfin sur le bon visage."
+   ],
+   "citations": [
+    "il avait été la Conscience…",
+    "Comme il avait tué le peintre, il tuerait l’œuvre du peintre",
+    "Ce ne fut qu’à ses bagues qu’ils purent reconnaître qui il était…"
+   ],
+   "citations_refs": [
+    "chapitre XX, narrateur",
+    "chapitre XX, narrateur",
+    "chapitre XX, narrateur"
+   ]
+  },
+  {
+   "titre": "Quel est le style d’Oscar Wilde dans ce roman ?",
+   "texte": [
+    "Deux manières alternent. La première est descriptive et sensuelle. Dès l’ouverture, les parfums, les étoffes et la lumière occupent toute la page, avec des phrases longues et des adjectifs nombreux. Le chapitre XI étend ce procédé à un catalogue entier. La seconde manière est celle du théâtre : des répliques courtes, des ripostes, des paradoxes. Lord Henry retourne une idée reçue en quelques mots, et la conversation avance de surprise en surprise.",
+    "Wilde y ajoute une ironie plus sombre. Il annonce tôt des malheurs que les personnages ignorent, et place un dîner amusant juste après un crime. Le fantastique reste discret : aucun magicien, aucune explication, seulement un changement que l’on constate. Lire le roman en français, c’est aussi lire un traducteur. Les citations de cette page viennent d’une version de 1895, dont le vocabulaire ancien et les points de suspension fréquents appartiennent à la traduction : mieux vaut ne pas fonder un commentaire de style sur ces seuls détails."
+   ],
+   "citations": [
+    "Etre naturel est aussi une pose",
+    "Définir est limiter.",
+    "J’aime les hommes qui ont un avenir et les femmes qui ont un passé"
+   ],
+   "citations_refs": [
+    "chapitre I, lord Henry",
+    "chapitre XVII, lord Henry",
+    "chapitre XV, lord Henry"
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "texte": "Un livre n’est point moral ou immoral. Il est bien ou mal écrit. C’est tout.",
+   "chapitre": "Préface, Oscar Wilde",
+   "contexte": "Cet aphorisme vient de la préface, qui n’appartient pas au récit. Wilde y sépare le jugement littéraire du jugement moral. Il répond ainsi aux journaux qui avaient attaqué la première version. Le roman complique la formule, puisqu’il montre un livre capable d’empoisonner Dorian."
+  },
+  {
+   "texte": "J’ai mis trop de moi-même là-dedans.",
+   "chapitre": "Chapitre I, Basil Hallward",
+   "contexte": "Lord Henry s’étonne que le peintre refuse d’exposer son meilleur tableau. Basil donne cette raison, obscure pour son ami. Il craint que l’on devine sur la toile son adoration pour Dorian. La phrase pose déjà une question centrale : de qui le portrait montre-t-il l’âme ?"
+  },
+  {
+   "texte": "s’il n’y a qu’une chose au monde pire que la renommée, c’est de n’en pas avoir",
+   "chapitre": "Chapitre I, lord Henry",
+   "contexte": "Lord Henry se moque des peintres qui cherchent la gloire puis la fuient. C’est l’un des premiers paradoxes du roman, placé dès l’ouverture : il part d’une plainte banale contre la célébrité et la retourne. La formule caractérise aussitôt un personnage pour qui bien parler importe plus que convaincre."
+  },
+  {
+   "texte": "Toute influence est immorale",
+   "chapitre": "Chapitre II, lord Henry",
+   "contexte": "Pendant la pose, Dorian demande à lord Henry s’il exerce une mauvaise influence. Celui-ci condamne toute influence, parce qu’elle remplace la nature de quelqu’un par celle d’un autre. L’ironie est complète : au moment où il prononce ces mots, il transforme déjà le jeune homme qui l’écoute."
+  },
+  {
+   "texte": "Le seul moyen de se débarrasser d’une tentation est d’y céder.",
+   "chapitre": "Chapitre II, lord Henry",
+   "contexte": "Ce conseil est adressé à Dorian immobile sur l’estrade. Selon lord Henry, un désir refoulé empoisonne l’esprit, un désir satisfait disparaît. Dorian prendra la maxime au sérieux et l’appliquera pendant dix-huit ans. Le roman en vérifie les conséquences : chaque tentation cédée en appelle une autre."
+  },
+  {
+   "texte": "si c’était moi qui toujours devais rester jeune, et si cette peinture pouvait vieillir !… Pour cela, pour cela je donnerais tout !…",
+   "chapitre": "Chapitre II, Dorian",
+   "contexte": "Devant le tableau terminé, Dorian vient de comprendre que sa beauté passera. Il formule le vœu qui commande toute l’intrigue et ajoute aussitôt qu’il donnerait son âme. Personne ne prend ces mots pour un pacte. Aucun diable n’apparaît, mais la demande sera exaucée à la lettre."
+  },
+  {
+   "texte": "aujourd’hui, chacun sait le prix de toutes choses, et nul ne connaît la valeur de quoi que ce soit",
+   "chapitre": "Chapitre IV, lord Henry",
+   "contexte": "Lord Henry rentre en retard, après avoir marchandé des heures un morceau de vieux brocart. Il en tire cette remarque sur son époque, qui oppose le prix, une somme, à la valeur, un jugement. La phrase vise une société riche et pressée. Elle convient aussi à Dorian, qui collectionnera des objets et négligera les êtres."
+  },
+  {
+   "texte": "Vous n’êtes rien sans votre art…",
+   "chapitre": "Chapitre VII, Dorian",
+   "contexte": "Sibyl vient de mal jouer Juliette et s’en réjouit, puisqu’elle aime vraiment. Dorian lui répond avec une dureté froide. Il révèle ce qu’il aimait en elle : des héroïnes de théâtre, non une jeune fille. Cette cruauté laisse, la même nuit, la première trace sur le portrait."
+  },
+  {
+   "texte": "Le portrait assumerait le poids de sa honte, voilà tout !…",
+   "chapitre": "Chapitre VIII, pensée de Dorian",
+   "contexte": "Sibyl est morte et lord Henry vient de sortir. Seul devant la toile, Dorian pèse deux vies possibles et choisit le plaisir sans danger pour son visage. L’expression familière qui clôt la phrase montre avec quelle légèreté il prend la décision la plus grave de son existence."
+  },
+  {
+   "texte": "Devenir le spectateur de sa propre vie, comme dit Harry, c’est échapper aux souffrances terrestres.",
+   "chapitre": "Chapitre IX, Dorian",
+   "contexte": "Basil s’indigne que Dorian soit allé à l’Opéra le soir où il a appris le suicide de Sibyl. Le jeune homme se justifie par cette leçon de lord Henry, qu’il cite. On mesure ici l’influence reçue : l’élève parle avec les mots du maître et transforme un deuil en spectacle."
+  },
+  {
+   "texte": "Dorian Gray, lui, avait été empoisonné par un livre !…",
+   "chapitre": "Chapitre XI, narrateur",
+   "contexte": "À la fin du long chapitre des collections, le narrateur évoque des empoisonneurs de la Renaissance, puis revient à son héros. L’arme employée contre lui fut un roman à couverture jaune, offert par lord Henry. La phrase contredit la préface, qui refusait de juger un livre selon la morale."
+  },
+  {
+   "texte": "Le vice s’inscrit lui-même sur la figure d’un homme. Il ne peut être caché.",
+   "chapitre": "Chapitre XII, Basil Hallward",
+   "contexte": "Basil refuse de croire les rumeurs, puisque Dorian garde un visage pur. Il partage la conviction de toute la société, qui juge sur la mine. Le lecteur connaît le secret et entend l’ironie tragique : le peintre a raison, mais c’est sur sa toile que le vice s’est inscrit."
+  },
+  {
+   "texte": "Chacun de nous porte en lui le ciel et l’enfer, Basil",
+   "chapitre": "Chapitre XIII, Dorian",
+   "contexte": "Dans la salle d’étude, Basil dit voir sur la toile les yeux d’un démon. Dorian lui répond par ce cri de désespoir. Il refuse d’être un monstre à part et rappelle que tout homme est double. Quelques instants plus tard, il tue celui à qui il vient de se confier."
+  },
+  {
+   "texte": "On dit qu’il s’est vendu au diable pour garder sa belle figure !",
+   "chapitre": "Chapitre XVI, une femme de la taverne",
+   "contexte": "Après avoir laissé fuir Dorian, James Vane apprend d’une femme que cet homme n’a pas changé depuis près de dix-huit ans. Elle rapporte une rumeur des bas quartiers. L’idée d’un pacte, restée implicite depuis le vœu, est enfin dite, et la légende tombe presque juste."
+  },
+  {
+   "texte": "Définir est limiter.",
+   "chapitre": "Chapitre XVII, lord Henry",
+   "contexte": "À Selby, la duchesse demande à lord Henry ce qu’il est. Il se dérobe par cette formule de trois mots. Elle résume son esthétique, qui préfère la nuance à la règle, et sa façon de fuir toute responsabilité : on ne peut accuser un homme qui refuse d’être défini."
+  },
+  {
+   "texte": "Les livres que le monde appelle immoraux sont les livres qui lui montrent sa propre honte.",
+   "chapitre": "Chapitre XIX, lord Henry",
+   "contexte": "Dorian vient de reprocher à son ami de l’avoir empoisonné avec un livre. Lord Henry défend l’innocence de l’art et reprend les idées de la préface. La phrase peut aussi s’appliquer au roman lui-même, que la presse anglaise avait jugé malsain, et au portrait, qui montre sa honte à Dorian."
+  },
+  {
+   "texte": "Comme il avait tué le peintre, il tuerait l’œuvre du peintre",
+   "chapitre": "Chapitre XX, narrateur",
+   "contexte": "Dorian vient d’apercevoir le poignard qui a servi au meurtre. Il croit pouvoir supprimer le tableau comme il a supprimé Basil, et avec lui le passé. Le parallèle des deux verbes annonce une erreur : le portrait est son âme, et le coup l’atteindra lui-même."
+  }
+ ],
+ "explications": [
+  {
+   "slug": "incipit-atelier-de-basil",
+   "titre": "Incipit : l’atelier de Basil Hallward (chapitre I)",
+   "extrait": "L’atelier était plein de l’odeur puissante des roses, et quand une légère brise d’été souffla parmi les arbres du jardin, il vint par la porte ouverte, la senteur lourde des lilas et le parfum plus subtil des églantiers.\nD’un coin du divan fait de sacs persans sur lequel il était étendu, fumant, selon sa coutume, d’innombrables cigarettes, lord Henry Wotton pouvait tout juste apercevoir le rayonnement des douces fleurs couleur de miel d’un arbour, dont les tremblantes branches semblaient à peine pouvoir supporter le poids d’une aussi flamboyante splendeur ; et de temps à autre, les ombres fantastiques des oiseaux fuyants passaient sur les longs rideaux de tussor tendus devant la large fenêtre, produisant une sorte d’effet japonais momentané, le faisant penser à ces peintres de Tokio à la figure de jade pallide, qui, par le moyen d’un art nécessairement immobile, tentent d’exprimer le sens de la vitesse et du mouvement.\nLe murmure monotone des abeilles cherchant leur chemin dans les longues herbes non fauchées ou voltigeant autour des poudreuses baies dorées d’un chèvrefeuille isolé, faisait plus oppressant encore ce grand calme.\nLe sourd grondement de Londres semblait comme la note bourdonnante d’un orgue éloigné.\nAu milieu de la chambre sur un chevalet droit, s’érigeait le portrait grandeur naturelle d’un jeune homme d’une extraordinaire beauté, et en face, était assis, un peu plus loin, le peintre lui-même, Basil Hallward, dont la disparition soudaine quelques années auparavant, avait causé un grand émoi public et donné naissance à tant de conjectures.\nComme le peintre regardait la gracieuse et charmante figure que son art avait si subtilement reproduite, un sourire de plaisir passa sur sa face et parut s’y attarder.\nMais il tressaillit soudain, et fermant les yeux, mit les doigts sur ses paupières comme s’il eût voulu emprisonner dans son cerveau quelque étrange rêve dont il eût craint de se réveiller.\n— Ceci est votre meilleure œuvre, Basil, la meilleure chose que vous ayez jamais faite, dit lord Henry languissamment. […]\n— Je ne crois pas que j’enverrai ceci quelque part, répondit le peintre en rejetant la tête de cette singulière façon qui faisait se moquer de lui ses amis d’Oxford. Non, je n’enverrai ceci nulle part.\nLord Henry leva les yeux, le regardant avec étonnement à travers les minces spirales de fumée bleue qui s’entrelaçaient fantaisistement au bout de sa cigarette opiacée.\n— Vous n’enverrez cela nulle part ? Et pourquoi mon cher ami ? Quelle raison donnez-vous ? Quels singuliers bonshommes vous êtes, vous autres peintres ? Vous remuez le monde pour acquérir de la réputation ; aussitôt que vous l’avez, vous semblez vouloir vous en débarrasser. C’est ridicule de votre part, car s’il n’y a qu’une chose au monde pire que la renommée, c’est de n’en pas avoir. Un portrait comme celui-ci vous mettrait au-dessus de tous les jeunes gens de l’Angleterre, et rendrait les vieux jaloux, si les vieux pouvaient encore ressentir quelque émotion.\n— Je sais que vous rirez de moi, répliqua-t-il, mais je ne puis réellement l’exposer. J’ai mis trop de moi-même là-dedans.",
+   "situation": "Ce sont les premières lignes du récit, juste après la préface. Lord Henry Wotton est allongé dans l’atelier de son ami, le peintre Basil Hallward. Un portrait presque terminé occupe le centre de la pièce. Le modèle n’est pas nommé et n’est pas là. Les deux hommes parlent de l’avenir du tableau.",
+   "problematique": "Comment cette ouverture fait-elle d’un lieu paisible et raffiné le point de départ d’un mystère ?",
+   "mouvements": [
+    {
+     "titre": "Un décor fait pour les sens",
+     "lignes": "l. 1 à 4",
+     "analyse": [
+      "Le roman ne commence pas par un personnage, mais par une odeur : « L’atelier était plein de l’odeur puissante des roses ». Le sujet grammatical est un lieu, et ce lieu est rempli comme un vase. La phrase continue par la « senteur lourde des lilas » et le « parfum plus subtil des églantiers ». Trois noms du même champ lexical, trois adjectifs de force décroissante : Wilde compose une gamme, comme un parfumeur ou un peintre.",
+      "Lord Henry apparaît ensuite, mais allongé et pris dans une très longue phrase. Avant son nom, on lit sa position, « étendu », et son habitude, « fumant, selon sa coutume, d’innombrables cigarettes ». L’oisiveté le définit. Il ne regarde pas vraiment le jardin : il peut « tout juste apercevoir » des fleurs dont les branches ploient sous « une aussi flamboyante splendeur ». La beauté est déjà présentée comme un poids.",
+      "Même la nature devient œuvre d’art. Les ombres des oiseaux sur les rideaux produisent « une sorte d’effet japonais momentané » et font penser à des peintres qui « tentent d’exprimer le sens de la vitesse et du mouvement » avec un art « nécessairement immobile ». Le lecteur ne le sait pas encore, mais cette remarque contient le sujet du livre : une image fixe qui va se mettre à bouger.",
+      "Les bruits complètent le tableau. Le « murmure monotone des abeilles » rend le calme « plus oppressant encore », et la comparaison avec « la note bourdonnante d’un orgue éloigné » donne à Londres une gravité d’église. Le confort est réel, mais l’air manque un peu. La ville, réduite à un « sourd grondement », attend derrière le jardin."
+     ]
+    },
+    {
+     "titre": "Le portrait et l’homme qui l’a peint",
+     "lignes": "l. 5 à 7",
+     "analyse": [
+      "Le regard arrive enfin au centre : « Au milieu de la chambre sur un chevalet droit ». Le portrait est placé avant son auteur, qui se trouve « un peu plus loin ». Il est « grandeur naturelle », il occupe donc la place d’une personne. Du modèle, on n’apprend qu’une chose, son « extraordinaire beauté ». Aucun nom : le tableau existe avant Dorian.",
+      "La même phrase contient une surprise. Une proposition relative signale que la « disparition soudaine » du peintre, « quelques années auparavant », a causé « un grand émoi public ». Le narrateur parle depuis un temps postérieur à l’histoire. Cette annonce, glissée comme un détail, pose une menace que rien n’explique et donne « naissance à tant de conjectures » chez le lecteur aussi.",
+      "Basil regarde ensuite son œuvre avec « un sourire de plaisir ». Le verbe « s’y attarder » suggère un attachement qui dépasse la fierté professionnelle. Puis tout bascule avec « Mais il tressaillit soudain ». Le geste des doigts sur les paupières est commenté par une comparaison hypothétique : « comme s’il eût voulu emprisonner dans son cerveau quelque étrange rêve ». Le peintre veut garder son rêve et craint d’en sortir. Le vocabulaire de la prison et du rêve annonce le fantastique."
+     ]
+    },
+    {
+     "titre": "Un dialogue qui cache un secret",
+     "lignes": "l. 8 à 12",
+     "analyse": [
+      "Lord Henry rompt le silence par un double superlatif, « votre meilleure œuvre » et « la meilleure chose que vous ayez jamais faite ». L’éloge est vif, mais l’adverbe « languissamment » le refroidit aussitôt. Basil ne remercie pas. Il répond par un refus, d’abord prudent, « Je ne crois pas que j’enverrai ceci quelque part », puis absolu, « Non, je n’enverrai ceci nulle part ». La correction immédiate de quelque part en nulle part trahit une émotion.",
+      "L’étonnement de son ami donne lieu à une rafale de quatre interrogations. Lord Henry généralise vite : « vous autres peintres » transforme Basil en type comique. Il termine par un paradoxe devenu célèbre : « s’il n’y a qu’une chose au monde pire que la renommée, c’est de n’en pas avoir ». La formule part d’une idée banale, la gloire fait souffrir, et la retourne. Dès sa deuxième réplique, le personnage a trouvé son style.",
+      "Son argument oppose aussi les « jeunes gens », que Basil dépasserait tous, et les « vieux », qui en seraient jaloux. L’âge et l’envie entrent dans le roman par une plaisanterie. Dorian en fera bientôt un drame.",
+      "La dernière réplique change de ton. Basil sait que l’on rira de lui, mais il ne plaisante pas : « J’ai mis trop de moi-même là-dedans. » La phrase est brève, au passé composé, avec un adverbe de quantité qui dit l’excès. Elle répond à une question et en ouvre une autre. Le portrait d’un jeune homme contiendrait donc quelqu’un d’autre, son peintre. L’extrait se ferme sur cette énigme."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la proposition subordonnée dans la phrase « Je ne crois pas que j’enverrai ceci quelque part ».",
+    "Réponse : la phrase complexe comprend une principale à la forme négative, « Je ne crois pas », et une subordonnée conjonctive complétive introduite par « que », « que j’enverrai ceci quelque part ». Elle est complément d’objet direct du verbe croire. Le verbe est au futur de l’indicatif. Après un verbe d’opinion nié, on attend souvent le subjonctif, j’envoie ; le traducteur garde l’indicatif, qui souligne la valeur de futur. La phrase suivante supprime le verbe d’opinion, « Non, je n’enverrai ceci nulle part » : le doute poli devient une décision."
+   ],
+   "conclusion": [
+    "Cette ouverture installe un monde de luxe, d’art et de paroles brillantes, puis y introduit une fêlure. Le décor charme et étouffe. Le portrait attire tous les regards sans que son modèle soit nommé. La disparition future du peintre et son aveu incomplet donnent au lecteur deux énigmes avant même l’entrée de Dorian."
+   ],
+   "ouverture": [
+    "On peut relier cette page au dernier chapitre, où le même tableau réapparaît dans toute sa beauté devant un cadavre. On peut aussi la comparer au Portrait ovale d’Edgar Allan Poe (1842), où un peintre met tant de vie dans une toile que son modèle en meurt."
+   ]
+  },
+  {
+   "slug": "le-voeu-de-dorian",
+   "titre": "Le vœu de Dorian devant son portrait (chapitre II)",
+   "extrait": "— Quelle chose profondément triste, murmurait Dorian, les yeux encore fixés sur son portrait. Oh ! oui, profondément triste !… Je deviendrai vieux, horrible, affreux !… Mais cette peinture restera toujours jeune. Elle ne sera jamais plus vieille que ce jour même de Juin… Ah ! si cela pouvait changer ; si c’était moi qui toujours devais rester jeune, et si cette peinture pouvait vieillir !… Pour cela, pour cela je donnerais tout !… Il n’est rien dans le monde que je ne donnerais… Mon âme, même !…\n— Vous trouveriez difficilement un pareil arrangement, cria lord Henry, en éclatant de rire…\n— Eh ! eh ! je m’y opposerais d’ailleurs, dit le peintre.\nDorian Gray se tourna vers lui.\n— Je le crois, Basil… Vous aimez votre art mieux que vos amis. Je ne vous suis ni plus ni moins qu’une de vos figures de bronze vert. A peine autant, plutôt…\nLe peintre le regarda avec étonnement. Il était si peu habitué à entendre Dorian s’exprimer ainsi. Qu’était-il donc arrivé ? C’est vrai qu’il semblait désolé ; sa face était toute rouge et ses joues allumées.\n— Oui, continua-t-il. Je vous suis moins que votre Hermès d’ivoire ou que votre Faune d’argent. Vous les aimerez toujours, eux. Combien de temps m’aimerez-vous ? Jusqu’à ma première ride, sans doute… Je sais maintenant que quand on perd ses charmes, quels qu’ils puissent être, on perd tout. Votre œuvre m’a appris cela ! Oui, lord Henry Wotton a raison tout-à-fait. La jeunesse est la seule chose qui vaille. Quand je m’apercevrai que je vieillis, je me tuerai !\nHallward pâlit et prit sa main.\n— Dorian ! Dorian, cria-t-il, ne parlez pas ainsi ! Je n’eus jamais un ami tel que vous et jamais je n’en aurai un autre ! Vous ne pouvez être jaloux des choses matérielles, n’est-ce pas ? N’êtes-vous pas plus beau qu’aucune d’elles ?\n— Je suis jaloux de toute chose dont la beauté ne meurt pas. Je suis jaloux de mon portrait !… Pourquoi gardera-t-il ce que moi je perdrai. Chaque moment qui passe me prend quelque chose, et embellit ceci. Oh ! si cela pouvait changer ! Si ce portrait pouvait vieillir ! Si je pouvais rester tel que je suis !… Pourquoi avez-vous peint cela ? Quelle ironie, un jour ! Quelle terrible ironie !\nDes larmes brûlantes emplissaient ses yeux… Il se tordait les mains. Soudain il se précipita sur le divan et ensevelit sa face dans les coussins, à genoux comme s’il priait…",
+   "situation": "La dernière séance de pose est finie. Pendant l’après-midi, lord Henry a expliqué à Dorian que la jeunesse est brève et qu’elle vaut plus que tout. Le jeune homme vient de se voir sur la toile achevée et de reconnaître sa beauté. Il parle ici devant ses deux aînés, le peintre et lord Henry.",
+   "problematique": "Comment la plainte d’un adolescent devient-elle, sans que personne s’en aperçoive, un pacte ?",
+   "mouvements": [
+    {
+     "titre": "La naissance du vœu",
+     "lignes": "l. 1",
+     "analyse": [
+      "La réplique commence à voix basse, avec le verbe « murmurait » : Dorian ne s’adresse à personne. Ses yeux restent « encore fixés sur son portrait ». L’adverbe « profondément », répété, installe la tristesse, puis une gradation de trois adjectifs imagine l’avenir : « vieux, horrible, affreux ». Pour lui, vieillir et enlaidir sont une seule et même chose. C’est exactement ce que lord Henry vient de lui apprendre.",
+      "Tout repose sur une antithèse. D’un côté, « Je deviendrai » ; de l’autre, « cette peinture restera toujours jeune ». Les deux futurs s’opposent et l’adverbe « toujours » marque l’injustice. La date, « ce jour même de Juin », fixe l’instant comme sur un acte officiel. L’été et la jeunesse sont à leur sommet, donc au bord du déclin.",
+      "Le souhait prend alors la forme de l’irréel : « si c’était moi qui toujours devais rester jeune, et si cette peinture pouvait vieillir ». Dorian demande un échange complet. Il propose ensuite un prix, en trois temps : « je donnerais tout », puis « Il n’est rien dans le monde que je ne donnerais », enfin « Mon âme, même ». Le mot arrive en dernier, isolé, presque ajouté par jeu. On reconnaît la structure d’un pacte, à ceci près qu’aucun diable ne se présente. La suspension laisse la place d’une réponse."
+     ]
+    },
+    {
+     "titre": "Deux réponses et un reproche",
+     "lignes": "l. 2 à 6",
+     "analyse": [
+      "Les auditeurs n’entendent qu’une exagération. Lord Henry répond « en éclatant de rire » et parle d’un « pareil arrangement », mot de commerce ou de notaire qui réduit le vœu à une affaire impossible. Le lecteur averti sourit autrement : l’arrangement vient peut-être d’être conclu. Basil plaisante aussi, « je m’y opposerais d’ailleurs », en peintre qui défend sa toile.",
+      "Dorian prend cette phrase au sérieux. « Vous aimez votre art mieux que vos amis » : la comparaison l’exclut de l’affection de Basil. Il se compare à « une de vos figures de bronze vert », c’est-à-dire à un objet de collection. Le reproche contient une part de vérité, puisque Basil cherche en lui une inspiration. Il annonce aussi, à l’envers, l’avenir de Dorian, qui préférera les objets aux personnes.",
+      "Le narrateur passe au point de vue du peintre : « Il était si peu habitué à entendre Dorian s’exprimer ainsi. » La question « Qu’était-il donc arrivé ? » reste sans réponse, mais le lecteur la connaît. L’influence de lord Henry a commencé. Le corps la montre avant les mots, avec « sa face était toute rouge et ses joues allumées ». Le visage de Dorian dit encore tout de lui ; bientôt, il ne gardera plus aucune trace de ses actes."
+     ]
+    },
+    {
+     "titre": "De la jalousie au désespoir",
+     "lignes": "l. 7 à 11",
+     "analyse": [
+      "Dorian reprend et précise. L’« Hermès d’ivoire » et le « Faune d’argent » ont l’avantage de durer. La question « Combien de temps m’aimerez-vous ? » reçoit une réponse amère : « Jusqu’à ma première ride, sans doute ». La ride devient la mesure de l’amour. Le jeune homme récite ensuite sa leçon, « lord Henry Wotton a raison tout-à-fait », et la durcit en maxime : « La jeunesse est la seule chose qui vaille. »",
+      "La conclusion est violente : « Quand je m’apercevrai que je vieillis, je me tuerai ! » Le futur de l’indicatif lui donne la force d’une promesse. Elle se réalisera d’une manière que Dorian n’imagine pas. Basil pâlit, prend sa main et tente de raisonner par des questions rhétoriques. Il parle de « choses matérielles » ; il ne voit pas que la toile a cessé d’en être une.",
+      "L’anaphore « Je suis jaloux » marque le sommet de la scène. L’objet de cette jalousie se resserre, de « toute chose dont la beauté ne meurt pas » à « mon portrait ». Le temps est décrit comme un voleur qui « me prend quelque chose, et embellit ceci ». Puis le vœu revient, sous la forme de trois exclamations commençant par « si ». La répétition ressemble à une formule magique. Dorian voit même l’« ironie » à venir, sans savoir de quel côté elle frappera.",
+      "La parole cède enfin aux gestes : les « larmes brûlantes », les mains tordues, la chute sur le divan. La dernière image est religieuse, « à genoux comme s’il priait ». La comparaison garde un doute, mais elle suffit. Une prière a été dite, et Basil, au chapitre XIII, la nommera la prière de l’orgueil."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez les subordonnées dans la phrase « Ah ! si cela pouvait changer ; si c’était moi qui toujours devais rester jeune, et si cette peinture pouvait vieillir ! »",
+    "Réponse : trois propositions sont introduites par la conjonction « si » et ont leur verbe à l’imparfait de l’indicatif, « pouvait », « était », « pouvait ». Ce sont des subordonnées de condition employées sans principale. Elles expriment alors le souhait, et non une vraie hypothèse. L’imparfait n’a pas de valeur temporelle : il présente le fait comme irréel dans le présent. La deuxième contient en outre une tournure de mise en relief, « c’était moi qui », qui place Dorian au centre de l’échange qu’il réclame."
+   ],
+   "conclusion": [
+    "L’extrait transforme un caprice en événement. Dorian parle par exagérations, ses amis répondent par le rire ou la raison, et personne ne comprend que les mots ont été entendus. La peur de vieillir, née d’un discours, produit la jalousie, puis la prière. Le fantastique entre dans le roman sans bruit, par la grammaire du souhait."
+   ],
+   "ouverture": [
+    "La scène reprend, sans démon visible, la légende de Faust, à laquelle Goethe a consacré deux parties (1808 et 1832). On peut aussi la rapprocher de La Peau de chagrin de Balzac (1831), où un jeune homme obtient ce qu’il désire et le paie de sa vie."
+   ]
+  },
+  {
+   "slug": "premiere-alteration-du-portrait",
+   "titre": "La première altération du portrait (chapitre VII)",
+   "extrait": "Comme il tournait la poignée de la porte, ses yeux tombèrent sur son portrait peint par Basil Hallward ; il tressaillit d’étonnement !…\nIl entra dans sa chambre, vaguement surpris…\nAprès avoir défait le premier bouton de sa redingote, il parut hésiter ; finalement il revint sur ses pas, s’arrêta devant le portrait et l’examina…\nDans le peu de lumière traversant les rideaux de soie crême, la face lui parut un peu changée…\nL’expression semblait différente.\nOn eût dit qu’il y avait comme une touche de cruauté dans la bouche…\nC’était vraiment étrange !…\nIl se tourna, et, marchant vers la fenêtre, tira les rideaux…\nUne brillante clarté emplit la chambre et balaya les ombres fantastiques des coins obscurs où elles flottaient.\nL’étrange expression qu’il avait surprise dans la face y demeurait, plus perceptible encore…\nLa palpitante lumière montrait des lignes de cruauté autour de la bouche comme si lui-même, après avoir fait quelque horrible chose, les surprenait sur sa face dans un miroir.\nIl recula, et prenant sur la table une glace ovale entourée de petits amours d’ivoire, un des nombreux présents de lord Henry, se hâta de se regarder dans ses profondeurs polies…\nNulle ligne comme celle-là ne tourmentait l’écarlate de ses lèvres…\nQu’est-ce que cela voulait dire ?\nIl frotta ses yeux, s’approcha plus encore du tableau et l’examina de nouveau…\nPersonne n’y avait touché, certes, et cependant, il était hors de doute que quelque chose y avait été changé…\nIl ne rêvait pas !\nLa chose était horriblement apparente…\nIl se jeta dans un fauteuil et rappela ses esprits…\nSoudainement, lui revint ce qu’il avait dit dans l’atelier de Basil le jour même où le portrait avait été terminé.\nOui, il s’en souvenait parfaitement.\nIl avait énoncé le désir fou de rester jeune alors que vieillirait ce tableau…\nAh ! si sa beauté pouvait ne pas se ternir et qu’il fut donné à ce portrait peint sur cette toile de porter le poids de ses passions, de ses péchés !…\nCette peinture ne pouvait-elle donc être marquée des lignes de souffrance et de doute, alors que lui-même garderait l’épanouissement délicat et la joliesse de son adolescence !\nSon vœu, pardieu ! ne pouvait être exaucé !\nDe telles choses sont impossibles !\nC’était même monstrueux de les évoquer…\nEt, cependant, le portrait était devant lui portant à la bouche une moue de cruauté !",
+   "situation": "Dorian vient de rompre brutalement avec Sibyl Vane, après l’avoir vue mal jouer au théâtre. Il a marché toute la nuit dans Londres et rentre chez lui à l’aube. Le portrait peint par Basil se trouve chez lui, dans une pièce qu’il traverse pour gagner sa chambre.",
+   "problematique": "Comment Wilde fait-il entrer le surnaturel dans une maison ordinaire en suivant seulement un regard ?",
+   "mouvements": [
+    {
+     "titre": "Un coup d’œil et un doute",
+     "lignes": "l. 1 à 7",
+     "analyse": [
+      "Tout commence par un geste quotidien, « Comme il tournait la poignée de la porte ». L’imparfait décrit l’action banale, le passé simple « tombèrent » introduit l’accident. Ce sont les yeux qui agissent, non la volonté de Dorian. La réaction précède l’explication : « il tressaillit d’étonnement ». Le lecteur sait qu’il se passe quelque chose avant de savoir quoi.",
+      "Le personnage continue pourtant comme si de rien n’était. Il entre dans sa chambre « vaguement surpris » et défait « le premier bouton de sa redingote ». Ce détail minuscule retarde la découverte et la rend crédible. Puis les verbes s’enchaînent, « il revint sur ses pas, s’arrêta devant le portrait et l’examina ». Le regard distrait devient une inspection.",
+      "Le changement est d’abord entouré de précautions. La lumière est faible, la face paraît « un peu changée », l’expression « semblait différente ». Le conditionnel passé deuxième forme, « On eût dit », et la comparaison atténuée, « comme une touche de cruauté », maintiennent l’incertitude. Le mot « touche » appartient au vocabulaire de la peinture : on croirait qu’un pinceau est passé pendant la nuit. C’est la définition du fantastique, l’hésitation entre une illusion et un fait impossible. La phrase « C’était vraiment étrange » ne tranche pas."
+     ]
+    },
+    {
+     "titre": "Les preuves",
+     "lignes": "l. 8 à 18",
+     "analyse": [
+      "Dorian se conduit alors en enquêteur. Il ouvre les rideaux et supprime la première excuse, le manque de lumière. La « brillante clarté » chasse les « ombres fantastiques » : le mot fantastique qualifie ce qui disparaît, tandis que l’étrangeté demeure, « plus perceptible encore ». Le jour, qui devrait rassurer, confirme.",
+      "L’expression se précise. La « touche » devient des « lignes de cruauté autour de la bouche ». La comparaison qui suit donne la clef de l’épisode : « comme si lui-même, après avoir fait quelque horrible chose, les surprenait sur sa face dans un miroir ». Il a justement fait une chose horrible quelques heures plus tôt. Le narrateur glisse la vérité dans une hypothèse, et Dorian ne la relève pas encore.",
+      "Un vrai miroir est alors convoqué. C’est un cadeau de lord Henry, orné de « petits amours d’ivoire » : l’objet rappelle à la fois l’influence reçue et l’amour trahi. Il montre des lèvres intactes. « Nulle ligne comme celle-là ne tourmentait l’écarlate de ses lèvres » : la négation placée en tête marque le contraste. Désormais, la glace ment et la toile dit vrai.",
+      "Restent les vérifications. Dorian frotte ses yeux, s’approche, exclut l’intervention d’un tiers avec « Personne n’y avait touché, certes ». Les phrases raccourcissent jusqu’à deux constats, « Il ne rêvait pas ! » et « La chose était horriblement apparente… ». L’adverbe reprend l’adjectif « horrible » et scelle la preuve."
+     ]
+    },
+    {
+     "titre": "Le souvenir du vœu",
+     "lignes": "l. 19 à 28",
+     "analyse": [
+      "La scène passe du regard à la mémoire. Assis dans un fauteuil, Dorian « rappela ses esprits », puis le passé revient par une inversion, « Soudainement, lui revint ce qu’il avait dit ». Le plus-que-parfait domine, « avait énoncé », « avait été terminé ». Le souhait du chapitre II est résumé et jugé : c’était un « désir fou ».",
+      "Le discours indirect libre fait entendre sa pensée. Il reformule le vœu en y ajoutant quelque chose. Dans l’atelier, il parlait de vieillir ; ici, la toile devrait « porter le poids de ses passions, de ses péchés ». Le mot péchés est nouveau. Dorian comprend, ou décide, que l’échange concerne aussi la morale. L’opposition entre les « lignes de souffrance et de doute » et la « joliesse de son adolescence » définit déjà le programme de sa vie.",
+      "La raison proteste une dernière fois, en trois phrases de plus en plus fermes : le vœu « ne pouvait être exaucé », « De telles choses sont impossibles », il est « monstrueux de les évoquer ». Le présent de vérité générale voudrait fermer la discussion. Mais la dernière phrase commence par « Et, cependant ». Le fait l’emporte sur la logique. La « moue de cruauté » termine l’extrait, et le portrait paraît vivant, puisqu’il la porte « à la bouche » comme une personne ferait la moue."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez l’interrogation dans la phrase « Qu’est-ce que cela voulait dire ? »",
+    "Réponse : c’est une interrogation directe et partielle : on ne peut pas y répondre par oui ou par non. Elle porte sur le complément d’objet direct du verbe dire, représenté par le pronom interrogatif « que » dans la locution « Qu’est-ce que ». Cette locution évite l’inversion du sujet, qui est le pronom démonstratif « cela ». L’imparfait remplace le présent que Dorian emploierait en parlant : la question est au discours indirect libre. Personne ne la pose à voix haute, ce qui laisse le lecteur seul avec elle."
+   ],
+   "conclusion": [
+    "Wilde rend l’impossible acceptable en le soumettant à une enquête : lumière, miroir, souvenir. Chaque vérification retire une explication raisonnable. Le lecteur n’assiste à aucun prodige, seulement à ses effets sur un homme qui regarde. La cruauté envers Sibyl a trouvé sa place, et Dorian vient d’apprendre que le portrait connaît ses actes."
+   ],
+   "ouverture": [
+    "Cette page prépare la visite du chapitre XIII, où Basil verra la même toile après des années de fautes. On peut la rapprocher de L’Étrange Cas du docteur Jekyll et de M. Hyde de Stevenson (1886), où le mal reçoit aussi un visage séparé."
+   ]
+  },
+  {
+   "slug": "la-mort-de-dorian",
+   "titre": "La fin : le coup de couteau (chapitre XX)",
+   "extrait": "Il regarda autour de lui, et aperçut le poignard avec lequel il avait frappé Basil Hallward.\nIl l’avait nettoyé bien des fois, jusqu’à ce qu’il ne fut plus taché.\nIl brillait…\nComme il avait tué le peintre, il tuerait l’œuvre du peintre, et tout ce qu’elle signifiait…\nIl tuerait le passé, et quand ce passé serait mort, il serait libre !…\nIl tuerait le monstrueux portrait de son âme, et privé de ses hideux avertissements, il recouvrerait la paix.\nIl saisit le couteau, et en frappa le tableau !… […]\nIl y eut un grand cri, et une chute !…\nCe cri d’agonie fut si horrible, que les domestiques effarés s’éveillèrent en sursaut et sortirent de leurs chambres… ! […]\nDans les communs de la maison, les domestiques à moitié habillés, se parlaient à voix basse ; la vieille Mistress Leaf sanglotait en se tordant les mains ; Francis était pâle comme un mort. […]\nQuand ils entrèrent, ils trouvèrent, […] un splendide portrait de leur maître tel qu’ils l’avaient toujours connu, dans toute la splendeur de son exquise jeunesse et de sa beauté.\nGisant sur le plancher, était un homme mort, en habit de soirée, un poignard au cœur !…\nSon visage était flétri, ridé, repoussant !…\nCe ne fut qu’à ses bagues qu’ils purent reconnaître qui il était…",
+   "situation": "C’est la dernière page du roman. Dorian est monté seul dans l’ancienne salle d’étude, en espérant que le portrait se serait amélioré. Il l’a trouvé pire qu’avant. La toile lui apparaît comme sa conscience et comme la seule preuve de ses fautes. Il cherche un moyen de s’en délivrer.",
+   "problematique": "Comment ce dénouement rétablit-il la vérité au moment où Dorian croit l’effacer ?",
+   "mouvements": [
+    {
+     "titre": "Un raisonnement de meurtrier",
+     "lignes": "l. 1 à 7",
+     "analyse": [
+      "Le regard de Dorian fait le tour de la pièce et s’arrête sur « le poignard avec lequel il avait frappé Basil Hallward ». L’arme est désignée par son usage passé. Le crime du chapitre XIII revient par un objet, et avec lui l’idée de recommencer. Dorian l’a « nettoyé bien des fois », comme on essaie de laver une faute. Une phrase de deux mots suit, « Il brillait… » : le métal est propre, la toile ne l’est pas. Cet éclat suffit à décider du geste.",
+      "Le narrateur donne ensuite accès à sa pensée. Le verbe tuer revient quatre fois en trois phrases, avec des objets très différents : le peintre, l’œuvre, le passé, le « monstrueux portrait de son âme ». La comparaison « Comme il avait tué le peintre, il tuerait l’œuvre du peintre » présente le second acte comme la suite logique du premier. Le raisonnement est faux, mais il a la clarté d’un syllogisme.",
+      "Les conditionnels, « il serait libre », « il recouvrerait la paix », expriment un futur vu du passé. Dorian se promet la liberté et le repos. Le lecteur entend l’erreur dans les mots mêmes : on ne tue pas son âme pour vivre ensuite en paix. Les « hideux avertissements » de la toile sont la dernière chose qui le rattachait au bien.",
+      "L’action elle-même tient en une ligne : « Il saisit le couteau, et en frappa le tableau ! » Deux passés simples, aucun adverbe. Le verbe frapper est celui qui servait pour Basil au début de l’extrait. La répétition fait du tableau une victime vivante."
+     ]
+    },
+    {
+     "titre": "Un cri entendu de l’extérieur",
+     "lignes": "l. 8 à 10",
+     "analyse": [
+      "Le récit s’interrompt au moment décisif. Une tournure impersonnelle, « Il y eut un grand cri, et une chute », rapporte des sons sans dire qui crie ni qui tombe. Nous étions dans la tête de Dorian ; nous voici derrière la porte. Cette ellipse évite d’expliquer l’inexplicable, et laisse au lecteur le soin de relier le coup et la chute.",
+      "Le démonstratif de « Ce cri d’agonie » reprend le bruit et l’interprète : quelqu’un meurt. La conséquence, introduite par « si horrible, que », gagne toute la maison. Les domestiques « s’éveillèrent en sursaut ». Le secret gardé pendant tant d’années est trahi par la voix de celui qui le gardait.",
+      "Un court tableau montre les gens de service, « à moitié habillés », qui « se parlaient à voix basse ». Mistress Leaf « sanglotait », Francis est « pâle comme un mort ». La comparaison usée retrouve ici un sens exact, puisqu’un mort les attend. Ceux que Dorian surveillait et trompait deviennent les témoins de sa fin. Aucun de ses amis du grand monde n’est présent."
+     ]
+    },
+    {
+     "titre": "L’échange annulé",
+     "lignes": "l. 11 à 14",
+     "analyse": [
+      "La découverte se fait dans un ordre calculé. Les domestiques voient d’abord « un splendide portrait de leur maître ». L’adjectif, puis le nom « splendeur », rendent au tableau tout son éclat du premier chapitre. Les mots « tel qu’ils l’avaient toujours connu » sont ironiques : ils n’ont connu qu’un masque. La toile frappée est intacte, l’art a survécu à celui qui voulait le détruire.",
+      "Le regard descend ensuite. L’inversion « Gisant sur le plancher, était un homme mort » place la position avant l’identité et oppose le mur au sol. L’article indéfini fait du maître un inconnu. L’« habit de soirée » rappelle le mondain, le « poignard au cœur » explique la chute : l’arme dirigée vers la toile a atteint le corps. Wilde ne dit pas comment, et le lecteur accepte l’équivalence qu’il prépare depuis le vœu.",
+      "Trois adjectifs décrivent le visage, « flétri, ridé, repoussant ». Ils réalisent la crainte exprimée au chapitre II devant la toile neuve. Tout ce que Dorian avait confié à l’image lui est rendu d’un coup, les années comme les fautes.",
+      "La dernière phrase retarde encore la reconnaissance : « Ce ne fut qu’à ses bagues qu’ils purent reconnaître qui il était… » L’homme qui avait vécu pour son visage n’est plus identifié que par des bijoux, des choses achetées. Son nom n’est même pas prononcé. Les points de suspension laissent le livre ouvert sur ce silence, sans leçon ni oraison."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la construction de la phrase « Ce ne fut qu’à ses bagues qu’ils purent reconnaître qui il était… »",
+    "Réponse : la phrase associe deux procédés. La négation formée de ne et de que est restrictive : elle équivaut à seulement et ne nie pas le fait. La tournure ce fut… que met en relief le complément « à ses bagues », qui dépend du verbe reconnaître. La forme simple serait : ils purent le reconnaître seulement à ses bagues. Enfin, « qui il était » est une subordonnée interrogative indirecte, complément d’objet direct de reconnaître, introduite par le pronom « qui », attribut du sujet « il »."
+   ],
+   "conclusion": [
+    "Le dénouement est bref, presque sec. Dorian raisonne comme si son âme était un objet, et la frappe comme il a frappé un homme. Wilde coupe la scène, passe aux témoins et leur laisse découvrir l’échange annulé. La beauté retourne à l’art, la laideur au coupable. La vérité est rétablie sans qu’aucun personnage la comprenne tout à fait."
+   ],
+   "ouverture": [
+    "On peut comparer cette mort à celle de Narcisse dans les Métamorphoses d’Ovide, autre jeune homme perdu par sa propre image. Dans La Peau de chagrin de Balzac (1831), un objet magique mesure aussi la vie de son possesseur et se consume avec elle."
+   ]
+  }
+ ],
+ "fiche_bac": {
+  "intro": "Le Portrait de Dorian Gray est une œuvre étrangère, lue ici en traduction : il convient bien à une lecture cursive ou à un exemple de dissertation sur le roman. Pour l’oral, apprenez précisément cinq scènes : le vœu dans l’atelier, la rupture avec Sibyl, la première altération du portrait, le meurtre de Basil et le coup de couteau final. Retenez aussi la préface, qui n’est pas un chapitre du récit mais fournit des formules utiles sur l’art et la morale.",
+  "problematiques": [
+   "Le Portrait de Dorian Gray est-il un roman moral ?",
+   "En quoi le tableau est-il un véritable personnage du roman ?",
+   "Dorian Gray est-il la victime de lord Henry ou l’auteur de sa propre perte ?",
+   "Comment le fantastique sert-il à révéler une vérité sur l’homme et sur la société ?",
+   "Peut-on faire de sa vie une œuvre d’art sans détruire celle des autres ?"
+  ],
+  "axes": [
+   {
+    "titre": "Axe 1 : le portrait, image de l’âme",
+    "arguments": [
+     "Le vœu du chapitre II sépare le corps et la conscience. Dès lors, le visage de Dorian ne dit plus rien de vrai et la toile dit tout.",
+     "Les altérations suivent les fautes : pli cruel après Sibyl, sang après Basil, air hypocrite après l’épisode de Hetty.",
+     "Détruire l’image revient à se détruire. Au chapitre XX, le narrateur l’affirme avant le geste : « il avait été la Conscience… »"
+    ]
+   },
+   {
+    "titre": "Axe 2 : un roman de l’influence",
+    "arguments": [
+     "Lord Henry agit par la parole. Ses maximes sur la tentation et la jeunesse donnent une forme aux désirs encore vagues de Dorian.",
+     "Le livre jaune prolonge la leçon pendant des années, au point que le narrateur parle d’empoisonnement.",
+     "L’élève dépasse le maître : lord Henry se contente de parler, Dorian agit. Il exerce à son tour une influence destructrice sur Adrien Singleton et Alan Campbell."
+    ]
+   },
+   {
+    "titre": "Axe 3 : l’art et la morale, un débat ouvert",
+    "arguments": [
+     "La préface sépare les deux domaines : « Un livre n’est point moral ou immoral. »",
+     "L’intrigue semble pourtant punir celui qui traite les êtres comme des objets d’art, de Sibyl jusqu’à Basil.",
+     "Wilde laisse la contradiction en place. Il fait défendre l’innocence des livres par lord Henry, le personnage le moins fiable, au moment où Dorian accuse un roman de l’avoir perdu."
+    ]
+   },
+   {
+    "titre": "Axe 4 : une satire de la haute société",
+    "arguments": [
+     "Les salons aiment les bons mots et ferment les yeux : la richesse et la beauté de Dorian suffisent à couvrir les rumeurs.",
+     "L’opposition des quartiers, Mayfair et les docks, montre un monde brillant qui se nourrit de vies pauvres, comme celles de Sibyl et de James Vane.",
+     "Au chapitre XVIII, la mort d’un inconnu pendant la chasse est d’abord un désagrément pour les invités."
+    ]
+   }
+  ],
+  "sujets": [
+   "Dissertation : un roman doit-il donner une leçon à son lecteur ? Vous répondrez en vous appuyant sur Le Portrait de Dorian Gray et sur d’autres récits.",
+   "Dissertation : le personnage de roman est-il plus intéressant lorsqu’il fait le mal ?",
+   "Dissertation : lord Henry affirme que les livres jugés immoraux montrent au monde sa propre honte. Cette idée éclaire-t-elle votre lecture du roman ?",
+   "Commentaire : la première altération du portrait, chapitre VII, de l’arrivée de Dorian chez lui à la moue de cruauté.",
+   "Question d’oral : pourquoi la dernière page ne montre-t-elle pas directement la mort de Dorian ?"
+  ],
+  "oeuvres_en_echo": [
+   "Balzac, La Peau de chagrin (1831) : Raphaël possède un talisman qui réalise ses désirs et rétrécit à chaque souhait ; comme la toile, l’objet rend visible le prix payé.",
+   "Huysmans, À rebours (1884) : Des Esseintes vit enfermé parmi les parfums, les pierres et les livres rares ; ce roman est le modèle le plus probable du livre jaune.",
+   "Stevenson, L’Étrange Cas du docteur Jekyll et de M. Hyde (1886) : un homme respectable donne à ses mauvais penchants un autre corps, dans le même Londres divisé.",
+   "Edgar Allan Poe, Le Portrait ovale (1842) : une peinture prend la vie de son modèle, alors que la toile de Basil prend son âge et ses fautes.",
+   "Goethe, Faust (1808 et 1832) : un savant s’engage envers Méphistophélès ; Dorian, lui, offre son âme sans voir personne en face de lui.",
+   "Ovide, Métamorphoses, livre III : Narcisse s’éprend de son reflet et en meurt ; lord Henry compare d’ailleurs Dorian à Narcisse dès le premier chapitre."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Pourquoi Basil refuse-t-il d’abord d’exposer le portrait ?",
+   "choix": [
+    "Il le juge raté",
+    "Il l’a déjà vendu",
+    "Il y a mis trop de lui-même",
+    "Dorian le lui interdit"
+   ],
+   "bonne": 2,
+   "explication": "Au chapitre I, il l’avoue à lord Henry. Il explique plus tard, au chapitre IX, qu’il craignait de montrer son adoration pour Dorian."
+  },
+  {
+   "q": "Que souhaite Dorian devant le tableau achevé ?",
+   "choix": [
+    "Que le portrait vieillisse à sa place",
+    "Devenir peintre à son tour",
+    "Épouser une actrice",
+    "Ne plus jamais voir lord Henry"
+   ],
+   "bonne": 0,
+   "explication": "Au chapitre II, il voudrait rester jeune pendant que la peinture vieillirait et se dit prêt à donner son âme."
+  },
+  {
+   "q": "Qui renseigne lord Henry sur la famille de Dorian ?",
+   "choix": [
+    "Lady Brandon",
+    "Lord Fermor",
+    "Mme Leaf",
+    "Basil Hallward"
+   ],
+   "bonne": 1,
+   "explication": "Au chapitre III, son oncle, lord Fermor, lui raconte la fuite de Margaret Devereux et le duel de Spa."
+  },
+  {
+   "q": "Quel nom Sibyl Vane donne-t-elle à Dorian ?",
+   "choix": [
+    "Roméo",
+    "Mylord",
+    "Adonis",
+    "Le Prince Charmant"
+   ],
+   "bonne": 3,
+   "explication": "Elle ignore son vrai nom. Ce surnom permettra à James de reconnaître Dorian dix-huit ans plus tard."
+  },
+  {
+   "q": "Pourquoi Sibyl joue-t-elle mal Juliette ?",
+   "choix": [
+    "Elle est malade",
+    "Elle a oublié son texte",
+    "L’amour réel lui fait paraître le théâtre faux",
+    "Son frère le lui a demandé"
+   ],
+   "bonne": 2,
+   "explication": "Au chapitre VII, elle explique avec joie qu’elle ne peut plus imiter une passion qu’elle éprouve vraiment."
+  },
+  {
+   "q": "Quel est le premier changement visible sur le portrait ?",
+   "choix": [
+    "Une touche de cruauté dans la bouche",
+    "Des cheveux blancs",
+    "Une tache de sang sur la main",
+    "Les yeux fermés"
+   ],
+   "bonne": 0,
+   "explication": "Dorian le remarque à l’aube, après avoir rejeté Sibyl. La tache rouge n’apparaît qu’après le meurtre de Basil."
+  },
+  {
+   "q": "Où Dorian cache-t-il le portrait ?",
+   "choix": [
+    "Dans sa loge à l’Opéra",
+    "À Selby Royal",
+    "Dans l’atelier de Basil",
+    "Dans son ancienne salle d’étude"
+   ],
+   "bonne": 3,
+   "explication": "Au chapitre X, il le fait monter tout en haut de sa maison de Londres et garde la clef."
+  },
+  {
+   "q": "Quel cadeau de lord Henry marque Dorian pendant des années ?",
+   "choix": [
+    "Un poignard",
+    "Un livre à couverture jaune",
+    "Une boîte d’opium",
+    "Un cheval"
+   ],
+   "bonne": 1,
+   "explication": "Ce roman sans titre, qui raconte la vie d’un jeune Parisien, est appelé un livre empoisonné."
+  },
+  {
+   "q": "Quand Dorian tue-t-il Basil ?",
+   "choix": [
+    "Le jour de la mort de Sibyl",
+    "Pendant la chasse à Selby",
+    "La nuit du 9 novembre, veille de ses trente-huit ans",
+    "Le soir de sa propre mort"
+   ],
+   "bonne": 2,
+   "explication": "La date est donnée au début du chapitre XII. Basil devait prendre le train de minuit pour Paris, ce qui retarde les soupçons."
+  },
+  {
+   "q": "Comment Dorian obtient-il l’aide d’Alan Campbell ?",
+   "choix": [
+    "Par le chantage",
+    "Par une grosse somme d’argent",
+    "Par la pitié",
+    "Par la menace d’un revolver"
+   ],
+   "bonne": 0,
+   "explication": "Ses supplications échouent. Il montre alors une lettre prête à partir, dont le contenu n’est jamais précisé."
+  },
+  {
+   "q": "Pourquoi James Vane laisse-t-il partir Dorian près des quais ?",
+   "choix": [
+    "Il lui pardonne",
+    "La police arrive",
+    "Dorian lui donne de l’argent",
+    "Son visage paraît trop jeune"
+   ],
+   "bonne": 3,
+   "explication": "Dorian a l’air d’avoir vingt ans. Or James cherche un homme qui a connu sa sœur dix-huit ans plus tôt."
+  },
+  {
+   "q": "Qui tue James Vane ?",
+   "choix": [
+    "Dorian Gray",
+    "Sir Geoffrey Clouston, par accident",
+    "Lord Henry Wotton",
+    "Il se suicide"
+   ],
+   "bonne": 1,
+   "explication": "Sir Geoffrey tire sur un lièvre au chapitre XVIII et atteint l’homme caché dans le fourré."
+  },
+  {
+   "q": "Que devient le portrait quand Dorian meurt ?",
+   "choix": [
+    "Il brûle",
+    "Il est déchiré",
+    "Il retrouve sa jeunesse et sa beauté",
+    "Il disparaît"
+   ],
+   "bonne": 2,
+   "explication": "Les domestiques le découvrent splendide. Le corps, au contraire, est ridé et ne peut être reconnu qu’à ses bagues."
+  },
+  {
+   "q": "À quel auteur français appartiennent les poèmes que lit Dorian le lendemain du meurtre ?",
+   "choix": [
+    "Baudelaire",
+    "Théophile Gautier",
+    "Victor Hugo",
+    "Verlaine"
+   ],
+   "bonne": 1,
+   "explication": "Au chapitre XIV, il ouvre Émaux et Camées pour ne plus penser au corps resté dans la salle d’étude."
+  }
+ ],
+ "contexte": {
+  "intro": "Le Portrait de Dorian Gray paraît à la fin du règne de Victoria. Oscar Wilde y met ses idées sur l’art, son goût du paradoxe et un sujet fantastique. Le livre a connu deux versions, un accueil hostile et un rôle inattendu dans le procès de son auteur.",
+  "auteur": [
+   "Oscar Wilde naît à Dublin le 16 octobre 1854. Son père est chirurgien, sa mère écrit des poèmes. Il étudie au Trinity College de Dublin, puis au Magdalen College d’Oxford. Il se marie avec Constance Lloyd, dont il a deux fils, Cyril et Vyvyan. En 1891, il rencontre lord Alfred Douglas. Il triomphe ensuite au théâtre avec L’Éventail de lady Windermere (1892) et L’Importance d’être Constant (1895).",
+   "En 1895, il poursuit en diffamation le marquis de Queensberry, père de Douglas, et perd. Il est à son tour jugé pour ses relations avec des hommes et condamné à deux ans de travaux forcés. Libéré le 19 mai 1897, il s’exile sous le nom de Sebastian Melmoth et publie La Ballade de la geôle de Reading. Il meurt à Paris le 30 novembre 1900, à quarante-six ans."
+  ],
+  "epoque": [
+   "Le roman se passe à Londres, dans un présent proche de celui des premiers lecteurs. L’histoire s’étend sur environ dix-huit ans. Wilde y oppose les quartiers riches, Mayfair ou Grosvenor Square, et les rues proches des docks. Les personnages vont à l’Opéra, au club, à la chasse, et craignent avant tout le scandale.",
+   "Wilde défend l’idée que l’art n’a pas à servir la morale. Il doit beaucoup à la littérature française. Dorian lit Émaux et Camées de Théophile Gautier (1852). Le livre jaune, dont le titre n’est jamais donné, fait penser à À rebours de Huysmans (1884), et Wilde a admis ce rapprochement lors de son procès."
+  ],
+  "reception": [
+   "L’éditeur américain Joseph Marshall Stoddart commande le texte en 1889. La première version, en treize chapitres, paraît en juillet 1890 dans le Lippincott’s Monthly Magazine, après des coupes faites par l’éditeur à l’insu de l’auteur. La presse britannique la juge malsaine et le libraire WHSmith retire le numéro de la vente. Wilde répond aux journaux, puis publie des aphorismes qui deviennent la préface.",
+   "Le volume sort en avril 1891 chez Ward, Lock and Co. Il compte vingt chapitres. Wilde a ajouté notamment la scène chez les Vane du chapitre V, le déjeuner du chapitre III et la vengeance de James. En 1895, des pages du roman sont citées contre lui au tribunal.",
+   "Le texte français cité ici est celui que l’éditeur Albert Savine a publié à Paris en 1895. Le traducteur n’est pas nommé sur le livre ; on attribue aujourd’hui ce travail à Eugène Tardieu et Georges Maurevert. Au cinéma, Albert Lewin adapte le roman en 1945, avec Angela Lansbury en Sibyl Vane, et Oliver Parker en 2009, avec Ben Barnes et Colin Firth."
+  ],
+  "sources": [
+   {
+    "titre": "Encyclopædia Universalis, Oscar Wilde : déclin et chute, procès, exil et mort",
+    "url": "https://www.universalis.fr/encyclopedie/oscar-wilde/5-declin-et-chute-proces-exil-et-mort/"
+   },
+   {
+    "titre": "Encyclopædia Universalis, Oscar Wilde : portrait de l’artiste en prosateur",
+    "url": "https://www.universalis.fr/encyclopedie/oscar-wilde/3-portrait-de-l-artiste-en-prosateur-des-contes-a-l-essai-et-au-roman/"
+   },
+   {
+    "titre": "Wikipédia, Oscar Wilde : biographie et œuvres",
+    "url": "https://fr.wikipedia.org/wiki/Oscar_Wilde"
+   },
+   {
+    "titre": "Wikipedia (en anglais), The Picture of Dorian Gray : versions de 1890 et 1891, réception",
+    "url": "https://en.wikipedia.org/wiki/The_Picture_of_Dorian_Gray"
+   },
+   {
+    "titre": "Wikisource, Le Portrait de Dorian Gray, édition Savine de 1895",
+    "url": "https://fr.wikisource.org/wiki/Livre:Wilde_-_Le_portrait_de_Dorian_Gray,_1895.djvu"
+   },
+   {
+    "titre": "Wikipédia, Le Portrait de Dorian Gray, film d’Albert Lewin (1945)",
+    "url": "https://fr.wikipedia.org/wiki/Le_Portrait_de_Dorian_Gray_(film,_1945)"
+   }
+  ]
+ },
+ "faq_pages": {
+  "resume": [
+   {
+    "q": "Quel est le résumé court du Portrait de Dorian Gray ?",
+    "r": "Dorian Gray, jeune homme très beau, obtient que son portrait vieillisse à sa place. Il cause la mort de l’actrice Sibyl Vane, vit dans le plaisir sans que son visage change, puis assassine le peintre Basil Hallward. En voulant détruire la toile devenue hideuse, il se tue. Le tableau redevient beau et le cadavre porte les marques de sa vie."
+   },
+   {
+    "q": "Que se passe-t-il au chapitre 1 ?",
+    "r": "Le premier chapitre se déroule dans l’atelier de Basil Hallward. Lord Henry y admire un portrait que le peintre refuse d’exposer. Basil raconte sa rencontre avec Dorian Gray et le bouleversement qu’elle a produit dans son art. Dorian lui-même n’apparaît pas encore : le domestique annonce son arrivée à la fin."
+   },
+   {
+    "q": "Que raconte le chapitre 11 ?",
+    "r": "Ce chapitre couvre de nombreuses années presque sans dialogue ni action suivie. Dorian, marqué par le livre jaune, étudie les parfums, la musique, les pierres, les broderies et les ornements religieux. Il compare son visage au portrait, sort sous un faux nom et perd des amis. C’est le chapitre le plus descriptif du roman."
+   },
+   {
+    "q": "Comment Dorian Gray meurt-il ?",
+    "r": "Il meurt d’un coup de poignard au cœur, au dernier chapitre, en frappant son portrait avec l’arme qui avait tué Basil. Personne n’assiste au geste. Les domestiques entendent un cri, entrent par le balcon et trouvent un homme vieux et ridé, reconnu à ses bagues."
+   },
+   {
+    "q": "Combien de pages fait Le Portrait de Dorian Gray ?",
+    "r": "Dans la traduction de 1895 utilisée ici, le texte représente l’équivalent de 324 pages de 250 mots. Il comprend une préface de Wilde, faite d’aphorismes, et vingt chapitres. Le nombre de pages imprimées change ensuite selon le format et la présence de notes."
+   }
+  ],
+  "personnages": [
+   {
+    "q": "Quels sont les personnages principaux du Portrait de Dorian Gray ?",
+    "r": "Trois hommes dominent le récit : Dorian Gray, le modèle ; Basil Hallward, le peintre ; lord Henry Wotton, le dandy qui influence Dorian. Il faut y ajouter Sibyl Vane, l’actrice aimée puis abandonnée, son frère James, qui veut la venger, et Alan Campbell, le chimiste contraint d’effacer le meurtre."
+   },
+   {
+    "q": "Quel âge a Dorian Gray ?",
+    "r": "Il a un peu plus de vingt ans au début et n’est pas encore majeur selon la loi de son temps, puisqu’il attend sa majorité dans moins d’un an. Il tue Basil la veille de ses trente-huit ans et meurt quelques mois plus tard, avec toujours le même visage de jeune homme."
+   },
+   {
+    "q": "Pourquoi Dorian tue-t-il Basil Hallward ?",
+    "r": "Basil vient de voir le portrait et l’appelle au repentir. Dorian sent monter une haine soudaine contre celui qui a peint la toile et connaît désormais son secret. Il le rend responsable de son malheur. Le meurtre n’est pas préparé : il saisit un couteau oublié là quelques jours plus tôt."
+   },
+   {
+    "q": "Lord Henry sait-il que Dorian est un assassin ?",
+    "r": "Non. Au chapitre XIX, Dorian lui demande ce qu’il dirait s’il avait tué Basil. Lord Henry répond que ce rôle ne lui va pas et que le crime est vulgaire. Il imagine plutôt que le peintre est tombé dans la Seine. Le grand observateur se trompe complètement sur son ami."
+   }
+  ],
+  "themes-et-analyse": [
+   {
+    "q": "Quels sont les thèmes principaux du Portrait de Dorian Gray ?",
+    "r": "Les principaux sont la beauté et la peur de vieillir, l’influence, la conscience, le rapport entre l’art et la morale, la double vie et l’hypocrisie sociale. Le théâtre, avec Sibyl, et le miroir reviennent souvent. Tous se rejoignent dans le tableau, qui montre ce que le visage de Dorian cache."
+   },
+   {
+    "q": "Quelle analyse philosophique peut-on faire du roman ?",
+    "r": "Le livre met à l’épreuve l’hédonisme, c’est-à-dire l’idée que le plaisir est le but de la vie. Lord Henry en donne la théorie, Dorian la pratique. Il découvre qu’il a cherché le plaisir sans trouver le bonheur. Le roman interroge aussi l’identité : sommes-nous notre visage, nos actes ou notre conscience ?"
+   },
+   {
+    "q": "Quelle citation du Portrait de Dorian Gray retenir ?",
+    "r": "La plus utile pour comprendre l’intrigue est le vœu de Dorian : « si c’était moi qui toujours devais rester jeune, et si cette peinture pouvait vieillir ». Pour l’influence de lord Henry, retenez : « Le seul moyen de se débarrasser d’une tentation est d’y céder. » Les deux phrases viennent du chapitre II."
+   },
+   {
+    "q": "Le Portrait de Dorian Gray est-il un roman fantastique ?",
+    "r": "Oui, par son sujet : un tableau change et vieillit sans cause connue. Mais Wilde garde un cadre réaliste, avec des dîners, des domestiques et des adresses précises. Le surnaturel tient dans une seule pièce fermée. Le livre est aussi un roman philosophique et une satire de la haute société."
+   },
+   {
+    "q": "À quoi sert la préface du Portrait de Dorian Gray ?",
+    "r": "Wilde l’a ajoutée après les attaques contre la première version. C’est une suite de courtes affirmations sur l’artiste, le critique et la beauté. Elle ne raconte rien et ne fait pas partie de l’intrigue. Elle demande que l’on juge un livre sur la qualité de son écriture, non sur sa vertu."
+   }
+  ]
+ }
+}

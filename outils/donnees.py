@@ -16,12 +16,12 @@ MOTS_PAGE, MOTS_MIN_LECTURE, MOTS_MIN_ECOUTE = 250, 230, 150
 # Durées réelles des livres audio (minutes), relevées sur les mp3 publiés (voir index.html / commits).
 AUDIO_MIN = {149: 53, 535: 123, 312: 114, 487: 156, 73: 56, 811: 57, 544: 122, 809: 54, 418: 52, 469: 73, 334: 82, 5: 53, 46: 21, 822: 57, 80: 36, 646: 41, 359: 51, 341: 38, 365: 170, 616: 50, 607: 65, 316: 62, 367: 59, 310: 79, 528: 89, 606: 60, 478: 58, 292: 40}
 SECTION_SEULE = {316: "Discours de la servitude volontaire", 521: "Boule de Suif"}  # 316 : + introduction, Mémoire de 1562, lettre
-# Volumes dont le PDF est incomplet, doublé ou trop mêlé : aucun chiffre publié (relevé à la main le 29/12/2026).
-SANS_CHIFFRES = {27: "volume en double et chapitres manquants (XL à LV, XCVIII, XCIX)", 29: "chants V à VIII seulement, édition scolaire grec-français",
-                 68: "s'arrête à la fin du tome III", 45: "tome III seul", 34: "chapitres I à XVI seulement (premier fichier de deux)",
-                 619: "texte ancien et traduction en plusieurs versions", 333: "Maximes répétées dans plusieurs états, suivies d'autres textes"}
+# Volumes dont le fichier ne permet pas une mesure fiable : aucun chiffre publié (relevé à la main le 29/12/2026).
+SANS_CHIFFRES = {i: "mesure non fiable" for i in (27, 29, 34, 45, 68, 333, 619)}
 # L'œuvre est suivie d'autres textes dans un fichier sans chapitres : on s'arrête à ce repère.
 FIN_OEUVRE = {101: r"ARS[EÈ]NE GUILLOT\s+2", 145: r"CHAPITRE PRÉLIMINAIRE\s+QUI RESUME"}
+# L'œuvre est précédée d'un texte du traducteur dans la même section : on commence à ce repère.
+DEBUT_OEUVRE = {367: r"Je ne sais,? Athéniens"}
 # Première section sans titre qui est bien l'œuvre (et non une préface d'éditeur) : on la compte.
 DEBUT_COMPTE = {206, 243, 244, 254, 279, 303, 401, 447, 462, 507, 508, 525, 552, 572, 656, 657, 668, 671, 672, 675, 683, 685, 742, 744, 785, 807, 810, 811}
 EXCLUS = re.compile(r"^(\(début\)|notes?\b|note de l|préface de l.éditeur|introduction\b|avant-propos de l|notice|"
@@ -59,10 +59,17 @@ def _cle(s):
 
 def corps(d):
     i = d.get("id")
+    if i in TEXTE_PROPRE:
+        parts = re.split(r"^=== (.+?) ===$", open(os.path.join(ROOT, "seo", "sources", "oeuvres", f"{i}.txt"), encoding="utf-8").read(), flags=re.M)
+        return [{"titre": parts[k], "texte": parts[k + 1], "page": k} for k in range(1, len(parts), 2)]
     if i in FIN_OEUVRE:
         c = d["chapitres"][-1]; m = re.search(FIN_OEUVRE[i], c["texte"])
         if not m: raise SystemExit(f"donnees.py : repère de fin introuvable pour {i}")
         return [{**c, "texte": c["texte"][:m.start()]}]
+    if i in DEBUT_OEUVRE:
+        c = d["chapitres"][0]; m = re.search(DEBUT_OEUVRE[i], c["texte"])
+        if not m: raise SystemExit(f"donnees.py : repère de début introuvable pour {i}")
+        return [{**c, "texte": c["texte"][m.start():]}]
     ch = [c for c in d["chapitres"] if not EXCLUS.match(c["titre"].strip()) or (i in DEBUT_COMPTE and c["titre"].startswith("(début)"))]
     if not ch or sum(len(c["texte"]) for c in ch) < 0.3 * len(d["texte"]): ch = d["chapitres"]
     # Volumes qui contiennent l'œuvre + d'autres textes : on ne compte que l'œuvre (liste vérifiée à la main).

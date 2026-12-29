@@ -20,7 +20,10 @@ OUT = os.path.join(ROOT, "livres")
 STOP_NOMS = {"Dieu", "Roi", "Monsieur", "Madame", "Mademoiselle", "Mon", "Ma", "Ciel", "Mort", "Ange", "Chœur", "Seigneur",
              "Sire", "Messieurs", "Mesdames", "Votre", "Notre", "Son", "Sa", "Ses", "Oui", "Non", "Ah", "Oh", "Eh", "Hélas",
              "Christ", "Jésus", "Amour", "Nature", "Monseigneur", "Altesse", "Majesté", "Excellence", "Saint", "Sainte",
-             "Mme", "Mlle", "Mmes", "Mlles", "The", "And", "Mr", "Mrs", "God", "Lord", "Sir", "Chapitre", "Chapter", "Livre", "Acte", "Scène", "Fin", "Note"}
+             "Mme", "Mlle", "Mmes", "Mlles", "The", "And", "Mr", "Mrs", "God", "Lord", "Sir", "Chapitre", "Chapter", "Livre", "Acte", "Scène", "Fin", "Note",
+             "Vous", "Nous", "Moi", "Toi", "Lui", "Elle", "Elles", "Eux", "Ils", "Mais", "Que", "Qui", "Quoi", "Pour", "Les", "Des", "Une", "Est",
+             "Tout", "Tous", "Bien", "Bon", "Vos", "Ton", "Voir", "Page", "Haut", "Père", "Fils", "Loi", "Etat", "État", "États", "Van", "New", "Rien",
+             "Puis", "Alors", "Ainsi", "Jamais", "Quand", "Voilà", "Voici", "Comment", "Pourquoi", "Allons", "Voyons", "Midi"}
 
 def load_data():
     f = os.path.join(ROOT, "seo", "donnees.json")
@@ -67,6 +70,15 @@ FICTION = {"Roman", "Classiques", "Drame", "Aventure", "Historique", "Comédie",
            "Contes", "Science-fiction", "Thriller", "Jeunesse", "Contemporain", "Famille", "Humour", "Erotique", "Fantasy",
            "Horreur", "Dystopie", "Anticipation"}
 
+def chapitres_reels(b, d, c):
+    """Nombre de chapitres à annoncer : (nombre, vrai). Avec une fiche validée, on compte les chapitres qu'elle résume un par un ;
+    si l'œuvre n'est pas découpée en chapitres (pièces, lettres, entretiens), on n'annonce rien."""
+    ch = (c or {}).get("chapitres")
+    if not ch: return d["chapitres"], False
+    corps = [x["titre"] for x in ch if not re.match(r"(préface|avant-propos|notice|introduction|épître|dédicace|au lecteur)", x["titre"], re.I)]
+    if corps and all(re.search(r"\bchapitre (\d+|[ivxlc]+|premier)\b", t, re.I) for t in corps): return len(corps), True
+    return 0, False
+
 def facts(b, d, pct, contenu):
     rows = [("Auteur", E(b["author"])), ("Catégorie", E(b["category"]))]
     if contenu.get("date"): rows.append(("Date", E(contenu["date"])))
@@ -77,7 +89,8 @@ def facts(b, d, pct, contenu):
                  ("Temps de lecture", f'{duree(d["lecture_min"])} à 230 mots/min')]
         if b["audio"]: rows.append(("Livre audio", (f'{duree(d["ecoute_min"])}' if d.get("ecoute_reelle") else "disponible") + " sur PROMET"))
         else: rows.append(("Temps d’écoute estimé", f'{duree(d["ecoute_min"])} (lecture à voix haute, 150 mots/min)'))
-        if d["chapitres"] > 1: rows.append(("Sections dans notre édition", str(d["chapitres"])))
+        n_ch, vrai = chapitres_reels(b, d, contenu)
+        if n_ch > 1: rows.append(("Chapitres" if vrai else "Sections dans notre édition", str(n_ch)))
         if d["indice"] == "Kandel-Moles" and pct is not None:
             rows.append(("Lisibilité", f'{d["lisibilite"]}/100 (Kandel-Moles, {d["niveau"]}) — plus ' + (f'facile à lire que {pct} %' if pct >= 50 else f'difficile à lire que {100 - pct} %') + ' des œuvres françaises du catalogue'))
         rows.append(("Phrases", f'{nb(d["mots_par_phrase"])} mots par phrase en moyenne'))
@@ -171,7 +184,7 @@ def voisins(books, data):
         out[i] = res
     return out
 
-def faq_hub(b, d, subs, pct=None):
+def faq_hub(b, d, subs, pct=None, contenu=None):
     t, a = b["title"], b["author"]
     qa = []
     if d:
@@ -183,7 +196,10 @@ def faq_hub(b, d, subs, pct=None):
                    + (f", soit {round(d['lecture_min'] / 30)} séances de 30 minutes." if d["lecture_min"] > 60 else ".")))
         r = difficulte(b, d, pct)
         if r: qa.append((f"Le texte {de_titre(t)} est-il difficile à lire ?", r))
-        if d["chapitres"] > 1:
+        n_ch, vrai = chapitres_reels(b, d, contenu)
+        if vrai and n_ch > 1:
+            qa.append((f"Combien de chapitres compte {t} ?", f"L’œuvre compte {n_ch} chapitres. Notre page « résumé par chapitre » les résume un par un, dans l’ordre du texte."))
+        elif n_ch > 1:
             qa.append((f"Combien de chapitres compte {t} ?", f"Notre édition {de_titre(t)} est découpée en {d['chapitres']} sections (chapitres, parties, actes ou textes selon l’œuvre)."))
     qa.append((f"Où lire {t} en ligne ?",
                f"Sur PROMET, dans le navigateur, sur mobile comme sur ordinateur. "
@@ -231,7 +247,7 @@ def hub(b, data, pct, cats, auths, cat_slug, auth_slug, contenus, textes, reg):
               "readBy": {"@type": "Person", "name": "Voix de synthèse Éditions Promet"}, "publisher": {"@id": ORG_ID}}
         if d.get("ecoute_reelle"): ab["duration"] = iso_duree(d["ecoute_min"])
         book["workExample"] = ab
-    qa = faq_hub(b, d, subs, pct.get(b["id"]))
+    qa = faq_hub(b, d, subs, pct.get(b["id"]), c)
     faq = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": x}} for q, x in qa]}
     cr = [("Accueil", SITE + "/"), ("Tous les livres", SITE + "/livres/index.html"),

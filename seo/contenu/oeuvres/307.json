@@ -1,0 +1,959 @@
+{
+ "id": 307,
+ "titre_court": "Au Bonheur des Dames",
+ "genre": "roman naturaliste",
+ "date": "1883",
+ "reponse_directe": "Au Bonheur des Dames, roman d’Émile Zola publié en 1883, raconte l’essor d’un grand magasin parisien à travers Denise Baudu, une vendeuse venue de Valognes. Elle voit les petits commerçants se ruiner, dont son propre oncle, tandis que le directeur, Octave Mouret, s’éprend d’elle. Longtemps, elle le repousse ; à la fin, elle accepte de l’épouser.",
+ "resume_court": "Orpheline de vingt ans, chargée de deux frères, Denise débute dans un rayon de confections où tout le monde se moque d’elle. Humiliée, renvoyée, puis rappelée, elle devient seconde et enfin première. Pendant ce temps, le magasin avale les maisons voisines, et les boutiques du quartier ferment une à une. Mouret, qui tire sa fortune du désir des femmes, se heurte à la seule qui lui dise non. Le soir où la recette dépasse le million, il lui demande sa main.",
+ "resume": [
+  "Un matin d’octobre, Denise Baudu, vingt ans, arrive de Valognes avec ses frères Jean et Pépé. Leurs parents sont morts, et ils comptent sur l’oncle Baudu, drapier rue de la Michodière. Mais sa boutique, le Vieil Elbeuf, se vide de ses clients : juste en face, le Bonheur des Dames attire tout le quartier. Baudu ne peut embaucher sa nièce. Malgré la colère de la famille contre ce concurrent, Denise se présente au grand magasin. Octave Mouret, son directeur, veuf et séducteur, la fait engager aux confections.",
+  "Mouret a une théorie : vendre bon marché, renouveler sans cesse les marchandises et séduire la femme. Chez sa maîtresse, Henriette Desforges, il expose ce système au baron Hartmann, dont la banque possède les terrains qu’il convoite. Le succès de la première grande vente d’hiver décide le financier. Denise, elle, découvre la dureté du métier : treize heures debout, des collègues jalouses, presque aucun gain. Pauline, vendeuse à la lingerie, et le timide Deloche sont ses seuls amis. L’été venu, la direction renvoie des commis en masse. L’inspecteur Jouve, que Denise a repoussé, se venge par un rapport, et elle est chassée.",
+  "Elle loge alors chez Bourras, vieux fabricant de parapluies qui refuse de céder sa maison à Mouret, et connaît la faim. Elle travaille ensuite chez Robineau, ancien vendeur du Bonheur devenu marchand de soie, que la guerre des prix épuise. Denise plaint les petits commerçants, mais comprend la logique des grands magasins. Mouret la rencontre aux Tuileries, lui présente des excuses et l’invite à revenir. Chez les Baudu, tout se dégrade : Geneviève se meurt de voir son fiancé, le commis Colomban, amoureux de Clara, une vendeuse d’en face.",
+  "Denise rentre au Bonheur des Dames en février, peu avant l’inauguration des nouveaux bâtiments de fer et de verre. Mme Desforges, jalouse, tente de l’humilier devant les rayons. Le soir même, Mouret nomme la jeune fille seconde et lui laisse voir son désir. Au mois d’août, pendant l’inventaire, il se déclare et lui offre une fortune. Denise l’aime, mais elle refuse d’être une maîtresse parmi d’autres. Mme Desforges les réunit chez elle pour les confondre ; Mouret prend le parti de Denise et rompt. Henriette soutient alors un magasin rival, fondé par Bouthemont, un chef de rayon congédié.",
+  "Dès lors, Mouret souffre au milieu de ses millions. Denise, devenue première, use de son influence pour améliorer le sort des employés : moins de renvois, une caisse de secours, des cours, une bibliothèque. Autour du magasin, les catastrophes s’enchaînent. Colomban s’enfuit, Geneviève meurt, puis sa mère. Robineau, ruiné, se jette sous un omnibus et survit avec une jambe cassée. La maison de Bourras est abattue. Baudu, seul, finira dans une maison de retraite. Denise pleure ces victimes, mais juge le mouvement impossible à arrêter.",
+  "En février, le Bonheur des Dames inaugure sa façade monumentale par une exposition de blanc. Le magasin rival vient de brûler. Mme de Boves, cliente noble et sans argent, est prise en train de voler des dentelles. Lasse des commérages, Denise a donné sa démission et doit partir le lendemain pour Valognes. Le soir, le caissier Lhomme pose sur le bureau de Mouret plus d’un million de francs, la recette d’une seule journée. Mouret y prête à peine attention. Il demande à Denise de l’épouser. Elle refuse, au nom de ses frères et de sa réputation. Il croit qu’elle aime un autre homme et lui dit de partir ; elle se jette alors à son cou et avoue que c’est lui qu’elle aime. Elle passera un mois dans son pays, puis il ira la chercher."
+ ],
+ "chapitres": [
+  {
+   "titre": "Chapitre 1 — Denise devant les vitrines",
+   "resume": "Un matin d’octobre, Denise Baudu, vingt ans, débarque de Valognes avec ses frères Jean, seize ans, et Pépé, cinq ans. Orphelins et en deuil, ils cherchent leur oncle Baudu, drapier rue de la Michodière, mais les étalages du Bonheur des Dames les arrêtent net. En face, le Vieil Elbeuf est noir, humide et vide. Baudu avait promis une place un an plus tôt ; faute de clients, il ne peut plus la donner. Il conduit sa nièce chez Vinçard, marchand de soie, qui vient d’embaucher. Robineau, second au Bonheur, signale alors un poste aux confections. Au dîner, la famille raconte avec rage l’ascension d’Octave Mouret et la mort de sa femme, Mme Hédouin, tombée dans le chantier. Le récit produit l’effet inverse : sous la pluie, fascinée par le magasin illuminé, Denise décide de s’y présenter le lendemain.",
+   "citation": "Dans la grande ville, noire et muette sous la pluie, dans ce Paris qu’elle ignorait, il flambait comme un phare, il semblait à lui seul la lumière et la vie de la cité."
+  },
+  {
+   "titre": "Chapitre 2 — L’inspection de Mouret et l’entretien d’embauche",
+   "resume": "Dès sept heures et demie, Denise attend devant la porte, aussi timide qu’un grand garçon blême, Henri Deloche, venu lui aussi se présenter. Le récit la quitte pour suivre Octave Mouret et son associé Bourdoncle dans leur tournée du matin : réception des marchandises, expéditions, caisses, rayons. Mouret a mis tout son capital dans la vente d’hiver du lundi suivant. Il veut céder presque à perte une soie, le Paris-Bonheur, pour attirer les femmes, et il intéresse les vendeurs aux ventes afin de les faire lutter entre eux. Bourdoncle le prévient qu’une femme vengera les autres. Denise, égarée, est guidée par le vendeur Hutin, qui se moque d’elle dans son dos. Aux confections, Mme Aurélie l’interroge ; Bourdoncle la juge trop laide, mais un rire la transfigure et Mouret la trouve jolie. On lui écrira.",
+   "citation": "Elles se vengeront… Il y en aura une qui vengera les autres, c’est fatal."
+  },
+  {
+   "titre": "Chapitre 3 — Le thé chez Mme Desforges",
+   "resume": "Le samedi, Henriette Desforges, maîtresse de Mouret, reçoit ses amies face aux Tuileries. Le lecteur découvre les futures clientes : Mme Marty, qui ruine son mari professeur, la prudente Mme Bourdelais, Mme Guibal qui regarde sans acheter, la comtesse de Boves, toujours à court d’argent, et sa fille Blanche. Mouret retrouve un camarade de collège, Paul de Vallagnosc, brillant élève devenu petit employé désabusé, et lui oppose sa joie d’agir. Surtout, il rencontre le baron Hartmann, directeur du Crédit Immobilier, dont il veut obtenir les terrains de la future rue du Dix-Décembre. Pour le convaincre, il expose son système : renouveler vite le capital, vendre bon marché, séduire la femme. Entouré de ces dames grisées par des dentelles, il fait sa meilleure démonstration. Le baron promet d’accepter si la vente du lundi réussit.",
+   "citation": "Ayez donc les femmes, dit-il tout bas au baron, en riant d’un rire hardi, vous vendrez le monde !"
+  },
+  {
+   "titre": "Chapitre 4 — La grande vente d’hiver, premier jour de Denise",
+   "resume": "Le lundi 10 octobre, la vente s’ouvre sous un décor de tapis d’Orient. Le matin, les rayons restent presque vides et Mouret croit un instant à la défaite. L’après-midi, la foule s’écrase autour du Paris-Bonheur. Le chapitre suit les clientes, puis les vendeurs : Hutin et Favier se disputent chaque franc de commission. Pour Denise, qui débute, la journée est cruelle. Clara lui vole son tour, Mme Aurélie la condamne à replier les vêtements, puis on lui fait porter un manteau comme à un mannequin. Mme Desforges se moque de sa robe trop large, Mouret de ses cheveux mal peignés. Seule Pauline Cugnot, de la lingerie, lui tend la main. Le soir, Lhomme monte la recette, plus de quatre-vingt mille francs, un record. Mouret triomphe au milieu des étoffes en désordre ; Denise, dans sa chambre, sanglote de fatigue.",
+   "citation": "Une honte la prenait, d’être ainsi changée en une machine qu’on examinait et dont on plaisantait librement."
+  },
+  {
+   "titre": "Chapitre 5 — La misère en robe de soie et le dimanche à Joinville",
+   "resume": "Denise tient bon malgré les treize heures debout, les souliers trop lourds et l’hostilité de ses collègues, qui lui enlèvent les bonnes ventes. Sans salaire fixe pendant des mois, elle doit payer la pension de Pépé et les frasques de Jean. Pauline devient son amie et lui conseille de prendre un amant ; Denise refuse. Elle découvre que Colomban, fiancé de Geneviève, brûle pour Clara. En mai, exclue de la partie organisée par Mme Aurélie, elle suit Pauline et son ami Baugé à Joinville. Elle y voit Hutin parader avec une chanteuse et comprend, trop tard, ce qu’elle éprouvait pour lui. Deloche, né près de Valognes, lui avoue son amour ; elle ne lui promet que l’amitié. Rentrée à minuit, elle traverse le magasin obscur et croise Mouret, qui la croit pourvue d’un amant et s’en trouve piqué.",
+   "citation": "C’était pour elle une misère noire, la misère en robe de soie."
+  },
+  {
+   "titre": "Chapitre 6 — Les renvois de l’été : « Passez à la caisse ! »",
+   "resume": "En juillet et en août, le magasin se vide et la direction congédie un tiers des commis au moindre prétexte. Aux confections, on raconte que Denise cache un enfant et fréquente un ouvrier ; il s’agit de Pépé et de Jean. Pour aider ce dernier, elle coud la nuit des nœuds de cravate que lui a procurés Robineau. À la soie, Hutin monte les vendeurs contre ce même Robineau, dont il veut la place. Le chapitre descend aussi au réfectoire, cave étouffante où l’on sert une nourriture infecte. L’inspecteur Jouve y surprend Denise seule et tente de l’embrasser ; elle le repousse. Peu après, il la voit s’enfuir du sous-sol avec Jean et se venge par un rapport. Bourdoncle la renvoie sans consulter Mouret. Robineau est congédié le même soir. Mouret s’emporte, puis cède : son trouble devient visible.",
+   "citation": "L’usine chômait, on supprimait le pain aux ouvriers ; et cela passait dans le branle indifférent de la machine"
+  },
+  {
+   "titre": "Chapitre 7 — Denise dans le camp du petit commerce",
+   "resume": "Renvoyée avec vingt-cinq francs, Denise loue une chambre misérable chez Bourras, contre le mur du magasin, et reprend Pépé. Elle ne trouve pas de travail, se prive de pain, repousse les hommes qui la suivent. Bourras, bougon et généreux, lui invente des travaux de couture. En janvier, elle entre chez Robineau, qui a acheté le fonds de Vinçard. Celui-ci vend une soie deux sous de moins que le Paris-Bonheur ; Mouret réplique, et la guerre des prix descend jusqu’à cinq francs, ruineuse pour le plus faible. À table, Denise ose défendre les grands magasins, qu’elle juge logiques. Mouret acquiert l’hôtel Duvillard, puis la maison même de Bourras, qui refuse pourtant de partir. En juillet, il croise Denise aux Tuileries, s’excuse et lui propose de revenir. Le soir, Baudu se réconcilie avec elle.",
+   "citation": "Elle était secrètement pour les grands magasins, dans son amour instinctif de la logique et de la vie."
+  },
+  {
+   "titre": "Chapitre 8 — Les Baudu au bord de la ruine",
+   "resume": "Réconciliée avec son oncle, Denise dîne au Vieil Elbeuf, plus sombre que jamais. En face, le Bonheur des Dames réalise quarante millions par an, compte mille employés et s’agrandit jour et nuit sous des lampes électriques. Baudu refuse de rien changer, mais les faillites se multiplient autour de lui. En décembre, il vend à perte sa maison de Rambouillet aux Lhomme. Geneviève dépérit : elle sait que Colomban aime Clara. Baudu, qui voudrait qu’on lui force la main, repousse encore le mariage ; Colomban en est soulagé. Denise, devenue une charge pour les Robineau, accepte de rentrer chez Mouret avec mille francs d’appointements. Apprenant par Deloche que celui-ci aurait eu Clara pour maîtresse, elle est bouleversée et le crie à Colomban, sans voir que Geneviève écoute. Une des dernières clientes, Mme Bourdelais, passe en face.",
+   "citation": "N’allait-elle pas remettre la main à la machine qui écrasait le pauvre monde ?"
+  },
+  {
+   "titre": "Chapitre 9 — La cathédrale du commerce moderne",
+   "resume": "Le lundi 14 mars, le Bonheur des Dames inaugure ses nouveaux magasins de fer et de verre. Mouret a tout prévu pour tenir la femme : ascenseurs, buffet gratuit, ballons rouges pour les enfants, articles que l’on peut rendre. Deux jours plus tôt, il a même dispersé les rayons pour que les clientes s’y perdent. Mme Marty, venue pour un lacet, repart ruinée ; Mme de Boves manque de voler une dentelle. Mme Desforges, qui sait Mouret infidèle, cherche sa rivale et croit la trouver en Denise, rentrée en février. Elle lui fait traverser tout le magasin comme à une servante, sans lui arracher une plainte. Le soir, Mouret nomme Denise seconde du rayon. Devant l’or de la recette, plus de cinq cent quatre-vingt mille francs, il l’invite à y puiser. Elle comprend qu’il la désire et se retire.",
+   "citation": "C’était la cathédrale du commerce moderne solide et légère, faite pour un peuple de clientes."
+  },
+  {
+   "titre": "Chapitre 10 — L’inventaire et le refus de Denise",
+   "resume": "Le premier dimanche d’août, le magasin ferme ses portes pour l’inventaire. Denise, qui boite encore après une entorse, reçoit une lettre de Mouret : il l’invite à dîner le soir même, et chacun sait ce que cela signifie. Bouleversée, elle comprend qu’elle l’aime depuis le premier jour. Pauline lui conseille d’accepter, la nouvelle fait le tour des rayons, et Deloche jette son verre de vin au visage de Favier qui salit la jeune fille. L’après-midi, Mme Aurélie s’arrange pour laisser Denise seule avec le patron dans la salle de l’échantillonnage, et Jouve ferme la porte. Mouret avoue son amour, offre une fortune, supplie. Denise refuse : elle ne veut ni être une passade, ni partager avec Mme Desforges. Le soir, on annonce quatre-vingts millions d’affaires, mais le patron, debout au-dessus de ses richesses, ne voit que Denise qui s’en va.",
+   "citation": "D’un regard désespéré, il suivait Denise, et quand elle eut passé la porte, il n’y eut plus rien, la maison devint noire."
+  },
+  {
+   "titre": "Chapitre 11 — Le piège de Mme Desforges",
+   "resume": "Mme Desforges veut surprendre le secret de Mouret. Elle fait venir Denise pour retoucher un manteau, la laisse attendre debout dans l’antichambre pendant que ses amis prennent le thé, puis appelle Mouret dans son cabinet. À genoux presque, les épingles à la main, la jeune fille supporte les ordres et les vexations de sa rivale, qui finit par l’insulter. Mouret prend alors les mains de Denise, la renvoie avec douceur et avoue à Henriette que c’est elle qu’il aime. Entre-temps, le baron Hartmann s’est laissé presque convaincre de financer une façade monumentale rue du Dix-Décembre, et il a prévenu Mouret que les femmes prendraient leur revanche. Bouthemont, congédié à cause des soies invendues, décide d’ouvrir un magasin rival, les Quatre Saisons, avec l’appui d’Henriette.",
+   "citation": "Alors, c’est cette fille que vous aimez ?"
+  },
+  {
+   "titre": "Chapitre 12 — Le règne de Denise",
+   "resume": "Le 25 septembre, Mouret pose la première pierre de sa nouvelle façade, mais son triomphe ne le console pas. À chacune de ses tournées, au milieu des caisses pleines et des services parfaitement réglés, il se heurte au même refus. Bourdoncle attise sa jalousie, et Hutin fait surprendre Denise en train de parler du pays avec Deloche, qui lui baise la main. Mouret l’accuse, puis la supplie ; elle jure qu’elle est honnête, avoue qu’elle aime quelqu’un, mais tait le nom. Le lendemain, elle est nommée première au rayon des costumes pour enfants. Elle inspire alors de vraies réformes : congés à la place des renvois, caisse de secours, cours du soir, bibliothèque. Elle sauve aussi la place de Pauline, enceinte, et lui confie son secret : l’homme qu’elle aime est Mouret.",
+   "citation": "Cependant, elle n’avait pas voulu ces choses, elle s’était simplement présentée, sans calcul, avec l’unique charme de la douceur."
+  },
+  {
+   "titre": "Chapitre 13 — La mort de Geneviève et la ruine du quartier",
+   "resume": "Un matin de novembre, Denise est appelée au chevet de sa cousine. Abandonnée par Colomban, parti rejoindre Clara, Geneviève s’éteint le lendemain. Tous les boutiquiers ruinés suivent son convoi, qui passe et repasse devant le grand magasin. Mouret se défend devant Denise : il fait la besogne de son époque. Elle passe une nuit de cauchemars et finit par admettre que le progrès exige des victimes. Les coups se succèdent : Robineau, en faillite, se jette sous un omnibus et se casse une jambe ; Mme Baudu meurt en janvier, les yeux fixés sur le magasin d’en face ; la maison de Bourras, saisie pour cinq cents francs, s’écroule sous la pioche. Le vieil homme refuse toute aide. Baudu, seul dans sa boutique vide, ne peut accepter la place d’inspecteur que sa nièce lui propose.",
+   "citation": "Cette petite, c’est le quartier qu’on enterre…"
+  },
+  {
+   "titre": "Chapitre 14 — L’exposition de blanc et la demande en mariage",
+   "resume": "Un lundi de février, la foule se presse devant la façade toute neuve de la rue du Dix-Décembre. À l’intérieur, une gigantesque exposition de blanc éblouit les clientes. Denise a donné sa démission et doit partir le lendemain pour Valognes ; les commis parient sur un mariage. Au rayon des dentelles, Mme de Boves est surprise en train de voler et doit signer des aveux, au grand désespoir de son gendre Vallagnosc. Deloche est renvoyé. Du haut de l’escalier, Mouret contemple son peuple de clientes, puis cède d’un coup à ce qu’il combattait depuis des mois. Le soir, Lhomme dépose sur son bureau une recette qui dépasse le million. Mouret ne la regarde pas : il demande la main de Denise. Elle refuse encore, puis, quand il lui dit de rejoindre celui qu’elle aime, se jette à son cou et avoue que c’est lui.",
+   "citation": "Oh ! monsieur Mouret, c’est vous que j’aime !"
+  }
+ ],
+ "personnages_intro": "Zola répartit ses personnages entre trois lieux : le grand magasin et son armée de vendeurs, les vieilles boutiques de la rue de la Michodière, les salons où se croisent les clientes. Denise est la seule à passer de l’un à l’autre. Presque tous se définissent par leur rapport au Bonheur des Dames : ils en vivent, ils y dépensent ou ils en meurent.",
+ "personnages": [
+  {
+   "nom": "Denise Baudu",
+   "role": "vendeuse, puis première au Bonheur des Dames ; héroïne du roman",
+   "description": "Fille d’un teinturier de Valognes, elle a vingt ans au premier chapitre et sert déjà de mère à Jean et à Pépé. Chétive, mal coiffée, elle passe pour laide jusqu’au moment où elle sourit. Au magasin, elle subit les moqueries, la fatigue, la faim, puis le renvoi. Elle ne se plaint pas et ne cède à personne, ni à Jouve ni à Mouret. Sa force tient à la douceur et au raisonnement : elle défend le commerce moderne devant ses victimes, et les employés devant leur patron. Nommée seconde, puis première des costumes pour enfants, elle obtient des réformes. Elle aime Mouret, le cache longtemps et ne l’avoue qu’au dernier chapitre.",
+   "citation": "car sa nature même était dans cette douceur invincible",
+   "citation_source": "chapitre 5, narrateur"
+  },
+  {
+   "nom": "Octave Mouret",
+   "role": "directeur du Bonheur des Dames",
+   "description": "Venu du Midi, ancien élève du collège de Plassans, il doit le magasin à son mariage avec Mme Hédouin, morte peu après. Beau, gai, audacieux, il risque à chaque saison tout son capital. Il multiplie la réclame, les rendus, les ballons rouges, les étalages violents. Il traite les femmes comme une clientèle à conquérir, y compris dans sa vie privée : Mme Desforges lui sert à atteindre le baron Hartmann. Le refus de Denise dérègle ce mécanisme. Il devient jaloux, injuste, pleure dans son bureau, puis renonce à sa règle de ne jamais se remarier. Zola en fait un poète de l’action autant qu’un exploiteur.",
+   "citation": "Mouret avait l’unique passion de vaincre la femme.",
+   "citation_source": "chapitre 9, narrateur"
+  },
+  {
+   "nom": "Bourdoncle",
+   "role": "associé de Mouret, chargé de la surveillance générale",
+   "description": "Fils d’un fermier du Limousin, il est l’un des six intéressés de la maison. Froid, ponctuel, il méprise les femmes et vit de leurs achats sans aucun plaisir. Il exécute les renvois de l’été, montre à la main. Dès le chapitre 2, il annonce à Mouret que l’une d’elles vengera toutes les autres, et reconnaît bientôt Denise dans ce rôle. Il la fait espionner, puis s’incline devant sa puissance. Au dernier chapitre, il pousse même au mariage, en espérant prendre la place d’un patron affaibli. Mouret devine le calcul et le menace de renvoi.",
+   "citation": "Passez à la caisse !",
+   "citation_source": "chapitre 6, Bourdoncle"
+  },
+  {
+   "nom": "Henriette Desforges",
+   "role": "veuve, maîtresse de Mouret",
+   "description": "Elle avoue vingt-neuf ans et en a trente-cinq. Son salon, face aux Tuileries, réunit les clientes et le baron Hartmann, son ancien protecteur. Mouret la fréquente surtout pour approcher le banquier, ce qu’elle finit par comprendre. Jalouse d’une rivale inconnue, elle traîne Denise de rayon en rayon, puis la convoque chez elle pour un manteau à retoucher. L’épreuve se retourne contre elle, puisque Mouret y avoue son amour pour la vendeuse. Elle se venge en finançant Bouthemont, dont le magasin brûle trois semaines après l’ouverture. Au dernier chapitre, elle revient pourtant acheter au Bonheur des Dames.",
+   "citation": "Oh ! je me vengerai, murmura-t-elle, je me vengerai, s’il se conduit mal !",
+   "citation_source": "chapitre 11, Mme Desforges"
+  },
+  {
+   "nom": "Le baron Hartmann",
+   "role": "directeur du Crédit Immobilier",
+   "description": "Ce financier d’une soixantaine d’années, à la grosse tête alsacienne, possède par sa banque les terrains de la future rue du Dix-Décembre. Il écoute Mouret avec scepticisme, puis avec admiration, car l’ancien séducteur reconnaît un confrère. Il finance les agrandissements et la façade. C’est aussi lui qui formule l’avertissement le plus net : la femme exploitée reprendra ce qu’on lui a pris. Son goût du jeu le conduit à soutenir en même temps le magasin concurrent. Il devine avant tout le monde l’amour de Mouret pour Denise.",
+   "citation": "Elles ont toujours le dernier mot…",
+   "citation_source": "chapitre 11, le baron Hartmann"
+  },
+  {
+   "nom": "Baudu",
+   "role": "oncle de Denise, drapier au Vieil Elbeuf",
+   "description": "Gros homme à cheveux blancs et à face jaune, il représente le commerce d’autrefois : peu de choix, une réputation, des prix élevés. Il prédit pendant des années la chute de Mouret et refuse de changer quoi que ce soit à sa boutique. Il vend sa maison de campagne, hypothèque l’immeuble, repousse le mariage de sa fille par orgueil. Après la mort de Geneviève, il s’accuse d’aveuglement. Quand Denise lui propose une place d’inspecteur chez son vainqueur, il ne se fâche même plus. Il finit dans une maison de retraite.",
+   "citation": "L’art n’était pas de vendre beaucoup, mais de vendre cher.",
+   "citation_source": "chapitre 1, pensée de Baudu"
+  },
+  {
+   "nom": "Mme Baudu",
+   "role": "épouse de Baudu, tante de Denise",
+   "description": "Élisabeth Baudu est une femme pâle, minée par l’anémie, installée derrière la caisse du Vieil Elbeuf. Elle parle peu, mais voit plus clair que son mari : c’est elle qui comprend que le retard du mariage tuera leur fille. Après l’enterrement de Geneviève, elle s’affaiblit de jour en jour. En janvier, elle demande qu’on ouvre les fenêtres de sa chambre et meurt en regardant le Bonheur des Dames, les yeux grands ouverts. Sa vie s’éteint en même temps que la boutique.",
+   "citation": "Notre fille en mourra.",
+   "citation_source": "chapitre 8, Mme Baudu"
+  },
+  {
+   "nom": "Geneviève Baudu",
+   "role": "fille des Baudu, fiancée de Colomban",
+   "description": "Elle a grandi dans l’ombre de la boutique, et sa pâleur s’oppose à de lourds cheveux noirs qui semblent lui prendre sa vie. Promise depuis trois ans au premier commis, elle attend un mariage que son père retarde sans cesse. Elle sait que Colomban regarde les vendeuses d’en face et n’en dit rien à ses parents. Lorsqu’il disparaît, elle se laisse mourir. Son enterrement rassemble tous les boutiquiers ruinés, et chacun voit dans son cercueil celui du quartier. Elle pardonne à Colomban avant de mourir.",
+   "citation": "Vous voyez bien, je ne suis plus une femme… Ce serait mal, de le vouloir encore.",
+   "citation_source": "chapitre 13, Geneviève"
+  },
+  {
+   "nom": "Colomban",
+   "role": "premier commis du Vieil Elbeuf",
+   "description": "Fils d’un vétérinaire de Rambouillet, il travaille depuis dix ans dans la maison et doit recevoir à la fois la fille et le commerce, comme Baudu avant lui. Il joue l’employé modèle et critique le Bonheur des Dames à table, tout en guettant Clara derrière les vitres. Denise lui dit la vérité sur cette femme sans réussir à le détourner d’elle. Il finit par découcher, puis envoie une lettre d’adieu à son patron. Clara se lasse aussitôt de lui et lui ferme sa porte.",
+   "citation": "Une sale boutique !…",
+   "citation_source": "chapitre 8, Colomban"
+  },
+  {
+   "nom": "Jean et Pépé",
+   "role": "frères de Denise",
+   "description": "Jean a seize ans au début, un beau visage et un apprentissage d’ivoirier. Ses aventures amoureuses coûtent cher à sa sœur, à qui il vient soutirer quelques francs jusque dans le magasin ; ses visites font croire que Denise a un amant. Il se marie à la fin avec Thérèse, nièce d’un pâtissier. Pépé, cinq ans, muet et câlin, est placé chez Mme Gras, puis au collège. C’est en voyant Denise s’occuper de ses deux grands frères que Mouret flanche et lui donne rendez-vous dans son cabinet.",
+   "citation": "Ce sont ses frères… Ce sont ses frères…",
+   "citation_source": "chapitre 14, vendeurs sur le passage de Denise"
+  },
+  {
+   "nom": "Bourras",
+   "role": "fabricant de parapluies et de cannes",
+   "description": "Ce grand vieillard chevelu, à la tête de prophète, sculpte des manches de parapluie dans une masure collée au grand magasin. Bourru et généreux, il nourrit Denise et Pépé quand ils n’ont plus rien. Il refuse de vendre son bail, même pour cent mille francs. Mouret rachète la maison, puis ses dettes, et l’expulse pour cinq cents francs. Bourras regarde tomber ses murs, rejette toute aumône et disparaît au coin de la place Gaillon. Zola lui donne les répliques les plus fières du camp des vaincus.",
+   "citation": "L’art est fichu, entendez-vous !…",
+   "citation_source": "chapitre 7, Bourras"
+  },
+  {
+   "nom": "Robineau",
+   "role": "second à la soie, puis marchand à son compte",
+   "description": "Vendeur au Bonheur des Dames, il recommande à Denise de s’y présenter. Hutin, qui veut sa place, le fait renvoyer. Avec les soixante mille francs de sa femme, il achète le fonds de Vinçard et, poussé par le fabricant lyonnais Gaujean, défie Mouret sur le prix de la soie. Il emploie Denise quelques mois. Quand la faillite devient certaine, il se jette sous un omnibus et s’en tire avec une jambe cassée. Sa femme, enceinte, l’accueille sans un reproche. Il a compris trop tard qu’il se battait seul.",
+   "citation": "Non, voyez-vous, Gaujean, c’est la fin d’un monde.",
+   "citation_source": "chapitre 13, Robineau"
+  },
+  {
+   "nom": "Mme Aurélie Lhomme",
+   "role": "première aux confections",
+   "description": "Majestueuse, serrée dans la soie noire, elle dirige les vendeuses avec un masque d’empereur romain. Elle laisse d’abord persécuter Denise, puis la flatte dès que Mouret s’intéresse à elle, au point d’organiser leur tête-à-tête pendant l’inventaire. Son mari et son fils travaillent aussi dans la maison, ce qui a détruit leur vie de famille. Les vols de son fils Albert l’humilient. À la fin, elle compte sur la protection de Denise pour garder sa place. Bourdoncle la juge déjà trop vieille pour la vente.",
+   "citation": "en général qui a une responsabilité dans la victoire et la défaite",
+   "citation_source": "chapitre 4, narrateur"
+  },
+  {
+   "nom": "Lhomme et Albert",
+   "role": "caissier principal du magasin et son fils",
+   "description": "Lhomme a perdu le bras droit sous un omnibus. Timide devant sa femme, il porte chaque soir la recette dans le bureau de Mouret, et ce fardeau grossit d’un chapitre à l’autre : quatre-vingt mille francs, puis plus de cinq cent mille, puis un million. Il joue du cor malgré son infirmité ; Denise lui permet de créer l’orchestre du personnel. Albert, caissier lui aussi, fait la noce et couvre des vols avec Mignot. Il est renvoyé au chapitre 12.",
+   "citation": "Un million, deux cent quarante-sept francs, quatre-vingt-quinze centimes !",
+   "citation_source": "chapitre 14, Lhomme"
+  },
+  {
+   "nom": "Clara Prunaire",
+   "role": "vendeuse aux confections",
+   "description": "Grande rousse à tête de cheval, coquette et paresseuse, elle vole les ventes de Denise et lance les rumeurs les plus sales. Mouret la prend un temps pour maîtresse, sans attachement. Par jeu, et pour faire souffrir sa rivale, elle attire Colomban chez elle, puis s’en débarrasse, ce qui précipite la mort de Geneviève. Denise, qui pardonne à tout le monde, ne lui pardonne pas cela. Clara disparaît du magasin un mois avant la fin. Nul ne sait au juste ce qu’elle est devenue.",
+   "citation": "Vous savez, mon amoureux d’en face…",
+   "citation_source": "chapitre 12, Clara"
+  },
+  {
+   "nom": "Marguerite Vadon",
+   "role": "vendeuse, puis seconde aux confections",
+   "description": "Sa famille, qui tient un commerce de toiles à Grenoble, l’a envoyée à Paris pour cacher la naissance d’un enfant. Elle participe aux moqueries des premiers mois, puis se range du côté de Denise dont elle admire les refus. Elle devient seconde quand Denise passe première. Au dernier chapitre, elle s’apprête à rentrer à Grenoble pour y prendre la direction du magasin familial et épouser son cousin. Son air dégoûté ne la quitte pas, mais elle reste l’une des rares à approuver ouvertement la conduite de son ancienne camarade.",
+   "citation": "Vous avez bien raison. L’estime de soi avant tout, n’est-ce pas ?…",
+   "citation_source": "chapitre 14, Marguerite"
+  },
+  {
+   "nom": "Pauline Cugnot et Baugé",
+   "role": "vendeuse à la lingerie ; vendeur, d’abord au Bon Marché",
+   "description": "Fille de meuniers de Chartres, Pauline est la première à encourager Denise. Gaie et pratique, elle lui prête de l’argent, l’emmène à Joinville et lui conseille sans malice de prendre un amant, puis de céder à Mouret. Elle épouse Baugé, un géant doux qui la rejoint au Bonheur des Dames. Enceinte, elle risque d’être renvoyée, car la direction supporte mal les mères au comptoir ; Denise obtient qu’on la garde. À la fin, elle a un bébé et rêve du poste de seconde.",
+   "citation": "Laissez donc, vous serez notre reine à toutes, quand vous voudrez.",
+   "citation_source": "chapitre 12, Pauline"
+  },
+  {
+   "nom": "Henri Deloche",
+   "role": "vendeur aux dentelles",
+   "description": "Blême, dégingandé, toujours affamé, il se présente au magasin le même jour que Denise. Il vient de Briquebec, tout près de Valognes, et le pays natal nourrit leurs conversations. Il l’aime sans espoir depuis Joinville et accepte de n’être qu’un ami. Il la défend maladroitement, jusqu’à jeter son verre de vin au visage de Favier. Comme il se laisse voler, on le renvoie le jour de l’exposition de blanc. Il refuse que Denise intervienne et s’efface. De tous les employés, il est celui que la machine rejette avec le plus d’indifférence.",
+   "citation": "Battu là-bas, battu à Paris, battu partout.",
+   "citation_source": "chapitre 12, Deloche"
+  },
+  {
+   "nom": "Hutin et Favier",
+   "role": "vendeurs à la soie",
+   "description": "Hutin, fils d’un cafetier d’Yvetot, est souple, flatteur et dévoré d’ambition. Il se montre poli avec Denise le premier jour, ce qui suffit à la troubler, puis se vante faussement de l’avoir eue. Il élimine Robineau, puis Bouthemont, et devient chef du comptoir. Favier, maigre, froid et bilieux, le regarde faire et applique la même méthode contre lui. À la fin, Hutin est condamné et Favier va prendre sa place : la mécanique de la concurrence dévore ceux qui s’en servent.",
+   "citation": "Si elle vient ici, je l’entortille, il me faut cent sous !",
+   "citation_source": "chapitre 4, Hutin"
+  },
+  {
+   "nom": "Bouthemont",
+   "role": "chef du rayon de la soie, puis fondateur des Quatre Saisons",
+   "description": "Ce Gascon jovial, à la barbe noire, est l’un des meilleurs acheteurs de Paris. Il devient le confident de Mouret et de Mme Desforges. Un stock trop important de soies de fantaisie, exploité par Hutin, entraîne son renvoi. Il ouvre alors près de l’Opéra les Quatre Saisons, avec l’appui d’Henriette et l’argent du baron. Il a l’idée de faire bénir ses magasins par le curé de la Madeleine, et Mouret enrage de ne pas l’avoir eue. Un incendie les détruit en une nuit.",
+   "citation": "Je viens de trouver mon enseigne : Aux Quatre Saisons, et je me plante près de l’Opéra !",
+   "citation_source": "chapitre 11, Bouthemont"
+  },
+  {
+   "nom": "Paul de Vallagnosc",
+   "role": "ami de collège de Mouret, employé de ministère",
+   "description": "Premier de sa classe à Plassans, bardé de diplômes, il gagne trois mille francs dans un bureau et proclame que rien ne vaut la peine d’agir. Il sert de contraire à Mouret, cancre devenu conquérant. Leurs conversations opposent le pessimisme à la passion de créer. Il épouse sans enthousiasme Blanche de Boves. Quand sa belle-mère est arrêtée pour vol, sa philosophie s’écroule : il pleure et parle d’honneur bafoué. Mouret s’amuse alors à lui rappeler ses anciennes maximes sur l’indifférence, sans parvenir à le consoler.",
+   "citation": "Tiens ! cria naïvement Vallagnosc, quand ça se passe chez les autres !",
+   "citation_source": "chapitre 14, Vallagnosc"
+  },
+  {
+   "nom": "Mme de Boves",
+   "role": "comtesse, cliente du Bonheur des Dames",
+   "description": "Femme superbe d’une quarantaine d’années, elle est l’épouse d’un inspecteur général des haras qui dépense son argent avec Mme Guibal. Trop pauvre pour acheter, elle palpe les dentelles et rêve. Au chapitre 9, elle manque de voler une pièce de point d’Alençon ; au chapitre 14, Jouve la prend avec quatorze mille francs de dentelles sur elle. Elle doit signer ses aveux, puis sort au bras de son gendre en prétendant qu’on lui a présenté des excuses. Zola décrit son vol comme une maladie du désir.",
+   "citation": "Ils m’ont fait des excuses. Vraiment, ces méprises sont épouvantables.",
+   "citation_source": "chapitre 14, Mme de Boves"
+  },
+  {
+   "nom": "Mme Marty",
+   "role": "cliente dépensière",
+   "description": "Elle entre pour un lacet et ressort chargée de cravates, d’ombrelles et de meubles. Son honnêteté conjugale est parfaite, mais elle ne résiste à aucun chiffon et entraîne sa fille Valentine dans sa fièvre. Son mari, professeur au lycée Bonaparte, multiplie les leçons pour payer. Il manque de perdre son poste, puis la raison : au dernier chapitre, il croit posséder des mines d’or, pendant qu’elle achète encore. C’est un oncle, installé chez elle, qui fournit désormais l’argent. Elle représente la cliente idéale selon Mouret, celle qui prend tout.",
+   "citation": "On la connaissait pour sa rage de dépense, sans force devant la tentation",
+   "citation_source": "chapitre 3, narrateur"
+  },
+  {
+   "nom": "Mme Bourdelais et Mme Guibal",
+   "role": "clientes",
+   "description": "Ces deux habituées du salon Desforges savent mieux que les autres se défendre du magasin. Mme Bourdelais, femme d’un sous-chef aux Finances et mère de trois enfants, ne vise que les bonnes affaires ; pourtant, les ballons rouges et les costumes d’enfants finissent par l’entraîner. Mme Guibal, épouse d’un avocat, se promène sans acheter, ou achète pour rendre le lendemain. Elle est la maîtresse de M. de Boves et l’intime de sa femme. À elles deux, elles montrent que la prudence elle-même a ses limites.",
+   "citation": "allant droit aux occasions",
+   "citation_source": "chapitre 3, à propos de Mme Bourdelais"
+  },
+  {
+   "nom": "L’inspecteur Jouve",
+   "role": "surveillant du magasin, ancien capitaine",
+   "description": "Décoré, majestueux, cravaté de blanc, il incarne la respectabilité de la maison et guette les fautes des vendeurs comme les vols des clientes. Au réfectoire, il tente d’embrasser Denise ; repoussé, il la dénonce et provoque son renvoi. Quand elle revient en faveur, il se courbe devant elle et la surveille mollement pour le compte de Bourdoncle. C’est lui qui ferme la porte pendant la déclaration de Mouret, et lui encore qui arrête Mme de Boves. Il change de camp selon le vent.",
+   "citation": "Madame, veuillez me suivre.",
+   "citation_source": "chapitre 14, Jouve"
+  },
+  {
+   "nom": "Mlle de Fontenailles et Joseph",
+   "role": "marquise ruinée devenue employée ; garçon de magasin",
+   "description": "Issue d’une famille noble du Poitou, ruinée, Mlle de Fontenailles gagne trois francs par jour à coller des échantillons, grâce à une recommandation de Mme Desforges. Joseph, garçon de magasin, l’aime en silence. Mouret les marie, ce que les dames du monde prennent pour une insulte. Au dernier chapitre, elle porte une blouse noire et suit les vendeuses pour transporter les articles. Son histoire montre l’aristocratie absorbée, elle aussi, par le commerce. Denise est l’une des rares à la traiter avec pitié.",
+   "citation": "Voyez ce qu’il a fait de cette malheureuse… N’est-ce pas blessant ? une marquise !",
+   "citation_source": "chapitre 14, Mme Desforges"
+  },
+  {
+   "nom": "Mme Hédouin",
+   "role": "première femme de Mouret, morte avant le début du récit",
+   "description": "Caroline Hédouin a apporté le magasin à Mouret en l’épousant, puis elle est morte des suites d’une chute dans le chantier des agrandissements. Le quartier raconte que son sang porte bonheur à la maison. Son portrait, dans le bureau du directeur, assiste à toutes les grandes scènes. Au chapitre 12, Denise prononce sans le savoir une de ses phrases, et Mouret croit retrouver la morte. Le tableau sourit encore au-dessus de la demande en mariage. Cette absente relie le passé du magasin à son avenir.",
+   "citation": "Le portrait de Mme Hédouin souriait toujours, de ses lèvres peintes",
+   "citation_source": "chapitre 14, narrateur"
+  }
+ ],
+ "analyse_intro": "Deux histoires avancent ensemble : un magasin grandit, une femme résiste. Trois grandes ventes rythment la première, au chapitre 4, au chapitre 9 et au chapitre 14 ; trois refus de Denise rythment la seconde. Zola les noue dans la dernière page, où la plus forte recette et la demande en mariage tombent le même soir, sur le même bureau.",
+ "themes": [
+  {
+   "titre": "Pourquoi Zola compare-t-il le grand magasin à une machine ?",
+   "texte": [
+    "L’image naît dès le premier chapitre, dans le regard de Denise : l’étalage lui semble vibrer sous une pression intérieure. Elle ne quittera plus le roman. La machine chauffe quand la foule arrive, ralentit pendant la morte-saison, broie ceux qui se trouvent pris dans ses engrenages. Le vocabulaire est celui de l’usine et du chemin de fer. Il fait comprendre un fait économique : dans un grand magasin, l’individu compte moins que le mouvement d’ensemble, et les marchandises doivent circuler sans s’arrêter, de la glissoire du sous-sol aux voitures de livraison.",
+    "La métaphore a une valeur morale. Une machine n’a pas de haine : elle écrase sans le savoir, comme lorsque le convoi de Geneviève passe devant les vitrines. Elle explique aussi la position de Denise, grain de mil sous la meule au chapitre 6, puis âme du colosse au chapitre 12. La jeune femme ne casse pas l’engin, elle demande qu’on l’entretienne mieux, au nom même de son rendement. À côté de la machine, Zola emploie d’autres images, l’ogre, le monstre, la cathédrale. Toutes disent la même démesure, tantôt effrayante, tantôt admirable."
+   ],
+   "citations": [
+    "Alors, Denise eut la sensation d’une machine, fonctionnant à haute pression",
+    "Tous n’étaient plus que des rouages, se trouvaient emportés par le branle de la machine",
+    "Quand on veut une machine solide, on emploie du bon fer"
+   ],
+   "citations_refs": [
+    "chapitre 1, narrateur",
+    "chapitre 5, narrateur",
+    "chapitre 12, pensée de Denise"
+   ]
+  },
+  {
+   "titre": "Comment Mouret exploite-t-il le désir des clientes ?",
+   "texte": [
+    "Au chapitre 3, Mouret explique son système au baron Hartmann. Les capitaux qui tournent vite, les prix marqués, les bénéfices réduits n’ont qu’un but : attirer les femmes et les faire acheter plus qu’elles ne voulaient. Le roman vérifie ensuite la théorie sur des cas précis. Mme Marty cède à tout, Mme Bourdelais succombe par ses enfants, Mme Guibal profite des rendus, Mme de Boves vole. Mouret va jusqu’à déplacer les rayons deux jours avant l’inauguration du chapitre 9, pour que les clientes traversent tout le bâtiment et rencontrent des tentations imprévues.",
+    "Cette séduction ressemble à une liaison amoureuse. Les étoffes se touchent comme une peau, la foule sort de la vente avec la fatigue d’un plaisir coupable. Le magasin prend aussi la place de l’église : on parle d’autel, de tabernacle, de dévotes. Zola montre donc une domination, mais une domination qui flatte. Les clientes se sentent reines alors qu’elles sont, dit la dernière vente, un troupeau dont le patron tire sa fortune. Vallagnosc trouve ces tentations cruelles ; Mouret répond par des chiffres et par des plaisanteries."
+   ],
+   "citations": [
+    "Ayez donc les femmes, dit-il tout bas au baron, en riant d’un rire hardi, vous vendrez le monde !",
+    "Il la voulait reine dans sa maison, il lui avait bâti ce temple, pour l’y tenir à sa merci.",
+    "Sa création apportait une religion nouvelle"
+   ],
+   "citations_refs": [
+    "chapitre 3, Mouret",
+    "chapitre 9, narrateur",
+    "chapitre 14, narrateur"
+   ]
+  },
+  {
+   "titre": "Pourquoi les petits commerçants sont-ils condamnés ?",
+   "texte": [
+    "Baudu, Bourras et Robineau perdent tous les trois, mais pas de la même façon. Baudu attend que la mode passe : il ne change ni ses prix ni sa vitrine, et sa boutique devient une cave. Bourras se bat par fierté d’artisan, au nom du travail bien fait, et refuse des sommes qui le sauveraient. Robineau, plus jeune, tente d’employer les armes de l’adversaire ; il baisse ses prix, mais il n’a ni les capitaux ni les volumes de Mouret. Aucune des trois attitudes ne suffit, ce qui donne à cette défaite l’allure d’une loi.",
+    "Zola ne ridiculise pas ces vaincus. Il leur consacre les pages les plus sombres du livre : l’agonie de Geneviève, le suicide manqué de Robineau, la mort de Mme Baudu face aux vitrines, l’écroulement de la masure. L’enterrement du chapitre 13 réunit Bédoré, Vanpouille, Deslignières, Piot et Rivoire, tous ruinés ou près de l’être. Le quartier entier suit son propre corbillard. En face, un drap d’affiches recouvre bientôt le Vieil Elbeuf : la publicité efface jusqu’au souvenir du drapier."
+   ],
+   "citations": [
+    "Cette petite, c’est le quartier qu’on enterre…",
+    "Et il défendait sa boutique comme une fille honnête défend sa vertu",
+    "Nos maisons croulent déjà, voisin"
+   ],
+   "citations_refs": [
+    "chapitre 13, Bourras",
+    "chapitre 7, à propos de Bourras",
+    "chapitre 7, Baudu"
+   ]
+  },
+  {
+   "titre": "Quelle vie les vendeurs mènent-ils au Bonheur des Dames ?",
+   "texte": [
+    "Les employés mangent, dorment et vieillissent dans la maison. Denise occupe une chambre glacée sous les toits, porte une robe de soie qui ne lui appartient pas et piétine treize heures par jour dans de gros souliers qui lui meurtrissent les pieds. Son gain dépend de la guelte, c’est-à-dire du pourcentage sur les ventes, si bien que chacun guette le client du voisin. Au réfectoire du chapitre 6, on sert de la raie avariée. En été, un regard ou un retard suffit pour entendre l’ordre de passer à la caisse, qui signifie le renvoi immédiat.",
+    "Zola observe aussi un groupe social mal défini, ni ouvrier ni bourgeois. Les vendeurs copient les manières des clients, apprennent l’anglais, fondent des clubs, mais restent sans protection. La concurrence les dresse les uns contre les autres : Hutin fait chasser Robineau, puis Bouthemont ; Favier le guette à son tour. Les réformes du chapitre 12 adoucissent ce régime. Elles viennent de Denise, qui a connu la faim, et Mouret les accepte parce qu’elles servent la réputation et la solidité de l’entreprise."
+   ],
+   "citations": [
+    "C’était pour elle une misère noire, la misère en robe de soie.",
+    "L’usine chômait, on supprimait le pain aux ouvriers",
+    "Il lâchait les passions, mettait les forces en présence, laissait les gros manger les petits, et s’engraissait de cette bataille des intérêts."
+   ],
+   "citations_refs": [
+    "chapitre 5, narrateur",
+    "chapitre 6, narrateur",
+    "chapitre 2, à propos de Mouret"
+   ]
+  },
+  {
+   "titre": "En quoi Denise venge-t-elle les autres femmes ?",
+   "texte": [
+    "La vengeance est annoncée trois fois avant de se produire. Bourdoncle la prédit au chapitre 2, Mme Desforges la laisse entrevoir au chapitre 3 en parlant de l’agneau qui finit par manger le loup, le baron Hartmann y revient au chapitre 11. Mouret en rit : la femme qui le prendra n’est pas née. Le lecteur attend donc une séductrice, une Mme Desforges plus habile. C’est une petite vendeuse mal peignée qui l’emporte, et sans le vouloir. Elle ne calcule rien ; elle refuse d’être achetée. Mouret, habitué à payer, ne dispose plus d’aucune arme. Ses tournées du chapitre 12 énumèrent des richesses devenues inutiles, scandées par le même mot, non.",
+    "Ce triomphe reste ambigu. Denise humilie le séducteur, obtient le mariage et protège les employés. Mais elle ne renverse pas le système : elle en prend la tête aux côtés du patron, et les clientes continuent d’y laisser leur argent. Pour les autres, Bourdoncle ou Pauline, ses refus ressemblent d’ailleurs à une tactique. Zola insiste au contraire sur sa sincérité. Selon lui, elle résiste moins par vertu que par besoin d’une vie tranquille, et c’est ce naturel qui désarme Mouret."
+   ],
+   "citations": [
+    "Elles se vengeront… Il y en aura une qui vengera les autres, c’est fatal.",
+    "car elle vous tirera plus de sang et d’argent que vous ne lui en aurez sucé",
+    "La femme qui me prendra n’est pas née, mon cher !"
+   ],
+   "citations_refs": [
+    "chapitre 2, Bourdoncle",
+    "chapitre 11, le baron Hartmann",
+    "chapitre 9, Mouret"
+   ]
+  },
+  {
+   "titre": "Le roman est-il favorable au progrès ?",
+   "texte": [
+    "Mouret parle au nom de l’avenir : un magasin comme le sien était inévitable, un autre l’aurait bâti à sa place. Denise lui donne raison, même quand elle pleure. Le grand magasin fait baisser les prix, attire la lumière dans des rues humides, ouvre des métiers. Dans la nuit d’insomnie du chapitre 13, elle compare cette lutte à la nature, où les fauvettes mangent les araignées et les araignées les mouches. Zola applique ici au commerce l’idée d’une lutte pour l’existence, et le mot revient plusieurs fois sous sa plume.",
+    "L’approbation n’efface pas le coût. Le roman compte ses morts et laisse à Bourras une réplique terrible sur ceux qui font la charité aux gens qu’ils assassinent. Baudu ne peut pas entrer chez son vainqueur, et Denise reconnaît que sa proposition était cruelle. Le livre avance donc sur deux jambes : l’enthousiasme pour une énergie qui transforme Paris, la pitié pour ceux qu’elle écrase. Les réformes sociales de Denise tentent de réconcilier les deux, sans rendre la vie aux victimes."
+   ],
+   "citations": [
+    "il fallait ce fumier de misères à la santé du Paris de demain",
+    "Elle était secrètement pour les grands magasins, dans son amour instinctif de la logique et de la vie.",
+    "ce serait trop commode, de faire la charité aux gens qu’on assassine !"
+   ],
+   "citations_refs": [
+    "chapitre 13, pensée de Denise",
+    "chapitre 7, narrateur",
+    "chapitre 13, Bourras"
+   ]
+  },
+  {
+   "titre": "Comment Zola décrit-il les étalages et les foules ?",
+   "texte": [
+    "Les descriptions fonctionnent par accumulation. Zola énumère les tissus, les couleurs, les chiffres, puis transforme la liste en paysage. Au chapitre 4, le blanc répandu à terre devient de la neige, les cartons forment une barricade. Au chapitre 14, une seule couleur remplit plusieurs pages : toiles, soies et dentelles composent des glaciers, une chapelle, une chambre nuptiale. Le romancier compare lui-même cet étalage à une fugue. Sa phrase imite la musique, avec des reprises du mot blanc et des membres de plus en plus longs.",
+    "Rien n’est décoratif. Chaque description passe par un regard : Denise éblouie dans la rue, les dames qui étouffent dans la cohue, Mouret en haut de son escalier. Chacune prépare un événement. La tente de soieries, présentée comme un grand lit blanc qui attend une princesse, annonce le mariage plusieurs heures avant la demande. Le style associe ainsi la précision du reporter, avec le nombre des employés et le montant exact des recettes, et une imagination qui grossit tout jusqu’au mythe."
+   ],
+   "citations": [
+    "Rien que du blanc, et jamais le même blanc",
+    "C’était la cathédrale du commerce moderne solide et légère, faite pour un peuple de clientes.",
+    "N’ayez donc pas peur, aveuglez-le…"
+   ],
+   "citations_refs": [
+    "chapitre 14, narrateur",
+    "chapitre 9, narrateur",
+    "chapitre 2, Mouret"
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "texte": "il flambait comme un phare, il semblait à lui seul la lumière et la vie de la cité",
+   "chapitre": "Chapitre 1, narrateur",
+   "contexte": "Le soir de son arrivée, Denise regarde le magasin illuminé sous la pluie, alors que la boutique de son oncle est noire. La comparaison avec un phare explique sa décision : elle s’y présentera, malgré tout ce que la famille vient d’en dire."
+  },
+  {
+   "texte": "Elles se vengeront… Il y en aura une qui vengera les autres, c’est fatal.",
+   "chapitre": "Chapitre 2, Bourdoncle",
+   "contexte": "Pendant la tournée du matin, Bourdoncle met en garde Mouret, qui vient de parler des femmes avec désinvolture. La prédiction pose l’enjeu amoureux du roman le jour même où Denise se présente à l’embauche."
+  },
+  {
+   "texte": "Mais pourquoi cherchez-vous à ménager l’oeil ? dit-il. N’ayez donc pas peur, aveuglez-le…",
+   "chapitre": "Chapitre 2, Mouret",
+   "contexte": "Hutin compose un étalage de soies aux tons fondus. Mouret défait tout et jette côte à côte le rouge, le vert et le jaune. En quelques mots, il définit un art de vendre fondé sur le choc et non sur le bon goût."
+  },
+  {
+   "texte": "Ayez donc les femmes, dit-il tout bas au baron, en riant d’un rire hardi, vous vendrez le monde !",
+   "chapitre": "Chapitre 3, Mouret",
+   "contexte": "Dans le petit salon de Mme Desforges, Mouret répond au baron Hartmann, qui doutait de trouver assez de clientèle. Il lui désigne les dames occupées à manier des dentelles : la preuve de son système se trouve sous leurs yeux."
+  },
+  {
+   "texte": "Vous vendez bon marché pour vendre beaucoup, et vous vendez beaucoup pour vendre bon marché…",
+   "chapitre": "Chapitre 3, le baron Hartmann",
+   "contexte": "Le banquier résume à sa manière l’explication de Mouret. La phrase tourne en rond, comme les capitaux que le magasin réinvestit sans cesse. C’est la définition la plus simple du nouveau commerce."
+  },
+  {
+   "texte": "Une honte la prenait, d’être ainsi changée en une machine qu’on examinait et dont on plaisantait librement.",
+   "chapitre": "Chapitre 4, narrateur",
+   "contexte": "Denise sert de mannequin pour que Mme Marty juge un manteau. Mme Desforges et Mouret se moquent d’elle comme si elle n’entendait pas. L’image de la machine, réservée au magasin, s’applique ici à une personne."
+  },
+  {
+   "texte": "C’était pour elle une misère noire, la misère en robe de soie.",
+   "chapitre": "Chapitre 5, narrateur",
+   "contexte": "L’uniforme de soie donne aux vendeuses l’air de dames, alors que Denise n’a pas de quoi remplacer ses gros souliers par des bottines. L’alliance de mots résume la condition des employées : le luxe pour le public, le manque pour elles."
+  },
+  {
+   "texte": "il lui semblait être un grain de mil sous une meule puissante",
+   "chapitre": "Chapitre 6, à propos de Denise",
+   "contexte": "Au moment des renvois de l’été, Denise se sent à la merci d’un caprice de la direction. La meule la broiera en effet quelques pages plus loin. La même image reviendra au chapitre 12, quand elle mesurera le chemin parcouru."
+  },
+  {
+   "texte": "Elle était secrètement pour les grands magasins, dans son amour instinctif de la logique et de la vie.",
+   "chapitre": "Chapitre 7, narrateur",
+   "contexte": "Denise travaille alors chez Robineau, concurrent de Mouret, et vit avec les victimes du Bonheur des Dames. Sa raison la porte pourtant vers l’adversaire. Ce partage entre le cœur et la logique la suit jusqu’à la fin."
+  },
+  {
+   "texte": "C’était la cathédrale du commerce moderne solide et légère, faite pour un peuple de clientes.",
+   "chapitre": "Chapitre 9, narrateur",
+   "contexte": "Le jour de l’inauguration, Mouret contemple ses galeries de fer et de verre. L’image religieuse n’est pas gratuite : le magasin devient un lieu de culte, avec ses fidèles, ses fêtes et ses rites."
+  },
+  {
+   "texte": "Je n’ai peur de rien, monsieur… On fait seulement ce qu’on veut faire, n’est-ce pas ? Moi je ne veux pas, voilà tout !",
+   "chapitre": "Chapitre 10, Denise",
+   "contexte": "Mouret vient de lui demander pourquoi elle évite son dîner. Seule avec lui dans la salle des échantillons, Denise répond en souriant. Le directeur découvre une volonté que ni l’argent ni la crainte ne font plier."
+  },
+  {
+   "texte": "Agir, créer, se battre contre les faits, les vaincre ou être vaincu par eux, toute la joie et toute la santé humaines sont là !",
+   "chapitre": "Chapitre 11, Mouret",
+   "contexte": "Mouret vient de rompre avec Mme Desforges et souffre du refus de Denise. À Vallagnosc, qui trouve toute peine inutile, il oppose sa confiance dans l’action. Même malheureux, il préfère la passion à l’ennui."
+  },
+  {
+   "texte": "On doit toujours croire les femmes honnêtes, monsieur. Il y en a beaucoup qui le sont, je vous assure.",
+   "chapitre": "Chapitre 12, Denise",
+   "contexte": "Après une scène de jalousie, Denise se défend sans colère, les yeux levés vers le portrait de Mme Hédouin. Mouret croit entendre sa femme morte. Denise prend, à cet instant, la place de la première épouse."
+  },
+  {
+   "texte": "toute révolution voulait des martyrs, on ne marchait en avant que sur des morts",
+   "chapitre": "Chapitre 13, pensée de Denise",
+   "contexte": "Au lendemain de l’enterrement de Geneviève, Denise cherche un sens à tant de ruines. Elle compare la transformation du commerce à une révolution. La formule ne console pas ; elle constate le prix du changement."
+  },
+  {
+   "texte": "Rien que du blanc, et jamais le même blanc, tous les blancs, s’enlevant les uns sur les autres, s’opposant, se complétant, arrivant à l’éclat même de la lumière.",
+   "chapitre": "Chapitre 14, narrateur",
+   "contexte": "L’exposition finale repose sur une seule couleur. Zola en détaille les nuances comme un peintre ou un musicien, et prépare l’idée de noces : le magasin s’habille en mariée avant que Mouret ne se décide."
+  },
+  {
+   "texte": "Oh ! monsieur Mouret, c’est vous que j’aime !",
+   "chapitre": "Chapitre 14, Denise",
+   "contexte": "Mouret, persuadé qu’elle en aime un autre, vient de lui dire de partir. L’aveu qu’elle retient depuis des chapitres lui échappe alors. Il transforme un départ en mariage et clôt l’intrigue amoureuse en une réplique."
+  }
+ ],
+ "explications": [
+  {
+   "slug": "incipit-denise-devant-le-magasin",
+   "titre": "Incipit : Denise découvre le Bonheur des Dames (chapitre 1)",
+   "extrait": "Denise était venue à pied de la gare Saint-Lazare, où un train de Cherbourg l’avait débarquée avec ses deux frères, après une nuit passée sur la dure banquette d’un wagon de troisième classe.\nElle tenait par la main Pépé, et Jean la suivait, tous les trois brisés du voyage, effarés et perdus, au milieu du vaste Paris, le nez levé sur les maisons, demandant à chaque carrefour la rue de la Michodière, dans laquelle leur oncle Baudu demeurait.\nMais, comme elle débouchait enfin sur la place Gaillon, la jeune fille s’arrêta net de surprise.\n— Oh ! dit-elle, regarde un peu, Jean !\nEt ils restèrent plantés, serrés les uns contre les autres, tout en noir, achevant les vieux vêtements du deuil de leur père.\nElle, chétive pour ses vingt ans, l’air pauvre, portait un léger paquet ; tandis que, de l’autre côté, le petit frère, âgé de cinq ans, se pendait à son bras, et que, derrière son épaule, le grand frère, dont les seize ans superbes florissaient, était debout, les mains ballantes.\n— Ah bien ! reprit-elle après un silence, en voilà un magasin !\nC’était, à l’encoignure de la rue de la Michodière et de la rue Neuve-Saint-Augustin, un magasin de nouveautés dont les étalages éclataient en notes vives, dans la douce et pâle journée d’octobre.\nHuit heures sonnaient à Saint-Roch, il n’y avait sur les trottoirs que le Paris matinal, les employés filant à leurs bureaux et les ménagères courant les boutiques.\nDevant la porte, deux commis, montés sur une échelle double, finissaient de pendre des lainages, tandis que, dans une vitrine […], un autre commis, agenouillé et le dos tourné, plissait délicatement une pièce de soie bleue.\nLe magasin, vide encore de clientes, et où le personnel arrivait à peine, bourdonnait à l’intérieur comme une ruche qui s’éveille.\n— Fichtre ! dit Jean. Ça enfonce Valognes… Le tien n’était pas si beau.\nDenise hocha la tête.\nElle avait passé deux ans là-bas, chez Cornaille, le premier marchand de nouveautés de la ville ; et ce magasin, rencontré brusquement, cette maison énorme pour elle, lui gonflait le coeur, la retenait, émue, intéressée, oublieuse du reste.\nDans le pan coupé donnant sur la place Gaillon, la haute porte, toute en glace, montait jusqu’à l’entresol, au milieu d’une complication d’ornements, chargés de dorures.\nDeux figures allégoriques, deux femmes riantes, la gorge nue et renversée, déroulaient l’enseigne : Au Bonheur des Dames.\nPuis, les vitrines s’enfonçaient, longeaient la rue de la Michodière et la rue Neuve-Saint-Augustin, où elles occupaient, outre la maison d’angle, quatre autres maisons, deux à gauche, deux à droite, achetées et aménagées récemment.\nC’était un développement qui lui semblait sans fin, dans la fuite de la perspective, avec les étalages du rez-de-chaussée et les glaces sans tain de l’entresol, derrière lesquelles on voyait toute la vie intérieure des comptoirs.\nEn haut, une demoiselle, habillée de soie, taillait un crayon, pendant que, près d’elle, deux autres dépliaient des manteaux de velours.\n— Au Bonheur des Dames, lut Jean avec son rire tendre de bel adolescent, qui avait eu déjà une histoire de femme à Valognes. Hein ? c’est gentil, c’est ça qui doit faire courir le monde !",
+   "situation": "Ce sont les premières lignes du roman. Denise et ses deux frères sortent de la gare Saint-Lazare et cherchent la maison de leur oncle Baudu. Avant même de la trouver, ils s’arrêtent place Gaillon devant un grand magasin qui ouvre ses portes. Trois provinciaux en deuil regardent, le magasin s’éveille : tout le passage tient dans ce face-à-face.",
+   "problematique": "Comment Zola fait-il du magasin, vu par trois orphelins, le personnage principal de cette ouverture ?",
+   "mouvements": [
+    {
+     "titre": "Trois provinciaux perdus dans Paris",
+     "lignes": "l. 1 à 6",
+     "analyse": [
+      "Le premier mot du roman est un prénom. Zola n’explique pas qui est Denise : il la montre déjà en marche, au plus-que-parfait (« était venue », « avait débarquée », l. 1), comme si l’histoire avait commencé avant le livre. Les indications s’accumulent pourtant dans une seule phrase : la gare, le train de Cherbourg, la « dure banquette d’un wagon de troisième classe » (l. 1). Le lecteur comprend l’origine normande et la pauvreté sans qu’aucun mot de commentaire soit nécessaire. C’est la méthode naturaliste, qui définit un être par son milieu et par ses moyens.",
+      "La ligne 2 donne au groupe son attitude. Denise tient Pépé, Jean suit : l’aînée conduit et remplace la mère. Trois mots, « brisés », « effarés » et « perdus », mènent de la fatigue du corps au désarroi. Face à eux, le « vaste Paris » n’a pas de visage ; il n’est que hauteur, puisqu’ils marchent « le nez levé ». Le nom de l’oncle Baudu et celui de la rue annoncent un refuge, que la suite de la phrase retarde.",
+      "La ligne 3 brise la marche. La conjonction Mais, l’adverbe « enfin » et le verbe « s’arrêta net » produisent un coup de théâtre, alors qu’on ignore encore ce que voit Denise. Zola retient l’information et montre d’abord l’effet. Aux lignes 5 et 6, il fait le portrait du groupe immobile. Le noir du deuil, l’air pauvre et le « léger paquet » de Denise contrastent avec la beauté de Jean, dont les seize ans « superbes florissaient ». Les âges, vingt, cinq, seize ans, sont donnés comme dans une fiche d’état civil. L’adjectif « chétive » qualifie l’héroïne : elle sera la plus petite face au plus grand."
+     ]
+    },
+    {
+     "titre": "Le magasin s’éveille",
+     "lignes": "l. 7 à 12",
+     "analyse": [
+      "La deuxième exclamation de Denise (l. 7) nomme enfin l’objet de la surprise : « en voilà un magasin ! » La phrase est familière, presque enfantine. Elle laisse la place, à la ligne 8, à la voix du narrateur, qui situe exactement le bâtiment au coin de deux rues. Le présentatif « C’était » ouvre la description comme on lève un rideau. Deux adjectifs s’opposent à la tenue des trois orphelins : les étalages « éclataient en notes vives », tandis que la journée d’octobre est « douce et pâle ». L’image des notes mêle la couleur et la musique ; le magasin est déjà un spectacle.",
+      "La ligne 9 élargit le regard au quartier. À huit heures, la rue appartient aux employés et aux ménagères, c’est-à-dire aux futurs acteurs du roman, ceux qui travaillent et celles qui achètent. La ligne 10 revient aux préparatifs. Les commis pendent des lainages, plissent une « pièce de soie bleue ». L’un d’eux est « agenouillé et le dos tourné » : devant l’étoffe, le vendeur prend la posture d’un fidèle devant un autel. Zola note le geste sans insister, mais il annonce la religion de la marchandise que développeront les grandes ventes.",
+      "La comparaison de la ligne 11 donne une vie au bâtiment. Il « bourdonnait à l’intérieur comme une ruche qui s’éveille ». La ruche évoque le travail collectif, l’ordre, le nombre, et aussi une reine. Le verbe est au singulier : le magasin est un être unique, fait de centaines d’individus. Jean conclut à la ligne 12 avec un mot d’argot admiratif, « Ça enfonce Valognes ». La comparaison entre la petite ville et la capitale tourne court. Dès cette réplique, la province et son commerce sont battus, et l’oncle Baudu, sans être encore apparu, l’est avec eux."
+     ]
+    },
+    {
+     "titre": "Une séduction adressée à Denise",
+     "lignes": "l. 13 à 20",
+     "analyse": [
+      "Après l’admiration bruyante de Jean, Denise ne répond pas : elle « hocha la tête » (l. 13). La description devient intérieure. On apprend à la ligne 14 qu’elle a travaillé deux ans chez Cornaille, « le premier marchand de nouveautés de la ville » ; elle regarde donc en connaisseuse. Le rythme change avec une série de participes, « émue, intéressée, oublieuse du reste ». Le magasin « lui gonflait le coeur, la retenait », comme le ferait un homme rencontré au coin d’une rue. Il est sujet des verbes, elle en est l’objet. L’histoire d’amour commence avec la façade, bien avant l’apparition de Mouret.",
+      "Les lignes 15 à 19 suivent le mouvement de ses yeux. Le regard monte le long de la porte, redescend vers les vitrines, s’enfonce dans la perspective, remonte à l’entresol. Tout parle d’excès : la « complication d’ornements », les « dorures », les quatre maisons « achetées et aménagées récemment ». Ce dernier détail, glissé dans une énumération, contient l’intrigue économique du livre, car le magasin grandit en mangeant ses voisins. À la ligne 18, le développement « semblait sans fin » : l’imparfait et le verbe sembler rappellent que nous voyons par Denise, dont l’éblouissement agrandit les choses.",
+      "L’enseigne concentre le sens du passage. Deux « femmes riantes, la gorge nue et renversée » (l. 16) déroulent le nom du magasin. La femme y est à la fois l’invitée et l’appât. En haut, des vendeuses vêtues de soie (l. 19) montrent à Denise ce qu’elle pourrait devenir. Le dernier mot revient à Jean, qui lit l’enseigne avec un « rire tendre » de séducteur (l. 20). Sa remarque, « c’est ça qui doit faire courir le monde ! », passe pour une naïveté ; elle énonce pourtant la loi commerciale que Mouret exposera au chapitre 3."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la proposition subordonnée dans la phrase de la ligne 3, « Mais, comme elle débouchait enfin sur la place Gaillon, la jeune fille s’arrêta net de surprise. »",
+    "Réponse : la phrase contient deux verbes conjugués, « débouchait » et « s’arrêta », donc deux propositions. La principale est « la jeune fille s’arrêta net de surprise ». La subordonnée, « comme elle débouchait enfin sur la place Gaillon », est introduite par la conjonction de subordination comme. Elle est complément circonstanciel de temps : on peut remplacer comme par alors que ou au moment où. Elle peut aussi être déplacée, ce qui confirme sa fonction. L’imparfait exprime une action en cours, le passé simple l’événement soudain qui l’interrompt. Il ne s’agit pas ici d’une cause, malgré la valeur que comme possède souvent en tête de phrase. L’ordre choisi par Zola crée une attente : la marche d’abord, puis l’arrêt brutal."
+   ],
+   "conclusion": [
+    "Cet incipit informe et séduit à la fois. Il donne les noms, les âges, le lieu, l’heure et la condition des personnages, mais il réserve la meilleure place au magasin, décrit comme un être vivant et désirable. Denise et le Bonheur des Dames se rencontrent avant que Denise ne rencontre Mouret. La fin du chapitre, où elle décide de s’y présenter, est déjà contenue dans cet arrêt sur la place."
+   ],
+   "ouverture": [
+    "On peut rapprocher cette page du début de Germinal, publié par Zola en 1885. Étienne Lantier, seul et sans travail, arrive de nuit devant la fosse du Voreux, que le romancier transforme en bête accroupie. Même procédé dans les deux livres : un inconnu pauvre découvre un lieu de travail géant qui va décider de sa vie. Mais la mine épouvante, alors que le magasin attire. Zola réserve ici la peur pour plus tard."
+   ]
+  },
+  {
+   "slug": "fin-de-la-vente-champ-de-bataille",
+   "titre": "Le soir de la grande vente, un champ de bataille (chapitre 4)",
+   "extrait": "Lentement, la foule diminuait.\nDes volées de cloche, à une heure d’intervalle, avaient déjà sonné les deux premières tables du soir ; la troisième allait être servie, et dans les rayons, peu à peu déserts, il ne restait que des clientes attardées, à qui leur rage de dépense faisait oublier l’heure.\nDu dehors ne venaient plus que les roulements des derniers fiacres, au milieu de la voix empâtée de Paris, un ronflement d’ogre repu, digérant les toiles et les draps, les soies et les dentelles, dont on le gavait depuis le matin.\nÀ l’intérieur, sous le flamboiement des becs de gaz, qui, brûlant dans le crépuscule, avaient éclairé les secousses suprêmes de la vente, c’était comme un champ de bataille encore chaud du massacre des tissus.\nLes vendeurs, harassés de fatigue, campaient parmi la débâcle de leurs casiers et de leurs comptoirs, que paraissait avoir saccagés le souffle furieux d’un ouragan.\nOn longeait avec peine les galeries du rez-de-chaussée, obstruées par la débandade des chaises ; il fallait enjamber, à la ganterie, une barricade de cartons, entassés autour de Mignot ; aux lainages, on ne passait plus du tout, Liénard sommeillait au-dessus d’une mer de pièces, où des piles restées debout, à moitié détruites, semblaient des maisons dont un fleuve débordé charrie les ruines ; et, plus loin, le blanc avait neigé à terre, on butait contre des banquises de serviettes, on marchait sur les flocons légers des mouchoirs.\nMêmes ravages en haut, dans les rayons de l’entresol : les fourrures jonchaient les parquets, les confections s’amoncelaient comme des capotes de soldats mis hors de combat, les dentelles et la lingerie, dépliées, froissées, jetées au hasard, faisaient songer à un peuple de femmes qui se serait déshabillé là, dans le désordre d’un coup de désir ; tandis que, en bas, au fond de la maison, le service du départ, en pleine activité, dégorgeait toujours les paquets dont il éclatait et qu’emportaient les voitures, dernier branle de la machine surchauffée.\nMais, à la soie surtout, les clientes s’étaient ruées en masse ; là, elles avaient fait place nette ; on y passait librement, le hall restait nu, tout le colossal approvisionnement du Paris-Bonheur venait d’être déchiqueté, balayé, comme sous un vol de sauterelles dévorantes.\nEt, au milieu de ce vide, Hutin et Favier feuilletaient leurs cahiers de débit, calculaient leur tant pour cent, essoufflés de la lutte.\nFavier s’était fait quinze francs, Hutin n’avait pu arriver qu’à treize, battu ce jour-là, enragé de sa mauvaise chance.\nLeurs yeux s’allumaient de la passion du gain, tout le magasin autour d’eux alignait également des chiffres et flambait d’une même fièvre, dans la gaieté brutale des soirs de carnage.",
+   "situation": "Le lundi 10 octobre, Mouret a joué son capital sur la vente des nouveautés d’hiver. La journée, vide le matin, s’est terminée par une ruée. Le passage se place au moment où les dernières clientes s’attardent. Le narrateur parcourt les rayons dévastés, du rez-de-chaussée à l’entresol, puis s’arrête à la soie auprès de Hutin et de Favier, qui font leurs comptes.",
+   "problematique": "Comment la description d’un magasin en désordre devient-elle le récit d’une guerre dont les clientes, les vendeurs et le patron sont les combattants ?",
+   "mouvements": [
+    {
+     "titre": "Le reflux de la foule et le repas de l’ogre",
+     "lignes": "l. 1 à 4",
+     "analyse": [
+      "La première phrase est la plus courte du passage : « Lentement, la foule diminuait. » L’adverbe placé en tête, l’imparfait et la brièveté installent un temps ralenti après des heures de cohue. La ligne 2 mesure cette accalmie par des signes concrets, les « volées de cloche » et les tables du personnel. Le magasin vit selon les horaires d’une caserne ou d’une usine. Seules restent des clientes « attardées ». Zola nomme leur mal sans détour, « leur rage de dépense » : le mot rage appartient à la médecine autant qu’à la passion, et il fait de l’achat une maladie qui efface jusqu’au sentiment de l’heure.",
+      "À la ligne 3, la description passe par l’oreille. On n’entend plus que des fiacres et la « voix empâtée de Paris ». La ville a donc une bouche, et cette bouche est pleine. La métaphore se précise : « un ronflement d’ogre repu, digérant les toiles et les draps, les soies et les dentelles ». Quatre noms de tissus, rangés deux par deux, défilent comme les plats d’un banquet. Le participe « repu » et le verbe « gavait » disent l’excès. Paris a mangé, mais on l’a forcé à manger : le pronom « on » désigne discrètement Mouret, qui a rempli l’ogre depuis le matin. Le personnage des contes grossit un simple phénomène économique jusqu’au cauchemar.",
+      "La ligne 4 fait entrer dans le bâtiment et change d’image. Le « flamboiement des becs de gaz » éclaire « un champ de bataille encore chaud du massacre des tissus ». L’expression mérite d’être lue mot à mot. L’adjectif chaud suppose des corps ; le complément « des tissus » surprend, puisque les victimes sont des étoffes. L’hyperbole garde une pointe d’humour. Elle fixe pourtant le registre épique que la suite va développer rayon par rayon."
+     ]
+    },
+    {
+     "titre": "L’inventaire des ravages",
+     "lignes": "l. 5 à 8",
+     "analyse": [
+      "Zola organise son tableau comme un général visite un terrain conquis. Il commence par les hommes : à la ligne 5, les vendeurs « campaient parmi la débâcle ». Les deux mots viennent du vocabulaire militaire. Le verbe dit la fatigue de soldats qui dorment sur place, le nom évoque la déroute. Aussitôt, une deuxième série d’images s’ajoute à la première, celle des catastrophes naturelles, avec le « souffle furieux d’un ouragan ». La foule des clientes n’est jamais nommée comme responsable ; on ne voit que les traces de son passage.",
+      "La ligne 6 conduit le lecteur de rayon en rayon grâce au pronom on et à des verbes de mouvement empêché : on longe « avec peine », il faut « enjamber », on ne passe plus. Chaque marchandise fournit sa métaphore. Les cartons forment une « barricade », les lainages une « mer de pièces » où des piles à demi renversées ressemblent à des maisons emportées par un fleuve. Le linge blanc a « neigé à terre » et devient « banquises de serviettes ». Zola part de la propriété réelle de l’objet, sa forme ou sa couleur, puis pousse l’analogie jusqu’au paysage. Le magasin contient désormais Paris insurgé, l’inondation et le pôle.",
+      "À l’étage (l. 7), les images se chargent de violence et de sensualité. Les manteaux ressemblent à des « capotes de soldats mis hors de combat » ; la lingerie fait songer à « un peuple de femmes qui se serait déshabillé là, dans le désordre d’un coup de désir ». La guerre et l’amour se confondent. La phrase, très longue, descend ensuite au sous-sol, où le service du départ travaille toujours : la « machine surchauffée » reprend sa place au-dessous de tout. La ligne 8 atteint le point culminant avec la soie. Ce n’est plus le désordre, c’est le vide. La comparaison biblique du « vol de sauterelles dévorantes » transforme les acheteuses en fléau, et le vide prouve la victoire de Mouret."
+     ]
+    },
+    {
+     "titre": "Les comptes des survivants",
+     "lignes": "l. 9 à 11",
+     "analyse": [
+      "Après les choses, le regard se resserre sur deux personnages. Hutin et Favier se tiennent « au milieu de ce vide » (l. 9), comme les derniers debout. Leur occupation dément l’héroïsme du décor : ils « feuilletaient leurs cahiers de débit, calculaient leur tant pour cent ». Le contraste entre l’épopée et la comptabilité est voulu. Dans cette guerre, on ne compte ni les morts ni les prisonniers, on compte des centimes. L’expression « essoufflés de la lutte » maintient malgré tout la métaphore, car vendre toute la journée a bien été un effort physique.",
+      "La ligne 10 donne les résultats : quinze francs pour l’un, treize pour l’autre. La précision des chiffres est celle du roman documentaire. Leur petitesse fait sourire, après tant d’images gigantesques, mais deux francs d’écart suffisent pour que Hutin soit « battu ce jour-là, enragé de sa mauvaise chance ». L’adjectif enragé répond à la rage de dépense de la ligne 2. Clientes et vendeurs sont atteints de la même fièvre, les unes pour acheter, les autres pour gagner. La rivalité entre les deux hommes annonce la suite : Hutin prendra la place de ses chefs, et Favier finira par prendre la sienne.",
+      "La dernière phrase élargit de nouveau le tableau. Des yeux qui « s’allumaient de la passion du gain », on passe à « tout le magasin autour d’eux », qui aligne des chiffres et « flambait d’une même fièvre ». Le système de Mouret apparaît en pleine lumière, puisqu’il a intéressé chaque employé aux ventes et fait de chacun un combattant volontaire. L’oxymore final, « la gaieté brutale des soirs de carnage », résume l’ambivalence du passage. Zola admire l’énergie, l’entrain, la victoire. Le mot carnage rappelle en même temps qu’on a tué, et le lecteur pense déjà aux boutiques d’en face."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : dans la phrase de la ligne 2, analysez la proposition « à qui leur rage de dépense faisait oublier l’heure ».",
+    "Réponse : c’est une proposition subordonnée relative, introduite par le pronom relatif qui, lui-même précédé de la préposition à. Son antécédent est le groupe nominal « des clientes attardées ». La relative complète cet antécédent ; elle est donc complément de l’antécédent, avec une valeur explicative, comme l’indique la virgule. À l’intérieur de la subordonnée, le sujet est « leur rage de dépense », le noyau verbal « faisait oublier », et « l’heure » en est le complément d’objet direct. Le pronom à qui est complément d’objet indirect du groupe verbal : la rage fait oublier l’heure aux clientes. La construction est révélatrice. Les femmes ne sont pas sujets de l’action ; c’est leur passion qui agit sur elles."
+   ],
+   "conclusion": [
+    "Le passage décrit des chaises renversées et des cartons ouverts, mais il raconte une bataille. L’ogre, la guerre, l’inondation et les sauterelles composent une épopée du commerce, où l’exagération n’empêche jamais l’exactitude. En terminant par les gains de deux vendeurs, Zola montre ce qui met cette machine en mouvement : l’intérêt de chacun, du patron au dernier commis."
+   ],
+   "ouverture": [
+    "Cette page forme une série avec les deux autres grandes ventes du roman, aux chapitres 9 et 14. Les recettes montent de quatre-vingt mille francs à plus d’un million, et la guerre cède la place à la fête nuptiale. On peut aussi penser au Ventre de Paris, de 1873, où Zola décrivait déjà les Halles comme une montagne de nourriture. Dans les deux cas, la marchandise accumulée finit par dominer les hommes."
+   ]
+  },
+  {
+   "slug": "nuit-de-denise-le-prix-du-progres",
+   "titre": "La nuit d’insomnie de Denise : le prix du progrès (chapitre 13)",
+   "extrait": "Cette nuit-là, Denise ne dormit guère.\nUne insomnie traversée de cauchemars, la retournait sous la couverture.\nIl lui semblait qu’elle était toute petite, et elle éclatait en larmes, au fond de leur jardin de Valognes, en voyant les fauvettes manger les araignées, qui elles-mêmes mangeaient les mouches.\nÉtait-ce donc vrai, cette nécessité de la mort engraissant le monde, cette lutte pour la vie qui faisait pousser les êtres sur le charnier de l’éternelle destruction ?\nEnsuite, elle se revoyait devant le caveau où l’on descendait Geneviève, elle apercevait son oncle et sa tante, seuls au fond de leur salle à manger obscure.\nDans le profond silence, un bruit sourd d’écroulement traversait l’air mort : c’était la maison de Bourras qui s’effondrait, comme minée par les grandes eaux.\nLe silence recommençait, plus sinistre, et un nouvel écroulement retentissait, puis un autre, puis un autre : les Robineau, les Bédoré et soeur, les Vanpouille, craquaient et s’écrasaient chacun à son tour, le petit commerce du quartier Saint-Roch s’en allait sous une pioche invisible, avec de brusques tonnerres de charrettes qu’on décharge.\nAlors, un chagrin immense l’éveillait en sursaut.\nMon Dieu ! que de tortures ! des familles qui pleurent, des vieillards jetés au pavé, tous les drames poignants de la ruine !\nEt elle ne pouvait sauver personne, et elle avait conscience que cela était bon, qu’il fallait ce fumier de misères à la santé du Paris de demain.\nAu jour, elle se calma, une grande tristesse résignée la tenait les yeux ouverts, tournés vers la fenêtre dont les vitres s’éclairaient.\nOui, c’était la part du sang, toute révolution voulait des martyrs, on ne marchait en avant que sur des morts.\nSa peur d’être une âme mauvaise, d’avoir travaillé au meurtre de ses proches, se fondait à présent dans une pitié navrée, en face de ces maux irrémédiables, qui sont l’enfantement douloureux de chaque génération.\nElle finit par chercher les soulagements possibles, sa bonté rêva longtemps aux moyens à prendre, pour sauver au moins les siens de l’écrasement final.",
+   "situation": "Geneviève vient d’être enterrée, suivie par tous les boutiquiers ruinés. Le soir, Mouret a justifié devant Denise la disparition du petit commerce. L’extrait raconte la nuit qui suit. Entre cauchemar et veille, la jeune fille revoit les victimes, imagine l’écroulement du quartier, puis cherche au matin comment aider les siens.",
+   "problematique": "Comment ce récit de cauchemar conduit-il Denise de la révolte à une acceptation douloureuse du progrès ?",
+   "mouvements": [
+    {
+     "titre": "Un cauchemar d’enfance devient une loi",
+     "lignes": "l. 1 à 4",
+     "analyse": [
+      "La première phrase est sèche, au passé simple : « Cette nuit-là, Denise ne dormit guère. » Elle annonce une crise, et la négation atténuée laisse deviner l’épuisement. Dès la ligne 2, le verbe retourner fait de l’insomnie une force qui agite un corps passif. Le lecteur entre dans l’esprit du personnage grâce à la formule « Il lui semblait » (l. 3), qui ouvre le rêve sans le séparer nettement de la veille. L’imparfait remplace alors le passé simple, comme si la nuit n’avait plus de fin.",
+      "Le rêve ramène Denise à Valognes, dans le jardin familial. Elle s’y voit « toute petite », en larmes. L’image du passé devrait consoler ; elle montre au contraire un massacre minuscule, où les fauvettes mangent les araignées « qui elles-mêmes mangeaient les mouches ». La phrase imite la chaîne alimentaire, puisque chaque proposition dévore la précédente. Le choix des fauvettes est frappant : l’oiseau chanteur, gracieux, tue aussi. L’enfant découvre qu’aucun être n’est innocent, et l’adulte pense à elle-même, si douce, employée du magasin qui a ruiné son oncle.",
+      "La ligne 4 passe de l’image à l’idée. L’interrogation est au discours indirect libre : aucune incise, aucun guillemet, mais c’est la voix de Denise qui s’interroge avec les mots de Zola. « Était-ce donc vrai » suppose que quelqu’un l’a affirmé ; Mouret, en effet, vient de le lui expliquer. Le vocabulaire est celui des sciences naturelles du siècle, la « lutte pour la vie » de Darwin, mêlé à des termes funèbres, « charnier », « destruction ». L’expression « la mort engraissant le monde » unit deux contraires. Elle rend la loi presque insoutenable, parce qu’elle compare les victimes à un engrais. Denise ne répond pas encore à la question."
+     ]
+    },
+    {
+     "titre": "Le quartier s’écroule",
+     "lignes": "l. 5 à 9",
+     "analyse": [
+      "L’adverbe « Ensuite » (l. 5) enchaîne les visions. Après la fable animale viennent les proches : le caveau de Geneviève, l’oncle et la tante « seuls au fond de leur salle à manger obscure ». Les deux lieux se ressemblent, fermés et sombres, et la salle à manger est déjà un tombeau. Zola reprend des scènes que le lecteur a vues quelques pages plus tôt. Le cauchemar agit comme une mémoire, il répète et déforme.",
+      "Aux lignes 6 et 7, les images deviennent sonores. Sur un fond de « profond silence », un « bruit sourd d’écroulement » retentit : la maison de Bourras tombe. Elle est encore debout à ce moment du récit, et le rêve anticipe sa démolition, qui aura lieu à la fin du même chapitre. La structure est celle d’une série de coups. Le groupe « puis un autre, puis un autre » mime la répétition, et les noms propres tombent à leur tour, Robineau, Bédoré, Vanpouille. Les familles se confondent avec leurs maisons, car ce sont les commerçants eux-mêmes qui « craquaient et s’écrasaient ». La « pioche invisible » désigne une force sans visage, que personne ne peut accuser ni arrêter.",
+      "La ligne 8 fait éclater l’émotion, « un chagrin immense l’éveillait en sursaut ». L’imparfait indique que ce réveil se reproduit plusieurs fois. La ligne 9 retrouve le discours indirect libre avec l’exclamation « Mon Dieu ! que de tortures ! ». Trois groupes s’ajoutent, sans verbe principal, « des familles qui pleurent, des vieillards jetés au pavé, tous les drames poignants de la ruine ». Le passage du pluriel précis à la formule générale élargit la compassion. Denise ne pleure plus seulement les Baudu, elle pleure une classe entière. Le mot pavé, concret et dur, rappelle que la faillite jette les gens à la rue."
+     ]
+    },
+    {
+     "titre": "Du fumier à l’enfantement : accepter et réparer",
+     "lignes": "l. 10 à 14",
+     "analyse": [
+      "La ligne 10 marque le tournant. Trois propositions reliées par et se succèdent, et la dernière contredit les premières : Denise ne peut « sauver personne », et pourtant elle a « conscience que cela était bon ». L’adjectif choque après tant de larmes. Zola le justifie par une image agricole, « ce fumier de misères » nécessaire « à la santé du Paris de demain ». Le fumier est répugnant et fertile. La métaphore reprend l’engrais de la ligne 4 et répond à la question laissée en suspens : oui, c’était vrai.",
+      "L’aube apporte un apaisement, que soulignent le passé simple « elle se calma » et la lumière sur les vitres (l. 11). Il ne s’agit pas de joie ; la tristesse est « résignée ». La ligne 12 énonce la leçon sous la forme de trois sentences brèves. Le mot révolution transpose dans le commerce l’histoire politique de la France, avec son sang et ses martyrs. La négation restrictive, « on ne marchait en avant que sur des morts », n’admet aucune autre voie. L’image reste terrible, puisqu’il faut poser le pied sur les vaincus pour avancer.",
+      "À la ligne 13, Zola nomme le scrupule de son héroïne : la peur « d’avoir travaillé au meurtre de ses proches ». Elle est complice, et elle le sait. L’expression « l’enfantement douloureux de chaque génération » remplace alors la mort par une naissance. La souffrance prend un sens, sans cesser d’en être une. La dernière phrase évite le fatalisme. Denise cherche des « soulagements possibles », veut « sauver au moins les siens ». L’adverbe limite l’ambition, mais il distingue la jeune fille de Mouret. Lui déclare n’avoir aucun remords ; elle accepte la loi et tente d’en corriger les effets. Tout le reste du chapitre montrera combien cette bonté arrive tard, puisque Bourras et Baudu refuseront son aide."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : comparez les deux négations contenues dans « elle ne pouvait sauver personne » (l. 10) et « on ne marchait en avant que sur des morts » (l. 12).",
+    "Réponse : la première négation est formée de l’adverbe ne et du pronom indéfini personne, complément d’objet direct de l’infinitif sauver. C’est une négation partielle, car elle porte sur un seul constituant de la phrase ; ici, elle exclut tous les êtres humains sans exception. La seconde associe ne et que. Malgré sa forme, elle ne nie pas l’action : on marche bien en avant. Il s’agit d’une négation restrictive, ou exceptive, que l’on peut remplacer par l’adverbe seulement. Elle porte sur le complément de lieu « sur des morts ». Les deux tournures se répondent. L’une dit l’impuissance de Denise, l’autre la condition unique du progrès. Ensemble, elles ferment toutes les issues, avant que la dernière phrase n’en rouvre une petite."
+   ],
+   "conclusion": [
+    "En une nuit, Denise passe des larmes d’une enfant à la pensée d’une adulte. Zola lui prête sa propre vision de l’histoire, inspirée des sciences naturelles, où la vie se nourrit de la mort. Il la confie à la voix la plus tendre du roman, et non à Mouret, afin que la loi soit énoncée par quelqu’un qui en souffre. La pitié ne contredit pas le progrès, elle en mesure le prix."
+   ],
+   "ouverture": [
+    "Zola reprendra cette image dans L’Argent, publié en 1891. Mme Caroline, témoin des ruines causées par un banquier audacieux, y compare l’argent à un fumier où pousse l’humanité de demain. Les deux femmes jouent le même rôle : elles aiment un conquérant, voient ses victimes et refusent pourtant de désespérer. On peut aussi relire la dernière page de Germinal, où les mineurs vaincus germent sous la terre."
+   ]
+  },
+  {
+   "slug": "excipit-la-demande-en-mariage",
+   "titre": "Excipit : la demande en mariage devant le million (chapitre 14)",
+   "extrait": "— Vous êtes toujours résolue à nous quitter ? demanda Mouret, dont la voix tremblait.\n— Oui, monsieur, il le faut.\nAlors, il lui prit les mains, il dit dans une explosion de tendresse, après la longue froideur qu’il s’était imposée :\n— Et si je vous épousais, Denise, partiriez-vous ?\nMais elle avait retiré ses mains, elle se débattait comme sous le coup d’une grande douleur.\n— Oh ! monsieur Mouret, je vous en prie, taisez-vous ! Oh ! ne me faites pas plus de peine encore !… Je ne peux pas ! je ne peux pas !… Dieu est témoin que je m’en allais pour éviter un malheur pareil !\nElle continuait de se défendre par des paroles entrecoupées.\nN’avait-elle pas trop souffert déjà des commérages de la maison ?\nVoulait-il donc qu’elle passât aux yeux des autres et à ses propres yeux pour une gueuse ?\nNon, non, elle aurait de la force, elle l’empêcherait bien de faire une telle sottise.\nLui, torturé, l’écoutait, répétait avec passion :\n— Je veux… je veux…\n— Non, c’est impossible… Et mes frères ? j’ai juré de ne point me marier, je ne puis vous apporter deux enfants, n’est-ce pas ?\n— Ils seront aussi mes frères… Dites oui, Denise.\n— Non, non, oh ! laissez-moi, vous me torturez !\nPeu à peu, il défaillait, ce dernier obstacle le rendait fou.\nEh quoi ! même à ce prix, elle se refusait encore !\nAu loin, il entendait la clameur de ses trois mille employés, remuant à pleins bras sa royale fortune.\nEt ce million imbécile qui était là ! il en souffrait comme d’une ironie, il l’aurait poussé à la rue.\n— Partez donc ! cria-t-il dans un flot de larmes. Allez retrouver celui que vous aimez… C’est la raison, n’est-ce pas ? Vous m’aviez prévenu, je devrais le savoir et ne pas vous tourmenter davantage.\nElle était restée saisie, devant la violence de ce désespoir.\nSon coeur éclatait.\nAlors, avec une impétuosité d’enfant, elle se jeta à son cou, sanglota elle aussi, en bégayant :\n— Oh ! monsieur Mouret, c’est vous que j’aime !\nUne dernière rumeur monta du Bonheur des Dames, l’acclamation lointaine d’une foule.\nLe portrait de Mme Hédouin souriait toujours, de ses lèvres peintes, Mouret était tombé assis sur le bureau, dans le million, qu’il ne voyait plus.\nIl ne lâchait pas Denise, il la serrait éperdument sur sa poitrine, en lui disant qu’elle pouvait partir maintenant, qu’elle passerait un mois à Valognes, ce qui fermerait la bouche du monde, et qu’il irait ensuite l’y chercher lui-même, pour l’en ramener à son bras, toute-puissante.",
+   "situation": "La grande exposition de blanc vient de s’achever. Denise, qui a démissionné, doit partir le lendemain. Mouret l’a convoquée dans son cabinet, où la recette du jour, un million, est entassée sur le bureau, sous le portrait de sa première femme. Le passage, qui termine le roman, contient la demande, les refus de Denise, son aveu et l’étreinte finale.",
+   "problematique": "Comment Zola dénoue-t-il à la fois l’histoire d’amour et l’histoire du magasin dans cette dernière scène ?",
+   "mouvements": [
+    {
+     "titre": "Une demande reçue comme un malheur",
+     "lignes": "l. 1 à 10",
+     "analyse": [
+      "La scène s’ouvre comme un entretien entre un patron et une employée. Mouret pose une question de service, mais sa voix « tremblait » (l. 1), et ce verbe trahit l’enjeu. Denise répond par une phrase aussi courte que possible, « Oui, monsieur, il le faut » (l. 2). L’appellation monsieur maintient la distance ; la tournure impersonnelle présente le départ comme un devoir. Le geste de la ligne 3 rompt la froideur : il lui prend les mains, et le narrateur parle d’une « explosion de tendresse » longtemps contenue.",
+      "La demande tient en une ligne (l. 4) : « Et si je vous épousais, Denise, partiriez-vous ? » Zola évite la grande déclaration. La forme est celle d’une hypothèse, presque d’une négociation, comme si Mouret proposait une dernière offre après l’argent et le grade. Mais le prénom est là, et le mot épouser, que tout le magasin prononce depuis des semaines, sort enfin de sa bouche. Pour lui, c’est une capitulation : il avait juré de rester veuf afin de régner sur toutes les clientes.",
+      "La réaction surprend. Denise retire ses mains et se débat « comme sous le coup d’une grande douleur » (l. 5). La ponctuation hache ses paroles à la ligne 6, avec les exclamations, les points de suspension, la répétition de « je ne peux pas ». Elle appelle même « malheur » ce que chacun considère comme une réussite. Les lignes 8 à 10 donnent ses raisons au discours indirect libre. Elle craint de passer pour une « gueuse » qui aurait calculé son mariage. Son refus protège à la fois son honneur et celui de Mouret, à qui elle veut éviter une « sottise ». Zola répond ainsi aux commérages : l’héroïne est sincère, puisqu’elle refuse le prix au moment où elle le gagne."
+     ]
+    },
+    {
+     "titre": "Le maître vaincu devant son argent",
+     "lignes": "l. 11 à 20",
+     "analyse": [
+      "Le dialogue devient un affrontement de deux volontés. À la ligne 12, « Je veux… je veux… » : le verbe du commandement, répété, n’a plus de complément ni de pouvoir. Les points de suspension le font bégayer. Denise oppose alors un argument concret, ses frères (l. 13). Elle a juré de ne pas se marier ; elle parle comme une mère de famille. La réponse de Mouret est immédiate, « Ils seront aussi mes frères » (l. 14). Le séducteur, qui n’offrait que du luxe, offre une famille. Il a compris ce qui compte pour elle, et la phrase montre le chemin qu’il a parcouru.",
+      "Le nouveau refus (l. 15) l’accable. Les lignes 16 à 19 adoptent son point de vue. « Eh quoi ! même à ce prix » garde le vocabulaire du commerce : Mouret pense encore en prix, au moment où il découvre une chose qui ne s’achète pas. Deux signes de sa puissance l’entourent, la « clameur de ses trois mille employés » et le million posé près de lui. L’un comme l’autre se retournent contre lui. Le million est « imbécile », il en souffre « comme d’une ironie », il voudrait le pousser « à la rue », là où il a tant de fois jeté ses commis. L’argent, but de tout le roman, devient un encombrement.",
+      "La ligne 20 est une défaite. L’ordre « Partez donc ! » est crié « dans un flot de larmes », ce qui lui retire toute autorité. Mouret croit à un rival, à cause de l’aveu ambigu du chapitre 12, où Denise a dit aimer quelqu’un sans donner de nom. Zola exploite ce malentendu à la manière d’une scène de théâtre. Le lecteur sait la vérité depuis longtemps et attend qu’elle soit dite. En renonçant à elle, Mouret prononce les seuls mots capables de la retenir : il accepte pour la première fois qu’elle choisisse."
+     ]
+    },
+    {
+     "titre": "L’aveu et l’apothéose",
+     "lignes": "l. 21 à 27",
+     "analyse": [
+      "Deux phrases brèves préparent le renversement. Denise est « saisie », puis « Son coeur éclatait » (l. 22). Le verbe éclater répond à l’explosion de tendresse de Mouret. Elle, si maîtrisée depuis le premier chapitre, agit « avec une impétuosité d’enfant » (l. 23). C’est elle qui se jette à son cou : elle n’est pas prise, elle se donne. L’aveu de la ligne 24 place le pronom au centre, « c’est vous que j’aime ». La mise en relief corrige l’erreur de Mouret et répond exactement à l’expression « celui que vous aimez ». Elle dit encore monsieur, ce qui rend la phrase à la fois tendre et respectueuse.",
+      "Le magasin participe à la scène. Une « dernière rumeur » monte, comparée à « l’acclamation lointaine d’une foule » (l. 25), comme si le peuple saluait un couple royal. Le portrait de Mme Hédouin « souriait toujours » : la première épouse, fondatrice de la fortune, semble donner sa bénédiction et passer le relais. À la ligne 26, Mouret est « tombé assis sur le bureau, dans le million, qu’il ne voyait plus ». L’image réunit les deux intrigues. Le conquérant est littéralement assis sur sa victoire, et il l’ignore. Le verbe tomber confirme sa défaite, mais une défaite heureuse.",
+      "La dernière phrase s’étire, d’abord dans l’étreinte, puis dans l’avenir. Le conditionnel « passerait », « irait » exprime le futur vu du passé. Le séjour à Valognes sert à fermer « la bouche du monde », et ce réalisme empêche la scène de tourner au conte bleu. Le roman avait commencé par une arrivée de Valognes, à pied, en deuil ; il se termine par un retour annoncé au bras du patron. L’adjectif final, « toute-puissante », est mis en valeur par la virgule. Il qualifiait déjà, dans la description de l’exposition, la princesse attendue sous la tente blanche avec son voile d’épousée. Le conte annoncé par l’étalage se réalise, et la prédiction de Bourdoncle est accomplie."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la construction et la valeur de la phrase de la ligne 4, « Et si je vous épousais, Denise, partiriez-vous ? »",
+    "Réponse : la phrase repose sur un système hypothétique. La subordonnée circonstancielle de condition, « si je vous épousais », est introduite par la conjonction si ; son verbe est à l’imparfait de l’indicatif. La principale, « partiriez-vous », est au conditionnel présent. Ce couple exprime une hypothèse portant sur l’avenir et présentée comme réalisable : c’est le potentiel. La phrase est en même temps une interrogation totale, à laquelle on peut répondre par oui ou par non, marquée par l’inversion du sujet et par le point d’interrogation. Denise est mis en apostrophe. Par politesse et par crainte, Mouret déguise donc une demande en mariage en simple supposition. La forme grammaticale traduit sa peur d’un nouveau refus."
+   ],
+   "conclusion": [
+    "La fin du roman donne deux victoires pour une seule défaite. Le magasin a gagné son premier million en un jour, Denise a gagné sans avoir combattu, et Mouret, vaincu, est heureux. Zola offre ainsi un dénouement lumineux, rare chez lui, sans oublier l’argent, les ragots ni la morte dont le portrait domine la pièce. L’amour ne détruit pas le commerce : il en prend la direction."
+   ],
+   "ouverture": [
+    "Ce dénouement rappelle Pamela, roman de Samuel Richardson paru en 1740, où une jeune servante résiste à son maître jusqu’à ce qu’il l’épouse. Dans les deux livres, on soupçonne l’héroïne de calcul et le mariage récompense sa constance. Zola ajoute l’économie : Denise épouse aussi une entreprise. La scène répond enfin à l’incipit, où la même jeune fille regardait de la rue ce magasin qu’elle va gouverner."
+   ]
+  }
+ ],
+ "fiche_bac": {
+  "intro": "Au Bonheur des Dames se prête à la lecture cursive et peut nourrir une dissertation sur le roman et le récit. Le livre est long ; retenez les trois grandes ventes, le chapitre de l’inventaire, l’enterrement de Geneviève et la dernière scène, qui suffisent à construire la plupart des plans.",
+  "problematiques": [
+   "Comment un lieu peut-il devenir le personnage principal d’un roman ?",
+   "Le roman célèbre-t-il le commerce moderne ou dénonce-t-il ses ravages ?",
+   "Denise est-elle une héroïne ordinaire ou une figure idéale ?",
+   "En quoi la conquête amoureuse et la conquête commerciale obéissent-elles aux mêmes règles ?",
+   "Comment Zola concilie-t-il l’enquête documentaire et l’imagination épique ?"
+  ],
+  "axes": [
+   {
+    "titre": "Axe 1 : un roman du grand magasin, vivant et dévorant",
+    "arguments": [
+     "Le magasin grandit d’un chapitre à l’autre : 19 rayons et 403 employés au chapitre 2, 39 rayons et 1 800 employés au chapitre 9, 50 rayons et 3 045 employés au chapitre 14.",
+     "Les métaphores en font un être animé : phare au chapitre 1, ogre et champ de bataille au chapitre 4, cathédrale au chapitre 9, chambre nuptiale au chapitre 14.",
+     "Il impose son rythme aux humains : renvois de l’été, inventaire du mois d’août, grandes ventes du lundi, recette portée chaque soir par Lhomme."
+    ]
+   },
+   {
+    "titre": "Axe 2 : une société transformée par l’argent et le désir",
+    "arguments": [
+     "Les clientes illustrent des degrés de dépendance, de la prudente Mme Bourdelais à Mme de Boves, voleuse prise au rayon des dentelles.",
+     "Les commis luttent entre eux : Hutin élimine Robineau, puis Bouthemont, avant d’être menacé par Favier.",
+     "Les boutiquiers meurent de ne pas pouvoir suivre : Baudu refuse de changer, Bourras refuse de vendre, Robineau s’épuise à baisser le prix de sa soie."
+    ]
+   },
+   {
+    "titre": "Axe 3 : Denise, ou la victoire de la douceur",
+    "arguments": [
+     "Elle dit non à tous ceux qui abusent de leur pouvoir : Jouve au réfectoire, Mouret pendant l’inventaire, Mme Desforges chez elle.",
+     "Son influence améliore la vie des employés au chapitre 12, avec les congés, la caisse de secours, les cours du soir et la protection de Pauline enceinte.",
+     "Sa réussite garde une part d’ombre : elle épouse l’homme qui a ruiné son oncle, et ne parvient à sauver ni Bourras ni les Baudu."
+    ]
+   }
+  ],
+  "sujets": [
+   "Un roman doit-il faire admirer ses personnages ? Vous répondrez en vous appuyant sur Au Bonheur des Dames et sur d’autres romans que vous connaissez.",
+   "Dans quelle mesure le décor d’un roman peut-il compter autant que ses personnages ?",
+   "Le romancier réaliste se contente-t-il d’enregistrer la société de son temps ?",
+   "Pensez-vous que la fin d’Au Bonheur des Dames soit une fin heureuse ?",
+   "Le personnage de roman se construit-il contre la société ou grâce à elle ?"
+  ],
+  "oeuvres_en_echo": [
+   "Émile Zola, Pot-Bouille (1882) : le roman précédent du cycle montre le jeune Octave Mouret, vendeur et séducteur, avant son mariage avec Mme Hédouin.",
+   "Honoré de Balzac, La Maison du chat-qui-pelote (1830) : une boutique de drap à l’ancienne, avec son patron, sa fille et son premier commis, comme chez les Baudu.",
+   "Émile Zola, Le Ventre de Paris (1873) : un autre temple parisien de la marchandise, les Halles, décrit par accumulation et par métaphores.",
+   "Émile Zola, L’Argent (1891) : la spéculation boursière, un conquérant sans scrupules et une femme lucide qui mesure les dégâts.",
+   "Georges Perec, Les Choses (1965) : un jeune couple dominé par le désir d’acheter, héritier lointain des clientes de Mouret."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "De quelle ville Denise arrive-t-elle au début du roman ?",
+   "choix": [
+    "Grenoble",
+    "Chartres",
+    "Valognes",
+    "Plassans"
+   ],
+   "bonne": 2,
+   "explication": "Elle vient de Valognes, dans le Cotentin, par un train de Cherbourg (chapitre 1). Grenoble est la ville de Marguerite, Chartres celle de Pauline."
+  },
+  {
+   "q": "Quel commerce tient l’oncle Baudu ?",
+   "choix": [
+    "Une boutique de drap et de flanelle",
+    "Un magasin de parapluies",
+    "Une pâtisserie",
+    "Un commerce de soie"
+   ],
+   "bonne": 0,
+   "explication": "Le Vieil Elbeuf vend des draps et des flanelles, en face du Bonheur des Dames. Les parapluies sont la spécialité de Bourras, la soie celle de Robineau."
+  },
+  {
+   "q": "Qui prédit dès le chapitre 2 qu’une femme vengera toutes les autres ?",
+   "choix": [
+    "Vallagnosc",
+    "Bourdoncle",
+    "Mme Hédouin",
+    "Hutin"
+   ],
+   "bonne": 1,
+   "explication": "Bourdoncle avertit Mouret pendant l’inspection du matin. Le baron Hartmann reprendra l’avertissement plus tard."
+  },
+  {
+   "q": "Que possède le baron Hartmann qui intéresse tant Mouret ?",
+   "choix": [
+    "Une fabrique de soie à Lyon",
+    "Un journal",
+    "Un magasin rival",
+    "Des terrains, par sa banque, le Crédit Immobilier"
+   ],
+   "bonne": 3,
+   "explication": "Au chapitre 3, Mouret veut associer le Crédit Immobilier à ses agrandissements vers la future rue du Dix-Décembre."
+  },
+  {
+   "q": "Pourquoi Denise est-elle renvoyée au chapitre 6 ?",
+   "choix": [
+    "Elle a volé une dentelle",
+    "Elle a insulté une cliente",
+    "Jouve l’a dénoncée après l’avoir vue avec son frère Jean",
+    "Elle a refusé de travailler un dimanche"
+   ],
+   "bonne": 2,
+   "explication": "Jouve, qu’elle a repoussé au réfectoire, la surprend au sous-sol avec Jean, qu’il prend pour un amant. Bourdoncle la congédie sans prévenir Mouret."
+  },
+  {
+   "q": "Quel objet Bourras fabrique-t-il ?",
+   "choix": [
+    "Des parapluies",
+    "Des chapeaux",
+    "Des gants",
+    "Des jouets"
+   ],
+   "bonne": 0,
+   "explication": "Bourras sculpte des manches de parapluies et de cannes dans une masure accolée au grand magasin."
+  },
+  {
+   "q": "Pour qui Colomban abandonne-t-il Geneviève ?",
+   "choix": [
+    "Pauline",
+    "Marguerite",
+    "Mlle de Fontenailles",
+    "Clara"
+   ],
+   "bonne": 3,
+   "explication": "Il aime Clara, vendeuse aux confections, qui l’attire par jeu puis lui ferme sa porte (chapitres 12 et 13)."
+  },
+  {
+   "q": "Que répond Denise à la déclaration de Mouret pendant l’inventaire ?",
+   "choix": [
+    "Elle demande un délai",
+    "Elle refuse",
+    "Elle accepte de dîner le lendemain",
+    "Elle réclame le mariage"
+   ],
+   "bonne": 1,
+   "explication": "Au chapitre 10, elle refuse tout net : elle ne veut pas être une passade et n’accepte pas de partager. Elle ne parle pas de mariage."
+  },
+  {
+   "q": "Quel rayon est créé pour Denise au chapitre 12 ?",
+   "choix": [
+    "La parfumerie",
+    "Les dentelles",
+    "Les costumes pour enfants",
+    "Les ombrelles"
+   ],
+   "bonne": 2,
+   "explication": "La direction dédouble les robes et costumes et nomme Denise première d’un rayon de costumes pour enfants."
+  },
+  {
+   "q": "Comment finit Robineau ?",
+   "choix": [
+    "Il se jette sous un omnibus, mais survit",
+    "Il redevient second à la soie",
+    "Il part pour Lyon",
+    "Il meurt dans un incendie"
+   ],
+   "bonne": 0,
+   "explication": "En faillite au chapitre 13, il tente de se tuer place Gaillon. Il s’en sort avec la jambe gauche cassée."
+  },
+  {
+   "q": "Que vole Mme de Boves au chapitre 14 ?",
+   "choix": [
+    "Des gants",
+    "Un manteau",
+    "Des bijoux",
+    "Des dentelles"
+   ],
+   "bonne": 3,
+   "explication": "On trouve sur elle environ quatorze mille francs de dentelles, dont douze mètres de point d’Alençon."
+  },
+  {
+   "q": "À combien se monte la recette du dernier jour ?",
+   "choix": [
+    "Environ 80 000 francs",
+    "Un peu plus d’un million de francs",
+    "587 210 francs",
+    "Dix millions de francs"
+   ],
+   "bonne": 1,
+   "explication": "Lhomme annonce un million deux cent quarante-sept francs quatre-vingt-quinze. Les 80 742 francs sont la recette du chapitre 4, les 587 210 francs celle du chapitre 9."
+  },
+  {
+   "q": "Quel portrait domine la scène finale ?",
+   "choix": [
+    "Celui de Mme Desforges",
+    "Celui du baron Hartmann",
+    "Celui de Mme Hédouin",
+    "Celui de Denise"
+   ],
+   "bonne": 2,
+   "explication": "Le portrait de la première femme de Mouret, morte avant le début du récit, sourit au-dessus du couple."
+  }
+ ],
+ "contexte": {
+  "intro": "Zola écrit au début des années 1880 un roman qui se passe sous le Second Empire : il raconte la naissance d’un commerce que ses lecteurs fréquentent tous les jours.",
+  "auteur": [
+   "Émile Zola naît à Paris le 2 avril 1840. Il grandit à Aix-en-Provence, où il se lie avec Paul Cézanne, puis revient à Paris et échoue au baccalauréat. De 1862 à 1866, il travaille à la librairie Hachette, où il devient chef de la publicité. Cette expérience du commerce et de la réclame n’est pas sans rapport avec les inventions qu’il prêtera à Mouret.",
+   "De 1871 à 1893, il publie les vingt romans des Rougon-Macquart, sous-titrés Histoire naturelle et sociale d’une famille sous le Second Empire. L’Assommoir, en 1877, lui apporte le succès et le scandale. Au Bonheur des Dames est le onzième volume du cycle. Il suit Pot-Bouille, paru en 1882, qui racontait les débuts parisiens d’Octave Mouret. Zola meurt en 1902, quatre ans après avoir pris la défense du capitaine Dreyfus.",
+   "Pour ce livre, il visite des après-midi entiers le Bon Marché, les Grands Magasins du Louvre et la Place Clichy, interroge des responsables et remplit des carnets d’enquête. Il rédige ensuite le roman dans sa maison de Médan, du 28 mai 1882 au 25 janvier 1883."
+  ],
+  "epoque": [
+   "L’action se déroule entre 1864 et 1869. Paris est alors transformé par de grands travaux, et le roman en porte la trace avec la rue du Dix-Décembre, sur laquelle Mouret construit sa façade. Cette rue a existé : décidée en 1864, percée en 1868, elle reçoit ce nom en 1869 pour célébrer l’élection de Louis-Napoléon Bonaparte, le 10 décembre 1848. Après la chute de l’Empire, elle devient la rue du Quatre-Septembre.",
+   "Le modèle le plus connu du Bonheur des Dames est le Bon Marché. Fondé en 1838 par les frères Videau, il passe en 1863 entre les mains d’Aristide Boucicaut et de sa femme, qui entreprennent de l’agrandir en 1869. L’architecte Louis-Charles Boileau et l’ingénieur Armand Moisant lui donnent une charpente métallique. Le roman, lui, cite le Bon Marché et le Louvre comme des concurrents de Mouret."
+  ],
+  "reception": [
+   "Le roman paraît d’abord en feuilleton dans le journal Gil Blas, du 17 décembre 1882 au 1er mars 1883, puis en volume chez Charpentier. L’accueil est plutôt favorable. Après la noirceur de L’Assommoir, de Nana et de Pot-Bouille, la critique apprécie l’optimisme du récit et sa fin morale. L’écrivain Joris-Karl Huysmans écrit à Zola en mars 1883 pour lui dire son admiration.",
+   "Le livre a été porté plusieurs fois à l’écran. Julien Duvivier en tire en 1930 son dernier film muet, avec Dita Parlo dans le rôle de Denise ; il transpose l’histoire à la fin des années 1920 et tourne aux Galeries Lafayette, alors en travaux. André Cayatte en donne une autre version en 1943, avec Michel Simon en Baudu et Albert Préjean en Mouret. La série britannique The Paradise, diffusée par la BBC en 2012, s’en inspire également."
+  ],
+  "sources": [
+   {
+    "titre": "Encyclopædia Universalis, Au Bonheur des Dames, Émile Zola (Guy Belzane)",
+    "url": "https://www.universalis.fr/encyclopedie/au-bonheur-des-dames/"
+   },
+   {
+    "titre": "Encyclopædia Universalis, Zola Émile (1840-1902)",
+    "url": "https://www.universalis.fr/encyclopedie/emile-zola/"
+   },
+   {
+    "titre": "Wikipédia, Au Bonheur des Dames (genèse, parution, adaptations)",
+    "url": "https://fr.wikipedia.org/wiki/Au_Bonheur_des_Dames"
+   },
+   {
+    "titre": "Wikipédia, Le Bon Marché",
+    "url": "https://fr.wikipedia.org/wiki/Le_Bon_March%C3%A9"
+   },
+   {
+    "titre": "Wikipédia, Rue du Quatre-Septembre (Paris)",
+    "url": "https://fr.wikipedia.org/wiki/Rue_du_Quatre-Septembre_(Paris)"
+   },
+   {
+    "titre": "Wikipédia, Au Bonheur des Dames (film, 1930)",
+    "url": "https://fr.wikipedia.org/wiki/Au_Bonheur_des_Dames_(film,_1930)"
+   }
+  ]
+ },
+ "faq_pages": {
+  "resume": [
+   {
+    "q": "Combien de pages compte Au Bonheur des Dames ?",
+    "r": "Le texte de l’édition Promet compte quatorze chapitres et environ 156 600 mots, soit l’équivalent de 626 pages de 250 mots. Le nombre de pages d’une édition imprimée change selon le format et les notes. Les versions abrégées destinées au collège sont beaucoup plus courtes : vérifiez sur la couverture que la vôtre est bien celle demandée par votre professeur."
+   },
+   {
+    "q": "Comment se termine Au Bonheur des Dames ?",
+    "r": "Le soir de l’exposition de blanc, Mouret demande Denise en mariage alors qu’elle s’apprête à quitter le magasin. Elle refuse d’abord, puis avoue qu’elle l’aime. Le roman s’arrête sur leur étreinte, devant une recette d’un million de francs. Elle doit passer un mois à Valognes, puis il ira la chercher pour la ramener à son bras."
+   },
+   {
+    "q": "Que faut-il retenir du premier chapitre ?",
+    "r": "Denise arrive à Paris avec Jean et Pépé, admire les vitrines du grand magasin et découvre la boutique déserte de son oncle Baudu, qui ne peut pas l’employer. Le chapitre pose les deux camps, l’ancien et le nouveau commerce, face à face dans la même rue. Il se termine par la décision de Denise de proposer ses services à l’ennemi de la famille."
+   },
+   {
+    "q": "Peut-on lire Au Bonheur des Dames en ligne ?",
+    "r": "Oui. Zola est mort en 1902 et son œuvre appartient au domaine public. Le texte intégral se trouve gratuitement sur des bibliothèques numériques comme Wikisource ou le Projet Gutenberg. Pour une étude en classe, une édition annotée reste utile : elle explique le vocabulaire des étoffes et du commerce, abondant dans les chapitres 4, 9 et 14."
+   }
+  ],
+  "personnages": [
+   {
+    "q": "Quels sont les personnages principaux d’Au Bonheur des Dames ?",
+    "r": "Denise Baudu, vendeuse normande, et Octave Mouret, directeur du magasin, forment le couple central. Autour d’eux comptent Bourdoncle, l’associé hostile, Mme Desforges, la maîtresse délaissée, et le baron Hartmann, le financier. Du côté du petit commerce, retenez l’oncle Baudu, sa fille Geneviève, Bourras et Robineau. Pauline et Deloche sont les amis fidèles de Denise."
+   },
+   {
+    "q": "Quelle description peut-on faire de Denise ?",
+    "r": "Elle a vingt ans, un corps menu, de lourds cheveux blonds et un visage que l’on trouve banal tant qu’elle ne sourit pas. Son caractère compte davantage : patience, franchise, bon sens et une douceur qui ne cède jamais. Elle élève seule ses deux frères. Partie du dernier rang des vendeuses, elle devient première, puis fiancée du directeur."
+   },
+   {
+    "q": "Octave Mouret apparaît-il dans d’autres romans de Zola ?",
+    "r": "Oui. Il est au centre de Pot-Bouille, publié en 1882, juste avant Au Bonheur des Dames. On l’y voit arriver à Paris, multiplier les conquêtes dans un immeuble bourgeois et épouser Mme Hédouin, propriétaire du magasin. Il appartient à la famille des Rougon-Macquart, dont le cycle compte vingt romans."
+   }
+  ],
+  "themes-et-analyse": [
+   {
+    "q": "Quelle est la morale d’Au Bonheur des Dames ?",
+    "r": "Zola ne donne pas de leçon explicite. Le récit suggère que le grand magasin devait l’emporter, parce qu’il répond à son époque, mais que cette victoire coûte des vies. Il suggère aussi que tout ne s’achète pas : Mouret obtient des millions, et seule une demande sincère, faite d’égal à égale, lui permet d’épouser Denise."
+   },
+   {
+    "q": "Quels sont les thèmes principaux du roman ?",
+    "r": "Le roman traite de la naissance de la consommation moderne, de la ruine des petites boutiques, des conditions de travail des employés et de la condition des femmes, à la fois reines et proies du commerce. L’amour de Mouret et de Denise relie ces sujets. S’y ajoutent la transformation de Paris et l’idée d’un progrès qui fait des victimes."
+   },
+   {
+    "q": "Quel passage choisir pour un commentaire de texte ?",
+    "r": "L’incipit convient bien pour étudier un regard et une description. La fin de la vente du chapitre 4 permet de travailler les métaphores guerrières. La nuit de Denise, au chapitre 13, ouvre une réflexion sur le progrès. Le dénouement réunit le dialogue amoureux et l’argent. Dans chaque cas, partez du point de vue avant de relever les images."
+   },
+   {
+    "q": "Pourquoi étudie-t-on Au Bonheur des Dames en quatrième ?",
+    "r": "Le roman permet d’aborder le réalisme et le naturalisme à travers un lieu familier, le grand magasin. Les élèves y suivent une héroïne jeune, qui travaille et affronte l’injustice. On lit souvent des extraits ou une version abrégée : l’arrivée de Denise, son embauche, sa première journée de vente, l’inauguration et la demande en mariage."
+   }
+  ]
+ }
+}

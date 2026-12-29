@@ -4773,62 +4773,64 @@
 "source": "pdf-tiers"
 },
 "103": {
-"mots": 121744,
-"pages": 487,
-"lecture_min": 529,
-"ecoute_min": 812,
+"mots": 111665,
+"pages": 447,
+"lecture_min": 486,
+"ecoute_min": 744,
 "ecoute_reelle": false,
-"chapitres": 0,
-"phrases": 6110,
-"mots_par_phrase": 19.9,
+"chapitres": 30,
+"phrases": 5926,
+"mots_par_phrase": 18.8,
 "indice": "Kandel-Moles",
-"lisibilite": 80,
+"lisibilite": 79,
 "niveau": "facile",
 "vocabulaire_rare": [
-"cliff",
 "porridge",
 "gipsy",
-"anaire",
-"voûtez",
-"fàché",
-"dit-it",
-"anection",
-"clifï",
-"tsabella",
-"dimculté",
 "mariions",
-"enfànt",
-"merton",
-"résidiez"
+"résidiez",
+"pleurnichez"
 ],
 "noms": [
 [
-"Gimmerton",
-32
+"Heathcliff",
+469
 ],
 [
-"Lin",
-19
+"Linton",
+382
 ],
 [
-"Cathe",
-19
+"Catherine",
+369
 ],
 [
-"Heath",
-18
+"Hareton",
+152
 ],
 [
-"Haworth",
-11
+"Earnshaw",
+123
 ],
 [
-"Satan",
-6
+"Edgar",
+121
 ],
 [
-"Angleterre",
-5
+"Joseph",
+120
+],
+[
+"Heights",
+92
+],
+[
+"Cathy",
+91
+],
+[
+"Nelly",
+88
 ]
 ],
 "langue": "fr",
@@ -5131,47 +5133,44 @@
 "source": "pdf-tiers"
 },
 "108": {
-"mots": 74752,
-"pages": 299,
-"lecture_min": 325,
-"ecoute_min": 498,
+"mots": 72512,
+"pages": 290,
+"lecture_min": 315,
+"ecoute_min": 483,
 "ecoute_reelle": false,
-"chapitres": 0,
-"phrases": 4021,
-"mots_par_phrase": 18.6,
+"chapitres": 33,
+"phrases": 3979,
+"mots_par_phrase": 18.2,
 "indice": "Kandel-Moles",
-"lisibilite": 78,
+"lisibilite": 76,
 "niveau": "facile",
 "vocabulaire_rare": [
-"varde",
-"convulsionnait",
-"étaitpas",
-"gnances",
-"plaudissait",
-"ginaient",
-"potente",
-"paraly"
+"convulsionnait"
 ],
 "noms": [
 [
 "Thérèse",
-443
+472
 ],
 [
 "Laurent",
-440
+462
 ],
 [
 "Camille",
-262
+276
 ],
 [
 "Raquin",
-175
+185
 ],
 [
 "Michaud",
-65
+70
+],
+[
+"Grivet",
+63
 ],
 [
 "Olivier",
@@ -5179,19 +5178,15 @@
 ],
 [
 "Seine",
-27
-],
-[
-"Thé",
-25
+28
 ],
 [
 "Suzanne",
-25
+27
 ],
 [
-"Lau",
-18
+"Pont-Neuf",
+19
 ]
 ],
 "langue": "fr",
@@ -7654,7 +7649,8 @@
 "losophiques",
 "loppements",
 "liqueux",
-"niale"
+"niale",
+"tistique"
 ],
 "noms": [
 [
@@ -7718,6 +7714,7 @@
 "iiand",
 "micien",
 "cpiil",
+"hruit",
 "polili",
 "plusieuis",
 "loiil",
@@ -7727,8 +7724,7 @@
 "lionnne",
 "rospectus",
 "aromatisez",
-"ropos",
-"jusipi"
+"ropos"
 ],
 "noms": [
 [
@@ -21247,16 +21243,16 @@
 "source": "pdf-promet"
 },
 "367": {
-"mots": 13689,
-"pages": 55,
-"lecture_min": 60,
+"mots": 12927,
+"pages": 52,
+"lecture_min": 56,
 "ecoute_min": 59,
 "ecoute_reelle": true,
 "chapitres": 1,
-"phrases": 410,
-"mots_par_phrase": 33.4,
+"phrases": 391,
+"mots_par_phrase": 33.1,
 "indice": "Kandel-Moles",
-"lisibilite": 68,
+"lisibilite": 69,
 "niveau": "assez facile",
 "vocabulaire_rare": [
 "condamnerai-je"
@@ -21267,16 +21263,16 @@
 53
 ],
 [
-"Socrate",
-37
-],
-[
 "Mélitus",
 37
 ],
 [
+"Socrate",
+22
+],
+[
 "Anytus",
-16
+14
 ]
 ],
 "langue": "fr",
