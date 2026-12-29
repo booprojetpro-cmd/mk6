@@ -13,6 +13,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from commun import *
 import pages_contenu as PC
 import pages_site as PS
+import pages_methode as PM
 
 OUT = os.path.join(ROOT, "livres")
 STOP_NOMS = {"Dieu", "Roi", "Monsieur", "Madame", "Mademoiselle", "Mon", "Ma", "Ciel", "Mort", "Ange", "Chœur", "Seigneur",
@@ -24,6 +25,12 @@ def load_data():
     f = os.path.join(ROOT, "seo", "donnees.json")
     d = json.load(open(f, encoding="utf-8")) if os.path.exists(f) else {}
     return {int(k): v for k, v in d.items()}
+
+def niveau_a():
+    """Identifiants des œuvres les plus demandées (seo/mots-cles.csv, niveau A)."""
+    import csv
+    f = os.path.join(ROOT, "seo", "mots-cles.csv")
+    return {int(x["id"]) for x in csv.DictReader(open(f, encoding="utf-8")) if x["niveau"] == "A"} if os.path.exists(f) else set()
 
 def noms(d):
     return [n for n, c in d.get("noms", []) if n not in STOP_NOMS][:6]
@@ -79,12 +86,9 @@ def reponse_directe(b, d, contenu):
     elif d["lecture_min"] >= 900: s += " C’est une lecture au long cours."
     return s
 
-def de(a):
-    return ("d’" if a[:1] in "AEIOUYÉÈÊÂÎÔ" else "de ") + a
-
 def best_title(t, a, subs):
     if subs: cands = [f"{t} ({a}) : résumé, personnages, analyse", f"{t} : résumé, personnages, analyse", f"{t} : résumé et analyse"]
-    else: cands = [f"{t} {de(a)} : résumé, chiffres et lecture en ligne", f"{t} ({a}) : résumé et lecture en ligne",
+    else: cands = [f"{t} {de(a)} : résumé, nombre de pages, lire en ligne", f"{t} ({a}) : résumé, nombre de pages, lire en ligne", f"{t} ({a}) : résumé et lecture en ligne",
                    f"{t} {de(a)} : résumé et lecture", f"{t} : résumé et lecture en ligne", f"{t} ({a}) : résumé", f"{t} : résumé"]
     for c in cands:
         if len(c) <= 64: return c
@@ -115,9 +119,9 @@ def hub(b, data, pct, cats, auths, cat_slug, auth_slug, contenus, textes, reg):
     p = Page(f"livres/{slug}.html")
     d = data.get(b["id"], {})
     c = contenus.get(b["id"], {})
-    subs = PC.subpages(b, c) if c else []
+    subs = PC.subpages(b, c) if c else PC.LEGERES.get(b["id"], [])
     img = f"{SITE}/couverture/{b['cover']}"
-    title = best_title(t, a, subs)
+    title = best_title(t, a, subs if c else [])
     desc = trunc(reponse_directe(b, d, c) + " " + b["synopsis"], 155)
     book = {"@context": "https://schema.org", "@type": "Book", "@id": p.url + "#livre", "name": t, "url": p.url,
             "author": {"@type": "Person", "name": a}, "inLanguage": b["lang"], "genre": b["category"], "image": img,
@@ -209,6 +213,14 @@ def main():
     cat_slug = {c: "categorie-" + slugify(c) for c in cats}
     auth_slug = {a: "auteur-" + slugify(a) for a in auths if len(auths[a]) >= 2}
     reg = []
+    PC.AUDIOS[:] = [b for b in books if b["audio"]]
+    demandees = niveau_a()
+    for b in books:
+        if b["id"] not in contenus:
+            l = PC.subpages_legeres(b, b["id"] in demandees and b["lang"] == "fr" and data.get(b["id"], {}).get("mots", 0) > 3000)
+            if l: PC.LEGERES[b["id"]] = l
+    memoriser_pages([f for d_ in ("livres", "oeuvres", "listes", "etudes", "methode") for f in glob.glob(os.path.join(ROOT, d_, "**", "*.html"), recursive=True)]
+                    + [f for f in glob.glob(os.path.join(ROOT, "*.html")) if "%%" not in f and os.path.relpath(f, ROOT) in LASTMOD])
     # on repart de zéro dans livres/ (pages générées uniquement ; seo.css et img/ restent)
     for f in glob.glob(os.path.join(OUT, "*.html")) + glob.glob(os.path.join(OUT, "*", "*.html")):
         if "/img/" not in f: os.remove(f)
@@ -240,6 +252,7 @@ def main():
             sorted(al, key=lambda x: data.get(x["id"], {}).get("ecoute_min", 0)), data, reg)
     PS.generate(books, data, pct, contenus, textes, cats, auths, cat_slug, auth_slug, reg)
     PC.generate_hors_catalogue(books, data, reg)
+    PM.generate(books, data, contenus, textes, reg)
     PS.sitemaps_robots_llms(books, reg, save_lastmod(reg))
     print(len(reg), "pages générées")
 

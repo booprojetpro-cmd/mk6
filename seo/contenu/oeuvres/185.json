@@ -1,0 +1,1000 @@
+{
+ "id": 185,
+ "titre_court": "Roméo et Juliette",
+ "genre": "tragédie en cinq actes (vers et prose en anglais ; ici en traduction française en prose)",
+ "date": "vers 1595 (première édition : 1597)",
+ "reponse_directe": "Roméo et Juliette est une tragédie de William Shakespeare, écrite vers 1595. À Vérone, Roméo Montaigu et Juliette Capulet s’aiment malgré la haine de leurs familles et se marient en secret. Un duel mortel, l’exil de Roméo et une lettre jamais remise conduisent les deux amants au suicide, qui réconcilie enfin leurs pères.",
+ "resume_court": "Roméo rencontre Juliette à un bal où il s’est glissé masqué. Frère Laurence les unit dès le lendemain. Le même jour, Roméo venge son ami Mercutio en tuant Tybalt, cousin de Juliette : il est banni. Pour échapper à un mariage forcé avec Pâris, Juliette avale un breuvage qui la fait passer pour morte. Roméo, mal informé, s’empoisonne près d’elle ; à son réveil, elle se poignarde. Devant les corps, Montaigu et Capulet se donnent la main.",
+ "resume": [
+  "La pièce s’ouvre sur un prologue qui dit tout d’avance : à Vérone, deux maisons ennemies, les Montaigu et les Capulet, ne cesseront de se haïr qu’après la mort de leurs enfants. Au premier acte, une querelle de valets tourne à l’émeute. Benvolio, neveu de Montaigu, veut séparer les combattants ; Tybalt, neveu de la signora Capulet, veut se battre. Le prince Escalus menace de mort ceux qui troubleront encore les rues. Roméo, fils unique des Montaigu, reste à l’écart : il souffre d’aimer Rosaline, qui a juré de rester chaste.",
+  "Le soir même, Capulet donne une fête où le comte Pâris doit faire sa cour à Juliette, sa fille, qui n’a pas encore quatorze ans. Roméo s’y rend masqué avec Benvolio et Mercutio pour y voir Rosaline. Il aperçoit Juliette et oublie tout le reste. Ils se parlent, s’embrassent, puis découvrent chacun le nom de l’autre. Tybalt a reconnu la voix de Roméo ; Capulet lui interdit de troubler la fête, et il sort plein de rancune.",
+  "Au deuxième acte, Roméo saute le mur du jardin des Capulet. Juliette, à sa fenêtre, avoue son amour sans savoir qu’il l’écoute. Ils échangent leurs serments et décident de se marier. À l’aube, Roméo va trouver frère Laurence, un franciscain qui connaît les plantes. Le religieux accepte de les unir dans l’espoir de réconcilier les deux familles. La nourrice de Juliette sert de messagère, et le mariage est célébré l’après-midi même.",
+  "L’acte III fait basculer la pièce. Tybalt provoque Roméo, qui refuse de se battre contre un homme devenu son parent. Mercutio, indigné, tire l’épée à sa place. Roméo s’interpose et Tybalt blesse Mercutio par-dessous son bras. Mercutio meurt en maudissant les deux maisons. Roméo tue Tybalt. Le prince le condamne à l’exil. Juliette, d’abord déchirée entre son cousin et son mari, choisit son mari. Les époux passent une seule nuit ensemble ; au chant de l’alouette, Roméo part pour Mantoue. Aussitôt après, la signora Capulet annonce à sa fille qu’elle épousera Pâris le jeudi. Elle refuse ; son père menace de la chasser. Sa mère se détourne et sa nourrice lui conseille de céder.",
+  "À l’acte IV, Juliette court chez frère Laurence, un poignard à la main. Il lui propose un breuvage qui lui donnera pendant quarante-deux heures l’apparence d’une morte : on la portera au tombeau de famille, et Roméo, averti par lettre, viendra l’y chercher. Juliette feint l’obéissance ; son père, ravi, avance la noce au lendemain. Seule dans sa chambre, elle surmonte sa terreur et boit. Au matin, la nourrice la croit morte, et la fête devient un enterrement.",
+  "L’acte V se joue sur un retard. Frère Jean, chargé de la lettre, a été enfermé dans une maison soupçonnée de contagion. Le domestique Balthasar, lui, arrive à Mantoue et annonce la mort de Juliette. Roméo achète du poison à un apothicaire misérable et gagne le cimetière de Vérone. Pâris, venu fleurir la tombe, veut l’arrêter ; Roméo le tue, puis exauce sa dernière prière en le couchant près de Juliette. Il contemple sa femme, l’embrasse, boit le poison et meurt.",
+  "Frère Laurence arrive trop tard. Juliette se réveille, voit Roméo mort et refuse de suivre le religieux, que le bruit fait fuir. Elle cherche du poison sur les lèvres de son mari, n’en trouve pas, et se frappe avec son poignard. Le prince, Capulet et Montaigu accourent ; la signora Montaigu est morte de chagrin dans la nuit. Frère Laurence raconte tout. Les deux pères se donnent la main, et Montaigu promet une statue d’or à Juliette. Le prince conclut qu’il « n’y eut jamais une histoire plus douloureuse que celle de Juliette et de son Roméo »."
+ ],
+ "chapitres": [
+  {
+   "titre": "Prologue — Le Chœur annonce la mort des amants",
+   "resume": "Avant le premier acte, une voix s’adresse au public. Elle situe l’action à Vérone, présente deux familles de même rang que sépare une haine ancienne, et annonce qu’un couple d’amants, né de ces deux ennemis, mourra. Cette mort, ajoute-t-elle, sera la seule chose capable d’arrêter la querelle des parents. Le spectateur connaît donc la fin avant d’avoir vu un seul personnage : toute la pièce sera regardée avec cette certitude. Le Prologue se termine en demandant au public une oreille attentive pour les deux heures du spectacle.",
+   "citation": "De la race funeste de ces deux ennemis a pris naissance, sous des étoiles funestes, un couple d’amants infortunés"
+  },
+  {
+   "titre": "Acte I, scène 1 — La rixe sur la place publique",
+   "resume": "Samson et Grégoire, domestiques des Capulet, échangent des plaisanteries puis provoquent Abraham, domestique des Montaigu : Samson mord son pouce, geste d’insulte. On se bat. Benvolio essaie de séparer les valets, Tybalt l’attaque, des citoyens s’en mêlent, et les deux vieux chefs réclament leur épée pendant que leurs femmes les retiennent. Le prince arrête tout : la prochaine bagarre sera punie de mort. Restés seuls avec Benvolio, les Montaigu s’inquiètent de leur fils, qui fuit la lumière et s’enferme. Roméo arrive et avoue à son cousin qu’il aime sans espoir une femme décidée à rester chaste. Benvolio lui conseille de regarder d’autres beautés.",
+   "citation": "Quoi ! l’épée est tirée et tu parles de paix ! Je hais ce mot comme je hais l’enfer, tous les Montaigu et toi."
+  },
+  {
+   "titre": "Acte I, scène 2 — La demande de Pâris et l’invitation au bal",
+   "resume": "Le comte Pâris demande la main de Juliette. Capulet la trouve trop jeune et voudrait attendre deux étés, mais il encourage le prétendant à gagner le cœur de sa fille, dont le consentement compte à ses yeux. Il l’invite à la fête du soir et charge un domestique de porter les invitations. Or ce domestique ne sait pas lire : il demande à Roméo, qu’il croise dans la rue, de déchiffrer la liste. Roméo y découvre le nom de Rosaline. Benvolio le pousse à aller au bal pour comparer Rosaline aux autres jeunes filles ; Roméo accepte, certain que personne ne l’égalera.",
+   "citation": "ma volonté n’est qu’une dépendance de son consentement"
+  },
+  {
+   "titre": "Acte I, scène 3 — Juliette, sa mère et la nourrice",
+   "resume": "La signora Capulet veut parler mariage à sa fille. La nourrice l’interrompt pour calculer l’âge de Juliette, qui aura quatorze ans la veille de la Saint-Pierre, et répète avec gourmandise une plaisanterie grivoise de son mari sur la petite fille tombée sur le nez. La mère fait ensuite l’éloge de Pâris en le comparant à un livre auquel il ne manque qu’une couverture. Juliette, qui n’a jamais pensé au mariage, répond avec prudence : elle regardera Pâris, mais n’ira pas plus loin que ce que sa mère permettra. Un domestique annonce l’arrivée des convives.",
+   "citation": "C’est un honneur auquel je n’ai jamais pensé."
+  },
+  {
+   "titre": "Acte I, scène 4 — La reine Mab",
+   "resume": "Roméo, Mercutio, Benvolio et d’autres masques vont à la fête avec des flambeaux. Roméo, mélancolique, refuse de danser et préfère porter la torche. Il dit avoir fait un songe ; Mercutio se moque de lui avec une longue tirade sur la reine Mab, fée minuscule dont le char est une coquille de noisette et qui donne à chacun le rêve de ses désirs : les amants rêvent d’amour, les courtisans de places, les soldats de combats. Roméo l’interrompt. Resté grave, il confie un pressentiment : cette nuit pourrait être le début d’événements qui le mèneront à une mort prématurée.",
+   "citation": "Tu as raison, car je parle de songes, enfants d’un cerveau oisif"
+  },
+  {
+   "titre": "Acte I, scène 5 — Le bal et la rencontre",
+   "resume": "Pendant que les valets s’agitent, Capulet accueille ses invités et se souvient du temps où il dansait. Roméo voit Juliette et demande en vain son nom. Tybalt reconnaît sa voix et réclame sa rapière ; Capulet lui ordonne de se tenir tranquille, car Roméo a bonne réputation et la maison doit rester hospitalière. Tybalt sort furieux. Roméo aborde Juliette en jouant le pèlerin devant une sainte, l’embrasse, puis lui redemande son baiser. La nourrice les sépare et lui apprend qu’il parle à une Capulet. Juliette découvre à son tour que l’inconnu est un Montaigu. Le Chœur revient conclure l’acte : l’ancienne passion de Roméo est morte, une nouvelle commence, entravée par la haine.",
+   "citation": "Mon unique amour lié de l’unique objet de ma haine !… Je l’ai vu trop tôt sans le connaître ! et je l’ai connu trop tard !"
+  },
+  {
+   "titre": "Acte II, scène 1 — Roméo échappe à ses amis",
+   "resume": "Au sortir de la fête, Roméo ne peut s’éloigner : il escalade le mur et saute dans le jardin des Capulet. Benvolio et Mercutio le cherchent. Mercutio fait mine de l’évoquer comme un esprit, au nom des yeux, des lèvres et de la jambe de Rosaline. Il ignore que son ami en aime désormais une autre, et ses plaisanteries tombent à côté. Benvolio, plus fin, comprend que Roméo veut être seul dans la nuit. Les deux compagnons renoncent et vont se coucher. La scène, très courte, oppose la gaieté railleuse de Mercutio au secret qui vient de naître.",
+   "citation": "son amour est aveugle ; les ténèbres seules lui conviennent."
+  },
+  {
+   "titre": "Acte II, scène 2 — La scène du balcon",
+   "resume": "Caché dans le jardin, Roméo voit Juliette à sa fenêtre et la compare au soleil. Elle se croit seule et regrette que celui qu’elle aime porte le nom de Montaigu. Il se montre. Elle s’inquiète pour sa vie, rougit d’avoir été entendue, puis choisit la franchise. Elle refuse qu’il jure par la lune, trop changeante, et s’effraie d’un engagement si rapide. La nourrice l’appelle ; elle rentre, revient, repart. C’est elle qui parle la première de mariage : elle enverra quelqu’un le lendemain à neuf heures savoir où et quand aura lieu la cérémonie. Ils se quittent à regret, presque au lever du jour, et Roméo part chercher l’aide de frère Laurence.",
+   "citation": "Se quitter est un si doux chagrin, que je dirais bonne nuit jusqu’à ce qu’il fît jour."
+  },
+  {
+   "titre": "Acte II, scène 3 — Frère Laurence accepte de les marier",
+   "resume": "Au petit matin, frère Laurence cueille des plantes et médite : une même fleur peut guérir ou empoisonner, comme l’homme porte en lui la grâce et la volonté mauvaise. Roméo entre et lui demande de le marier le jour même à la fille de Capulet. Le religieux s’étonne : la veille encore, son protégé pleurait pour Rosaline. Il lui reproche d’aimer avec les yeux plutôt qu’avec le cœur. Il accepte pourtant, parce que cette union peut transformer la haine des deux familles en affection. À Roméo qui veut se hâter, il répond par un avertissement que la suite de la pièce vérifiera.",
+   "citation": "Sagement et lentement : qui court trébuche."
+  },
+  {
+   "titre": "Acte II, scène 4 — La nourrice messagère",
+   "resume": "Mercutio et Benvolio parlent d’une lettre de défi envoyée par Tybalt à Roméo. Mercutio fait un portrait moqueur de Tybalt, duelliste qui se bat selon les règles comme on chante sur la note. Roméo arrive et rivalise avec lui de jeux de mots ; Mercutio se réjouit de retrouver son ami. La nourrice survient avec son valet Pierre et doit supporter les railleries de Mercutio. Une fois seule avec Roméo, elle le met en garde contre l’idée de tromper sa jeune maîtresse. Il lui donne ses instructions : Juliette ira se confesser l’après-midi chez frère Laurence, qui les mariera ; une échelle de corde servira pour la nuit.",
+   "citation": "Dis-lui de trouver quelque prétexte pour aller à confesse cette après-midi ; elle viendra à la cellule de frère Laurence, qui la confessera et la mariera."
+  },
+  {
+   "titre": "Acte II, scène 5 — L’impatience de Juliette",
+   "resume": "Juliette attend depuis neuf heures ; il est midi. Elle voudrait que les messagers de l’amour aillent aussi vite que la pensée et se plaint de la lenteur des vieilles gens. Quand la nourrice arrive enfin, elle se dit épuisée, parle de ses os, de sa tête et de son dos, demande où est la signora Capulet, bref dit tout sauf l’essentiel. Le comique vient de ce retard savouré par l’une et insupportable à l’autre. La nourrice livre enfin la nouvelle : un mari attend Juliette dans la cellule de frère Laurence, pendant qu’elle-même ira chercher l’échelle.",
+   "citation": "Comment peux-tu être hors d’haleine, puisque tu en as assez pour me dire que tu es hors d’haleine ?"
+  },
+  {
+   "titre": "Acte II, scène 6 — Le mariage secret",
+   "resume": "Dans sa cellule, frère Laurence prie pour que le ciel ne leur fasse pas payer cette cérémonie. Roméo répond qu’aucun chagrin ne pourra effacer un seul instant de la présence de Juliette : que la mort fasse ensuite ce qu’elle voudra. Le religieux lui rappelle que les transports violents finissent violemment et lui conseille d’aimer avec modération. Juliette entre. Roméo lui demande de dire leur bonheur ; elle répond que les sentiments vrais se passent d’ornements et ne se comptent pas. Frère Laurence les emmène pour les marier : la cérémonie elle-même n’est pas montrée.",
+   "citation": "Ces violents transports ont une fin violente au milieu de leur triomphe"
+  },
+  {
+   "titre": "Acte III, scène 1 — La mort de Mercutio et de Tybalt",
+   "resume": "Il fait chaud, Benvolio voudrait rentrer, Mercutio se moque de sa prudence. Tybalt vient chercher Roméo et le traite de traître. Roméo, marié depuis une heure à sa cousine, répond avec douceur sans pouvoir expliquer pourquoi. Mercutio prend ce calme pour de la lâcheté et se bat à sa place. Roméo se jette entre eux ; Tybalt frappe par-dessous son bras et s’enfuit. Mercutio plaisante encore, maudit les deux maisons et meurt hors de scène. Tybalt revient, Roméo le tue, puis s’enfuit. Benvolio raconte les faits au prince. La signora Capulet réclame la mort du meurtrier ; Escalus, parent de Mercutio, choisit l’exil et une lourde amende.",
+   "citation": "Malédiction sur vos deux maisons ! elles ont fait de moi une pâture à vers."
+  },
+  {
+   "titre": "Acte III, scène 2 — Juliette apprend le meurtre de Tybalt",
+   "resume": "Juliette appelle la nuit qui doit lui amener Roméo. La nourrice entre en se lamentant et parle si confusément que Juliette croit d’abord son mari mort. Elle apprend enfin la vérité : Roméo a tué Tybalt et il est banni. Sa première réaction est une cascade d’injures contradictoires contre le beau visage qui cachait un cœur de serpent. Mais dès que la nourrice maudit Roméo, elle se reprend et le défend. Le mot banni lui paraît pire que dix mille morts de Tybalt. La nourrice promet d’aller chercher Roméo chez frère Laurence, et Juliette lui confie un anneau pour lui.",
+   "citation": "Eh ! dirai-je du mal de celui qui est mon mari ?"
+  },
+  {
+   "titre": "Acte III, scène 3 — Roméo désespéré chez frère Laurence",
+   "resume": "Frère Laurence annonce à Roméo une peine qu’il juge clémente : l’exil. Roméo la trouve plus cruelle que la mort, car il n’y a pas de monde pour lui hors de la ville où vit Juliette. Il refuse les consolations de la philosophie et se jette à terre. La nourrice le trouve dans le même état que sa maîtresse. Quand il tire son épée pour se tuer, le religieux le sermonne longuement : Juliette vit, Tybalt n’a pas pu le tuer, la loi l’épargne. Il lui trace un plan : passer la nuit avec sa femme, partir pour Mantoue avant l’aube, attendre que le mariage puisse être annoncé. L’anneau de Juliette lui rend courage.",
+   "citation": "Le monde n’existe pas hors des murs de Vérone"
+  },
+  {
+   "titre": "Acte III, scène 4 — Capulet promet sa fille à Pâris",
+   "resume": "Scène courte et décisive. Il est très tard ce lundi soir ; Capulet explique à Pâris que le deuil a empêché de parler à Juliette. Puis, sans la consulter, il s’engage : sa fille obéira. Il pense d’abord au mercredi, trouve la date trop proche et fixe le mariage au jeudi, avec une demi-douzaine d’invités par respect pour Tybalt. Pâris voudrait que jeudi soit demain. Le spectateur, lui, sait que Juliette est déjà mariée et que Roméo part la rejoindre : l’ironie tragique est complète. Le père qui, au premier acte, attendait le consentement de sa fille décide maintenant seul.",
+   "citation": "Je pense bien qu’à tous égards elle se laissera gouverner par moi"
+  },
+  {
+   "titre": "Acte III, scène 5 — L’adieu des époux et la colère du père",
+   "resume": "À l’aube, Juliette veut croire qu’elle entend le rossignol ; Roméo reconnaît l’alouette et sait qu’il doit partir ou mourir. En le voyant au bas de la fenêtre, elle a la vision d’un mort au fond d’un tombeau. Sa mère entre et lui annonce le mariage avec Pâris. Juliette refuse. Capulet s’emporte, l’insulte et menace de la laisser mourir dans les rues. La signora Capulet se détourne d’elle. La nourrice, son dernier recours, lui conseille d’épouser Pâris, puisque Roméo ne reviendra pas. Juliette feint d’approuver, puis rompt en secret avec elle. Elle ira voir frère Laurence ; si rien ne peut la sauver, elle sait qu’elle peut mourir.",
+   "citation": "Le ciel s’éclaircit de plus en plus, et de plus en plus notre sort s’obscurcit."
+  },
+  {
+   "titre": "Acte IV, scène 1 — Le plan de frère Laurence",
+   "resume": "Pâris règle son mariage avec frère Laurence, embarrassé d’en savoir trop. Juliette arrive et répond au comte par des phrases à double sens. Seule avec le religieux, elle sort un poignard : elle se tuera plutôt que de trahir Roméo. Frère Laurence voit dans ce courage la condition d’un remède extrême. Il lui donne une fiole : elle paraîtra morte quarante-deux heures, on la portera, visage découvert, au tombeau des Capulet, et Roméo, prévenu par lettre, viendra l’emmener à Mantoue. Juliette se dit prête à dormir parmi les ossements pour rester fidèle à son mari, et prend la fiole sans hésiter.",
+   "citation": "Amour, donne-moi la force, et la force me sauvera."
+  },
+  {
+   "titre": "Acte IV, scène 2 — La fausse obéissance",
+   "resume": "Capulet prépare la noce, commande vingt cuisiniers et s’inquiète de l’humeur de sa fille. Juliette revient de chez frère Laurence, se met à genoux, demande pardon et promet de se laisser gouverner par son père. Enchanté, Capulet avance le mariage au lendemain matin, malgré sa femme qui voudrait attendre jeudi. Il passera la nuit à tout organiser et court prévenir Pâris. Cette joie est une catastrophe cachée : en gagnant un jour, le père raccourcit le délai dont frère Laurence avait besoin pour avertir Roméo. Juliette emmène la nourrice choisir sa parure.",
+   "citation": "Mon cœur est merveilleusement léger depuis que cette fille entêtée est rentrée dans son devoir."
+  },
+  {
+   "titre": "Acte IV, scène 3 — Juliette boit le breuvage",
+   "resume": "Juliette renvoie sa mère et sa nourrice en prétextant des prières. Restée seule, elle a envie de les rappeler, puis comprend qu’elle doit agir seule. Elle pose un poignard près d’elle au cas où le breuvage n’agirait pas. Ses craintes montent par degrés : et si frère Laurence l’empoisonnait pour cacher le mariage ? et si elle s’éveillait trop tôt, étouffée dans le caveau, parmi les os de ses ancêtres et le corps de Tybalt ? Elle imagine sa folie, croit voir le fantôme de son cousin poursuivre Roméo, et boit à la santé de son mari.",
+   "citation": "il faut que je joue seule ma scène funèbre."
+  },
+  {
+   "titre": "Acte IV, scène 4 — Les préparatifs de la noce",
+   "resume": "Il est trois heures du matin et la maison entière travaille. La signora Capulet envoie chercher des épices, on demande des dattes et des coings, Capulet surveille le four et plaisante avec les domestiques. La nourrice le traite de tracassier et sa femme rappelle ses aventures de jeunesse. Le jour se lève, on entend la musique de Pâris, et Capulet ordonne d’aller réveiller la mariée. Cette agitation joyeuse prend place entre le monologue funèbre de Juliette et la découverte de son corps : le contraste rend la suite plus cruelle.",
+   "citation": "le coq a chanté pour la seconde fois ; la cloche du couvre-feu a sonné ; il est trois heures."
+  },
+  {
+   "titre": "Acte IV, scène 5 — Juliette est crue morte",
+   "resume": "La nourrice vient réveiller Juliette avec ses plaisanteries habituelles, la découvre inerte et appelle au secours. La mère, le père, puis Pâris se lamentent tour à tour. Capulet dit que la mort est devenue son gendre et son héritier. Frère Laurence, qui connaît la vérité, les fait taire : le ciel possède maintenant la jeune fille, il faut la porter à l’église. La fête se change en funérailles. La scène finit pourtant en farce : Pierre, valet de la nourrice, réclame un air gai aux musiciens, se dispute avec eux et leur demande pourquoi la musique a des sons argentins.",
+   "citation": "La mort pèse sur elle comme une gelée intempestive sur la plus douce des fleurs de toute la prairie."
+  },
+  {
+   "titre": "Acte V, scène 1 — Roméo achète le poison à Mantoue",
+   "resume": "Roméo est de bonne humeur : il a rêvé que Juliette le trouvait mort et le ranimait par ses baisers. Balthasar arrive de Vérone et lui annonce que sa femme repose au tombeau des Capulet. Roméo défie les astres, demande deux fois s’il y a une lettre de frère Laurence, puis décide de rejoindre Juliette la nuit même. Il se rappelle un apothicaire affamé dont la boutique est presque vide. La loi punit de mort la vente de poison ; Roméo lui offre quarante ducats et l’homme cède par pauvreté. Roméo déclare que l’or est un poison plus meurtrier que celui qu’il achète.",
+   "citation": "C’est ma pauvreté et non pas ma volonté qui consent."
+  },
+  {
+   "titre": "Acte V, scène 2 — La lettre qui n’est pas arrivée",
+   "resume": "Frère Jean revient chez frère Laurence sans avoir vu Roméo. Il venait de rejoindre un compagnon de route, un frère qui visitait les malades, lorsque les inspecteurs de la cité, craignant la contagion, les ont enfermés tous les deux. Il n’a même pas trouvé de messager pour rapporter la lettre. Frère Laurence mesure le danger : Juliette va s’éveiller dans trois heures, seule dans le caveau. Il demande un levier de fer et part au cimetière, avec l’idée de cacher la jeune femme dans sa cellule et d’écrire de nouveau à Mantoue. Il ignore que Roméo est déjà en route.",
+   "citation": "Pauvre cadavre vivant enfermé dans la tombe d’un mort !"
+  },
+  {
+   "titre": "Acte V, scène 3 — La mort des amants et la réconciliation",
+   "resume": "Pâris vient fleurir la tombe de Juliette. Il surprend Roméo qui force le monument, croit à une profanation et l’attaque. Roméo le tue et le dépose près d’elle. Il s’étonne de la voir si belle, l’embrasse, boit le poison et meurt. Frère Laurence arrive, trouve les corps ; Juliette s’éveille. Le bruit de la garde le fait fuir, elle reste, embrasse Roméo et se poignarde. Le prince interroge les témoins : frère Laurence avoue tout, et la lettre de Roméo à son père confirme son récit. Montaigu annonce que sa femme est morte de chagrin. Les deux pères se réconcilient, et Montaigu promet une statue d’or à Juliette ; Escalus clôt la pièce dans une aube sans soleil.",
+   "citation": "Voyez quelle verge s’est étendue sur vos haines. Le ciel a trouvé le moyen de détruire votre bonheur par l’amour"
+  }
+ ],
+ "personnages_intro": "Les personnages se rangent en trois groupes : la maison de Montaigu, la maison de Capulet, et ceux qui n’appartiennent à aucune des deux (le prince et ses parents, les religieux). Les noms et les titres sont ceux de la liste des personnages de l’édition, traduite en français : on y lit par exemple signora Capulet là où d’autres traductions écrivent lady Capulet.",
+ "personnages": [
+  {
+   "nom": "Roméo",
+   "role": "fils unique de Montaigu, mari secret de Juliette",
+   "description": "Roméo est un jeune homme estimé de tout Vérone : même Capulet le dit vertueux et bien conduit. La pièce ne donne pas son âge exact ; c’est la notice de l’édition qui, d’après un historien italien, parle de vingt ou vingt et un ans. Au début, il soupire pour Rosaline avec des formules de poète, s’enferme le jour et cherche la solitude. La rencontre de Juliette le rend actif : il saute un mur, organise un mariage en une nuit. Mais il passe toujours d’un extrême à l’autre. Il refuse le combat par amour, puis tue Tybalt dans l’heure ; il se jette à terre en apprenant son exil, puis repart plein de joie. À Mantoue, il ne doute pas un instant de la nouvelle de la mort de Juliette et choisit de mourir. Roméo incarne une jeunesse entière, généreuse et impatiente, que frère Laurence essaie en vain de ralentir.",
+   "citation": "A présent, astres contraires, je vous défie.",
+   "citation_source": "acte V, scène 1"
+  },
+  {
+   "nom": "Juliette",
+   "role": "fille unique de Capulet, femme de Roméo",
+   "description": "Juliette n’a pas encore quatorze ans : elle les aura la veille de la Saint-Pierre, précise la nourrice. À sa première scène, elle obéit à sa mère et n’a jamais pensé au mariage. En quelques jours, elle devient le personnage le plus résolu de la pièce. Au balcon, c’est elle qui propose le mariage et fixe l’heure du message ; c’est elle aussi qui voit le danger d’un serment trop rapide. Après la mort de Tybalt, elle hésite, puis choisit son mari contre son sang. Elle tient tête à son père, se sépare de la nourrice qui l’a élevée, trompe Pâris et ses parents avec des phrases à double sens, puis boit seule le breuvage. À son réveil dans le tombeau, elle refuse la fuite et le couvent que propose frère Laurence. Juliette parle plus simplement que Roméo : elle préfère les promesses tenues aux belles paroles.",
+   "citation": "si tout le reste me manque, moi, j’ai le pouvoir de mourir.",
+   "citation_source": "acte III, scène 5"
+  },
+  {
+   "nom": "Frère Laurence",
+   "role": "religieux franciscain, confesseur de Juliette et conseiller de Roméo",
+   "description": "Frère Laurence cueille des plantes et sait en tirer des remèdes comme des poisons. Son premier monologue donne sa philosophie : une même fleur peut guérir ou tuer, selon l’usage qu’on en fait. Il prêche la mesure, se moque de la légèreté avec laquelle Roméo oublie Rosaline, mais accepte de marier les amants dans l’espoir de réconcilier les familles. C’est lui qui retient l’épée de Roméo désespéré et qui invente la fausse mort de Juliette. Son plan repose sur une seule lettre, et cette lettre n’arrive pas. Au tombeau, il prend peur en entendant la garde et laisse Juliette seule. Devant le prince, il raconte tout et offre sa vie si on le juge coupable. Le personnage est donc sage dans ses paroles, bien intentionné dans ses actes, et pourtant associé à la catastrophe.",
+   "citation": "Ces violents transports ont une fin violente au milieu de leur triomphe",
+   "citation_source": "acte II, scène 6"
+  },
+  {
+   "nom": "La Nourrice",
+   "role": "nourrice et confidente de Juliette",
+   "description": "La nourrice a allaité Juliette, qui avait le même âge que Suzanne, l’enfant qu’elle a perdue. Bavarde, familière, volontiers grivoise, elle parle d’amour sans détour et ramène tout au corps : ses dents, ses os, son dos. Elle porte les messages, fait attendre Juliette pour le plaisir de se faire prier et va chercher l’échelle de corde. Elle est la seule de la maison à connaître le mariage. Son rôle change à l’acte III. Elle ose d’abord défendre Juliette contre Capulet, puis lui conseille d’épouser Pâris, puisque Roméo est loin et ne reviendra pas. Ce bon sens sans fidélité lui fait perdre la confiance de sa maîtresse, qui l’appelle démon et ne lui dira plus rien. C’est elle qui découvre le corps au matin des noces. Personnage comique, elle montre aussi l’isolement de Juliette.",
+   "citation": "J’ai toute la peine, et je travaille pour votre plaisir",
+   "citation_source": "acte II, scène 5"
+  },
+  {
+   "nom": "Mercutio",
+   "role": "parent du prince, ami de Roméo",
+   "description": "Mercutio n’est ni Montaigu ni Capulet : il est parent du prince et figure même sur la liste des invités de Capulet. Il aime parler, et Roméo dit de lui qu’il en dit plus en une minute qu’il n’en fait en un mois. Sa tirade sur la reine Mab (I, 4) montre une imagination brillante qui se moque des rêves et de l’amour. Il ne voit dans la passion que du désir et raille Rosaline, la nourrice, les duellistes à la mode. À l’acte III, il ne comprend pas la douceur de Roméo envers Tybalt et se bat à sa place, par goût de la querelle autant que par amitié. Blessé à mort, il plaisante encore, puis maudit les deux maisons. Sa mort fait sortir la pièce de la comédie.",
+   "citation": "Non, elle n’est pas aussi profonde qu’un puits, ni aussi large que la porte d’une église ; mais c’en est assez, elle suffira.",
+   "citation_source": "acte III, scène 1"
+  },
+  {
+   "nom": "Tybalt",
+   "role": "neveu de la signora Capulet, cousin de Juliette",
+   "description": "Tybalt est l’homme de la haine. Sa première réplique, à la scène d’ouverture, est une menace de mort contre Benvolio, qui parle de paix. Au bal, il reconnaît Roméo à sa voix et veut le tuer sur place ; Capulet le traite de jeune insolent, et cette humiliation nourrit la suite. Il envoie un défi chez les Montaigu, puis cherche Roméo dans la rue. Mercutio le surnomme roi des chats et se moque de son escrime trop réglée. Il blesse mortellement Mercutio par-dessous le bras de Roméo, s’enfuit, revient et meurt à son tour. Pour Juliette, il était un cousin chéri ; pour la nourrice, le meilleur de ses amis. Sa mort provoque l’exil de Roméo et, indirectement, le mariage précipité avec Pâris.",
+   "citation": "Roméo, la haine que je te porte ne me permet pas un mot plus doux : tu es un traître.",
+   "citation_source": "acte III, scène 1"
+  },
+  {
+   "nom": "Capulet",
+   "role": "chef de la maison Capulet, père de Juliette",
+   "description": "Capulet est un hôte chaleureux et un père autoritaire. À l’acte I, il paraît raisonnable : il trouve sa fille trop jeune, veut son accord, défend Roméo contre Tybalt au nom de l’hospitalité. La mort de son neveu change tout. Il promet Juliette à Pâris sans la prévenir, fixe la date, puis explose quand elle refuse : il l’insulte, menace de la traîner à l’église et de la laisser mourir dans la rue. Il se voit pourtant en bon père, puisqu’il a toujours pensé à la marier. Il est aussi comique, quand il surveille les fours la nuit de la noce. Devant le corps de sa fille, puis devant son tombeau, il perd toute sa superbe et tend le premier la main à son ennemi.",
+   "citation": "Je pense bien qu’à tous égards elle se laissera gouverner par moi",
+   "citation_source": "acte III, scène 4"
+  },
+  {
+   "nom": "La Signora Capulet",
+   "role": "femme de Capulet, mère de Juliette",
+   "description": "La mère de Juliette s’est mariée très jeune et ne voit pas pourquoi sa fille attendrait. Elle lui parle de Pâris avec élégance, mais sans intimité : à la scène 3, elle fait sortir puis rappelle la nourrice, comme si elle craignait le tête-à-tête. Elle réclame la mort de Roméo après celle de Tybalt et envisage même de le faire empoisonner à Mantoue. Quand Juliette la supplie de retarder le mariage, elle refuse de lui répondre. Elle trouve cependant son mari trop violent. Elle ne montre son attachement que devant le corps de sa fille unique.",
+   "citation": "Fais ce que tu voudras, je ne me mêle plus de ce qui te regarde.",
+   "citation_source": "acte III, scène 5"
+  },
+  {
+   "nom": "Pâris",
+   "role": "jeune comte, parent du prince, prétendant de Juliette",
+   "description": "Pâris est le mari que tout le monde trouve parfait : jeune, noble, riche, poli. Il demande Juliette à son père avant de la consulter et parle d’elle comme d’un bien acquis, jusque dans la cellule de frère Laurence où il lui dit que son visage est à lui. Il croit de bonne foi qu’elle pleure Tybalt. Au cimetière, il se montre sincère : il apporte des fleurs la nuit, sans témoin, et meurt en voulant défendre la tombe contre celui qu’il prend pour un profanateur. Sa dernière demande est d’être couché près de Juliette, et Roméo l’exauce. Il est une victime de la haine des familles, comme Mercutio.",
+   "citation": "Vivante, je t’honorai ; morte, mes hommages funéraires viennent orner ta tombe.",
+   "citation_source": "acte V, scène 3"
+  },
+  {
+   "nom": "Benvolio",
+   "role": "neveu de Montaigu, cousin et ami de Roméo",
+   "description": "Benvolio est l’homme de la paix. Son épée ne sort du fourreau que pour séparer les combattants, à la première scène. Il écoute Roméo, l’emmène au bal pour le guérir de Rosaline, et devine quand il faut le laisser seul. À l’acte III, il propose de rentrer parce que la chaleur excite les querelles ; Mercutio s’amuse alors à le décrire comme un bagarreur. Il raconte aux Montaigu, puis au prince, comment les rixes ont commencé : il est le témoin de la pièce. Après la mort de Tybalt, il disparaît de l’action.",
+   "citation": "Je ne veux que rétablir la paix ici.",
+   "citation_source": "acte I, scène 1"
+  },
+  {
+   "nom": "Le Prince Escalus",
+   "role": "prince de Vérone, parent de Mercutio et de Pâris",
+   "description": "Escalus représente la loi. Il n’apparaît que trois fois, toujours après le sang : après la rixe de l’acte I, après la mort de Tybalt, et devant les corps du dernier acte. La première fois, il menace de mort ; la deuxième, il remplace la mort par l’exil, en rappelant que son propre sang a coulé avec Mercutio ; la troisième, il enquête et reconnaît sa part de responsabilité. Il s’accuse d’avoir fermé les yeux et d’avoir perdu deux parents. C’est à lui que reviennent les derniers mots de la pièce.",
+   "citation": "Nous sommes tous punis.",
+   "citation_source": "acte V, scène 3"
+  },
+  {
+   "nom": "Montaigu",
+   "role": "chef de la maison Montaigu, père de Roméo",
+   "description": "Le père de Roméo apparaît peu. À la première scène, il veut se jeter sur le vieux Capulet, puis se révèle un père inquiet qui décrit avec finesse la mélancolie de son fils et ne parvient pas à en connaître la cause. Au dénouement, il a perdu sa femme dans la nuit et découvre le corps de Roméo. Il répond à la main tendue de Capulet en promettant une statue d’or pur à Juliette.",
+   "citation": "O fils mal-appris, où est le respect de te presser ainsi d’arriver avant ton père au tombeau ?",
+   "citation_source": "acte V, scène 3"
+  },
+  {
+   "nom": "La Signora Montaigu",
+   "role": "femme de Montaigu, mère de Roméo",
+   "description": "La mère de Roméo ne prononce que quelques phrases. Elle retient son mari pendant la rixe et s’inquiète aussitôt de son fils, heureuse qu’il n’y ait pas pris part. On apprend à la dernière scène qu’elle est morte dans la nuit, étouffée par le chagrin de l’exil de Roméo. Elle est l’une des victimes invisibles de la querelle.",
+   "citation": "Oh ! où est Roméo ? l’avez-vous vu aujourd’hui ?",
+   "citation_source": "acte I, scène 1"
+  },
+  {
+   "nom": "Balthasar",
+   "role": "domestique de Roméo",
+   "description": "Balthasar est un serviteur fidèle dont la fidélité cause un désastre. Il voit déposer Juliette au tombeau et court à Mantoue prévenir son maître, plus vite que la lettre de frère Laurence. Il croit dire la vérité. Au cimetière, inquiet du regard de Roméo, il désobéit et se cache à l’écart, puis renseigne frère Laurence et témoigne devant le prince.",
+   "citation": "Son corps sommeille dans le tombeau des Capulet, et l’immortelle partie de son être vit avec les anges.",
+   "citation_source": "acte V, scène 1"
+  },
+  {
+   "nom": "Frère Jean",
+   "role": "franciscain chargé de la lettre pour Roméo",
+   "description": "Frère Jean n’a qu’une scène, mais tout en dépend. Il devait porter à Mantoue la lettre expliquant la fausse mort de Juliette. Enfermé avec un autre frère dans une maison soupçonnée de contagion, il n’a pu ni partir ni faire passer le message. Il incarne le hasard : personne n’a commis de faute, et pourtant Roméo ne saura rien.",
+   "citation": "Je n’ai pu l’envoyer, la voilà.",
+   "citation_source": "acte V, scène 2"
+  },
+  {
+   "nom": "L’Apothicaire",
+   "role": "marchand de Mantoue qui vend le poison",
+   "description": "L’apothicaire est un homme maigre, en haillons, dont la boutique ne contient que des tiroirs vides, une tortue et un crocodile empaillé. Il sait que la loi de Mantoue punit de mort la vente de poison et commence par objecter ce risque. Roméo lui rappelle que ni le monde ni la loi ne l’ont jamais aidé, et il cède pour quarante ducats. La scène introduit la misère dans une pièce de riches familles.",
+   "citation": "C’est ma pauvreté et non pas ma volonté qui consent.",
+   "citation_source": "acte V, scène 1"
+  },
+  {
+   "nom": "Rosaline",
+   "role": "nièce de Capulet, premier amour de Roméo",
+   "description": "Rosaline ne figure pas dans la liste des personnages et n’entre jamais en scène : on ne la connaît que par ce qu’on dit d’elle. Roméo l’aime sans retour, car elle a décidé de rester chaste. Son nom figure sur la liste des invités du bal, où Capulet la compte parmi ses nièces. C’est donc en allant la voir que Roméo rencontre Juliette. Cet amour de tête, plein de formules, fait ressortir par contraste celui qui va suivre."
+  },
+  {
+   "nom": "Samson et Grégoire",
+   "role": "domestiques de Capulet",
+   "description": "Ces deux valets armés d’épées et de boucliers ouvrent la pièce par des jeux de mots et des vantardises. Samson mord son pouce pour insulter les gens de Montaigu, tout en demandant si la loi est de son côté. Leur bravoure n’est que verbale, mais elle suffit à déclencher une émeute : la haine des maîtres est descendue jusqu’aux serviteurs.",
+   "citation": "La querelle est entre nos maîtres et nous, leurs hommes.",
+   "citation_source": "acte I, scène 1, Grégoire"
+  },
+  {
+   "nom": "Abraham",
+   "role": "domestique de Montaigu",
+   "description": "Abraham est l’homme des Montaigu que Samson et Grégoire provoquent sur la place. Il demande deux fois si le pouce mordu lui est destiné, répond qu’il ne cherche pas querelle, puis lâche le démenti qui met le feu aux poudres. Son court dialogue montre comment une dispute sans motif devient un combat.",
+   "citation": "Est-ce à notre intention, monsieur, que vous mordez votre pouce ?",
+   "citation_source": "acte I, scène 1"
+  },
+  {
+   "nom": "Pierre",
+   "role": "valet de la nourrice",
+   "description": "Pierre accompagne la nourrice et porte son éventail. Il se dit prompt à dégainer, mais n’a rien fait pour la défendre des railleries de Mercutio. Après la découverte du corps de Juliette, il réclame de la musique aux musiciens et se dispute avec eux. Ce personnage de farce, placé juste après les lamentations, illustre le mélange des tons propre au théâtre de Shakespeare.",
+   "citation": "Jouez-moi quelque complainte un peu gaie pour me réconforter.",
+   "citation_source": "acte IV, scène 5"
+  },
+  {
+   "nom": "Le second Capulet (un vieillard, oncle de Capulet)",
+   "role": "vieux parent de Capulet",
+   "description": "Ce vieil homme n’apparaît qu’au bal. La liste des personnages en fait l’oncle de Capulet ; dans le dialogue, Capulet l’appelle son cousin. Tous deux tentent de se rappeler la dernière fois où ils ont porté un masque : trente ans, dit l’un, vingt-cinq, dit l’autre. L’échange, amusant, place la vieillesse à côté du coup de foudre.",
+   "citation": "Par Notre-Dame, il y a trente ans.",
+   "citation_source": "acte I, scène 5"
+  },
+  {
+   "nom": "Le page de Pâris",
+   "role": "jeune serviteur du comte",
+   "description": "Le page accompagne Pâris au cimetière, avec une torche et des fleurs. Malgré sa peur, il fait le guet et siffle à l’approche de Roméo. Quand les deux hommes se battent, il court chercher la garde. C’est ce bruit de soldats qui fait fuir frère Laurence et décide Juliette à se frapper sans attendre.",
+   "citation": "Je suis presque effrayé de rester seul ici dans ce cimetière, cependant je vais m’y aventurer.",
+   "citation_source": "acte V, scène 3"
+  },
+  {
+   "nom": "Les trois Musiciens",
+   "role": "musiciens engagés pour la noce",
+   "description": "Venus jouer pour le mariage, ils se retrouvent à un enterrement. Pierre leur donne des noms de fantaisie, Simon Corde-à-boyau, Hugues Rebec et Jacques Du Son. Ils refusent de jouer, puis décident de rester dîner. Leur indifférence rappelle que la vie ordinaire continue à côté du malheur.",
+   "citation": "Ma foi, nous pouvons serrer nos flûtes et nous en aller.",
+   "citation_source": "acte IV, scène 5"
+  },
+  {
+   "nom": "Le Chœur",
+   "role": "voix qui commente l’action",
+   "description": "Le Chœur est la voix qui parle directement au public. À la fin de l’acte I, il explique que l’ancien amour de Roméo est mort, que les deux jeunes gens s’aiment, et que leur situation d’ennemis rendra leurs rencontres difficiles. Le Prologue, au début, remplit la même fonction. Il ne revient plus ensuite : l’action va trop vite pour être commentée.",
+   "citation": "Maintenant Roméo est aimé, et il aime à son tour",
+   "citation_source": "acte I, scène 5"
+  },
+  {
+   "nom": "Citoyens, Gardes, Valets et Officier de Vérone",
+   "role": "habitants et serviteurs",
+   "description": "La liste des personnages mentionne aussi un valet, un officier, des citoyens, des masques, des gardes et des gens du guet. Les citoyens interviennent dans les deux rixes : à l’acte I, ils crient contre les deux maisons à la fois. Les soldats de la garde découvrent les corps au dernier acte. Ils représentent la ville, lasse d’une querelle qui n’est pas la sienne.",
+   "citation": "à bas les Capulet ! à bas les Montaigu !",
+   "citation_source": "acte I, scène 1, premier citoyen"
+  }
+ ],
+ "analyse_intro": "Roméo et Juliette passe pour l’histoire d’amour par excellence ; la pièce parle autant de haine, de vitesse et de hasard. Les analyses qui suivent s’appuient sur le texte de l’édition, une traduction française en prose, avec les références d’acte et de scène.",
+ "themes": [
+  {
+   "titre": "Quels sont les thèmes principaux de Roméo et Juliette ?",
+   "texte": [
+    "Quatre thèmes tiennent la pièce : l’amour, la haine, la mort et le temps. Ils sont liés dès le Prologue, qui annonce dans la même phrase un amour et la fin d’une querelle. L’amour de Roméo et de Juliette naît chez l’ennemi, au milieu d’une fête où Tybalt demande déjà son épée. Il ne se développe jamais à l’abri : chaque scène heureuse est suivie d’une menace.",
+    "La mort accompagne l’amour dans les images avant de le faire dans les faits. Juliette, après le bal, craint que son tombeau ne soit son lit nuptial ; à l’acte III, elle voit Roméo pâle comme un mort au bas de sa fenêtre ; à l’acte IV, son père croit que la mort l’a épousée. La dernière scène réalise ces images : les époux sont réunis dans un tombeau.",
+    "Le temps, enfin, presse tout le monde. Le duel de l’acte III a lieu un lundi, le lendemain du bal ; le mariage avec Pâris est fixé au jeudi, puis avancé d’un jour ; le breuvage agit quarante-deux heures. En moins d’une semaine, les héros se rencontrent, se marient et meurent. Cette vitesse explique le ton de la pièce : personne n’a le temps de réfléchir ni d’expliquer."
+   ],
+   "citations": [
+    "S’il est marié, il est probable que mon tombeau sera mon lit nuptial.",
+    "il est trop précipité, trop inconsidéré, trop soudain, trop semblable à l’éclair"
+   ]
+  },
+  {
+   "titre": "Comment Shakespeare représente-t-il l’amour ?",
+   "texte": [
+    "La pièce compare plusieurs façons d’aimer. Au début, Roméo souffre pour Rosaline dans un langage de recueil de poèmes, tout en contradictions : « plume de plomb, fumée brillante, feu glacé, santé malade ». Il aime être amoureux. Mercutio réduit l’amour au désir, la nourrice au plaisir et aux enfants, les parents à un bon parti.",
+    "L’amour de Roméo et de Juliette se distingue par la réciprocité. Au bal, ils construisent ensemble la même image, celle du pèlerin et de la sainte. Au balcon, ils échangent des serments, mais Juliette se méfie des formules et demande des actes : un mariage, un lieu, une heure. Roméo explique la différence à frère Laurence : Juliette lui rend amour pour amour, ce que Rosaline ne faisait pas.",
+    "Cet amour est aussi une force qui coupe du monde. Juliette voudrait que Roméo perde son nom ; Roméo déclare qu’il n’y a pas de monde hors de Vérone. Pour le vivre, elle trompe ses parents et il oublie les siens. Shakespeare ne dit pas s’il faut l’admirer ou s’en inquiéter : il montre sa beauté dans la scène du balcon et son danger dans les mises en garde du religieux."
+   ],
+   "citations": [
+    "ma libéralité envers toi est sans bornes comme la mer ; mon amour est aussi profond : plus je te donne, et plus il me reste ; car tous les deux sont infinis.",
+    "L’amour des jeunes gens n’est pas véritablement dans le cœur, il n’est que dans les yeux."
+   ]
+  },
+  {
+   "titre": "Pourquoi les Montaigu et les Capulet se détestent-ils ?",
+   "texte": [
+    "La pièce ne le dit jamais. Le Prologue parle d’une haine ancienne entre deux maisons de même dignité ; le prince évoque des querelles nées d’une parole en l’air. L’absence de cause est importante : la haine n’a plus de raison, elle se transmet par habitude, comme le nom.",
+    "Elle touche tout le monde, du haut en bas de la maison. À la première scène, ce sont des domestiques qui se battent pour un pouce mordu. Tybalt en fait une question d’honneur. Les vieux chefs, ridicules avec leur épée, se laissent pourtant calmer : Capulet juge que deux vieillards devraient pouvoir vivre en paix, et il défend Roméo au bal. La haine continue alors par les plus jeunes.",
+    "Juliette est la seule à l’examiner. Au balcon, elle demande ce qu’est un nom et répond qu’il n’est ni la main ni le visage. Si le nom de Montaigu n’est rien, la haine n’a plus d’objet. Mais ce raisonnement ne convainc que Roméo. Dans la rue, le nom tue : Tybalt meurt parce qu’il cherche un Montaigu, Mercutio parce qu’il s’en mêle. Il faut cinq morts parmi les jeunes gens, et celle de la signora Montaigu, pour que les pères se donnent la main."
+   ],
+   "citations": [
+    "Il n’y a que ton nom qui soit mon ennemi.",
+    "Malédiction sur vos deux maisons !"
+   ]
+  },
+  {
+   "titre": "Le destin est-il responsable de la mort de Roméo et Juliette ?",
+   "texte": [
+    "Beaucoup de signes le suggèrent. Le Prologue parle d’étoiles funestes. Roméo, avant le bal, sent qu’un événement suspendu dans les astres va commencer. Après avoir tué Tybalt, il s’écrie « je suis le jouet de la fortune ». Le hasard travaille contre les amants : une lettre bloquée par la contagion, un domestique trop rapide, un réveil qui vient quelques instants trop tard. Frère Laurence lui-même parle d’une puissance supérieure qui a traversé ses desseins.",
+    "Mais les personnages choisissent aussi. Roméo revient se battre alors que la loi punirait Tybalt ; il part pour Vérone sans chercher à en savoir davantage. Capulet avance la noce d’un jour. Frère Laurence préfère une ruse dangereuse à la vérité, et il abandonne Juliette au tombeau. Le prince reconnaît avoir fermé les yeux sur les querelles.",
+    "Shakespeare superpose donc deux explications. Le destin donne à l’histoire sa forme de piège, puisque le spectateur connaît la fin ; les fautes humaines lui donnent son sens. Quand Roméo défie les astres, à l’acte V, il croit se libérer du sort : sa révolte le conduit justement à l’accomplir."
+   ],
+   "citations": [
+    "Une puissance supérieure à toutes nos résistances a traversé nos desseins.",
+    "et moi, pour avoir fermé les yeux sur vos querelles, j’ai perdu deux parents. Nous sommes tous punis."
+   ]
+  },
+  {
+   "titre": "Quelle est la morale de Roméo et Juliette ?",
+   "texte": [
+    "La pièce ne se termine pas par une morale formulée, mais le prince en tire une leçon politique : la haine des pères a été punie par la mort des enfants. Ce sont les vieillards qui survivent, et ils ont perdu ce qu’ils avaient de plus cher. La réconciliation arrive, mais trop tard pour servir à ceux qui l’ont rendue possible. La statue d’or promise par Montaigu ne remplace pas une fille vivante.",
+    "Une deuxième leçon vient de frère Laurence, qui recommande la modération. Les faits lui donnent raison : Roméo se précipite et trébuche. Pourtant, la pièce ne condamne pas simplement les amants imprudents. Le religieux prudent échoue autant qu’eux, et les adultes qui les entourent, père colérique, mère distante, nourrice accommodante, ne leur ont laissé aucun recours.",
+    "On peut donc lire la pièce comme une mise en garde adressée aux familles plutôt qu’aux jeunes gens. Un mariage librement choisi aurait pu être une chance de paix : c’était l’espoir de frère Laurence. La haine l’oblige à rester secret, et c’est ce secret qui tue."
+   ],
+   "citations": [
+    "Voyez quelle verge s’est étendue sur vos haines.",
+    "chétives expiations de nos inimitiés !"
+   ]
+  },
+  {
+   "titre": "Quel est le style littéraire de Roméo et Juliette ?",
+   "texte": [
+    "En anglais, la pièce est écrite surtout en vers, avec des passages en prose pour les valets et certaines scènes comiques. Le Prologue et la première conversation des amants y ont la forme d’un sonnet. L’édition présentée ici est une traduction en prose : on y perd les rimes, on y garde les images. Le traducteur signale dans ses notes qu’il a dû changer ou adoucir plusieurs jeux de mots.",
+    "Shakespeare mélange les tons. Les deux premiers actes ressemblent à une comédie : valets vantards, nourrice bavarde, calembours de Mercutio, amoureux qui se cachent de leurs parents. À partir de la mort de Mercutio, la tragédie l’emporte, sans supprimer le rire : les musiciens de l’acte IV plaisantent à côté d’un lit de mort. En France, les règles du théâtre classique, au XVIIe siècle, interdiront ce mélange et ces changements de lieu.",
+    "L’image dominante est celle de la lumière dans la nuit. Juliette apprend aux flambeaux à briller, elle est le soleil ; Roméo est le jour au milieu de la nuit ; au tombeau, la beauté de Juliette éclaire la voûte. Les amants ne se voient presque jamais en plein jour, et le retour du soleil, à l’acte III, les sépare. La pièce se ferme d’ailleurs sur un matin où il refuse de se montrer.",
+    "L’antithèse est la figure la plus fréquente. Elle dit le conflit au cœur de l’œuvre : aimer un ennemi, naître et mourir, se marier et s’enterrer."
+   ],
+   "citations": [
+    "viens, toi qui es le jour au milieu de la nuit",
+    "L’aurore de ce jour apporte avec elle une sombre paix, et de douleur le soleil a caché son visage."
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "texte": "De la race funeste de ces deux ennemis a pris naissance, sous des étoiles funestes, un couple d’amants infortunés",
+   "chapitre": "Prologue",
+   "contexte": "Le Prologue présente les héros sans les nommer et annonce leur malheur. L’expression sur les étoiles place l’histoire sous le signe du destin. Le spectateur sait dès lors que l’amour finira mal : l’intérêt n’est plus de savoir ce qui arrivera, mais comment."
+  },
+  {
+   "texte": "O amour querelleur, ô haine amoureuse, toi qui es tout et nais d’abord de rien",
+   "chapitre": "Acte I, scène 1, Roméo",
+   "contexte": "Roméo voit les traces de la bagarre et pense aussitôt à son propre chagrin d’amour pour Rosaline. Ces alliances de mots contraires montrent un jeune homme qui joue avec le langage. Elles annoncent aussi le sujet de la pièce : amour et haine y seront inséparables."
+  },
+  {
+   "texte": "Mon cœur a-t-il aimé jusqu’à ce moment ? Protestez du contraire, mes yeux, car jusqu’à cette nuit je n’avais jamais vu la véritable beauté.",
+   "chapitre": "Acte I, scène 5, Roméo",
+   "contexte": "Roméo vient d’apercevoir Juliette au bal. Quelques heures plus tôt, il jurait que personne n’égalait Rosaline. En deux phrases, cette ancienne passion est effacée. La citation illustre le coup de foudre et la rapidité avec laquelle Roméo change de sentiment."
+  },
+  {
+   "texte": "Mon unique amour lié de l’unique objet de ma haine !… Je l’ai vu trop tôt sans le connaître ! et je l’ai connu trop tard !",
+   "chapitre": "Acte I, scène 5, Juliette",
+   "contexte": "La nourrice vient d’apprendre à Juliette que l’inconnu du bal est un Montaigu. La répétition du mot unique et l’opposition entre trop tôt et trop tard résument sa situation : le hasard lui a fait aimer celui qu’on lui a appris à haïr."
+  },
+  {
+   "texte": "C’est l’Orient ; Juliette est le soleil.",
+   "chapitre": "Acte II, scène 2, Roméo",
+   "contexte": "Roméo, caché dans le jardin, voit une lumière à la fenêtre. Par cette métaphore, il fait de Juliette l’astre qui se lève en pleine nuit. C’est l’une des images les plus connues de la pièce ; elle ouvre une longue série d’images de lumière qui se prolonge jusqu’au tombeau."
+  },
+  {
+   "texte": "O Roméo ! Roméo !—Pourquoi es-tu Roméo ?—Renie ton père et rejette ton nom",
+   "chapitre": "Acte II, scène 2, Juliette",
+   "contexte": "Juliette se croit seule à sa fenêtre. Elle ne demande pas où se trouve Roméo, mais pourquoi il porte ce nom, celui des ennemis de sa famille. Elle propose aussitôt un échange : qu’il renonce à son nom, ou qu’il l’aime, et elle renoncera au sien."
+  },
+  {
+   "texte": "Qu’y a-t-il dans un nom ? Ce que nous appelons une rose, sous tout autre nom sentirait aussi bon.",
+   "chapitre": "Acte II, scène 2, Juliette",
+   "contexte": "C’est la fameuse phrase sur la rose. Juliette soutient qu’un nom est une simple étiquette : la fleur garderait son parfum, et Roméo ses qualités, si on les appelait autrement. L’argument détruit la logique de la haine familiale, qui ne repose que sur un nom."
+  },
+  {
+   "texte": "Des ailes légères de l’amour j’ai volé sur le haut de ces murailles ; car des barrières de pierre ne peuvent exclure l’amour",
+   "chapitre": "Acte II, scène 2, Roméo",
+   "contexte": "Juliette s’étonne que Roméo ait pu franchir les murs et craint pour sa vie. Il répond par une image : l’amour lui a donné des ailes. Le mur du jardin représente la séparation des deux familles, qu’il croit pouvoir passer aussi facilement."
+  },
+  {
+   "texte": "Ah ! ne jure point par la lune, l’inconstante lune, qui chaque mois change la forme de son disque ; de peur que ton amour ne soit variable.",
+   "chapitre": "Acte II, scène 2, Juliette",
+   "contexte": "Roméo veut prêter serment par la lune, comme les amants des poèmes. Juliette l’arrête : la lune change sans cesse. Sous l’image, on entend une jeune fille prudente, qui se méfie des belles formules et veut un engagement solide."
+  },
+  {
+   "texte": "ma libéralité envers toi est sans bornes comme la mer ; mon amour est aussi profond : plus je te donne, et plus il me reste ; car tous les deux sont infinis.",
+   "chapitre": "Acte II, scène 2, Juliette",
+   "contexte": "Juliette explique pourquoi elle voudrait reprendre son serment : pour avoir le plaisir de le donner de nouveau. La comparaison avec la mer et le paradoxe du don qui n’appauvrit pas font de cette phrase l’une des plus belles définitions de l’amour dans la pièce."
+  },
+  {
+   "texte": "Sagement et lentement : qui court trébuche.",
+   "chapitre": "Acte II, scène 3, frère Laurence",
+   "contexte": "Roméo vient d’obtenir que le religieux les marie et veut se hâter. Frère Laurence lui répond par une maxime. Le conseil sonne comme un avertissement au spectateur : à partir de là, les personnages ne cesseront de courir, et la pièce entière donnera raison à cette phrase."
+  },
+  {
+   "texte": "Malédiction sur vos deux maisons ! elles ont fait de moi une pâture à vers.",
+   "chapitre": "Acte III, scène 1, Mercutio",
+   "contexte": "Blessé à mort, Mercutio répète sa malédiction plusieurs fois. Il n’appartient à aucune des deux familles et meurt de leur querelle. Ses mots, lancés sous le coup de la colère, se réaliseront : chaque maison perdra son enfant."
+  },
+  {
+   "texte": "Oh ! je suis le jouet de la fortune.",
+   "chapitre": "Acte III, scène 1, Roméo",
+   "contexte": "Roméo vient de tuer Tybalt, le cousin de la femme qu’il a épousée une heure plus tôt. Il comprend qu’il a détruit son bonheur. En accusant la fortune, il se dit victime du sort, alors qu’il a lui-même choisi la vengeance."
+  },
+  {
+   "texte": "Le monde n’existe pas hors des murs de Vérone ; ce n’est plus qu’un purgatoire, une torture, un véritable enfer.",
+   "chapitre": "Acte III, scène 3, Roméo",
+   "contexte": "Frère Laurence vient de lui dire que le monde est grand et qu’il doit prendre patience. Roméo refuse : être banni, c’est être privé de Juliette, donc mourir. La gradation finale montre un homme pour qui l’univers se réduit à la ville où vit celle qu’il aime."
+  },
+  {
+   "texte": "Il me faut partir et vivre, ou rester et mourir.",
+   "chapitre": "Acte III, scène 5, Roméo",
+   "contexte": "L’aube se lève après la seule nuit des époux. Juliette voudrait croire que c’est encore le rossignol qui chante. Roméo résume son choix par une antithèse très simple. Quelques répliques plus loin, il se dira prêt à rester et à mourir si Juliette le souhaite."
+  },
+  {
+   "texte": "Amour, donne-moi la force, et la force me sauvera.",
+   "chapitre": "Acte IV, scène 1, Juliette",
+   "contexte": "Juliette prend la fiole des mains de frère Laurence. Elle ne prie ni Dieu ni le ciel, mais l’amour. La phrase, construite sur la reprise du mot force, montre une héroïne décidée, qui accepte de passer pour morte afin de rester fidèle à son mari."
+  },
+  {
+   "texte": "A présent, astres contraires, je vous défie.",
+   "chapitre": "Acte V, scène 1, Roméo",
+   "contexte": "Balthasar vient d’annoncer la mort de Juliette. Roméo ne pleure pas : il se révolte contre les étoiles dont parlait le Prologue. L’ironie est tragique, car en voulant défier son destin par la mort, il l’accomplit."
+  },
+  {
+   "texte": "la mort, qui a sucé le miel de ton haleine, n’a pas encore eu de pouvoir sur ta beauté",
+   "chapitre": "Acte V, scène 3, Roméo",
+   "contexte": "Dans le tombeau, Roméo s’étonne que Juliette soit restée si belle. Il voit juste sans le comprendre : elle garde ses couleurs parce qu’elle vit. Le spectateur, qui le sait, espère un instant qu’il va deviner la vérité."
+  },
+  {
+   "texte": "il n’y eut jamais une histoire plus douloureuse que celle de Juliette et de son Roméo.",
+   "chapitre": "Acte V, scène 3, le prince",
+   "contexte": "Ce sont les derniers mots de la pièce. Escalus transforme les événements en récit que l’on racontera. Il nomme Juliette en premier et l’unit à Roméo par un possessif : après leur mort, le couple est enfin reconnu publiquement."
+  }
+ ],
+ "explications": [
+  {
+   "slug": "prologue",
+   "titre": "Le Prologue : l’annonce de la tragédie",
+   "extrait": "Dans la belle Vérone, où nous plaçons notre scène, l’antique haine de deux maisons égales en dignité vient d’éclater par de nouveaux troubles, où le sang des citoyens a souillé les mains des citoyens.\nDe la race funeste de ces deux ennemis a pris naissance, sous des étoiles funestes, un couple d’amants infortunés dont les malheurs et la ruine déplorable enseveliront avec eux les luttes de leurs parents.\nL’épisode terrible de cet amour marqué de mort, l’obstination de leurs parents dans des fureurs dont la mort de leurs enfants peut seule terminer le cours, vont pendant ces deux heures occuper notre scène.\nSi vous nous prêtez la faveur d’une oreille attentive, nous travaillerons par nos efforts à perfectionner ce qui pourrait manquer ici.",
+   "situation": "Le Prologue précède la première scène. Aucun personnage n’est encore entré : une voix s’adresse directement au public. En quatre phrases, elle indique le lieu, le conflit, les héros et le dénouement, puis demande l’attention des spectateurs. En anglais, ce texte est un sonnet ; l’édition en donne une traduction en prose.",
+   "problematique": "Pourquoi Shakespeare révèle-t-il la fin de l’histoire avant même qu’elle commence ?",
+   "mouvements": [
+    {
+     "titre": "Une ville belle et ensanglantée",
+     "lignes": "l. 1 (première phrase)",
+     "analyse": [
+      "La première phrase remplit la fonction d’exposition. Elle donne le lieu, « la belle Vérone », et le rappelle comme un décor de théâtre : « où nous plaçons notre scène ». Le pronom nous désigne la troupe. Le public est prévenu qu’il assiste à un spectacle, et ce spectacle ne se cache pas d’en être un.",
+      "L’adjectif « belle » est aussitôt contredit. La phrase avance de la beauté vers le sang, avec un vocabulaire de plus en plus violent : « haine », « troubles », « sang », « souillé ». Cette chute résume le mouvement de la pièce, qui commencera par une fête et finira dans un caveau.",
+      "Le conflit est présenté comme ancien et sans cause : l’« antique haine » vient seulement « d’éclater par de nouveaux troubles ». L’expression « égales en dignité » interdit de prendre parti : aucune des deux familles n’a plus de droits que l’autre. Enfin, la répétition de « citoyens » dans « le sang des citoyens a souillé les mains des citoyens » montre une ville qui se blesse elle-même. La querelle privée est devenue une guerre civile, ce que la première scène confirmera avec l’intervention des habitants."
+     ]
+    },
+    {
+     "titre": "Des amants condamnés d’avance",
+     "lignes": "l. 2 (deuxième phrase)",
+     "analyse": [
+      "Les héros apparaissent dans la deuxième phrase, mais ils n’ont pas de nom. Ils forment « un couple d’amants infortunés », défini par son malheur et non par son identité. Le singulier « un couple » les unit déjà, alors que leurs familles sont « deux ennemis ». Toute la contradiction de la pièce tient dans ce face-à-face entre le deux de la haine et le un de l’amour.",
+      "L’adjectif funeste revient deux fois, pour la « race » puis pour les « étoiles ». Il vient d’un mot latin qui désigne la mort et les funérailles. Les amants sont donc menacés de deux côtés : par le sang dont ils sont nés et par le ciel sous lequel ils sont nés. L’image des étoiles renvoie à l’astrologie, à laquelle beaucoup de contemporains de Shakespeare croient. Roméo y répondra à l’acte V en défiant les astres.",
+      "Le verbe « enseveliront » est au futur de l’indicatif : la mort n’est pas une crainte, c’est un fait. Mais sa construction est surprenante, car ce que les amants enterrent avec eux, ce sont « les luttes de leurs parents ». Leur mort a une utilité. Elle prend la forme d’un sacrifice, qui obtient la paix que ni le prince ni la raison n’ont pu imposer. Naissance et tombeau se rejoignent ainsi dans une seule phrase."
+     ]
+    },
+    {
+     "titre": "Un contrat passé avec le public",
+     "lignes": "l. 3 à 4 (deux dernières phrases)",
+     "analyse": [
+      "La troisième phrase résume le programme du spectacle. Elle associe deux sujets grammaticaux, « L’épisode terrible de cet amour marqué de mort » et « l’obstination de leurs parents ». L’amour et la haine occuperont la scène à égalité. L’expression « amour marqué de mort » fait de la mort une marque visible, presque une tache de naissance.",
+      "La relative « dont la mort de leurs enfants peut seule terminer le cours » répète l’annonce de la phrase précédente. L’adverbe « seule » ferme toutes les autres issues. L’insistance sur la famille est cruelle : « parents » et « enfants » se répondent, et ce sont les enfants qui paient. Le mot « fureurs », au pluriel, présente la haine comme une folie.",
+      "Pourquoi tout dire ? L’effet est double. Le spectateur ne se demande plus si les amants vont mourir ; il observe comment. Chaque moment de joie lui paraîtra fragile, chaque hasard semblera un pas vers la fin. C’est le principe de l’ironie tragique : le public en sait plus que les personnages.",
+      "La dernière phrase change de ton. Après la mort, la politesse : les comédiens demandent « la faveur d’une oreille attentive » et promettent leurs « efforts ». Cette formule modeste, habituelle dans les prologues, gagne la bienveillance de la salle. Le mot « oreille » est juste : dans un théâtre au décor réduit, c’est d’abord par la parole que Vérone existe."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez les expansions du nom dans la phrase de la ligne 2, à partir de « un couple d’amants infortunés ».",
+    "Réponse : le nom noyau est « couple », sujet inversé du verbe « a pris naissance ». Il est complété par le groupe prépositionnel « d’amants infortunés », complément du nom, dans lequel l’adjectif « infortunés » est épithète de « amants ». Vient ensuite la proposition subordonnée relative « dont les malheurs et la ruine déplorable enseveliront avec eux les luttes de leurs parents ». Elle est introduite par le pronom relatif « dont », qui reprend les amants et complète les noms « malheurs » et « ruine » (les malheurs du couple d’amants). Ces trois expansions s’emboîtent et chacune ajoute un degré de malheur. L’inversion du sujet retarde l’apparition des héros : ils arrivent après la haine et les étoiles, comme pris au piège de la phrase."
+   ],
+   "conclusion": [
+    "Le Prologue expose le lieu et le conflit, condamne les amants, puis invite le public à écouter. En livrant la fin, Shakespeare déplace l’intérêt : la surprise laisse la place à l’attente et à la pitié. Il donne aussi un sens à la mort des héros, qui mettra un terme à la haine.",
+    "Le texte contient déjà les grandes oppositions de la pièce : beauté et sang, amour et mort, enfants et parents, liberté et destin."
+   ],
+   "ouverture": [
+    "On peut rapprocher ce début de l’Antigone de Jean Anouilh (1944). Un personnage nommé le Prologue y présente les héros un par un et annonce qu’Antigone va mourir. Comme chez Shakespeare, le spectateur connaît la fin et regarde la tragédie se dérouler comme un mécanisme. Dans la pièce même, la dernière réplique du prince répond au Prologue en refermant l’histoire de Juliette et de son Roméo."
+   ]
+  },
+  {
+   "slug": "rencontre-au-bal",
+   "titre": "Acte I, scène 5 : la rencontre au bal",
+   "extrait": "ROMÉO, à Juliette.\n— Si d’une main trop indigne j’ai profané la sainteté de l’autel, voici la douce expiation de ma faute : mes lèvres, pèlerins rougissants, sont prêtes à adoucir par un tendre baiser la rude impression de ma main.\nJULIETTE.\n— Bon pèlerin, vous faites injure à votre main, qui n’a montré en ceci qu’une dévotion pleine de convenance ; car les saints ont des mains que peuvent toucher celles des pèlerins ; et joindre les mains est le baiser du pieux voyageur en terre sainte.\nROMÉO.\n— Les saints n’ont-ils pas des lèvres ? et les pieux voyageurs aussi ?\nJULIETTE.\n— Oui, pèlerin, des lèvres qu’ils doivent employer à prier.\nROMÉO.\n— Oh ! s’il en est ainsi, chère sainte, permets aux lèvres de faire l’office des mains : elles te prient, exauce leur prière, de peur que ma foi ne se change en désespoir.\nJULIETTE.\n— Les saints ne bougent pas, bien qu’ils exaucent la prière qui leur est faite.\nROMÉO.\n— Alors ne bougez pas, tandis que je vais recueillir le fruit de ma prière : ainsi vos lèvres auront purifié les miennes de leur péché.\n(Il lui donne un baiser.)\nJULIETTE.\n— Alors mes lèvres doivent avoir pris le péché dont elles ont déchargé les vôtres.\nROMÉO.\n— Pris le péché de mes lèvres ! ô faute doucement punie !\nRendez-moi mon péché. […]\nLA NOURRICE.\n— Madame, votre mère veut vous dire un mot.\nROMÉO.\n— Quelle est sa mère ?\nLA NOURRICE.\n— Vraiment, jeune homme ; sa mère est la maîtresse de la maison, et c’est une bonne dame, sage et vertueuse.\nJ’ai nourri sa fille avec qui vous causiez ; et je dis que celui qui mettra la main dessus aura du comptant.\nROMÉO.\n— C’est une Capulet !—Oh ! qu’il va m’en coûter cher ! ma vie est engagée à mon ennemie. […]\nLA NOURRICE.\n— Son nom est Roméo : c’est un Montaigu, le fils unique de votre grand ennemi.\nJULIETTE.\n— Mon unique amour lié de l’unique objet de ma haine !…\nJe l’ai vu trop tôt sans le connaître ! et je l’ai connu trop tard !\nO prodige de l’amour qui vient de naître en moi, que je sois forcée d’aimer un ennemi détesté !",
+   "situation": "Roméo est entré masqué à la fête des Capulet. Il a remarqué Juliette et demandé en vain son nom ; Tybalt, qui l’a reconnu, vient de sortir, furieux. L’extrait contient le premier dialogue des deux jeunes gens, leur premier baiser, puis, après deux coupures, le moment où chacun apprend de la nourrice le nom de l’autre.",
+   "problematique": "Comment cette première rencontre unit-elle les amants par le langage avant que leurs noms ne les séparent ?",
+   "mouvements": [
+    {
+     "titre": "Un jeu de séduction sous le masque de la religion",
+     "lignes": "l. 1 à 4 (de « Si d’une main trop indigne » à « employer à prier »)",
+     "analyse": [
+      "Roméo n’engage pas la conversation par une question ou un compliment, mais par une métaphore filée. La main de Juliette est un « autel », ses propres lèvres sont des « pèlerins rougissants ». Il s’accuse d’abord d’avoir « profané » un lieu saint en touchant cette main, puis propose de réparer sa faute par « un tendre baiser ». Le raisonnement est habile : la punition qu’il réclame est justement ce qu’il désire.",
+      "Les oppositions soulignent cette habileté. La « rude impression » de la main s’oppose au baiser « tendre », la « faute » à la « douce expiation ». Le vocabulaire religieux donne au désir une forme respectueuse. Il dit aussi quelque chose de sincère : Roméo met Juliette au-dessus de lui.",
+      "Juliette ne se laisse pas impressionner. Elle accepte l’image en appelant le jeune homme « Bon pèlerin », mais la retourne contre lui : si les pèlerins touchent les mains des saints, alors « joindre les mains est le baiser du pieux voyageur ». Le contact des mains suffit donc. À peine sortie d’une scène où elle obéissait à sa mère, elle se montre l’égale de Roméo dans la joute verbale.",
+      "Le rythme s’accélère alors. Aux longues phrases succèdent des répliques d’une ligne. Roméo pose une question rhétorique : « Les saints n’ont-ils pas des lèvres ? » Juliette répond « Oui », puis ajoute une restriction pleine d’esprit : ces lèvres servent « à prier ». Refus et encouragement se mêlent, et la conversation peut continuer."
+     ]
+    },
+    {
+     "titre": "Le baiser, un accord construit à deux",
+     "lignes": "l. 5 à 10 (de « Oh ! s’il en est ainsi » à « Rendez-moi mon péché »)",
+     "analyse": [
+      "Roméo saisit le mot « prier » et le fait travailler pour lui : puisque les lèvres prient, qu’elles fassent « l’office des mains » et se joignent. Il tutoie soudain Juliette, avec « permets » et « exauce », comme on tutoie un saint dans une prière ; il reviendra au vous à la réplique suivante. La menace finale, voir sa « foi » se changer « en désespoir », garde un double sens, religieux et amoureux.",
+      "La réponse de Juliette est un chef-d’œuvre de pudeur : « Les saints ne bougent pas, bien qu’ils exaucent la prière qui leur est faite. » La concession introduite par « bien que » dit oui sans que la jeune fille ait à faire un geste. Roméo comprend et répète le verbe : « Alors ne bougez pas ». Le consentement passe ainsi par la logique de l’image.",
+      "La didascalie du baiser arrive au milieu de cet échange, sans l’interrompre. Les amants reprennent aussitôt leur jeu sur le « péché » : Roméo prétend que les lèvres de Juliette ont « purifié » les siennes, Juliette objecte qu’elles ont donc « pris le péché ». C’est elle qui rend nécessaire un second baiser, et Roméo s’en réjouit : « Rendez-moi mon péché. »",
+      "En anglais, ce début de dialogue forme un sonnet partagé entre les deux voix. La traduction en prose efface les rimes, mais on entend encore l’accord : chacun reprend les mots de l’autre, mains, lèvres, saints, prière. Shakespeare montre un couple qui se forme parce qu’il parle la même langue. L’ironie du texte est pourtant sensible : ce vocabulaire du sacré, du sacrifice et de la faute annonce déjà un amour qui se paiera."
+     ]
+    },
+    {
+     "titre": "La révélation des noms",
+     "lignes": "l. 11 à 19 (de « Madame, votre mère » à la fin)",
+     "analyse": [
+      "La nourrice rompt l’enchantement par une phrase banale : « votre mère veut vous dire un mot ». Avec elle reviennent la famille et le quotidien. Elle parle d’argent sans gêne, puisque l’époux de Juliette « aura du comptant ». Après les pèlerins et les saintes, ce langage de marché fait sourire et rappelle comment on se marie chez les Capulet.",
+      "Roméo ne retient que l’essentiel. L’exclamation « C’est une Capulet ! » réduit la jeune fille à son nom. Il garde les mots de l’argent, mais les retourne : cette rencontre va lui « coûter cher », sa vie est « engagée », comme un bien laissé en gage. Le dernier mot, « ennemie », contraste avec la « chère sainte » du début. Il faut quelques secondes pour passer de l’adoration à la peur.",
+      "La même révélation frappe ensuite Juliette, avec une construction symétrique. La nourrice nomme Roméo, puis précise qu’il est « le fils unique de votre grand ennemi ». L’adjectif unique revient aussitôt dans la bouche de Juliette : « Mon unique amour lié de l’unique objet de ma haine ! » L’antithèse entre amour et haine reprend celle du Prologue. L’adjectif répété enferme l’héroïne : un seul homme occupe les deux places.",
+      "Le parallélisme de « trop tôt » et « trop tard » introduit le thème du temps mal réglé, qui gouvernera toute la pièce jusqu’au réveil manqué du tombeau. Enfin, l’expression « que je sois forcée d’aimer » montre un amour subi comme un destin. Juliette ne songe pourtant pas à y renoncer. Elle le nomme « prodige », à la fois merveille et mauvais présage."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la proposition subordonnée dans la phrase « Les saints ne bougent pas, bien qu’ils exaucent la prière qui leur est faite. » (l. 6).",
+    "Réponse : la phrase est complexe. La proposition principale est « Les saints ne bougent pas », avec une négation totale formée de « ne » et « pas ». La proposition « bien qu’ils exaucent la prière » est une subordonnée conjonctive circonstancielle de concession, introduite par la locution conjonctive « bien que » ; son verbe est au subjonctif présent. Elle contient elle-même une subordonnée relative, « qui leur est faite », dont l’antécédent est « prière » et où « qui » est sujet d’un verbe au passif. La concession oppose l’immobilité et l’acceptation. Elle permet à Juliette de consentir au baiser tout en gardant l’attitude réservée qu’on attend d’elle."
+   ],
+   "conclusion": [
+    "Cette rencontre commence comme un jeu galant et se termine comme un piège. Le langage religieux permet aux amants de se rapprocher à égalité, dans un dialogue où chacun complète la phrase de l’autre. Les noms, eux, viennent des familles et séparent ce que les mots avaient uni.",
+    "Shakespeare fait ainsi tenir dans une seule scène le coup de foudre, le premier baiser et l’obstacle qui conduira à la mort."
+   ],
+   "ouverture": [
+    "Le coup de foudre au bal est une scène que le roman français a souvent traitée. Dans La Princesse de Clèves de Madame de Lafayette (1678), l’héroïne danse avec le duc de Nemours sans qu’on le lui ait présenté. Là aussi, le désir naît avant les noms, sous le regard de la société. Mais la princesse, déjà mariée, luttera contre sa passion, tandis que Juliette épouse Roméo dès le lendemain."
+   ]
+  },
+  {
+   "slug": "scene-du-balcon",
+   "titre": "Acte II, scène 2 : la scène du balcon",
+   "extrait": "ROMÉO.\n— Il se rit des cicatrices, celui qui n’a jamais reçu une blessure.\n(Juliette paraît à une fenêtre.)\n— Mais doucement ! Quelle lumière brille soudain à travers cette fenêtre ?\nC’est l’Orient ; Juliette est le soleil.\n— Lève-toi, soleil de beauté ; tue la lune jalouse, déjà malade et pâle de douleur de ce que toi, sa servante, es bien plus belle qu’elle. […]\nOui, c’est ma dame ; oui, ce sont mes amours : oh ! si elle pouvait savoir ce qu’elle est pour moi !—Elle parle, et cependant elle ne fait entendre aucun son.\nQu’importe ! ses yeux ont un langage ; je veux leur répondre.\n— Je suis trop téméraire ; ce n’est pas à moi qu’elle parle. […]\nOh ! que ne suis-je un gant placé sur cette main, pour toucher cette joue !\nJULIETTE.\n— Hélas !\nROMÉO.\n— Elle parle.\n— Oh ! parle encore, ange radieux ! […]\nJULIETTE.\n— O Roméo ! Roméo !—Pourquoi es-tu Roméo ?—Renie ton père et rejette ton nom ; ou, si tu ne le veux pas, jure seulement de m’aimer, et je cesse d’être une Capulet.\nROMÉO, à part.\n— Dois-je l’écouter plus longtemps, ou répondrai-je à ceci ?\nJULIETTE.\n— Il n’y a que ton nom qui soit mon ennemi.\nTu es toujours toi-même, non un Montaigu. […]\nOh ! sois quelque autre chose.\nQu’y a-t-il dans un nom ?\nCe que nous appelons une rose, sous tout autre nom sentirait aussi bon.\nAinsi Roméo, ne se nommât-il plus Roméo, garderait en perdant ce nom ses perfections chéries.\nRoméo, dépouille-toi de ton nom ; et pour ce nom, qui ne fait pas partie de toi-même, prends-moi tout entière.\nROMÉO.\n— Je te prends au mot.\nAppelle-moi ton amant, et je reçois un nouveau baptême, je cesse à jamais d’être Roméo. […]\nJULIETTE.\n— Comment es-tu arrivé jusqu’ici, dis-le moi, et qu’y viens-tu faire ?\nLes murs du verger sont élevés et difficiles à escalader.\nSonge qui tu es ; ces lieux sont pour toi la mort si quelqu’un de mes parents vient à t’y rencontrer.\nROMÉO.\n— Des ailes légères de l’amour j’ai volé sur le haut de ces murailles ; car des barrières de pierre ne peuvent exclure l’amour ; et tout ce que l’amour peut faire, l’amour ose le tenter : tes parents ne sont donc point pour moi un obstacle.",
+   "situation": "La nuit du bal, Roméo a sauté le mur du jardin des Capulet. Ses amis viennent de renoncer à le chercher. L’extrait contient le début de la scène, avec quelques coupures : Roméo aperçoit Juliette à sa fenêtre, l’écoute parler alors qu’elle se croit seule, puis se montre et lui répond.",
+   "problematique": "Comment cette scène fait-elle de la parole le moyen d’effacer, pour un moment, la haine des familles ?",
+   "mouvements": [
+    {
+     "titre": "Roméo ébloui : une déclaration que Juliette n’entend pas",
+     "lignes": "l. 1 à 11 (du début à « ange radieux »)",
+     "analyse": [
+      "La première phrase semble répondre à Mercutio, dont Roméo a entendu les plaisanteries. Elle a la forme d’une maxime : celui qui se moque des « cicatrices » n’a jamais reçu de « blessure ». L’amour est donc une plaie, et Roméo n’a plus envie d’en rire. L’apparition de Juliette interrompt cette pensée, et « Mais doucement ! » marque la surprise.",
+      "La lumière déclenche la métaphore centrale : « C’est l’Orient ; Juliette est le soleil. » La phrase est brève, au présent, sans outil de comparaison : Roméo ne dit pas que Juliette ressemble au soleil, il affirme qu’elle l’est. La nuit devient jour. L’image se prolonge par un petit récit mythologique où la « lune jalouse » pâlit devant plus belle qu’elle. L’impératif « tue » introduit cependant une note violente au cœur de l’éloge.",
+      "Le monologue suit ensuite les hésitations d’un amoureux. Les phrases sont courtes, exclamatives, et se corrigent : « je veux leur répondre », puis « Je suis trop téméraire ». Roméo interprète un regard comme un « langage ». Son désir s’exprime par un souhait modeste et concret, être « un gant placé sur cette main ». Après le soleil et la lune, ce détail familier rend le personnage touchant.",
+      "Le mot de Juliette, « Hélas ! », tranche par sa simplicité. Un seul mot suffit à relancer l’enthousiasme de Roméo, qui la nomme « ange radieux ». La disposition des corps compte autant que les images : elle est en haut, à la fenêtre, lui en bas, dans l’ombre. Le spectateur voit les deux, et il est le seul à profiter de la situation entière."
+     ]
+    },
+    {
+     "titre": "Juliette seule : un nom n’est qu’un nom",
+     "lignes": "l. 12 à 20 (de « O Roméo ! Roméo ! » à « prends-moi tout entière »)",
+     "analyse": [
+      "Juliette répète le nom qu’elle voudrait supprimer. Sa question, « Pourquoi es-tu Roméo ? », ne cherche pas où il se trouve : elle demande pourquoi il porte ce nom-là. Elle enchaîne avec deux impératifs, « Renie ton père et rejette ton nom », qui demandent une rupture grave. Mais elle propose aussitôt l’inverse, « je cesse d’être une Capulet » : le sacrifice pourrait venir d’elle.",
+      "L’aparté de Roméo, « Dois-je l’écouter plus longtemps », rappelle qu’il surprend une confidence. C’est un ressort de comédie, mais il a ici une valeur de vérité. Se croyant seule, Juliette parle sans détour, et son aveu échappe aux règles de la pudeur. Roméo ne pourra jamais douter de sa sincérité.",
+      "La jeune fille raisonne ensuite comme une philosophe. Elle sépare l’homme et le mot : « Il n’y a que ton nom qui soit mon ennemi. » La négation restrictive réduit l’ennemi à un son. Vient une question générale, « Qu’y a-t-il dans un nom ? », puis un exemple tiré de l’expérience : la « rose », sous « tout autre nom », garderait son parfum. L’exemple est appliqué à Roméo grâce au connecteur « Ainsi ». Thèse, exemple, conclusion : la démonstration est complète.",
+      "Ce raisonnement vise le fondement même de la querelle, car Montaigu et Capulet ne sont que des noms. La dernière phrase passe de l’idée au don : en échange de ce nom « qui ne fait pas partie de toi-même », Juliette offre sa personne, « tout entière ». La logique aboutit à une déclaration d’amour plus directe que toutes les images de Roméo. La suite de la pièce lui donnera tort sur un point : à Vérone, un nom peut tuer."
+     ]
+    },
+    {
+     "titre": "La rencontre des deux voix",
+     "lignes": "l. 21 à 26 (de « Je te prends au mot » à la fin)",
+     "analyse": [
+      "Roméo sort de l’ombre par une formule qui convient à la scène : « Je te prends au mot. » Il reprend le verbe prendre de Juliette, « prends-moi », et répond à son offre comme on accepte un contrat. Perdre son nom ne lui coûte rien. Le terme « baptême » retrouve le vocabulaire religieux du bal : l’amour donne une nouvelle naissance et un nouveau nom, « ton amant ».",
+      "Juliette ne répond pas sur le même ton. Ses questions sont pratiques : « Comment es-tu arrivé jusqu’ici », et pour quoi faire ? Elle voit des murs « élevés et difficiles à escalader », puis le danger : « ces lieux sont pour toi la mort ». L’impératif « Songe qui tu es » ramène l’identité que son monologue avait effacée. Elle est amoureuse, mais lucide.",
+      "Roméo réplique par une envolée. L’image des « ailes légères de l’amour » répond aux murs de pierre : au poids du réel, il oppose la légèreté du sentiment. Le mot amour est répété quatre fois en une phrase, comme s’il suffisait à renverser les « barrières ». La conjonction « car » et l’adverbe « donc » donnent à cette ivresse l’apparence d’une démonstration.",
+      "Le contraste entre les deux voix fait la richesse du passage. Roméo parle en images et nie l’obstacle ; Juliette le mesure. Le spectateur, averti par le Prologue, entend dans « la mort » autre chose qu’une mise en garde. Le mur franchi avec tant d’aisance cette nuit-là aura son double à la fin de la pièce : la porte du tombeau que Roméo forcera pour rejoindre sa femme."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : étudiez l’expression de la négation dans la phrase « Il n’y a que ton nom qui soit mon ennemi. » (l. 14).",
+    "Réponse : la phrase contient la structure ne… que, appelée négation restrictive ou exceptive. Malgré sa forme, elle n’est pas vraiment négative : elle signifie que seul le nom est un ennemi. On peut la remplacer par une phrase affirmative avec l’adverbe « seulement » ou l’adjectif « seul ». Elle diffère de la négation totale, par exemple celle qui se trouve dans « qui ne fait pas partie de toi-même », où ne… pas nie toute la proposition. La subordonnée relative « qui soit mon ennemi » a pour antécédent « nom », et son verbe est au subjonctif, mode fréquent après une expression qui marque l’exclusivité. Effet : Juliette isole le nom et met l’homme hors de cause, ce que tout son raisonnement va développer."
+   ],
+   "conclusion": [
+    "La scène progresse de deux solitudes vers un dialogue. Roméo transforme Juliette en astre, Juliette dépouille Roméo de son nom, puis leurs voix se répondent. Pendant quelques minutes, dans un jardin clos et de nuit, l’amour paraît plus fort que la famille.",
+    "Mais Juliette rappelle le danger, et la pièce montrera que l’on ne se débarrasse pas d’un nom par la seule parole. C’est cette fragilité, autant que la beauté des images, qui explique la célébrité du passage."
+   ],
+   "ouverture": [
+    "Edmond Rostand reprend la situation dans Cyrano de Bergerac (1897), à l’acte III : Roxane est à son balcon, Cyrano lui parle dans l’ombre en se faisant passer pour Christian. Là encore, la nuit permet l’aveu et le nom fait obstacle. Mais Roméo se découvre et se fait aimer pour lui-même, alors que Cyrano reste caché et offre ses mots à un autre."
+   ]
+  },
+  {
+   "slug": "mort-des-amants",
+   "titre": "Acte V, scène 3 : la mort de Roméo et de Juliette",
+   "extrait": "ROMÉO.\n[…] — O chère Juliette, pourquoi es-tu si belle encore ?\nDois-je croire que ce fantôme appelé la Mort est amoureux, et que cet odieux monstre décharné te garde ici dans l’obscurité pour faire de toi sa maîtresse ?\nDe peur qu’il n’en soit ainsi, je resterai toujours avec toi, et ne sortirai plus jamais de ce palais de la sombre nuit.\nJe demeurerai avec les vers qui sont tes femmes de chambre.\nIci je veux établir mon éternel repos, et débarrasser du joug des étoiles funestes cette chair fatiguée du monde.\nMes yeux, regardez pour la dernière fois ; mes bras, pressez-la pour la dernière fois ; et vous, mes lèvres, portes de la respiration, scellez d’un baiser légitime un marché sans terme avec la mort qui possède sans partage.\n—(Au poison.) Viens, amer conducteur, guide rebutant, pilote désespéré ; lance maintenant tout d’un coup, sur les rochers qui vont la briser en éclats, ta barque fatiguée du travail de la mer.\nVoici que je bois à mes amours !\n(Il boit le poison.)\n— O fidèle apothicaire, tes remèdes sont actifs.\n— Avec ce baiser, je meurs. (Il meurt.) […]\nJULIETTE.\n— Va, sors d’ici, car je ne veux pas m’en aller.\n— Qu’est-ce que cela !\nUne coupe que serre la main de mon bien-aimé !\nC’est le poison, je le vois, qui a terminé sa vie avant le temps.\n—Quoi ! égoïste ! avoir tout bu, sans m’en laisser une seule goutte amie pour me secourir après toi !\nJe veux baiser tes lèvres ; peut-être y recueillerai-je quelques restes du poison, suffisants pour me faire mourir au moyen d’un cordial.\n(Elle l’embrasse.)\n—Tes lèvres sont chaudes encore ! […]\nJULIETTE.\n— Oui vraiment, du bruit ?\nAlors j’aurai bientôt fait.\nOh ! bienheureux poignard (elle saisit le poignard de Roméo), voici ton fourreau (elle se frappe), tu peux t’y rouiller ; laisse-moi mourir.\n(Elle tombe sur le corps de Roméo et meurt.)",
+   "situation": "Dernière scène de la pièce, au cimetière de Vérone. Roméo, qui croit Juliette morte, a tué Pâris et ouvert le monument des Capulet. L’extrait contient la fin de son monologue et sa mort. Une coupure passe l’arrivée de frère Laurence et le réveil de Juliette. On la retrouve seule, après qu’elle a refusé de suivre le religieux.",
+   "problematique": "Comment les amants font-ils de leur mort une dernière preuve d’amour ?",
+   "mouvements": [
+    {
+     "titre": "Roméo face à la beauté de Juliette",
+     "lignes": "l. 1 à 5 (du début à « cette chair fatiguée du monde »)",
+     "analyse": [
+      "Le passage commence par une question : « pourquoi es-tu si belle encore ? » Le spectateur connaît la réponse, puisque Juliette n’est qu’endormie. L’adverbe « encore » pourrait mettre Roméo sur la voie. L’ironie tragique atteint ici son sommet : il a la vérité sous les yeux et l’explique par une fable.",
+      "Cette fable personnifie la Mort. Elle devient un « fantôme » et un « odieux monstre décharné », un rival « amoureux » qui garderait Juliette « pour faire de toi sa maîtresse ». Roméo reste jaloux jusque dans le caveau. L’image répond aux lamentations de Capulet, qui voyait déjà dans la mort l’époux de sa fille. Elle donne à Roméo une raison d’agir : il doit rester pour protéger sa femme.",
+      "Le futur, « je resterai toujours avec toi », transforme le suicide en promesse de fidélité. Le tombeau change de nature : il devient un « palais de la sombre nuit », où les « vers » sont des « femmes de chambre ». Cette alliance du luxe et de l’horreur, du beau et du macabre, est caractéristique de l’écriture de Shakespeare.",
+      "La dernière phrase du mouvement donne un sens plus large à cette décision. Roméo veut se libérer « du joug des étoiles funestes ». L’expression renvoie au Prologue, qui parlait déjà d’étoiles funestes. En mourant, il croit échapper au destin ; le public sait qu’il l’exécute."
+     ]
+    },
+    {
+     "titre": "L’adieu et le poison",
+     "lignes": "l. 6 à 10 (de « Mes yeux, regardez » à « je meurs »)",
+     "analyse": [
+      "Roméo prend congé de son propre corps. Il s’adresse tour à tour à ses « yeux », à ses « bras » et à ses « lèvres ». L’anaphore de « pour la dernière fois » ralentit le temps, et chaque impératif correspond à un geste que l’acteur accomplit. Le regard, l’étreinte, le baiser : ce sont, dans le même ordre, les étapes de la rencontre au bal.",
+      "Le baiser devient un acte juridique. Il doit « sceller » un « marché sans terme » avec la mort, comme on appose un cachet au bas d’un contrat. L’adjectif « légitime » rappelle discrètement que les amants sont mariés. Le vocabulaire de la dévotion, si présent dans la première rencontre, a disparu ; il reste un engagement définitif.",
+      "La fin du monologue file une métaphore maritime. Le poison est « conducteur », « guide », « pilote » ; le corps est une « barque fatiguée du travail de la mer » lancée contre « les rochers ». Avant le bal, Roméo demandait à celui qui gouverne sa course de diriger sa voile. Il choisit maintenant lui-même le naufrage.",
+      "Puis tout s’accélère. « Voici que je bois à mes amours ! » reprend la formule d’un toast, comme Juliette avait bu à la santé de Roméo à l’acte IV. Les dernières phrases sont très brèves. La toute dernière unit l’amour et la mort en cinq mots : « Avec ce baiser, je meurs. » La notice de l’édition loue justement la sobriété des héros dans ces derniers instants."
+     ]
+    },
+    {
+     "titre": "Juliette : une mort sans discours",
+     "lignes": "l. 11 à 20 (de « Va, sors d’ici » à la fin)",
+     "analyse": [
+      "Juliette commence par un refus. Frère Laurence lui propose de fuir ; elle le congédie : « je ne veux pas m’en aller ». La négation et le verbe de volonté montrent que sa décision est prise avant même qu’elle ait compris comment Roméo est mort. Le contraste avec le religieux effrayé souligne son courage.",
+      "Elle découvre ensuite les faits comme une enquêtrice, par phrases courtes : une « coupe », une main, puis la conclusion, « C’est le poison ». Aucune plainte, aucune image savante. Le reproche « égoïste ! » surprend par sa familiarité. Il est tendre et presque enjoué, comme si Roméo pouvait encore l’entendre. L’expression « goutte amie » renverse les valeurs : ce qui tue devient un secours.",
+      "Le baiser revient, en écho à celui de Roméo. Juliette cherche le poison sur ses lèvres, comme les deux amants se passaient le péché de bouche en bouche au bal. « Tes lèvres sont chaudes encore ! » est peut-être la phrase la plus cruelle de la pièce. L’adverbe « encore » répond à celui de Roméo : elle était belle parce qu’elle vivait, il est chaud parce qu’il vient de mourir. Quelques minutes les ont séparés.",
+      "Le bruit des gardes la presse. Elle saisit l’arme de Roméo et l’appelle « bienheureux poignard ». Son corps devient le « fourreau » de la lame : l’image, brutale, évoque aussi l’union des époux. « Laisse-moi mourir » est sa dernière parole. Là où Roméo avait besoin d’un long monologue, elle agit en trois phrases. Elle meurt sur lui, et la didascalie réalise la réunion que la vie leur a refusée."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez l’emploi des modes et des temps verbaux dans la phrase « De peur qu’il n’en soit ainsi, je resterai toujours avec toi, et ne sortirai plus jamais de ce palais de la sombre nuit. » (l. 3).",
+    "Réponse : la phrase s’ouvre sur une subordonnée conjonctive circonstancielle de but, introduite par « de peur que », qui exprime un but à éviter. Son verbe, « soit », est au subjonctif présent, obligatoire après cette locution ; le mot « n’ » est un ne explétif, sans valeur négative. Les deux verbes principaux, « resterai » et « sortirai », sont au futur simple de l’indicatif, qui présente l’action comme certaine. Le second est nié par ne… plus jamais, négation partielle portant sur le temps. L’opposition est parlante : la crainte est au subjonctif, la décision à l’indicatif. Roméo ne souhaite pas mourir, il l’annonce comme un fait."
+   ],
+   "conclusion": [
+    "Les deux morts se répondent : un baiser, un dernier mot, un geste. Roméo pare la sienne d’images et croit vaincre son destin ; Juliette choisit la sienne en quelques secondes, avec une simplicité qui la grandit. Tous deux transforment le tombeau en chambre nuptiale.",
+    "La scène accomplit le Prologue et bouleverse parce qu’elle tient à presque rien : une lettre perdue et un réveil trop tardif."
+   ],
+   "ouverture": [
+    "L’histoire des amants séparés par leurs familles et trompés par une fausse mort est ancienne. Dans Les Métamorphoses, le poète latin Ovide raconte celle de Pyrame et Thisbé : Pyrame croit Thisbé tuée par une lionne et se frappe ; elle le découvre mourant et se tue avec la même arme. Shakespeare en donne une version comique, jouée par des artisans maladroits, dans Le Songe d’une nuit d’été, à peu près à la même époque."
+   ]
+  }
+ ],
+ "fiche_bac": {
+  "intro": "Roméo et Juliette est une œuvre traduite, lue surtout au collège et proposée en lecture personnelle au lycée. Elle fournit des exemples précis pour toute dissertation sur le théâtre : mélange des registres, tragique, langage amoureux, conflit entre l’individu et la famille.",
+  "problematiques": [
+   "Les amants de Vérone sont-ils victimes du destin ou des hommes ?",
+   "Comment Shakespeare fait-il naître la tragédie au milieu de la comédie ?",
+   "En quoi la parole réunit-elle Roméo et Juliette tandis que les noms les séparent ?",
+   "Quel rôle les adultes jouent-ils dans la mort des deux jeunes gens ?"
+  ],
+  "axes": [
+   {
+    "titre": "Axe 1 : un amour qui se dresse contre l’ordre familial",
+    "arguments": [
+     "Au bal (I, 5), les amants se parlent avant de connaître leurs noms ; la nourrice, en les nommant, crée l’obstacle. Le sentiment précède donc la société.",
+     "Au balcon (II, 2), Juliette raisonne sur le nom et la rose : « Il n’y a que ton nom qui soit mon ennemi. » Elle retire à la haine son fondement.",
+     "À l’acte III, scène 5, elle refuse Pâris malgré les menaces de son père. L’enfant docile de l’acte I est devenue une femme qui décide de sa vie et de sa mort."
+    ]
+   },
+   {
+    "titre": "Axe 2 : une course vers la mort",
+    "arguments": [
+     "Le Prologue annonce la fin ; chaque scène heureuse est lue à cette lumière. Roméo pressent dès l’acte I, scène 4 une mort prématurée.",
+     "Le calendrier se resserre : mariage le lendemain du bal, exil le même jour, noce avec Pâris fixée au jeudi (III, 4), puis avancée (IV, 2).",
+     "Le hasard s’en mêle : la lettre arrêtée par la contagion (V, 2), l’arrivée rapide de Balthasar (V, 1), le réveil de Juliette juste après la mort de Roméo (V, 3)."
+    ]
+   },
+   {
+    "titre": "Axe 3 : une tragédie qui accueille le rire",
+    "arguments": [
+     "Les valets, la nourrice et Mercutio donnent aux deux premiers actes un ton de comédie : jeux de mots de Samson (I, 1), anecdote de la nourrice (I, 3), nouvelles retardées (II, 5).",
+     "La mort de Mercutio (III, 1) marque le tournant. Il plaisante sur sa blessure, puis lance : « Malédiction sur vos deux maisons ! »",
+     "Le comique ne disparaît pas pour autant : les musiciens (IV, 5) discutent de leur dîner près de la chambre où l’on pleure Juliette. Le contraste rend le malheur plus vif."
+    ]
+   },
+   {
+    "titre": "Axe 4 : la responsabilité des adultes",
+    "arguments": [
+     "Les pères entretiennent une querelle dont personne ne rappelle la cause ; le prince avoue avoir fermé les yeux (V, 3).",
+     "Capulet, qui voulait le consentement de sa fille (I, 2), décide sans elle (III, 4) puis menace de la chasser (III, 5).",
+     "La nourrice conseille la trahison (III, 5) et frère Laurence, par peur, laisse Juliette seule au tombeau (V, 3). Les confidents manquent au moment décisif."
+    ]
+   }
+  ],
+  "sujets": [
+   "Dans Roméo et Juliette, la mort des héros est-elle une défaite ou une victoire de l’amour ?",
+   "Un spectateur peut-il s’intéresser à une tragédie dont il connaît la fin dès le Prologue ?",
+   "Le comique affaiblit-il le tragique dans Roméo et Juliette ?",
+   "Pensez-vous que Juliette soit le véritable héros de la pièce ?",
+   "Le théâtre a-t-il pour fonction de dénoncer les violences de la société ? Vous vous appuierez sur Roméo et Juliette et sur d’autres pièces."
+  ],
+  "oeuvres_en_echo": [
+   "Corneille, Le Cid (1637) : Rodrigue et Chimène s’aiment alors qu’une querelle oppose leurs pères ; là aussi, un duel met du sang entre les amants, mais la pièce évite la mort des héros.",
+   "Racine, Phèdre (1677) : Hippolyte aime Aricie, issue d’une famille ennemie de son père ; la passion et un malentendu mènent à la catastrophe.",
+   "Musset, On ne badine pas avec l’amour (1834) : la pièce passe de la comédie au drame et se clôt sur la mort d’une jeune fille.",
+   "Hugo, Hernani (1830) : drame romantique dont les amants meurent par le poison le soir de leurs noces.",
+   "Shakespeare, Le Songe d’une nuit d’été : des amoureux y fuient l’autorité d’un père, et l’histoire de Pyrame et Thisbé y est jouée sur le mode comique."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Dans quelle ville se passe presque toute la pièce ?",
+   "choix": [
+    "Venise",
+    "Mantoue",
+    "Vérone",
+    "Padoue"
+   ],
+   "bonne": 2,
+   "explication": "La liste des personnages précise que la scène est à Vérone et qu’elle passe une fois à Mantoue, au cinquième acte."
+  },
+  {
+   "q": "Qu’annonce le Prologue ?",
+   "choix": [
+    "Le mariage de Pâris",
+    "La mort des deux amants",
+    "La victoire des Capulet",
+    "L’arrivée du prince"
+   ],
+   "bonne": 1,
+   "explication": "Le Prologue parle d’un amour marqué de mort et précise que seule la mort des enfants mettra fin à la haine des parents."
+  },
+  {
+   "q": "De qui Roméo est-il amoureux au début de la pièce ?",
+   "choix": [
+    "De Rosaline",
+    "De Juliette",
+    "De Livia",
+    "De la signora Capulet"
+   ],
+   "bonne": 0,
+   "explication": "Roméo soupire pour Rosaline, qui a juré de rester chaste. Son nom est donné à l’acte I, scène 2."
+  },
+  {
+   "q": "Quel âge a Juliette ?",
+   "choix": [
+    "Seize ans",
+    "Dix-huit ans",
+    "Douze ans",
+    "Pas encore quatorze ans"
+   ],
+   "bonne": 3,
+   "explication": "À l’acte I, scène 3, sa mère et la nourrice disent qu’elle aura quatorze ans la veille de la Saint-Pierre."
+  },
+  {
+   "q": "Qui reconnaît Roméo au bal des Capulet ?",
+   "choix": [
+    "Capulet, à son masque",
+    "Tybalt, à sa voix",
+    "La nourrice, à sa démarche",
+    "Pâris, à son épée"
+   ],
+   "bonne": 1,
+   "explication": "À l’acte I, scène 5, Tybalt entend sa voix et réclame sa rapière. Capulet lui interdit d’intervenir."
+  },
+  {
+   "q": "Au balcon, par quoi Juliette refuse-t-elle que Roméo jure ?",
+   "choix": [
+    "Par son épée",
+    "Par le soleil",
+    "Par la lune",
+    "Par son père"
+   ],
+   "bonne": 2,
+   "explication": "Acte II, scène 2 : elle juge la lune inconstante, puisqu’elle change chaque mois."
+  },
+  {
+   "q": "Pourquoi frère Laurence accepte-t-il de marier les amants ?",
+   "choix": [
+    "Il espère réconcilier les deux familles",
+    "Roméo le paie",
+    "Le prince le lui ordonne",
+    "Il déteste Pâris"
+   ],
+   "bonne": 0,
+   "explication": "Acte II, scène 3 : il pense que cette alliance pourrait changer la haine en affection véritable."
+  },
+  {
+   "q": "Qui tue Mercutio ?",
+   "choix": [
+    "Roméo",
+    "Benvolio",
+    "Pâris",
+    "Tybalt"
+   ],
+   "bonne": 3,
+   "explication": "Acte III, scène 1 : Tybalt le frappe par-dessous le bras de Roméo, qui tentait de séparer les combattants."
+  },
+  {
+   "q": "Quelle peine le prince inflige-t-il à Roméo ?",
+   "choix": [
+    "La mort",
+    "L’exil",
+    "La prison",
+    "Une amende seulement"
+   ],
+   "bonne": 1,
+   "explication": "Acte III, scène 1 : Escalus l’exile sur l’heure. L’amende frappe les deux familles."
+  },
+  {
+   "q": "Quel oiseau annonce aux époux qu’ils doivent se séparer ?",
+   "choix": [
+    "Le rossignol",
+    "Le corbeau",
+    "L’alouette",
+    "La colombe"
+   ],
+   "bonne": 2,
+   "explication": "Acte III, scène 5 : Juliette voudrait que ce soit le rossignol, oiseau de la nuit, mais c’est l’alouette, qui annonce le matin."
+  },
+  {
+   "q": "Combien de temps le breuvage de frère Laurence agit-il ?",
+   "choix": [
+    "Quarante-deux heures",
+    "Douze heures",
+    "Trois jours",
+    "Une semaine"
+   ],
+   "bonne": 0,
+   "explication": "Acte IV, scène 1 : Juliette doit rester quarante-deux heures sous l’apparence de la mort."
+  },
+  {
+   "q": "Pourquoi la lettre n’arrive-t-elle pas à Roméo ?",
+   "choix": [
+    "Balthasar la perd",
+    "Capulet l’intercepte",
+    "Roméo refuse de la lire",
+    "Frère Jean est enfermé à cause de la contagion"
+   ],
+   "bonne": 3,
+   "explication": "Acte V, scène 2 : les inspecteurs de la cité l’ont retenu dans une maison qu’ils croyaient infectée."
+  },
+  {
+   "q": "Comment Juliette meurt-elle ?",
+   "choix": [
+    "Elle boit le reste du poison",
+    "Elle se frappe avec le poignard de Roméo",
+    "Elle meurt de chagrin",
+    "Elle est tuée par un garde"
+   ],
+   "bonne": 1,
+   "explication": "Acte V, scène 3 : la coupe est vide, elle saisit donc le poignard de Roméo."
+  },
+  {
+   "q": "Que promet Montaigu à la fin ?",
+   "choix": [
+    "De quitter Vérone",
+    "De venger son fils",
+    "D’élever une statue d’or à Juliette",
+    "De bâtir une église"
+   ],
+   "bonne": 2,
+   "explication": "Acte V, scène 3 : Montaigu annonce une statue en or pur, après que Capulet lui a tendu la main."
+  }
+ ],
+ "contexte": {
+  "intro": "Shakespeare écrit Roméo et Juliette vers 1595, au milieu de la décennie 1590, à partir d’une histoire italienne déjà connue des lecteurs anglais.",
+  "auteur": [
+   "William Shakespeare est baptisé en 1564 à Stratford-upon-Avon, en Angleterre. Il épouse Anne Hathaway en 1582, puis part travailler à Londres, où il est connu comme acteur et auteur de théâtre au début des années 1590.",
+   "À partir de 1594, il appartient à la troupe du lord chambellan, dont il est à la fois l’auteur, l’un des acteurs et l’un des associés. La troupe s’installe au théâtre du Globe en 1599 et devient celle du roi en 1603. Shakespeare meurt à Stratford en 1616.",
+   "Roméo et Juliette appartient à la première partie de sa carrière, proche du Songe d’une nuit d’été et de Richard II. Les grandes tragédies, Hamlet, Othello, Le Roi Lear et Macbeth, viennent plus tard."
+  ],
+  "epoque": [
+   "La pièce est écrite sous le règne d’Élisabeth Ire. Le théâtre londonien est alors un divertissement très populaire, qui réunit des publics de toutes conditions. Les rôles de femmes, donc celui de Juliette, sont joués par de jeunes garçons. Le décor est réduit : les lieux et les heures sont indiqués par les paroles des personnages.",
+   "L’histoire n’est pas inventée par Shakespeare. L’Italien Luigi da Porto, puis Matteo Bandello, l’ont racontée au XVIe siècle. La source directe est un long poème anglais d’Arthur Brooke, publié en 1562. Shakespeare en resserre l’action sur quelques jours et développe Mercutio et la nourrice.",
+   "La notice de l’édition rappelle qu’un historien de Vérone, Girolamo della Corte, présentait cette histoire comme vraie et la situait en 1303. Aucune preuve de l’existence des deux amants n’est connue ; les noms des deux familles, eux, apparaissent déjà chez Dante."
+  ],
+  "reception": [
+   "Une première édition paraît en 1597, une deuxième, plus complète, en 1599. La pièce figure ensuite dans le recueil des œuvres de Shakespeare publié en 1623, appelé le premier Folio.",
+   "La notice de l’édition place Roméo et Juliette parmi les grandes tragédies de Shakespeare : elle y voit la tragédie de l’amour, comme Othello est celle de la jalousie. Elle reproche cependant aux personnages un langage trop orné. Elle rappelle aussi que l’acteur anglais Garrick avait réécrit la scène du tombeau pour permettre aux amants de se parler une dernière fois.",
+   "L’œuvre a inspiré de nombreux musiciens : une symphonie dramatique de Berlioz (1839), un opéra de Gounod (1867), une ouverture de Tchaïkovski, un ballet de Prokofiev. La comédie musicale West Side Story (1957) transpose l’histoire à New York, entre deux bandes rivales. Au cinéma, les versions de Franco Zeffirelli (1968) et de Baz Luhrmann (1996) sont les plus connues. En France, une comédie musicale de Gérard Presgurvic a été créée en 2001."
+  ]
+ },
+ "faq_pages": {
+  "resume": [
+   {
+    "q": "Quel est le résumé court de Roméo et Juliette ?",
+    "r": "À Vérone, deux enfants de familles ennemies tombent amoureux lors d’un bal et se marient en secret. Roméo tue Tybalt, qui a tué son ami Mercutio, et doit s’exiler. Pour ne pas épouser Pâris, Juliette prend un breuvage qui la fait paraître morte. Roméo, trompé, s’empoisonne ; Juliette se poignarde. Leurs pères se réconcilient."
+   },
+   {
+    "q": "Comment finit Roméo et Juliette ?",
+    "r": "Au tombeau des Capulet, Roméo tue Pâris, embrasse Juliette qu’il croit morte et boit du poison. Juliette se réveille quelques instants plus tard, refuse de fuir avec frère Laurence et se tue avec le poignard de Roméo. Le prince réunit les familles, frère Laurence raconte tout, et Capulet tend la main à Montaigu."
+   },
+   {
+    "q": "Pourquoi Roméo croit-il que Juliette est morte ?",
+    "r": "Parce que la lettre de frère Laurence ne lui parvient jamais. Frère Jean, qui la portait, a été enfermé dans une maison soupçonnée de contagion. Au même moment, le domestique Balthasar, qui a vu l’enterrement de Juliette et ignore la ruse, accourt à Mantoue pour annoncer sa mort à son maître."
+   },
+   {
+    "q": "En combien de jours se déroule l’histoire de Roméo et Juliette ?",
+    "r": "En moins d’une semaine. Le bal a lieu la veille d’un lundi, jour du mariage secret et de la mort de Tybalt. Roméo part le mardi à l’aube. Juliette boit le breuvage dans la nuit suivante, est crue morte le mercredi matin et se réveille environ quarante-deux heures plus tard."
+   }
+  ],
+  "resume-par-chapitre": [
+   {
+    "q": "Que se passe-t-il dans l’acte 1 de Roméo et Juliette ?",
+    "r": "L’acte I compte cinq scènes. Une bagarre éclate entre valets, et le prince menace de mort les prochains fauteurs de trouble. Pâris demande la main de Juliette. Roméo, triste d’aimer Rosaline en vain, se rend masqué au bal des Capulet. Il y rencontre Juliette, l’embrasse, et tous deux découvrent qu’ils sont nés dans des familles ennemies."
+   },
+   {
+    "q": "Quelle est la scène du balcon dans Roméo et Juliette ?",
+    "r": "C’est la scène 2 de l’acte II. Le texte de l’édition parle d’une fenêtre donnant sur le jardin des Capulet. Roméo, caché, entend Juliette avouer qu’elle l’aime ; il se montre, ils échangent leurs serments et conviennent de se marier dès le lendemain."
+   },
+   {
+    "q": "Combien d’actes et de scènes compte Roméo et Juliette ?",
+    "r": "L’édition comprend un Prologue et cinq actes, soit vingt-quatre scènes : cinq à l’acte I, six à l’acte II, cinq à l’acte III, cinq à l’acte IV et trois à l’acte V."
+   }
+  ],
+  "personnages": [
+   {
+    "q": "Quel âge ont Roméo et Juliette ?",
+    "r": "Juliette n’a pas encore quatorze ans : la nourrice précise qu’elle les aura la veille de la Saint-Pierre, une quinzaine de jours plus tard. L’âge de Roméo n’est pas donné dans la pièce. La notice de l’édition cite un historien italien selon qui le Roméo de la légende avait vingt ou vingt et un ans."
+   },
+   {
+    "q": "Qui est Pâris dans Roméo et Juliette ?",
+    "r": "Pâris est un jeune comte, parent du prince de Vérone, que Capulet veut donner pour mari à sa fille. Il ignore que Juliette est déjà mariée. Il vient fleurir sa tombe, prend Roméo pour un profanateur, se bat contre lui et meurt. Roméo le couche près de Juliette, comme il l’a demandé."
+   },
+   {
+    "q": "Quels personnages appartiennent à chaque famille ?",
+    "r": "Chez les Montaigu : Montaigu, sa femme, Roméo, Benvolio, Balthasar et Abraham. Chez les Capulet : Capulet, sa femme, Juliette, Tybalt, la nourrice, Pierre, Samson et Grégoire. Le prince Escalus, ses parents Mercutio et Pâris, frère Laurence et frère Jean ne font partie d’aucune des deux maisons."
+   },
+   {
+    "q": "Quel est le caractère de Juliette ?",
+    "r": "Juliette est franche, réfléchie et courageuse. Elle parle d’amour sans détour, mais se méfie des serments trop rapides. Elle évolue très vite : obéissante à l’acte I, elle tient tête à son père à l’acte III, boit seule le breuvage à l’acte IV et choisit de mourir près de Roméo à l’acte V."
+   }
+  ],
+  "themes-et-analyse": [
+   {
+    "q": "Roméo et Juliette est-elle une histoire vraie ?",
+    "r": "Rien ne le prouve. Un historien de Vérone, Girolamo della Corte, l’a racontée comme véritable, selon la notice de l’édition. Mais le récit circulait déjà dans des nouvelles italiennes. Shakespeare s’est servi d’un poème anglais d’Arthur Brooke, publié en 1562, qui adaptait cette tradition."
+   },
+   {
+    "q": "Pourquoi Roméo et Juliette est-elle une tragédie ?",
+    "r": "Parce que les héros, engagés dans un conflit qui les dépasse, vont vers une mort annoncée dès le Prologue. Leur malheur vient à la fois de la haine de leurs familles, du hasard et de leurs propres choix. La pièce contient pourtant beaucoup de scènes comiques, surtout dans les deux premiers actes."
+   },
+   {
+    "q": "Que signifie la rose dans Roméo et Juliette ?",
+    "r": "À l’acte II, scène 2, Juliette dit qu’une rose garderait son parfum si elle portait un autre nom. La fleur sert d’exemple : le nom de Montaigu ne change rien à ce qu’est Roméo. L’image montre que la haine entre les familles repose sur un mot, pas sur la valeur des personnes."
+   }
+  ],
+  "citations": [
+   {
+    "q": "Quelle est la citation la plus célèbre de Roméo et Juliette ?",
+    "r": "La plus connue est la question de Juliette à sa fenêtre, à l’acte II, scène 2 : « Pourquoi es-tu Roméo ? » Elle regrette que celui qu’elle aime porte un nom ennemi. Sa réflexion sur la rose, quelques lignes plus loin, est presque aussi célèbre."
+   },
+   {
+    "q": "Quelle citation sur l’amour choisir dans Roméo et Juliette ?",
+    "r": "Pour un devoir, on peut retenir la comparaison de Juliette, à l’acte II, scène 2 : son amour est « aussi profond » que la mer, et plus elle donne, plus il lui reste. Elle résume un amour réciproque et généreux, à l’opposé des plaintes de Roméo pour Rosaline."
+   }
+  ]
+ }
+}

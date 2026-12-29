@@ -164,7 +164,7 @@ def shingles(c):
 def main():
     args = [os.path.abspath(a) for a in sys.argv[1:]]
     files = args or sorted(glob.glob(os.path.join(CONTENU, "**", "*.json"), recursive=True))
-    files = [f for f in files if not f.endswith("valide.json")]
+    files = [f for f in files if not f.endswith("valide.json") and "/methode/" not in f]
     vf = os.path.join(CONTENU, "valide.json")
     results = [check(f) for f in files]
     # quasi-doublons : comparaison avec tous les autres fichiers du dossier

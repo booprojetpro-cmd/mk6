@@ -1,0 +1,761 @@
+{
+ "id": 187,
+ "titre_court": "Antigone de Sophocle",
+ "genre": "tragédie grecque (traduite en prose par Leconte de Lisle)",
+ "date": "vers 442 av. J.-C.",
+ "reponse_directe": "Antigone est une tragédie grecque de Sophocle, jouée à Athènes vers 442 av. J.-C. À Thèbes, le roi Créon interdit d’enterrer Polynice, jugé traître. Sa sœur Antigone désobéit au nom des lois des dieux et est enfermée vivante dans un tombeau. Elle se pend ; Hémon, son fiancé, et Eurydice, épouse de Créon, se tuent à leur tour.",
+ "resume_court": "Deux frères se sont entretués devant Thèbes. L’un aura un tombeau, l’autre sera laissé aux chiens : ainsi en décide leur oncle, le nouveau roi. Une jeune fille recouvre pourtant le corps de poussière, est prise sur le fait et ne regrette rien. Ni les larmes de sa sœur, ni les arguments de son fiancé ne fléchissent le roi. Quand le devin Tirésias l’effraie enfin, il court réparer sa faute, mais il arrive trop tard et perd toute sa famille.",
+ "resume": [
+  "L’action se passe à Thèbes, devant le palais royal, au lendemain d’une guerre. Les deux fils d’Œdipe, Étéocle et Polynice, se sont donné la mort l’un à l’autre : le premier défendait la ville, le second l’attaquait avec l’armée d’Argos. Leur oncle Créon a pris le pouvoir. Au début de la pièce, Antigone fait sortir sa sœur Ismène du palais pour lui parler sans témoin. Créon accorde un tombeau à Étéocle et le refuse à Polynice ; celui qui désobéira sera lapidé. Antigone veut enterrer son frère et demande de l’aide. Ismène a peur, rappelle les malheurs de leur famille et refuse. Antigone ira seule.",
+  "Le Chœur, formé de vieillards thébains, chante la victoire. Créon paraît, expose ses principes de gouvernement et confirme son édit. Un gardien arrive, terrifié : quelqu’un a jeté de la poussière sur le cadavre et accompli les rites, sans laisser de trace. Le Chœur se demande si les dieux n’y sont pas pour quelque chose. Créon s’emporte, soupçonne un complot payé et menace les gardiens de mort s’ils ne trouvent pas le coupable.",
+  "Le gardien revient bientôt avec Antigone. Les gardiens avaient remis le corps à nu ; après une tempête de poussière, ils l’ont vue pleurer devant le cadavre, le recouvrir de nouveau et verser trois libations. Interrogée par Créon, elle avoue tout. Elle connaissait l’édit, mais elle place au-dessus de lui les lois non écrites des dieux. Créon la condamne, et accuse aussi Ismène. Celle-ci veut partager la faute et la mort de sa sœur ; Antigone refuse ce partage. Ismène rappelle alors qu’Antigone est la fiancée d’Hémon, le fils du roi. Créon n’en tient pas compte.",
+  "Hémon vient parler à son père. Il commence avec respect, puis lui apprend que la ville plaint Antigone et la juge digne de louanges. Il lui conseille de savoir plier, comme les arbres au bord d’un fleuve en crue. Créon refuse d’être instruit par un homme si jeune. La discussion devient une dispute, et Hémon s’en va en jurant que son père ne le reverra plus. Créon épargne Ismène, mais décide d’enfermer Antigone vivante dans une grotte, avec un peu de nourriture, pour que la ville ne soit pas souillée par sa mort.",
+  "Antigone fait ses adieux à la lumière, au mariage qu’elle n’aura pas, à la ville. Elle se compare à Niobé changée en pierre, se souvient du destin de ses parents et de ses frères, et marche vers son tombeau. Puis vient Tirésias, le devin aveugle, guidé par un enfant. Les présages sont mauvais : les autels sont souillés par les morceaux du cadavre que portent les oiseaux et les chiens. Il conseille de céder. Créon l’accuse d’aimer l’argent. Le devin annonce alors que le roi paiera par la mort de quelqu’un de son sang.",
+  "Troublé, Créon écoute enfin le Chœur et part délivrer Antigone. Un messager raconte la suite à Eurydice, la reine. Créon a d’abord lavé, brûlé et enterré les restes de Polynice. Arrivé à la grotte, il a entendu la voix de son fils : Antigone s’était pendue avec une corde faite de son linceul, et Hémon la tenait embrassée. Le jeune homme a tenté de frapper son père de son épée, l’a manqué, puis s’est tué. Eurydice rentre dans le palais sans un mot. Créon revient en portant le corps d’Hémon ; on lui annonce que sa femme s’est frappée d’une épée devant l’autel en le maudissant. Il reconnaît sa faute et demande qu’on l’emmène. Le Chœur tire la leçon : la sagesse est la meilleure part du bonheur, et l’orgueil se paie."
+ ],
+ "chapitres": [
+  {
+   "titre": "Prologue — Antigone et Ismène devant le palais",
+   "resume": "Avant le jour, Antigone fait sortir Ismène du palais pour lui parler seule à seule. Elle lui apprend l’édit de Créon : Étéocle a reçu un tombeau, Polynice doit rester sans sépulture, livré aux oiseaux, et le coupable de désobéissance sera lapidé. Antigone propose d’enlever le corps à deux. Ismène énumère les malheurs de la famille, rappelle qu’elles sont femmes et sujettes, et choisit d’obéir. Antigone rejette dès lors toute aide. Ismène lui promet le silence ; Antigone préfère que tout le monde sache. Les deux sœurs se séparent sur un désaccord mêlé d’affection.",
+   "citation": "Certes, j’ensevelirai mon frère qui est le tien, si tu ne le veux pas."
+  },
+  {
+   "titre": "Parodos — L’entrée du Chœur et le chant de victoire",
+   "resume": "La parodos est le chant d’entrée du Chœur. Les vieillards de Thèbes saluent le soleil levant, qui éclaire la fuite de l’armée d’Argos. Ils décrivent l’ennemi comme un aigle aux ailes de neige abattu sur la ville, puis renversé par la foudre de Zeus, qui hait les paroles orgueilleuses. Aux sept portes, sept chefs ont été vaincus par sept autres ; seuls les deux frères se sont tués l’un l’autre. Le Chœur invite à oublier la guerre et à danser pour Bacchus. À la fin du chant, il voit arriver le nouveau roi.",
+   "citation": "Car Zeus hait l’impudence d’une langue orgueilleuse"
+  },
+  {
+   "titre": "Premier épisode — L’édit de Créon et le récit du gardien",
+   "resume": "Créon s’adresse aux vieillards qu’il a convoqués. Il se présente comme le plus proche parent des morts, affirme que le salut de la patrie passe avant l’amitié et répète son édit : un tombeau pour Étéocle, rien pour Polynice. Un gardien entre, retardé par la peur. Après bien des détours, il annonce que le corps a été couvert de poussière selon les rites, sans trace de bêche ni de char. Le Chœur suggère une intervention des dieux ; Créon le fait taire. Il croit à un complot payé et menace les gardiens de les pendre vivants. Le gardien repart en se jurant de ne plus revenir.",
+   "citation": "celui qui préfère un ami à sa patrie"
+  },
+  {
+   "titre": "Premier stasimon — L’éloge de l’homme",
+   "resume": "Un stasimon est un chant du Chœur entre deux épisodes. Celui-ci célèbre l’intelligence humaine : l’homme traverse la mer, retourne la terre, capture les oiseaux et les poissons, dompte le cheval et le taureau. Il s’est donné la parole, la pensée et les lois des cités ; il a trouvé des remèdes aux maladies. Une seule chose lui échappe : la mort. La fin du chant devient un avertissement, car cette adresse sert au bien comme au mal. Le Chœur s’interrompt, stupéfait : on amène Antigone prisonnière.",
+   "citation": "Beaucoup de choses sont admirables, mais rien n’est plus admirable que l’homme."
+  },
+  {
+   "titre": "Deuxième épisode — L’aveu d’Antigone et l’affrontement avec Créon",
+   "resume": "Le gardien raconte la capture : le corps remis à nu, la tempête de poussière en plein midi, puis Antigone qui crie comme un oiseau devant son nid vide et verse une triple libation. Créon l’interroge. Elle avoue, déclare que les édits d’un mortel ne valent pas les lois des dieux et dit que beaucoup l’approuvent en silence. Le roi la condamne malgré leur parenté. Ismène, en larmes, prétend avoir participé au crime ; Antigone la repousse. Ismène rappelle les fiançailles d’Antigone et d’Hémon. Créon répond par le mépris et fait enfermer les deux sœurs dans le palais.",
+   "citation": "Je suis née non pour une haine mutuelle, mais pour un mutuel amour."
+  },
+  {
+   "titre": "Deuxième stasimon — La malédiction des Labdacides",
+   "resume": "Le Chœur médite sur la famille d’Œdipe, descendante de Labdacos. Quand une maison est frappée par les dieux, le malheur passe d’une génération à l’autre, comme la mer remue la vase du fond et la jette sur les rivages. La dernière lumière de la race, Antigone, va s’éteindre à son tour. Les vieillards opposent ensuite la puissance de Zeus, qui ne dort ni ne vieillit, à l’orgueil des hommes. L’espérance les trompe et les conduit au mal sans qu’ils le sachent. Le chant s’achève sur l’arrivée d’Hémon.",
+   "citation": "Je vois, dès un temps ancien, dans la maison des Labdakides, les calamités s’ajouter aux calamités de ceux qui sont morts."
+  },
+  {
+   "titre": "Troisième épisode — Hémon contre son père",
+   "resume": "Créon demande à son fils s’il vient en ennemi. Hémon se dit prêt à suivre ses sages conseils. Rassuré, le roi développe sa pensée : un fils doit obéir, un chef doit être suivi même quand il a tort, l’anarchie est le pire des maux, et il ne faut pas céder à une femme. Hémon répond avec tact, rapporte ce que la ville murmure et conseille à son père de plier. Le Chœur leur donne raison à tous deux. Suit un échange de répliques brèves et de plus en plus violentes. Hémon sort. Créon renonce à punir Ismène et fixe le supplice d’Antigone : l’enfermement dans une grotte.",
+   "citation": "Il n’est point de ville qui soit à un seul homme."
+  },
+  {
+   "titre": "Troisième stasimon — L’hymne à Éros",
+   "resume": "Après la dispute entre le père et le fils, le Chœur chante la force de l’amour. Éros s’abat sur les puissants, se pose sur les joues des jeunes filles, franchit les mers ; ni les dieux ni les hommes ne lui échappent. Il rend injustes les justes et divise les gens du même sang, ce qui désigne Créon et Hémon. Aphrodite se rit de tout. À la fin, les vieillards ne peuvent retenir leurs larmes : Antigone s’avance vers le lit où tous vont dormir, c’est-à-dire vers la mort.",
+   "citation": "Érôs ! invincible Érôs, qui t’abats sur les puissants"
+  },
+  {
+   "titre": "Quatrième épisode — Les adieux d’Antigone",
+   "resume": "Antigone et le Chœur se répondent dans un chant de deuil, que les Grecs appellent kommos. Elle n’a pas connu le mariage et sera l’épouse de l’Achéron, le fleuve des morts. Elle se compare à Niobé ; le Chœur la console, puis lui reproche son audace et rappelle la faute de son père. Créon presse les gardes. Antigone prononce alors sa dernière tirade : elle salue son tombeau, espère retrouver ses parents et son frère, explique qu’un frère ne se remplace pas quand les parents sont morts. Elle prend les chefs de Thèbes à témoin et sort.",
+   "citation": "Ô sépulcre ! ô lit nuptial ! ô demeure creusée que je ne quitterai plus"
+  },
+  {
+   "titre": "Quatrième stasimon — Trois prisonniers de la légende",
+   "resume": "Pendant qu’on emmène Antigone, le Chœur évoque d’autres êtres illustres frappés par le destin. Danaé fut enfermée dans une prison d’airain, alors qu’elle portait un enfant de Zeus. Le fils de Dryas, roi des Édoniens, fut emprisonné dans la pierre par Dionysos, qu’il avait insulté. Les deux fils de Phinée eurent les yeux crevés par leur marâtre avec une navette, et leur mère, fille du vent Borée, ne fut pas mieux traitée. La naissance ne protège personne : les Moires, déesses du destin, atteignent tout le monde.",
+   "citation": "Mais la force de la Moire est inéluctable"
+  },
+  {
+   "titre": "Cinquième épisode — Tirésias et le revirement de Créon",
+   "resume": "Le devin aveugle Tirésias décrit des signes effrayants : des oiseaux qui se déchirent, un sacrifice qui refuse de brûler. La cause en est le cadavre laissé sans tombe. Il invite Créon à réparer son erreur. Le roi l’accuse de s’être vendu. Piqué au vif, Tirésias prophétise : avant peu, Créon rendra un mort de son propre sang pour avoir enterré une vivante et gardé un mort sur la terre. Il part. Créon avoue son trouble, demande conseil au Chœur et cède. Il ira lui-même délivrer celle qu’il a fait enfermer.",
+   "citation": "Pardonne à un mort, ne frappe pas un cadavre."
+  },
+  {
+   "titre": "Cinquième stasimon — La prière à Bacchus",
+   "resume": "Le Chœur croit au salut et appelle Bacchus, dieu né à Thèbes d’une mère foudroyée par Zeus. Il énumère ses noms et les lieux où on l’honore : l’Italie, Éleusis, la source de Castalie, les monts couverts de lierre. La ville est malade ; que le dieu vienne la guérir en franchissant le Parnasse ou la mer, avec ses compagnes qui dansent toute la nuit. Ce chant plein d’espoir est placé juste avant l’annonce des morts, ce qui rend la chute plus brutale.",
+   "citation": "Maintenant que toute notre ville est en proie à un mal terrible, viens d’un pied sauveur"
+  },
+  {
+   "titre": "Exodos — La mort d’Hémon et d’Eurydice, la ruine de Créon",
+   "resume": "L’exodos est la dernière partie de la tragédie. Un messager annonce la mort d’Hémon, puis raconte tout à Eurydice : les funérailles tardives de Polynice, Antigone pendue dans la grotte, Hémon qui lève l’épée contre son père avant de se tuer. La reine se retire en silence. Créon entre avec le corps de son fils et s’accuse. Un envoyé lui apprend qu’Eurydice s’est frappée devant l’autel, en pleurant Mégarée et Hémon et en maudissant son mari. Créon, qui n’est plus rien, demande la mort ; le Chœur lui répond qu’on n’échappe pas à son destin.",
+   "citation": "La meilleure part du bonheur est la sagesse."
+  }
+ ],
+ "personnages_intro": "La traduction de Leconte de Lisle garde la forme grecque des noms : Antigonè, Ismènè, Kréôn, Haimôn, Teirésias, Eurydikè désignent Antigone, Ismène, Créon, Hémon, Tirésias et Eurydice. Cette liste est celle de Sophocle ; la nourrice et le page n’existent que chez Anouilh.",
+ "personnages": [
+  {
+   "nom": "Antigone, ou Antigonè",
+   "role": "fille d’Œdipe, sœur de Polynice, fiancée d’Hémon",
+   "description": "Antigone est l’une des deux filles d’Œdipe et la nièce de Créon. Dès le prologue, sa décision est prise : elle enterrera Polynice, avec ou sans Ismène. Elle agit deux fois, d’abord sans être vue, puis en plein midi, et n’essaie ni de fuir ni de nier. Devant le roi, elle ne demande pas pitié ; elle conteste son droit. Le Chœur parle de son esprit inflexible, hérité de son père. Cette force a un revers : elle repousse durement Ismène, qui voulait mourir avec elle. Dans ses adieux, elle se montre plus fragile. Elle pleure le mariage et les enfants qu’elle n’aura pas, et se demande même pourquoi les dieux ne l’aident pas. Elle se pend dans la grotte avant l’arrivée de Créon. Elle représente la fidélité aux morts et aux lois divines contre l’ordre d’un seul homme.",
+   "citation": "Tu as souhaité de vivre, et j’ai souhaité de mourir.",
+   "citation_source": "Deuxième épisode, Antigone à Ismène"
+  },
+  {
+   "nom": "Créon, ou Kréôn",
+   "role": "roi de Thèbes, oncle d’Antigone, père d’Hémon",
+   "description": "Créon vient d’hériter du trône, étant le plus proche parent des deux frères morts. Son premier discours est celui d’un chef responsable : la patrie passe avant les amis, et un traître ne peut être honoré comme un défenseur. Mais il supporte mal la contradiction. Il voit partout l’argent et le complot, chez les gardiens comme chez Tirésias, refuse de céder à une femme, puis à son fils parce qu’il est jeune. Il soutient qu’il faut obéir au chef même quand il est injuste. La prophétie de Tirésias l’ébranle, et il change d’avis, trop tard. C’est lui qui reste seul en scène à la fin, avec le corps d’Hémon dans les bras, et il ne cherche pas d’excuse. Il est le personnage qui évolue le plus : de l’assurance du roi à l’aveu d’un homme brisé.",
+   "citation": "Jamais je n’accuserai aucun autre homme des maux que j’ai seul causés",
+   "citation_source": "Exodos, Créon"
+  },
+  {
+   "nom": "Ismène, ou Ismènè",
+   "role": "sœur d’Antigone",
+   "description": "Ismène est la seule sœur d’Antigone et son contraire. Dans le prologue, elle apprend l’édit de sa bouche, et refuse de le violer. Elle ne méprise pas les dieux : elle demande pardon aux morts, mais se juge trop faible pour lutter contre les hommes et contre la cité. Elle offre au moins son silence. Quand Antigone est arrêtée, Ismène change : elle s’accuse d’un acte qu’elle n’a pas commis, pour ne pas survivre à sa sœur. Antigone lui refuse cet honneur et lui ordonne de vivre. C’est aussi Ismène qui rappelle au roi les fiançailles d’Hémon. Créon la soupçonne, puis l’épargne sur une remarque du Chœur. Elle disparaît ensuite de la pièce : on ne sait rien de son sort. Elle incarne la prudence ordinaire, qui fait mesurer l’audace de l’héroïne.",
+   "citation": "Comment la vie peut-elle m’être douce sans toi ?",
+   "citation_source": "Deuxième épisode, Ismène à Antigone"
+  },
+  {
+   "nom": "Hémon, ou Haimôn",
+   "role": "fils de Créon, fiancé d’Antigone",
+   "description": "Hémon est le dernier fils de Créon. Il n’apparaît que dans une scène, mais elle change la portée du conflit. Il ne plaide pas d’abord comme amoureux : il parle en fils soucieux de la réputation de son père et rapporte la rumeur de la ville, favorable à Antigone. Ses images sont celles de la souplesse, l’arbre qui plie et le navire qui cède au vent. Face au mépris, il perd patience et dit au roi qu’il gouvernerait très bien un désert. Il annonce qu’une mort en entraînera une autre ; Créon croit à une menace contre lui. Jamais Hémon et Antigone ne se parlent sur scène. Il la rejoint dans la grotte, tente de frapper son père, puis se tue en la tenant dans ses bras. Le messager décrit cette fin comme des noces dans la demeure des morts.",
+   "citation": "Elle mourra donc, et sa mort tuera quelqu’un.",
+   "citation_source": "Troisième épisode, Hémon à Créon"
+  },
+  {
+   "nom": "Tirésias, ou Teirésias",
+   "role": "devin aveugle de Thèbes",
+   "description": "Tirésias est un vieillard aveugle conduit par un enfant. Il a déjà conseillé Créon, qui reconnaît lui devoir de l’aide, et le Chœur affirme qu’il ne s’est jamais trompé. Il vient avertir plutôt que condamner : les sacrifices ne brûlent plus, les oiseaux sont gorgés de chair humaine, et la faute peut encore être réparée. Insulté, il prononce une prophétie précise : Créon paiera d’un mort de son sang. Il explique aussi la faute du roi, qui a mis une vivante sous la terre et laissé un mort dessus. Son intervention est le tournant de la pièce, puisque Créon cède après son départ. L’aveugle voit ce que le roi, qui a des yeux, refuse de voir.",
+   "citation": "L’opiniâtreté est une preuve d’ineptie.",
+   "citation_source": "Cinquième épisode, Tirésias à Créon"
+  },
+  {
+   "nom": "Eurydice, ou Eurydikè",
+   "role": "reine de Thèbes, épouse de Créon, mère d’Hémon",
+   "description": "Eurydice n’entre en scène que dans l’exodos et ne parle qu’une fois. Elle sortait pour prier Pallas quand elle a surpris la nouvelle d’un malheur. Elle demande au messager de tout redire, en femme déjà habituée aux deuils. Le récit terminé, elle se retire sans un mot, et ce silence inquiète le Chœur plus que des cris. L’envoyé rapporte ensuite sa mort : elle s’est frappée d’une épée après avoir embrassé l’autel. Elle a pleuré Mégarée, un autre fils perdu, puis Hémon, et elle a maudit Créon. Sa mort achève de vider la maison du roi. Elle donne la mesure de ce que coûte une décision politique à ceux qui n’y ont pris aucune part.",
+   "citation": "Je les entendrai, ayant déjà subi assez de maux pour cela.",
+   "citation_source": "Exodos, Eurydice au Messager"
+  },
+  {
+   "nom": "Le Gardien",
+   "role": "garde chargé de surveiller le corps de Polynice",
+   "description": "Le Gardien a été tiré au sort pour annoncer au roi la première sépulture. Il a peur, le dit, raconte ses hésitations en chemin et retarde la nouvelle, ce qui met un peu de comédie dans la tragédie. Il ose pourtant répondre au roi et distinguer l’oreille blessée de l’âme blessée. Il jure de ne plus revenir, puis revient, tout joyeux, avec Antigone. Son récit de la capture est l’un des plus beaux de la pièce : la tempête, le cri de l’oiseau, les trois libations. Il plaint la jeune fille, mais il est content d’être sauvé et l’avoue sans honte. À côté de l’héroïne prête à mourir, il est l’homme ordinaire qui tient à la vie.",
+   "citation": "Mais tout est d’un moindre prix que mon propre salut.",
+   "citation_source": "Deuxième épisode, le Gardien"
+  },
+  {
+   "nom": "Le Chœur",
+   "role": "vieillards de Thèbes, conseillers du roi",
+   "description": "La liste des personnages de cette édition parle d’un Chœur de vierges argiennes, mais le texte montre autre chose : Créon a convoqué une assemblée de vieillards, et le Chœur évoque lui-même ses cheveux devenus blancs. Ces anciens de Thèbes chantent entre les épisodes et dialoguent avec les personnages. Ils sont prudents : ils se disent soumis à la loi du roi, trouvent que Créon et Hémon ont tous deux bien parlé, plaignent Antigone tout en lui reprochant son audace. Ils osent pourtant demander si les dieux n’ont pas enterré Polynice, obtiennent la grâce d’Ismène, et poussent Créon à céder après la prophétie. La leçon finale leur appartient. Leur évolution, de l’obéissance au blâme, guide celle du spectateur.",
+   "citation": "Hélas ! que tu as connu tard la justice !",
+   "citation_source": "Exodos, le Chœur à Créon"
+  },
+  {
+   "nom": "Le Messager et l’Envoyé",
+   "role": "serviteurs qui annoncent les morts de l’exodos",
+   "description": "Dans la tragédie grecque, la violence se raconte plus qu’elle ne se montre. Le Messager a suivi Créon jusqu’à la grotte ; il rapporte les funérailles de Polynice, la découverte d’Antigone pendue et la mort d’Hémon. Avant ce récit, il réfléchit sur la fortune : Créon était digne d’envie, et tout s’est évanoui. Il choisit de ne rien cacher à la reine. L’Envoyé vient ensuite du palais annoncer au roi la mort d’Eurydice et ses malédictions. La liste des personnages ne mentionne qu’un Envoyé, alors que le texte de l’édition distingue les deux noms.",
+   "citation": "quand un homme a perdu le bonheur, je pense qu’il est moins un vivant qu’un cadavre animé",
+   "citation_source": "Exodos, le Messager"
+  },
+  {
+   "nom": "Polyneikès et Étéoklès (Polynice et Étéocle)",
+   "role": "frères d’Antigone et d’Ismène, morts avant le début de la pièce",
+   "description": "Les deux fils d’Œdipe n’apparaissent jamais, mais toute l’action dépend d’eux. Polynice, exilé, est revenu avec l’armée d’Argos attaquer Thèbes ; Étéocle la défendait. Ils se sont tués l’un l’autre le même jour. Créon les sépare dans la mort : tombeau et honneurs pour le défenseur, abandon aux chiens et aux oiseaux pour l’assaillant. Antigone refuse cette distinction, car ils ont la même mère et le même père. Elle ne prétend pas que Polynice avait raison ; elle dit qu’il est son frère. Le corps de Polynice, invisible sur scène, revient dans le récit du Gardien, dans celui de Tirésias et dans celui du Messager.",
+   "citation": "Polyneikès est mort son frère et non son esclave.",
+   "citation_source": "Deuxième épisode, Antigone à Créon"
+  }
+ ],
+ "analyse_intro": "La pièce de Sophocle oppose deux personnages qui croient chacun avoir raison. Voici les questions les plus fréquentes sur ses thèmes, avec des réponses tirées du texte et une comparaison avec l’Antigone de Jean Anouilh, souvent confondue avec elle.",
+ "themes": [
+  {
+   "titre": "Pourquoi Antigone désobéit-elle à Créon ?",
+   "texte": [
+    "Antigone donne une première raison dès le prologue : la famille. Polynice est son frère, celui d’Ismène aussi, et Créon « n’a nul droit de me repousser loin des miens ». Peu importe qu’il ait attaqué Thèbes. Pour elle, la mort efface la différence entre l’ami et l’ennemi de la cité, puisque « Aidès applique à tous les mêmes lois ».",
+    "Devant le roi, elle ajoute une raison religieuse. Un corps sans sépulture offense les dieux d’en bas. Elle oppose donc à l’édit, daté et signé par un homme, les « lois non écrites et immuables des Dieux », dont personne ne connaît l’origine. Elle ne se présente pas comme une révoltée qui rejette toute loi : elle obéit à une loi qu’elle juge plus haute. D’où l’expression « crime pieux », qui réunit la faute aux yeux de la cité et le devoir aux yeux des dieux.",
+    "Une troisième raison apparaît par endroits : le goût de la gloire et une certaine attirance pour la mort. Elle dit à Ismène qu’elle mourra « glorieusement », et demande à Créon si elle pouvait « souhaiter une gloire plus illustre ». Sophocle ne fait pas d’elle une sainte. Le Chœur, qui la plaint, lui reproche aussi un caractère inflexible."
+   ],
+   "citations": [
+    "je n’ai pas cru que tes édits pussent l’emporter sur les lois non écrites et immuables des Dieux, puisque tu n’es qu’un mortel",
+    "Il n’a nul droit de me repousser loin des miens."
+   ]
+  },
+  {
+   "titre": "Créon est-il un tyran ?",
+   "texte": [
+    "Au départ, Créon a des arguments. Thèbes sort d’une guerre civile, et il veut rétablir l’ordre. Il promet de ne pas gouverner par peur et place la patrie au-dessus de l’amitié : « c’est le salut de la patrie qui sauve les citoyens ». Refuser les honneurs à un homme venu brûler la ville peut se comprendre.",
+    "La suite révèle une autre conception du pouvoir. Il exige l’obéissance « dans les choses petites ou grandes, justes ou iniques » : le chef a raison parce qu’il est le chef. À Hémon, il demande si la Ville n’appartient pas à celui qui la commande. Son fils lui répond qu’« Il n’est point de ville qui soit à un seul homme », réplique qui devait parler aux spectateurs de l’Athènes démocratique. Antigone affirme de son côté que les Thébains l’approuvent, mais que la terreur leur ferme la bouche.",
+    "Créon a pourtant deux traits qui l’éloignent du simple méchant. Il écoute parfois : une remarque du Chœur suffit à sauver Ismène. Et il finit par céder à Tirésias. Son erreur est de céder trop tard, puis d’enterrer d’abord le mort avant de courir vers la vivante. À la fin, il s’accuse lui-même. C’est pourquoi beaucoup de lecteurs voient en lui l’autre héros tragique de la pièce."
+   ],
+   "citations": [
+    "Il faut obéir à celui que la Ville a pris pour maître, dans les choses petites ou grandes, justes ou iniques.",
+    "Certes, tu régnerais fort bien seul dans une terre déserte."
+   ]
+  },
+  {
+   "titre": "Quelles différences entre l’Antigone de Sophocle et celle d’Anouilh ?",
+   "texte": [
+    "Les deux pièces portent le même titre et racontent la même histoire, mais près de vingt-quatre siècles les séparent. Sophocle fait jouer la sienne à Athènes vers 442 av. J.-C. ; Jean Anouilh crée la sienne à Paris en 1944, pendant l’Occupation. Anouilh reprend l’intrigue de Sophocle et suppose que le public la connaît : un personnage appelé le Prologue présente les héros et annonce leur mort dès le début. La langue est la prose de tous les jours, avec des anachronismes voulus, des cigarettes aux voitures.",
+    "Les personnages changent aussi. Anouilh ajoute une nourrice, un petit page et plusieurs gardes, et supprime Tirésias. Chez Sophocle, le devin est décisif, car c’est lui qui fait céder Créon. Chez Anouilh, Antigone et Hémon ont une scène d’amour ; chez Sophocle, ils ne se parlent jamais sur scène. Le Chœur antique est un groupe de vieillards qui chante ; celui d’Anouilh est réduit à une voix qui commente.",
+    "Le sens du conflit n’est plus le même. L’Antigone grecque défend un devoir religieux et s’appuie sur les dieux. Celle d’Anouilh finit par reconnaître que le rite ne la convainc guère : elle dit non par refus d’une vie faite de compromis. Le Créon moderne essaie longuement de la sauver, alors que celui de Sophocle la condamne aussitôt. Enfin, le roi grec est puni par les dieux et brisé ; celui d’Anouilh, seul lui aussi, retourne à son travail de chef."
+   ],
+   "citations": [
+    "Ce n’est point d’aujourd’hui, ni d’hier, qu’elles sont immuables ; mais elles sont éternellement puissantes"
+   ]
+  },
+  {
+   "titre": "Pourquoi Antigone est-elle une tragédie ?",
+   "texte": [
+    "La pièce suit la forme de la tragédie grecque : un prologue, l’entrée du Chœur, des épisodes parlés séparés par des chants, puis l’exodos. Les personnages sont des princes de légende, et l’action, resserrée en un jour, mène à trois morts, celles d’Antigone, d’Hémon et d’Eurydice.",
+    "Le tragique tient d’abord à la famille. Antigone est la fille d’Œdipe, qui a tué son père et épousé sa mère. Le deuxième stasimon décrit une maison où « les calamités » s’ajoutent « aux calamités », et le Chœur lui dit qu’elle expie quelque crime paternel. Mais les dieux ne décident pas de tout. Le Chœur dit aussi à la jeune fille que son caractère l’a perdue, et à Créon que son malheur vient de « sa propre faute ». Le destin et la responsabilité agissent ensemble.",
+    "Le tragique tient enfin au choc de deux devoirs. Enterrer un frère et défendre la cité sont deux obligations respectables, qui deviennent incompatibles quand personne ne veut céder. Le philosophe Hegel a rendu célèbre cette lecture. Sophocle ajoute l’ironie du temps : Créon se repent, court, et arrive quand Antigone vient de se pendre. Quelques instants plus tôt, le Chœur priait encore Bacchus avec confiance."
+   ],
+   "citations": [
+    "Hélas ! que tu as connu tard la justice !",
+    "C’est ton esprit inflexible qui t’a perdue."
+   ]
+  },
+  {
+   "titre": "Que dit la pièce de la place des femmes ?",
+   "texte": [
+    "L’acte d’Antigone choque Créon à double titre : on lui désobéit, et c’est une femme qui le fait. Il ne s’en cache pas. « Tant que je vivrai, une femme ne commandera pas », répond-il à Antigone, et il explique à Hémon qu’il vaut mieux reculer devant un homme que passer pour inférieur aux femmes. Dans la dispute, il traite son fils d’« Esclave d’une femme ». L’argument politique se mêle ainsi à la peur du ridicule.",
+    "Ismène a intériorisé cette règle. Elle rappelle à sa sœur qu’elles sont « femmes, impuissantes à lutter contre des hommes ». Antigone ne discute pas ce point ; elle agit comme si la question ne se posait pas. Créon, lui, y voit un renversement : si elle triomphe, dit-il, c’est elle qui sera l’homme.",
+    "La pièce ne contient pas de revendication pour les femmes en général. En Grèce ancienne, pleurer et préparer les morts revenait surtout à elles : Antigone remplit donc un devoir féminin, mais elle le fait en public, contre un roi. C’est ce passage de la maison à la cité qui fait scandale. Le dénouement confirme le poids de ces voix écartées, puisque la mort silencieuse d’Eurydice achève Créon."
+   ],
+   "citations": [
+    "Que je ne sois plus un homme, qu’elle en soit un elle-même, si elle triomphe impunément",
+    "Il faut penser que nous sommes femmes, impuissantes à lutter contre des hommes"
+   ]
+  },
+  {
+   "titre": "Quel lien la pièce établit-elle entre l’amour et la mort ?",
+   "texte": [
+    "Le mot amour apparaît dans une réplique célèbre d’Antigone : elle est née « non pour une haine mutuelle, mais pour un mutuel amour ». Il s’agit ici de l’attachement aux siens. Créon retourne aussitôt la phrase : qu’elle aille donc aimer les morts. Il ne croit pas si bien dire, car c’est là qu’elle se dirige depuis le prologue, où elle parle déjà de se coucher auprès de son frère.",
+    "L’amour d’Hémon suit le même chemin. Le troisième stasimon célèbre Éros, dieu invincible qui rend furieux ceux qu’il possède. Il arrive juste après la dispute, ce qui invite à relire les arguments très raisonnables du jeune homme : il plaidait aussi pour celle qu’il aime.",
+    "Sophocle réunit ces deux fils par une image constante, celle des noces funèbres. Antigone épousera l’Achéron ; elle appelle son tombeau « lit nuptial » ; le messager nomme la grotte « chambre nuptiale d’Aidès ». Quand Hémon meurt en la tenant embrassée, il accomplit, selon le messager, ses noces fatales. Le mariage promis a bien lieu, mais chez les morts. Dans les légendes grecques, une jeune fille qui meurt avant de se marier est souvent dite épouse d’Hadès ; ici, l’image devient une scène."
+   ],
+   "citations": [
+    "j’épouserai l’Akhérôn",
+    "Ô sépulcre ! ô lit nuptial !"
+   ]
+  },
+  {
+   "titre": "Quelle est la morale d’Antigone chez Sophocle ?",
+   "texte": [
+    "Le Chœur la formule dans les derniers mots de la pièce : « La meilleure part du bonheur est la sagesse. » Il faut respecter les droits des dieux, et les paroles orgueilleuses attirent de grands malheurs. La leçon vise d’abord Créon, qui a appris trop tard. Les Grecs nommaient hybris cette démesure de l’homme qui oublie ses limites.",
+    "Cette morale est préparée tout au long du texte. Hémon la donne en images : l’arbre qui plie garde ses branches, celui qui résiste est déraciné. Tirésias la dit autrement : tout le monde se trompe, mais seul est insensé celui qui persiste. Être sage, ici, ne veut pas dire être faible ; c’est savoir se corriger.",
+    "Une question reste ouverte. Antigone non plus n’a pas plié, et la leçon de souplesse pourrait l’atteindre. Mais les dieux, par la voix de Tirésias, condamnent la conduite de Créon, jamais la sienne. La pièce lui donne donc raison sur le fond, sans la sauver. C’est sans doute ce qui continue de troubler les lecteurs : avoir raison ne protège pas du malheur."
+   ],
+   "citations": [
+    "Les paroles superbes attirent aux orgueilleux de terribles maux qui leur enseignent tardivement la sagesse.",
+    "Il arrive à tous de faillir"
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "texte": "Certes, j’ensevelirai mon frère qui est le tien, si tu ne le veux pas. Jamais on ne m’accusera de trahison.",
+   "chapitre": "Prologue, Antigone",
+   "contexte": "Antigone répond à Ismène, qui lui rappelle l’interdiction. Le futur marque une décision déjà prise. Le mot trahison est retourné : pour Créon, le traître est Polynice ; pour elle, trahir serait abandonner son frère."
+  },
+  {
+   "texte": "il me sera beau de mourir pour cela",
+   "chapitre": "Prologue, Antigone",
+   "contexte": "Après le refus d’Ismène, Antigone accepte d’avance la mort et la juge belle. Elle parle comme un guerrier qui cherche une fin glorieuse. Cette phrase montre que sa mort n’est pas seulement subie : elle fait partie de son choix."
+  },
+  {
+   "texte": "Tu as un cœur chaud pour ce qui exige le sang-froid.",
+   "chapitre": "Prologue, Ismène",
+   "contexte": "Ismène juge l’ardeur de sa sœur. L’opposition entre chaud et froid résume leurs deux caractères. La remarque peut aussi s’entendre plus durement, puisque l’affaire concerne un mort."
+  },
+  {
+   "texte": "je n’estime en aucune façon celui qui préfère un ami à sa patrie",
+   "chapitre": "Premier épisode, Créon",
+   "contexte": "Dans son discours d’investiture, Créon expose son principe : l’intérêt de la cité passe avant les liens privés. L’idée est défendable, mais elle annonce le conflit, car sa nièce mettra la famille au premier rang."
+  },
+  {
+   "texte": "l’argent est la plus funeste des inventions des hommes",
+   "chapitre": "Premier épisode, Créon",
+   "contexte": "Créon apprend que le corps a été recouvert et croit que des opposants ont payé les gardiens. La maxime est forte, mais elle s’applique mal : personne n’a été acheté. Elle révèle surtout l’esprit soupçonneux du roi."
+  },
+  {
+   "texte": "Beaucoup de choses sont admirables, mais rien n’est plus admirable que l’homme.",
+   "chapitre": "Premier stasimon, le Chœur",
+   "contexte": "Le Chœur ouvre ainsi l’éloge de l’intelligence humaine. L’adjectif grec traduit ici par admirable signifie aussi terrible, inquiétant. La fin du chant développe ce second sens : l’homme emploie son génie pour le bien ou pour le mal."
+  },
+  {
+   "texte": "C’est que Zeus ne les a point faites, ni la Justice qui siége auprès des Dieux souterrains.",
+   "chapitre": "Deuxième épisode, Antigone",
+   "contexte": "Créon vient de demander à Antigone comment elle a osé violer les lois. Elle répond que l’édit n’a pas d’origine divine et ne mérite donc pas ce nom. C’est le début de sa tirade sur les lois non écrites."
+  },
+  {
+   "texte": "Et si je te semble avoir agi follement, peut-être suis-je accusée de folie par un insensé.",
+   "chapitre": "Deuxième épisode, Antigone",
+   "contexte": "Antigone termine sa tirade par une provocation. Elle renvoie au roi l’accusation de folie. Le mot insensé reviendra dans la bouche de Créon lui-même, à la fin de la pièce, quand il se désignera ainsi."
+  },
+  {
+   "texte": "Je suis née non pour une haine mutuelle, mais pour un mutuel amour.",
+   "chapitre": "Deuxième épisode, Antigone",
+   "contexte": "Créon vient de dire qu’un ennemi mort reste un ennemi. Antigone refuse d’entrer dans la haine entre ses frères et choisit l’attachement aux deux. C’est l’une des répliques les plus citées de la pièce."
+  },
+  {
+   "texte": "Tu as souhaité de vivre, et j’ai souhaité de mourir.",
+   "chapitre": "Deuxième épisode, Antigone à Ismène",
+   "contexte": "Ismène voudrait partager la condamnation. Antigone lui rappelle que chacune a fait son choix dans le prologue. Le parallélisme sépare les deux sœurs de façon définitive, au moment où l’une d’elles cherche à se rapprocher."
+  },
+  {
+   "texte": "Il n’est point de mal pire que l’anarchie",
+   "chapitre": "Troisième épisode, Créon à Hémon",
+   "contexte": "Créon défend l’obéissance absolue devant son fils. Selon lui, le désordre ruine les villes, les maisons et les armées. L’ironie est que sa propre obstination va détruire sa maison plus sûrement que la désobéissance d’Antigone."
+  },
+  {
+   "texte": "Il n’est point de ville qui soit à un seul homme.",
+   "chapitre": "Troisième épisode, Hémon à Créon",
+   "contexte": "Hémon répond au roi, qui revendique le pouvoir pour lui seul. En une phrase, il distingue le chef légitime du tyran. La réplique a une portée politique évidente dans l’Athènes démocratique où la pièce est jouée."
+  },
+  {
+   "texte": "Érôs ! invincible Érôs, qui t’abats sur les puissants",
+   "chapitre": "Troisième stasimon, le Chœur",
+   "contexte": "Le Chœur commence ici son hymne à l’amour, juste après la sortie furieuse d’Hémon. Éros est présenté comme un combattant que personne ne peut vaincre. Le chant explique la révolte du fils et annonce sa mort."
+  },
+  {
+   "texte": "je n’habiterai ni parmi les vivants, ni parmi les morts",
+   "chapitre": "Quatrième épisode, Antigone",
+   "contexte": "Antigone décrit son supplice : enterrée vive, elle n’appartiendra à aucun des deux mondes. Tirésias reprendra cette idée contre Créon, coupable d’avoir mis une vivante sous terre et laissé un mort à la surface."
+  },
+  {
+   "texte": "C’est ton esprit inflexible qui t’a perdue.",
+   "chapitre": "Quatrième épisode, le Chœur à Antigone",
+   "contexte": "Les vieillards reconnaissent la piété d’Antigone, mais rappellent qu’on doit obéir au pouvoir. Ils placent la cause de sa mort dans son caractère. Leur jugement est nuancé et empêche de voir en elle une héroïne sans défaut."
+  },
+  {
+   "texte": "Quelle vaillance y a-t-il à tuer un mort ?",
+   "chapitre": "Cinquième épisode, Tirésias à Créon",
+   "contexte": "Le devin tente de raisonner le roi par une question ironique. Tuer un mort est impossible : s’acharner sur le corps de Polynice n’apporte ni gloire ni utilité. L’argument est moral avant d’être religieux."
+  },
+  {
+   "texte": "Les châtiments des Dieux ont des pieds rapides",
+   "chapitre": "Cinquième épisode, le Chœur à Créon",
+   "contexte": "Créon vient de demander s’il doit vraiment céder. Le Chœur le presse. L’image donne des pieds aux châtiments et transforme la suite en course, une course que le roi va perdre."
+  },
+  {
+   "texte": "La meilleure part du bonheur est la sagesse.",
+   "chapitre": "Exodos, le Chœur",
+   "contexte": "Le Chœur tire la leçon devant Créon effondré. Il ajoute qu’il faut respecter les droits des dieux et que l’orgueil se paie de grands malheurs. La sagesse arrive ici avec l’âge et la souffrance, trop tard pour être utile."
+  }
+ ],
+ "explications": [
+  {
+   "slug": "prologue-antigone-ismene",
+   "titre": "Le prologue : Antigone et Ismène",
+   "extrait": "ANTIGONÈ.\nVeux-tu enlever le cadavre avec moi ?\nISMÈNÈ.\nPenses-tu à l’ensevelir, quand cela est défendu aux citoyens ?\nANTIGONÈ.\nCertes, j’ensevelirai mon frère qui est le tien, si tu ne le veux pas.\nJamais on ne m’accusera de trahison.\nISMÈNÈ.\nÔ malheureuse !\nPuisque Kréôn l’a défendu ?\nANTIGONÈ.\nIl n’a nul droit de me repousser loin des miens.\nISMÈNÈ.\nHélas ! songe, ô sœur, que notre père est mort détesté et méprisé, et qu’ayant connu ses actions impies, il s’est arraché les deux yeux de sa propre main ; que celle qui portait le double nom de sa mère et de son épouse, s’affranchit de la vie à l’aide d’un lacet terrible ; et que nos deux frères enfin, en un même jour, se tuant eux-mêmes, les malheureux ! se sont donné la mort l’un l’autre.\nMaintenant que nous voici toutes deux seules, songe que nous devrons mourir plus lamentablement encore, si, contre la loi, nous méprisons la force et la puissance des maîtres.\nIl faut penser que nous sommes femmes, impuissantes à lutter contre des hommes, et que, soumises à ceux qui sont les plus forts, nous devons leur obéir, même en des choses plus dures.\nPour moi, ayant prié les Ombres souterraines de me pardonner, parce que je suis contrainte par la violence, je cèderai à ceux qui possèdent la puissance, car il est insensé de tenter au delà de ses forces.\nANTIGONÈ.\nJe ne demanderai plus rien.\nMême si tu voulais agir avec moi, je ne me servirai pas volontiers de toi.\nFais ce que tu veux, mais moi, je l’ensevelirai, et il me sera beau de mourir pour cela.\nAyant commis un crime pieux, chère je me coucherai auprès de qui m’est cher ; car j’aurai plus longtemps à plaire à ceux qui sont sous terre qu’à ceux qui sont ici.\nC’est là que je serai couchée pour toujours.\nMais toi, méprise à ton gré ce qu’il y a de plus sacré pour les Dieux.",
+   "situation": "La pièce commence devant le palais de Thèbes. Antigone vient d’apprendre à Ismène l’édit de Créon, qui prive Polynice de sépulture sous peine de mort. Dans cet extrait, elle dévoile son projet. Ismène tente de la retenir par un long raisonnement, puis Antigone répond par une rupture. L’exposition se fait ainsi à travers un désaccord entre deux sœurs.",
+   "problematique": "Comment ce dialogue entre deux sœurs fait-il naître, dès l’ouverture, l’héroïne tragique et le conflit de la pièce ?",
+   "mouvements": [
+    {
+     "titre": "Un projet interdit, annoncé sans détour",
+     "lignes": "l. 1 à 7 (du début à « loin des miens »)",
+     "analyse": [
+      "Antigone pose une question directe : « Veux-tu enlever le cadavre avec moi ? » Le verbe « Veux-tu » place tout de suite la scène sur le terrain de la volonté. Le mot « cadavre » est cru ; Antigone regarde la réalité en face, sans adoucir ce qu’elle demande. La précision « avec moi », placée en fin de phrase, montre qu’elle espère encore une action commune. La solitude de l’héroïne n’est pas donnée au départ, elle va se construire sous nos yeux.",
+      "Ismène répond par une autre question : « Penses-tu à l’ensevelir, quand cela est défendu aux citoyens ? » Elle reformule le projet et y ajoute aussitôt l’interdit. La forme passive « est défendu » efface l’auteur de la défense : pour Ismène, la loi existe, et cela suffit. Sa réplique suivante, « Ô malheureuse ! », mêle la pitié et l’effroi. Elle nomme alors Créon, mais seulement comme celui qui a parlé et qu’on ne discute pas.",
+      "Antigone, elle, répond au futur : « j’ensevelirai », puis « Jamais on ne m’accusera de trahison ». L’adverbe « Certes » et l’adverbe « Jamais » donnent à ses phrases un ton absolu. La périphrase « mon frère qui est le tien » rappelle à Ismène un lien qu’elle semble oublier. Le mot « trahison » est repris au vocabulaire politique et déplacé vers la famille : le traître n’est plus celui qui attaque la ville, c’est celui qui abandonne les siens. Enfin, « Il n’a nul droit » met en cause le pouvoir même du roi. En sept lignes, le conflit entre la cité et le sang est posé, alors que Créon n’est pas encore entré en scène."
+     ]
+    },
+    {
+     "titre": "Les raisons d’Ismène : mémoire du malheur et loi du plus fort",
+     "lignes": "l. 8 à 11 (de « Hélas ! songe, ô sœur » à « au delà de ses forces »)",
+     "analyse": [
+      "La réplique d’Ismène est la plus longue de l’extrait, et elle est construite comme un plaidoyer. L’impératif « songe », répété aux lignes 8 et 9, demande à Antigone de réfléchir avant d’agir. La première phrase déroule l’histoire de la famille en trois malheurs, dans trois propositions introduites par « que » : le père aveuglé « de sa propre main », la mère pendue « à l’aide d’un lacet terrible », les deux frères qui « se sont donné la mort l’un l’autre ». Chaque fois, la violence est tournée contre soi ou contre les siens. Le spectateur apprend ainsi le passé des Labdacides. L’expression « le double nom de sa mère et de son épouse » dit l’inceste sans prononcer le mot.",
+      "Ismène passe ensuite du passé à l’avenir : « nous devrons mourir plus lamentablement encore ». Le comparatif suggère que la série n’est pas close. Ce raisonnement est aussi une ironie tragique : le lacet de la mère annonce la corde avec laquelle Antigone se pendra.",
+      "Vient alors l’argument social. « Il faut penser que nous sommes femmes » : la tournure impersonnelle donne à cette infériorité l’apparence d’une évidence. Le lexique de la force domine, avec « impuissantes », « soumises », « les plus forts », « la puissance des maîtres ». Ismène ne dit jamais que l’édit est juste ; elle dit qu’il est imposé. Elle demande d’ailleurs pardon aux « Ombres souterraines », preuve qu’elle partage la foi de sa sœur. La dernière phrase est une maxime : « il est insensé de tenter au delà de ses forces ». Ismène n’est donc ni lâche ni impie. Elle représente la prudence de la plupart des gens."
+     ]
+    },
+    {
+     "titre": "La rupture : Antigone choisit seule la mort",
+     "lignes": "l. 12 à 17 (de « Je ne demanderai plus rien » à la fin)",
+     "analyse": [
+      "La réponse est sèche : « Je ne demanderai plus rien. » Après l’ample discours d’Ismène, cette phrase courte ferme la discussion. Antigone va plus loin et refuse par avance une aide qui viendrait trop tard. L’opposition des pronoms, « Fais ce que tu veux, mais moi, je l’ensevelirai », consacre la séparation. Le « avec moi » de la première ligne cède la place à un « moi » isolé.",
+      "Antigone ne nie pas le danger, elle le transforme : « il me sera beau de mourir pour cela ». L’adjectif « beau » appartient au vocabulaire du héros guerrier, qui préfère une mort glorieuse à une longue vie. L’alliance de mots « crime pieux » résume toute la pièce. L’acte est un crime selon l’édit et une piété selon les dieux ; les deux jugements tiennent dans la même expression.",
+      "L’argument suivant est un calcul sur le temps : elle aura « plus longtemps à plaire à ceux qui sont sous terre qu’à ceux qui sont ici ». L’opposition entre « sous terre » et « ici » montre où va sa préférence. Le verbe « coucher », deux fois employé, fait du tombeau un lit partagé avec un être « cher ». L’image reviendra dans ses adieux, quand elle appellera son sépulcre un lit nuptial. Elle finit sur un reproche : « Mais toi, méprise à ton gré ce qu’il y a de plus sacré ». Il est injuste, puisque Ismène vient de prier les morts. L’héroïne est admirable et dure à la fois, et Sophocle ne cache pas cette dureté."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez les propositions de la phrase « Même si tu voulais agir avec moi, je ne me servirai pas volontiers de toi. » (l. 13).",
+    "Réponse : la phrase est complexe. La proposition principale est « je ne me servirai pas volontiers de toi » ; elle contient une négation totale, ne suivi de pas, et son verbe est au futur de l’indicatif. Elle est précédée d’une proposition subordonnée circonstancielle, « Même si tu voulais agir avec moi », introduite par la locution conjonctive « Même si ». Celle-ci exprime à la fois l’hypothèse et l’opposition : on parle de concession hypothétique. Après « si », le verbe « voulais » est à l’imparfait de l’indicatif. On attendrait alors le conditionnel dans la principale. Le futur produit un effet de certitude : quoi que fasse Ismène, le refus d’Antigone est déjà acquis."
+   ],
+   "conclusion": [
+    "Ce début de tragédie remplit sa fonction d’exposition : il apprend au public l’interdit, le projet et le passé de la famille. Mais il le fait dans un affrontement. Antigone entre dans la scène en cherchant une alliée et en sort seule, décidée à mourir. Les deux sœurs croient aux mêmes dieux ; ce qui les sépare, c’est le rapport à la force.",
+    "Le conflit avec Créon est déjà en place, avec ses mots principaux : le droit, la trahison, les maîtres, le sacré."
+   ],
+   "ouverture": [
+    "Le contraste entre une héroïne qui défie le pouvoir et une sœur prudente se retrouve chez Sophocle lui-même, dans Électre : Chrysothémis y conseille à Électre de céder aux plus forts. Dans Antigone, le deuxième épisode renverse la situation, puisque Ismène réclamera sa part de la faute et qu’Antigone la lui refusera."
+   ]
+  },
+  {
+   "slug": "antigone-face-a-creon",
+   "titre": "Antigone face à Créon : les lois non écrites",
+   "extrait": "KRÉÔN.\nEt toi qui courbes la tête contre terre, je te parle : Avoues-tu ou nies-tu avoir fait cela ?\nANTIGONÈ.\nJe l’avoue, je ne nie pas l’avoir fait.\nKRÉÔN.\nPour toi, va où tu voudras ; tu es absous de ce crime.\nMais toi, réponds-moi en peu de mots et brièvement : Connaissais-tu l’édit qui défendait ceci ?\nANTIGONÈ.\nJe le connaissais.\nComment l’aurais-je ignoré ?\nIl est connu de tous.\nKRÉÔN.\nEt ainsi, tu as osé violer ces lois ?\nANTIGONÈ.\nC’est que Zeus ne les a point faites, ni la Justice qui siége auprès des Dieux souterrains.\nEt je n’ai pas cru que tes édits pussent l’emporter sur les lois non écrites et immuables des Dieux, puisque tu n’es qu’un mortel.\nCe n’est point d’aujourd’hui, ni d’hier, qu’elles sont immuables ; mais elles sont éternellement puissantes, et nul ne sait depuis combien de temps elles sont nées.\nJe n’ai pas dû, par crainte des ordres d’un seul homme, mériter d’être châtiée par les Dieux.\nJe savais que je dois mourir un jour, comment ne pas le savoir ? même sans ta volonté, et si je meurs avant le temps, ce me sera un bien, je pense.\nQuiconque vit comme moi au milieu d’innombrables misères, celui-là n’a-t-il pas profit à mourir ?\nCertes, la destinée qui m’attend ne m’afflige en rien.\nSi j’avais laissé non enseveli le cadavre de l’enfant de ma mère, cela m’eût affligée ; mais ce que j’ai fait ne m’afflige pas.\nEt si je te semble avoir agi follement, peut-être suis-je accusée de folie par un insensé. […]\nKRÉÔN.\nPourquoi donc, en honorant celui-là, es-tu impie envers celui-ci ?\nANTIGONÈ.\nCelui qui est mort ne rendrait pas ce témoignage.\nKRÉÔN.\nIl le ferait sans doute, puisque tu honores l’impie autant que lui.\nANTIGONÈ.\nPolyneikès est mort son frère et non son esclave.\nKRÉÔN.\nIl est mort en dévastant cette terre, tandis que l’autre combattait vaillamment pour elle.\nANTIGONÈ.\nAidès applique à tous les mêmes lois.\nKRÉÔN.\nMais le bon et le mauvais n’ont pas le même traitement.\nANTIGONÈ.\nQui peut savoir si cela est ainsi dans le Hadès ?\nKRÉÔN.\nJamais un ennemi, même mort, ne devient un ami.\nANTIGONÈ.\nJe suis née non pour une haine mutuelle, mais pour un mutuel amour.\nKRÉÔN.\nSi ta nature est d’aimer, va chez les morts et aime-les.\nTant que je vivrai, une femme ne commandera pas.",
+   "situation": "Deuxième épisode. Un gardien a surpris Antigone près du corps de Polynice et l’amène devant le roi. Créon commence l’interrogatoire. L’extrait réunit l’aveu d’Antigone, sa tirade sur les lois divines, puis, après une coupure, l’échange de répliques brèves où les deux adversaires débattent des deux frères morts.",
+   "problematique": "Comment Antigone transforme-t-elle son interrogatoire en procès du pouvoir de Créon ?",
+   "mouvements": [
+    {
+     "titre": "Un interrogatoire qui échappe au juge",
+     "lignes": "l. 1 à 8 (du début à « violer ces lois ? »)",
+     "analyse": [
+      "Créon parle en juge. Il apostrophe l’accusée sans la nommer : « Et toi qui courbes la tête contre terre ». Cette attitude pourrait passer pour de la honte ou de la soumission ; la suite montrera qu’il n’en est rien. La question « Avoues-tu ou nies-tu avoir fait cela ? » enferme Antigone dans une alternative. Elle répond aux deux termes à la fois : « Je l’avoue, je ne nie pas l’avoir fait. » L’affirmation est doublée par une négation, et l’aveu devient une revendication.",
+      "Le roi renvoie le gardien, puis demande une réponse « en peu de mots et brièvement ». Il veut garder la maîtrise de la parole. Sa deuxième question, « Connaissais-tu l’édit », offre pourtant une issue : l’ignorance serait une excuse. Antigone la refuse en trois phrases très courtes. « Je le connaissais. » est suivi d’une question rhétorique, « Comment l’aurais-je ignoré ? », puis d’une évidence, « Il est connu de tous. » Elle s’ôte elle-même toute circonstance atténuante.",
+      "La troisième question traduit la stupeur du roi : « tu as osé violer ces lois ? » Deux mots comptent. Le verbe « osé » dit l’audace, celle que le pouvoir ne peut supporter. Le mot « lois » remplace le mot « édit » de la question précédente : Créon donne à sa décision personnelle la dignité d’une loi. C’est sur ce glissement qu’Antigone va l’attaquer. L’interrogatoire a tourné court, puisque l’accusée n’a rien caché ; le débat peut commencer."
+     ]
+    },
+    {
+     "titre": "La tirade des lois non écrites",
+     "lignes": "l. 9 à 17 (de « C’est que Zeus » à « par un insensé »)",
+     "analyse": [
+      "Antigone commence par retirer à l’édit sa valeur : « C’est que Zeus ne les a point faites, ni la Justice ». Les deux divinités couvrent le ciel et le monde des morts ; aucun des deux n’a parlé par la bouche de Créon. Elle rétablit ensuite le mot juste, « tes édits », avec un possessif qui les réduit à un caprice individuel, et les oppose aux « lois non écrites et immuables des Dieux ». L’opposition se poursuit entre le « mortel » et le divin, entre un ordre récent et des lois qui ne datent « point d’aujourd’hui, ni d’hier ». Personne ne sait quand elles sont nées : cette ignorance, d’habitude une faiblesse, devient ici une preuve de grandeur.",
+      "Le raisonnement passe alors au choix personnel. Entre deux châtiments, celui « d’un seul homme » et celui des dieux, Antigone redoute le second. Elle retire ainsi au roi son arme principale, la peur. La mort est certaine de toute façon, « même sans ta volonté » ; mourir plus tôt « sera un bien ». Le mot « profit », emprunté au langage de l’intérêt, étonne à cet endroit. Il répond indirectement à Créon, qui voit partout des gens avides d’argent : le seul gain que cherche Antigone est de quitter une vie de « misères ».",
+      "La dernière partie revient au frère, désigné par une périphrase tendre, « l’enfant de ma mère ». Le verbe affliger, répété trois fois sous des formes différentes, distingue la vraie douleur de la fausse : laisser le corps sans tombe l’aurait fait souffrir, mourir ne la touche pas. La chute est insolente. Antigone retourne contre le roi l’accusation de folie avec le mot « insensé », précédé d’un « peut-être » faussement prudent. L’accusée est devenue accusatrice."
+     ]
+    },
+    {
+     "titre": "Un duel de répliques sur l’ami et l’ennemi",
+     "lignes": "l. 18 à 29 (de « Pourquoi donc » à la fin)",
+     "analyse": [
+      "Après la coupure, le rythme change. Les personnages échangent des répliques d’une phrase : c’est la stichomythie, fréquente dans la tragédie grecque pour les affrontements. Chacun reprend l’idée de l’autre afin de la renverser. Créon croit tenir une contradiction : honorer Polynice, n’est-ce pas insulter Étéocle, être « impie envers celui-ci » ? Il emprunte à Antigone son propre vocabulaire religieux. Elle répond au nom du mort, qui « ne rendrait pas ce témoignage ».",
+      "Le désaccord porte sur la manière de classer les hommes. Créon oppose celui qui dévastait et celui qui « combattait vaillamment », puis « le bon et le mauvais », puis l’« ennemi » et l’« ami ». Sa logique est celle de la cité en guerre, et il l’étend au-delà de la mort avec l’adverbe « Jamais ». Antigone ne discute pas les faits. Elle change de point de vue : Polynice est mort « son frère et non son esclave », et le dieu des morts « applique à tous les mêmes lois ». Quand le roi insiste, elle se contente d’une question : « Qui peut savoir si cela est ainsi dans le Hadès ? » Le doute est de son côté, la certitude imprudente du côté de Créon.",
+      "La réplique de la ligne 27 est le sommet de l’échange. L’antithèse entre « haine mutuelle » et « mutuel amour » est renforcée par un chiasme : l’adjectif suit le premier nom et précède le second. Antigone définit sa nature, non une opinion. Créon ne peut répondre que par le sarcasme et la menace, « va chez les morts et aime-les ». Sa dernière phrase dévoile un motif jusque-là caché : « une femme ne commandera pas ». Il n’est plus question de Polynice ni de la patrie, mais de son autorité d’homme et de roi. Sur le plan des arguments, il a perdu."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : étudiez la négation dans la phrase « C’est que Zeus ne les a point faites, ni la Justice qui siége auprès des Dieux souterrains. » (l. 9).",
+    "Réponse : la première négation est formée de deux éléments, « ne » et « point », qui encadrent le pronom « les » et l’auxiliaire. C’est une négation totale : elle porte sur toute la proposition. « point » est une variante soutenue de pas. La conjonction de coordination « ni » étend ensuite la négation à un second sujet, « la Justice », sans répéter le verbe : il faut comprendre que la Justice ne les a pas faites non plus. Ce sujet est complété par la proposition subordonnée relative « qui siége auprès des Dieux souterrains ». On remarque l’accord du participe « faites » avec le complément d’objet direct « les », placé avant l’auxiliaire avoir et mis pour ces lois. La double négation prive l’édit de tout appui divin."
+   ],
+   "conclusion": [
+    "Créon voulait un aveu bref ; il obtient une mise en accusation. Antigone distingue l’édit de la loi, l’homme des dieux, la haine politique de l’attachement familial. Elle est condamnée, mais c’est elle qui a mené le débat.",
+    "Le roi, lui, s’enferme dans une position où céder signifierait être vaincu par une femme. Cette crainte pèsera sur toutes ses décisions jusqu’à l’arrivée de Tirésias."
+   ],
+   "ouverture": [
+    "La question de l’obéissance à une loi injuste traverse les siècles. Dans le Discours de la servitude volontaire, La Boétie se demande pourquoi tant d’hommes obéissent à un seul. Antigone donne une réponse voisine, plus loin dans le même épisode : les Thébains pensent comme elle, mais la terreur leur ferme la bouche."
+   ]
+  },
+  {
+   "slug": "premier-stasimon-eloge-de-l-homme",
+   "titre": "Le premier stasimon : l’éloge de l’homme",
+   "extrait": "LE CHŒUR.\nSTROPHE I.\nBeaucoup de choses sont admirables, mais rien n’est plus admirable que l’homme.\nIl est porté par le Notos orageux à travers la sombre mer, au milieu de flots qui grondent autour de lui ; il dompte, d’année en année, sous les socs tranchants, la plus puissante des Déesses, Gaia, immortelle et infatigable, et il la retourne à l’aide du cheval.\nANTISTROPHE I.\nL’homme, plein d’adresse, enveloppe, dans ses filets faits de cordes, la race des légers oiseaux et les bêtes sauvages et la génération marine de la mer ; et il asservit par ses ruses la bête farouche des montagnes ; et il met sous le joug le cheval chevelu et l’infatigable taureau montagnard, et il les contraint de courber le cou.\nSTROPHE II.\nIl s’est donné la parole et la pensée rapide et les lois des cités, et il a mis ses demeures à l’abri des gelées et des pluies fâcheuses.\nIngénieux en tout, il ne manque jamais de prévoyance en ce qui concerne l’avenir.\nIl n’y a que le Hadès auquel il ne puisse échapper, mais il a trouvé des remèdes aux maladies dangereuses.\nANTISTROPHE II.\nPlus intelligent en inventions diverses qu’on ne peut l’espérer, il fait tantôt le bien, tantôt le mal, violant les lois de la patrie et le droit sacré des Dieux.\nCelui qui excelle dans la Ville mérite d’en être rejeté, quand, par audace, il agit honteusement.\nQue je n’aie ni le même toit, ni les mêmes pensées que celui qui agit ainsi !",
+   "situation": "Le gardien vient d’annoncer à Créon qu’une main inconnue a recouvert le corps de Polynice, puis il est reparti. La scène est vide d’acteurs, et le Chœur des vieillards chante. Ce premier stasimon comprend deux strophes et deux antistrophes. Il ne parle pas directement de l’intrigue : il médite sur les pouvoirs de l’être humain.",
+   "problematique": "Comment ce chant à la gloire de l’homme devient-il une mise en garde contre sa démesure ?",
+   "mouvements": [
+    {
+     "titre": "L’homme, maître de la nature",
+     "lignes": "l. 1 à 3 (strophe I et antistrophe I)",
+     "analyse": [
+      "Le chant s’ouvre sur une sentence générale : « Beaucoup de choses sont admirables, mais rien n’est plus admirable que l’homme. » La répétition de l’adjectif et le comparatif précédé de « rien » placent l’être humain au sommet. Le mot grec traduit par « admirable » désigne ce qui frappe d’étonnement, en bien ou en mal : il veut dire à la fois merveilleux et terrible. Le lecteur français doit garder cette ambiguïté en tête, car la suite du chant la confirme.",
+      "Les preuves viennent aussitôt, rangées par domaines. D’abord la mer : l’homme « est porté par le Notos orageux », le vent du sud, au milieu de « flots qui grondent ». Les adjectifs « orageux » et « sombre » soulignent le danger qu’il surmonte. Puis la terre, présentée comme une déesse, « Gaia, immortelle et infatigable ». L’homme la « dompte » et la « retourne » avec ses socs et son cheval, « d’année en année ». Le verbe a de quoi inquiéter : celui qui laboure fait violence à la plus puissante des déesses.",
+      "L’antistrophe continue avec les animaux de l’air, des montagnes et de la mer. La longue phrase accumule les conquêtes à l’aide de la conjonction « et », répétée sans cesse. Le lexique est celui de la capture et de la contrainte : « enveloppe », « filets », « asservit », « joug », « contraint ». L’homme ne l’emporte pas par la force, car le taureau est « infatigable » et la bête « farouche » ; il gagne parce qu’il est « plein d’adresse » et use de « ses ruses ». L’image du cou courbé sous le joug n’est pas neutre dans la pièce. Dans l’épisode précédent, Créon se plaignait des citoyens qui ne courbaient pas le cou sous le sien. Traiter les hommes comme des bêtes de trait est justement l’erreur du roi."
+     ]
+    },
+    {
+     "titre": "L’homme, créateur de la cité, et sa seule limite",
+     "lignes": "l. 4 à 6 (strophe II)",
+     "analyse": [
+      "Avec la deuxième strophe, le chant quitte la nature pour la civilisation. « Il s’est donné la parole et la pensée rapide et les lois des cités » : la tournure réfléchie fait de l’homme son propre créateur. Aucun dieu bienfaiteur n’est nommé, alors que d’autres récits grecs attribuent ces dons à Prométhée. L’énumération monte du langage à la réflexion, puis à la vie politique. Les « lois des cités » arrivent en dernier, à la place d’honneur. Le spectateur, qui vient d’entendre Créon défendre son édit, ne peut manquer le rapprochement.",
+      "L’homme sait aussi se protéger. Il met « ses demeures à l’abri des gelées », il a de la « prévoyance », il soigne les maladies. Les formules sont absolues : « Ingénieux en tout », « il ne manque jamais ». L’éloge atteint ici son point le plus haut.",
+      "C’est à ce moment que la limite apparaît : « Il n’y a que le Hadès auquel il ne puisse échapper ». La négation restrictive isole l’exception, mais cette exception est immense. Toutes les conquêtes énumérées jusque-là se heurtent à la mort. La phrase repart avec « mais il a trouvé des remèdes », comme si le Chœur voulait se rassurer. Pour le public, l’allusion au dieu des morts touche au sujet même de la tragédie : le corps de Polynice appartient au Hadès, et c’est sur ce domaine que Créon prétend encore légiférer. La prévoyance dont l’homme se vante manquera cruellement au roi, qui ne verra rien venir."
+     ]
+    },
+    {
+     "titre": "Du génie à la démesure",
+     "lignes": "l. 7 à 9 (antistrophe II)",
+     "analyse": [
+      "La dernière antistrophe tire la conséquence morale. Cet être « Plus intelligent en inventions diverses qu’on ne peut l’espérer » fait « tantôt le bien, tantôt le mal ». Le parallélisme met les deux possibilités à égalité : l’intelligence est un outil, elle ne garantit rien. L’éloge du début change de sens. Ce qui était admirable devient inquiétant, et le double sens du mot grec se découvre.",
+      "Le mal est ensuite défini avec précision. Il consiste à violer « les lois de la patrie et le droit sacré des Dieux ». Le Chœur réunit ainsi les deux principes que la pièce va opposer. Il ne semble pas voir encore qu’ils peuvent se contredire. À ce stade, les vieillards pensent sans doute au coupable inconnu qui a enterré le corps. Mais la formule convient aussi à Créon, qui défend la patrie et néglige le droit des dieux. Chaque camp peut y trouver la condamnation de l’autre : c’est une belle ironie tragique.",
+      "Le châtiment est l’exclusion : celui qui agit « par audace » mérite d’être « rejeté » de la Ville. Le chant se termine à la première personne, par un souhait au subjonctif : « Que je n’aie ni le même toit, ni les mêmes pensées que celui qui agit ainsi ! » Le Chœur se met à l’abri du criminel, au foyer comme en esprit. Or, juste après ces mots, il voit arriver Antigone entre les gardiens, et sa certitude se change en stupeur. La place du chant dans la pièce lui donne toute sa force : la leçon générale rencontre aussitôt un cas qui la met en difficulté."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la négation et la proposition subordonnée dans « Il n’y a que le Hadès auquel il ne puisse échapper » (l. 6).",
+    "Réponse : la tournure ne suivi de que n’est pas une vraie négation. Elle est restrictive et équivaut à seulement : seul le Hadès échappe au pouvoir de l’homme. Le nom « Hadès » est l’antécédent de la proposition subordonnée relative « auquel il ne puisse échapper ». Le pronom relatif « auquel », contraction de à et de lequel, est complément d’objet indirect du verbe échapper. Le verbe « puisse » est au subjonctif présent, mode courant dans une relative qui suit une restriction. Dans cette relative, « ne » suffit à nier, sans pas : c’est un usage soutenu, fréquent avec le verbe pouvoir. La phrase met en valeur l’unique défaite de l’homme."
+   ],
+   "conclusion": [
+    "Le chant avance en trois temps : la domination de la nature, la fondation de la cité, puis le danger moral. L’homme y paraît grand et menaçant pour la même raison, son intelligence sans repos. Le Chœur ne condamne pas le progrès ; il rappelle que l’adresse doit rester soumise aux lois et aux dieux.",
+    "Placé entre l’annonce de la faute et l’arrestation d’Antigone, ce texte invite à se demander qui, de la jeune fille ou du roi, a dépassé la mesure."
+   ],
+   "ouverture": [
+    "On peut rapprocher ce chant du mythe de Prométhée, tel qu’Eschyle le met en scène dans Prométhée enchaîné : le Titan y énumère les arts qu’il a donnés aux hommes, de la navigation à la médecine. Chez Sophocle, l’homme semble s’être instruit lui-même, ce qui grandit son mérite et sa responsabilité."
+   ]
+  }
+ ],
+ "fiche_bac": {
+  "intro": "Antigone de Sophocle se lit au collège, souvent en troisième, et au lycée, seule ou en comparaison avec la réécriture d’Anouilh. Les questions portent sur la révolte, le pouvoir, la loi et la définition du héros tragique.",
+  "problematiques": [
+   "Antigone est-elle une héroïne de la révolte ou de l’obéissance ?",
+   "Comment Sophocle met-il en scène le conflit entre la loi de la cité et la loi des dieux ?",
+   "Qui est le véritable héros tragique de la pièce, Antigone ou Créon ?",
+   "À quoi sert le Chœur dans cette tragédie ?",
+   "Pourquoi une tragédie antique peut-elle encore faire réfléchir au pouvoir ?"
+  ],
+  "axes": [
+   {
+    "titre": "Axe 1 : le choc de deux lois",
+    "arguments": [
+     "Créon parle au nom de la cité. Dans le premier épisode, il affirme que « c’est le salut de la patrie qui sauve les citoyens » et refuse d’honorer de la même façon le défenseur et l’assaillant.",
+     "Antigone parle au nom des morts et des dieux. Dans le deuxième épisode, elle oppose aux édits d’un mortel les « lois non écrites et immuables des Dieux ».",
+     "Le Chœur ne tranche pas tout de suite : il reconnaît dans le quatrième épisode que « C’est une piété que d’honorer les morts », puis ajoute qu’on doit obéir à celui qui tient la puissance."
+    ]
+   },
+   {
+    "titre": "Axe 2 : deux caractères qui ne savent pas plier",
+    "arguments": [
+     "Antigone rejette toute aide et toute prudence dès le prologue. Le Chœur parle de « L’esprit inflexible de cette enfant », hérité de son père.",
+     "Créon compare Antigone au fer trop dur qui se brise, sans voir que l’image le concerne aussi. Hémon lui répond par l’arbre et le navire, qui survivent en cédant.",
+     "La structure le montre : Créon rencontre successivement Antigone, Hémon et Tirésias, et chaque face-à-face finit par une rupture. Il ne cède qu’après la dernière, quand il est trop tard."
+    ]
+   },
+   {
+    "titre": "Axe 3 : une tragédie de la connaissance tardive",
+    "arguments": [
+     "Tirésias, aveugle, voit la souillure de la ville ; Créon, qui voit, ne comprend pas. Le devin l’avertit pourtant que « Il arrive à tous de faillir ».",
+     "L’ordre des actions compte : le Chœur conseille d’aller d’abord délivrer Antigone, mais le messager raconte que Créon a commencé par les funérailles de Polynice.",
+     "L’exodos fait de Créon un homme qui sait enfin : il parle des « fautes amères et mortelles d’un esprit insensé ». Le Chœur résume : « Hélas ! que tu as connu tard la justice ! »"
+    ]
+   }
+  ],
+  "sujets": [
+   "Selon vous, l’Antigone de Sophocle est-elle avant tout une pièce sur la révolte ?",
+   "Peut-on dire que Créon est autant une victime qu’un coupable ?",
+   "Dans une tragédie, le malheur vient-il du destin ou des choix des personnages ? Vous répondrez en vous appuyant sur Antigone.",
+   "Le personnage tragique doit-il être admirable pour nous émouvoir ?",
+   "Pourquoi les auteurs modernes réécrivent-ils les tragédies antiques ?"
+  ],
+  "oeuvres_en_echo": [
+   "Sophocle, Œdipe roi : la même famille, une génération plus tôt. Œdipe cherche un coupable et découvre que c’est lui ; Créon et Tirésias y paraissent déjà.",
+   "Eschyle, Les Sept contre Thèbes (467 av. J.-C.) : la guerre entre Étéocle et Polynice, dont Antigone raconte les suites.",
+   "Jean Anouilh, Antigone (1944) : la réécriture la plus connue en France, utile pour comparer le sens du refus et le rôle de Créon.",
+   "Jean Racine, La Thébaïde (1664) : la première tragédie de Racine met en scène la haine des deux frères et montre le succès de cette légende au XVIIe siècle.",
+   "Pierre Corneille, Horace (1640) : une sœur, Camille, maudit la patrie qui lui a pris celui qu’elle aime ; le conflit entre famille et cité y reçoit une autre réponse."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Qui a écrit la version d’Antigone présentée ici ?",
+   "choix": [
+    "Jean Anouilh",
+    "Euripide",
+    "Sophocle",
+    "Jean Cocteau"
+   ],
+   "bonne": 2,
+   "explication": "La pièce est de Sophocle, poète tragique grec du Ve siècle av. J.-C. Anouilh et Cocteau l’ont adaptée au XXe siècle."
+  },
+  {
+   "q": "Que décide Créon au sujet des deux frères morts ?",
+   "choix": [
+    "Il fait enterrer Étéocle et laisse Polynice sans tombeau",
+    "Il fait enterrer Polynice et laisse Étéocle sans tombeau",
+    "Il refuse un tombeau aux deux",
+    "Il les fait enterrer ensemble"
+   ],
+   "bonne": 0,
+   "explication": "Étéocle défendait Thèbes, Polynice l’attaquait. Antigone l’apprend à Ismène dans le prologue et Créon le confirme dans le premier épisode."
+  },
+  {
+   "q": "Comment Ismène réagit-elle au projet de sa sœur dans le prologue ?",
+   "choix": [
+    "Elle accepte avec joie",
+    "Elle court prévenir Créon",
+    "Elle se moque d’elle",
+    "Elle refuse par crainte, mais promet de se taire"
+   ],
+   "bonne": 3,
+   "explication": "Ismène se dit incapable d’agir malgré les citoyens et conseille le secret : « Agis secrètement. Je me tairai aussi. »"
+  },
+  {
+   "q": "Comment le corps est-il recouvert la première fois ?",
+   "choix": [
+    "Par de grosses pierres",
+    "Par une légère couche de poussière",
+    "Par un manteau",
+    "Par des branches"
+   ],
+   "bonne": 1,
+   "explication": "Le Gardien précise que le mort était « entièrement couvert d’une poussière légère », sans trace de bêche ni de char."
+  },
+  {
+   "q": "Selon Créon, pourquoi les gardiens auraient-ils laissé faire ?",
+   "choix": [
+    "Par pitié",
+    "Par ordre d’Hémon",
+    "Pour de l’argent",
+    "Par peur des fantômes"
+   ],
+   "bonne": 2,
+   "explication": "Dans le premier épisode, Créon soupçonne des opposants d’avoir payé les gardiens et déclare que l’argent est la plus funeste des inventions."
+  },
+  {
+   "q": "À quoi le Gardien compare-t-il le cri d’Antigone devant le corps ?",
+   "choix": [
+    "Au cri d’un oiseau devant son nid vide",
+    "Au hurlement d’un loup",
+    "Au bruit de la tempête",
+    "À la plainte d’une flûte"
+   ],
+   "bonne": 0,
+   "explication": "Dans le deuxième épisode, il évoque « l’oiseau désolé qui trouve le nid vide de ses petits »."
+  },
+  {
+   "q": "Au nom de quoi Antigone justifie-t-elle son acte devant Créon ?",
+   "choix": [
+    "De son amour pour Hémon",
+    "Des lois non écrites des dieux",
+    "De son droit au trône",
+    "D’une promesse faite à Ismène"
+   ],
+   "bonne": 1,
+   "explication": "Elle dit que Zeus et la Justice n’ont pas fait l’édit et que les lois des dieux sont au-dessus de la volonté d’un mortel."
+  },
+  {
+   "q": "Quel lien unit Hémon à Antigone ?",
+   "choix": [
+    "Il est son frère",
+    "Il est son maître",
+    "Il est son serviteur",
+    "Il est son fiancé"
+   ],
+   "bonne": 3,
+   "explication": "Ismène le rappelle au roi dans le deuxième épisode. Hémon est aussi le fils de Créon, donc le cousin d’Antigone."
+  },
+  {
+   "q": "Quelle image Hémon emploie-t-il pour conseiller la souplesse à son père ?",
+   "choix": [
+    "Le roseau et le chêne",
+    "L’eau qui use la pierre",
+    "Les arbres qui se courbent au bord des cours d’eau gonflés",
+    "Le serpent qui change de peau"
+   ],
+   "bonne": 2,
+   "explication": "Dans le troisième épisode, il explique que les arbres qui plient gardent leurs rameaux et que ceux qui résistent sont déracinés."
+  },
+  {
+   "q": "Quel supplice Créon choisit-il finalement pour Antigone ?",
+   "choix": [
+    "Elle est enfermée vivante dans une grotte",
+    "Elle est lapidée",
+    "Elle est exilée",
+    "Elle est décapitée"
+   ],
+   "bonne": 0,
+   "explication": "L’édit prévoyait la lapidation. À la fin du troisième épisode, Créon choisit « un antre de pierres », avec un peu de nourriture."
+  },
+  {
+   "q": "Qui fait enfin changer Créon d’avis ?",
+   "choix": [
+    "Eurydice",
+    "Le Gardien",
+    "Ismène",
+    "Tirésias, appuyé par le Chœur"
+   ],
+   "bonne": 3,
+   "explication": "Le devin prédit au roi la mort de quelqu’un de son sang. Après son départ, le Chœur presse Créon de céder, et il obéit."
+  },
+  {
+   "q": "Comment meurt Antigone ?",
+   "choix": [
+    "De faim",
+    "Par l’épée de Créon",
+    "Elle se pend avec une corde faite de son linceul",
+    "Elle boit du poison"
+   ],
+   "bonne": 2,
+   "explication": "Le Messager le raconte dans l’exodos : « nous voyons la jeune fille pendue, ayant noué à son cou une corde faite de son linceul »."
+  },
+  {
+   "q": "Que fait Eurydice après le récit du Messager ?",
+   "choix": [
+    "Elle insulte Créon en public",
+    "Elle se retire sans dire un mot",
+    "Elle part vers la grotte",
+    "Elle prie avec le Chœur"
+   ],
+   "bonne": 1,
+   "explication": "Son silence inquiète le Chœur. On apprend ensuite qu’elle s’est tuée devant l’autel, en accusant Créon."
+  }
+ ],
+ "contexte": {
+  "intro": "Antigone est jouée à Athènes vers 442 av. J.-C., au temps de Périclès, quand la tragédie est un spectacle offert à toute la cité.",
+  "auteur": [
+   "Sophocle naît vers 496 av. J.-C. à Colone, près d’Athènes, et meurt vers 406 av. J.-C., à environ quatre-vingt-dix ans. Il appartient, avec Eschyle, plus âgé que lui, et Euripide, plus jeune, au groupe des trois grands poètes tragiques athéniens dont des pièces nous sont parvenues.",
+   "Il a composé plus de cent pièces ; sept tragédies complètes sont conservées, dont Ajax, Antigone, Électre, Œdipe roi et Œdipe à Colone. Citoyen engagé, il a exercé des charges publiques et a été élu stratège, c’est-à-dire l’un des dix chefs militaires d’Athènes, aux côtés de Périclès.",
+   "Le texte de cette édition est la traduction de Leconte de Lisle (1818-1894), poète du Parnasse, qui a traduit Homère, Eschyle, Sophocle et Euripide. Il transcrit les noms au plus près du grec : Antigonè, Kréôn, Aidès pour Hadès, Hèlios pour le Soleil. Les citations de cette fiche suivent son orthographe."
+  ],
+  "epoque_titre": "Dans quel contexte Antigone a-t-elle été écrite ?",
+  "epoque": [
+   "Au Ve siècle av. J.-C., Athènes est une démocratie : les citoyens votent les lois et débattent en public. Les femmes, les esclaves et les étrangers sont exclus de ces décisions. Une pièce où un roi prétend que la ville lui appartient, et où une jeune fille lui tient tête, touche donc à des questions vives pour le public.",
+   "Les tragédies sont représentées en plein air, au théâtre de Dionysos, lors de grandes fêtes religieuses où des poètes sont mis en concours. Les acteurs, tous des hommes, portent des masques et se partagent les rôles. Le Chœur chante et danse. Cela explique la place des chants dans la pièce et la prière à Bacchus, autre nom de Dionysos.",
+   "L’histoire vient des légendes de Thèbes, que le public connaît déjà. Sophocle a écrit trois pièces sur cette famille : Antigone, Œdipe roi et Œdipe à Colone. Elles ne forment pas une trilogie jouée d’un seul tenant, car elles datent de moments différents de sa carrière. Antigone est la plus ancienne des trois, alors qu’elle raconte la fin de l’histoire.",
+   "Enterrer ses morts est pour les Grecs un devoir sacré. Refuser une tombe à un traître sur le sol de la cité pouvait se concevoir, mais laisser un corps aux chiens, à la vue de tous, choquait la piété commune."
+  ],
+  "reception_titre": "Comment Antigone a-t-elle été reçue et réécrite ?",
+  "reception": [
+   "La pièce est admirée dès l’Antiquité et Aristote y fait référence dans sa Poétique et dans sa Rhétorique, où il cite les lois non écrites d’Antigone. Au XIXe siècle, le philosophe allemand Hegel y voit le modèle du conflit tragique entre la famille et l’État.",
+   "Le personnage a inspiré de nombreuses réécritures. En France, Robert Garnier donne une Antigone au XVIe siècle, Jean Rotrou au XVIIe, Jean Cocteau en 1922 et Jean Anouilh en 1944. En Allemagne, Bertolt Brecht adapte la pièce en 1948, juste après la guerre.",
+   "L’Antigone d’Anouilh est si étudiée en France que l’on confond souvent les deux œuvres. Les répliques les plus célèbres de la pièce moderne ne se trouvent pas chez Sophocle : avant de citer Antigone dans un devoir, il faut vérifier de quel auteur il s’agit."
+  ]
+ },
+ "faq_pages": {
+  "resume": [
+   {
+    "q": "Quelle est la fin d’Antigone de Sophocle ?",
+    "r": "Antigone se pend dans la grotte où Créon l’a fait enfermer. Hémon, son fiancé, tente de frapper son père, puis se tue auprès d’elle. En l’apprenant, sa mère Eurydice se donne la mort en maudissant Créon. Le roi reste seul, reconnaît sa faute et demande à mourir à son tour. Le Chœur conclut que la sagesse est la meilleure part du bonheur."
+   },
+   {
+    "q": "Quel est le résumé court d’Antigone ?",
+    "r": "Créon, roi de Thèbes, interdit d’enterrer Polynice. Antigone, sœur du mort, le recouvre de poussière au nom des lois divines. Prise et condamnée, elle est enfermée vivante. Averti par Tirésias, Créon change d’avis trop tard : Antigone, Hémon et Eurydice sont morts."
+   },
+   {
+    "q": "Combien de pages compte Antigone de Sophocle ?",
+    "r": "Le nombre de pages dépend de l’édition. La pièce est courte : le texte de la traduction de Leconte de Lisle compte un peu plus de onze mille mots, soit environ 45 pages de format courant. Elle se lit en moins d’une heure. L’Antigone d’Anouilh est un autre livre, plus long."
+   }
+  ],
+  "resume-par-chapitre": [
+   {
+    "q": "Antigone de Sophocle est-elle découpée en actes ou en chapitres ?",
+    "r": "Non. Une tragédie grecque n’a ni actes ni chapitres. Elle alterne des parties parlées et des chants du Chœur : prologue, parodos (entrée du Chœur), cinq épisodes séparés par des stasimons, puis exodos. Le résumé ci-dessus suit cette structure. L’édition elle-même ne l’indique pas ; elle signale seulement les strophes et les antistrophes."
+   },
+   {
+    "q": "Que se passe-t-il dans la première scène d’Antigone ?",
+    "r": "Antigone fait sortir Ismène du palais et lui apprend que Créon interdit d’enterrer leur frère Polynice. Elle lui propose d’agir avec elle. Ismène, effrayée, refuse. Antigone décide d’enterrer seule son frère, même si elle doit en mourir."
+   }
+  ],
+  "personnages": [
+   {
+    "q": "Quels sont les personnages principaux d’Antigone de Sophocle ?",
+    "r": "Les deux personnages principaux sont Antigone, fille d’Œdipe, et Créon, roi de Thèbes et oncle de la jeune fille. Autour d’eux agissent Ismène, sœur d’Antigone, Hémon, fils de Créon et fiancé d’Antigone, et le devin Tirésias. Le Chœur des vieillards commente et conseille."
+   },
+   {
+    "q": "Quels sont les personnages secondaires d’Antigone ?",
+    "r": "Chez Sophocle, ce sont le Gardien, qui arrête Antigone, Eurydice, épouse de Créon, le Messager et l’Envoyé, qui racontent les morts de la fin. Polynice et Étéocle, morts avant le début, comptent beaucoup sans paraître. La nourrice et le page appartiennent à la pièce d’Anouilh."
+   }
+  ],
+  "themes-et-analyse": [
+   {
+    "q": "Quels sont les thèmes principaux d’Antigone ?",
+    "r": "Les grands thèmes sont le conflit entre la loi humaine et la loi divine, l’abus de pouvoir, la famille et le devoir envers les morts, l’orgueil qui aveugle, la place des femmes, l’amour lié à la mort. Tous se croisent dans une seule question : faut-il enterrer Polynice ?"
+   },
+   {
+    "q": "Que signifie le nom d’Antigone, titre de la pièce ?",
+    "r": "Le titre est le nom de l’héroïne. En grec, anti veut dire contre ou en face de, et la seconde partie du nom est rapprochée d’une racine qui évoque la naissance, la lignée. On y lit souvent celle qui s’oppose. Créon parle pourtant davantage dans la pièce, et reste seul à la fin."
+   }
+  ],
+  "citations": [
+   {
+    "q": "La réplique où Antigone dit vouloir tout, tout de suite, est-elle de Sophocle ?",
+    "r": "Non. Cette réplique célèbre vient de la pièce de Jean Anouilh, créée en 1944. Chez Sophocle, Antigone ne réclame pas un bonheur absolu ; elle invoque les « lois non écrites et immuables des Dieux ». Toutes les citations de cette page viennent de la pièce grecque, dans la traduction de Leconte de Lisle."
+   },
+   {
+    "q": "Comment citer Antigone de Sophocle dans un devoir ?",
+    "r": "Indiquez l’auteur, le titre, le traducteur et le moment de la pièce, par exemple : Sophocle, Antigone, traduction de Leconte de Lisle, deuxième épisode. Comme la pièce n’a ni actes ni scènes, on nomme l’épisode ou le chant du Chœur. La formulation change d’une traduction à l’autre."
+   }
+  ],
+  "fiche-bac": [
+   {
+    "q": "Quel est le message d’Antigone de Sophocle ?",
+    "r": "La pièce montre qu’un pouvoir qui n’écoute personne court à sa perte et que certaines obligations, comme celle d’enterrer un proche, dépassent les ordres d’un chef. Elle montre aussi le prix de l’intransigeance : Antigone a les dieux pour elle, mais elle meurt."
+   }
+  ],
+  "contexte-et-auteur": [
+   {
+    "q": "Qui a écrit Antigone en premier, Sophocle ou Anouilh ?",
+    "r": "Sophocle, vers 442 av. J.-C., à Athènes. Jean Anouilh s’en est inspiré pour sa propre Antigone, créée à Paris en 1944. Entre les deux, d’autres auteurs ont repris le sujet, parmi lesquels Rotrou au XVIIe siècle et Cocteau en 1922."
+   }
+  ]
+ }
+}

@@ -1,0 +1,930 @@
+{
+ "id": 202,
+ "titre_court": "Alice au pays des merveilles",
+ "genre": "conte merveilleux et absurde (roman pour la jeunesse)",
+ "date": "1865",
+ "reponse_directe": "Alice au pays des merveilles, publié par Lewis Carroll en 1865, raconte le rêve d’une petite fille qui suit un lapin blanc dans son terrier. Elle y change sans cesse de taille, rencontre des animaux et des cartes à jouer qui raisonnent de travers, puis se réveille quand elle ose tenir tête à la Reine de Cœur.",
+ "resume_court": "Un après-midi d’été, Alice s’ennuie près de sa sœur. Elle poursuit un lapin à montre et tombe au fond d’un puits. Dans ce monde souterrain, manger ou boire fait grandir ou rapetisser, une chenille fume, un chat s’efface en laissant sa grimace, trois fous prennent un thé qui ne finit pas. Alice cherche un jardin ravissant ; elle y trouve une reine qui veut couper toutes les têtes, puis un procès absurde. Elle se révolte, et les cartes s’envolent.",
+ "resume": [
+  "Alice est assise sur le gazon, auprès de sa sœur qui lit un livre sans images. La chaleur l’endort. Un lapin blanc passe en se plaignant d’être en retard et tire une montre de son gousset. Alice le suit dans son terrier, tombe très lentement au fond d’un puits et arrive dans une salle bordée de portes fermées. Une petite clef d’or ouvre la plus petite, qui donne sur un jardin magnifique, mais Alice est trop grande pour passer. Elle boit le contenu d’une bouteille et rapetisse ; la clef est restée sur la table. Elle mange alors un gâteau.",
+  "Le gâteau la fait grandir jusqu’au plafond. Alice pleure, et ses larmes forment une mare. L’éventail du Lapin Blanc la fait ensuite rapetisser si vite qu’elle manque de disparaître. Elle tombe dans l’eau salée et y rencontre une souris, qu’elle vexe en parlant de sa chatte Dinah. Toute une troupe d’animaux gagne la rive. Pour se sécher, le Dodo organise une course sans départ ni arrivée, dont tout le monde sort vainqueur. Alice évoque de nouveau Dinah et les oiseaux s’enfuient.",
+  "Le Lapin Blanc prend Alice pour sa bonne Marianne et l’envoie chercher ses gants chez lui. Elle boit une autre bouteille et grandit au point de remplir la maison. Le Lapin et ses voisins tentent de la déloger ; le lézard Jacques, envoyé par la cheminée, repart d’un coup de pied. Des cailloux changés en gâteaux rendent à Alice une petite taille. Elle s’échappe, évite un jeune chien et découvre une chenille bleue sur un champignon. La Chenille lui demande qui elle est, puis lui apprend qu’un côté du champignon fait grandir et l’autre rapetisser. Un pigeon la prend pour un serpent, tant son cou s’est allongé.",
+  "Alice arrive chez la Duchesse. La cuisine est pleine de poivre, la cuisinière jette la vaisselle, la Duchesse secoue son bébé puis le lance à Alice, dans les bras de qui il devient un porc. Le Chat, un Grimaçon, lui explique que tout le monde est fou dans ce pays et disparaît en laissant sa grimace. Alice s’invite au thé du Lièvre, du Chapelier et du Loir. On lui pose une énigme sans réponse, on lui explique que le Temps s’est fâché et qu’il est toujours six heures. Lassée des grossièretés, elle part, trouve une porte dans un arbre, revient dans la salle et entre enfin dans le jardin.",
+  "Le jardin appartient à la Reine de Cœur. Trois jardiniers, qui sont des cartes, y peignent en rouge des roses blanches pour sauver leur tête. La Reine invite Alice à une partie de croquet où les boules sont des hérissons et les maillets des flamants. Elle condamne à mort presque tous les joueurs, puis veut faire décapiter le Chat, dont on ne voit que la tête. La Duchesse, sortie de prison, trouve une morale à tout. La Reine envoie ensuite Alice auprès du Griffon et de la Fausse-Tortue. Celle-ci raconte en pleurant son école au fond de la mer, puis tous deux dansent le quadrille de homards.",
+  "Un cri annonce un procès : le Valet de Cœur est accusé d’avoir volé les tartes de la Reine. Le Roi juge, les jurés écrivent des sottises sur leurs ardoises, le Chapelier et la cuisinière témoignent sans rien prouver. Pendant ce temps, Alice se remet à grandir. Appelée à la barre, elle déclare qu’elle ne sait rien, conteste le règlement que le Roi vient d’inventer et se moque d’un poème présenté comme une preuve. La Reine réclame l’arrêt avant la délibération. Alice refuse de se taire et répond à toute la cour qu’elle n’est qu’un paquet de cartes.",
+  "Toutes les cartes sautent en l’air et retombent sur elle. Alice pousse un cri et se retrouve sur le gazon, la tête sur les genoux de sa sœur, qui écarte des feuilles mortes de son visage. C’était un rêve. Elle le raconte et court prendre le thé. Sa sœur, restée seule, rêve à son tour des créatures d’Alice, tout en sachant que ces bruits sont ceux d’une ferme. Elle imagine Alice devenue grande, racontant ce songe à d’autres enfants."
+ ],
+ "chapitres": [
+  {
+   "titre": "Chapitre I — Au fond du terrier",
+   "resume": "Alice s’ennuie auprès de sa sœur quand un lapin blanc passe, regarde sa montre et file. Elle le suit dans un terrier et tombe si lentement qu’elle a le temps d’observer des étagères, de réciter ses leçons et de penser à sa chatte Dinah. En bas, elle trouve une salle aux portes closes, une clef d’or et une porte minuscule ouverte sur un jardin. Le contenu d’une bouteille la réduit à dix pouces, mais la clef est restée sur la table de verre. Elle pleure, se gronde, puis mange un gâteau.",
+   "citation": "Alice était à la poursuite du Lapin dans le terrier, sans songer comment elle en sortirait."
+  },
+  {
+   "titre": "Chapitre II — La mare aux larmes",
+   "resume": "Alice s’allonge jusqu’à dépasser neuf pieds et songe à envoyer des bottines à ses pieds pour Noël. Elle pleure une mare entière. Le Lapin Blanc, effrayé, laisse tomber ses gants et son éventail. Alice se demande si on ne l’a pas échangée contre une autre petite fille : ses multiplications, sa géographie et sa fable sortent toutes fausses. L’éventail la fait rapetisser ; elle glisse dans l’eau salée. Elle y rencontre la Souris, qu’elle offense en vantant une chatte, puis un chien tueur de rats. D’autres animaux tombent dans la mare et tous nagent vers la rive.",
+   "citation": "Mais si je ne suis pas la même, qui suis-je donc, je vous prie ?"
+  },
+  {
+   "titre": "Chapitre III — La course cocasse",
+   "resume": "Les animaux trempés cherchent à se sécher. La Souris récite une page d’histoire très sèche sur Guillaume le Conquérant, sans résultat. Le Dodo propose une course cocasse : chacun part et s’arrête quand il veut. Au bout d’une demi-heure, tout le monde est sec et tout le monde a gagné. Alice distribue ses dragées et reçoit en prix son propre dé. La Souris raconte son histoire, qu’Alice voit en forme de queue ; vexée, elle s’en va. Alice regrette Dinah à voix haute, et les oiseaux s’éclipsent.",
+   "citation": "Tout le monde a gagné, et tout le monde aura un prix."
+  },
+  {
+   "titre": "Chapitre IV — L’habitation du Lapin Blanc",
+   "resume": "Le Lapin Blanc prend Alice pour sa bonne Marianne et l’envoie chercher des gants. Dans la maison marquée du nom de Jean Lapin, elle boit une bouteille et grandit jusqu’à passer un bras par la fenêtre et un pied dans la cheminée. Le Lapin appelle Patrice, puis le lézard Jacques, qu’Alice renvoie en l’air d’un coup de pied. On lui jette des cailloux, qui deviennent des gâteaux : elle en mange et rapetisse. Elle fuit dans un bois, joue prudemment avec un jeune chien énorme et aperçoit une chenille bleue sur un champignon.",
+   "citation": "Il m’arrive toujours quelque chose d’intéressant"
+  },
+  {
+   "titre": "Chapitre V — Conseils d’une chenille",
+   "resume": "La Chenille fume un houka et interroge Alice d’un ton sévère sur son identité. Alice avoue qu’elle a changé plusieurs fois depuis le matin. Elle récite un poème sur le père Guillaume, vieillard acrobate, mais tout est de travers. Avant de partir, la Chenille lui révèle le pouvoir du champignon. Le premier morceau colle le menton d’Alice à son pied, le second allonge son cou au-dessus des arbres. Un pigeon qui couve la traite de serpent. En grignotant tantôt l’un, tantôt l’autre morceau, elle retrouve sa grandeur naturelle, puis se réduit à neuf pouces devant une maison.",
+   "citation": "Un côté vous fera grandir, et l’autre vous fera rapetisser."
+  },
+  {
+   "titre": "Chapitre VI — Porc et poivre",
+   "resume": "Un laquais à tête de poisson remet à un laquais à tête de grenouille une invitation de la Reine pour la Duchesse. Alice entre dans une cuisine enfumée où tous éternuent, sauf la cuisinière et le Chat. La cuisinière bombarde la Duchesse de casseroles ; la Duchesse chante une berceuse brutale et jette le bébé à Alice. L’enfant grogne et devient un porc, qu’Alice laisse trotter vers le bois. Perché sur une branche, le Chat lui indique le Chapelier et le Lièvre, affirme que tous sont fous et s’efface en finissant par sa grimace.",
+   "citation": "j’ai souvent vu un chat sans grimace, mais une grimace sans chat, je n’ai jamais de ma vie rien vu de si drôle."
+  },
+  {
+   "titre": "Chapitre VII — Un thé de fous",
+   "resume": "Le Lièvre, le Chapelier et le Loir endormi sont serrés au coin d’une grande table. Ils offrent du vin qui n’existe pas, posent une énigme dont ils ignorent la réponse et soignent une montre au beurre. Le Chapelier explique qu’il s’est querellé avec le Temps et qu’il est désormais toujours six heures, donc l’heure du thé. Le Loir commence l’histoire de trois sœurs au fond d’un puits de mélasse. Traitée de petite sotte, Alice s’en va. Une porte dans un arbre la ramène à la salle ; elle entre enfin dans le jardin.",
+   "citation": "C’est le thé le plus ridicule auquel j’aie assisté de ma vie !"
+  },
+  {
+   "titre": "Chapitre VIII — Le croquet de la Reine",
+   "resume": "Trois jardiniers en forme de cartes peignent des roses blanches en rouge pour cacher leur erreur. La Reine de Cœur les condamne ; Alice les cache dans un pot à fleurs. Commence une partie de croquet avec des hérissons, des flamants et des soldats courbés en arches, où personne n’attend son tour. Le Chat apparaît dans l’air, réduit à sa tête, et refuse de baiser la main du Roi. Le bourreau, le Roi et la Reine se disputent : peut-on décapiter une tête sans corps ? Quand on amène la Duchesse, le Chat a disparu.",
+   "citation": "Ils aiment terriblement à couper la tête aux gens ici."
+  },
+  {
+   "titre": "Chapitre IX — Histoire de la Fausse-Tortue",
+   "resume": "La Duchesse, devenue aimable, prend le bras d’Alice et tire une morale de chaque phrase, jusqu’à l’arrivée de la Reine, qui la chasse. Les joueurs sont tous condamnés, puis graciés à voix basse par le Roi. La Reine confie Alice au Griffon, qui assure qu’on n’exécute jamais personne. Il la mène à la Fausse-Tortue, assise sur un récif et noyée de sanglots. Celle-ci raconte son école au fond de la mer, dont les matières sont des mots déformés et dont les heures diminuent chaque jour.",
+   "citation": "Il y a une morale à tout, si seulement on pouvait la trouver."
+  },
+  {
+   "titre": "Chapitre X — Le quadrille de homards",
+   "resume": "Le Griffon et la Fausse-Tortue décrivent une danse où l’on jette les homards à la mer, puis la dansent autour d’Alice en lui marchant sur les pieds. Ils parlent des merlans, qu’Alice a surtout vus dans une assiette. Elle raconte ses aventures et doit réciter un poème, qui parle malgré elle d’un homard trop bouilli. La Fausse-Tortue chante une chanson à la gloire de la soupe à la tortue. Un cri annonce le procès ; le Griffon entraîne Alice en courant.",
+   "citation": "il est inutile de parler de la journée d’hier, car j’étais une personne tout à fait différente alors."
+  },
+  {
+   "titre": "Chapitre XI — Qui a volé les tartes ?",
+   "resume": "Le Valet de Cœur comparaît, enchaîné, devant le Roi, qui porte sa couronne par-dessus sa perruque de juge. Les douze jurés notent leur nom de peur de l’oublier. Le Lapin Blanc lit l’accusation : le Valet a pris les tartes de la Reine. Le Chapelier, terrifié, mord dans sa tasse et ne sait rien dire d’utile. Deux cochons d’Inde qui applaudissent finissent dans un sac. La cuisinière affirme que les tartes sont faites de poivre. Alice s’aperçoit qu’elle grandit de nouveau. Le Lapin appelle le témoin suivant : c’est elle.",
+   "citation": "La Reine de Cœur fit des tartes, Un beau jour de printemps"
+  },
+  {
+   "titre": "Chapitre XII — Déposition d’Alice",
+   "resume": "En se levant, Alice renverse le banc des jurés. Elle dit ne rien savoir ; le Roi trouve cela très important, puis peu important. Il invente une règle qui expulse les personnes trop grandes, et Alice la conteste. Un poème sans signature sert de preuve contre le Valet, bien qu’il n’ait aucun sens. La Reine veut l’arrêt avant la délibération. Alice traite la cour de paquet de cartes : les cartes s’envolent et elle se réveille près de sa sœur. Celle-ci rêve à son tour et imagine Alice adulte.",
+   "citation": "Vous n’êtes qu’un paquet de cartes !"
+  }
+ ],
+ "personnages_intro": "Les personnages portent ici les noms de la traduction de l’édition Promet, qui diffèrent parfois des noms usuels : le Chat du Cheshire y est un Grimaçon, le Lièvre de Mars s’appelle simplement le Lièvre. À part Alice et sa sœur, ils appartiennent tous au rêve.",
+ "personnages": [
+  {
+   "nom": "Alice",
+   "role": "héroïne, petite fille curieuse et bien élevée",
+   "description": "Alice est une enfant qui s’ennuie vite, aime les images et se parle volontiers à elle-même : le narrateur dit que « cette étrange enfant aimait beaucoup à faire deux personnages ». Elle suit le Lapin par curiosité, sans réfléchir au retour. Elle a reçu une bonne éducation, fait la révérence en tombant et tient à montrer son savoir, même quand il est faux. Le pays souterrain la bouscule : elle change de taille, oublie ses leçons, se fait contredire par tous. Au début, elle pleure ou s’excuse ; peu à peu, elle répond, puis désobéit. Au chapitre VIII, elle réplique à la Reine avec un courage qui la surprend. Au procès, elle refuse de se taire. Son bon sens d’enfant sert de mesure à la folie des autres. Ce trajet, de la docilité à la révolte, la mène au réveil.",
+   "citation": "Je sais bien ce que j’étais en me levant ce matin, mais je crois avoir changé plusieurs fois depuis.",
+   "citation_source": "chapitre V"
+  },
+  {
+   "nom": "Le Lapin Blanc",
+   "role": "guide involontaire d’Alice, héraut du tribunal",
+   "description": "C’est lui qui déclenche l’aventure. Il a des yeux roses, un gousset, une montre, plus tard des gants et un éventail : un animal habillé en monsieur pressé. Il vit dans la peur d’être en retard et dans celle des puissants, la Duchesse puis la Reine. Devant ses inférieurs, il change de ton : il houspille celle qu’il prend pour sa bonne Marianne et traite Patrice d’imbécile. Alice le retrouve dans le cortège royal, souriant à tout ce qu’on dit, puis au procès, où il sonne de la trompette et souffle au Roi ce qu’il doit dire. Sa plaque de cuivre porte le nom de Jean Lapin. Il représente les adultes affairés, soumis à l’heure et au rang.",
+   "citation": "Par ma moustache et mes oreilles, comme il se fait tard !",
+   "citation_source": "chapitre I"
+  },
+  {
+   "nom": "Le Chat (Grimaçon, ou Chat du Cheshire)",
+   "role": "chat de la Duchesse, qui apparaît et disparaît à volonté",
+   "description": "La traduction de l’édition l’appelle Grimaçon ; on le connaît surtout sous le nom de Chat du Cheshire. Alice le voit d’abord sur l’âtre, chez la Duchesse, la bouche « fendue d’une oreille à l’autre ». Dans le bois, il lui parle depuis une branche. Il est l’un des rares êtres à écouter Alice et à répondre à ses questions, mais avec une logique qui ne l’aide pas. Il déclare que tout le monde est fou, lui compris, et le démontre en se comparant au chien. Il s’efface en laissant sa grimace derrière lui. Au croquet, réduit à une tête sans corps, il rend l’exécution impossible et ridiculise le Roi, la Reine et le bourreau. Alice le présente comme un ami.",
+   "citation": "Je suis fou, vous êtes folle.",
+   "citation_source": "chapitre VI"
+  },
+  {
+   "nom": "Le Chapelier (Chapelier fou)",
+   "role": "convive du thé, premier témoin au procès",
+   "description": "Connu sous le nom de Chapelier fou, il est simplement nommé le Chapelier dans cette traduction. Il ouvre la conversation par une remarque impolie sur les cheveux d’Alice, puis pose une énigme dont il ignore la réponse. Il parle du Temps comme d’une personne avec qui il s’est disputé après un concert chez la Reine de Cœur, qui voulait lui couper la tête. Depuis, il est toujours six heures. Il corrige volontiers les phrases des autres et traite Alice de petite sotte. Au tribunal, son assurance s’effondre : il arrive avec sa tasse et sa tartine, mord dans la porcelaine et perd ses souliers en tremblant. Il incarne à la fois la logique poussée à l’absurde et la peur devant le pouvoir.",
+   "citation": "On ne gaspille pas quelqu’un.",
+   "citation_source": "chapitre VII"
+  },
+  {
+   "nom": "Le Lièvre (Lièvre de Mars)",
+   "role": "hôte du thé, compagnon du Chapelier",
+   "description": "Souvent appelé Lièvre de Mars dans d’autres versions, il habite une maison au toit de fourrure, avec des cheminées en forme d’oreilles. C’est chez lui qu’a lieu le thé. Il propose du vin à Alice alors qu’il n’y en a pas, puis lui reproche de s’être assise sans invitation. Il a graissé la montre du Chapelier avec du beurre et ne sait que répéter que ce beurre était excellent. Le Chapelier situe leur querelle avec le Temps un peu avant que le Lièvre devienne fou. Au procès, il contredit la date donnée par son ami, puis nie tout ce qu’on va lui attribuer avant même de l’avoir entendu.",
+   "citation": "C’était tout ce qu’il y avait de plus fin en beurre.",
+   "citation_source": "chapitre VII"
+  },
+  {
+   "nom": "Le Loir",
+   "role": "troisième convive du thé, toujours endormi",
+   "description": "Le Lièvre et le Chapelier s’accoudent sur lui comme sur un coussin. Il dort, se réveille quand on le pince ou qu’on lui verse du thé sur le nez, et prétend avoir tout entendu. Il raconte l’histoire de trois petites sœurs, Elsie, Lacie et Tillie, qui vivaient au fond d’un puits de mélasse. Quand Alice l’interrompt, il boude. À la fin du thé, les deux autres tentent de l’enfoncer dans la théière. Il réapparaît au tribunal, où il reproche à Alice de grandir trop vite, puis lance d’une voix endormie que les tartes sont en mélasse, ce qui met la Reine en fureur.",
+   "citation": "Vous n’avez pas le droit de grandir ici",
+   "citation_source": "chapitre XI"
+  },
+  {
+   "nom": "La Reine de Cœur",
+   "role": "souveraine colérique du jardin",
+   "description": "Figure de jeu de cartes, elle règne par une seule phrase, qu’elle lance contre les jardiniers, les joueurs, le Chat, la Duchesse et Alice : elle veut faire couper des têtes. Le narrateur note qu’elle « n’avait qu’une seule manière de trancher les difficultés, petites ou grandes ». Tous tremblent devant elle, même son mari. Pourtant ses ordres restent sans effet : les jardiniers sont cachés, le Roi gracie les condamnés et le Griffon affirme qu’on n’exécute personne. Au procès, elle réclame l’arrêt avant la délibération. Quand Alice lui tient tête, personne ne bouge pour lui obéir. Elle montre un pouvoir arbitraire, bruyant et creux, qui ne tient que par la peur.",
+   "citation": "Qu’on lui coupe la tête !",
+   "citation_source": "chapitre VIII"
+  },
+  {
+   "nom": "Le Roi de Cœur",
+   "role": "mari de la Reine, juge au procès",
+   "description": "Plus doux que sa femme, il lui rappelle timidement qu’Alice n’est qu’une enfant et gracie à voix basse tous les condamnés. Il n’en est pas moins ridicule. Vexé par le Chat, il se cache derrière Alice et demande à la Reine de le faire enlever. Juge au procès du Valet, il porte sa couronne sur sa perruque, veut faire délibérer les jurés avant d’avoir entendu un témoin, confond l’important et le peu important. Il invente la règle Quarante-deux pour chasser Alice et la dit très ancienne. Il interprète le poème anonyme comme une preuve et se fâche quand personne ne rit de son calembour.",
+   "citation": "Commencez par le commencement",
+   "citation_source": "chapitre XII"
+  },
+  {
+   "nom": "Le Valet de Cœur",
+   "role": "accusé du vol des tartes",
+   "description": "Il apparaît d’abord dans le cortège, portant la couronne sur un coussin de velours. Quand la Reine l’interroge, il salue et sourit pour toute réponse, ce qui lui vaut d’être traité d’idiot ; c’est lui qui retourne les jardiniers du bout du pied. Au chapitre XI, il comparaît enchaîné, accusé d’avoir volé les tartes. Il ne parle presque pas : il fait remarquer que rien ne prouve qu’il ait écrit la lettre et qu’elle n’est pas signée. Le Roi retourne aussitôt l’argument contre lui. Le lecteur ne saura jamais s’il est coupable, car le rêve s’arrête avant le verdict. Les tartes sont d’ailleurs sur la table.",
+   "citation": "ce n’est pas moi qui ai écrit cette lettre, et on ne peut pas prouver que ce soit moi",
+   "citation_source": "chapitre XII"
+  },
+  {
+   "nom": "La Duchesse",
+   "role": "maîtresse du Chat et de la cuisine au poivre",
+   "description": "Elle a deux visages. Dans sa cuisine du chapitre VI, elle est brutale : elle secoue son bébé en chantant qu’il faut le battre quand il éternue, puis le lance à Alice comme un paquet. Condamnée à mort pour avoir donné des soufflets à la Reine et sortie de prison à cause du Chat, elle devient au chapitre IX d’une amabilité collante. Elle enfonce son menton pointu dans l’épaule d’Alice et tire de chaque remarque une morale sans rapport avec elle. Alice suppose que le poivre la rendait méchante. À travers elle, Carroll se moque des livres pour enfants qui veulent toujours finir par une leçon.",
+   "citation": "Si chacun s’occupait de ses affaires",
+   "citation_source": "chapitre VI"
+  },
+  {
+   "nom": "La cuisinière de la Duchesse",
+   "role": "maniaque du poivre, deuxième témoin au procès",
+   "description": "Elle remue la soupe dans un grand chaudron et met du poivre partout. Sans un mot, elle jette à la tête de la Duchesse et du bébé la pelle, les pincettes, des casseroles, des assiettes et des plats, puis reprend son travail. Elle est, avec le Chat, la seule à ne pas éternuer. Au procès, on la reconnaît avant même de la voir, parce que toute la salle éternue. Elle refuse de déposer, puis déclare que les tartes sont faites surtout de poivre. Elle profite du désordre causé par le Loir pour disparaître.",
+   "citation": "De poivre principalement !",
+   "citation_source": "chapitre XI"
+  },
+  {
+   "nom": "Le bébé de la Duchesse",
+   "role": "nourrisson changé en porc",
+   "description": "Ce nourrisson éternue et hurle sans arrêt au milieu des casseroles. Alice l’emporte pour le sauver, car elle craint qu’on ne le tue. Dans ses bras, son nez se retrousse, ses yeux rapetissent, ses sanglots deviennent des grognements. Alice le gronde comme on gronde un enfant mal élevé, puis doit admettre que c’est un porc et le laisse partir vers le bois. Elle en est soulagée et pense à d’autres enfants qui feraient d’assez jolis porcs. L’épisode retourne la métamorphose des contes : ici, personne n’est puni et personne ne redevient humain.",
+   "citation": "Si tu vas te changer en porc",
+   "citation_source": "chapitre VI, Alice au bébé"
+  },
+  {
+   "nom": "La Chenille",
+   "role": "conseillère hautaine, assise sur un champignon",
+   "description": "Bleue, haute de trois pouces, elle fume un houka les bras croisés. Elle parle peu, d’une voix endormie, et contredit tout ce que dit Alice. Sa première question porte sur l’identité, et Alice ne sait pas y répondre. Elle ne trouve rien d’étrange aux transformations, ce qui se comprend : elle deviendra chrysalide puis papillon. Elle fait réciter à Alice le poème du père Guillaume et juge le résultat faux d’un bout à l’autre. Sous ses airs méprisants, elle est la seule à donner une aide réelle : elle révèle les deux côtés du champignon, grâce auxquels Alice pourra enfin choisir sa taille.",
+   "citation": "Qui êtes-vous ?",
+   "citation_source": "chapitre V"
+  },
+  {
+   "nom": "Le Pigeon",
+   "role": "oiseau qui prend Alice pour un serpent",
+   "description": "Il couve ses œufs au sommet de l’arbre le plus haut et n’a pas dormi depuis trois semaines, tant il guette les serpents. Quand la tête d’Alice surgit au bout d’un cou interminable, il la frappe de ses ailes. Son raisonnement est rigoureux et faux : les serpents mangent des œufs, les petites filles aussi, donc les petites filles sont une espèce de serpent. Alice, qui hésite à dire qui elle est après tant de changements, en reste muette. Le Pigeon ajoute à la question de la Chenille une menace : être prise pour ce qu’elle n’est pas.",
+   "citation": "elles sont une espèce de serpent",
+   "citation_source": "chapitre V"
+  },
+  {
+   "nom": "La Souris",
+   "role": "première créature rencontrée dans la mare",
+   "description": "Elle nage près d’Alice dans la mare aux larmes. Alice lui parle en italien et prononce, sans y penser, le mot chat. La Souris tremble de colère, puis accepte de raconter pourquoi elle hait les chats et les chiens. Sur la rive, elle a de l’autorité : elle fait asseoir tout le monde et récite un passage d’histoire qu’elle croit propre à sécher l’assemblée. Son récit, qui met en scène Canichon et une justice réduite à un seul juge, est imprimé en forme de queue. Persuadée qu’Alice se moque d’elle, elle s’en va sans finir.",
+   "citation": "Mon histoire sera longue et traînante.",
+   "citation_source": "chapitre III"
+  },
+  {
+   "nom": "Le Dodo",
+   "role": "organisateur de la course cocasse",
+   "description": "Cet oiseau parle avec emphase et propose l’ajournement de la séance comme dans une assemblée, ce qui lui vaut les moqueries de l’Aiglon. Il invente la course où chacun part et s’arrête quand il veut, déclare tout le monde gagnant après avoir longuement réfléchi, un doigt sur le front, et désigne Alice pour fournir les prix. Il lui remet solennellement le dé qu’elle vient de sortir de sa propre poche. On reconnaît en lui une caricature des orateurs et des cérémonies officielles. Autour de lui se tiennent un canard, un lory et un aiglon.",
+   "citation": "La meilleure manière de l’expliquer",
+   "citation_source": "chapitre III"
+  },
+  {
+   "nom": "Jacques le lézard",
+   "role": "domestique du Lapin, puis juré",
+   "description": "Petit animal à la voix faible et flûtée, Jacques reçoit toutes les corvées. Au chapitre IV, on l’oblige à descendre par la cheminée de la maison du Lapin ; Alice, coincée à l’intérieur, le renvoie en l’air d’un coup de pied. Des cochons d’Inde le raniment. Au procès, il fait partie des douze jurés. Alice lui enlève son crayon qui grince et il écrit avec son doigt, sans laisser de trace. Elle le replace un moment la tête en bas, puis la Reine lui lance un encrier. Il est la victime silencieuse de l’histoire.",
+   "citation": "je suis parti en l’air comme une fusée",
+   "citation_source": "chapitre IV"
+  },
+  {
+   "nom": "Le Griffon",
+   "role": "guide d’Alice vers la Fausse-Tortue",
+   "description": "Animal fabuleux que la Reine tire de sa sieste, il conduit Alice auprès de la Fausse-Tortue et répète sans cesse la même invitation à venir. Il ricane dans le dos de la Reine et assure que les exécutions n’ont jamais lieu ; de même, il juge imaginaire le chagrin de la Fausse-Tortue. Il a suivi à l’école les cours d’un vieux crabe, professeur de langues mortes. Il danse le quadrille de homards avec entrain, traite Alice de niaise quand elle ignore un mot inventé et l’entraîne au procès, où il lui explique ce que font les jurés.",
+   "citation": "C’est une idée qu’elle se fait ; jamais on n’exécute personne, vous comprenez.",
+   "citation_source": "chapitre IX"
+  },
+  {
+   "nom": "La Fausse-Tortue",
+   "role": "créature mélancolique, ancienne élève de la mer",
+   "description": "Son nom vient d’une recette : elle est, selon la Reine, ce dont on fait la soupe à la Fausse-Tortue. D’autres traductions l’appellent Simili-Tortue. Assise sur un récif, elle pleure presque sans arrêt et raconte qu’elle était autrefois une vraie tortue. Ses souvenirs d’école sont une suite de calembours sur les matières scolaires. Elle enseigne à Alice le quadrille de homards, puis chante avec des sanglots l’éloge de la soupe dont elle est l’ingrédient. Elle est comique par l’excès de sa tristesse, et sa nostalgie de l’enfance annonce le ton de la dernière page.",
+   "citation": "j’étais une vraie Tortue",
+   "citation_source": "chapitre IX"
+  },
+  {
+   "nom": "Les jardiniers Deux, Cinq et Sept",
+   "role": "cartes à jouer qui peignent les roses",
+   "description": "Longs et plats, les mains et les pieds aux coins, ces trois cartes ont planté par erreur un rosier blanc à la place d’un rosier rouge. Ils repeignent les fleurs en se rejetant la faute, car ils risquent leur tête. À l’arrivée de la Reine, ils se jettent à plat ventre, et leur dos est semblable à celui de toutes les cartes du paquet. Alice les cache dans un pot à fleurs et les soldats renoncent à les chercher. Leur travail absurde montre ce que la peur fait faire : on maquille le réel au lieu d’avouer une erreur.",
+   "citation": "Si la Reine s’en apercevait nous aurions tous la tête tranchée",
+   "citation_source": "chapitre VIII, Deux"
+  },
+  {
+   "nom": "La sœur d’Alice",
+   "role": "grande sœur, présente au début et à la fin",
+   "description": "Elle encadre le récit. Au premier chapitre, elle lit un livre qui ennuie Alice ; au dernier, elle la réveille et écarte les feuilles mortes de son visage. Elle écoute le récit du rêve, embrasse sa sœur et l’envoie prendre le thé. Restée seule au soleil couchant, elle voit à son tour défiler les créatures du pays des merveilles. Mais elle sait qu’il lui suffirait d’ouvrir les yeux pour retrouver la ferme, les moutons et le petit berger. C’est par son regard d’aînée que le livre s’achève : elle imagine Alice adulte, gardant le cœur de son enfance.",
+   "citation": "Quel long somme vous venez de faire !",
+   "citation_source": "chapitre XII"
+  },
+  {
+   "nom": "Dinah",
+   "role": "chatte d’Alice, restée à la maison",
+   "description": "Dinah n’apparaît jamais, mais Alice pense à elle dès sa chute et en parle à presque tous ceux qu’elle rencontre au début. Elle la trouve douce, gentille et très habile à attraper souris et oiseaux, ce qui terrifie la Souris, puis l’assemblée du chapitre III. Alice finit par s’en servir comme d’une menace contre le Lapin et ses amis. Dinah représente la maison et l’affection perdue. Elle rappelle aussi que, dans le monde ordinaire, Alice est du côté des plus forts, alors qu’ici elle a parfois la taille d’une souris.",
+   "citation": "pourtant c’est la meilleure chatte du monde !",
+   "citation_source": "chapitre III, Alice"
+  }
+ ],
+ "analyse_intro": "Alice au pays des merveilles est un conte sans fée ni leçon : tout y repose sur des transformations, des raisonnements et des jeux de mots. Les citations viennent de la traduction de l’édition, qui remplace les parodies anglaises par des parodies françaises.",
+ "themes": [
+  {
+   "titre": "Pourquoi Alice change-t-elle sans cesse de taille ?",
+   "texte": [
+    "Alice change de taille une bonne dizaine de fois. Une bouteille la réduit à dix pouces au chapitre I, un gâteau la fait dépasser neuf pieds au chapitre II, l’éventail la fait presque disparaître, une autre bouteille la coince dans la maison du Lapin. Dans l’épisode du champignon, son menton touche son pied, puis son cou dépasse les arbres. Chaque fois, elle est trop grande pour passer ou trop petite pour atteindre ce qu’elle veut : la clef d’or reste sur la table quand la porte devient accessible.",
+    "On y lit souvent une image de la croissance. L’enfant est toujours trop petite pour certaines choses et trop grande pour d’autres, et son corps change sans lui demander son avis. Alice le dit à la Chenille : « Grandir et rapetisser si souvent en un seul jour, cela embrouille un peu les idées. » Coincée chez le Lapin, elle joue elle-même sur le mot grande et se demande si elle ne vieillira plus, ce qui aurait un inconvénient : « toujours des leçons à apprendre ».",
+    "La taille finit par devenir une affaire de maîtrise. Grâce au champignon, Alice choisit sa grandeur : neuf pouces devant la maison de la Duchesse, deux pieds pour entrer dans le jardin. Au procès, elle grandit sans rien manger, à mesure qu’elle prend de l’assurance. Quand elle retrouve « toute sa grandeur naturelle », elle n’a plus peur de personne."
+   ],
+   "citations": [
+    "Grandir et rapetisser si souvent en un seul jour, cela embrouille un peu les idées.",
+    "Je ne suis jamais sûre de ce que je vais devenir d’une minute à l’autre."
+   ],
+   "citations_refs": [
+    "chapitre V, Alice",
+    "chapitre V, Alice"
+   ]
+  },
+  {
+   "titre": "Pourquoi Alice ne sait-elle plus qui elle est ?",
+   "texte": [
+    "Dès le chapitre II, Alice se demande si on ne l’a pas changée pendant la nuit. Elle cherche une preuve dans ce qu’elle sait : la table de multiplication, les capitales, la fable de Maître Corbeau. Tout sort de travers. Elle en conclut qu’elle est devenue Mabel, une camarade ignorante, et décide de rester au fond du trou tant qu’on ne lui aura pas dit qui elle est. L’idée est drôle, mais elle pose une vraie question : si le corps et la mémoire changent, que reste-t-il de moi ?",
+    "Les habitants du pays reprennent cette question en l’aggravant. Le Lapin la prend pour Marianne, sa bonne. La Chenille demande deux fois « Qui êtes-vous ? ». Le Pigeon voit en elle un serpent, et elle répond d’une voix mal assurée « je suis une petite fille ». Chacun la définit à partir de ce qu’il craint ou de ce qu’il attend, jamais à partir d’elle.",
+    "Les réponses d’Alice évoluent pourtant. Devant la Reine, au chapitre VIII, elle donne son nom sans hésiter. Au chapitre X, elle dit au Griffon qu’elle était la veille « une personne tout à fait différente » : elle ne s’en plaint plus, elle le constate. L’identité, dans ce livre, n’est pas une chose fixe qu’on retrouve, c’est une histoire qu’on raconte."
+   ],
+   "citations": [
+    "Dites-moi d’abord qui je suis, et, s’il me plaît d’être cette personne-là, j’irai vous trouver",
+    "je ne suis plus moi-même."
+   ],
+   "citations_refs": [
+    "chapitre II, Alice",
+    "chapitre V, Alice"
+   ]
+  },
+  {
+   "titre": "Que signifie la folie au pays des merveilles ?",
+   "texte": [
+    "Le Chat pose la règle au chapitre VI : « tout le monde est fou ici ». Il ne s’excepte pas, et n’excepte pas Alice. Sa démonstration a la forme d’un raisonnement : un chien n’est pas fou, il grogne quand il se fâche et remue la queue quand il est content ; le Chat fait l’inverse ; donc il est fou. La conclusion découle bien des prémisses, mais la première est arbitraire : pourquoi le chien serait-il la norme ?",
+    "La folie des personnages n’est donc pas du désordre pur. Elle consiste à suivre une règle jusqu’au bout, même quand elle ne convient pas. Le Chapelier et le Lièvre changent de place parce qu’il est toujours l’heure du thé. Le bourreau refuse de couper une tête sans corps, ce qui est raisonnable, et le Roi répond que tout ce qui a une tête peut être décapité, ce qui l’est presque autant. Le comique naît de la rencontre entre une logique impeccable et une situation impossible.",
+    "Alice sert de témoin. Elle trouve le laquais idiot et le thé ridicule, mais elle s’adapte : au chapitre VI, elle annonce tranquillement que le bébé est devenu un porc. Le Chat a peut-être raison de lui dire que sa présence suffit à prouver sa folie, puisque ce monde est le sien : c’est elle qui le rêve."
+   ],
+   "citations": [
+    "Vous ne pouvez pas vous en défendre, tout le monde est fou ici.",
+    "Or, moi, je grogne quand je suis content, et je remue la queue quand je me fâche. Donc je suis fou."
+   ],
+   "citations_refs": [
+    "chapitre VI, le Chat",
+    "chapitre VI, le Chat"
+   ]
+  },
+  {
+   "titre": "Comment Lewis Carroll joue-t-il avec les mots et la logique ?",
+   "texte": [
+    "Carroll est l’un des maîtres du nonsense, un comique qui garde une grammaire et une logique correctes mais les applique à des absurdités. Alice le remarque chez le Chapelier : sa phrase n’a aucun sens, et « cependant la phrase était parfaitement correcte ». Dans la discussion du thé, dire ce qu’on pense et penser ce qu’on dit deviennent deux choses distinctes, et les trois convives le prouvent par des exemples inversés.",
+    "Beaucoup de malentendus viennent de mots pris dans un autre sens. La Souris annonce une histoire longue et traînante, et Alice voit sa queue ; la véracité de la Souris devient des vers à citer. L’école de la Fausse-Tortue est faite de matières déformées : « A Luire et à Médire » cache lire et écrire, « le Larcin et la Grève » cache le latin et le grec, « Feindre à l’huître » cache peindre à l’huile. Les leçons portent leur nom parce qu’on les laisse là peu à peu.",
+    "Ces calembours sont ceux du traducteur. La note placée en tête du livre le dit : l’auteur le remercie d’avoir trouvé en français des équivalents et d’avoir remplacé des parodies de poèmes anglais. Le lecteur français reconnaît ainsi une fable de La Fontaine, une ronde enfantine ou l’air de Ah ! vous dirai-je, maman."
+   ],
+   "citations": [
+    "C’est pour cela qu’on les appelle leçons",
+    "M’avez-vous dit porc, ou porte ?"
+   ],
+   "citations_refs": [
+    "chapitre IX, le Griffon",
+    "chapitre VI, le Chat"
+   ]
+  },
+  {
+   "titre": "Que dit le livre du temps qui passe ?",
+   "texte": [
+    "Le récit commence par une montre et un retard. Le Lapin Blanc court, craint la colère de la Duchesse, vit dans l’urgence des adultes. Alice, elle, n’a rien à faire : elle s’ennuie. C’est ce contraste qui la met en mouvement, car elle n’a jamais vu de lapin muni d’un gousset. Suivre le Lapin, c’est quitter le temps réglé par les leçons et le thé.",
+    "Chez le Chapelier, l’heure est devenue une personne. Il faut ménager le Temps, on peut lui parler à voix basse, il peut faire avancer l’aiguille jusqu’au dîner. Mais il se vexe : accusé de l’avoir tué en chantant, le Chapelier est condamné à une heure unique, six heures, l’heure du thé. La montre du Chapelier indique le jour du mois et non l’heure, ce qui est logique là où l’heure ne change plus. L’expression tuer le temps est prise au pied de la lettre, et la Reine en fait un crime.",
+    "La fin répond à cette immobilité. Le réveil d’Alice est suivi d’un rappel : « il se fait tard », dit sa sœur, presque les mots du Lapin. Puis la grande sœur imagine Alice adulte. Le temps a repris sa marche, et le souvenir du rêve devient ce qui peut lui résister : raconter l’histoire à d’autres enfants, c’est retrouver « les heureux jours d’été »."
+   ],
+   "citations": [
+    "Si vous connaissiez le Temps aussi bien que moi",
+    "il est toujours l’heure du thé, et nous n’avons pas le temps de laver la vaisselle dans l’intervalle."
+   ],
+   "citations_refs": [
+    "chapitre VII, le Chapelier",
+    "chapitre VII, le Chapelier"
+   ]
+  },
+  {
+   "titre": "Quelle est la morale d’Alice au pays des merveilles ?",
+   "texte": [
+    "Le conte n’énonce aucune morale, et il se moque de ceux qui en cherchent. C’est la fonction de la Duchesse au chapitre IX. Elle affirme qu’il y en a une à tout, puis en tire de n’importe quoi : les flamants et la moutarde mordent tous deux, donc qui se ressemble s’assemble. Une de ses maximes est si embrouillée qu’Alice demande à l’avoir par écrit. Alice suggère d’ailleurs la réponse la plus simple : « Peut-être n’y en a-t-il pas ».",
+    "Dès le chapitre I, Carroll parodie les histoires édifiantes. Alice vérifie que la bouteille ne porte pas le mot Poison, car elle a lu des contes où des enfants sont brûlés ou dévorés pour avoir oublié des conseils. Elle suit la règle à la lettre, boit, et la prudence apprise ne la protège de rien. Au chapitre II, les fables et les poèmes qu’on fait réciter aux enfants sortent déformés : le Corbeau fait son nid au lieu de perdre un fromage.",
+    "On peut tout de même tirer du parcours d’Alice une leçon que le livre ne formule pas. Elle apprend à distinguer la politesse de l’obéissance, à demander des raisons, à dire que quelque chose n’a pas de sens. La dernière page propose une autre valeur : conserver « le cœur simple et aimant » de l’enfance en devenant adulte."
+   ],
+   "citations": [
+    "Il y a une morale à tout, si seulement on pouvait la trouver.",
+    "Comme elle aime à trouver des morales partout !"
+   ],
+   "citations_refs": [
+    "chapitre IX, la Duchesse",
+    "chapitre IX, Alice"
+   ]
+  },
+  {
+   "titre": "Comment le conte critique-t-il le pouvoir et la justice ?",
+   "texte": [
+    "La Reine de Cœur gouverne par la menace. Au croquet, elle ordonne une exécution environ une fois par minute, si bien qu’Alice s’étonne qu’il reste des vivants. La cour s’incline, sourit, ramène tout à la peur. Les règles du jeu n’existent plus, puisque les arches se promènent et que chacun joue en même temps. Le Griffon révèle pourtant que « jamais on n’exécute personne » : ce pouvoir est un bruit que tout le monde feint de prendre au sérieux.",
+    "Le procès étend la satire à la justice. Les jurés écrivent leur nom pour ne pas l’oublier et additionnent des dates pour les convertir en francs et centimes. Le témoin est menacé de mort s’il a peur. Un papier non signé devient une preuve justement parce qu’il n’est pas signé. Le Roi invente une loi pour expulser Alice et la déclare la plus ancienne du livre ; elle répond avec une logique d’enfant : « Alors elle devrait porter le numéro Un. »",
+    "La Reine renverse enfin l’ordre du droit en demandant « l’arrêt d’abord ». C’est à ce moment qu’Alice se révolte. Il lui suffit de nommer ce qu’elle voit, un paquet de cartes, pour que l’autorité s’effondre. Carroll ne propose pas de réforme ; il montre qu’un pouvoir absurde dépend de ceux qui acceptent d’y croire."
+   ],
+   "citations": [
+    "Ces gens-là ne sont, après tout, qu’un paquet de cartes. Pourquoi en aurais-je peur ?",
+    "Alors elle devrait porter le numéro Un."
+   ],
+   "citations_refs": [
+    "chapitre VIII, Alice",
+    "chapitre XII, Alice"
+   ]
+  },
+  {
+   "titre": "Alice a-t-elle seulement rêvé ?",
+   "texte": [
+    "Oui, le texte est net : Alice se retrouve sur le gazon et sa sœur lui parle d’un long somme. Des indices préparaient ce réveil. La chaleur l’endort dès le deuxième paragraphe ; pendant la chute, « le sommeil commença à gagner Alice ». Les décors changent sans transition, la salle aux portes disparaît puis revient dans un tronc d’arbre, et les questions restent sans réponse, comme dans un songe.",
+    "Le rêve se nourrit du réel. Les cartes qui tombent sur Alice deviennent des feuilles mortes. Dans la dernière page, la grande sœur fait la liste des correspondances : le bruit des tasses sera « le tintement des clochettes au cou des moutons », les cris de la Reine la voix d’un petit berger, les sanglots de la Fausse-Tortue le beuglement des bestiaux. Le merveilleux naît d’une cour de ferme entendue les yeux fermés.",
+    "Cette fin n’annule pas l’histoire. La sœur, qui est grande, rêve à son tour, à demi consciente, et sait qu’il lui suffirait d’ouvrir les yeux pour retrouver « une triste réalité ». Elle prévoit qu’Alice transmettra ce songe à d’autres enfants. Le poème placé au début du volume annonçait déjà ce passage du récit oral au souvenir : une barque, trois auditrices impatientes, un conteur fatigué, et une guirlande de fleurs offerte à Alice."
+   ],
+   "citations": [
+    "Certes, c’est un bien drôle de rêve ; mais maintenant courez à la maison prendre le thé ; il se fait tard.",
+    "quel rêve merveilleux elle venait de faire."
+   ],
+   "citations_refs": [
+    "chapitre XII, la sœur d’Alice",
+    "chapitre XII, narrateur"
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "texte": "La belle avance, […] qu’un livre sans images, sans causeries !",
+   "chapitre": "Chapitre I, Alice",
+   "contexte": "Alice jette un œil sur le livre de sa sœur et s’ennuie. Cette remarque, la première du roman, vaut comme un programme : Carroll offre justement un livre illustré et rempli de dialogues, écrit du point de vue d’une enfant."
+  },
+  {
+   "texte": "Ah ! j’arriverai trop tard !",
+   "chapitre": "Chapitre I, le Lapin Blanc",
+   "contexte": "C’est la première parole du Lapin Blanc. Alice ne s’étonne pas de l’entendre parler ; c’est la montre qui l’intrigue. La hâte du Lapin l’arrache à son ennui et lance toute l’aventure."
+  },
+  {
+   "texte": "De plus très-curieux en plus très-curieux !",
+   "chapitre": "Chapitre II, Alice",
+   "contexte": "Alice s’allonge comme un télescope et la surprise lui fait perdre sa grammaire, comme le note le narrateur. La faute est volontaire : la langue se déforme en même temps que le corps."
+  },
+  {
+   "texte": "Mais si je ne suis pas la même, qui suis-je donc, je vous prie ? Voilà l’embarras.",
+   "chapitre": "Chapitre II, Alice",
+   "contexte": "Seule dans la salle, Alice compare la petite fille du matin et celle qu’elle est devenue. La question de l’identité, posée ici sur un ton de conversation polie, reviendra avec la Chenille et le Pigeon."
+  },
+  {
+   "texte": "Tout le monde a gagné, et tout le monde aura un prix.",
+   "chapitre": "Chapitre III, le Dodo",
+   "contexte": "Après une longue réflexion, le Dodo proclame le résultat d’une course sans règle ni arrivée. La phrase ridiculise les concours et les remises de prix : Alice devra fournir elle-même les récompenses, puis recevra son propre dé."
+  },
+  {
+   "texte": "Autrefois, quand je lisais des contes de fées, je m’imaginais que rien de tout cela ne pouvait être, et maintenant me voilà en pleine féerie.",
+   "chapitre": "Chapitre IV, Alice",
+   "contexte": "Coincée dans la maison du Lapin, Alice réfléchit à sa propre histoire. Elle ajoute qu’on devrait en faire un livre : le roman s’amuse à parler de lui-même."
+  },
+  {
+   "texte": "Je——je le sais à peine moi-même quant à présent.",
+   "chapitre": "Chapitre V, Alice",
+   "contexte": "Alice répond à la Chenille, qui vient de lui demander qui elle est. L’hésitation marquée par le tiret montre une enfant troublée par ses métamorphoses. La question la plus simple devient la plus difficile."
+  },
+  {
+   "texte": "Alors peu importe de quel côté vous irez",
+   "chapitre": "Chapitre VI, le Chat",
+   "contexte": "Alice demande son chemin sans savoir où elle veut aller. Le Chat en tire la conséquence exacte : sans but, toutes les directions se valent. La réponse est à la fois inutile et irréfutable."
+  },
+  {
+   "texte": "Vous ne pouvez pas vous en défendre, tout le monde est fou ici. Je suis fou, vous êtes folle.",
+   "chapitre": "Chapitre VI, le Chat",
+   "contexte": "Alice vient de dire qu’elle ne veut pas fréquenter des fous. Le Chat donne la loi du pays et y inclut son interlocutrice. C’est la phrase la plus connue sur la folie dans le livre."
+  },
+  {
+   "texte": "Certes, […] j’ai souvent vu un chat sans grimace, mais une grimace sans chat, je n’ai jamais de ma vie rien vu de si drôle.",
+   "chapitre": "Chapitre VI, Alice",
+   "contexte": "Le Chat vient de s’effacer en commençant par la queue. Alice retourne la formule, et la grammaire crée une chose impossible : une grimace qui existe sans visage pour la porter."
+  },
+  {
+   "texte": "On ne gaspille pas quelqu’un.",
+   "chapitre": "Chapitre VII, le Chapelier",
+   "contexte": "Alice reproche au Chapelier de gaspiller le temps avec une énigme sans réponse. Il prend le mot au sérieux et fait du Temps une personne. Toute la suite de la conversation sort de ce changement de sens."
+  },
+  {
+   "texte": "Et, depuis lors, […] le Temps ne veut rien faire de ce que je lui demande. Il est toujours six heures maintenant.",
+   "chapitre": "Chapitre VII, le Chapelier",
+   "contexte": "Le Chapelier explique avec tristesse pourquoi le thé ne finit jamais. Fâché d’avoir été tué en chanson, le Temps l’a puni en s’arrêtant. Sous la plaisanterie se glisse l’image d’une vie bloquée."
+  },
+  {
+   "texte": "Qu’on lui coupe la tête !",
+   "chapitre": "Chapitre VIII, la Reine de Cœur",
+   "contexte": "La Reine crie cet ordre contre Alice, qui a refusé de répondre à sa question. Elle le répétera contre presque tout le monde. La formule perd sa force à mesure qu’elle revient, car aucune exécution n’est montrée."
+  },
+  {
+   "texte": "Un chat peut bien regarder un roi",
+   "chapitre": "Chapitre VIII, Alice",
+   "contexte": "Le Roi s’est plaint d’être regardé par le Chat. Alice répond par une sorte de proverbe qu’elle dit avoir lu. Elle défend, avec un air innocent, le droit de l’inférieur à lever les yeux sur le puissant."
+  },
+  {
+   "texte": "Soyez ce que vous voulez paraître",
+   "chapitre": "Chapitre IX, la Duchesse",
+   "contexte": "La Duchesse tire cette morale d’une discussion sur la moutarde. La maxime est sensée, mais elle la reformule aussitôt en une phrase interminable que personne ne peut suivre : le sens se perd dans la leçon."
+  },
+  {
+   "texte": "Commencez par le commencement, […] et continuez jusqu’à ce que vous arriviez à la fin ; là, vous vous arrêterez.",
+   "chapitre": "Chapitre XII, le Roi de Cœur",
+   "contexte": "Le Lapin Blanc demande par où commencer la lecture du poème. Le Roi répond avec gravité par une évidence. La solennité du ton rend le conseil comique et ridiculise le juge."
+  },
+  {
+   "texte": "Vous n’êtes qu’un paquet de cartes !",
+   "chapitre": "Chapitre XII, Alice",
+   "contexte": "Menacée de mort, Alice nomme ce qu’elle voit. L’exclamation fait tomber le décor, met fin au pouvoir de la Reine et déclenche le réveil. Elle avait eu cette pensée au chapitre VIII, sans oser la dire tout haut."
+  }
+ ],
+ "explications": [
+  {
+   "slug": "incipit",
+   "titre": "L’incipit : la chute dans le terrier (chapitre I)",
+   "extrait": "ALICE, assise auprès de sa sœur sur le gazon, commençait à s’ennuyer de rester là à ne rien faire ; une ou deux fois elle avait jeté les yeux sur le livre que lisait sa sœur ; mais quoi ! pas d’images, pas de dialogues ! “La belle avance,” pensait Alice, “qu’un livre sans images, sans causeries !”.\nElle s’était mise à réfléchir, (tant bien que mal, car la chaleur du jour l’endormait et la rendait lourde,) se demandant si le plaisir de faire une couronne de marguerites valait bien la peine de se lever et de cueillir les fleurs, quand tout à coup un lapin blanc aux yeux roses passa près d’elle.\nIl n’y avait rien là de bien étonnant, et Alice ne trouva même pas très-extraordinaire d’entendre parler le Lapin qui se disait : “Ah ! j’arriverai trop tard !”\n(En y songeant après, il lui sembla bien qu’elle aurait dû s’en étonner, mais sur le moment cela lui avait paru tout naturel.)\nCependant, quand le Lapin vint à tirer une montre de son gousset, la regarda, puis se prit à courir de plus belle, Alice sauta sur ses pieds, frappée de cette idée que jamais elle n’avait vu de lapin avec un gousset et une montre.\nEntraînée par la curiosité elle s’élança sur ses traces à travers le champ, et arriva tout juste à temps pour le voir disparaître dans un large trou au pied d’une haie.\nUn instant après, Alice était à la poursuite du Lapin dans le terrier, sans songer comment elle en sortirait.\nPendant un bout de chemin le trou allait tout droit comme un tunnel, puis tout à coup il plongeait perpendiculairement d’une façon si brusque qu’Alice se sentit tomber comme dans un puits d’une grande profondeur, avant même d’avoir pensé à se retenir.\nDe deux choses l’une, ou le puits était vraiment bien profond, ou elle tombait bien doucement ; car elle eut tout le loisir, dans sa chute, de regarder autour d’elle et de se demander avec étonnement ce qu’elle allait devenir.\nD’abord elle regarda dans le fond du trou pour savoir où elle allait ; mais il y faisait bien trop sombre pour y rien voir.\nEnsuite elle porta les yeux sur les parois du puits, et s’aperçut qu’elles étaient garnies d’armoires et d’étagères ; çà et là, elle vit pendues à des clous des cartes géographiques et des images.\nEn passant elle prit sur un rayon un pot de confiture portant cette étiquette, “MARMELADE D’ORANGES.”\nMais, à son grand regret, le pot était vide : elle n’osait le laisser tomber dans la crainte de tuer quelqu’un ; aussi s’arrangea-t-elle de manière à le déposer en passant dans une des armoires.\n“Certes,” dit Alice, “après une chute pareille je ne me moquerai pas mal de dégringoler l’escalier !\nComme ils vont me trouver brave chez nous !\nJe tomberais du haut des toits que je ne ferais pas entendre une plainte.”\n(Ce qui était bien probable.)",
+   "situation": "Ce passage ouvre le roman, après le poème qui dédie le récit à Alice. On y voit une petite fille s’ennuyer près de sa sœur, suivre un lapin blanc et commencer une chute interminable. L’extrait s’arrête pendant la chute, avant l’arrivée dans la salle aux portes fermées.",
+   "problematique": "Comment Lewis Carroll fait-il passer son héroïne, et le lecteur avec elle, d’un après-midi ordinaire à un monde merveilleux sans marquer de rupture ?",
+   "mouvements": [
+    {
+     "titre": "L’ennui et l’apparition du Lapin",
+     "lignes": "l. 1 à 4",
+     "analyse": [
+      "Le récit commence sans formule de conte. Pas de royaume ni d’époque lointaine : Alice est « assise auprès de sa sœur sur le gazon », dans un cadre familier. L’imparfait « commençait à s’ennuyer » installe une durée vide, renforcée par le double infinitif de « rester là à ne rien faire ». Le premier trait de l’héroïne est donc un manque, et c’est ce manque qui appelle l’aventure. Le livre de la sœur déçoit Alice : « pas d’images, pas de dialogues ». La tournure négative répétée fait entendre sa voix d’enfant dans celle du narrateur, avant même qu’elle parle. Sa première phrase au discours direct juge la littérature sérieuse et annonce, par contraste, le livre que nous lisons.",
+      "La ligne 2 est longue et sinueuse, coupée par une parenthèse : « la chaleur du jour l’endormait et la rendait lourde ». Ce détail, donné en passant, prépare la révélation finale du rêve. L’enjeu de sa réflexion est minuscule, faire ou non « une couronne de marguerites ». C’est au bout de cette phrase traînante que surgit l’événement, avec « tout à coup » et le passé simple « passa ». Le lapin est d’abord un animal possible, blanc « aux yeux roses », désigné par un article indéfini.",
+      "À la ligne 3, le merveilleux entre par la petite porte. Le narrateur nie l’étonnement au lieu de le créer : « Il n’y avait rien là de bien étonnant ». Le lapin reçoit une majuscule et la parole, et la négation « même pas très-extraordinaire » souligne avec humour ce qui devrait frapper. La parenthèse de la ligne 4 ajoute un regard rétrospectif : Alice « aurait dû s’en étonner », mais tout lui semblait « naturel ». C’est exactement la logique du rêve, où l’on accepte sur le moment ce qu’on trouve absurde ensuite."
+     ]
+    },
+    {
+     "titre": "La curiosité et la poursuite",
+     "lignes": "l. 5 à 8",
+     "analyse": [
+      "Le connecteur « Cependant » relance le récit. Ce qui surprend Alice n’est pas la parole du Lapin, mais ses accessoires : « une montre de son gousset ». L’ordre des étonnements est comique, car elle s’arrête au détail vestimentaire. Trois verbes au passé simple se suivent pour l’animal, puis Alice « sauta sur ses pieds » : la vivacité du geste s’oppose à la lourdeur du début. La montre fait aussi entrer dans le champ le monde des adultes, avec ses horaires et ses retards.",
+      "La cause de l’action est donnée en tête de la ligne 6 : « Entraînée par la curiosité ». Le participe passé présente Alice comme emportée par une force. La traduction presse le mouvement avec « s’élança » et « tout juste à temps ». Dans les contes moraux, la curiosité est un défaut que l’on punit. Ici, le narrateur ne blâme rien, il signale seulement l’imprudence : Alice suit le Lapin « sans songer comment elle en sortirait ». Cette remarque, isolée en un bref paragraphe, crée une attente chez le lecteur.",
+      "La ligne 8 organise l’entrée dans l’autre monde en deux temps. Le trou va d’abord « tout droit comme un tunnel », comparaison moderne et rassurante, puis il « plongeait perpendiculairement ». Le second « tout à coup » du texte répond au premier : le lapin et le vide surgissent de la même façon. Alice « se sentit tomber », avec un verbe de perception qui nous place dans son corps. La comparaison avec « un puits d’une grande profondeur » reste vague, et le passage d’un monde à l’autre se fait sans formule magique, par une simple perte d’équilibre."
+     ]
+    },
+    {
+     "titre": "Une chute au ralenti",
+     "lignes": "l. 9 à 17",
+     "analyse": [
+      "La chute devrait être brève et terrible ; Carroll la rend lente et confortable. La ligne 9 l’explique par un faux raisonnement, « De deux choses l’une », qui met sur le même plan une hypothèse vraisemblable et une hypothèse impossible. L’expression « tout le loisir » appartient au vocabulaire de la promenade. Les adverbes « D’abord », « Ensuite » et la locution « En passant » ordonnent la description comme une visite. Alice regarde vers le bas, trop sombre, puis vers les parois.",
+      "Le décor mêle le puits et la maison : « armoires », « étagères », « cartes géographiques », « images », pot de confiture. Ces objets viennent du monde quotidien d’une enfant, chambre, école et cuisine. Les images qui manquaient au livre de la sœur se trouvent maintenant sur les murs. Mais la promesse est trompeuse : l’étiquette annonce de la marmelade, et « le pot était vide ». C’est la première déception d’une longue série, car les mots, dans ce pays, ne correspondent pas aux choses. Alice garde pourtant ses bonnes manières et range le pot, « dans la crainte de tuer quelqu’un » : la politesse survit à la pesanteur.",
+      "Les dernières lignes donnent la parole à Alice, et son commentaire est déplacé. Elle ne pense pas au danger, mais à l’effet qu’elle fera « chez nous », dans l’escalier. Le conditionnel « Je tomberais du haut des toits » pousse la vantardise jusqu’à l’hyperbole. Le narrateur la prend au mot entre parenthèses : « Ce qui était bien probable ». L’humour noir est discret, car celui qui tombe d’un toit ne se plaint plus en effet. Le lecteur comprend ce que l’enfant n’a pas compris, et ce double niveau de lecture sera celui de tout le livre."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la proposition subordonnée dans « frappée de cette idée que jamais elle n’avait vu de lapin avec un gousset et une montre » (l. 5).",
+    "Réponse : la subordonnée est « que jamais elle n’avait vu de lapin avec un gousset et une montre ». Elle est introduite par la conjonction de subordination que, qui n’a pas de fonction dans la subordonnée. Il s’agit donc d’une complétive, et non d’une relative : on ne peut pas remplacer que par laquelle. Elle précise le contenu du nom idée, dont elle est le complément. Son verbe est au plus-que-parfait de l’indicatif, car le fait est antérieur au saut d’Alice. La négation associe ne et l’adverbe jamais, placé en tête de la proposition pour le mettre en relief."
+   ],
+   "conclusion": [
+    "Carroll supprime la frontière entre le réel et le merveilleux. Un ennui d’été, une parenthèse sur la chaleur, un lapin en retard, et l’héroïne tombe sans s’inquiéter. L’incipit présente aussi une enfant curieuse, polie et un peu vaniteuse, et installe un narrateur complice qui sourit de son personnage. Le contrat de lecture est clair : il faudra accepter l’impossible, à condition de le regarder avec précision."
+   ],
+   "ouverture": [
+    "On peut comparer ce début au dernier chapitre. Alice y est de nouveau sur le gazon, près de sa sœur, et des feuilles mortes ont remplacé les cartes. Le livre se referme là où il s’est ouvert. On peut aussi le rapprocher du Petit Chaperon rouge de Perrault, où une fillette s’attarde elle aussi en chemin, mais finit dévorée."
+   ]
+  },
+  {
+   "slug": "le-the-chez-les-fous",
+   "titre": "Un thé de fous : la querelle avec le Temps (chapitre VII)",
+   "extrait": "“Avez-vous deviné l’énigme ?” dit le Chapelier, se tournant de nouveau vers Alice.\n“Non, j’y renonce,” répondit Alice ; “quelle est la réponse ?”\n“Je n’en ai pas la moindre idée,” dit le Chapelier.\n“Ni moi non plus,” dit le Lièvre.\nAlice soupira d’ennui. “Il me semble que vous pourriez mieux employer le temps,” dit-elle, “et ne pas le gaspiller à proposer des énigmes qui n’ont point de réponses.”\n“Si vous connaissiez le Temps aussi bien que moi,” dit le Chapelier, “vous ne parleriez pas de le gaspiller. On ne gaspille pas quelqu’un.”\n“Je ne vous comprends pas,” dit Alice.\n“Je le crois bien,” répondit le Chapelier, en secouant la tête avec mépris ; “je parie que vous n’avez jamais parlé au Temps.”\n“Cela se peut bien,” répliqua prudemment Alice, “mais je l’ai souvent mal employé.”\n“Ah ! voilà donc pourquoi ! Il n’aime pas cela,” dit le Chapelier. “Mais si seulement vous saviez le ménager, il ferait de la pendule tout ce que vous voudriez. Par exemple, supposons qu’il soit neuf heures du matin, l’heure de vos leçons, vous n’auriez qu’à dire tout bas un petit mot au Temps, et l’aiguille partirait en un clin d’œil pour marquer une heure et demie, l’heure du dîner.”\n(“Je le voudrais bien,” dit tout bas le Lièvre.)\n“Cela serait très-agréable, certainement,” dit Alice d’un air pensif ; “mais alors—— je n’aurais pas encore faim, comprenez donc.”\n“Peut-être pas d’abord,” dit le Chapelier ; “mais vous pourriez retenir l’aiguille à une heure et demie aussi longtemps que vous voudriez.”\n“Est-ce comme cela que vous faites, vous ?” demanda Alice.\nLe Chapelier secoua tristement la tête.\n“Hélas ! non,” répondit-il, “nous nous sommes querellés au mois de mars dernier, un peu avant qu’il devînt fou.” (Il montrait le Lièvre du bout de sa cuiller.) C’était à un grand concert donné par la Reine de Cœur, et j’eus à chanter :\n“Ah ! vous dirai-je, ma sœur,\nCe qui cause ma douleur !”\n“Vous connaissez peut-être cette chanson ?”\n“J’ai entendu chanter quelque chose comme ça,” dit Alice.\n“Vous savez la suite,” dit le Chapelier ; et il continua :\n“C’est que j’avais des dragées,\nEt que je les ai mangées.”\nIci le Loir se secoua et se mit à chanter, tout en dormant : “Et que je les ai mangées, mangées, mangées, mangées, mangées,” si longtemps, qu’il fallût le pincer pour le faire taire.\n“Eh bien, j’avais à peine fini le premier couplet,” dit le Chapelier, “que la Reine hurla : ‘Ah ! c’est comme ça que vous tuez le temps ! Qu’on lui coupe la tête !’”\n“Quelle cruauté !” s’écria Alice.\n“Et, depuis lors,” continua le Chapelier avec tristesse, “le Temps ne veut rien faire de ce que je lui demande. Il est toujours six heures maintenant.”\nUne brillante idée traversa l’esprit d’Alice. “Est-ce pour cela qu’il y a tant de tasses à thé ici ?” demanda-t-elle.\n“Oui, c’est cela,” dit le Chapelier avec un soupir ; “il est toujours l’heure du thé, et nous n’avons pas le temps de laver la vaisselle dans l’intervalle.”",
+   "situation": "Alice s’est assise sans invitation à la table du Lièvre, du Chapelier et du Loir. Le Chapelier lui a demandé pourquoi une pie ressemble à un pupitre, puis la conversation a dévié. L’extrait commence quand il revient à cette énigme et s’achève sur l’explication du thé perpétuel.",
+   "problematique": "Comment un simple jeu sur le mot temps transforme-t-il une conversation impolie en une fable absurde sur l’heure arrêtée ?",
+   "mouvements": [
+    {
+     "titre": "Une énigme sans réponse",
+     "lignes": "l. 1 à 5",
+     "analyse": [
+      "Le dialogue commence comme un jeu de société. Le Chapelier demande à Alice si elle a trouvé, elle avoue poliment son échec et renvoie la question : « quelle est la réponse ? » Tout lecteur attend une solution. Or le Chapelier répond : « Je n’en ai pas la moindre idée », et le Lièvre renchérit par un « Ni moi non plus » aussi tranquille. La brièveté des répliques accentue la chute. La règle implicite d’une devinette, celui qui la pose en connaît la solution, vient d’être rompue sans que personne s’en excuse.",
+      "La réaction d’Alice est celle d’une enfant raisonnable qui a retenu les reproches des adultes. Elle « soupira d’ennui », le même ennui qu’au premier chapitre. Sa leçon est adoucie par « Il me semble que » et par le conditionnel « pourriez », mais le verbe gaspiller est sévère. Elle parle du temps comme on en parle partout, avec une minuscule : une matière qu’on emploie bien ou mal. L’expression est banale, c’est ce qui la rend dangereuse au pays des merveilles, où les images usées redeviennent vraies."
+     ]
+    },
+    {
+     "titre": "Le Temps devient une personne",
+     "lignes": "l. 6 à 14",
+     "analyse": [
+      "La ligne 6 fait basculer la scène. Le Chapelier reprend le mot d’Alice et lui donne une majuscule : « Si vous connaissiez le Temps aussi bien que moi ». Le verbe connaître suppose une relation entre personnes. La formule « On ne gaspille pas quelqu’un » a la netteté d’une maxime et corrige Alice comme une faute de grammaire. Elle repose sur une personnification, ou plutôt sur le refus de traiter le temps comme une chose. Alice ne suit plus, et sa phrase « Je ne vous comprends pas » est la plus sensée du passage.",
+      "Le Chapelier prend alors l’avantage. Il répond « avec mépris », parie qu’elle n’a jamais « parlé au Temps » et tourne contre elle sa réponse prudente. Elle croit s’en tirer en avouant qu’elle l’a mal employé ; il en fait la preuve d’une offense : « Il n’aime pas cela ». L’exemple qui suit est un argument de vendeur, adressé à une écolière. Le Temps, bien traité, ferait sauter « l’heure de vos leçons » pour arriver à « l’heure du dîner ». Les conditionnels « n’auriez qu’à dire » et « partirait » ouvrent un monde où l’on négocie avec l’horloge, et le « petit mot » dit tout bas ressemble à un secret entre amis.",
+      "L’aparté du Lièvre, entre parenthèses, montre que la tentation est partagée. Alice, elle, garde les pieds sur terre : « je n’aurais pas encore faim ». L’objection est pratique et juste, car avancer la pendule ne change pas l’estomac. Elle distingue l’heure de la durée vécue. Le Chapelier contourne la difficulté en proposant de « retenir l’aiguille », sans voir qu’il décrit déjà son malheur. La question d’Alice, « Est-ce comme cela que vous faites, vous ? », est naïve ; elle touche pourtant le point sensible et prépare l’aveu."
+     ]
+    },
+    {
+     "titre": "La querelle et l’heure arrêtée",
+     "lignes": "l. 15 à 29",
+     "analyse": [
+      "Le ton change avec l’adverbe « tristement ». Le Chapelier raconte une brouille, « nous nous sommes querellés », comme on parlerait d’un ancien ami. Les précisions réalistes, « au mois de mars dernier », un concert, une cuiller pointée vers le Lièvre, donnent du sérieux à une histoire impossible. La chanson est une parodie : la traduction part de l’air connu Ah ! vous dirai-je, maman et l’achève sur une gourmandise, « Et que je les ai mangées ». Le Loir s’en empare en dormant et répète le dernier mot jusqu’à ce qu’on le pince. Le langage tourne à vide, comme l’heure va tourner sur place.",
+      "L’accusation de la Reine repose sur une seconde expression prise à la lettre : « c’est comme ça que vous tuez le temps ! » Tuer le temps, c’est s’occuper sans but ; c’est aussi, pour qui chante mal, massacrer la mesure. Au pays des merveilles, c’est un meurtre, et la sentence tombe aussitôt : « Qu’on lui coupe la tête ! » Rapportée ici par sa victime, la formule de la Reine précède l’entrée en scène du personnage, au chapitre suivant. L’exclamation d’Alice, « Quelle cruauté ! », est la seule réaction humaine de la scène.",
+      "La punition vient du Temps lui-même, qui « ne veut rien faire ». La phrase la plus simple du passage est la plus grave : « Il est toujours six heures maintenant. » L’adverbe « toujours » et le présent figent l’action. Alice, qui raisonne bien, tire la conséquence matérielle, les tasses accumulées. Le Chapelier confirme « avec un soupir » : comme c’est sans cesse l’heure du thé, ils n’ont « pas le temps » de laver la vaisselle. L’ironie est complète, car ceux qui possèdent une heure sans fin manquent de temps. Le goûter, plaisir d’enfant, est devenu une peine perpétuelle."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez l’expression de la condition dans la réplique du Chapelier à la ligne 6, « Si vous connaissiez le Temps aussi bien que moi », suivie de « vous ne parleriez pas de le gaspiller ».",
+    "Réponse : la phrase est complexe. La subordonnée circonstancielle de condition est introduite par la conjonction si et son verbe, connaissiez, est à l’imparfait de l’indicatif. La principale a pour verbe parleriez, au conditionnel présent. Cette association exprime ici l’irréel du présent : le Chapelier considère qu’Alice ne connaît pas le Temps. L’imparfait n’a donc pas de valeur de passé. La subordonnée contient en outre une comparaison, « aussi bien que moi », dont le verbe est sous-entendu. La condition sert de reproche : elle place celui qui parle au-dessus de celle qu’il corrige."
+   ],
+   "conclusion": [
+    "La scène repose sur deux expressions courantes, gaspiller le temps et tuer le temps, que le Chapelier refuse d’entendre au sens figuré. De ce malentendu sort un récit complet, avec un ami vexé, un procès et un châtiment. Le comique tient à la rigueur du raisonnement, et la tristesse du Chapelier donne à la plaisanterie une ombre inattendue."
+   ],
+   "ouverture": [
+    "Le Lapin Blanc court après l’heure, le Chapelier en est prisonnier : les deux personnages forment un couple opposé. On peut rapprocher ce thé immobile d’En attendant Godot de Beckett, où deux hommes occupent par des mots un temps qui n’avance pas. Le théâtre de l’absurde retrouvera, au vingtième siècle, ce mélange de rire et de vide."
+   ]
+  },
+  {
+   "slug": "le-chat-du-cheshire",
+   "titre": "Le Chat du Cheshire : tout le monde est fou ici (chapitre VI)",
+   "extrait": "Le Chat grimaça en apercevant Alice.\nElle trouva qu’il avait l’air bon enfant, et cependant il avait de très-longues griffes et une grande rangée de dents ; aussi comprit-elle qu’il fallait le traiter avec respect.\n“Grimaçon !” commença-t-elle un peu timidement, ne sachant pas du tout si cette familiarité lui serait agréable ; toutefois il ne fit qu’allonger sa grimace.\n“Allons, il est content jusqu’à présent,” pensa Alice, et elle continua : “Dites-moi, je vous prie, de quel côté faut-il me diriger ?”\n“Cela dépend beaucoup de l’endroit où vous voulez aller,” dit le Chat.\n“Cela m’est assez indifférent,” dit Alice.\n“Alors peu importe de quel côté vous irez,” dit le Chat.\n“Pourvu que j’arrive quelque part,” ajouta Alice en explication.\n“Cela ne peut manquer, pourvu que vous marchiez assez longtemps.”\nAlice comprit que cela était incontestable ; elle essaya donc d’une autre question : “Quels sont les gens qui demeurent par ici ?”\n“De ce côté-ci,” dit le Chat, décrivant un cercle avec sa patte droite, “demeure un chapelier ; de ce côté-là,” faisant de même avec sa patte gauche, “demeure un lièvre. Allez voir celui que vous voudrez, tous deux sont fous.”\n“Mais je ne veux pas fréquenter des fous,” fit observer Alice.\n“Vous ne pouvez pas vous en défendre, tout le monde est fou ici. Je suis fou, vous êtes folle.”\n“Comment savez-vous que je suis folle ?” dit Alice.\n“Vous devez l’être,” dit le Chat, “sans cela vous ne seriez pas venue ici.”",
+   "situation": "Alice vient de quitter la cuisine de la Duchesse et de laisser partir le bébé changé en porc. Elle découvre sur une branche le Chat, que la traduction nomme Grimaçon et que l’on connaît sous le nom de Chat du Cheshire. Elle lui demande son chemin, et il lui parle des habitants du pays.",
+   "problematique": "Comment une demande de renseignements devient-elle une leçon de logique, puis une définition de la folie ?",
+   "mouvements": [
+    {
+     "titre": "Une approche prudente",
+     "lignes": "l. 1 à 4",
+     "analyse": [
+      "Le Chat est défini par un seul verbe, « grimaça ». On ne sait si cette grimace est un sourire ou une menace, et la ligne 2 entretient le doute. L’animal a « l’air bon enfant », mais la concession « et cependant » introduit « de très-longues griffes et une grande rangée de dents ». Alice en déduit une règle de conduite, « le traiter avec respect » : sa politesse vient moins de l’éducation que de la prudence. Ce n’est pas la bonté du Chat qui compte, c’est sa mâchoire.",
+      "Elle choisit de l’appeler par son nom, « Grimaçon ! », puis s’inquiète de cette « familiarité ». Le narrateur suit ses pensées pas à pas, avec le participe « ne sachant pas du tout » et la pensée rapportée au discours direct. Le Chat répond sans parler : il « ne fit qu’allonger sa grimace ». La tournure restrictive montre que le visage de l’animal est une énigme qu’il faut interpréter. Alice décide qu’il est content, sans preuve. La question arrive enfin, entourée de précautions : « Dites-moi, je vous prie ». Elle demande « de quel côté », comme à un passant dans la rue."
+     ]
+    },
+    {
+     "titre": "La logique du chemin",
+     "lignes": "l. 5 à 9",
+     "analyse": [
+      "La première réponse du Chat est irréprochable : « Cela dépend beaucoup de l’endroit où vous voulez aller ». Il ne refuse pas de répondre, il réclame l’information qui manque. Or Alice n’en a pas. En disant que cela lui est « assez indifférent », elle emploie une formule de politesse, mais le Chat la reçoit comme une donnée exacte. Il en tire la conséquence par le connecteur « Alors » : « peu importe de quel côté vous irez ». L’échange a la forme d’une démonstration, avec une question, une donnée et une conclusion.",
+      "Alice essaie de se rattraper avec une subordonnée laissée en suspens, « Pourvu que j’arrive quelque part ». Le narrateur précise qu’elle l’ajoute « en explication », alors que la phrase n’explique rien. Le Chat reprend la même conjonction et la retourne : cela ne peut manquer, « pourvu que vous marchiez assez longtemps ». La reprise des mots de l’autre est l’arme habituelle des habitants du pays. Le conseil est vrai et ne sert à rien, puisqu’on arrive toujours quelque part en marchant.",
+      "Cette suite de répliques très courtes, dont la dernière n’a même plus de verbe de parole, donne au passage un rythme de comédie. Elle dit aussi quelque chose de la situation d’Alice. Depuis le début, elle avance sans plan, attirée par un lapin ou un jardin. Le Chat ne se moque pas d’elle, il lui montre que la question du chemin en cache une autre : que veut-elle ? Dans un livre où tant de personnages donnent des ordres, celui-ci laisse Alice devant son propre choix."
+     ]
+    },
+    {
+     "titre": "La folie pour tous",
+     "lignes": "l. 10 à 15",
+     "analyse": [
+      "Alice reconnaît que la réponse est « incontestable » et change de sujet. Le Chat indique alors deux directions, avec un geste de chaque patte : « demeure un chapelier », « demeure un lièvre ». La symétrie des phrases laisse croire à un choix. Elle est annulée aussitôt : « tous deux sont fous ». Le conseil « Allez voir celui que vous voudrez » devient ironique, puisque les deux routes mènent au même endroit. Le chapitre suivant le confirmera, car Alice trouvera les deux personnages à la même table.",
+      "La protestation d’Alice est celle d’une petite fille bien élevée : elle ne veut pas « fréquenter des fous ». Le verbe fréquenter relève des bonnes mœurs. Le Chat élargit le cercle en trois temps, du général au particulier : « tout le monde est fou ici. Je suis fou, vous êtes folle. » La phrase juxtapose deux affirmations identiques où seul le pronom change. La folie n’est plus un défaut qui sépare quelques malades des gens normaux, elle est la loi commune, et Alice en fait partie. L’adverbe « ici » est essentiel : la folie dépend du lieu.",
+      "Alice demande une preuve, « Comment savez-vous que je suis folle ? », et reçoit un raisonnement circulaire. Elle doit l’être, « sans cela vous ne seriez pas venue ici ». Le fait d’être présente suffit à démontrer ce qu’il faut prouver. Le verbe devoir exprime une déduction, non une obligation. On peut sourire du sophisme, mais il contient une vérité que la fin révélera : ce pays est le rêve d’Alice, et les fous qui l’habitent sortent de son imagination. Le Chat, qui parle depuis une branche, est aussi le seul à voir la scène d’en haut."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : quelle est la nature et la fonction de la proposition « pourvu que vous marchiez assez longtemps » (l. 9) ? Justifiez le mode du verbe.",
+    "Réponse : c’est une proposition subordonnée conjonctive, introduite par la locution conjonctive pourvu que. Elle dépend de la principale « Cela ne peut manquer » et y joue le rôle de complément circonstanciel de condition. Le verbe marchiez est au présent du subjonctif, mode exigé par cette locution, parce que l’action est présentée comme une condition à remplir et non comme un fait. La forme est identique à celle de l’imparfait de l’indicatif ; pour la reconnaître, on remplace le verbe par être : pourvu que vous soyez patiente."
+   ],
+   "conclusion": [
+    "Le Chat ne donne à Alice ni direction utile ni réconfort, mais il est le premier à lui expliquer les règles du pays. Ses réponses sont justes et ne mènent nulle part. En incluant Alice parmi les fous, il efface la distance qui la protégeait. L’extrait montre que le nonsense de Carroll n’est pas une absence de sens, c’est une logique trop parfaite."
+   ],
+   "ouverture": [
+    "Le raisonnement continue juste après, quand le Chat prouve sa propre folie en se comparant à un chien, puis s’efface en laissant sa grimace. On peut penser au Neveu de Rameau de Diderot, où un personnage jugé fou dit des vérités que le philosophe peine à réfuter. Dans les deux dialogues, l’interlocuteur raisonnable est mis en difficulté."
+   ]
+  },
+  {
+   "slug": "le-reveil-d-alice",
+   "titre": "La fin du procès et le réveil d’Alice (chapitre XII)",
+   "extrait": "“Non, non,” dit la Reine, “l’arrêt d’abord, on délibérera après.”\n“Cela n’a pas de bon sens !” dit tout haut Alice. “Quelle idée de vouloir prononcer l’arrêt d’abord !”\n“Taisez-vous,” dit la Reine, devenant pourpre de colère.\n“Je ne me tairai pas,” dit Alice.\n“Qu’on lui coupe la tête !” hurla la Reine de toutes ses forces.\nPersonne ne bougea.\n“On se moque bien de vous,” dit Alice (elle avait alors atteint toute sa grandeur naturelle). “Vous n’êtes qu’un paquet de cartes !”\nLà-dessus tout le paquet sauta en l’air et retomba en tourbillonnant sur elle ; Alice poussa un petit cri, moitié de peur, moitié de colère, et essaya de les repousser ; elle se trouva étendue sur le gazon, la tête sur les genoux de sa sœur, qui écartait doucement de sa figure les feuilles mortes tombées en voltigeant du haut des arbres.\n“Réveillez-vous, chère Alice !” lui dit sa sœur. “Quel long somme vous venez de faire !”\n“Oh ! j’ai fait un si drôle de rêve,” dit Alice ; et elle raconta à sa sœur, autant qu’elle put s’en souvenir, toutes les étranges aventures que vous venez de lire ; et, quand elle eut fini son récit, sa sœur lui dit en l’embrassant : “Certes, c’est un bien drôle de rêve ; mais maintenant courez à la maison prendre le thé ; il se fait tard.”\nAlice se leva donc et s’éloigna en courant, pensant le long du chemin, et avec raison, quel rêve merveilleux elle venait de faire.",
+   "situation": "Au procès du Valet de Cœur, le Roi vient de demander, pour la vingtième fois environ, au jury de délibérer. Alice, appelée comme témoin, a grandi pendant l’audience et ne craint plus d’interrompre la cour. L’extrait va de l’ordre de la Reine au retour d’Alice vers la maison.",
+   "problematique": "Comment la révolte d’Alice contre une justice absurde provoque-t-elle à la fois la chute du pouvoir et la fin du rêve ?",
+   "mouvements": [
+    {
+     "titre": "Le refus de se taire",
+     "lignes": "l. 1 à 4",
+     "analyse": [
+      "La Reine ouvre le passage par une double négation, « Non, non », et par un ordre qui renverse la justice : « l’arrêt d’abord, on délibérera après ». L’adverbe « d’abord » et l’adverbe « après » sont échangés par rapport à l’usage. La phrase est courte et sans verbe dans sa première partie, comme un slogan. Tout le procès se résume là : la décision est prise, l’examen des faits n’est qu’une formalité. Le lecteur l’avait compris depuis la lettre sans signature, Alice le dit.",
+      "Sa réponse est prononcée « tout haut ». La précision compte, car Alice a souvent pensé ses critiques sans les exprimer. « Cela n’a pas de bon sens ! » oppose à la loi de la Reine une autorité différente, celle de la raison. La seconde phrase, exclamative, reprend les mots de la Reine, « l’arrêt d’abord », pour en montrer l’absurdité. Alice fait à son tour ce que les habitants du pays lui font depuis le début : elle retourne la parole de l’adversaire.",
+      "L’affrontement se resserre ensuite. À l’impératif « Taisez-vous » répond le futur « Je ne me tairai pas ». Le même verbe passe d’une bouche à l’autre, et le futur exprime une résolution ferme. La couleur « pourpre de colère », déjà vue au chapitre VIII, trahit l’impuissance de la Reine : elle rougit parce qu’elle n’a plus d’argument. Une petite fille polie, qui s’excusait devant une souris, tient désormais tête à une souveraine."
+     ]
+    },
+    {
+     "titre": "L’effondrement des cartes",
+     "lignes": "l. 5 à 8",
+     "analyse": [
+      "La Reine recourt à sa seule arme : « Qu’on lui coupe la tête ! » Le verbe « hurla » et le complément « de toutes ses forces » soulignent l’excès. La ligne 6 lui répond par trois mots : « Personne ne bougea. » Le contraste de longueur et de volume est saisissant. Le pouvoir de la Reine tenait à l’obéissance des autres ; dès qu’ils restent immobiles, il n’en reste qu’un cri. Le narrateur n’explique pas cette immobilité, il la constate au passé simple.",
+      "Alice tire la conclusion : « On se moque bien de vous ». Entre parenthèses, on apprend qu’elle a retrouvé « toute sa grandeur naturelle ». La taille et l’assurance vont ensemble, et la grandeur a ici un sens physique et moral. Puis vient la phrase décisive, « Vous n’êtes qu’un paquet de cartes ! » La négation restrictive ne… que réduit la cour à sa matière. Au chapitre VIII, Alice avait eu la même idée, mais seulement en pensée. Nommer les choses à voix haute suffit à défaire l’illusion.",
+      "La ligne 8 est une longue phrase qui fait passer d’un monde à l’autre sans point. Les cartes, prises au mot, redeviennent des cartes : le paquet « sauta en l’air et retomba en tourbillonnant ». Le cri d’Alice est « moitié de peur, moitié de colère », ce qui garde quelque chose de l’enfance dans la révolte. Après un point-virgule, elle « se trouva étendue sur le gazon ». Le lecteur découvre le réveil en même temps qu’elle. Les « feuilles mortes » expliquent la pluie de cartes : le rêve avait transformé une sensation réelle. À la violence de la Reine succède le geste de la sœur, qui les écarte « doucement »."
+     ]
+    },
+    {
+     "titre": "Le retour au monde ordinaire",
+     "lignes": "l. 9 à 11",
+     "analyse": [
+      "La voix de la sœur remplace celle de la Reine, et l’impératif change de nature : « Réveillez-vous, chère Alice ! » L’apostrophe est affectueuse. L’exclamation « Quel long somme » donne la clef de tout le livre avec un mot modeste, somme, qui réduit l’aventure à une sieste. Alice répond par l’adjectif « drôle », qu’elle emploie depuis le premier chapitre pour tout ce qui la dépasse. Le mot veut dire amusant et bizarre à la fois.",
+      "La ligne 10 met en scène la naissance d’un récit. Alice « raconta à sa sœur, autant qu’elle put s’en souvenir », et le narrateur s’adresse au lecteur : « que vous venez de lire ». Le livre que nous tenons serait donc l’histoire racontée par l’enfant. La sœur sourit et rappelle l’ordre du jour : « courez à la maison prendre le thé ; il se fait tard ». Ces mots font écho au Lapin Blanc, toujours en retard, et au thé perpétuel du Chapelier. Mais ici l’heure avance, et le thé aura une fin.",
+      "La dernière phrase accompagne Alice « en courant », comme au début derrière le Lapin. Le mouvement est le même, mais elle court cette fois vers la maison. Le narrateur approuve son jugement par l’incise « et avec raison », et l’adjectif « merveilleux », placé près de rêve, renvoie au titre du livre. L’expression ne corrige pas l’aventure, elle la conserve. Le réveil ne punit pas Alice d’avoir été curieuse ; il fait de sa curiosité un souvenir."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : comparez les négations dans « Je ne me tairai pas » (l. 4), « Personne ne bougea » (l. 6) et « Vous n’êtes qu’un paquet de cartes » (l. 7).",
+    "Réponse : la première est une négation totale, formée de ne et de pas, qui encadrent le verbe et le pronom réfléchi ; elle porte sur toute la phrase. La deuxième est une négation partielle : le pronom indéfini personne, sujet de bougea, s’associe à ne et la négation porte sur l’être qui agit. La troisième n’est pas une vraie négation. La tournure ne… que est restrictive et équivaut à seulement : Alice affirme que la cour est un paquet de cartes et rien d’autre. Ces trois formes marquent les étapes de la scène, le refus, l’immobilité et la réduction."
+   ],
+   "conclusion": [
+    "Le dénouement réunit les fils du livre. Alice retrouve sa taille, dit ce qu’elle pense et fait tomber un pouvoir qui ne reposait que sur la peur. Le rêve s’arrête au moment où elle cesse d’en respecter les règles. Le réveil est tendre et ne condamne rien. Il transforme l’aventure en histoire à raconter."
+   ],
+   "ouverture": [
+    "Cette scène rappelle Les Habits neufs de l’empereur d’Andersen, où un enfant dit tout haut que le souverain est nu. Dans les deux contes, une voix enfantine défait une comédie que les adultes acceptaient. La page qui suit prolonge la fin d’Alice : la grande sœur rêve à son tour, mais elle sait, elle, que le pays des merveilles est une cour de ferme."
+   ]
+  }
+ ],
+ "fiche_bac": {
+  "intro": "Alice au pays des merveilles se lit surtout au collège, mais le livre fournit aussi au lycée des exemples précis pour une dissertation sur le merveilleux, l’absurde, le personnage d’enfant ou la satire du pouvoir.",
+  "problematiques": [
+   "Comment le merveilleux de Lewis Carroll naît-il de la logique autant que de l’imagination ?",
+   "En quoi les métamorphoses d’Alice racontent-elles la difficulté de grandir ?",
+   "Pourquoi peut-on dire que le conte parodie les récits qui font la leçon aux enfants ?",
+   "Le pays des merveilles est-il un refuge contre le monde des adultes ou son image déformée ?",
+   "Que perd-on et que garde-t-on au réveil d’Alice ?"
+  ],
+  "axes": [
+   {
+    "titre": "Axe 1 : un merveilleux né d’une logique déréglée",
+    "arguments": [
+     "Le passage au merveilleux se fait sans magie : Alice suit un lapin, tombe et s’étonne à peine. Au chapitre I, le narrateur note que l’apparition « lui avait paru tout naturel ».",
+     "Les habitants raisonnent sans faute à partir de règles absurdes. Au chapitre VI, le Chat démontre sa folie en se comparant à un chien ; au chapitre V, le Pigeon prouve que les petites filles sont des serpents.",
+     "Les mots créent des choses. Tuer le temps devient un crime au chapitre VII, et l’école de la Fausse-Tortue enseigne « l’Ambition, la Distraction, l’Enjolification, et la Dérision » au chapitre IX."
+    ]
+   },
+   {
+    "titre": "Axe 2 : l’apprentissage d’une enfant qui grandit",
+    "arguments": [
+     "Alice perd ses repères : sa taille, ses leçons et son nom même deviennent incertains. Au chapitre II, elle craint d’être changée en Mabel.",
+     "Elle apprend à agir. Au chapitre V, elle dose les morceaux du champignon ; au chapitre VII, elle s’en sert pour entrer dans le jardin qu’elle vise depuis le début.",
+     "Elle passe de la politesse au refus. Au chapitre XII, son « Je ne me tairai pas » répond à la Reine devant toute la cour."
+    ]
+   },
+   {
+    "titre": "Axe 3 : une satire souriante du monde des adultes",
+    "arguments": [
+     "L’école et la morale sont parodiées : les poèmes récités sortent faux, et la Duchesse voit une leçon partout, même dans la moutarde (chapitre IX).",
+     "Les cérémonies sont vidées de leur sens : la course cocasse du chapitre III couronne tout le monde, et Alice reçoit en prix le dé qu’elle possédait.",
+     "La justice est renversée. Au chapitre XII, le Roi invente un article de règlement et la Reine demande « l’arrêt d’abord »."
+    ]
+   }
+  ],
+  "sujets": [
+   "Un personnage d’enfant peut-il porter un regard critique sur le monde des adultes ? Répondez en vous appuyant sur Alice au pays des merveilles et sur vos lectures.",
+   "Le merveilleux sert-il seulement à fuir la réalité ?",
+   "Dans quelle mesure le rire naît-il, chez Lewis Carroll, d’un excès de logique ?",
+   "Le voyage d’Alice est-il un récit d’apprentissage ?"
+  ],
+  "oeuvres_en_echo": [
+   "De l’autre côté du miroir, de Lewis Carroll : la suite, construite sur une partie d’échecs, où apparaissent les jumeaux et l’œuf que l’on attribue souvent au premier livre.",
+   "Candide, de Voltaire : un héros naïf traverse un monde qui contredit ce qu’on lui a enseigné, et le récit se moque d’un raisonnement qui veut tout expliquer.",
+   "Le Petit Prince, de Saint-Exupéry : un enfant rencontre des adultes enfermés chacun dans sa manie, comme le Chapelier dans son thé.",
+   "Les contes de Perrault : des histoires merveilleuses suivies de moralités, que la Duchesse d’Alice semble parodier.",
+   "Ubu roi, de Jarry : un souverain grotesque y condamne à tort et à travers, comme la Reine de Cœur."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Quel objet du Lapin Blanc décide Alice à le suivre ?",
+   "choix": [
+    "Son éventail",
+    "Sa montre",
+    "Sa trompette",
+    "Sa couronne"
+   ],
+   "bonne": 1,
+   "explication": "Au chapitre I, Alice trouve presque naturel que le Lapin parle, mais elle n’a jamais vu de lapin tirer une montre de son gousset. L’éventail apparaît au chapitre II, la trompette au procès."
+  },
+  {
+   "q": "Comment s’appelle la chatte d’Alice ?",
+   "choix": [
+    "Mabel",
+    "Marianne",
+    "Dinah",
+    "Lacie"
+   ],
+   "bonne": 2,
+   "explication": "Dinah est restée à la maison. Alice en parle à la Souris au chapitre II et aux oiseaux au chapitre III, ce qui fait fuir tout le monde."
+  },
+  {
+   "q": "D’où vient l’eau dans laquelle nagent Alice et la Souris ?",
+   "choix": [
+    "Des larmes d’Alice",
+    "De la mer",
+    "D’une fontaine du jardin",
+    "De la théière"
+   ],
+   "bonne": 0,
+   "explication": "Alice a pleuré quand elle avait neuf pieds de haut. Devenue toute petite, elle tombe dans cette mare au chapitre II et se croit d’abord dans la mer."
+  },
+  {
+   "q": "Qui gagne la course cocasse ?",
+   "choix": [
+    "Le Dodo",
+    "La Souris",
+    "Personne",
+    "Tout le monde"
+   ],
+   "bonne": 3,
+   "explication": "Le Dodo déclare au chapitre III que tout le monde a gagné et que tout le monde aura un prix. Alice distribue des dragées."
+  },
+  {
+   "q": "Pour qui le Lapin Blanc prend-il Alice ?",
+   "choix": [
+    "Pour la Duchesse",
+    "Pour sa bonne Marianne",
+    "Pour un serpent",
+    "Pour une carte"
+   ],
+   "bonne": 1,
+   "explication": "Au chapitre IV, il l’appelle Marianne et l’envoie chercher ses gants et son éventail. C’est le Pigeon, au chapitre V, qui la prend pour un serpent."
+  },
+  {
+   "q": "Quel conseil utile la Chenille donne-t-elle à Alice ?",
+   "choix": [
+    "Boire à la bouteille",
+    "Suivre le Lapin",
+    "Manger des deux côtés du champignon",
+    "Ne jamais parler aux chats"
+   ],
+   "bonne": 2,
+   "explication": "Un côté fait grandir et l’autre rapetisser (chapitre V). Alice en garde deux morceaux, qui lui permettent ensuite de choisir sa taille."
+  },
+  {
+   "q": "Que devient le bébé de la Duchesse ?",
+   "choix": [
+    "Un porc",
+    "Un chat",
+    "Un homard",
+    "Un lézard"
+   ],
+   "bonne": 0,
+   "explication": "Il grogne de plus en plus dans les bras d’Alice au chapitre VI, puis part en trottant vers le bois."
+  },
+  {
+   "q": "Pourquoi est-il toujours l’heure du thé chez le Chapelier ?",
+   "choix": [
+    "La Reine l’a ordonné",
+    "Sa montre est pleine de beurre",
+    "Le Loir a cassé la pendule",
+    "Il s’est querellé avec le Temps"
+   ],
+   "bonne": 3,
+   "explication": "Depuis un concert chez la Reine de Cœur, le Temps refuse d’obéir au Chapelier et reste bloqué à six heures (chapitre VII). Le beurre explique seulement le dérèglement de la montre."
+  },
+  {
+   "q": "Pourquoi les jardiniers peignent-ils les roses en rouge ?",
+   "choix": [
+    "Pour fêter un anniversaire",
+    "Parce qu’ils ont planté un rosier blanc par erreur",
+    "Parce que la Duchesse le demande",
+    "Pour le procès"
+   ],
+   "bonne": 1,
+   "explication": "Deux explique à Alice au chapitre VIII qu’il fallait un rosier rouge. Si la Reine découvre l’erreur, ils auront la tête tranchée."
+  },
+  {
+   "q": "Avec quoi joue-t-on au croquet chez la Reine ?",
+   "choix": [
+    "Des flamants et des hérissons",
+    "Des cartes et des dés",
+    "Des homards et des merlans",
+    "Des casseroles et des assiettes"
+   ],
+   "bonne": 0,
+   "explication": "Les hérissons servent de boules, les flamants de maillets et les soldats courbés forment les arches (chapitre VIII)."
+  },
+  {
+   "q": "Que dit le Griffon des exécutions ordonnées par la Reine ?",
+   "choix": [
+    "Elles ont lieu le matin",
+    "Elles sont décidées par le Roi",
+    "Elles n’ont jamais lieu",
+    "Elles se font en secret"
+   ],
+   "bonne": 2,
+   "explication": "Au chapitre IX, il explique à Alice que c’est une idée que se fait la Reine et qu’on n’exécute personne."
+  },
+  {
+   "q": "De quoi le Valet de Cœur est-il accusé ?",
+   "choix": [
+    "D’avoir giflé la Reine",
+    "D’avoir perdu la couronne",
+    "D’avoir tué le temps",
+    "D’avoir pris les tartes de la Reine"
+   ],
+   "bonne": 3,
+   "explication": "L’acte d’accusation lu par le Lapin Blanc au chapitre XI est une petite chanson sur les tartes. C’est la Duchesse qui a donné des soufflets à la Reine."
+  },
+  {
+   "q": "Quelle phrase d’Alice précède immédiatement l’envol des cartes ?",
+   "choix": [
+    "Elle demande pardon aux jurés",
+    "Elle traite la cour de paquet de cartes",
+    "Elle récite le poème",
+    "Elle appelle Dinah"
+   ],
+   "bonne": 1,
+   "explication": "Au chapitre XII, les cartes sautent en l’air dès qu’Alice a prononcé ces mots, puis elle se réveille sur le gazon."
+  }
+ ],
+ "contexte": {
+  "intro": "Alice au pays des merveilles paraît à Londres en 1865, sous le titre Alice’s Adventures in Wonderland, avec des illustrations de John Tenniel.",
+  "auteur": [
+   "Lewis Carroll est le nom de plume de Charles Lutwidge Dodgson, né en 1832 et mort en 1898. Il enseigne les mathématiques à Christ Church, un collège de l’université d’Oxford, et publie sous son vrai nom des ouvrages de mathématiques et de logique. Il est aussi photographe amateur. Ce goût du raisonnement se retrouve dans les dialogues d’Alice, où l’on démontre rigoureusement des choses impossibles.",
+   "Le livre est né d’une histoire improvisée en juillet 1862, pendant une promenade en barque, pour les trois filles du doyen de Christ Church : Lorina, Alice et Edith Liddell. Alice Liddell demanda qu’elle soit écrite, et Carroll lui offrit d’abord un manuscrit illustré de sa main. Le poème placé en tête du volume évoque cette scène : une barque, trois enfants qui réclament un conte et une dédicace à la « Douce Alice ». Le Loir y fait sans doute allusion avec ses trois petites sœurs : le nom de Lacie est une anagramme d’Alice.",
+   "Carroll donne une suite à son livre, De l’autre côté du miroir, publiée à la fin de 1871. Il écrit aussi un long poème absurde, La Chasse au Snark (1876)."
+  ],
+  "epoque": [
+   "Le livre appartient à l’Angleterre de la reine Victoria. Alice est une petite fille de milieu aisé : elle a des leçons, apprend des poèmes par cœur, connaît la révérence et prend le thé. Une grande partie de la littérature enfantine se veut alors instructive et morale. Carroll en reprend les ingrédients, récitations, conseils de prudence et maximes, pour les faire dérailler.",
+   "Son humour s’inscrit dans la tradition anglaise du nonsense, illustrée avant lui par les poèmes d’Edward Lear et par les comptines populaires. La Reine de Cœur et le vol des tartes viennent justement d’une comptine.",
+   "L’édition lue ici est une traduction française ancienne, dont elle ne nomme pas l’auteur ; une note liminaire remercie seulement « le Traducteur ». La première traduction française, due à Henri Bué, date de 1869. Le texte français adapte les jeux de mots et remplace les poèmes anglais parodiés par des airs et des fables connus en France."
+  ],
+  "reception": [
+   "Le livre trouve vite son public, et sa suite confirme ce succès. Il est aujourd’hui traduit dans un très grand nombre de langues. Les dessins de Tenniel ont fixé l’apparence des personnages.",
+   "Au vingtième siècle, les surréalistes y reconnaissent leur goût du rêve : André Breton fait figurer Carroll dans son Anthologie de l’humour noir, et Louis Aragon traduit La Chasse au Snark. Des philosophes s’y intéressent aussi, comme Gilles Deleuze dans Logique du sens (1969), qui étudie ses paradoxes.",
+   "Le cinéma a rendu l’histoire familière à ceux qui ne l’ont pas lue. Le dessin animé de Walt Disney (1951) mêle les deux livres d’Alice ; le film de Tim Burton (2010) imagine le retour d’une Alice adulte. Certains personnages de ces films ne figurent donc pas dans le texte de 1865."
+  ]
+ },
+ "faq_pages": {
+  "resume": [
+   {
+    "q": "Comment se termine Alice au pays des merveilles ?",
+    "r": "Au procès du Valet de Cœur, Alice refuse de se taire et traite la Reine et sa cour de paquet de cartes. Les cartes lui sautent au visage et elle se réveille sur le gazon, près de sa sœur : elle a rêvé. Elle court prendre le thé, tandis que sa sœur imagine à son tour le pays des merveilles."
+   },
+   {
+    "q": "Que se passe-t-il au chapitre 1 d’Alice au pays des merveilles ?",
+    "r": "Alice suit un lapin blanc dans son terrier et tombe lentement au fond d’un puits. Elle découvre une salle aux portes fermées, une clef d’or et un jardin où elle ne peut pas entrer. Une bouteille la fait rapetisser, puis elle mange un gâteau pour changer encore de taille."
+   },
+   {
+    "q": "Que se passe-t-il au chapitre 4 d’Alice au pays des merveilles ?",
+    "r": "Le Lapin Blanc prend Alice pour sa bonne et l’envoie chez lui. Elle boit une bouteille et grandit jusqu’à remplir la maison. Le lézard Jacques, envoyé par la cheminée, est renvoyé d’un coup de pied. Des cailloux changés en gâteaux la font rapetisser ; elle s’enfuit et rencontre un jeune chien, puis la Chenille."
+   },
+   {
+    "q": "Que se passe-t-il au chapitre 12 d’Alice au pays des merveilles ?",
+    "r": "Alice témoigne au procès. Elle a tant grandi qu’elle renverse les jurés et n’a plus peur du Roi. Elle conteste la règle Quarante-deux, démontre que le poème ne prouve rien et s’oppose à la Reine, qui veut l’arrêt avant la délibération. Les cartes s’envolent et Alice se réveille."
+   },
+   {
+    "q": "Combien de chapitres compte Alice au pays des merveilles ?",
+    "r": "Le livre compte douze chapitres, précédés d’un poème de dédicace. Le premier s’intitule Au fond du terrier, le dernier Déposition d’Alice. Le nombre de pages varie beaucoup selon l’édition, le format et la présence d’illustrations."
+   }
+  ],
+  "personnages": [
+   {
+    "q": "Quels sont les personnages principaux d’Alice au pays des merveilles ?",
+    "r": "Alice est l’héroïne. Autour d’elle, les figures les plus importantes sont le Lapin Blanc, la Chenille, la Duchesse, le Chat du Cheshire, le Chapelier, le Lièvre, le Loir, la Reine et le Roi de Cœur, le Griffon et la Fausse-Tortue. Sa sœur encadre le rêve."
+   },
+   {
+    "q": "Comment s’appelle le chat d’Alice au pays des merveilles ?",
+    "r": "Il y en a deux. Dinah est la chatte d’Alice, restée à la maison. Celui qui apparaît et disparaît appartient à la Duchesse : c’est le Chat du Cheshire, appelé Grimaçon dans la traduction de l’édition."
+   },
+   {
+    "q": "Les jumeaux sont-ils dans Alice au pays des merveilles ?",
+    "r": "Non, pas dans le livre de 1865. Tweedledum et Tweedledee, parfois nommés Bonnet Blanc et Blanc Bonnet en français, apparaissent dans la suite, De l’autre côté du miroir. La confusion vient des films, dont le dessin animé de Disney, qui empruntent aux deux livres."
+   },
+   {
+    "q": "Qui est l’œuf dans Alice au pays des merveilles ?",
+    "r": "L’œuf assis sur un mur est Humpty Dumpty, personnage d’une comptine anglaise. Alice le rencontre dans De l’autre côté du miroir, et non dans Alice au pays des merveilles. Il y explique le sens des mots à sa manière."
+   },
+   {
+    "q": "Quelle différence entre les personnages du livre et ceux du film de Tim Burton ?",
+    "r": "Le film de 2010 invente une nouvelle histoire : Alice, adulte, revient au pays des merveilles. Il reprend le Chapelier, le Lapin, le Chat et la Chenille, mais leur donne d’autres rôles et y mêle des figures de la suite. Dans le livre, Alice est une enfant et le Chapelier n’est pas son allié."
+   }
+  ],
+  "themes-et-analyse": [
+   {
+    "q": "Quels sont les thèmes abordés dans Alice au pays des merveilles ?",
+    "r": "Les principaux thèmes sont le rêve, la croissance et les changements du corps, l’identité, la folie, le temps, les jeux de langage, la parodie de l’école et de la morale, enfin la critique d’un pouvoir arbitraire, incarné par la Reine de Cœur."
+   },
+   {
+    "q": "Alice au pays des merveilles parle-t-il de drogue ?",
+    "r": "Le texte montre une chenille qui fume un houka et des aliments qui changent la taille d’Alice, ce qui a nourri cette lecture au vingtième siècle. Mais rien dans le livre ne l’indique : ces aliments modifient son corps, et l’étrangeté s’explique par le rêve annoncé dès la première page."
+   },
+   {
+    "q": "Quelle analyse psychologique peut-on faire d’Alice au pays des merveilles ?",
+    "r": "On peut lire le rêve comme l’expression des inquiétudes d’une enfant qui grandit : corps qui échappe au contrôle, peur d’être une autre, adultes incompréhensibles et menaçants. La psychanalyse s’est souvent intéressée au livre. Il faut rester prudent : le texte met en scène un rêve, il n’en donne pas l’interprétation."
+   },
+   {
+    "q": "Quelle est la dimension philosophique d’Alice au pays des merveilles ?",
+    "r": "Le livre met en jeu des questions philosophiques sous une forme comique : suis-je la même personne si tout change en moi ? Les mots désignent-ils des choses ? Un raisonnement correct peut-il être absurde ? La Chenille, le Chat et le Chapelier obligent Alice à examiner ce qu’elle croyait évident."
+   }
+  ],
+  "citations": [
+   {
+    "q": "Quelle est la citation du Chat du Cheshire sur la folie ?",
+    "r": "Au chapitre VI, il dit à Alice, dans la traduction de l’édition : « tout le monde est fou ici. Je suis fou, vous êtes folle. » Alice vient d’affirmer qu’elle ne veut pas fréquenter des fous. Le Chat lui répond qu’elle doit l’être aussi, puisqu’elle est venue."
+   },
+   {
+    "q": "Que dit le Lapin Blanc sur son retard ?",
+    "r": "Sa première phrase, au chapitre I, est « Ah ! j’arriverai trop tard ! » Il ajoute un peu plus loin, en tournant un coin : « Par ma moustache et mes oreilles, comme il se fait tard ! » C’est la Duchesse qu’il craint de faire attendre."
+   }
+  ],
+  "contexte-et-auteur": [
+   {
+    "q": "Quel est le titre original du livre de Lewis Carroll ?",
+    "r": "Le titre anglais est Alice’s Adventures in Wonderland, c’est-à-dire Les Aventures d’Alice au pays des merveilles. Le livre a été publié en 1865 avec des dessins de John Tenniel. Une première version manuscrite, offerte à Alice Liddell, s’intitulait Alice’s Adventures Under Ground."
+   }
+  ]
+ }
+}

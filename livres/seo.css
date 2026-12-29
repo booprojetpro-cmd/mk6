@@ -91,3 +91,6 @@ ol.lignes li{padding-left:.4em}ol.lignes li::marker{font:12px system-ui,sans-ser
 ol.lignes li.loc{list-style:none;font:600 13px system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--gris);margin-top:10px}
 .integrer{border-top:1px solid #262626;padding:8px 0}.integrer summary{cursor:pointer;font-weight:600}.integrer pre{white-space:pre-wrap;word-break:break-all;background:#111;border:1px solid #262626;padding:10px;font-size:12px;border-radius:6px}
 .poeme .hors{font:600 13px system-ui,sans-serif;letter-spacing:.05em;color:var(--gris)}
+/* v4 : tableaux de texte, les mots de la première colonne restent entiers */
+.faits.mots td,.faits.mots th{overflow-wrap:normal}.faits.mots td:first-child{min-width:7.5em}.faits.mots td:nth-child(n+2){min-width:9em}
+.suite span{flex:1}

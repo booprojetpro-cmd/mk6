@@ -1,0 +1,418 @@
+[
+ {
+  "slug": "explication-lineaire",
+  "court": "Explication linéaire",
+  "title": "Explication linéaire : méthode et exemple rédigé",
+  "description": "La méthode de l’explication linéaire pour l’oral du bac : les 5 étapes, un plan, un exemple rédigé sur Le Dormeur du val et les erreurs à éviter.",
+  "h1": "Explication linéaire : la méthode, avec un exemple",
+  "reponse": "L’explication linéaire commente un texte dans l’ordre, du premier au dernier mot, en montrant comment l’écriture construit le sens. À l’oral du bac de français, elle suit cinq étapes : introduction, lecture à voix haute, annonce de la problématique et des mouvements, analyse, conclusion avec ouverture.",
+  "sections": [
+   {
+    "titre": "Combien de temps et combien de points à l’oral ?",
+    "html": "<p>La première partie de l’oral dure 12 minutes, après 30 minutes de préparation. La lecture à voix haute vaut 2 points, l’explication 8 points et la question de grammaire 2 points. L’entretien sur l’œuvre choisie, en seconde partie, dure 8 minutes et vaut 8 points.</p><p>Gardez donc environ 9 minutes pour expliquer. Avec trois mouvements, cela fait trois minutes chacun.</p>"
+   },
+   {
+    "titre": "Quelles sont les 5 étapes ?",
+    "html": "<ol><li><strong>Présenter</strong> : auteur, œuvre, date, puis situation du passage, en trois ou quatre phrases.</li><li><strong>Lire</strong> le texte à voix haute, en respectant les liaisons, la ponctuation et, pour les vers, le compte des syllabes.</li><li><strong>Annoncer</strong> la problématique et les mouvements, c’est-à-dire les étapes du texte.</li><li><strong>Expliquer</strong> mouvement par mouvement, sans sauter de passage important.</li><li><strong>Conclure</strong> : répondre à la problématique, puis ouvrir vers un autre texte.</li></ol>"
+   },
+   {
+    "titre": "Comment trouver les mouvements ?",
+    "html": "<p>Un mouvement est une étape du texte. Il change quand quelque chose bascule : un autre temps verbal, un autre lieu, une autre personne qui parle, un connecteur, un changement de ton. Deux à quatre mouvements suffisent pour une vingtaine de lignes.</p><p>Donnez à chacun un titre qui dit ce qui se passe et pas seulement le thème : « le portrait d’un dormeur paisible » vaut mieux que « le soldat ».</p>"
+   },
+   {
+    "titre": "Comment analyser une phrase ?",
+    "html": "<p>Utilisez toujours la même chaîne : <strong>citer, nommer, interpréter</strong>. Citez quelques mots, nommez le procédé, dites ce qu’il produit. Sans la troisième étape, vous faites une liste de figures, pas une explication.</p><div class=\"defile\"><table class=\"faits mots\"><tr><th scope=\"col\">Ce qu’il ne faut pas faire</th><th scope=\"col\">Ce qu’il faut faire</th></tr><tr><td>« Il y a une métaphore. »</td><td>« La métaphore du trou de verdure fait du val un nid : le soldat semble protégé. »</td></tr><tr><td>Raconter le texte avec d’autres mots.</td><td>Montrer comment le texte est écrit.</td></tr><tr><td>« L’auteur veut faire passer un message. »</td><td>Dire lequel, et par quel mot précis.</td></tr></table></div>"
+   },
+   {
+    "titre": "Exemple rédigé : la fin du Dormeur du val",
+    "html": "<p>Prenons le dernier tercet du sonnet de Rimbaud. Le texte complet et son analyse sont sur la page [[oeuvres/cahier-de-douai-rimbaud/le-dormeur-du-val.html|Le Dormeur du val]].</p><blockquote><p>Les parfums ne font pas frissonner sa narine ;<br>Il dort dans le soleil, la main sur sa poitrine<br>Tranquille. Il a deux trous rouges au côté droit.</p></blockquote><p><em>Le dernier tercet révèle ce que le poème cachait. La négation « ne font pas frissonner » est un premier signe : le dormeur ne respire plus les fleurs. Pourtant Rimbaud répète « Il dort », et prolonge l’illusion avec une image de repos, « la main sur sa poitrine ». L’adjectif « Tranquille », rejeté au début du dernier vers, arrête la phrase. Il s’entend deux fois : calme du sommeil, puis immobilité de la mort. La dernière phrase, courte et sans commentaire, donne le fait brut. Les « deux trous rouges » répondent au « trou de verdure » du premier vers : le nid était une tombe. Le poète n’accuse personne, et c’est ce silence qui dénonce la guerre.</em></p>"
+   },
+   {
+    "titre": "Les erreurs qui coûtent des points",
+    "html": "<ul class=\"puces\"><li>Réciter une analyse apprise sans regarder le texte.</li><li>Oublier la fin du passage faute de temps : surveillez la montre après chaque mouvement.</li><li>Accumuler les noms de figures sans dire leur effet.</li><li>Confondre l’auteur et le narrateur, le poète et celui qui dit « je ».</li><li>Lire trop vite : la lecture est notée.</li></ul>"
+   },
+   {
+    "titre": "S’entraîner avec des explications rédigées",
+    "html": "<p>Nous publions des [[explications-lineaires.html|explications linéaires complètes]], avec texte numéroté, mouvements, question de grammaire et ouverture. Révisez aussi les [[methode/figures-de-style.html|figures de style]] et la [[methode/question-de-grammaire.html|question de grammaire]].</p>"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Quelle est la différence entre explication linéaire et commentaire composé ?",
+    "r": "L’explication linéaire suit l’ordre du texte et se fait à l’oral. Le commentaire se fait à l’écrit et regroupe les remarques par axes, sans suivre l’ordre des lignes."
+   },
+   {
+    "q": "Combien de mouvements faut-il ?",
+    "r": "Deux à quatre selon le texte. L’important est que chaque coupure corresponde à un vrai changement dans le passage."
+   },
+   {
+    "q": "Peut-on avoir ses notes pendant l’oral ?",
+    "r": "Oui, le brouillon rédigé pendant les 30 minutes de préparation. Il doit servir d’appui : lire un texte entièrement rédigé fait perdre le contact avec l’examinateur."
+   }
+  ]
+ },
+ {
+  "slug": "commentaire-de-texte",
+  "court": "Commentaire de texte",
+  "title": "Commentaire de texte : méthode, plan et exemple",
+  "description": "Méthode du commentaire de texte au bac de français : lire, trouver deux ou trois axes, bâtir le plan, rédiger un paragraphe. Avec un exemple complet.",
+  "h1": "Commentaire de texte : méthode et plan",
+  "reponse": "Le commentaire de texte explique à l’écrit comment un texte produit son sens et ses effets. Il s’organise en deux ou trois axes, chacun divisé en sous-parties qui associent une idée, une citation et l’analyse d’un procédé. Il ne suit pas l’ordre du texte et ne le raconte pas.",
+  "sections": [
+   {
+    "titre": "Que demande l’épreuve ?",
+    "html": "<p>Au bac de français, l’écrit dure 4 heures et compte coefficient 5. En voie générale, on choisit entre un commentaire et une dissertation. Le commentaire porte sur un texte inconnu, lié à l’un des objets d’étude : vous n’avez pas besoin d’avoir lu l’œuvre, il faut savoir lire la page.</p><p>En voie technologique, le commentaire est guidé par deux axes donnés dans le sujet.</p>"
+   },
+   {
+    "titre": "Les 6 étapes, avec le temps à y passer",
+    "html": "<div class=\"defile\"><table class=\"faits mots\"><tr><th scope=\"col\">Étape</th><th scope=\"col\">Durée conseillée</th></tr><tr><td>Lire trois fois : comprendre, sentir, repérer</td><td>20 min</td></tr><tr><td>Relever les procédés et leur effet dans un tableau</td><td>50 min</td></tr><tr><td>Regrouper les remarques en 2 ou 3 axes</td><td>25 min</td></tr><tr><td>Rédiger au brouillon l’introduction et la conclusion</td><td>25 min</td></tr><tr><td>Rédiger le devoir</td><td>1 h 40</td></tr><tr><td>Relire l’orthographe et les citations</td><td>20 min</td></tr></table></div>"
+   },
+   {
+    "titre": "Comment trouver les axes ?",
+    "html": "<p>Partez de vos remarques, jamais d’un plan tout fait. Posez trois questions au texte : que montre-t-il ? comment le montre-t-il ? dans quel but ? Les réponses donnent souvent un mouvement du plus visible au plus profond.</p><p>Un bon axe est une phrase, pas un mot. « La nature » ne dit rien ; « une nature qui endort la méfiance du lecteur » annonce une démonstration.</p>"
+   },
+   {
+    "titre": "Construire un paragraphe",
+    "html": "<ol><li><strong>L’idée</strong>, en une phrase.</li><li><strong>La citation</strong>, courte et intégrée à votre phrase.</li><li><strong>Le procédé</strong>, nommé avec précision.</li><li><strong>L’effet</strong>, relié à l’idée de départ.</li></ol><p>Exemple sur [[livres/fables-jean-de-la-fontaine/le-loup-et-lagneau.html|Le Loup et l’Agneau]] : <em>« La Fontaine annonce sa leçon avant le récit. Le premier vers, “La raison du plus fort est toujours la meilleure”, a la forme d’une maxime : présent de vérité générale, adverbe “toujours”, superlatif. Le ton est celui de la loi, alors que l’idée est révoltante. Le lecteur comprend que le mot “raison” est ironique, et il lira le procès de l’agneau en sachant que les arguments n’y servent à rien. »</em></p>"
+   },
+   {
+    "titre": "Introduction et conclusion",
+    "html": "<p><strong>Introduction</strong> : une phrase d’accroche liée au genre ou à l’époque, la présentation du texte, la problématique, l’annonce des axes. <strong>Conclusion</strong> : la réponse à la problématique, puis une ouverture vers un texte précis.</p><p>Évitez les accroches qui marchent pour tout (« De tout temps, les hommes… »). Un fait sur l’auteur ou le mouvement vaut mieux.</p>"
+   },
+   {
+    "titre": "Les erreurs fréquentes",
+    "html": "<ul class=\"puces\"><li>La paraphrase : redire le texte sans l’analyser.</li><li>Le catalogue de figures de style, sans interprétation.</li><li>Un plan « le fond, puis la forme » : les deux s’analysent ensemble.</li><li>Des citations trop longues : quelques mots suffisent.</li></ul>"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Combien d’axes faut-il dans un commentaire ?",
+    "r": "Deux ou trois. Deux axes solides, avec trois sous-parties chacun, valent mieux que trois axes déséquilibrés."
+   },
+   {
+    "q": "Peut-on écrire « je » dans un commentaire ?",
+    "r": "Mieux vaut l’éviter. On utilise « nous », « on » ou des tournures comme « le lecteur comprend »."
+   },
+   {
+    "q": "Faut-il connaître l’auteur ?",
+    "r": "C’est un avantage pour situer le texte, mais l’épreuve évalue la lecture de la page. Le paratexte donne les informations utiles."
+   }
+  ]
+ },
+ {
+  "slug": "dissertation-francais",
+  "court": "Dissertation",
+  "title": "Dissertation de français : méthode et exemple de plan",
+  "description": "Méthode de la dissertation au bac de français : analyser le sujet, trouver la problématique, bâtir le plan et utiliser l’œuvre. Exemple de plan détaillé.",
+  "h1": "Dissertation de français : la méthode",
+  "reponse": "La dissertation répond à une question sur une œuvre au programme par un raisonnement organisé. Elle comprend une introduction avec problématique et plan, deux ou trois parties appuyées sur des exemples précis de l’œuvre et du parcours, et une conclusion qui répond clairement à la question.",
+  "sections": [
+   {
+    "titre": "Comment analyser le sujet ?",
+    "html": "<ol><li>Recopiez la question et entourez chaque mot important.</li><li>Définissez-les, dans le contexte de l’œuvre.</li><li>Repérez la limite de l’affirmation : que dirait quelqu’un qui n’est pas d’accord ?</li><li>Formulez la problématique : une question qui oblige à discuter, et pas une question à laquelle on répond par oui.</li></ol>"
+   },
+   {
+    "titre": "Quel plan choisir ?",
+    "html": "<div class=\"defile\"><table class=\"faits mots\"><tr><th scope=\"col\">Type de sujet</th><th scope=\"col\">Plan possible</th></tr><tr><td>« Dans quelle mesure… », « Pensez-vous que… »</td><td>Plan dialectique : l’affirmation est juste ; elle a des limites ; ce qui dépasse l’opposition.</td></tr><tr><td>« En quoi… », « Comment… »</td><td>Plan thématique : trois réponses, de la plus évidente à la plus fine.</td></tr><tr><td>Une citation à discuter</td><td>Expliquer la citation, la nuancer, proposer une autre définition.</td></tr></table></div>"
+   },
+   {
+    "titre": "Exemple de plan sur On ne badine pas avec l’amour",
+    "html": "<p>Sujet d’entraînement : <em>Dans On ne badine pas avec l’amour, la parole n’est-elle qu’un jeu ?</em> L’œuvre est au programme du bac 2027, avec le parcours « Les jeux du cœur et de la parole ».</p><ol><li><strong>La parole est un jeu.</strong> Les fantoches parlent pour ne rien dire, Perdican et Camille se défient, les lettres servent de pièges.</li><li><strong>Mais ce jeu blesse.</strong> Rosette croit aux paroles de Perdican. Ce qui est une ruse pour l’un est une promesse pour l’autre.</li><li><strong>La parole vraie arrive trop tard.</strong> Dans l’oratoire, l’aveu coïncide avec la mort de Rosette : la pièce passe de la comédie au drame.</li></ol><p>Les scènes à citer sont résumées dans notre [[livres/on-ne-badine-pas-avec-lamour-alfred-de-musset/resume-par-chapitre.html|résumé scène par scène]].</p>"
+   },
+   {
+    "titre": "Comment utiliser l’œuvre ?",
+    "html": "<p>Chaque argument s’appuie sur un exemple précis : une scène, une réplique, un choix de l’auteur. Préparez pour chaque œuvre dix passages que vous savez situer et commenter, et cinq citations courtes par cœur. Un même passage peut servir plusieurs arguments.</p><p>Le parcours associé doit apparaître : citez au moins deux textes étudiés en classe en dehors de l’œuvre.</p>"
+   },
+   {
+    "titre": "Rédiger l’introduction",
+    "html": "<ol><li>Amener le sujet par un fait précis sur l’œuvre ou l’auteur.</li><li>Citer la question et expliquer ses mots.</li><li>Poser la problématique.</li><li>Annoncer le plan en une ou deux phrases.</li></ol>"
+   },
+   {
+    "titre": "Fiches pour préparer vos exemples",
+    "html": "<p>Nos [[fiches-de-lecture.html|fiches de lecture]] proposent des axes, des sujets possibles et des citations vérifiées. Le programme complet est sur la page [[bac-francais-2027.html|bac de français 2027]].</p>"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Combien de parties dans une dissertation ?",
+    "r": "Deux ou trois. Trois parties permettent une vraie progression, mais deux parties bien argumentées sont acceptées."
+   },
+   {
+    "q": "Combien de temps dure l’épreuve ?",
+    "r": "L’écrit du bac de français dure 4 heures. Comptez 1 h 30 pour le brouillon et le plan, 2 h pour rédiger et le reste pour relire."
+   },
+   {
+    "q": "Dissertation ou commentaire, que choisir ?",
+    "r": "La dissertation convient à ceux qui connaissent très bien les œuvres au programme. Le commentaire porte sur un texte inconnu et demande surtout de l’aisance en analyse."
+   }
+  ]
+ },
+ {
+  "slug": "question-de-grammaire",
+  "court": "Question de grammaire",
+  "title": "Question de grammaire au bac : méthode et exemples",
+  "description": "La question de grammaire à l’oral du bac de français : les sujets possibles, la méthode en 4 étapes et des exemples corrigés (négation, interrogation).",
+  "h1": "La question de grammaire à l’oral du bac",
+  "reponse": "La question de grammaire vaut 2 points sur 20 à l’oral du bac de français. L’examinateur demande d’analyser la syntaxe d’une phrase ou d’un court passage du texte. Pour répondre : délimitez les propositions, nommez-les, donnez leur fonction, puis dites ce que la construction apporte au texte.",
+  "sections": [
+   {
+    "titre": "Quels sujets peuvent tomber ?",
+    "html": "<ul class=\"puces\"><li>Les subordonnées : relatives, complétives (conjonctives et interrogatives indirectes), circonstancielles.</li><li>L’interrogation : totale ou partielle, directe ou indirecte.</li><li>La négation : totale, partielle, exceptive.</li><li>Les relations dans la phrase complexe : juxtaposition, coordination, subordination.</li><li>L’expression du but, de la cause, de la conséquence, de la condition et de l’opposition.</li></ul>"
+   },
+   {
+    "titre": "La méthode en 4 étapes",
+    "html": "<ol><li><strong>Repérer</strong> les verbes conjugués : il y a autant de propositions que de verbes conjugués.</li><li><strong>Délimiter</strong> chaque proposition avec des crochets.</li><li><strong>Nommer</strong> la nature, le mot qui introduit et la fonction.</li><li><strong>Manipuler</strong> : supprimer, déplacer, remplacer, pour prouver l’analyse.</li></ol>"
+   },
+   {
+    "titre": "Exemple 1 : la négation",
+    "html": "<p>Phrase : « La Fourmi n’est pas prêteuse » ([[livres/fables-jean-de-la-fontaine/la-cigale-et-la-fourmi.html|La Cigale et la Fourmi]]).</p><p><em>La négation est totale : elle porte sur toute la phrase, à l’aide des deux mots « n’… pas » qui encadrent le verbe être. À la forme affirmative : la Fourmi est prêteuse. L’effet est une litote : le fabuliste évite le mot avare et laisse le lecteur le trouver.</em></p>"
+   },
+   {
+    "titre": "Exemple 2 : la subordonnée relative",
+    "html": "<p>Phrase : « Apprenez que tout flatteur / Vit aux dépens de celui qui l’écoute » ([[livres/fables-jean-de-la-fontaine/le-corbeau-et-le-renard.html|Le Corbeau et le Renard]]).</p><p><em>Il y a trois verbes conjugués, donc trois propositions. « Apprenez » est la principale. « que tout flatteur vit aux dépens de celui » est une subordonnée conjonctive complétive, introduite par la conjonction que, complément d’objet direct d’« apprenez ». « qui l’écoute » est une subordonnée relative, introduite par le pronom relatif qui, dont l’antécédent est « celui » ; qui est sujet du verbe écoute.</em></p>"
+   },
+   {
+    "titre": "Exemple 3 : l’interrogation",
+    "html": "<p>Phrase : « Que faisiez-vous au temps chaud ? » (même fable de la Cigale).</p><p><em>L’interrogation est directe, elle se termine par un point d’interrogation. Elle est partielle : on ne peut pas répondre par oui ou non. Le pronom interrogatif que est complément d’objet direct de faisiez, et le sujet vous est inversé, ce qui marque un registre soutenu.</em></p>"
+   },
+   {
+    "titre": "Comment reconnaître que… ?",
+    "html": "<div class=\"defile\"><table class=\"faits mots\"><tr><th scope=\"col\">Mot</th><th scope=\"col\">Test</th><th scope=\"col\">Nature</th></tr><tr><td>que</td><td>On peut remplacer la proposition par « cela »</td><td>Conjonction : la subordonnée est complétive</td></tr><tr><td>que</td><td>Il remplace un nom placé juste avant</td><td>Pronom relatif : la subordonnée est relative</td></tr><tr><td>si</td><td>On peut répondre par oui ou non</td><td>Interrogative indirecte</td></tr><tr><td>si</td><td>On peut remplacer par « à condition que »</td><td>Circonstancielle de condition</td></tr></table></div>"
+   },
+   {
+    "titre": "Où s’entraîner ?",
+    "html": "<p>Chacune de nos [[explications-lineaires.html|explications linéaires]] contient une question de grammaire corrigée sur une phrase du texte.</p>"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Combien de points vaut la question de grammaire ?",
+    "r": "2 points sur 20 à l’oral du bac de français. La réponse tient en une à deux minutes."
+   },
+   {
+    "q": "La question est-elle connue à l’avance ?",
+    "r": "Non sur le moment de la révision : elle est donnée avec le texte, au début des 30 minutes de préparation."
+   },
+   {
+    "q": "Faut-il parler du sens ?",
+    "r": "L’analyse grammaticale passe d’abord. Ajouter en une phrase l’effet de la construction dans le texte montre que vous avez compris."
+   }
+  ]
+ },
+ {
+  "slug": "oral-bac-francais",
+  "court": "Oral du bac",
+  "title": "Oral du bac de français : déroulé, barème et conseils",
+  "description": "L’oral du bac de français minute par minute : 30 min de préparation, 12 min d’explication, 8 min d’entretien. Barème, présentation de l’œuvre, questions.",
+  "h1": "L’oral du bac de français : déroulé et conseils",
+  "reponse": "L’oral du bac de français dure 20 minutes après 30 minutes de préparation, avec un coefficient 5. Il a deux parties : 12 minutes pour lire et expliquer un texte puis répondre à une question de grammaire (12 points), et 8 minutes pour présenter une œuvre choisie et échanger avec l’examinateur (8 points).",
+  "sections": [
+   {
+    "titre": "Le déroulé minute par minute",
+    "html": "<div class=\"defile\"><table class=\"faits mots\"><tr><th scope=\"col\">Moment</th><th scope=\"col\">Durée</th><th scope=\"col\">Points</th></tr><tr><td>Préparation</td><td>30 min</td><td>—</td></tr><tr><td>Lecture à voix haute</td><td>environ 2 min</td><td>2</td></tr><tr><td>Explication linéaire</td><td>environ 8 min</td><td>8</td></tr><tr><td>Question de grammaire</td><td>environ 2 min</td><td>2</td></tr><tr><td>Présentation de l’œuvre et entretien</td><td>8 min</td><td>8</td></tr></table></div><p>Le texte à expliquer figure sur le récapitulatif de votre classe. Les règles officielles sont publiées au Bulletin officiel : vérifiez avec votre professeur la version valable pour votre session.</p>"
+   },
+   {
+    "titre": "Comment utiliser les 30 minutes ?",
+    "html": "<ol><li>5 min : relire le texte et retrouver les mouvements.</li><li>15 min : noter pour chaque mouvement deux ou trois citations avec leur effet.</li><li>5 min : traiter la question de grammaire.</li><li>5 min : écrire les premières phrases de l’introduction et de la présentation de l’œuvre.</li></ol>"
+   },
+   {
+    "titre": "Présenter l’œuvre choisie",
+    "html": "<p>Parlez environ deux minutes, sans réciter un résumé. Dites pourquoi vous avez choisi ce livre, citez un passage qui vous a marqué et formulez une opinion que vous saurez défendre. L’examinateur rebondit sur ce que vous dites : semez des pistes que vous connaissez bien.</p>"
+   },
+   {
+    "titre": "Les questions qui reviennent à l’entretien",
+    "html": "<ul class=\"puces\"><li>Pourquoi avez-vous choisi cette œuvre ?</li><li>Quel personnage vous a le plus intéressé, et pourquoi ?</li><li>Quel passage ajouteriez-vous à votre récapitulatif ?</li><li>En quoi l’œuvre répond-elle au parcours associé ?</li><li>Avez-vous vu une mise en scène ou une adaptation ?</li><li>L’œuvre vous semble-t-elle encore actuelle ? Sur quel point précis ?</li></ul>"
+   },
+   {
+    "titre": "Lire à voix haute pour gagner 2 points",
+    "html": "<p>Entraînez-vous à respecter les liaisons, le [[methode/versification.html|compte des syllabes]] et la ponctuation. Écouter un comédien ou un livre audio aide à trouver le rythme : nos [[livres/livres-audio.html|livres audio]] sont en écoute libre.</p>"
+   },
+   {
+    "titre": "Réviser œuvre par œuvre",
+    "html": "<p>La page [[bac-francais-2027.html|bac de français 2027]] rassemble les œuvres au programme, avec résumés, explications linéaires et quiz. Relisez aussi la [[methode/explication-lineaire.html|méthode de l’explication linéaire]].</p>"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Quel est le coefficient de l’oral du bac de français ?",
+    "r": "Coefficient 5, comme l’écrit. Les deux épreuves de français comptent donc pour un coefficient 10 au total."
+   },
+   {
+    "q": "Que faut-il apporter le jour de l’oral ?",
+    "r": "La convocation, une pièce d’identité, le récapitulatif signé, les textes et l’œuvre choisie, selon les consignes de votre lycée."
+   },
+   {
+    "q": "Peut-on changer d’œuvre pour l’entretien ?",
+    "r": "L’œuvre présentée est celle inscrite sur votre récapitulatif. Choisissez-la tôt, pour avoir le temps de la relire."
+   }
+  ]
+ },
+ {
+  "slug": "fiche-de-lecture",
+  "court": "Fiche de lecture",
+  "title": "Fiche de lecture : méthode, modèle et exemples",
+  "description": "Comment faire une fiche de lecture : les 7 rubriques, un modèle à recopier, la durée conseillée et des exemples complets sur des classiques.",
+  "h1": "Comment faire une fiche de lecture ?",
+  "reponse": "Une fiche de lecture résume l’essentiel d’un livre pour s’en souvenir et le réutiliser. Elle tient sur une page recto verso et contient sept rubriques : références, contexte, résumé, personnages, thèmes, citations et avis personnel. Elle se remplit pendant la lecture, pas après.",
+  "sections": [
+   {
+    "titre": "Le modèle à recopier",
+    "html": "<div class=\"defile\"><table class=\"faits mots\"><tr><th scope=\"col\">Rubrique</th><th scope=\"col\">Ce qu’on y met</th><th scope=\"col\">Longueur</th></tr><tr><td>Références</td><td>Auteur, titre, date, genre, édition</td><td>3 lignes</td></tr><tr><td>Contexte</td><td>Époque, mouvement, circonstances d’écriture</td><td>5 lignes</td></tr><tr><td>Résumé</td><td>L’intrigue, fin comprise</td><td>15 lignes</td></tr><tr><td>Personnages</td><td>Nom, rôle, évolution</td><td>1 à 2 lignes chacun</td></tr><tr><td>Thèmes</td><td>Trois thèmes, avec une scène pour chacun</td><td>10 lignes</td></tr><tr><td>Citations</td><td>Cinq phrases courtes, avec le chapitre</td><td>5 à 10 lignes</td></tr><tr><td>Avis</td><td>Ce qui vous a plu ou gêné, et pourquoi</td><td>5 lignes</td></tr></table></div>"
+   },
+   {
+    "titre": "La méthode pendant la lecture",
+    "html": "<ol><li>Notez à la fin de chaque chapitre une phrase : que s’est-il passé ?</li><li>Marquez les passages forts avec le numéro du chapitre.</li><li>Tenez une liste des personnages dès la première page.</li><li>À la moitié du livre, formulez les thèmes qui se dessinent.</li><li>Une fois le livre fini, rédigez la fiche en une heure.</li></ol>"
+   },
+   {
+    "titre": "Résumer sans raconter tout",
+    "html": "<p>Un bon résumé suit cinq temps : la situation de départ, l’événement qui la dérange, les péripéties principales, le tournant, la fin. Écrivez au présent, sans dialogue ni citation, et coupez tout ce qui n’a pas de conséquence sur la fin.</p>"
+   },
+   {
+    "titre": "Des exemples de fiches complètes",
+    "html": "<ul class=\"puces\"><li>[[livres/candide-ou-loptimisme-voltaire.html|Candide]], de Voltaire</li><li>[[livres/therese-raquin-emile-zola.html|Thérèse Raquin]], d’Émile Zola</li><li>[[livres/le-cid-pierre-corneille.html|Le Cid]], de Corneille</li><li>[[livres/pierre-et-jean-guy-de-maupassant.html|Pierre et Jean]], de Maupassant</li></ul><p>La liste entière est sur la page [[fiches-de-lecture.html|fiches de lecture]].</p>"
+   },
+   {
+    "titre": "Les erreurs à éviter",
+    "html": "<ul class=\"puces\"><li>Recopier la quatrième de couverture : elle ne dit pas la fin.</li><li>Oublier les numéros de chapitre : une citation qu’on ne sait pas situer ne sert à rien.</li><li>Faire une fiche de dix pages : vous ne la relirez pas.</li></ul>"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Quelle longueur pour une fiche de lecture ?",
+    "r": "Une à deux pages. Au-delà, la fiche devient difficile à réviser."
+   },
+   {
+    "q": "Faut-il raconter la fin ?",
+    "r": "Oui. Une fiche de lecture est un outil de travail : le résumé doit comprendre le dénouement."
+   },
+   {
+    "q": "Quelle différence avec un résumé ?",
+    "r": "Le résumé raconte l’intrigue. La fiche de lecture ajoute le contexte, les personnages, les thèmes, les citations et un avis."
+   }
+  ]
+ },
+ {
+  "slug": "versification",
+  "court": "Versification",
+  "title": "Versification : vers, strophes, rimes et rythme",
+  "description": "Compter les syllabes, reconnaître l’alexandrin, les rimes et le sonnet : la versification française expliquée avec des exemples de Baudelaire et Rimbaud.",
+  "h1": "La versification : vers, rimes et strophes",
+  "reponse": "La versification est l’ensemble des règles qui organisent un poème : le nombre de syllabes par vers, les rimes, les strophes et le rythme. Pour compter les syllabes, on prononce le « e » devant une consonne et on ne le compte pas devant une voyelle ni à la fin du vers.",
+  "sections": [
+   {
+    "titre": "Comment compter les syllabes ?",
+    "html": "<p>Prenons un vers de Baudelaire : « Je suis comme le roi d’un pays pluvieux ». On compte : je / suis / com / me / le / roi / d’un / pa / ys / plu / vi / eux, soit 12 syllabes. Le « e » de « comme » se prononce, car il est suivi d’une consonne.</p><p>Ici, « pluvieux » se prononce en trois syllabes : c’est une <strong>diérèse</strong>. Quand on garde les deux voyelles en une seule syllabe, on parle de <strong>synérèse</strong>.</p>"
+   },
+   {
+    "titre": "Les noms des vers",
+    "html": "<div class=\"defile\"><table class=\"faits mots\"><tr><th scope=\"col\">Syllabes</th><th scope=\"col\">Nom</th></tr><tr><td>6</td><td>hexasyllabe</td></tr><tr><td>7</td><td>heptasyllabe</td></tr><tr><td>8</td><td>octosyllabe</td></tr><tr><td>10</td><td>décasyllabe</td></tr><tr><td>12</td><td>alexandrin</td></tr></table></div><p>L’alexandrin classique se coupe en deux moitiés de six syllabes, les <strong>hémistiches</strong>, séparées par la <strong>césure</strong>.</p>"
+   },
+   {
+    "titre": "Les rimes",
+    "html": "<div class=\"defile\"><table class=\"faits mots\"><tr><th scope=\"col\">Disposition</th><th scope=\"col\">Schéma</th></tr><tr><td>Suivies ou plates</td><td>AABB</td></tr><tr><td>Croisées</td><td>ABAB</td></tr><tr><td>Embrassées</td><td>ABBA</td></tr></table></div><p>La rime est <strong>pauvre</strong> avec un son commun, <strong>suffisante</strong> avec deux, <strong>riche</strong> avec trois ou plus. Elle est <strong>féminine</strong> si le vers finit par un e muet, <strong>masculine</strong> sinon.</p>"
+   },
+   {
+    "titre": "Les strophes et les formes fixes",
+    "html": "<div class=\"defile\"><table class=\"faits mots\"><tr><th scope=\"col\">Nombre de vers</th><th scope=\"col\">Nom</th></tr><tr><td>2</td><td>distique</td></tr><tr><td>3</td><td>tercet</td></tr><tr><td>4</td><td>quatrain</td></tr><tr><td>5</td><td>quintil</td></tr><tr><td>6</td><td>sizain</td></tr><tr><td>8</td><td>huitain</td></tr><tr><td>10</td><td>dizain</td></tr></table></div><p>Le <strong>sonnet</strong> compte 14 vers : deux quatrains et deux tercets. Exemples : [[oeuvres/cahier-de-douai-rimbaud/le-dormeur-du-val.html|Le Dormeur du val]] et [[livres/les-fleurs-du-mal-charles-baudelaire/correspondances.html|Correspondances]].</p>"
+   },
+   {
+    "titre": "Le rythme",
+    "html": "<p>Quand la phrase déborde sur le vers suivant, il y a [[methode/figures-de-style/enjambement-rejet.html|enjambement, rejet ou contre-rejet]]. Ces décalages mettent un mot en lumière. Les répétitions de sons sont étudiées dans les pages [[methode/figures-de-style/alliteration.html|allitération]] et [[methode/figures-de-style/assonance.html|assonance]].</p>"
+   },
+   {
+    "titre": "Vers libres et poèmes en prose",
+    "html": "<p>Le vers libre n’a ni longueur fixe ni rime obligatoire. Le poème en prose abandonne le vers, mais garde les images, le rythme et la brièveté. Rimbaud passe de l’un à l’autre : [[livres/une-saison-en-enfer-arthur-rimbaud.html|Une saison en enfer]] est écrit surtout en prose.</p>"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Combien de syllabes dans un alexandrin ?",
+    "r": "Douze, avec une césure après la sixième dans l’alexandrin classique."
+   },
+   {
+    "q": "Quand compte-t-on le e muet ?",
+    "r": "On le compte devant une consonne ou un h aspiré. On ne le compte pas devant une voyelle, un h muet ou à la fin du vers."
+   },
+   {
+    "q": "Qu’est-ce qu’une diérèse ?",
+    "r": "C’est la prononciation en deux syllabes de deux voyelles voisines, comme « vi-eux » dans « pluvieux »."
+   }
+  ]
+ },
+ {
+  "slug": "registres-litteraires",
+  "court": "Registres littéraires",
+  "title": "Registres littéraires : liste, définitions, exemples",
+  "description": "Tragique, comique, lyrique, épique, pathétique, satirique, fantastique… : les registres littéraires avec leurs procédés et un exemple précis.",
+  "h1": "Les registres littéraires : liste et exemples",
+  "reponse": "Le registre littéraire est l’effet dominant qu’un texte cherche à produire sur le lecteur : faire rire, émouvoir, effrayer, admirer, indigner. Les principaux sont le comique, le tragique, le pathétique, le lyrique, l’épique, le satirique, le polémique, le didactique et le fantastique.",
+  "sections": [
+   {
+    "titre": "Tableau des registres",
+    "html": "<div class=\"defile\"><table class=\"faits mots\"><tr><th scope=\"col\">Registre</th><th scope=\"col\">Effet recherché</th><th scope=\"col\">Procédés fréquents</th><th scope=\"col\">Exemple</th></tr><tr><td>Comique</td><td>Faire rire</td><td>Quiproquo, répétition, exagération, jeux de mots</td><td>[[livres/les-fourberies-de-scapin-moliere.html|Les Fourberies de Scapin]]</td></tr><tr><td>Tragique</td><td>Terreur et pitié devant un destin inévitable</td><td>Lexique de la fatalité, apostrophes, interrogations</td><td>[[livres/phedre-jean-racine.html|Phèdre]]</td></tr><tr><td>Pathétique</td><td>Émouvoir par la souffrance</td><td>Lexique de la douleur, exclamations, détails sensibles</td><td>[[livres/le-dernier-jour-dun-condamne-victor-hugo.html|Le Dernier Jour d’un condamné]]</td></tr><tr><td>Lyrique</td><td>Partager une émotion intime</td><td>Première personne, images, musicalité</td><td>[[oeuvres/cahier-de-douai-rimbaud/sensation.html|Sensation]], de Rimbaud</td></tr><tr><td>Épique</td><td>Faire admirer un exploit</td><td>Hyperboles, énumérations, actions collectives</td><td>Le récit de la bataille dans [[livres/le-cid-pierre-corneille.html|Le Cid]]</td></tr><tr><td>Satirique</td><td>Critiquer en se moquant</td><td>Ironie, caricature, antiphrase</td><td>[[livres/le-bourgeois-gentilhomme-moliere.html|Le Bourgeois gentilhomme]]</td></tr><tr><td>Polémique</td><td>Combattre une idée ou une personne</td><td>Apostrophes, vocabulaire violent, questions rhétoriques</td><td>[[livres/discours-de-la-servitude-volontaire-etienne-de-la-boetie.html|Discours de la servitude volontaire]]</td></tr><tr><td>Didactique</td><td>Enseigner</td><td>Présent de vérité générale, exemples, connecteurs</td><td>[[livres/entretiens-sur-la-pluralite-des-mondes-fontenelle.html|Entretiens sur la pluralité des mondes]]</td></tr><tr><td>Fantastique</td><td>Faire hésiter entre réel et surnaturel</td><td>Modalisateurs, narrateur troublé, nuit, doute</td><td>[[livres/le-horla-guy-de-maupassant.html|Le Horla]]</td></tr></table></div>"
+   },
+   {
+    "titre": "Comment identifier un registre ?",
+    "html": "<ol><li>Demandez-vous ce que vous ressentez en lisant.</li><li>Cherchez les mots qui produisent cet effet : champ lexical, ponctuation, figures.</li><li>Vérifiez avec la situation : qui parle, à qui, pourquoi ?</li><li>Nommez le registre dominant, puis un registre secondaire s’il y en a un.</li></ol>"
+   },
+   {
+    "titre": "Tragique ou pathétique ?",
+    "html": "<p>Le pathétique fait pleurer sur une souffrance qui aurait pu être évitée. Le tragique suppose une force supérieure (les dieux, la passion, l’hérédité) contre laquelle le héros ne peut rien. Phèdre est tragique : elle condamne sa passion et n’y échappe pas.</p>"
+   },
+   {
+    "titre": "Registre, genre et ton",
+    "html": "<p>Le genre classe les œuvres selon leur forme (roman, théâtre, poésie). Le registre décrit l’effet produit. Une pièce de théâtre peut être comique, une fable satirique, un roman pathétique, et un même texte peut changer de registre en cours de route.</p>"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Combien y a-t-il de registres littéraires ?",
+    "r": "On en étudie en général neuf ou dix au lycée. La liste varie un peu selon les manuels : certains ajoutent l’ironique, le merveilleux ou le délibératif."
+   },
+   {
+    "q": "Quelle différence entre fantastique et merveilleux ?",
+    "r": "Dans le merveilleux, le surnaturel est accepté comme normal. Dans le fantastique, il fait irruption dans un monde réel et provoque le doute."
+   }
+  ]
+ },
+ {
+  "slug": "mouvements-litteraires",
+  "court": "Mouvements littéraires",
+  "title": "Mouvements littéraires : dates, auteurs, œuvres clés",
+  "description": "Humanisme, baroque, classicisme, Lumières, romantisme, réalisme, naturalisme, symbolisme : dates, idées, auteurs et œuvres à lire pour chaque mouvement.",
+  "h1": "Les mouvements littéraires du XVIe au XXe siècle",
+  "reponse": "Un mouvement littéraire réunit des auteurs qui partagent, à une même époque, des idées et des façons d’écrire. Les principaux en France sont l’humanisme, la Pléiade, le baroque, le classicisme, les Lumières, le romantisme, le réalisme, le naturalisme, le Parnasse, le symbolisme et le surréalisme.",
+  "sections": [
+   {
+    "titre": "Frise des mouvements",
+    "html": "<div class=\"defile\"><table class=\"faits mots\"><tr><th scope=\"col\">Mouvement</th><th scope=\"col\">Période</th><th scope=\"col\">Idées</th><th scope=\"col\">À lire</th></tr><tr><td>Humanisme</td><td>XVIe siècle</td><td>Retour aux textes antiques, confiance dans l’éducation, dignité de l’homme</td><td>[[livres/discours-de-la-servitude-volontaire-etienne-de-la-boetie.html|La Boétie]]</td></tr><tr><td>Baroque</td><td>fin XVIe – milieu XVIIe</td><td>Illusion, mouvement, instabilité, goût du mensonge et du théâtre</td><td>[[oeuvres/le-menteur-corneille.html|Le Menteur]], de Corneille</td></tr><tr><td>Classicisme</td><td>surtout 1660 – 1685</td><td>Ordre, clarté, vraisemblance, plaire et instruire</td><td>[[livres/phedre-jean-racine.html|Phèdre]], [[livres/fables-jean-de-la-fontaine.html|Fables]]</td></tr><tr><td>Lumières</td><td>XVIIIe siècle</td><td>Raison, tolérance, critique des pouvoirs</td><td>[[livres/candide-ou-loptimisme-voltaire.html|Candide]]</td></tr><tr><td>Romantisme</td><td>première moitié du XIXe</td><td>Moi, passion, nature, mélange des genres</td><td>[[livres/on-ne-badine-pas-avec-lamour-alfred-de-musset.html|On ne badine pas avec l’amour]]</td></tr><tr><td>Réalisme</td><td>vers 1830 – 1880</td><td>Montrer la société telle qu’elle est, détails exacts</td><td>[[livres/pierre-et-jean-guy-de-maupassant.html|Pierre et Jean]]</td></tr><tr><td>Naturalisme</td><td>vers 1865 – 1890</td><td>Le roman comme expérience : milieu, hérédité, corps</td><td>[[livres/therese-raquin-emile-zola.html|Thérèse Raquin]], [[livres/pot-bouille-emile-zola.html|Pot-Bouille]]</td></tr><tr><td>Symbolisme</td><td>fin du XIXe</td><td>Suggérer plutôt que nommer, musique, correspondances</td><td>[[livres/les-fleurs-du-mal-charles-baudelaire.html|Les Fleurs du mal]] (précurseur)</td></tr><tr><td>Surréalisme</td><td>à partir de 1924</td><td>Rêve, inconscient, écriture automatique</td><td>Œuvres encore protégées</td></tr></table></div><p>Les dates sont des repères : les mouvements se chevauchent et un auteur peut en traverser plusieurs.</p>"
+   },
+   {
+    "titre": "Classicisme ou baroque ?",
+    "html": "<p>Le baroque aime le mouvement, le déguisement, l’excès. Le classicisme cherche l’équilibre, la règle et la clarté. Corneille passe de l’un à l’autre : Le Menteur joue avec l’illusion, ses tragédies vont vers la règle.</p>"
+   },
+   {
+    "titre": "Réalisme ou naturalisme ?",
+    "html": "<p>Les deux décrivent la société avec précision. Le naturalisme de Zola ajoute une ambition scientifique : observer comment le milieu et l’hérédité agissent sur les personnages. Dans Thérèse Raquin, il présente ses héros comme des tempéraments à étudier.</p>"
+   },
+   {
+    "titre": "Comment s’en servir dans une copie ?",
+    "html": "<p>Citez le mouvement pour expliquer un choix d’écriture, pas pour décorer l’introduction. « Musset mélange le comique et le tragique, ce que revendique le drame romantique » apprend quelque chose. « Musset est un auteur romantique » ne suffit pas.</p>"
+   }
+  ],
+  "faq": [
+   {
+    "q": "Quel est le mouvement de Baudelaire ?",
+    "r": "Baudelaire est au carrefour du romantisme, du Parnasse et du symbolisme, dont il est le précurseur. Il est difficile de le ranger dans un seul mouvement."
+   },
+   {
+    "q": "À quel mouvement appartient Maupassant ?",
+    "r": "Au réalisme, avec des liens avec le naturalisme et une part fantastique dans des nouvelles comme Le Horla."
+   },
+   {
+    "q": "Quel mouvement au XVIIIe siècle ?",
+    "r": "Les Lumières, avec Voltaire, Montesquieu, Diderot et Rousseau."
+   }
+  ]
+ }
+]

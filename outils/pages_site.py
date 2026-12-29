@@ -72,6 +72,12 @@ def generate(books, data, pct, contenus, textes, cats, auths, cat_slug, auth_slu
         h += ('<section><h2>Ce qui change pour le bac 2028</h2><p>Pour l’année 2027-2028 (épreuves de juin 2028), l’objet d’étude « poésie » est renouvelé '
               '(note de service publiée au Bulletin officiel n° 41 du 29 octobre 2026) :</p><ul class="puces">'
               + "".join(f"<li><strong>{E(t)}</strong>, {E(a)} — parcours : {E(pc)}</li>" for a, t, pc in BAC_2028_POESIE) + "</ul></section>\n")
+        h += ('<section><h2>Les méthodes pour l’écrit et l’oral</h2><ul class="puces">'
+              f'<li><a href="{p.rel("methode/oral-bac-francais.html")}">L’oral du bac de français</a> : déroulé, barème et questions d’entretien.</li>'
+              f'<li><a href="{p.rel("methode/explication-lineaire.html")}">L’explication linéaire</a>, et nos <a href="{p.rel("explications-lineaires.html")}">explications rédigées</a>.</li>'
+              f'<li><a href="{p.rel("methode/commentaire-de-texte.html")}">Le commentaire de texte</a> et <a href="{p.rel("methode/dissertation-francais.html")}">la dissertation</a>.</li>'
+              f'<li><a href="{p.rel("methode/question-de-grammaire.html")}">La question de grammaire</a> et <a href="{p.rel("methode/figures-de-style.html")}">les figures de style</a>.</li>'
+              f'<li><a href="{p.rel("quiz-litterature.html")}">Les quiz</a> pour vérifier sa lecture.</li></ul></section>\n')
         h += ('<section><h2>Sources</h2><p>Listes établies d’après les notes de service publiées au Bulletin officiel de l’Éducation nationale '
               '(<a href="https://www.education.gouv.fr/bo/2025/Hebdo30/MENE2518792N">BO n° 30 du 24 juillet 2025</a>, '
               '<a href="https://www.education.gouv.fr/bo/2026/Hebdo41/MENE2626341N">BO n° 41 du 29 octobre 2026</a>). '
@@ -126,9 +132,31 @@ def generate(books, data, pct, contenus, textes, cats, auths, cat_slug, auth_slu
           "Livres pour comprendre l’argent et l’économie", "25 classiques d’économie et d’argent à lire en ligne, du plus court au plus long : Bastiat, Smith, Zola…",
           "Ces classiques d’économie, de commerce et d’argent sont classés du plus court au plus long, pour commencer par ceux qui se lisent en une heure.",
           argent, [col_t, col_a, col_mots, col_temps], M_MOTS + " Sélection : catégories « Business » et « Économie » du catalogue.")
+    aud1 = sorted([(b, data[b["id"]]) for b in books if b["audio"] and data.get(b["id"], {}).get("ecoute_reelle") and data[b["id"]]["ecoute_min"] <= 65], key=lambda x: x[1]["ecoute_min"])
+    liste("livres-audio-courts-gratuits", f"Livres audio courts et gratuits : {len(aud1)} classiques d’environ 1 h", "Livres audio courts et gratuits",
+          f"{len(aud1)} livres audio gratuits d’environ une heure ou moins, à écouter en ligne en version intégrale : Maupassant, Rimbaud, Sénèque, Voltaire, Verne.".replace("Maupassant, ", ""),
+          f"Ces {len(aud1)} classiques s’écoutent en une heure environ, le temps d’un trajet ou d’une promenade. Tous sont en version intégrale et en écoute libre, du plus court au plus long.",
+          aud1, [("Livre audio", lambda b, d: f'<a href="{p_dummy.rel("livres/" + b["slug"] + "/livre-audio.html")}">{E(b["title"])}</a>'), col_a, ("Durée", lambda b, d: duree(d["ecoute_min"])), ("Genre", lambda b, d: E(b["category"]))],
+          "Durées réelles des enregistrements des Éditions Promet. Voix de synthèse, contrôlée avant publication.")
+    th = sorted([x for x in fr if x[0]["category"] in ("Comédie", "Drame") and x[0]["author"] in ("Molière", "Jean Racine", "Pierre Corneille", "Marivaux", "Beaumarchais", "Alfred de Musset", "Victor Hugo", "Edmond Rostand", "William Shakespeare", "Sophocle", "Euripide", "Aristophane") and 3000 <= x[1]["mots"]], key=lambda x: x[1]["mots"])
+    if len(th) >= 10:
+        liste("pieces-de-theatre-classiques", f"Pièces de théâtre classiques à lire : {len(th)} œuvres par longueur", "Pièces de théâtre classiques à lire",
+              f"{len(th)} pièces de théâtre classiques de Molière, Racine, Corneille, Marivaux ou Shakespeare, classées par longueur, avec le temps de lecture.",
+              f"{len(th)} pièces de Molière, Racine, Corneille, Shakespeare et d’autres auteurs étudiés en classe, de la plus courte à la plus longue. La plus brève se lit en {duree(th[0][1]['lecture_min'])}.",
+              th, [("Pièce", lambda b, d: lien(p_dummy, b)), col_a, col_mots, col_temps], M_MOTS + " Le compte inclut les noms des personnages et les didascalies.")
+    import csv
+    vues = {int(r["id"]): int(r["vues_wiki_12m"] or 0) for r in csv.DictReader(open(os.path.join(ROOT, "seo", "mots-cles.csv"), encoding="utf-8"))} if os.path.exists(os.path.join(ROOT, "seo", "mots-cles.csv")) else {}
+    pop = sorted([(b, data[b["id"]]) for b in books if vues.get(b["id"], 0) > 40000 and b["id"] in data and b["category"] in ("Roman", "Classiques", "Drame", "Aventure", "Historique", "Comédie", "Fantastique", "Policier", "Romance", "Contes", "Science-fiction", "Jeunesse", "Poésie", "Thriller", "Philosophie", "Politique")
+                  and not re.match(r"(Honoré de|Victor Hugo|Vie de|Histoire de)", b["title"])], key=lambda x: -vues[x[0]["id"]])[:50]
+    if len(pop) >= 30:
+        liste("classiques-les-plus-recherches", "Les 50 classiques les plus recherchés : que lire en premier ?", "Les 50 classiques les plus recherchés",
+              "Quels classiques lire en premier ? Les 50 œuvres les plus consultées sur Wikipédia en français parmi notre catalogue, avec leur temps de lecture.",
+              f"Pour choisir par quel classique commencer, voici les {len(pop)} œuvres de notre catalogue dont l’article Wikipédia en français a été le plus consulté en un an, avec le temps qu’il faut pour les lire.",
+              pop, [col_t, col_a, ("Vues Wikipédia", lambda b, d: nb(vues[b["id"]])), col_temps],
+              "Nombre de consultations de l’article Wikipédia en français de chaque œuvre sur douze mois, relevé en décembre 2026. Une adaptation au cinéma peut faire monter une œuvre. " + M_MOTS)
     def idx_listes(p):
         return '<p class="reponse">Des listes de lecture construites à partir de nos mesures sur le texte intégral : longueur, temps de lecture, lisibilité.</p><ul class="puces">' + "".join(
-            f'<li><a href="{s}.html">{E(h)}</a> ({n} livres)</li>' for s, h, n in listes) + "</ul>\n"
+            f'<li><a href="{s}.html">{E(h)}</a> ({n} livres)</li>' for s, h, n in listes) + '<li><a href="morales-des-fables-de-la-fontaine.html">Morales des Fables de La Fontaine</a></li><li><a href="poemes-courts-a-apprendre.html">Poèmes courts à apprendre par cœur</a></li></ul>\n'
     simple_page("listes/index.html", "Listes de lecture : classiques courts, philo, stoïcisme",
                 "Listes de lecture fondées sur des données : classiques courts, livres de philosophie pour débuter, stoïcisme, économie.", "Listes de lecture", idx_listes, reg)
 
@@ -264,7 +292,7 @@ def ressources(books, reg):
 
 # ---------- sitemaps, robots, llms ----------
 GROUPES = [("livres", r"^livres/[^/]+\.html$"), ("fiches", r"^(livres|oeuvres)/[^/]+/.+\.html$"), ("oeuvres", r"^oeuvres/[^/]+\.html$"),
-           ("listes-etudes", r"^(listes|etudes)/"), ("pages", r".*")]
+           ("methode", r"^methode/"), ("listes-etudes", r"^(listes|etudes)/"), ("pages", r".*")]
 STATIC = ["index.html", "catalogue.html", "app.html", "defi-lecture-2027.html", "tarif.html", "faq.html", "mode-de-lecture.html", "obtenir-gratuitement.html",
           "seulement-chez-nous.html", "relations.html", "presse.html", "telechargement.html", "devenir-auteur.html", "devenir-partenaire.html", "affiliation.html",
           "mentions-legales.html", "conditions-utilisation.html", "confidentialite.html", "nous-contacter.html", "acheter-carte-cadeau.html"]
@@ -313,6 +341,11 @@ def sitemaps_robots_llms(books, reg, lastmod):
          "## Pages clés",
          f"- [Bac de français 2027 : les œuvres au programme]({SITE}/bac-francais-2027.html)",
          f"- [Tous les livres]({SITE}/livres/index.html)",
+         f"- [Fiches de lecture]({SITE}/fiches-de-lecture.html)",
+         f"- [Explications linéaires rédigées]({SITE}/explications-lineaires.html)",
+         f"- [Méthodes du bac de français]({SITE}/methode/index.html)",
+         f"- [Figures de style : définitions et exemples]({SITE}/methode/figures-de-style.html)",
+         f"- [Morales des Fables de La Fontaine]({SITE}/listes/morales-des-fables-de-la-fontaine.html)",
          f"- [Livres audio]({SITE}/livres/livres-audio.html)",
          f"- [Listes de lecture]({SITE}/listes/index.html)",
          f"- [Études de données]({SITE}/etudes/index.html)",

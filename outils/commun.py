@@ -134,7 +134,7 @@ class Page:
 </head>
 <body>
 <header class="haut"><div class="cadre"><a class="logo" href="{r('index.html')}" aria-label="Éditions Promet, accueil"><img src="{r('assets/promet.png')}" alt="PROMET" width="158" height="53"></a>
-<nav aria-label="Navigation"><a href="{r('livres/index.html')}">Tous les livres</a><a href="{r('bac-francais-2027.html')}">Bac de français</a><a href="{r('livres/livres-audio.html')}">Livres audio</a><a class="bt" href="{r('app.html')}?src=seo">Ouvrir PROMET</a></nav></div></header>
+<nav aria-label="Navigation"><a href="{r('livres/index.html')}">Tous les livres</a><a href="{r('bac-francais-2027.html')}">Bac de français</a><a href="{r('fiches-de-lecture.html')}">Fiches de lecture</a><a href="{r('livres/livres-audio.html')}">Livres audio</a><a class="bt" href="{r('app.html')}?src=seo">Ouvrir PROMET</a></nav></div></header>
 <main class="cadre">
 '''
 
@@ -146,7 +146,7 @@ class Page:
             bar = f'<div class="barre-mobile"><a class="bt" href="{E(href)}">{E(label)}</a></div>\n'
         return f'''</main>
 {bar}<footer class="pied"><div class="cadre">
-<nav aria-label="Pied de page"><a href="{r('index.html')}">Accueil</a><a href="{r('livres/index.html')}">Tous les livres</a><a href="{r('bac-francais-2027.html')}">Bac de français 2027</a><a href="{r('livres/livres-audio.html')}">Livres audio</a><a href="{r('listes/index.html')}">Listes de lecture</a><a href="{r('etudes/index.html')}">Études</a><a href="{r('defi-lecture-2027.html')}">Défi lecture 2027</a><a href="{r('ressources-enseignants.html')}">Profs et CDI</a><a href="{r('tarif.html')}">Tarif</a><a href="{r('a-propos.html')}">À propos</a><a href="{r('charte-editoriale.html')}">Charte éditoriale</a><a href="{r('nous-contacter.html')}">Contact</a><a href="{r('mentions-legales.html')}">Mentions légales</a></nav>
+<nav aria-label="Pied de page"><a href="{r('index.html')}">Accueil</a><a href="{r('livres/index.html')}">Tous les livres</a><a href="{r('bac-francais-2027.html')}">Bac de français 2027</a><a href="{r('fiches-de-lecture.html')}">Fiches de lecture</a><a href="{r('explications-lineaires.html')}">Explications linéaires</a><a href="{r('methode/index.html')}">Méthode</a><a href="{r('methode/figures-de-style.html')}">Figures de style</a><a href="{r('quiz-litterature.html')}">Quiz</a><a href="{r('livres/livres-audio.html')}">Livres audio</a><a href="{r('listes/index.html')}">Listes de lecture</a><a href="{r('etudes/index.html')}">Études</a><a href="{r('defi-lecture-2027.html')}">Défi lecture 2027</a><a href="{r('ressources-enseignants.html')}">Profs et CDI</a><a href="{r('tarif.html')}">Tarif</a><a href="{r('a-propos.html')}">À propos</a><a href="{r('charte-editoriale.html')}">Charte éditoriale</a><a href="{r('nous-contacter.html')}">Contact</a><a href="{r('mentions-legales.html')}">Mentions légales</a></nav>
 <p>Éditions Promet · textes du domaine public, éditions numériques et livres audio · © 2026 Promet.</p></div></footer>
 </body>
 </html>
@@ -159,8 +159,13 @@ def write_page(path, content, registry):
     """Écrit la page ; %%MAJ%% / %%MAJISO%% = date réelle de dernière modification du contenu."""
     h = page_hash(content)
     old = LASTMOD.get(path)
-    d = old[1] if old and old[0] == h else TODAY
+    prev = ANCIENNES.get(path)   # page publiée avant cette génération : (empreinte du contenu, date affichée)
+    if prev and prev[0] == h: d = prev[1]
+    elif not prev and old and old[0] == h: d = old[1]
+    else: d = TODAY
     LASTMOD[path] = [h, d]
+    # espace insécable devant la ponctuation double dans les titres : jamais de « : » seul en début de ligne
+    content = re.sub(r"<h([12])([^>]*)>(.*?)</h\1>", lambda m: f"<h{m[1]}{m[2]}>" + re.sub(r" ([:?!;»])", "\u00a0\\1", m[3]).replace("« ", "«\u00a0") + f"</h{m[1]}>", content, flags=re.S)
     content = content.replace("%%MAJISO%%", d).replace("%%MAJ%%", date_fr(d))
     full = os.path.join(ROOT, path)
     os.makedirs(os.path.dirname(full), exist_ok=True)
@@ -168,7 +173,21 @@ def write_page(path, content, registry):
     registry.append(path)
 
 def page_hash(content):
-    return hashlib.sha1(content.encode()).hexdigest()[:16]
+    """Empreinte du contenu principal seul : un lien ajouté au menu ou au pied de page ne change pas la date de mise à jour."""
+    m = re.search(r"<main[^>]*>(.*?)</main>", content, re.S)
+    t = m.group(1) if m else content
+    t = re.sub(r'<time datetime="[^"]*">[^<]*</time>', "", t)
+    return hashlib.sha1(t.replace("\u00a0", " ").encode()).hexdigest()[:16]
+
+ANCIENNES = {}
+def memoriser_pages(paths):
+    """À appeler avant d'effacer les pages : garde leur empreinte et la date affichée."""
+    for f in paths:
+        s = open(f, encoding="utf-8").read()
+        m = re.search(r'<time datetime="(\d{4}-\d\d-\d\d)"', s)
+        p = os.path.relpath(f, ROOT)
+        d = m.group(1) if m else (LASTMOD.get(p) or [None, None])[1]
+        if d: ANCIENNES[p] = (page_hash(s), d)
 
 def save_lastmod(paths):
     keep = {p: LASTMOD[p] for p in paths if p in LASTMOD}
@@ -177,9 +196,16 @@ def save_lastmod(paths):
 
 # ---------- petites règles de langue ----------
 VOYELLES = "AEIOUYÉÈÊÂÎÔÛaeiouyéèêâîôûhH"
+H_MUET = ("Honoré", "Henri", "Henry", "Hector", "Homère", "Horace", "Hérodote", "Hippolyte", "Hermès", "Hésiode", "Hélène", "Hégésippe")
 def de(a):
     """« de Voltaire », « d’Étienne de La Boétie »."""
-    return ("d’" if a[:1] in VOYELLES[:-2] else "de ") + a
+    return ("d’" if a[:1] in VOYELLES[:-2] or a.startswith(H_MUET) else "de ") + a
+
+def de_titre(t):
+    """« de Candide », « d’Antigone », « du Cid », « des Fourberies de Scapin »."""
+    if t.startswith("Le "): return "du " + t[3:]
+    if t.startswith("Les "): return "des " + t[4:]
+    return ("d’" if t[:1] in VOYELLES[:-2] else "de ") + t
 
 def nom_court(auteur):
     """Nom pour les titres : « Jean de La Fontaine » -> « La Fontaine », « Alfred de Musset » -> « Musset »."""

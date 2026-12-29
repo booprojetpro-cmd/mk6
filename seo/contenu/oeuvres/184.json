@@ -1,0 +1,973 @@
+{
+ "id": 184,
+ "titre_court": "Hamlet",
+ "genre": "tragédie en cinq actes",
+ "date": "1603",
+ "reponse_directe": "Hamlet est une tragédie de William Shakespeare, écrite vers 1600 et publiée en 1603. À Elseneur, le spectre du roi de Danemark apprend à son fils Hamlet qu’il a été empoisonné par son frère Claudius, devenu roi et époux de la reine. Hamlet doit le venger ; il feint la folie, doute, tarde, et meurt en tuant l’assassin.",
+ "resume_court": "Un prince en deuil reçoit d’un fantôme l’ordre de tuer son oncle. Pour cacher son projet, il joue les fous ; pour vérifier le crime, il fait représenter devant la cour une pièce qui le reproduit. Mais il épargne le roi en prière et tue par erreur Polonius. Ophélia, fille du mort, perd la raison et se noie. Son frère Laërtes accepte alors un duel truqué, où une épée et une coupe empoisonnées tuent presque toute la famille royale.",
+ "resume": [
+  "La pièce se passe au château d’Elseneur, au Danemark. Moins de deux mois après la mort du roi Hamlet, son frère Claudius est monté sur le trône et a épousé la veuve, Gertrude. Sur la plate-forme, les gardes ont vu passer une ombre en armure qui ressemble au roi défunt. Horatio, ami du prince Hamlet, la voit à son tour et décide de l’avertir. Le jeune homme, vêtu de noir, est déjà révolté par le remariage de sa mère. La nuit suivante, le fantôme lui parle seul à seul : il n’a pas été piqué par un serpent, comme on le raconte, il a été empoisonné par Claudius pendant son sommeil. Il exige vengeance, mais demande à son fils d’épargner Gertrude. Hamlet fait jurer le silence à ses compagnons et annonce qu’il prendra peut-être un air bizarre.",
+  "Tout le monde cherche bientôt la cause de sa folie. Polonius, conseiller du roi, a interdit à sa fille Ophélia de recevoir le prince ; il conclut que Hamlet est malade d’amour. Claudius, plus méfiant, fait venir deux camarades d’enfance, Rosencrantz et Guildenstern, pour le sonder. Hamlet les démasque. L’arrivée d’une troupe de comédiens lui donne une idée : il fera jouer une pièce semblable au meurtre de son père et observera le visage du roi, car le spectre pourrait être un démon venu le tromper.",
+  "À l’acte III, Claudius et Polonius, cachés, écoutent une conversation entre Hamlet et Ophélia. Le prince, après avoir médité sur la vie et la mort, rejette brutalement la jeune fille et lui ordonne d’entrer au cloître. Le roi comprend que l’amour n’explique rien et décide de l’envoyer en Angleterre. Le soir, on joue la pièce. Quand l’acteur verse le poison dans l’oreille du roi endormi, Claudius se lève et sort : Hamlet tient sa preuve. Peu après, il trouve le roi à genoux et pourrait le tuer, mais il renonce, de peur d’envoyer au ciel un homme en prière. Dans la chambre de sa mère, il entend un bruit derrière la tapisserie, frappe et tue Polonius en croyant atteindre le roi. Il reproche à Gertrude son remariage ; le fantôme reparaît pour ranimer sa volonté.",
+  "À l’acte IV, Claudius embarque Hamlet avec Rosencrantz et Guildenstern, porteurs d’une lettre qui demande sa mise à mort. En chemin, le prince croise l’armée de Fortinbras, prince de Norvège, et s’accuse de lenteur. Pendant son absence, Ophélia, privée de son père, devient folle, chante et distribue des fleurs. Laërtes, son frère, rentre de France à la tête d’une révolte et réclame vengeance. Claudius le retourne contre Hamlet, que des pirates viennent de ramener au Danemark. Les deux hommes préparent un assaut d’escrime : Laërtes aura une épée pointue et empoisonnée, et le roi tiendra prête une coupe de poison. La reine annonce alors qu’Ophélia s’est noyée dans un ruisseau.",
+  "L’acte V s’ouvre au cimetière. Hamlet plaisante avec un fossoyeur, tient dans ses mains le crâne du bouffon Yorick, puis découvre que la tombe est celle d’Ophélia. Il se bat avec Laërtes dans la fosse et crie qu’il l’aimait plus que quarante mille frères. Il raconte ensuite à Horatio comment il a remplacé la lettre du roi par une autre, qui envoie Rosencrantz et Guildenstern à la mort. Il accepte l’assaut malgré un mauvais pressentiment. Gertrude boit par erreur la coupe destinée à son fils. Laërtes blesse Hamlet avec la lame empoisonnée ; les fleurets changent de main et il est blessé à son tour. La reine meurt, Laërtes avoue tout. Hamlet frappe Claudius et le force à boire. Mourant, il empêche Horatio de le suivre dans la mort et le charge de raconter son histoire. Il donne sa voix à Fortinbras, qui arrive de Pologne, trouve les corps et fait rendre à Hamlet les honneurs d’un soldat."
+ ],
+ "chapitres": [
+  {
+   "titre": "Acte I, scène 1 — L’ombre sur la plate-forme",
+   "resume": "Minuit, devant le château d’Elseneur. Bernardo relève le soldat Francisco, puis Marcellus arrive avec Horatio, qui ne croit pas aux apparitions. L’ombre du roi mort passe en armure ; Horatio lui parle, elle s’éloigne sans répondre. Il explique alors pourquoi le royaume s’arme : l’ancien roi avait tué Fortinbras de Norvège et gagné ses terres, que le fils du vaincu veut reprendre. Le fantôme revient et semble sur le point de parler quand le coq chante. Horatio propose de prévenir le jeune Hamlet : à lui, l’esprit parlera.",
+   "citation": "ceci annonce quelque étrange explosion dans notre royaume."
+  },
+  {
+   "titre": "Acte I, scène 2 — Le deuil de Hamlet",
+   "resume": "Dans la grande salle, Claudius justifie son mariage avec la veuve de son frère, envoie Voltimand et Cornélius auprès du roi de Norvège et autorise Laërtes à regagner la France. Hamlet, seul en noir, répond par des mots amers ; le roi et la reine lui reprochent un chagrin excessif et le prient de ne pas retourner à Wittenberg. Resté seul, il dit son dégoût du monde et sa colère contre sa mère, remariée en moins de deux mois. Horatio, Marcellus et Bernardo lui racontent l’apparition. Il décide de veiller avec eux la nuit même.",
+   "citation": "Fragilité, ton nom est femme !"
+  },
+  {
+   "titre": "Acte I, scène 3 — Les conseils à Ophélia",
+   "resume": "Laërtes, prêt à embarquer, met sa sœur Ophélia en garde : l’amour du prince est une fantaisie passagère, et Hamlet n’est pas libre de choisir sa femme. Elle promet d’y penser, mais lui demande de suivre lui-même ses leçons. Polonius bénit son fils et lui récite une série de préceptes sur les amis, l’argent, les vêtements et la parole. Une fois Laërtes parti, il interroge sa fille, se moque des serments de Hamlet et lui interdit de lui parler. Ophélia se soumet.",
+   "citation": "sois vrai envers toi-même"
+  },
+  {
+   "titre": "Acte I, scène 4 — L’appel du fantôme",
+   "resume": "Hamlet, Horatio et Marcellus attendent dans le froid. Au loin, trompettes et canons accompagnent les beuveries du roi ; Hamlet condamne cette coutume, qui salit la réputation des Danois. Le fantôme paraît. Le prince l’interroge sans savoir s’il vient du ciel ou de l’enfer. L’ombre lui fait signe de la suivre à l’écart. Ses amis craignent qu’elle ne l’entraîne vers la falaise ou la folie et tentent de le retenir. Il se dégage et part derrière elle ; les deux autres décident de le suivre.",
+   "citation": "Il y a quelque chose de vermoulu dans l’état du Danemark."
+  },
+  {
+   "titre": "Acte I, scène 5 — La révélation du spectre",
+   "resume": "Le fantôme dit qu’il est l’esprit du père de Hamlet, condamné à souffrir jusqu’à la purification de ses fautes. Il révèle le crime : Claudius a séduit la reine, puis l’a empoisonné par l’oreille pendant sa sieste au verger. Il demande vengeance, sans toucher à Gertrude. Hamlet jure de tout oublier sauf cet ordre. À Horatio et Marcellus, il refuse de répondre, puis leur fait jurer, sur son épée, de garder le secret, même s’il adopte un comportement étrange. La voix du mort, sous terre, répète l’ordre de jurer.",
+   "citation": "Notre siècle est en désarroi. O fatalité maudite, que je sois jamais né pour le remettre en ordre !"
+  },
+  {
+   "titre": "Acte II, scène 1 — Polonius fait surveiller son fils",
+   "resume": "Polonius envoie son domestique Reynaldo à Paris avec de l’argent pour Laërtes et une mission : prêcher le faux auprès de ses connaissances pour savoir comment il se conduit. Au milieu de ses explications, il perd le fil. Ophélia entre, effrayée : Hamlet est venu la voir, les vêtements défaits, très pâle ; il lui a tenu le poignet, l’a longuement regardée, a soupiré et est sorti sans un mot. Polonius croit que le refus de sa fille a rendu le prince fou d’amour et court prévenir le roi.",
+   "citation": "Le hameçon de votre mensonge prendra ainsi la carpe de la vérité"
+  },
+  {
+   "titre": "Acte II, scène 2 — Les espions et les comédiens",
+   "resume": "Le roi charge Rosencrantz et Guildenstern de découvrir ce qui tourmente Hamlet. Les ambassadeurs annoncent que Fortinbras renonce à attaquer le Danemark et demande le passage vers la Pologne. Polonius lit une lettre d’amour du prince et propose de l’épier avec Ophélia. Hamlet se moque du vieux conseiller, fait avouer aux deux amis qu’on les a envoyés chercher et accueille une troupe d’acteurs. L’un d’eux pleure en récitant la mort de Priam. Seul, Hamlet a honte de sa propre inaction et prépare son piège : une pièce qui montrera au roi un meurtre semblable au sien.",
+   "citation": "cette pièce est le piège où je surprendrai la conscience du roi."
+  },
+  {
+   "titre": "Acte III, scène 1 — Le monologue et la rupture",
+   "resume": "Rosencrantz et Guildenstern n’ont rien appris. Le roi et Polonius se cachent pour observer Hamlet et Ophélia ; Claudius avoue en aparté le poids de sa faute. Hamlet entre et se demande s’il vaut mieux supporter la vie ou la quitter : seule la peur de l’inconnu retient les hommes. Ophélia lui rend ses cadeaux. Il dit l’avoir aimée, puis le nie, insulte les femmes et l’envoie au cloître. Elle pleure la ruine d’un noble esprit. Le roi, qui ne croit ni à l’amour ni à la folie, décide de l’expédier en Angleterre.",
+   "citation": "Être ou n’être pas, voilà la question"
+  },
+  {
+   "titre": "Acte III, scène 2 — La Souricière",
+   "resume": "Hamlet conseille aux acteurs un jeu naturel et demande à Horatio de surveiller le roi. Devant la cour, une pantomime puis une pièce montrent un roi empoisonné dans son jardin et une reine qui avait promis de ne jamais se remarier. Quand le meurtrier Lucianus verse le poison, Claudius se lève et réclame de la lumière. Hamlet exulte. Rosencrantz et Guildenstern lui annoncent que la reine veut le voir ; il leur tend une flûte et leur reproche de vouloir jouer de lui. Il part chez sa mère, résolu à parler durement sans la frapper.",
+   "citation": "je lui parlerai de poignards, mais je n’en mettrai point en usage."
+  },
+  {
+   "titre": "Acte III, scène 3 — Le roi en prière",
+   "resume": "Claudius juge la folie de Hamlet dangereuse et ordonne à Rosencrantz et Guildenstern de l’accompagner en Angleterre. Polonius va se cacher chez la reine. Seul, le roi reconnaît le meurtre de son frère ; il voudrait se repentir, mais ne peut renoncer à la couronne ni à Gertrude. Il s’agenouille. Hamlet entre, l’épée prête, et s’arrête : tué en prière, l’assassin irait au ciel, alors que son père est mort sans confession. Il remet sa vengeance à plus tard. Le roi se relève et avoue que sa prière était vide.",
+   "citation": "Mes paroles s’envolent, mes pensées demeurent ici-bas."
+  },
+  {
+   "titre": "Acte III, scène 4 — Hamlet et sa mère",
+   "resume": "Polonius se glisse derrière la tapisserie. Hamlet accuse la reine avec une telle violence qu’elle appelle au secours ; Polonius crie, et le prince le transperce en croyant frapper le roi. Il oblige ensuite Gertrude à comparer les portraits de ses deux maris et la supplie de ne plus partager le lit de Claudius. Le fantôme revient rappeler à Hamlet sa mission ; la reine ne le voit pas et croit son fils fou. Elle promet de ne pas révéler que cette folie est feinte. Il sort en traînant le corps.",
+   "citation": "O Hamlet, tu as brisé mon cœur en deux."
+  },
+  {
+   "titre": "Acte IV, scène 1 — La reine annonce le meurtre",
+   "resume": "Gertrude rejoint le roi, bouleversée. Elle raconte que Hamlet, fou comme la mer et le vent, a tué Polonius derrière la tapisserie, et ajoute qu’il pleure son geste. Claudius comprend aussitôt qu’il aurait pu être à la place du mort. Il redoute surtout qu’on lui reproche de ne pas avoir enfermé son neveu. Il décide de le faire embarquer dès le lever du soleil et envoie Rosencrantz et Guildenstern chercher le prince et le cadavre.",
+   "citation": "mon âme est pleine de discorde et d’effroi."
+  },
+  {
+   "titre": "Acte IV, scène 2 — L’éponge",
+   "resume": "Scène très courte. Rosencrantz et Guildenstern demandent à Hamlet où il a mis le corps de Polonius. Il refuse de répondre et traite Rosencrantz d’éponge : les courtisans absorbent les faveurs du roi, qui les pressera quand il en aura besoin. Il ajoute une énigme sur le corps et le roi, puis se laisse conduire vers Claudius en lançant un refrain de jeu d’enfants, comme si toute la cour partait à la chasse.",
+   "citation": "un méchant propos doit mourir dans une sotte oreille."
+  },
+  {
+   "titre": "Acte IV, scène 3 — L’exil en Angleterre",
+   "resume": "Claudius explique à sa suite qu’il ne peut punir Hamlet ouvertement, car le peuple l’aime. Interrogé sur Polonius, le prince répond qu’il est à souper, non là où il mange mais là où il est mangé, et montre qu’un roi peut finir dans le ventre d’un mendiant. Il révèle enfin où est le corps. Le roi lui annonce son départ immédiat pour l’Angleterre, présenté comme une mesure de protection. Resté seul, il dévoile le contenu de ses lettres : elles exigent la mort de Hamlet.",
+   "citation": "Votre roi bien gras et votre mendiant bien maigre ne font qu’un service différent"
+  },
+  {
+   "titre": "Acte IV, scène 4 — L’armée de Fortinbras",
+   "resume": "Dans une plaine du Danemark, Fortinbras fait demander le passage promis pour ses troupes. Hamlet interroge un capitaine : l’armée norvégienne va combattre pour un petit morceau de Pologne qui ne vaut presque rien. Resté en arrière, le prince se compare à ces soldats. Vingt mille hommes risquent la mort pour une fantaisie de gloire, et lui, dont le père est assassiné et la mère déshonorée, laisse tout dormir. Il se promet de n’avoir plus que des pensées sanglantes.",
+   "citation": "Oh ! désormais que mes pensées soient sanglantes, ou estimées à néant !"
+  },
+  {
+   "titre": "Acte IV, scène 5 — La folie d’Ophélia",
+   "resume": "Horatio décrit à la reine l’état d’Ophélia. La jeune fille entre et chante des couplets sur un mort et sur une fille séduite. Le roi énumère les malheurs qui s’accumulent. Laërtes, revenu en secret de France, force les portes avec une foule qui veut le proclamer roi et réclame son père. Claudius l’apaise en affirmant son innocence. Ophélia reparaît, parée de fleurs et de brins de paille, et distribue romarin, pensées, fenouil et rue. Devant ce spectacle, Laërtes accepte d’écouter le roi.",
+   "citation": "nous savons ce que nous sommes, mais nous ne savons pas ce que nous pouvons être."
+  },
+  {
+   "titre": "Acte IV, scène 6 — La lettre des matelots",
+   "resume": "Des matelots remettent à Horatio une lettre de Hamlet. Le prince y raconte qu’un navire pirate a attaqué le sien : monté à l’abordage, il s’est retrouvé seul prisonnier. Les pirates l’ont bien traité et l’ont ramené au Danemark. Rosencrantz et Guildenstern, eux, continuent leur route vers l’Angleterre. Hamlet demande à son ami de faire porter d’autres lettres au roi et de le rejoindre au plus vite, car il a des choses graves à lui apprendre.",
+   "citation": "J’ai à te dire à l’oreille des paroles qui te rendront muet"
+  },
+  {
+   "titre": "Acte IV, scène 7 — Le complot et la noyade",
+   "resume": "Claudius explique à Laërtes pourquoi il n’a pas puni Hamlet : la reine l’adore et le peuple aussi. Une lettre annonce le retour du prince. Le roi flatte alors le talent d’escrimeur de Laërtes et propose un assaut truqué, où celui-ci choisira une épée non émoussée. Laërtes veut en empoisonner la pointe ; Claudius ajoute une coupe de poison, en cas d’échec. La reine entre : Ophélia, qui accrochait des guirlandes à un saule, est tombée dans le ruisseau et s’est noyée.",
+   "citation": "Votre sœur est noyée, Laërtes."
+  },
+  {
+   "titre": "Acte V, scène 1 — Le cimetière",
+   "resume": "Deux paysans creusent une tombe en discutant du droit d’une noyée à la terre chrétienne. Hamlet et Horatio arrivent. Le prince regarde rouler les crânes, imagine des courtisans et des hommes de loi, joute avec le fossoyeur, puis reconnaît le crâne d’Yorick, le bouffon de son enfance. Un cortège s’avance : c’est l’enterrement d’Ophélia. Laërtes saute dans la fosse pour embrasser sa sœur ; Hamlet se découvre et s’y jette aussi. On les sépare. Le roi rappelle à Laërtes leur projet.",
+   "citation": "J’aimais Ophélia. Quarante mille frères ne pourraient pas, avec toute leur somme d’amour, monter au même total que moi"
+  },
+  {
+   "titre": "Acte V, scène 2 — Le duel et la mort de Hamlet",
+   "resume": "Hamlet raconte comment il a découvert et remplacé la lettre qui le condamnait. Osrick, courtisan ridicule, vient l’inviter à l’assaut contre Laërtes. Malgré un pressentiment, il accepte et demande pardon à son adversaire. Il gagne les deux premières passes ; la reine boit la coupe empoisonnée. Laërtes le blesse, les armes s’échangent, il est blessé lui aussi. La reine meurt, Laërtes dénonce le roi, Hamlet tue Claudius. Avant de mourir, il confie son histoire à Horatio et donne sa voix à Fortinbras, qui le fait porter comme un soldat.",
+   "citation": "le reste appartient au silence."
+  }
+ ],
+ "personnages_intro": "La liste de Shakespeare compte plus de vingt rôles, répartis autour de deux familles : celle du roi (Claudius, Gertrude, Hamlet, le fantôme) et celle de Polonius (Laërtes, Ophélia). Les noms suivent la traduction de l’édition : Ophélia pour Ophélie, Rosencrantz avec un c.",
+ "personnages": [
+  {
+   "nom": "Hamlet",
+   "role": "prince de Danemark, fils du roi mort et neveu de Claudius",
+   "description": "Étudiant à Wittenberg, revenu pour les funérailles de son père, Hamlet porte encore le deuil quand la cour fête un mariage. Le fossoyeur permet de calculer son âge : il a pris son métier le jour de la naissance du prince et l’exerce depuis trente ans. Le fantôme lui impose une vengeance qu’il accepte aussitôt, mais qu’il n’accomplit qu’au dernier acte. Entre-temps, il joue la folie, piège le roi par le théâtre, épargne l’assassin en prière et tue Polonius sans l’avoir vu. Il pense plus vite qu’il n’agit, et se le reproche dans ses monologues. Il est aussi drôle, brutal avec Ophélia et sa mère, fidèle à Horatio. Au retour d’Angleterre, il a changé : il ne cherche plus à tout prévoir et se dit prêt. Il représente l’homme qui doit agir dans un monde auquel il ne croit plus.",
+   "citation": "je ne suis pas réellement en démence, mais fou par artifice.",
+   "citation_source": "acte III, scène 4"
+  },
+  {
+   "nom": "Claudius",
+   "role": "roi de Danemark, oncle et beau-père de Hamlet",
+   "description": "Claudius a empoisonné son frère, pris sa couronne et épousé sa veuve. Ce n’est pas un tyran bruyant : il parle bien, négocie la paix avec la Norvège, calme une émeute en quelques phrases. Il est aussi le premier à comprendre que la folie de Hamlet cache un danger. Sa conscience le tourmente pourtant : à l’acte III, scène 3, il essaie de prier et échoue, parce qu’il veut garder les profits du crime. Ensuite, il ne recule plus : lettre de mort pour l’Angleterre, duel truqué, coupe de poison. Il se sert toujours de la main des autres. Il laisse même Gertrude boire plutôt que de se trahir, et meurt par les deux armes qu’il avait préparées, la lame et le vin.",
+   "citation": "Oh ! mon crime est sauvage ; son odeur impure va jusqu’au ciel.",
+   "citation_source": "acte III, scène 3"
+  },
+  {
+   "nom": "Gertrude",
+   "role": "reine de Danemark, mère de Hamlet, épouse de Claudius",
+   "description": "Veuve depuis moins de deux mois, Gertrude s’est remariée avec le frère de son mari. Elle aime son fils et voudrait que tout s’apaise : elle lui demande de quitter ses habits noirs et de rester à la cour. Le fantôme la dit séduite par Claudius ; rien, dans ses paroles, ne montre qu’elle ait connu le meurtre, et elle répète avec stupeur les mots de Hamlet quand il parle d’un roi tué. Dans sa chambre, il la force à regarder sa conduite en face ; elle promet alors de garder son secret. C’est elle qui raconte la noyade d’Ophélia et jette des fleurs sur sa tombe. Au dernier acte, elle boit la coupe malgré l’ordre du roi et meurt en avertissant son fils.",
+   "citation": "Tu tournes mes yeux vers le fond de mon âme",
+   "citation_source": "acte III, scène 4"
+  },
+  {
+   "nom": "Le Fantôme",
+   "role": "esprit du père de Hamlet, appelé aussi l’ombre",
+   "description": "Le roi mort s’appelait Hamlet, comme son fils. Il apparaît en armure sur la plate-forme, muet devant les gardes, puis parle au prince seul. Il souffre dans les flammes en attendant d’être purifié, car il a été tué sans confession. Il donne à la pièce son moteur : un récit, un coupable, un ordre. Mais il pose aussi un problème, puisque Hamlet craint qu’un démon n’ait pris cette forme. Il fixe une limite importante : ne pas s’en prendre à Gertrude. Il revient à l’acte III, dans la chambre de la reine, vêtu comme de son vivant ; seul Hamlet le voit alors. Il représente le passé qui réclame son dû.",
+   "citation": "souviens-toi de moi.",
+   "citation_source": "acte I, scène 5"
+  },
+  {
+   "nom": "Ophélia",
+   "role": "fille de Polonius, sœur de Laërtes, aimée de Hamlet",
+   "description": "Ophélia, que l’on connaît surtout en français sous le nom d’Ophélie, obéit : à son frère, à son père, au roi. Elle refuse les lettres du prince, puis lui rend ses cadeaux en servant d’appât dans une conversation surveillée. Hamlet la repousse et l’envoie au cloître ; quelque temps après, il tue son père. Privée de tous ses appuis, elle perd la raison. Ses chansons parlent d’un mort et d’une fille abandonnée, et les fleurs qu’elle distribue semblent choisies pour chacun. Elle tombe dans un ruisseau en accrochant des guirlandes à un saule et se laisse porter en chantant. Les fossoyeurs et le prêtre se demandent s’il s’agit d’un suicide. Sa folie réelle fait contraste avec la folie jouée de Hamlet.",
+   "citation": "moi qui ai sucé le miel de ses vœux mélodieux",
+   "citation_source": "acte III, scène 1"
+  },
+  {
+   "nom": "Polonius",
+   "role": "seigneur chambellan, conseiller du roi, père de Laërtes et d’Ophélia",
+   "description": "Polonius aime parler et se croit habile. Il annonce qu’il sera bref et n’en finit plus, distribue des maximes à son fils, envoie un domestique l’espionner à Paris. Il a une seule explication pour l’état de Hamlet, l’amour contrarié, et n’en démord pas. Sa méthode est toujours la même : se cacher et écouter. Elle lui réussit à l’acte III, scène 1 ; elle le tue à la scène 4, derrière la tapisserie de la reine. Le prince se moque de lui, le traite de marchand de poisson et lui fait voir un chameau dans un nuage. Ridicule de son vivant, il devient décisif par sa mort : elle entraîne la folie d’Ophélia et la vengeance de Laërtes.",
+   "citation": "puisque la brièveté est l’âme de l’esprit",
+   "citation_source": "acte II, scène 2"
+  },
+  {
+   "nom": "Laërtes",
+   "role": "fils de Polonius, frère d’Ophélia",
+   "description": "Laërtes vit en France et n’est présent qu’au début et à la fin. Comme Hamlet, il a un père assassiné ; à la différence de Hamlet, il agit tout de suite : il rentre, soulève la foule, enfonce les portes du château. Il se dit prêt à égorger son ennemi dans une église, là où Hamlet a épargné le roi en prière. Cette fougue le rend facile à manœuvrer : Claudius en fait son instrument, et c’est Laërtes qui a l’idée d’empoisonner la lame. Au cours de l’assaut, il hésite, presque arrêté par sa conscience. Blessé par sa propre arme, il dénonce le roi et échange son pardon avec Hamlet. Il est à la fois son adversaire et son double.",
+   "citation": "Je péris justement par ma propre trahison.",
+   "citation_source": "acte V, scène 2"
+  },
+  {
+   "nom": "Horatio",
+   "role": "ami de Hamlet, étudiant à Wittenberg",
+   "description": "Horatio est l’homme de raison. Au premier acte, il ne croit pas au fantôme, puis il se rend au témoignage de ses yeux. Hamlet l’admire parce qu’il reçoit du même visage la bonne et la mauvaise fortune, et il ne confie qu’à lui le secret du meurtre. Horatio surveille le roi pendant la représentation, reçoit la lettre des matelots, accompagne le prince au cimetière et lui conseille de refuser le duel. Il parle peu et ne flatte jamais. À la fin, il veut boire le reste du poison, à la romaine ; Hamlet l’en empêche et lui donne une dernière tâche : vivre pour raconter. Il est le témoin sans lequel l’histoire serait perdue.",
+   "citation": "Ainsi se brise un noble cœur.",
+   "citation_source": "acte V, scène 2"
+  },
+  {
+   "nom": "Rosencrantz et Guildenstern",
+   "role": "camarades d’enfance de Hamlet, au service du roi",
+   "description": "Ces deux jeunes gens marchent et parlent presque toujours ensemble, au point que la reine les remercie en inversant leurs noms. Élevés avec Hamlet, ils acceptent de l’interroger pour le compte de Claudius. Le prince leur fait avouer qu’on les a envoyés chercher, puis les compare à une éponge et leur montre qu’il est plus difficile à jouer qu’une flûte. Chargés de le conduire en Angleterre, ils portent la lettre qui ordonne sa mort ; le texte ne dit pas s’ils en connaissent le contenu. Hamlet la remplace par un ordre qui les fait exécuter, et n’en éprouve aucun remords. Leur sort est annoncé par l’ambassadeur à la dernière scène.",
+   "citation": "Mon seigneur, on nous a envoyé chercher.",
+   "citation_source": "acte II, scène 2, Guildenstern"
+  },
+  {
+   "nom": "Fortinbras",
+   "role": "prince de Norvège",
+   "description": "Fortinbras est le fils du roi que le père de Hamlet a tué en combat singulier. Il veut d’abord reprendre par les armes les terres perdues ; son oncle le lui interdit et l’envoie contre la Pologne. On le voit traverser le Danemark à l’acte IV, puis revenir vainqueur à la dernière scène, au milieu des cadavres. Comme Hamlet et Laërtes, il a un père à venger, mais lui obtient un royaume sans combattre. Hamlet, qui l’admirait de risquer vingt mille vies pour l’honneur, lui donne sa voix en mourant. Son arrivée ramène l’ordre et clôt la pièce par une cérémonie militaire.",
+   "citation": "c’est avec douleur que j’accepte ma fortune",
+   "citation_source": "acte V, scène 2"
+  },
+  {
+   "nom": "Marcellus et Bernardo",
+   "role": "officiers de la garde",
+   "description": "Les deux officiers ont vu l’ombre deux nuits de suite avant l’arrivée d’Horatio. Bernardo ouvre la pièce par une question inquiète dans le noir ; Marcellus demande pourquoi le royaume prépare la guerre, ce qui permet au public d’apprendre la situation. Marcellus accompagne ensuite Hamlet la nuit suivante, tente de le retenir et prononce la phrase la plus connue sur le Danemark. Il jure sur l’épée de ne rien révéler. Après le premier acte, ni l’un ni l’autre ne reparaît : leur rôle est de garantir que le fantôme n’est pas une invention du prince.",
+   "citation": "Il s’est évanoui au cri du coq.",
+   "citation_source": "acte I, scène 1, Marcellus"
+  },
+  {
+   "nom": "Francisco",
+   "role": "soldat de garde",
+   "description": "Francisco n’est en scène que quelques répliques, au tout début de l’acte I. Il monte la garde à minuit et Bernardo vient le relever. Il n’a rien vu ni entendu, pas même une souris, mais il a froid et le cœur serré sans savoir dire pourquoi. Ce malaise d’un simple soldat donne le ton avant toute apparition : le mal est dans l’air avant d’avoir un nom.",
+   "citation": "Le froid est aigre, et j’ai le cœur saisi.",
+   "citation_source": "acte I, scène 1"
+  },
+  {
+   "nom": "Voltimand et Cornélius",
+   "role": "ambassadeurs envoyés en Norvège",
+   "description": "Claudius les charge, à l’acte I, scène 2, de porter ses lettres au vieux roi de Norvège pour arrêter les préparatifs de Fortinbras. Ils reviennent à l’acte II avec une bonne nouvelle : le roi a réprimandé son neveu, qui a juré de ne plus attaquer le Danemark. Voltimand fait le compte rendu et remet la demande de passage vers la Pologne. Leur mission montre que Claudius gouverne avec habileté et prépare l’entrée de Fortinbras.",
+   "citation": "En cela et en toutes choses, nous montrerons notre dévouement.",
+   "citation_source": "acte I, scène 2, Voltimand"
+  },
+  {
+   "nom": "Reynaldo",
+   "role": "domestique de Polonius",
+   "description": "Reynaldo n’apparaît qu’à l’acte II, scène 1. Polonius l’envoie à Paris porter de l’argent et des lettres à Laërtes, et surtout enquêter sur sa conduite en répandant de fausses rumeurs. Le domestique s’inquiète : de telles accusations pourraient déshonorer le jeune homme. Ses réponses brèves font ressortir les détours de son maître. La scène est comique, mais elle annonce la pratique générale de la cour : chacun fait espionner ses proches.",
+   "citation": "Mon seigneur, cela le déshonorerait.",
+   "citation_source": "acte II, scène 1"
+  },
+  {
+   "nom": "Osrick",
+   "role": "jeune seigneur de la cour",
+   "description": "Osrick vient à l’acte V, scène 2 proposer à Hamlet l’assaut contre Laërtes. Il parle un jargon précieux que le prince imite pour s’en moquer : Hamlet lui fait dire tour à tour qu’il fait chaud, froid, puis étouffant. Riche en terres, vide en idées, il incarne la génération de courtisans formée sous Claudius. Il tient ensuite les fleurets et compte les touches. Derrière cette comédie, l’invitation est un piège mortel, et le messager ne semble pas le savoir.",
+   "citation": "Une botte, une botte très-visible.",
+   "citation_source": "acte V, scène 2"
+  },
+  {
+   "nom": "Le Seigneur",
+   "role": "autre seigneur de la cour, messager du roi",
+   "description": "Ce personnage sans nom suit Osrick à l’acte V, scène 2. Il vient demander si Hamlet veut combattre tout de suite ou plus tard, annonce l’arrivée du roi et de la reine, et transmet un souhait de Gertrude : que son fils adresse une parole aimable à Laërtes avant l’assaut. Sa brève visite resserre l’attente. Elle montre aussi que la reine, qui ignore le complot, cherche encore la réconciliation.",
+   "citation": "Le roi, la reine, tous vont venir.",
+   "citation_source": "acte V, scène 2"
+  },
+  {
+   "nom": "Le Capitaine",
+   "role": "officier de l’armée de Fortinbras",
+   "description": "À l’acte IV, scène 4, il va saluer le roi de Danemark de la part de Fortinbras et rencontre Hamlet en route. Il répond sans détour à ses questions : l’armée marche contre la Pologne pour un terrain si pauvre qu’il ne voudrait pas le louer cinq ducats. Cette franchise de soldat déclenche le dernier grand monologue du prince, qui mesure sa propre inaction à celle d’hommes prêts à mourir pour presque rien.",
+   "citation": "nous allons conquérir un petit morceau de terre qui n’a guère d’autre valeur que son nom.",
+   "citation_source": "acte IV, scène 4"
+  },
+  {
+   "nom": "Les Comédiens",
+   "role": "troupe d’acteurs de passage à Elseneur",
+   "description": "Hamlet connaît ces tragédiens et les reçoit avec chaleur. Le premier d’entre eux récite la mort de Priam et la douleur d’Hécube ; il pâlit et pleure pour une fiction, ce qui fait honte au prince. Le lendemain, la troupe joue Le Meurtre de Gonzague, que Hamlet rebaptise La Souricière et où il a fait insérer quelques vers. On y voit un roi et une reine de comédie, un Prologue et le meurtrier Lucianus. Ces acteurs qui font semblant sont les seuls à faire éclater la vérité.",
+   "citation": "J’espère que nous avons passablement réformé cela chez nous.",
+   "citation_source": "acte III, scène 2, le premier comédien"
+  },
+  {
+   "nom": "Les Fossoyeurs",
+   "role": "deux paysans qui creusent la tombe d’Ophélia",
+   "description": "L’édition les appelle premier et second paysan. Ils discutent, avec un latin et une logique de fantaisie, du droit d’une noyée à la terre bénite ; le second fait remarquer qu’une fille pauvre ne l’aurait pas obtenue. Le premier chante en creusant, lance les crânes hors de la fosse et tient tête au prince dans un duel de jeux de mots. Il ne reconnaît pas Hamlet et lui parle de sa propre folie. Il exerce depuis trente ans et sait à qui appartenait un crâne enterré depuis vingt-trois. Son humour tranquille donne à la mort un visage quotidien.",
+   "citation": "il n’y a point de plus anciens gentilshommes que les jardiniers, les terrassiers et les fossoyeurs",
+   "citation_source": "acte V, scène 1, le premier paysan"
+  },
+  {
+   "nom": "Le Prêtre",
+   "role": "célèbre l’enterrement d’Ophélia",
+   "description": "Le prêtre ne parle qu’à l’acte V, scène 1. La mort d’Ophélia étant suspecte, il a réduit la cérémonie au minimum et précise que, sans un ordre venu d’en haut, elle aurait reposé en terre non bénite. Il refuse de chanter un requiem. Laërtes l’insulte et prédit que sa sœur sera un ange. Le personnage fait entendre la dureté de la règle religieuse face à la douleur d’une famille.",
+   "citation": "Sa mort prêtait au doute",
+   "citation_source": "acte V, scène 1"
+  },
+  {
+   "nom": "Yorick",
+   "role": "bouffon de l’ancien roi, mort depuis vingt-trois ans",
+   "description": "Yorick n’est présent que par son crâne, que le fossoyeur tire de terre à l’acte V, scène 1. Il versait du vin sur la tête des gens et faisait rire toute la table ; il portait le petit Hamlet sur son dos. Pour le prince, c’est le premier mort du cimetière qui ait un visage et des souvenirs. Le dégoût se mêle à la tendresse, et la réflexion sur la mort cesse d’être une idée générale. L’image de Hamlet tenant ce crâne est devenue l’emblème de la pièce.",
+   "citation": "c’était un garçon d’une verve infinie, d’une fantaisie tout à fait rare.",
+   "citation_source": "acte V, scène 1, Hamlet"
+  },
+  {
+   "nom": "Les Matelots et les Messagers",
+   "role": "porteurs de lettres et de nouvelles",
+   "description": "Les matelots, envoyés par Hamlet après sa capture par des pirates, apportent à Horatio puis au roi les lettres qui annoncent son retour (acte IV, scènes 6 et 7). Un messager les remet à Claudius, qui croyait son neveu condamné. À la scène 5, un gentilhomme accourt prévenir le roi que Laërtes a soulevé le peuple. À la dernière scène, un ambassadeur vient d’Angleterre dire que Rosencrantz et Guildenstern sont morts. Ces rôles brefs relient Elseneur au monde extérieur et relancent l’action.",
+   "citation": "Sauvez-vous, mon seigneur.",
+   "citation_source": "acte IV, scène 5, le gentilhomme"
+  }
+ ],
+ "analyse_intro": "Hamlet est une tragédie de la vengeance dont le héros passe son temps à se demander s’il doit, et s’il peut, se venger. Ces questions sont celles que les lecteurs posent le plus souvent ; les réponses s’appuient sur la traduction de l’édition.",
+ "themes": [
+  {
+   "titre": "Pourquoi Hamlet tarde-t-il à venger son père ?",
+   "texte": [
+    "Le fantôme parle à l’acte I, scène 5 ; Claudius meurt à l’acte V, scène 2. Entre les deux, Hamlet trouve plusieurs raisons d’attendre. La première est un doute : l’esprit pourrait être un démon qui profite de sa mélancolie. Il veut « des preuves plus directes que cela », et monte la pièce pour les obtenir. Le roi se trouble, la preuve est faite.",
+    "La deuxième raison apparaît dès la scène suivante. Claudius est à genoux, sans garde ; Hamlet a l’épée à la main. Il calcule alors qu’un homme tué en prière irait droit au ciel, et que « ce serait salaire et profit, et non vengeance ». Scrupule religieux, cruauté ou prétexte ? Le texte laisse la question ouverte. Le spectateur, lui, entend ensuite le roi avouer que sa prière était vide : le calcul était faux.",
+    "La troisième raison, c’est Hamlet lui-même qui la donne. Devant l’armée de Fortinbras, il soupçonne « quelque lâche scrupule de vouloir réfléchir trop précisément à l’issue ». Penser l’empêche d’agir. Pourtant il n’est pas passif : il frappe à travers la tapisserie, aborde un navire pirate, envoie deux hommes à la mort. Il agit vite quand il n’a pas le temps de réfléchir, et c’est encore ainsi, dans l’urgence, qu’il finit par tuer le roi."
+   ],
+   "citations": [
+    "je ne sais pourquoi je continue à vivre pour dire : « Cela est à faire ; »",
+    "Et comment ses comptes se balancent, qui le sait, hormis le ciel ?"
+   ]
+  },
+  {
+   "titre": "Hamlet est-il vraiment fou ou fait-il semblant ?",
+   "texte": [
+    "Hamlet annonce la feinte avant qu’elle commence. À l’acte I, scène 5, il prévient ses compagnons qu’il jugera peut-être à propos « de m’habiller d’un caractère fantasque ». À l’acte III, scène 4, il dit à sa mère qu’il est fou par artifice. Le déguisement est utile : un fou peut insulter un ministre, parler de crime devant le roi et ne pas être pris au sérieux.",
+    "Ses bizarreries ont d’ailleurs un sens. Polonius lui-même remarque que « Quoique ce soient des folies, il y a pourtant de la suite là-dedans ». Quand Hamlet dit que le Danemark est une prison ou que le roi est une chose de rien, il dit ce qu’il pense. Claudius n’est pas dupe : après l’avoir épié, il juge que ses paroles ne ressemblent pas à de la folie.",
+    "Reste une part de trouble réel. Avant même l’apparition, il souhaite voir son corps se dissoudre. Il passe de l’ironie à la fureur, au théâtre, chez sa mère, dans la fosse d’Ophélia. À Laërtes, il affirme avoir été hors de lui-même. Shakespeare place en face de lui une folie véritable, celle d’Ophélia, qui ne calcule rien et ne se défend plus. La comparaison montre ce que le prince garde jusqu’au bout : la maîtrise de sa parole."
+   ],
+   "citations": [
+    "Je ne suis fou que lorsque le vent est nord-nord-ouest",
+    "la folie d’un homme de haut rang ne peut rester sans surveillance."
+   ]
+  },
+  {
+   "titre": "Que dit la pièce de la mort ?",
+   "texte": [
+    "La mort ouvre la pièce avec un revenant et la referme avec quatre corps sur la scène. Hamlet l’envisage de plusieurs façons. Au début, il la désire : il regrette que la loi divine interdise « le meurtre de soi-même ». Dans le monologue de l’acte III, il l’examine comme un problème : on la choisirait volontiers si l’on savait ce qui vient ensuite.",
+    "À partir de la mort de Polonius, elle devient matérielle. Le prince plaisante sur les vers, explique qu’un roi peut « faire un voyage à travers les entrailles d’un mendiant », puis regarde les crânes rouler dans le cimetière. Le rang, la beauté, l’esprit disparaissent : Alexandre finit en bouchon de tonneau. Cette idée d’égalité devant la mort est proche des danses macabres et des vanités, familières au public de l’époque.",
+    "Juste avant le duel, le ton change encore. Hamlet n’a plus ni désir ni peur ; il accepte. Il cite l’Évangile sur la chute d’un passereau et conclut que le tout est d’être prêt. C’est le point d’arrivée de sa réflexion : on ne choisit pas son heure, on choisit la manière de l’attendre. Sa dernière demande n’est pas de vivre, mais que son histoire soit racontée."
+   ],
+   "citations": [
+    "Le tout est d’être prêt.",
+    "deux plats, mais pour la même table"
+   ]
+  },
+  {
+   "titre": "À quoi sert la pièce dans la pièce ?",
+   "texte": [
+    "À l’acte III, scène 2, la troupe joue devant la cour Le Meurtre de Gonzague, que Hamlet présente sous le nom de La Souricière. On y voit un roi empoisonné dans un jardin, puis l’assassin gagner l’amour de la veuve. Ce procédé, le théâtre dans le théâtre, s’appelle une mise en abyme. Il a d’abord une fonction policière : provoquer un aveu. Le roi se lève, demande de la lumière et sort.",
+    "Il a aussi une fonction morale. Hamlet explique aux acteurs que leur art doit « présenter, pour ainsi parler, un miroir à la nature ». Claudius se voit dans ce miroir ; Gertrude aussi, quand la reine de comédie jure de ne jamais se remarier. Elle trouve que ce personnage « fait trop de protestations ». Le miroir touche donc deux coupables à la fois, celui du meurtre et celle de l’oubli.",
+    "Enfin, la scène parle de toute la pièce. À Elseneur, chacun joue un rôle : le roi joue le frère affligé, Rosencrantz et Guildenstern jouent les amis, Ophélia joue la solitude avec un livre, Hamlet joue le fou. Dès l’acte I, il refusait les signes extérieurs du deuil, ces gestes « qu’un homme peut jouer ». Paradoxe : dans ce palais de menteurs, ce sont des comédiens de métier qui montrent la vérité."
+   ],
+   "citations": [
+    "cette pièce est le piège où je surprendrai la conscience du roi.",
+    "La reine fait trop de protestations, ce me semble."
+   ]
+  },
+  {
+   "titre": "Pourquoi Ophélia (Ophélie) devient-elle folle ?",
+   "texte": [
+    "Ophélia n’a presque jamais la parole pour elle-même. Laërtes lui dit de se méfier de Hamlet, Polonius lui interdit de le voir, le roi l’utilise comme appât. Ses réponses sont celles d’une fille soumise : « J’obéirai, mon seigneur. » Quand elle rend ses cadeaux au prince, il s’emporte contre toutes les femmes et l’envoie au cloître, alors qu’elle exécute les ordres de son père caché à côté.",
+    "Puis Hamlet tue Polonius. Celui qu’elle aimait a supprimé celui à qui elle obéissait, son frère est en France, et l’enterrement a été fait à la hâte. Sa raison cède. Ses chansons mêlent les deux pertes : un homme mort sous l’herbe et une jeune fille séduite puis abandonnée. Folle, elle dit enfin ce qu’elle taisait. Ses fleurs, d’après les notes de l’édition, ont chacune un sens : le romarin pour le souvenir, le fenouil pour la flatterie, la rue pour le chagrin et le repentir.",
+    "Sa mort reste incertaine. La reine décrit une branche qui casse et une jeune femme qui chante au fil de l’eau « comme désintéressée de sa propre détresse ». Les fossoyeurs parlent de suicide. Accident ou abandon, Ophélia est la victime innocente des calculs de deux familles. Peintres et poètes l’ont souvent représentée : le tableau de Millais et le poème de Rimbaud en sont les exemples les plus célèbres."
+   ],
+   "citations": [
+    "Et moi, de toutes les femmes la plus accablée et la plus misérable",
+    "je vous donnerais bien des violettes, mais elles se fanèrent toutes quand mon père mourut"
+   ]
+  },
+  {
+   "titre": "Qu’y a-t-il de pourri au royaume de Danemark ?",
+   "texte": [
+    "La formule que l’on cite d’ordinaire avec le mot pourri est traduite ici par « Il y a quelque chose de vermoulu dans l’état du Danemark ». C’est Marcellus, un simple officier, qui la prononce en voyant Hamlet suivre le fantôme. Le bois vermoulu paraît solide et s’effrite de l’intérieur : c’est l’image exacte de cette cour, brillante en public, minée par un crime caché.",
+    "Tout le vocabulaire de la pièce va dans ce sens. Hamlet voit le monde comme « un jardin non sarclé », parle à sa mère d’un ulcère masqué, de corruption qui travaille sans être vue. Le poison est à la fois l’arme du crime et son symbole : versé dans l’oreille du roi, il revient dans les discours que Claudius glisse à Laërtes, puis dans la lame et la coupe.",
+    "La maladie est aussi politique. On surveille tout le monde : Polonius fait suivre son fils, le roi fait sonder son neveu, on se cache derrière les tapisseries. Personne ne parle franchement, sauf les fous, les acteurs et les fossoyeurs. À la fin, la famille régnante est anéantie et la couronne passe à un étranger. Le royaume n’est guéri qu’en changeant de maître."
+   ],
+   "citations": [
+    "Le Danemark est une prison.",
+    "pendant que la corruption infecte, minant tout au dedans, travaille à empoisonner sans être vue."
+   ]
+  },
+  {
+   "titre": "Comment la psychanalyse interprète-t-elle Hamlet ?",
+   "texte": [
+    "Sigmund Freud évoque la pièce dans L’Interprétation du rêve (1900). Sa question est celle de tout lecteur : pourquoi Hamlet peut-il tuer Polonius et envoyer deux courtisans à la mort, mais pas son oncle ? Sa réponse rapproche Hamlet d’Œdipe. Claudius a fait ce que l’enfant aurait autrefois désiré : écarter le père et prendre sa place auprès de la mère. Punir cet homme reviendrait à se punir soi-même. Ernest Jones, disciple de Freud, a développé cette lecture dans Hamlet et Œdipe.",
+    "Certains passages la rendent parlante. Le premier monologue s’attarde moins sur le mort que sur le lit de la mère. Dans la chambre de Gertrude, Hamlet s’obsède de sa vie conjugale, au point que le fantôme doit revenir lui rappeler son but, presque effacé. Et il ne tue le roi qu’après la mort de la reine.",
+    "Cette lecture a ses limites. Hamlet est un personnage, non un patient : il n’a pas d’enfance en dehors du texte. D’autres explications suffisent à rendre compte du retard, comme la peur d’un démon, le souci du salut ou le dégoût du monde. En dissertation, on peut donc présenter l’interprétation psychanalytique comme une hypothèse, à confronter à des répliques précises, et non comme la clé unique de la pièce."
+   ],
+   "citations": [
+    "O criminelle hâte de se jeter",
+    "Ne venez-vous pas gourmander votre fils tardif"
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "texte": "Être ou n’être pas, voilà la question",
+   "chapitre": "Acte III, scène 1, Hamlet",
+   "contexte": "Début du monologue le plus célèbre du théâtre, traduit ailleurs par Être ou ne pas être, telle est la question. Hamlet, qui se croit seul, se demande s’il faut endurer la vie ou la quitter. La phrase pose un problème général : elle ne contient ni je, ni nom propre, ni allusion à la vengeance."
+  },
+  {
+   "texte": "Il y a quelque chose de vermoulu dans l’état du Danemark.",
+   "chapitre": "Acte I, scène 4, Marcellus",
+   "contexte": "L’officier parle ainsi en voyant Hamlet suivre le fantôme. On cite souvent la phrase avec le mot pourri. L’image du bois rongé de l’intérieur annonce la révélation de la scène suivante : le royaume est gouverné par un meurtrier. La formule sert aujourd’hui à désigner toute corruption cachée."
+  },
+  {
+   "texte": "Fragilité, ton nom est femme !",
+   "chapitre": "Acte I, scène 2, Hamlet",
+   "contexte": "Premier monologue. Hamlet pense à sa mère, remariée moins de deux mois après la mort de son père. Il étend sa déception à toutes les femmes, par une généralisation injuste que sa colère explique. Ophélia en subira les conséquences à l’acte III."
+  },
+  {
+   "texte": "sois vrai envers toi-même",
+   "chapitre": "Acte I, scène 3, Polonius",
+   "contexte": "Dernier des conseils donnés à Laërtes avant son départ pour la France. La maxime est belle, mais elle est dite par un homme qui passe la pièce à se cacher, à espionner et à faire mentir les autres. Shakespeare laisse le spectateur mesurer l’écart entre la leçon et le maître."
+  },
+  {
+   "texte": "Un peu plus que cousin, et un peu moins que fils.",
+   "chapitre": "Acte I, scène 2, Hamlet",
+   "contexte": "Toute première réplique de Hamlet, dite à part, quand Claudius l’appelle son cousin et son fils. En une ligne, il refuse cette parenté trop vite acquise. Le ton du personnage est donné : ironie, brièveté, sens caché que le roi n’entend pas."
+  },
+  {
+   "texte": "Il y a plus de choses au ciel et sur la terre, Horatio, qu’il n’en est rêvé dans votre philosophie.",
+   "chapitre": "Acte I, scène 5, Hamlet",
+   "contexte": "Horatio s’étonne d’entendre le fantôme parler sous terre. Hamlet lui répond que la raison n’explique pas tout. La phrase, souvent citée, ne condamne pas le savoir : elle en indique les limites, face à un événement que l’étudiant de Wittenberg croyait impossible."
+  },
+  {
+   "texte": "Notre siècle est en désarroi. O fatalité maudite, que je sois jamais né pour le remettre en ordre !",
+   "chapitre": "Acte I, scène 5, Hamlet",
+   "contexte": "Presque les derniers mots de Hamlet au premier acte. Il vient de jurer de venger son père et ressent déjà ce devoir comme un malheur. La vengeance n’est pas seulement une affaire de famille : c’est tout un monde déréglé qu’il se croit chargé de réparer."
+  },
+  {
+   "texte": "Doute que les étoiles soient de feu, Doute que le soleil tourne, […] Mais ne doute jamais de mon amour.",
+   "chapitre": "Acte II, scène 2, lettre de Hamlet lue par Polonius",
+   "contexte": "Déclaration d’amour en vers adressée à Ophélia. Hamlet oppose des certitudes de l’univers à la seule qui compte. Polonius la lit devant le roi et la reine comme un symptôme : un texte intime devient une pièce à conviction."
+  },
+  {
+   "texte": "J’aimais Ophélia. Quarante mille frères ne pourraient pas, avec toute leur somme d’amour, monter au même total que moi",
+   "chapitre": "Acte V, scène 1, Hamlet",
+   "contexte": "Hamlet vient de sauter dans la tombe où Laërtes pleure sa sœur. Il avait dit à Ophélia ne pas l’aimer ; il proclame le contraire devant toute la cour, trop tard. L’hyperbole chiffrée tient autant du défi lancé au frère que de l’aveu."
+  },
+  {
+   "texte": "Quoique ce soient des folies, il y a pourtant de la suite là-dedans.",
+   "chapitre": "Acte II, scène 2, Polonius",
+   "contexte": "Aparté de Polonius après les moqueries de Hamlet sur les vieillards. Le conseiller, d’habitude aveugle, remarque que ces absurdités ont une logique. La phrase résume le débat sur la folie du prince et a donné une expression courante sur la méthode dans la folie."
+  },
+  {
+   "texte": "Le Danemark est une prison.",
+   "chapitre": "Acte II, scène 2, Hamlet",
+   "contexte": "Réponse à Rosencrantz et Guildenstern, que le roi a fait venir pour le surveiller. Hamlet se sent enfermé dans une cour où chacun l’observe. Il précise aussitôt que les choses ne sont bonnes ou mauvaises que selon l’opinion qu’on en a : la prison est aussi dans son esprit."
+  },
+  {
+   "texte": "Des mots, des mots, des mots !",
+   "chapitre": "Acte II, scène 2, Hamlet",
+   "contexte": "Polonius lui demande ce qu’il lit. La réponse est une insolence, mais elle dit aussi le dégoût d’un homme entouré de discours creux. Plus loin dans la même scène, Hamlet se reprochera à lui-même de parler au lieu d’agir."
+  },
+  {
+   "texte": "cette pièce est le piège où je surprendrai la conscience du roi.",
+   "chapitre": "Acte II, scène 2, Hamlet",
+   "contexte": "Dernière phrase du deuxième acte. Hamlet vient de décider que les comédiens joueront un meurtre semblable à celui de son père. Le théâtre devient un instrument d’enquête : si le roi se trouble, le fantôme a dit vrai."
+  },
+  {
+   "texte": "Quel chef-d’œuvre que l’homme !",
+   "chapitre": "Acte II, scène 2, Hamlet",
+   "contexte": "Hamlet fait à ses deux camarades un éloge enthousiaste de l’homme, comparé à un ange et à un dieu, puis le rabaisse au rang de poussière. Le passage reprend un thème de l’humanisme de la Renaissance et montre comment la mélancolie en détruit l’effet."
+  },
+  {
+   "texte": "Va-t’en dans un cloître.",
+   "chapitre": "Acte III, scène 1, Hamlet",
+   "contexte": "Ordre donné à Ophélia, répété plusieurs fois dans la scène. Hamlet, déçu par sa mère, ne voit plus dans l’amour et la maternité que la reproduction des pécheurs. La jeune fille croit entendre un fou ; le roi, caché, comprend que l’amour n’est pas la cause du mal."
+  },
+  {
+   "texte": "Mes paroles s’envolent, mes pensées demeurent ici-bas. Les paroles sans les pensées ne vont jamais au ciel.",
+   "chapitre": "Acte III, scène 3, Claudius",
+   "contexte": "Le roi se relève après avoir essayé de prier. Il reconnaît que ses mots n’étaient pas sincères, car il ne veut rendre ni la couronne ni la reine. Hamlet, sorti juste avant, l’a épargné pour rien : l’ironie tragique est complète."
+  },
+  {
+   "texte": "nous savons ce que nous sommes, mais nous ne savons pas ce que nous pouvons être.",
+   "chapitre": "Acte IV, scène 5, Ophélia",
+   "contexte": "Phrase d’Ophélia devenue folle, adressée au roi au milieu de propos décousus. Elle convient à tous les personnages, que la violence transforme : l’amante en folle, le fils en meurtrier. La vérité, dans cette pièce, sort souvent de la bouche de ceux qu’on croit privés de raison."
+  },
+  {
+   "texte": "Hélas ! pauvre Yorick… Je l’ai connu, Horatio",
+   "chapitre": "Acte V, scène 1, Hamlet",
+   "contexte": "Hamlet tient le crâne du bouffon qui le portait sur son dos. La mort, jusque-là sujet de réflexion, prend le visage d’un ami. La réplique est souvent confondue avec le grand monologue de l’acte III, prononcé sans aucun crâne."
+  },
+  {
+   "texte": "Le tout est d’être prêt.",
+   "chapitre": "Acte V, scène 2, Hamlet",
+   "contexte": "Horatio propose d’annuler le duel. Hamlet, malgré son pressentiment, refuse : la mort viendra tôt ou tard, il suffit de l’accueillir. Cette sérénité répond aux questions angoissées de l’acte III et marque la transformation du personnage."
+  },
+  {
+   "texte": "le reste appartient au silence.",
+   "chapitre": "Acte V, scène 2, Hamlet",
+   "contexte": "Derniers mots du prince, interrompus par la mort. Il vient de désigner Fortinbras et de confier son histoire à Horatio. La formule, connue aussi sous la forme le reste est silence, laisse sans réponse la question de l’au-delà posée au centre de la pièce."
+  }
+ ],
+ "explications": [
+  {
+   "slug": "acte-1-scene-5-le-spectre",
+   "titre": "Acte I, scène 5 : l’apparition du spectre",
+   "extrait": "LE FANTOME.\n— Venge-le d’un meurtre affreux et dénaturé.\nHAMLET.\n— D’un meurtre ?\nLE FANTOME.\n— D’un meurtre affreux ; et dans le meilleur cas tel est un meurtre ; mais celui-ci fut le plus affreux, le plus inouï, le plus dénaturé.\nHAMLET.\n— Hâte-toi de m’instruire, afin que moi, sur des ailes aussi rapides que la réflexion ou que les pensées de l’amour, je puisse voler à ma vengeance.\nLE FANTOME.\n— Je te trouve prêt ; et quand tu serais plus inerte que l’herbe grasse qui pourrit à loisir sur les bords du Léthé, ne serais-tu pas excité par ceci ?\nMaintenant, Hamlet, écoute : on a donné à entendre qu’un serpent m’avait piqué pendant que je dormais dans mon verger ; c’est ainsi que la publique oreille du Danemark a été grossièrement abusée par un rapport forgé sur ma mort.\nMais sache, toi, noble jeune homme, que le serpent dont la piqûre frappa la vie de ton père porte maintenant sa couronne.\nHAMLET.\n— O mon âme prophétique ! Mon oncle !\nLE FANTOME.\n— Oui, cette brute incestueuse, adultère, par la magie de son esprit, par des dons perfides (ô damnable esprit, damnables dons, qui ont le pouvoir de séduire ainsi !) gagna à sa honteuse convoitise la volonté de ma reine, si vertueuse en apparence.\nO Hamlet ! quelle décadence il y eut là ! […]\nMais doucement ! Je crois sentir l’air du matin ! abrégeons.\nComme je dormais dans mon verger, ainsi que c’était toujours mon usage après midi, ton oncle envahit furtivement l’heure de ma sécurité, […] et il répandit dans les porches de mes oreilles cette essence qui distille la lèpre, et dont l’action est en telle hostilité avec le sang de l’homme que, prompte comme le vif-argent, elle court à travers toutes les barrières naturelles et toutes les allées du corps, et que, par une force subite, comme une goutte acide dans le lait, elle fait figer et cailler le sang le plus coulant et le plus sain.\nAinsi du mien ; et une dartre toute soudaine enveloppa comme d’une écorce qui me fit ressembler à Lazare, d’une croûte honteuse et dégoûtante, la surface lisse de tout mon corps.\nVoilà comme, en dormant, par la main d’un frère, je fus d’un seul coup frustré de ma vie, de ma couronne, de ma reine, fauché en pleine floraison de mes péchés, sans sacrements, sans préparation, sans les saintes huiles, sans avoir fait mon examen, et envoyé là où il faut rendre compte, avec toutes mes fautes pesant sur ma tête.\nO horrible ! ô horrible ! très-horrible ! Si la nature vit encore en toi, ne supporte pas cela !\nNe laisse pas le lit royal du Danemark servir de couche à la luxure et à l’inceste damné.\nMais quelle que soit la voie par où tu poursuivras cette action, ne souille pas ta pensée, et ne laisse point ton âme projeter la moindre chose contre ta mère ; abandonne-la au ciel et à ces épines qui habitent dans son sein pour la piquer et la percer.\nAdieu une fois pour toutes ! Le ver luisant montre que le matin approche ; sa flamme inefficace commence à pâlir.\nAdieu, adieu, adieu, souviens-toi de moi.",
+   "situation": "Hamlet a suivi le fantôme à l’écart de ses compagnons, malgré leurs avertissements. L’esprit vient de lui dire qu’il est son père et qu’il souffre dans les flammes en attendant d’être purifié. L’extrait commence au moment où il demande vengeance ; il contient l’annonce du meurtre, le nom du coupable, le récit de l’empoisonnement et les dernières recommandations du mort avant l’aube. Deux coupures raccourcissent sa longue tirade.",
+   "problematique": "Comment le récit du spectre transforme-t-il un secret de famille en mission impossible à refuser ?",
+   "mouvements": [
+    {
+     "titre": "L’annonce du crime et du coupable",
+     "lignes": "l. 1 à 8",
+     "analyse": [
+      "Le passage s’ouvre sur un impératif : « Venge-le ». L’ordre précède l’explication. Le fantôme parle de lui-même à la troisième personne, comme si le père et le spectre étaient deux êtres distincts, et le mot essentiel tombe : « meurtre ». Hamlet le répète dans une question très brève, « D’un meurtre ? », qui traduit le choc. Le fantôme le reprend à son tour et l’amplifie par un rythme ternaire et des superlatifs : « le plus affreux, le plus inouï, le plus dénaturé ». Le dernier adjectif est le plus important, car il annonce un crime contre les liens du sang.",
+      "La réponse du prince est un élan. Il compare sa vengeance à un vol, « sur des ailes aussi rapides que la réflexion ou que les pensées de l’amour ». L’image est belle, mais ironique pour qui connaît la suite : c’est précisément la réflexion qui ralentira Hamlet. Shakespeare place dès la promesse le mot qui la mettra en échec.",
+      "Vient ensuite la révélation, construite comme une énigme. Le spectre rappelle la version officielle, celle d’un serpent qui l’aurait piqué au verger. L’expression « la publique oreille du Danemark » personnifie le royaume et lui prête une oreille trompée, au moment où l’on va apprendre que le roi a été tué par l’oreille : le peuple a été empoisonné par un mensonge comme le roi par un poison. Puis l’image du serpent se retourne : l’animal « porte maintenant sa couronne ». La métaphore, qui rappelle le tentateur de la Genèse, désigne Claudius sans le nommer. Hamlet comprend seul : « O mon âme prophétique ! Mon oncle ! » Les deux exclamations montrent qu’il soupçonnait déjà quelque chose. Le spectre ne crée pas sa haine, il lui donne une raison."
+     ]
+    },
+    {
+     "titre": "Le récit de la trahison et de l’empoisonnement",
+     "lignes": "l. 9 à 14",
+     "analyse": [
+      "Le fantôme commence par l’adultère, et non par le meurtre. Claudius est rabaissé au rang d’animal, « cette brute incestueuse », mais on lui reconnaît un pouvoir inquiétant, une « magie de son esprit ». La parenthèse exclamative qui maudit ses dons interrompt la phrase : la colère du mort dérange sa syntaxe. La reine, elle, est jugée d’un mot, « si vertueuse en apparence ». Le thème du paraître, présent depuis le début de la pièce, trouve ici sa preuve.",
+      "L’approche du jour presse le récit : « Je crois sentir l’air du matin ! abrégeons. » Le fantôme ne peut rester après l’aube ; cette contrainte crée une urgence dramatique. Le crime est alors raconté dans une phrase très longue, qui suit le trajet du poison. Le cadre est paisible, un verger, une sieste, une habitude, et ce calme rend l’attaque plus odieuse. L’adverbe « furtivement » fait de l’assassin un voleur.",
+      "La description du poison mêle le concret et l’image. Le corps devient une ville, avec ses « porches », ses « barrières » et ses « allées », que la substance traverse, « prompte comme le vif-argent ». La comparaison avec « une goutte acide dans le lait » prend un fait de cuisine pour rendre visible un phénomène caché, le sang qui caille. Le résultat est une peau couverte de croûtes, « qui me fit ressembler à Lazare » : la référence biblique évoque à la fois la maladie et le retour d’entre les morts.",
+      "La phrase suivante résume tout ce qui a été volé, dans une gradation : « de ma vie, de ma couronne, de ma reine ». L’expression « par la main d’un frère », placée avant le verbe, rappelle le crime de Caïn. Puis une série de groupes introduits par « sans » énumère les secours religieux qui ont manqué. Pour un public chrétien, le tort le plus grave est là : mourir sans confession expose l’âme à une longue punition. Ce détail reviendra à l’acte III, quand Hamlet refusera de tuer Claudius en prière."
+     ]
+    },
+    {
+     "titre": "L’ordre du père et l’adieu",
+     "lignes": "l. 15 à 19",
+     "analyse": [
+      "Après le récit vient le cri : l’adjectif « horrible » est répété trois fois, et la troisième fois au superlatif. Le fantôme passe ensuite à une suite d’ordres. Il fait appel à la « nature », c’est-à-dire au sentiment filial, pour obliger son fils : « Si la nature vit encore en toi, ne supporte pas cela ! » Refuser serait se montrer aussi dénaturé que l’assassin.",
+      "La vengeance devient alors une affaire d’État. Ce n’est plus seulement un mari trompé qui parle, mais un roi : « le lit royal du Danemark » représente la dynastie entière, souillée par « la luxure et […] l’inceste damné ». Le mot inceste s’explique par la règle religieuse de l’époque, qui assimile le mariage avec la veuve d’un frère à une union interdite.",
+      "L’ordre s’accompagne de deux restrictions qui le compliquent. Hamlet doit tuer sans salir sa pensée, « ne souille pas ta pensée », et punir l’oncle sans toucher à la mère, qu’il faut abandonner « au ciel ». Le remords est figuré par des « épines » logées dans le cœur de la reine. Comment verser le sang et garder l’esprit pur ? Comment frapper un époux sans atteindre l’autre ? Le père donne une mission dont il ne fournit pas le moyen, puisque la « voie » est laissée au choix du fils.",
+      "La fin du passage est presque douce. Le ver luisant, dont la flamme pâlit, annonce le matin et sert d’image au fantôme lui-même, lumière froide qui s’efface. Le triple adieu prolonge la séparation. Le dernier mot n’est pas de tuer, mais de se souvenir : « souviens-toi de moi. » Hamlet en fera son mot d’ordre. Toute la pièce se joue entre ces deux demandes, la mémoire, qu’il gardera sans peine, et l’acte, qu’il remettra sans cesse."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la négation et la construction du verbe dans la phrase « Ne laisse pas le lit royal du Danemark servir de couche à la luxure et à l’inceste damné. » (l. 16).",
+    "Réponse : la phrase est à la forme négative, marquée par les deux éléments « Ne » et « pas », qui encadrent le verbe « laisse ». Il s’agit d’une négation totale : elle porte sur toute la phrase. Le verbe est à l’impératif présent, deuxième personne du singulier ; associé à la négation, il exprime une défense. « Laisse » est suivi d’une proposition subordonnée infinitive dont le verbe est « servir » et dont le sujet propre est « le lit royal du Danemark ». Dans cette infinitive, « de couche » et « à la luxure et à l’inceste damné » complètent le verbe « servir ». Effet : le lit devient presque un personnage qu’il faudrait défendre, et l’interdiction rend le fils responsable de l’honneur du royaume."
+   ],
+   "conclusion": [
+    "Le spectre transforme un secret en devoir par trois moyens : la révélation progressive du coupable, un récit qui fait voir et sentir le poison, une série d’ordres appuyés sur l’amour filial et la peur de la damnation. La scène lance l’action et contient déjà ses obstacles, puisque le vengeur devra rester pur et épargner sa mère.",
+    "Elle donne aussi à la pièce ses images principales : le serpent, le poison versé dans l’oreille, la maladie cachée sous une belle surface."
+   ],
+   "ouverture": [
+    "Dans Le Cid de Corneille (1637), don Diègue demande lui aussi à son fils de le venger. Rodrigue hésite le temps de ses stances, puis se bat aussitôt : l’honneur est public, l’ennemi connu. Hamlet reçoit sa mission d’un mort, sans témoin et sans preuve. La même situation donne chez Corneille une tragédie de l’honneur, chez Shakespeare une tragédie du doute."
+   ]
+  },
+  {
+   "slug": "acte-3-scene-1-etre-ou-ne-pas-etre",
+   "titre": "Acte III, scène 1 : le monologue Être ou ne pas être",
+   "extrait": "HAMLET.\n— Être ou n’être pas, voilà la question…\nQu’y a-t-il de plus noble pour l’âme ? supporter les coups de fronde et les flèches de la fortune outrageuse ? ou s’armer en guerre contre un océan de misères et, de haute lutte, y couper court ?…\nMourir… dormir… plus rien… et dire que, par un sommeil, nous mettons fin aux serrements de cœur et à ces mille attaques naturelles qui sont l’héritage de la chair !\nC’est un dénoûment qu’on doit souhaiter avec ferveur.\nMourir… dormir… dormir ! rêver peut-être ?\nAh ! là est l’écueil ; car dans ce sommeil de la mort, ce qui peut nous venir de rêves, quand nous nous sommes soustraits à tout ce tumulte humain, cela doit nous arrêter.\nVoilà la réflexion qui nous vaut cette calamité d’une si longue vie !\nCar qui supporterait les flagellations et les humiliations du présent, l’injustice de l’oppresseur, l’affront de l’homme orgueilleux, les angoisses de l’amour méprisé, les délais de la justice, l’insolence du pouvoir, et les violences que le mérite patient subit de la main des indignes ?—\nquand il pourrait lui-même se donner son congé avec un simple poignard !—\nQui voudrait porter ce fardeau, geindre et suer sous une vie accablante, n’était que la crainte de quelque chose après la mort, la contrée non découverte dont la frontière n’est repassée par aucun voyageur, embarrasse la volonté et nous fait supporter les maux que nous avons, plutôt que de fuir vers ceux que nous ne connaissons pas ?\nAinsi la conscience fait de nous autant de lâches ; ainsi la couleur native de la résolution est toute blêmie par le pâle reflet de la pensée, et telle ou telle entreprise d’un grand élan et d’une grande portée, à cet aspect, se détourne de son cours et manque à mériter le nom d’action…\nDoucement, maintenant ! Voici la belle Ophélia.\nNymphe, dans tes oraisons, puissent tous mes péchés être rappelés !",
+   "situation": "Claudius et Polonius viennent de se cacher pour écouter la rencontre de Hamlet et d’Ophélia, qui fait semblant de lire. Hamlet entre et se croit seul. La veille, il a préparé la pièce qui doit confondre le roi. Or il ne parle ici ni de son père, ni de Claudius, ni de vengeance : il réfléchit à la condition de tous les hommes. L’extrait donne le monologue entier, jusqu’au moment où il aperçoit Ophélia.",
+   "problematique": "Comment ce monologue fait-il d’une interrogation sur la mort une réflexion sur l’impossibilité d’agir ?",
+   "mouvements": [
+    {
+     "titre": "Vivre ou mourir : la question posée",
+     "lignes": "l. 1 à 7",
+     "analyse": [
+      "La première phrase est la plus célèbre du théâtre. L’édition traduit « Être ou n’être pas, voilà la question », là où l’usage a retenu une formule voisine, avec la négation groupée devant le verbe. Deux infinitifs s’opposent, sans sujet ni complément. Hamlet ne dit pas je : il pose un problème général, comme un étudiant en philosophie. Le mot « question » annonce un débat, presque un exercice d’école.",
+      "L’alternative est ensuite développée par des métaphores guerrières. D’un côté, supporter « les coups de fronde et les flèches de la fortune outrageuse » : l’homme est une cible immobile. De l’autre, prendre les armes « contre un océan de misères ». La seconde image est étrange, car on ne combat pas la mer avec une épée. La lutte paraît courageuse, mais perdue d’avance. Hamlet demande ce qui est « plus noble » : le critère est moral, il ne cherche pas le plus agréable.",
+      "Le rythme se brise alors. Des mots isolés, séparés par des points de suspension, imitent une pensée qui avance par à-coups : « Mourir… dormir… plus rien… ». La mort est présentée comme un sommeil, comparaison ancienne et rassurante, qui mettrait fin aux « serrements de cœur ». Le vocabulaire de la souffrance, avec ses « mille attaques », s’oppose à ce repos. Hamlet va jusqu’à parler d’un « dénoûment qu’on doit souhaiter avec ferveur » : le mot dénouement appartient aussi au théâtre, et la vie est vue comme une pièce trop longue.",
+      "La reprise des mêmes mots, à la ligne 5, produit pourtant un renversement. De dormir, on passe à « rêver peut-être ? » L’adverbe suffit à ruiner la consolation. L’image de l’« écueil » prolonge celle de l’océan : la pensée fait naufrage sur un doute. Si la mort est un sommeil, elle peut avoir ses cauchemars. Le verbe de la ligne 6, « arrêter », donne la clé du passage : ce qui retient l’homme en vie n’est pas l’amour de la vie, c’est l’ignorance de ce qui suit."
+     ]
+    },
+    {
+     "titre": "Pourquoi l’on supporte une vie accablante",
+     "lignes": "l. 8 à 10",
+     "analyse": [
+      "Deux grandes questions rhétoriques, introduites par « qui supporterait » et « Qui voudrait », forment le cœur du monologue. Leur réponse attendue est : personne. Le conditionnel présente une hypothèse, un monde où la mort serait sans mystère. Dans ce monde, laisse entendre Hamlet, chacun partirait.",
+      "L’énumération de la ligne 8 dresse la liste des maux humains : « l’injustice de l’oppresseur, l’affront de l’homme orgueilleux, les angoisses de l’amour méprisé, les délais de la justice, l’insolence du pouvoir ». La plupart sont sociaux. Ce ne sont pas les malheurs d’un prince, mais ceux d’un sujet, d’un plaideur, d’un amoureux éconduit. Hamlet parle pour tous, et sa critique vise l’ordre établi autant que la condition humaine. L’accumulation, sans hiérarchie, donne une impression d’étouffement.",
+      "À cette longue liste répond la légèreté du remède : « un simple poignard ». L’adjectif souligne la disproportion entre le poids de la vie et la facilité du geste, et l’expression « se donner son congé » emprunte au langage des domestiques qui quittent leur place. Puis le fardeau revient, avec deux verbes très physiques, « geindre et suer », qui font de l’homme une bête de somme.",
+      "La fin de la phrase donne enfin la cause. La mort est « la contrée non découverte dont la frontière n’est repassée par aucun voyageur ». Cette périphrase géographique parle à une époque de grandes explorations. Elle surprend aussi, puisque Hamlet a rencontré un mort revenu lui parler. On peut y voir la trace de son doute, car il se demande si le spectre n’était pas un démon, ou le signe qu’il raisonne ici au-delà de son propre cas. La conclusion est une antithèse sans grandeur : on préfère « les maux que nous avons » à « ceux que nous ne connaissons pas ». L’attachement à la vie se réduit à un calcul de prudence."
+     ]
+    },
+    {
+     "titre": "De la peur de mourir à la peur d’agir",
+     "lignes": "l. 11 à 13",
+     "analyse": [
+      "L’adverbe « Ainsi », répété, annonce la leçon. Elle est sévère : « la conscience fait de nous autant de lâches ». Le mot conscience a ici un double sens, la voix morale et la faculté de penser. L’emploi de nous inclut le spectateur. Hamlet élargit alors son propos : il ne s’agit plus seulement de mourir, mais de toute entreprise.",
+      "Une métaphore de peintre et de médecin oppose deux teintes. La résolution a une « couleur native », celle d’un visage en bonne santé ; la réflexion la recouvre d’un « pâle reflet ». La pensée agit comme une maladie qui fait blêmir. Puis l’image devient celle d’un fleuve, dont le grand projet « se détourne de son cours ». L’élan se perd en route.",
+      "Le mouvement s’achève sur le mot vers lequel tout tendait : ces entreprises manquent « à mériter le nom d’action ». Hamlet vient de décrire son propre mal sans se nommer. Le public, qui l’a entendu promettre vengeance, comprend de qui il parle. Le monologue ne fait pas avancer l’intrigue : il explique pourquoi elle n’avance pas.",
+      "L’entrée en vue d’Ophélia rompt la méditation. L’interjection « Doucement, maintenant ! » ramène Hamlet à la prudence et au dialogue. Il l’appelle « Nymphe » et lui demande de penser à ses péchés dans ses prières, ses « oraisons ». La douceur de ces deux lignes contraste avec la brutalité qui suit dans la scène. Elle laisse voir, un instant, l’homme qu’Ophélia a aimé."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : dans la ligne 10, analysez la proposition « dont la frontière n’est repassée par aucun voyageur ».",
+    "Réponse : c’est une proposition subordonnée relative introduite par le pronom relatif « dont ». Son antécédent est « la contrée non découverte », et elle a pour fonction d’être complément de cet antécédent. Dans la relative, « dont » est complément du nom « frontière » : on pourrait dire la frontière de cette contrée. Le verbe « est repassée » est à la voix passive, au présent de l’indicatif ; « par aucun voyageur » est le complément d’agent. La négation associe « n’ » et le déterminant « aucun » : elle est partielle, car elle porte sur le seul voyageur. Effet : le présent énonce une loi générale et la tournure passive met en avant la frontière, barrière qui ne s’ouvre que dans un sens."
+   ],
+   "conclusion": [
+    "Parti d’une alternative simple, le monologue montre que la question n’a pas de réponse : la mort attire, mais l’inconnu arrête. Hamlet découvre que la même hésitation paralyse toutes les grandes entreprises. Les ruptures de rythme, les images de guerre, de mer et de maladie rendent sensible une pensée qui se bloque elle-même.",
+    "Placé au centre de la pièce, juste avant la représentation qui doit prouver le crime, ce texte donne au retard du héros une portée universelle."
+   ],
+   "ouverture": [
+    "Dans les Essais, Montaigne, que Shakespeare a pu lire, soutient que philosopher, c’est apprendre à mourir : l’homme qui pense souvent à la mort s’en libère. Hamlet fait l’expérience contraire, puisque la réflexion l’immobilise. Il se rapprochera de Montaigne au dernier acte, quand il déclarera à Horatio que le tout est d’être prêt."
+   ]
+  },
+  {
+   "slug": "acte-5-scene-1-le-crane-de-yorick",
+   "titre": "Acte V, scène 1 : le crâne de Yorick",
+   "extrait": "PREMIER PAYSAN.\n— La peste soit de lui, ce gredin de fou ! il me versa une fois sur la tête un flacon de vin du Rhin.\nCe même crâne-là, monsieur ! ce même crâne-là, monsieur, était le crâne d’Yorick, le bouffon du roi.\nHAMLET.\n— Celui-là ?\nPREMIER PAYSAN.\n— Oui-da, cette chose-là.\nHAMLET.\n— Laisse-moi voir.\n(Il prend le crâne.)\nHélas ! pauvre Yorick… Je l’ai connu, Horatio, c’était un garçon d’une verve infinie, d’une fantaisie tout à fait rare.\nIl m’a porté sur son dos un millier de fois ; et maintenant, comme mon imagination y répugne !\nCela me soulève le cœur.\nLà étaient attachées ces lèvres que j’ai baisées je ne sais combien de fois !\nOù sont vos moqueries, maintenant ? vos folâtreries ? vos chansons ? vos éclats de gaieté qui avaient coutume de faire tonner les rires de toute la table ?\nEt rien de tout cela, maintenant, rien pour vous moquer de votre propre grimace ? quoi ! bouche béante, décidément ?\nAllez-vous-en maintenant dans la chambre de Madame, et dites à Sa Seigneurie qu’elle aura beau se peindre jusqu’à en avoir un pouce d’épaisseur, voilà la figure à laquelle il faudra qu’elle en vienne !\nFaites-la rire à ce propos. […]\nHAMLET.\n— A quels vils emplois nous pouvons revenir, Horatio !\nPourquoi l’imagination ne pourrait-elle pas dépister la noble poussière d’Alexandre jusqu’à la trouver bouchant la bonde d’une barrique ?\nHORATIO.\n— Ce serait considérer les choses avec trop de recherche que de les considérer ainsi.\nHAMLET.\n— Non, ma foi, je n’en rabats point un iota; on peut le suivre jusque-là assez simplement, et il y a de la vraisemblance à mener le raisonnement comme ceci : Alexandre mourut, Alexandre fut enterré, Alexandre retourna en poussière ; la poussière est de la terre ; avec de la terre nous faisons du ciment ; et pourquoi donc, de ce ciment en quoi il a été converti, n’aurait-on point pu boucher une barrique de bière ?\nL’auguste César, mort, et changé en argile, pourrait boucher un trou et arrêter le vent.",
+   "situation": "De retour au Danemark, Hamlet traverse un cimetière avec Horatio. Il ignore que l’on creuse la tombe d’Ophélia. Il vient de plaisanter avec le premier paysan, qui fait office de fossoyeur et ne l’a pas reconnu. Celui-ci lui montre un crâne resté vingt-trois ans en terre. L’extrait contient l’identification du mort, l’adresse de Hamlet au crâne et, après une coupure, sa réflexion sur Alexandre et César.",
+   "problematique": "Comment la rencontre avec un crâne fait-elle passer Hamlet du souvenir intime à une leçon sur la vanité humaine ?",
+   "mouvements": [
+    {
+     "titre": "Le crâne retrouve un nom",
+     "lignes": "l. 1 à 5",
+     "analyse": [
+      "L’extrait débute par une insulte affectueuse. Le fossoyeur maudit « ce gredin de fou » qui lui a versé du vin du Rhin sur la tête. L’anecdote est comique et vivante : avant d’être nommé, le mort existe par une farce. Le mélange du rire et du macabre, que le théâtre classique français évitera, est au contraire le principe de toute la scène.",
+      "Le paysan ménage son effet. Il répète « Ce même crâne-là, monsieur », et retarde l’information jusqu’à la fin de la phrase : « le crâne d’Yorick, le bouffon du roi ». L’imparfait « était » dit la distance entre l’objet et la personne. Pour lui, il s’agit d’un crâne parmi d’autres, qu’il désigne par « cette chose-là ».",
+      "Les répliques de Hamlet sont très courtes. « Celui-là ? » marque l’incrédulité, « Laisse-moi voir » le besoin de vérifier par les mains. Jusqu’ici, il inventait des vies aux crânes inconnus, celles d’un courtisan ou d’un homme de loi. Maintenant le jeu s’arrête, car le mort a un nom et ce nom lui appartient. La didascalie « Il prend le crâne » fixe l’image qui résume la pièce pour tout le monde : un jeune homme vivant face à une tête de mort. Beaucoup de spectateurs y associent le grand monologue de l’acte III ; les deux moments sont pourtant séparés par deux actes."
+     ]
+    },
+    {
+     "titre": "L’adresse à Yorick : du souvenir au dégoût",
+     "lignes": "l. 6 à 13",
+     "analyse": [
+      "Hamlet commence par une plainte : « Hélas ! pauvre Yorick… » L’adjectif exprime la tendresse, les points de suspension laissent passer l’émotion. Il prend Horatio à témoin et fait un éloge funèbre en deux traits, « d’une verve infinie, d’une fantaisie tout à fait rare ». Le mot infini, appliqué à un homme dont il ne reste qu’un os, contient déjà toute l’ironie du passage.",
+      "Le souvenir est celui d’un enfant. « Il m’a porté sur son dos un millier de fois » : l’hyperbole appartient au langage de la mémoire heureuse. Le bouffon a joué auprès du petit prince un rôle presque paternel. Mais la phrase bascule au milieu, avec « et maintenant ». L’imagination, qui faisait revivre, fait aussi horreur. « Cela me soulève le cœur » : la réaction est physique, une nausée. L’évocation des « lèvres que j’ai baisées » mêle l’affection et la décomposition dans la même image. Le regard cherche un visage là où il n’y a plus rien.",
+      "Hamlet s’adresse alors directement au mort. Les questions s’enchaînent sur le modèle « Où sont », repris par des groupes de plus en plus longs : « vos moqueries », « vos folâtreries », « vos chansons », « vos éclats de gaieté ». Cette tournure est celle d’un vieux motif poétique, qui demande où sont passés les vivants d’autrefois. Les questions restent sans réponse, et c’est le silence qui répond. La seule plaisanterie disponible est involontaire : le crâne semble rire, et Yorick n’a rien « pour vous moquer de votre propre grimace ». Le bouffon est devenu sa propre caricature.",
+      "La fin élargit la leçon. Hamlet envoie le crâne « dans la chambre de Madame », comme un messager comique. La femme qui se farde, même sous « un pouce d’épaisseur » de peinture, finira avec ce visage. Le maquillage résume le thème de l’apparence, déjà présent dans les reproches faits à Ophélia et dans l’aveu de Claudius sur ses paroles peintes. « Faites-la rire à ce propos » : l’ordre est cruel, mais il redonne au bouffon son métier, dire la vérité en faisant rire. L’ironie tragique est forte, car le spectateur sait, à la différence de Hamlet, qu’une jeune femme va être portée en terre."
+     ]
+    },
+    {
+     "titre": "Alexandre et César : une démonstration burlesque",
+     "lignes": "l. 14 à 18",
+     "analyse": [
+      "Après l’intime, l’histoire. L’exclamation « A quels vils emplois nous pouvons revenir » utilise nous : la règle vaut pour tous. Hamlet choisit l’exemple du plus grand conquérant de l’Antiquité et l’imagine « bouchant la bonde d’une barrique ». Le contraste entre « noble poussière » et tonneau produit un effet burlesque.",
+      "Horatio joue le rôle de la mesure. Il trouve que c’est « considérer les choses avec trop de recherche ». Cette réserve, la seule réplique qu’il prononce dans l’extrait, rappelle le défaut de son ami : pousser toute pensée jusqu’à son extrémité.",
+      "Hamlet répond par une parodie de raisonnement. Trois phrases très simples ont le même sujet : « Alexandre mourut, Alexandre fut enterré, Alexandre retourna en poussière ». La répétition du nom glorieux rend sa chute plus sensible. L’enchaînement se poursuit de la poussière à la terre, de la terre au ciment, du ciment au bouchon. Chaque étape est logique, la conclusion est absurde. On reconnaît l’étudiant de Wittenberg, mais aussi l’écho biblique de l’homme fait de poussière et rendu à la poussière.",
+      "César prolonge l’exemple. « L’auguste César, mort, et changé en argile » : les deux participes suffisent à annuler l’adjectif. Le maître du monde sert à « boucher un trou et arrêter le vent ». Le pouvoir ne vaut pas mieux que la beauté ou l’esprit. Pour un prince privé de sa couronne, cette pensée est aussi une libération. Quelques instants plus tard, il sort de sa cachette et se nomme fièrement devant la cour. Après avoir regardé la mort en face, il est prêt à agir."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez les propositions subordonnées dans « voilà la figure à laquelle il faudra qu’elle en vienne ! » (l. 12).",
+    "Réponse : la proposition principale repose sur le présentatif « voilà », suivi du groupe nominal « la figure ». Celui-ci est complété par une subordonnée relative, « à laquelle il faudra qu’elle en vienne ». Le pronom relatif composé « à laquelle » a pour antécédent « la figure » et il est complément indirect du verbe venir. Dans cette relative, le verbe impersonnel « il faudra » est lui-même complété par une subordonnée conjonctive, « qu’elle en vienne », introduite par la conjonction « que ». Son verbe est au subjonctif présent, mode exigé par l’expression de l’obligation. Effet : le futur « faudra » et l’emboîtement des propositions présentent la mort comme une échéance à laquelle aucune parure n’échappe."
+   ],
+   "conclusion": [
+    "Le crâne de Yorick donne à la mort un visage familier. Hamlet passe de la surprise au souvenir, du souvenir au dégoût, puis à une démonstration comique qui met rois et bouffons au même niveau. Le rire n’atténue pas la leçon, il la rend plus nette.",
+    "Cette scène prépare l’enterrement d’Ophélia, qui suit immédiatement, et l’acceptation de la mort que Hamlet exprimera avant le duel."
+   ],
+   "ouverture": [
+    "Les peintres du XVIIe siècle ont souvent représenté un crâne posé près d’un livre, d’une fleur ou d’un sablier. Ces tableaux, appelés vanités, rappellent que richesse, savoir et beauté passent. La scène du cimetière en est l’équivalent théâtral, avec une différence : chez Shakespeare, le crâne a un nom, une histoire, et il a fait rire un enfant."
+   ]
+  },
+  {
+   "slug": "acte-5-scene-2-le-duel-final",
+   "titre": "Acte V, scène 2 : le duel et la mort de Hamlet",
+   "extrait": "(Laërtes blesse Hamlet, mais dans ce conflit ils changent de fleuret, et Hamlet blesse Laërtes.)\nLE ROI.\n— Séparez-les ; ils sont enflammés.\nHAMLET.\n— Non ; recommençons.\n(La reine s’évanouit.)\nOSRICK.\n— Voyez donc la reine ! Oh !\nHORATIO.\n— Ils sont tous deux en sang. Comment vous trouvez-vous, mon seigneur ?\nOSRICK.\n— Comment êtes-vous, Laërtes ?\nLAERTES,—\nEh bien ! Osrick, comme une bécasse prise à son propre piège. Je péris justement par ma propre trahison.\nHAMLET.\n— Comment est la reine ?\nLE ROI.\n— Elle s’est évanouie en les voyant en sang.\nLA REINE.\n— Non, non ; la coupe, la coupe ! O mon cher Hamlet ! la coupe, la coupe ; je suis empoisonnée !\n(Elle meurt.)\nHAMLET.\n— O scélératesse ! Holà ! qu’on ferme la porte. Trahison ! Qu’on découvre la trahison !\n(Laërtes tombe.)\nLAERTES.\n— La voici, Hamlet. Hamlet, tu es mort ; point de remède au monde qui puisse te faire du bien ; tu n’as plus en toi une demi-heure de vie ; le perfide instrument est, dans ta main, affilé et envenimé.\nL’infâme artifice s’est retourné contre moi ; voici, je suis ici gisant pour ne me relever jamais.\nTa mère est empoisonnée. Je n’en puis plus. Le roi, le roi est coupable !\nHAMLET.\n— La pointe envenimée aussi ! Alors, venin, fais ton œuvre !\n(Il frappe le roi.)\nOSRICK ET LES SEIGNEURS.\n— Trahison ! trahison !\nLE ROI.\n— Oh ! défendez-moi encore, amis, je ne suis que blessé.\nHAMLET.\n— Tiens, toi, incestueux, assassin, damnable roi, achève ce breuvage !\nEst-elle là dedans, ta belle alliance ? Eh bien ! va rejoindre ma mère. […]\nHAMLET.\n— Si tu es un homme, donne-moi la coupe. Lâche-la, par le ciel ! je l’aurai…\nO Dieu ! Horatio, quel nom meurtri va me survivre, si les choses demeurent ainsi ignorées !\nSi tu m’as jamais porté dans ton cœur, absente-toi quelque temps encore de la suprême félicité ; reste dans ce monde cruel à respirer un air douloureux, pour raconter mon histoire […]\nHAMLET.\n— Ah ! je meurs, Horatio ! le poison puissant abat tout à fait mes esprits ; je ne pourrai vivre assez pour savoir les nouvelles d’Angleterre.\nMais je prédis que l’élection se fixera sur Fortinbras : il a ma voix mourante ; dis-lui cela, avec les circonstances, grandes ou petites, qui ont provoqué… le reste appartient au silence.\n(Il meurt.)\nHORATIO.\n— Ainsi se brise un noble cœur. Dors bien, cher prince ; et que des essaims d’anges chantent pour te porter au repos !",
+   "situation": "L’assaut d’escrime entre Hamlet et Laërtes a commencé devant la cour. Le roi et Laërtes ont truqué la rencontre : une épée est pointue et empoisonnée, une coupe de vin aussi. Hamlet a gagné les deux premières passes et la reine a bu à sa santé dans la coupe fatale. L’extrait commence à l’échange des armes et va jusqu’à l’adieu d’Horatio, avec deux coupures : la mort de Laërtes, puis l’annonce de l’arrivée de Fortinbras.",
+   "problematique": "Comment le dénouement fait-il éclater la vérité en même temps qu’il détruit la famille royale ?",
+   "mouvements": [
+    {
+     "titre": "Le piège se referme sur ses auteurs",
+     "lignes": "l. 1 à 13",
+     "analyse": [
+      "La didascalie initiale contient le renversement : les deux adversaires « changent de fleuret ». Le hasard fait passer l’arme empoisonnée dans la main de Hamlet. Les répliques deviennent très courtes, à une ou deux phrases, et se croisent : le roi ordonne de séparer, Hamlet veut continuer, Osrick montre la reine, Horatio voit le sang. La scène est pleine de cris et de questions, « Comment êtes-vous, Laërtes ? », « Comment est la reine ? ». Le spectateur, qui connaît le complot, en sait plus que les personnages : l’ironie tragique est à son comble.",
+      "Laërtes tire le premier la leçon. Il se compare à « une bécasse prise à son propre piège ». L’image de chasse est humble, presque comique ; elle rappelle aussi un mot de son père, qui parlait à Ophélia de pièges à attraper les bécasses. L’adverbe « justement » vaut un jugement : la mort est ici une punition méritée.",
+      "Le roi, lui, ment encore. « Elle s’est évanouie en les voyant en sang » : jusqu’au bout, il explique la mort par une fausse cause, comme au premier acte avec l’histoire du serpent. La reine le contredit par son dernier souffle. Le mot « coupe », répété quatre fois, et l’adresse affectueuse « O mon cher Hamlet ! » montrent qu’elle choisit son fils contre son mari. Son dernier mot, « empoisonnée », révèle ce que toute la pièce cherchait à prouver.",
+      "La révélation complète revient à Laërtes. Ses phrases sont brèves, au présent, parfois sans lien entre elles : « Hamlet, tu es mort ». Le verbe être et le participe annoncent comme accompli un fait qui ne l’est pas encore. Il décrit l’arme, « affilé et envenimé », reconnaît que « L’infâme artifice s’est retourné contre moi », puis nomme le coupable en répétant son titre : « Le roi, le roi est coupable ! » Pour la première fois, l’accusation est publique. Hamlet n’est plus seul à savoir."
+     ]
+    },
+    {
+     "titre": "La vengeance enfin accomplie",
+     "lignes": "l. 14 à 18",
+     "analyse": [
+      "L’acte attendu depuis cinq actes tient en une réplique et une didascalie. « Alors, venin, fais ton œuvre ! » : Hamlet s’adresse au poison, comme si l’arme agissait plus que lui. Le connecteur « Alors » traduit une conséquence immédiate. Pas de monologue, pas d’examen de conscience : il n’a plus le temps de réfléchir, et c’est ce qui le rend capable de frapper.",
+      "La cour crie « Trahison ! trahison ! », mais personne ne bouge. Le roi demande de l’aide et tente un dernier mensonge, « je ne suis que blessé », alors qu’il connaît le poison mieux que personne. Le silence qui répond à son appel montre que son pouvoir a disparu avec son secret.",
+      "Hamlet l’achève par la coupe. L’accumulation « incestueux, assassin, damnable roi » reprend les accusations du fantôme et récapitule les crimes dans l’ordre où le fils les ressent. Claudius meurt donc deux fois, par la lame et par le vin, c’est-à-dire par ses propres inventions. Le mot « alliance » forme un jeu de mots cruel : il désigne la perle de la bague jetée dans le vin et le mariage du roi avec Gertrude. « Eh bien ! va rejoindre ma mère » : la dernière parole adressée à l’assassin est un sarcasme. L’humour noir du prince ne l’a pas quitté."
+     ]
+    },
+    {
+     "titre": "Mourir et laisser un récit",
+     "lignes": "l. 19 à 24",
+     "analyse": [
+      "Le ton change. Horatio voulait boire à son tour ; Hamlet lui arrache la coupe. La phrase « Si tu es un homme, donne-moi la coupe » renverse l’idée du courage : il faut plus de force pour survivre que pour mourir. L’homme qui s’interrogeait à l’acte III sur la noblesse de vivre donne maintenant sa réponse à un ami.",
+      "Son souci est sa réputation. Il craint de laisser un « nom meurtri », image qui fait du nom un corps blessé. La mort est appelée « la suprême félicité », la vie « ce monde cruel » : l’opposition est la même que dans le grand monologue, mais elle sert désormais à demander un service. Horatio doit rester « pour raconter mon histoire ». Le fantôme voulait qu’on se souvienne de lui et réclamait du sang ; son fils demande seulement un récit. La pièce que le public vient de voir en est l’accomplissement.",
+      "Hamlet pense aussi au royaume. Il prédit l’élection de Fortinbras et lui donne sa « voix mourante ». En quelques mots, il agit en roi, pour la première et la dernière fois. Puis la phrase se défait. Les points de suspension marquent le souffle qui manque, et « le reste appartient au silence » termine le plus long rôle de Shakespeare. La formule peut désigner ce qu’il n’a pas le temps de dire, ou ce qui vient après la mort, dont personne ne peut parler.",
+      "L’adieu d’Horatio apporte une douceur inattendue. « Dors bien, cher prince » reprend l’image du sommeil qui inquiétait Hamlet, mais sans les mauvais rêves. Les « essaims d’anges » remplacent les démons. L’homme de raison, qui refusait de croire au fantôme, prononce une prière. L’expression « noble cœur » fixe la mémoire du héros et commence déjà la tâche qu’il lui a confiée."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la construction de la phrase « Si tu m’as jamais porté dans ton cœur, absente-toi quelque temps encore de la suprême félicité » (l. 21).",
+    "Réponse : la phrase est complexe. Elle commence par une proposition subordonnée circonstancielle de condition, introduite par la conjonction « Si », dont le verbe est au passé composé de l’indicatif : « as […] porté ». L’adverbe « jamais », employé sans « ne », n’a pas ici de valeur négative ; il signifie un jour, à un moment quelconque. La principale a pour verbe « absente-toi », impératif présent d’un verbe pronominal, suivi du complément indirect « de la suprême félicité » et du complément circonstanciel de temps « quelque temps encore ». Effet : la condition n’exprime pas un doute. Hamlet sait qu’Horatio l’aime, et il s’appuie sur cette amitié pour rendre l’ordre impossible à refuser."
+   ],
+   "conclusion": [
+    "Le dénouement est une suite de retournements : chaque arme atteint celui qui l’a préparée, chaque mensonge est démenti par un mourant. Hamlet venge son père dans l’urgence, sans l’avoir décidé d’avance, puis consacre ses dernières paroles à la mémoire et à l’avenir du royaume.",
+    "La vérité triomphe, mais trop tard pour sauver qui que ce soit. Il reste un témoin, Horatio, et un successeur étranger, Fortinbras."
+   ],
+   "ouverture": [
+    "Racine, dans Phèdre (1677), fait raconter la mort d’Hippolyte par Théramène, car la bienséance classique évite de montrer la violence. Shakespeare met quatre morts sous les yeux du public. Mais les deux pièces se rejoignent sur un point : l’héroïne de Racine et Laërtes, empoisonnés, utilisent leurs derniers instants pour avouer et rendre justice à un innocent."
+   ]
+  }
+ ],
+ "fiche_bac": {
+  "intro": "Hamlet se travaille en français pour le théâtre et ses questions : la représentation, la folie, le monologue, le mélange du comique et du tragique. Comme il s’agit d’une œuvre traduite, commentez la composition, les images et les situations, et prudemment les sonorités ou le choix exact d’un mot.",
+  "problematiques": [
+   "Pourquoi le héros d’une tragédie de la vengeance passe-t-il la pièce à différer sa vengeance ?",
+   "Comment le théâtre devient-il, dans Hamlet, un moyen de découvrir la vérité ?",
+   "La folie est-elle dans la pièce un masque, une maladie ou une forme de lucidité ?",
+   "Comment Shakespeare fait-il tenir ensemble le rire et la mort ?"
+  ],
+  "axes": [
+   {
+    "titre": "Axe 1 : une tragédie de la vengeance empêchée",
+    "arguments": [
+     "Le modèle est posé dès l’acte I, scène 5 : un mort, un coupable, un ordre. Mais la preuve manque, et la vengeance attend la représentation de l’acte III, scène 2.",
+     "L’occasion parfaite est refusée : à l’acte III, scène 3, Hamlet épargne Claudius à genoux, par peur de l’envoyer au ciel. À la scène suivante, il frappe sans voir et tue Polonius.",
+     "Trois fils vengeurs sont comparés. Laërtes agit sans réfléchir, Fortinbras renonce à temps, Hamlet réfléchit trop. Le meurtre du roi n’est finalement pas un plan, mais une réaction au complot de l’acte V."
+    ]
+   },
+   {
+    "titre": "Axe 2 : un palais où tout le monde joue un rôle",
+    "arguments": [
+     "Hamlet annonce qu’il prendra « un caractère fantasque » (I, 5) et se présente à sa mère comme « fou par artifice » (III, 4). Son masque répond à celui de Claudius, dont il note qu’on peut sourire et être un scélérat.",
+     "La Souricière (III, 2) renverse les rapports : la fiction dit vrai, la cour ment. Le roi, spectateur, se trahit en se levant.",
+     "L’espionnage est une mise en scène permanente : Reynaldo à Paris, Ophélia et son livre, Polonius derrière la tapisserie. Celui qui se cache le plus en meurt."
+    ]
+   },
+   {
+    "titre": "Axe 3 : une méditation sur la mort, entre rire et effroi",
+    "arguments": [
+     "Le monologue de l’acte III, scène 1 raisonne sur la mort en général, comme sur un pays dont personne ne revient.",
+     "Le cimetière (V, 1) la rend concrète et comique : chansons du fossoyeur, jeux de mots, crâne de Yorick, Alexandre changé en bouchon.",
+     "Avant le duel, Hamlet accepte ce qu’il ne maîtrise pas : « Le tout est d’être prêt. » (V, 2). La réflexion aboutit à un consentement, non à une réponse."
+    ]
+   }
+  ],
+  "sujets": [
+   "Hamlet est-il un héros tragique ou un antihéros ?",
+   "La folie, dans Hamlet, permet-elle de dire la vérité ?",
+   "Selon vous, le personnage de Hamlet est-il condamné par sa réflexion ?",
+   "En quoi la représentation théâtrale est-elle au cœur de l’intrigue de Hamlet ?",
+   "Le comique affaiblit-il ou renforce-t-il la tragédie dans la pièce de Shakespeare ?"
+  ],
+  "oeuvres_en_echo": [
+   "Sophocle, Électre : une fille attend le retour de son frère Oreste pour venger leur père, assassiné par leur mère et son amant. La situation familiale est proche, mais l’ordre vient d’un oracle.",
+   "Musset, Lorenzaccio (1834) : Lorenzo porte lui aussi un masque de débauche pour approcher le tyran qu’il veut tuer. Il finit par se demander si le masque ne l’a pas changé.",
+   "Corneille, L’Illusion comique : autre pièce qui place une représentation théâtrale au cœur de l’intrigue et fait l’éloge du théâtre.",
+   "Rimbaud, Ophélie : le poème reprend la noyade racontée par la reine et fait de la jeune fille une figure de la poésie et de la liberté.",
+   "Tom Stoppard, Rosencrantz et Guildenstern sont morts (1966) : l’histoire vue par les deux courtisans, qui ne comprennent rien à la pièce où ils se trouvent."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Où se déroule l’action de Hamlet ?",
+   "choix": [
+    "À Wittenberg",
+    "À Copenhague",
+    "À Elseneur",
+    "À Londres"
+   ],
+   "bonne": 2,
+   "explication": "La liste des personnages le précise : la scène est à Elseneur, au Danemark. Wittenberg est la ville où Hamlet étudiait."
+  },
+  {
+   "q": "Comment Claudius a-t-il tué son frère ?",
+   "choix": [
+    "En le poussant d’une falaise",
+    "En lui versant du poison dans l’oreille",
+    "Avec une épée empoisonnée",
+    "En l’envoyant à la guerre"
+   ],
+   "bonne": 1,
+   "explication": "Le fantôme le raconte à l’acte I, scène 5 : le poison a été versé pendant qu’il dormait dans son verger."
+  },
+  {
+   "q": "Qui voit le fantôme en premier sur scène ?",
+   "choix": [
+    "Bernardo, Marcellus et Horatio",
+    "Hamlet et Gertrude",
+    "Polonius et le roi",
+    "Ophélia"
+   ],
+   "bonne": 0,
+   "explication": "À l’acte I, scène 1, les deux officiers et Horatio voient passer l’ombre. Hamlet ne la rencontre qu’à la scène 4."
+  },
+  {
+   "q": "Que fait croire Hamlet à son entourage ?",
+   "choix": [
+    "Qu’il est mort",
+    "Qu’il renonce au trône",
+    "Qu’il est malade du cœur",
+    "Qu’il est fou"
+   ],
+   "bonne": 3,
+   "explication": "Il l’annonce à ses compagnons à l’acte I, scène 5, et l’avoue à sa mère à l’acte III, scène 4."
+  },
+  {
+   "q": "Selon Polonius, pourquoi Hamlet a-t-il perdu la raison ?",
+   "choix": [
+    "Par ambition",
+    "Par amour pour Ophélia",
+    "À cause du fantôme",
+    "Par excès d’études"
+   ],
+   "bonne": 1,
+   "explication": "À l’acte II, scène 2, il explique au roi que les refus d’Ophélia ont conduit le prince à la folie."
+  },
+  {
+   "q": "Quel nom Hamlet donne-t-il à la pièce jouée devant le roi ?",
+   "choix": [
+    "La Souricière",
+    "Le Piège",
+    "Le Roi empoisonné",
+    "La Vengeance d’Oreste"
+   ],
+   "bonne": 0,
+   "explication": "À l’acte III, scène 2, il répond au roi qu’elle s’appelle La Souricière, par métaphore. Son titre d’origine est Le Meurtre de Gonzague."
+  },
+  {
+   "q": "Pourquoi Hamlet n’exécute-t-il pas Claudius à l’acte III, scène 3 ?",
+   "choix": [
+    "Il n’a pas d’arme",
+    "Gertrude l’en empêche",
+    "Le roi est en train de prier",
+    "Il doute encore de sa culpabilité"
+   ],
+   "bonne": 2,
+   "explication": "Hamlet craint qu’un homme tué en prière n’aille au ciel. La représentation l’a déjà convaincu du crime."
+  },
+  {
+   "q": "Qui meurt derrière la tapisserie de la reine ?",
+   "choix": [
+    "Rosencrantz",
+    "Claudius",
+    "Laërtes",
+    "Polonius"
+   ],
+   "bonne": 3,
+   "explication": "À l’acte III, scène 4, Hamlet frappe sans voir et croit atteindre le roi. C’est Polonius qui s’était caché."
+  },
+  {
+   "q": "À quel objet Hamlet compare-t-il Rosencrantz ?",
+   "choix": [
+    "Une éponge",
+    "Un miroir",
+    "Une girouette",
+    "Une marionnette"
+   ],
+   "bonne": 0,
+   "explication": "À l’acte IV, scène 2, il lui dit qu’il pompe les faveurs du roi, et que celui-ci le pressera quand il en aura besoin."
+  },
+  {
+   "q": "Comment Ophélia meurt-elle ?",
+   "choix": [
+    "Elle boit du poison",
+    "Elle est poignardée",
+    "Elle se noie dans un ruisseau",
+    "Elle tombe d’une tour"
+   ],
+   "bonne": 2,
+   "explication": "La reine l’annonce à l’acte IV, scène 7 : une branche de saule a cédé pendant qu’elle y accrochait des guirlandes."
+  },
+  {
+   "q": "Qui était Yorick ?",
+   "choix": [
+    "Le premier fossoyeur",
+    "Le bouffon de l’ancien roi",
+    "Un capitaine norvégien",
+    "Le précepteur de Hamlet"
+   ],
+   "bonne": 1,
+   "explication": "Le fossoyeur identifie son crâne à l’acte V, scène 1. Hamlet enfant montait sur son dos."
+  },
+  {
+   "q": "Comment Hamlet échappe-t-il à la mort en Angleterre ?",
+   "choix": [
+    "Le roi d’Angleterre le gracie",
+    "Horatio vient le délivrer",
+    "Il s’enfuit à cheval",
+    "Il remplace la lettre du roi, puis des pirates le capturent"
+   ],
+   "bonne": 3,
+   "explication": "Il raconte la substitution à Horatio à l’acte V, scène 2 ; l’attaque des pirates figure dans sa lettre, à l’acte IV, scène 6."
+  },
+  {
+   "q": "Qui boit la coupe empoisonnée destinée à Hamlet ?",
+   "choix": [
+    "Gertrude",
+    "Horatio",
+    "Osrick",
+    "Fortinbras"
+   ],
+   "bonne": 0,
+   "explication": "À l’acte V, scène 2, la reine boit au succès de son fils malgré l’ordre du roi. Claudius est ensuite forcé d’en boire aussi."
+  },
+  {
+   "q": "À qui Hamlet donne-t-il sa voix pour le trône ?",
+   "choix": [
+    "À Horatio",
+    "À Laërtes",
+    "À Fortinbras",
+    "À Osrick"
+   ],
+   "bonne": 2,
+   "explication": "Dans ses dernières paroles, il prédit que l’élection se fixera sur Fortinbras, prince de Norvège, et le soutient."
+  }
+ ],
+ "contexte": {
+  "intro": "Hamlet date des premières années du XVIIe siècle, au moment où Shakespeare, auteur et acteur reconnu à Londres, écrit ses grandes tragédies.",
+  "auteur": [
+   "William Shakespeare est né en 1564 à Stratford-upon-Avon et y est mort en 1616. Il se marie jeune avec Anne Hathaway et fait carrière à Londres comme acteur, auteur et associé d’une troupe, celle du lord chambellan, devenue en 1603 la troupe du roi. Elle joue notamment au théâtre du Globe.",
+   "Son œuvre comprend des comédies, des drames historiques, des tragédies et des sonnets. Hamlet précède Othello, Le Roi Lear et Macbeth. L’un des enfants de Shakespeare, mort jeune, s’appelait Hamnet, prénom presque identique à celui du prince. Le rapprochement est tentant, mais le nom du héros vient d’abord de la légende danoise.",
+   "L’histoire n’est pas inventée. Elle remonte au chroniqueur danois Saxo Grammaticus, que l’édition appelle Saxon le Grammairien, et a été adaptée en français par Belleforest au XVIe siècle. La notice de l’édition en cite de longs passages : le prince Amleth y contrefait déjà le fou, tue un espion caché dans la chambre de sa mère et échange les lettres qui le condamnent."
+  ],
+  "epoque": [
+   "La pièce est écrite vers 1600, à la fin du règne d’Élisabeth Ire, qui meurt en 1603 sans enfant. La question de la succession préoccupe alors les Anglais, et une histoire de trône usurpé avait de quoi les toucher. Le texte paraît en 1603 dans une version courte, puis en 1604 dans une version bien plus longue. Le recueil des œuvres de 1623, publié après la mort de l’auteur, en donne un troisième état.",
+   "Les tragédies de vengeance sont à la mode. La Tragédie espagnole de Thomas Kyd, rappelée dans les notes de l’édition, montrait déjà un père endeuillé qui simule la folie et se venge pendant une représentation. Le public connaît donc les règles du genre ; Shakespeare le surprend en donnant la vengeance à un homme qui réfléchit.",
+   "Le doute de Hamlet appartient aussi à son temps. La Réforme a divisé l’Europe sur le sort des morts : pour les catholiques, une âme du purgatoire peut demander de l’aide ; pour les protestants, une apparition risque d’être une ruse du diable. Or le prince étudie à Wittenberg, la ville de Luther, et rencontre un père qui décrit des flammes purificatrices."
+  ],
+  "reception": [
+   "En France, la pièce a longtemps choqué par son mélange de fossoyeurs et de princes. Voltaire reconnaissait du génie à Shakespeare, mais jugeait la pièce barbare. En 1769, Ducis en fit jouer une adaptation très assagie, conforme au goût classique. Les romantiques, au contraire, y virent un modèle : Delacroix consacra à Hamlet une série de lithographies, et l’on rapproche souvent de lui le Lorenzaccio de Musset.",
+   "La traduction de l’édition est une traduction en prose du XIXe siècle, issue des œuvres de Shakespeare publiées sous la direction de François Guizot. Sa notice reproche à la pièce des défauts de goût, mais y reconnaît la peinture d’une grande maladie de l’âme. Ses choix diffèrent parfois des formules devenues proverbiales, ce qui explique l’écart avec les citations que vous connaissez.",
+   "Au XXe siècle, la psychanalyse, le cinéma et la scène ont renouvelé les lectures. Laurence Olivier en tira un film en 1948. En 1977, le dramaturge allemand Heiner Müller écrivit Hamlet-machine, texte bref et éclaté qui ne raconte pas la même histoire, mais suppose qu’on la connaisse."
+  ]
+ },
+ "faq_pages": {
+  "resume": [
+   {
+    "q": "Quel est le résumé simple de Hamlet ?",
+    "r": "Le prince Hamlet apprend par le fantôme de son père que son oncle Claudius l’a empoisonné pour prendre sa couronne et sa femme. Il joue la folie, prouve le crime grâce à une pièce de théâtre, mais tue par erreur Polonius. Ophélia, fille du mort, se noie. Lors d’un duel truqué, la reine, Laërtes, Claudius et Hamlet meurent empoisonnés."
+   },
+   {
+    "q": "Comment se termine Hamlet ?",
+    "r": "La pièce finit par un assaut d’escrime entre Hamlet et Laërtes (acte V, scène 2). L’épée de Laërtes et une coupe de vin sont empoisonnées. Gertrude boit la coupe, les deux jeunes gens se blessent avec la même lame, Hamlet tue Claudius puis meurt. Horatio survit pour raconter, et Fortinbras, prince de Norvège, réclame le trône."
+   },
+   {
+    "q": "Qui meurt dans Hamlet ?",
+    "r": "Huit personnages meurent au cours de l’action : Polonius, tué par Hamlet ; Ophélia, noyée ; Rosencrantz et Guildenstern, exécutés en Angleterre ; puis Gertrude, Claudius, Laërtes et Hamlet dans la dernière scène. Il faut ajouter le père de Hamlet, assassiné avant le début de la pièce."
+   },
+   {
+    "q": "Quelle est la morale de Hamlet ?",
+    "r": "La pièce ne donne pas de leçon explicite. Elle montre que le crime finit par se découvrir et que la vengeance détruit les innocents avec les coupables. L’évolution du héros suggère une autre idée : on ne peut pas tout prévoir, et « Le tout est d’être prêt. »"
+   }
+  ],
+  "resume-par-chapitre": [
+   {
+    "q": "Que se passe-t-il dans l’acte 1 de Hamlet ?",
+    "r": "L’acte I compte cinq scènes. Les gardes et Horatio voient le fantôme du roi. Hamlet, en deuil, supporte mal le remariage de sa mère avec Claudius. Ophélia reçoit l’ordre d’éviter le prince. La nuit suivante, le spectre révèle à Hamlet qu’il a été empoisonné par son frère et lui demande vengeance."
+   },
+   {
+    "q": "Que se passe-t-il dans l’acte 2 de Hamlet ?",
+    "r": "L’acte II compte deux scènes. Ophélia raconte la visite étrange du prince, et Polonius croit à une folie d’amour. Le roi charge Rosencrantz et Guildenstern de sonder Hamlet. L’arrivée des comédiens donne à celui-ci l’idée de faire jouer un meurtre semblable à celui de son père pour observer Claudius."
+   },
+   {
+    "q": "Que se passe-t-il dans l’acte 3 de Hamlet ?",
+    "r": "L’acte III, en quatre scènes, est le tournant de la pièce. Hamlet prononce son grand monologue et rejette Ophélia. La représentation trouble le roi et prouve sa culpabilité. Le prince l’épargne pourtant pendant sa prière, puis tue Polonius, caché dans la chambre de la reine, en croyant frapper Claudius."
+   },
+   {
+    "q": "Que se passe-t-il dans l’acte 4 de Hamlet ?",
+    "r": "L’acte IV compte sept scènes brèves. Hamlet est envoyé en Angleterre avec une lettre qui demande sa mort, mais des pirates le ramènent. Ophélia devient folle et se noie. Laërtes, rentré de France pour venger Polonius, s’allie à Claudius et prépare avec lui un duel truqué."
+   },
+   {
+    "q": "Que se passe-t-il dans l’acte 5 de Hamlet ?",
+    "r": "L’acte V n’a que deux scènes. Au cimetière, Hamlet découvre le crâne de Yorick puis l’enterrement d’Ophélia, et se bat avec Laërtes. Au château, l’assaut d’escrime tourne au massacre : Gertrude, Laërtes, Claudius et Hamlet meurent par le poison. Fortinbras arrive et fait honorer le prince."
+   }
+  ],
+  "personnages": [
+   {
+    "q": "Quels sont les personnages principaux de Hamlet ?",
+    "r": "Les principaux personnages sont Hamlet, prince de Danemark ; Claudius, son oncle, roi et meurtrier ; Gertrude, sa mère ; le fantôme de son père ; Polonius, conseiller du roi ; ses enfants Ophélia et Laërtes ; et Horatio, l’ami fidèle. Rosencrantz, Guildenstern et Fortinbras complètent l’intrigue."
+   },
+   {
+    "q": "Quel est le lien entre Hamlet et Claudius ?",
+    "r": "Claudius est à la fois l’oncle et le beau-père de Hamlet. Frère du roi défunt, il l’a empoisonné, a pris sa couronne et a épousé sa veuve Gertrude, mère de Hamlet. Le prince refuse cette double parenté et se dit un peu plus que cousin, un peu moins que fils."
+   },
+   {
+    "q": "Hamlet aime-t-il Ophélia ?",
+    "r": "Le texte donne des signes contraires. Il lui a écrit des lettres d’amour, puis il lui dit : « Je ne vous aimais pas. » Devant sa tombe, il affirme l’avoir aimée plus que quarante mille frères. On peut penser qu’il l’a aimée, mais que sa colère contre sa mère et sa méfiance l’ont conduit à la repousser."
+   }
+  ],
+  "themes-et-analyse": [
+   {
+    "q": "Quels sont les thèmes principaux de Hamlet ?",
+    "r": "Les thèmes principaux sont la vengeance et le retard à agir, la folie feinte ou réelle, la mort et l’au-delà, l’apparence et le mensonge, le théâtre dans le théâtre, la corruption du pouvoir et les liens familiaux, surtout entre un fils et sa mère. Le poison en est le symbole le plus constant."
+   },
+   {
+    "q": "Que signifie le monologue Être ou ne pas être ?",
+    "r": "Hamlet se demande s’il vaut mieux supporter les malheurs de la vie ou y mettre fin. Il conclut que les hommes choisissent de vivre par peur de ce qui suit la mort. Puis il élargit : cette même réflexion paralyse toutes les grandes actions. Le passage explique ainsi son propre retard."
+   },
+   {
+    "q": "Hamlet est-il une tragédie classique ?",
+    "r": "Non. La pièce ignore les règles françaises d’unité : l’action dure plusieurs semaines, change de lieu et mêle plusieurs intrigues. Les meurtres ont lieu sur scène, et le comique côtoie le tragique, par exemple chez les fossoyeurs. C’est une tragédie élisabéthaine, plus précisément une tragédie de la vengeance."
+   }
+  ],
+  "citations": [
+   {
+    "q": "Quelle est la citation la plus connue de Hamlet ?",
+    "r": "C’est la première ligne du monologue de l’acte III, scène 1 : « Être ou n’être pas, voilà la question » dans la traduction de l’édition. On la connaît surtout sous la forme Être ou ne pas être, telle est la question. En anglais : To be, or not to be, that is the question."
+   },
+   {
+    "q": "Quelle citation de Hamlet parle d’amour ?",
+    "r": "La plus célèbre est le quatrain envoyé à Ophélia, lu par Polonius à l’acte II, scène 2 : « Doute que les étoiles soient de feu », et qui se termine par « Mais ne doute jamais de mon amour. » À l’acte V, Hamlet déclare aussi : « J’aimais Ophélia. »"
+   },
+   {
+    "q": "Quelle est la citation sur le royaume du Danemark ?",
+    "r": "Il s’agit d’une réplique de Marcellus, à l’acte I, scène 4 : « Il y a quelque chose de vermoulu dans l’état du Danemark. » On la cite le plus souvent avec le mot pourri et le mot royaume. Elle dénonce une corruption cachée, celle du meurtre commis par Claudius."
+   },
+   {
+    "q": "Quels sont les derniers mots de Hamlet ?",
+    "r": "Dans la traduction de l’édition, Hamlet meurt sur ces mots : « le reste appartient au silence. » D’autres traductions disent le reste est silence. Il vient de donner sa voix à Fortinbras et de demander à Horatio de raconter son histoire."
+   }
+  ]
+ }
+}

@@ -1,0 +1,1182 @@
+[
+ {
+  "slug": "comparaison",
+  "nom": "Comparaison",
+  "article": "une",
+  "categorie": "Analogie",
+  "definition": "La comparaison rapproche deux éléments, un comparé et un comparant, à l’aide d’un mot-outil : comme, tel, pareil à, semblable à, ainsi que, ou un verbe comme ressembler.",
+  "reconnaitre": "Cherchez trois pièces : ce dont on parle (le comparé), ce à quoi on le compare (le comparant) et le mot qui les relie (l’outil). Le point commun est parfois donné, parfois laissé à deviner. Si l’outil manque, ce n’est plus une comparaison mais une métaphore.",
+  "effet": "Elle donne une image concrète à une idée abstraite, rend une description visible ou rapproche deux mondes éloignés. Dans un commentaire, ne vous arrêtez pas à « il y a une comparaison » : dites ce que le comparant ajoute (noblesse, menace, ridicule, douceur).",
+  "exemples": [
+   {
+    "source": "B",
+    "ref": "lalbatros",
+    "citation": "Le Poëte est semblable au prince des nuées",
+    "commentaire": "L’outil est « semblable à ». Le poète reçoit la grandeur de l’oiseau, avant que la strophe rappelle sa maladresse au sol."
+   },
+   {
+    "source": "B",
+    "ref": "spleen-je-suis-comme-le-roi-dun-pays-pluvieux",
+    "citation": "Je suis comme le roi d’un pays pluvieux",
+    "commentaire": "Comparé : « je ». Comparant : un roi riche et impuissant. L’ennui atteint même celui qui possède tout."
+   },
+   {
+    "source": "B",
+    "ref": "harmonie-du-soir",
+    "citation": "Le ciel est triste et beau comme un grand reposoir",
+    "commentaire": "Le reposoir est un autel où l’on dépose l’hostie : le coucher de soleil prend une valeur religieuse."
+   },
+   {
+    "source": "B",
+    "ref": "benediction",
+    "citation": "Gai comme un oiseau des bois",
+    "commentaire": "Le point commun est exprimé (« gai ») : la comparaison se comprend aussitôt."
+   }
+  ],
+  "confusion": "Comparaison ou métaphore ? La comparaison garde l’outil (« il est rusé comme un renard »), la métaphore le supprime (« c’est un renard »). Attention aussi aux comparaisons de grammaire (« plus grand que ») : elles mesurent, elles ne créent pas d’image.",
+  "faq": [
+   {
+    "q": "Quels sont les outils de comparaison ?",
+    "r": "Les plus fréquents sont comme, tel que, ainsi que, de même que, pareil à, semblable à, et des verbes comme ressembler à, sembler, avoir l’air de."
+   },
+   {
+    "q": "Comment analyser une comparaison ?",
+    "r": "Nommez le comparé et le comparant, trouvez leur point commun, puis dites ce que l’image change dans notre regard sur le comparé."
+   }
+  ]
+ },
+ {
+  "slug": "metaphore",
+  "nom": "Métaphore",
+  "article": "une",
+  "categorie": "Analogie",
+  "definition": "La métaphore rapproche deux réalités sans mot-outil : elle désigne une chose par le nom ou les qualités d’une autre, comme si les deux se confondaient.",
+  "reconnaitre": "Repérez un mot qui n’est pas à sa place au sens propre. Si une âme « appareille » ou si un œil est un « ciel », le sens est figuré. Quand comparé et comparant sont tous les deux présents, la métaphore est annoncée ; quand le comparé disparaît, elle est directe.",
+  "effet": "Plus brève que la comparaison, elle impose l’image au lieu de la proposer. Elle peut embellir, dégrader, ou faire sentir une émotion que le mot propre dirait platement.",
+  "exemples": [
+   {
+    "source": "B",
+    "ref": "correspondances",
+    "citation": "La Nature est un temple où de vivants piliers",
+    "commentaire": "La nature devient un lieu sacré : les arbres sont des piliers, et le promeneur un fidèle."
+   },
+   {
+    "source": "B",
+    "ref": "a-une-passante",
+    "citation": "Dans son œil, ciel livide où germe l’ouragan",
+    "commentaire": "L’apposition remplace l’outil : l’œil est un ciel, et la passion un orage qui se prépare."
+   },
+   {
+    "source": "B",
+    "ref": "la-fontaine-de-sang",
+    "citation": "l’amour n’est pour moi qu’un matelas d’aiguilles",
+    "commentaire": "Le lit, lieu du repos, devient un instrument de torture."
+   },
+   {
+    "source": "B",
+    "ref": "lennemi",
+    "citation": "Ma jeunesse ne fut qu’un ténébreux orage",
+    "commentaire": "Le temps qu’il fait dit une époque de la vie : la suite du poème développe l’image (pluie, jardin, fruits)."
+   }
+  ],
+  "confusion": "Métaphore ou comparaison ? Cherchez l’outil : s’il y a « comme » ou « semblable à », c’est une comparaison. Métaphore ou personnification ? La personnification est une image qui prête des traits humains à une chose, une idée ou un animal.",
+  "faq": [
+   {
+    "q": "Quelle est la différence entre une métaphore et une comparaison ?",
+    "r": "La comparaison utilise un mot-outil (comme, tel, semblable à). La métaphore s’en passe et identifie directement les deux éléments."
+   },
+   {
+    "q": "Qu’est-ce qu’une métaphore filée ?",
+    "r": "C’est une métaphore qui se prolonge sur plusieurs mots, vers ou phrases, avec un vocabulaire tiré du même domaine."
+   }
+  ]
+ },
+ {
+  "slug": "metaphore-filee",
+  "nom": "Métaphore filée",
+  "article": "une",
+  "categorie": "Analogie",
+  "definition": "La métaphore filée est une métaphore qui se poursuit sur plusieurs mots, vers ou phrases : chaque nouveau terme appartient au même champ lexical que l’image de départ.",
+  "reconnaitre": "Partez de la première image, puis relevez tous les mots du même domaine qui suivent : navire, voiles, rameurs, mâts. Si l’image s’arrête à un seul mot, parlez simplement de métaphore.",
+  "effet": "Elle construit un petit monde imaginaire à l’intérieur du texte. Le lecteur s’y installe, et l’idée abstraite gagne une histoire, un décor, un mouvement.",
+  "exemples": [
+   {
+    "source": "B",
+    "ref": "la-chevelure",
+    "citation": "Tu contiens, mer d’ébène, un éblouissant rêve / De voiles, de rameurs, de flammes et de mâts",
+    "commentaire": "La chevelure est une mer : voiles, rameurs et mâts prolongent l’image du voyage."
+   },
+   {
+    "source": "B",
+    "ref": "le-voyage",
+    "citation": "Notre âme est un trois-mâts cherchant son Icarie",
+    "commentaire": "L’image du navire ouvre une suite de termes maritimes dans la strophe."
+   },
+   {
+    "source": "R",
+    "ref": "le-chatiment-de-tartufe",
+    "citation": "Le long chapelet des péchés pardonnés / S’égrenant dans son cœur",
+    "commentaire": "« Chapelet » appelle « s’égrenant » : l’objet de piété sert à compter les fautes de l’hypocrite."
+   },
+   {
+    "source": "B",
+    "ref": "le-gout-du-neant",
+    "citation": "L’Espoir, dont l’éperon attisait ton ardeur",
+    "commentaire": "L’esprit est un vieux cheval : l’éperon annonce la suite de l’image."
+   }
+  ],
+  "confusion": "Métaphore filée ou allégorie ? L’allégorie représente une idée abstraite par un personnage ou une scène complète, qui peut se lire à deux niveaux. La métaphore filée reste une image développée dans la phrase.",
+  "faq": [
+   {
+    "q": "Comment repérer une métaphore filée ?",
+    "r": "Relevez les mots qui appartiennent au même domaine que la première image. Trois termes ou plus dans le même champ lexical signalent une métaphore filée."
+   }
+  ]
+ },
+ {
+  "slug": "personnification",
+  "nom": "Personnification",
+  "article": "une",
+  "categorie": "Analogie",
+  "definition": "La personnification attribue à un animal, à un objet ou à une idée des traits humains : des gestes, des paroles, des sentiments, un visage.",
+  "reconnaitre": "Demandez-vous qui fait l’action. Si le sujet n’est pas humain et que le verbe ou l’adjectif l’est (se plaindre, comploter, voluptueuse), il y a personnification. Une majuscule à un nom abstrait (« la Vengeance ») est souvent un indice.",
+  "effet": "Elle rend présente et active une chose inerte ou invisible. Le monde devient peuplé de forces qui aident, menacent ou souffrent avec le narrateur.",
+  "exemples": [
+   {
+    "source": "B",
+    "ref": "le-crepuscule-du-soir",
+    "citation": "Il vient comme un complice, à pas de loup",
+    "commentaire": "Le soir marche et devient l’allié des criminels : la nuit est coupable avec eux."
+   },
+   {
+    "source": "B",
+    "ref": "reversibilite",
+    "citation": "Quand la Vengeance bat son infernal rappel",
+    "commentaire": "La Vengeance, avec sa majuscule, prend le rôle d’un tambour militaire."
+   },
+   {
+    "source": "F",
+    "ref": "la-mort-et-le-malheureux",
+    "citation": "Elle frappe à sa porte, elle entre, elle se montre.",
+    "commentaire": "La Mort agit comme une visiteuse ponctuelle : l’abstraction devient un personnage."
+   },
+   {
+    "source": "B",
+    "ref": "la-fin-de-la-journee",
+    "citation": "La nuit voluptueuse monte",
+    "commentaire": "L’adjectif prête à la nuit un désir et une douceur physiques."
+   }
+  ],
+  "confusion": "Personnification ou allégorie ? Personnifier, c’est donner un trait humain. L’allégorie va plus loin : elle représente une idée entière (la mort, la justice, l’amour) par une figure avec ses attributs, et parfois toute une scène. Quand un être absent, mort ou inanimé prend la parole, on parle de prosopopée.",
+  "faq": [
+   {
+    "q": "La personnification est-elle une métaphore ?",
+    "r": "C’est une forme d’image proche de la métaphore : elle rapproche une chose et un être humain, sans toujours utiliser d’outil de comparaison."
+   },
+   {
+    "q": "Pourquoi La Fontaine personnifie-t-il les animaux ?",
+    "r": "Pour montrer des défauts humains sans viser directement une personne : le lion fait penser au roi, le renard au courtisan habile."
+   }
+  ]
+ },
+ {
+  "slug": "allegorie",
+  "nom": "Allégorie",
+  "article": "une",
+  "categorie": "Analogie",
+  "definition": "L’allégorie représente une idée abstraite (la mort, le temps, l’amour, la justice) par une figure concrète, un objet ou une scène que l’on peut lire à deux niveaux.",
+  "reconnaitre": "Posez deux questions : que voit-on ? que faut-il comprendre ? Si l’image tient debout toute seule et renvoie point par point à une idée, c’est une allégorie. Elle occupe souvent plusieurs vers ou tout le poème.",
+  "effet": "Elle rend une notion visible et mémorable. Elle permet aussi de dire une vérité générale sans discours : le lecteur fait lui-même le passage du concret à l’abstrait.",
+  "exemples": [
+   {
+    "source": "F",
+    "ref": "la-besace",
+    "citation": "Il fit pour nos défauts la poche de derrière, / Et celle de devant pour les défauts d’autrui.",
+    "commentaire": "Un sac à deux poches représente l’aveuglement sur soi : chaque détail de l’objet a un sens moral."
+   },
+   {
+    "source": "B",
+    "ref": "lamour-et-le-crane",
+    "citation": "L’Amour est assis sur le crâne / De l’Humanité",
+    "commentaire": "L’Amour est un personnage installé sur un trône macabre : l’idée devient un tableau."
+   },
+   {
+    "source": "B",
+    "ref": "la-destruction",
+    "citation": "Des plaines de l’Ennui, profondes et désertes",
+    "commentaire": "L’ennui devient un paysage que l’on traverse, guidé par le Démon."
+   },
+   {
+    "source": "F",
+    "ref": "les-voleurs-et-lane",
+    "citation": "L’âne, c’est quelquefois une pauvre province",
+    "commentaire": "La Fontaine donne lui-même la clé : l’âne disputé est un territoire que se disputent les princes."
+   }
+  ],
+  "confusion": "Allégorie, symbole ou personnification ? Le symbole est un objet qui évoque une idée par convention (la balance pour la justice). La personnification donne un trait humain. L’allégorie met l’idée en scène, avec plusieurs éléments qui se correspondent.",
+  "faq": [
+   {
+    "q": "Quel est un exemple simple d’allégorie ?",
+    "r": "La Mort représentée par un squelette qui porte une faux : une idée abstraite prend la forme d’un personnage avec ses attributs."
+   }
+  ]
+ },
+ {
+  "slug": "antithese",
+  "nom": "Antithèse",
+  "article": "une",
+  "categorie": "Opposition",
+  "definition": "L’antithèse oppose deux mots, deux idées ou deux phrases dans un même ensemble, pour faire ressortir leur contraste.",
+  "reconnaitre": "Cherchez des couples de contraires : été et automne, long et court, lumière et nuit. Les deux termes sont séparés dans la phrase, souvent placés dans des constructions parallèles.",
+  "effet": "Elle clarifie un choix, dramatise un conflit ou montre un monde coupé en deux. Très fréquente au théâtre et en poésie, elle aide aussi à structurer un raisonnement.",
+  "exemples": [
+   {
+    "source": "B",
+    "ref": "chant-dautomne",
+    "citation": "C’était hier l’été ; voici l’automne !",
+    "commentaire": "Deux saisons, deux temps, deux humeurs : le basculement se fait en un seul vers."
+   },
+   {
+    "source": "B",
+    "ref": "le-guignon",
+    "citation": "L’Art est long et le Temps est court",
+    "commentaire": "Les deux adjectifs contraires résument l’angoisse de l’artiste."
+   },
+   {
+    "source": "F",
+    "ref": "leducation",
+    "citation": "Hantaient, l’un les forêts, et l’autre la cuisine.",
+    "commentaire": "Deux chiens de même origine, deux lieux : l’éducation a fait la différence."
+   },
+   {
+    "source": "F",
+    "ref": "le-satyre-et-le-passant",
+    "citation": "L’un refroidit mon potage : / L’autre réchauffe ma main",
+    "commentaire": "Le même souffle produit deux effets contraires, d’où la méfiance du satyre."
+   }
+  ],
+  "confusion": "Antithèse ou oxymore ? L’oxymore colle les deux contraires dans le même groupe de mots (« soleil noir »). L’antithèse les place à distance, dans deux groupes ou deux phrases.",
+  "faq": [
+   {
+    "q": "Quelle est la différence entre antithèse et oxymore ?",
+    "r": "L’antithèse oppose deux éléments séparés dans la phrase. L’oxymore réunit deux termes contradictoires dans un même groupe de mots."
+   }
+  ]
+ },
+ {
+  "slug": "oxymore",
+  "nom": "Oxymore",
+  "article": "un",
+  "categorie": "Opposition",
+  "definition": "L’oxymore réunit dans un même groupe de mots deux termes qui semblent se contredire, le plus souvent un nom et un adjectif : une obscure clarté, une douceur affreuse.",
+  "reconnaitre": "Regardez les couples nom + adjectif, ou deux adjectifs coordonnés. Si l’un exclut normalement l’autre, c’est un oxymore. Les deux mots doivent se toucher ou presque.",
+  "effet": "Il crée un choc : une réalité impossible, et pourtant juste. Il sert à dire un sentiment mêlé, une beauté inquiétante, un état où plaisir et douleur ne se séparent plus.",
+  "exemples": [
+   {
+    "source": "B",
+    "ref": "le-reve-dun-curieux",
+    "citation": "la douleur savoureuse",
+    "commentaire": "Baudelaire associe la souffrance et le goût : la douleur devient désirable."
+   },
+   {
+    "source": "B",
+    "ref": "les-deux-bonnes-surs",
+    "citation": "De terribles plaisirs et d’affreuses douceurs",
+    "commentaire": "Deux oxymores dans le même vers, en construction parallèle."
+   },
+   {
+    "source": "B",
+    "ref": "tu-mettrais-lunivers-entier-dans-ta-ruelle",
+    "citation": "Ô fangeuse grandeur ! sublime ignominie !",
+    "commentaire": "L’adjectif et le nom se combattent deux fois : la femme est à la fois méprisée et admirée."
+   },
+   {
+    "source": "F",
+    "ref": "la-tete-et-la-queue-du-serpent",
+    "citation": "Le ciel eut pour ces vœux une bonté cruelle",
+    "commentaire": "Exaucer un mauvais souhait est une fausse faveur : le ciel punit en accordant."
+   },
+   {
+    "source": "R",
+    "ref": "venus-anadyomene",
+    "citation": "Belle hideusement",
+    "commentaire": "Un adjectif et un adverbe contraires : Rimbaud détruit l’image idéale de Vénus."
+   },
+   {
+    "source": "O",
+    "ref": 177,
+    "citation": "Cette obscure clarté qui tombe des étoiles",
+    "commentaire": "L’exemple le plus cité en classe : Rodrigue raconte la bataille de nuit contre les Maures (Le Cid)."
+   }
+  ],
+  "confusion": "Oxymore ou antithèse ? Dans l’oxymore, les contraires sont dans le même groupe de mots. Dans l’antithèse, ils sont séparés. Oxymore ou paradoxe ? Le paradoxe est une idée surprenante exprimée par une phrase entière ; l’oxymore ne porte que sur deux mots.",
+  "faq": [
+   {
+    "q": "Comment expliquer un oxymore dans un commentaire ?",
+    "r": "Citez les deux mots, dites en quoi ils se contredisent, puis montrez quel sentiment ou quelle réalité double cette contradiction permet d’exprimer."
+   },
+   {
+    "q": "« Obscure clarté » est-il un oxymore ?",
+    "r": "Oui. L’adjectif obscure contredit le nom clarté. L’expression vient du Cid de Corneille, dans le récit de la bataille par Rodrigue."
+   }
+  ]
+ },
+ {
+  "slug": "paradoxe",
+  "nom": "Paradoxe",
+  "article": "un",
+  "categorie": "Opposition",
+  "definition": "Le paradoxe énonce une idée qui heurte l’opinion commune ou semble se contredire, mais qui contient une vérité quand on y réfléchit.",
+  "reconnaitre": "La phrase vous arrête : elle paraît fausse ou impossible. Relisez-la en cherchant à quelle condition elle devient vraie. Si cette condition existe, c’est un paradoxe et non une simple erreur.",
+  "effet": "Il oblige à penser. Les moralistes et les philosophes l’utilisent pour bousculer une évidence, les poètes pour dire un désir contradictoire.",
+  "exemples": [
+   {
+    "source": "F",
+    "ref": "la-mort-et-le-mourant",
+    "citation": "Le plus semblable aux morts meurt le plus à regret",
+    "commentaire": "On croirait le vieillard prêt à partir : c’est lui qui s’accroche le plus."
+   },
+   {
+    "source": "F",
+    "ref": "un-animal-dans-la-lune",
+    "citation": "Ne me trompent jamais en me mentant toujours",
+    "commentaire": "Les sens mentent toujours de la même façon : la raison peut donc les corriger."
+   },
+   {
+    "source": "F",
+    "ref": "le-lion-devenu-vieux",
+    "citation": "Devenus forts par sa faiblesse.",
+    "commentaire": "La force des sujets ne vient pas d’eux, mais du déclin du roi."
+   },
+   {
+    "source": "B",
+    "ref": "je-tadore-a-legal-de-la-voute-nocturne",
+    "citation": "Et t’aime d’autant plus, belle, que tu me fuis",
+    "commentaire": "La fuite devrait éteindre l’amour : elle l’augmente."
+   }
+  ],
+  "confusion": "Paradoxe ou oxymore ? L’oxymore est une alliance de deux mots ; le paradoxe est une idée, développée dans une proposition ou un raisonnement.",
+  "faq": [
+   {
+    "q": "Qu’est-ce qu’un paradoxe en littérature ?",
+    "r": "Une affirmation qui contredit ce que tout le monde croit, et qui se révèle juste une fois expliquée."
+   }
+  ]
+ },
+ {
+  "slug": "chiasme",
+  "nom": "Chiasme",
+  "article": "un",
+  "categorie": "Opposition",
+  "definition": "Le chiasme dispose quatre éléments en ordre croisé, selon le schéma A B B A : les mots, les fonctions grammaticales ou les idées se répondent en miroir.",
+  "reconnaitre": "Écrivez A et B au-dessus des éléments qui se ressemblent. Si vous obtenez A B / B A, c’est un chiasme. Si vous obtenez A B / A B, c’est un parallélisme.",
+  "effet": "Il enferme une idée dans une formule symétrique, facile à retenir. Il marque souvent un renversement : ce qui était maître devient esclave.",
+  "exemples": [
+   {
+    "source": "F",
+    "ref": "lavare-qui-a-perdu-son-tresor",
+    "citation": "Ne possédait pas l’or, mais l’or le possédait",
+    "commentaire": "Posséder / or // or / posséder : l’ordre s’inverse, comme le rapport entre l’avare et sa fortune."
+   },
+   {
+    "source": "O",
+    "ref": 190,
+    "citation": "il faut manger pour vivre, et non pas vivre pour manger",
+    "commentaire": "Manger / vivre // vivre / manger : la maxime de Valère se retient grâce à la symétrie (L’Avare, acte III)."
+   }
+  ],
+  "confusion": "Chiasme ou parallélisme ? Le parallélisme répète la même construction dans le même ordre. Le chiasme inverse cet ordre dans la seconde moitié.",
+  "faq": [
+   {
+    "q": "Quel est le schéma du chiasme ?",
+    "r": "A B B A. Les éléments extérieurs se répondent, et les éléments intérieurs aussi."
+   },
+   {
+    "q": "Quel est l’effet d’un chiasme ?",
+    "r": "Il met en valeur un renversement ou une opposition, et donne à la phrase la force d’une formule."
+   }
+  ]
+ },
+ {
+  "slug": "antiphrase",
+  "nom": "Antiphrase",
+  "article": "une",
+  "categorie": "Opposition",
+  "definition": "L’antiphrase consiste à dire le contraire de ce que l’on pense, en laissant comprendre au lecteur qu’il faut renverser le sens. C’est l’outil principal de l’ironie.",
+  "reconnaitre": "Comparez le mot et la situation. Un éloge adressé à un personnage qui vient d’échouer ou de tromper est suspect : si le contexte le contredit, c’est une antiphrase.",
+  "effet": "Elle crée une complicité avec le lecteur aux dépens de la cible. Elle critique sans attaquer de front, ce qui la rend précieuse dans la satire et les textes de combat.",
+  "exemples": [
+   {
+    "source": "F",
+    "ref": "les-poissons-et-le-cormoran",
+    "citation": "cormoran le bon apôtre",
+    "commentaire": "L’oiseau promet de sauver les poissons pour mieux les manger : « bon apôtre » veut dire hypocrite."
+   },
+   {
+    "source": "F",
+    "ref": "la-ligue-des-rats",
+    "citation": "nos très-prudents rats",
+    "commentaire": "Les rats jurent d’aller au combat et s’enfuient : leur prudence est de la peur."
+   },
+   {
+    "source": "F",
+    "ref": "lane-et-le-petit-chien",
+    "citation": "Oh ! oh ! quelle caresse ! et quelle mélodie !",
+    "commentaire": "Le maître vient de recevoir un coup de sabot en guise de tendresse : l’exclamation est moqueuse."
+   }
+  ],
+  "confusion": "Antiphrase ou ironie ? L’ironie est une attitude, un ton. L’antiphrase est un procédé précis qui la produit : dire le contraire. On peut être ironique autrement, par exemple par une hyperbole ou une fausse naïveté.",
+  "faq": [
+   {
+    "q": "Quel est un exemple d’antiphrase au quotidien ?",
+    "r": "Dire « Bravo, c’est malin ! » à quelqu’un qui vient de renverser son verre."
+   }
+  ]
+ },
+ {
+  "slug": "hyperbole",
+  "nom": "Hyperbole",
+  "article": "une",
+  "categorie": "Amplification et atténuation",
+  "definition": "L’hyperbole exagère une réalité pour la rendre frappante : nombres démesurés, superlatifs, images impossibles.",
+  "reconnaitre": "Demandez-vous si la phrase est vraie à la lettre. « Mourir de rire » ou « mille ans » ne le sont pas. Repérez les adverbes d’intensité, les pluriels, les comparaisons gigantesques.",
+  "effet": "Elle peut être épique et grandir un héros, tragique et dire une passion sans mesure, ou comique quand l’objet est ridicule. Précisez toujours lequel de ces effets domine.",
+  "exemples": [
+   {
+    "source": "F",
+    "ref": "le-lion-et-le-moucheron",
+    "citation": "Et cette alarme universelle / Est l’ouvrage d’un moucheron.",
+    "commentaire": "Tout l’univers en alerte pour un insecte : l’exagération fait sourire et prépare la leçon."
+   },
+   {
+    "source": "F",
+    "ref": "le-depositaire-infidele",
+    "citation": "J’ai vu, dit-il, un chou plus grand qu’une maison.",
+    "commentaire": "Le menteur grossit la réalité, et la fable se moque de lui en grossissant plus encore."
+   },
+   {
+    "source": "F",
+    "ref": "les-femmes-et-le-secret",
+    "citation": "Mon mari vient de pondre un œuf gros comme quatre",
+    "commentaire": "La rumeur gonfle à chaque bouche : l’hyperbole montre comment naît un ragot."
+   },
+   {
+    "source": "B",
+    "ref": "la-beatrice",
+    "citation": "mon orgueil aussi haut que les monts",
+    "commentaire": "Le poète se hausse au-dessus de la foule qui se moque de lui."
+   }
+  ],
+  "confusion": "Hyperbole ou gradation ? La gradation monte par étapes ; l’hyperbole exagère d’un seul coup. Une gradation peut se terminer par une hyperbole.",
+  "faq": [
+   {
+    "q": "L’hyperbole est-elle toujours comique ?",
+    "r": "Non. Elle est fréquente dans l’épopée et la tragédie, où elle grandit les héros et les passions. Elle devient comique quand elle grossit une chose sans importance."
+   }
+  ]
+ },
+ {
+  "slug": "gradation",
+  "nom": "Gradation",
+  "article": "une",
+  "categorie": "Amplification et atténuation",
+  "definition": "La gradation range au moins trois termes par ordre d’intensité croissante (ascendante) ou décroissante (descendante).",
+  "reconnaitre": "Comptez les termes, puis comparez leur force : chacun doit dépasser le précédent, ou l’inverse. Une simple liste sans progression est une énumération.",
+  "effet": "Elle crée une montée : colère, urgence, étouffement, ou chute vers le rien. Le dernier terme est celui que l’auteur veut faire retenir.",
+  "exemples": [
+   {
+    "source": "F",
+    "ref": "la-mort-et-le-malheureux",
+    "citation": "Elle frappe à sa porte, elle entre, elle se montre.",
+    "commentaire": "Trois verbes, trois pas : la Mort se rapproche à chaque virgule."
+   },
+   {
+    "source": "F",
+    "ref": "le-lievre-et-les-grenouilles",
+    "citation": "Un souffle, une ombre, un rien, tout lui donnait la fièvre",
+    "commentaire": "Gradation descendante : plus la cause est petite, plus la peur du lièvre est grande."
+   },
+   {
+    "source": "F",
+    "ref": "le-loup-et-le-renard-livre-xii",
+    "citation": "D’abord il s’y prit mal, puis un peu mieux, puis bien",
+    "commentaire": "L’apprentissage du renard est raconté en trois degrés."
+   },
+   {
+    "source": "O",
+    "ref": 177,
+    "citation": "Va, cours, vole, et nous venge",
+    "commentaire": "Trois impératifs de plus en plus rapides : don Diègue pousse son fils au combat (Le Cid, acte I)."
+   },
+   {
+    "source": "O",
+    "ref": 190,
+    "citation": "je me meurs, je suis mort, je suis enterré",
+    "commentaire": "Harpagon vient de perdre sa cassette : la progression dépasse la mort elle-même, d’où le comique (L’Avare, acte IV)."
+   },
+   {
+    "source": "O",
+    "ref": 183,
+    "citation": "C’est un roc !… c’est un pic !… c’est un cap !",
+    "commentaire": "Cyrano grossit son nez à chaque mot : la gradation continue avec « péninsule » (Cyrano de Bergerac, acte I)."
+   }
+  ],
+  "confusion": "Gradation ou énumération ? L’énumération ajoute des éléments de même niveau. La gradation les classe par intensité.",
+  "faq": [
+   {
+    "q": "Quelle différence entre gradation ascendante et descendante ?",
+    "r": "Ascendante, l’intensité augmente (« va, cours, vole »). Descendante, elle diminue (« un souffle, une ombre, un rien »)."
+   }
+  ]
+ },
+ {
+  "slug": "enumeration-accumulation",
+  "nom": "Énumération et accumulation",
+  "article": "une",
+  "categorie": "Amplification et atténuation",
+  "definition": "L’énumération dresse une liste de termes de même nature. On parle d’accumulation quand la liste est longue, serrée, et donne une impression de foisonnement ou d’excès.",
+  "reconnaitre": "Repérez une suite de noms, d’adjectifs ou de verbes séparés par des virgules. Regardez si elle est fermée (« tout en fut ») ou ouverte, ordonnée ou désordonnée.",
+  "effet": "Elle produit un effet d’abondance, de désordre, d’étouffement ou d’inventaire complet. Le rythme compte autant que le sens : lisez-la à voix haute.",
+  "exemples": [
+   {
+    "source": "B",
+    "ref": "au-lecteur",
+    "citation": "Les monstres glapissants, hurlants, grognants, rampants",
+    "commentaire": "Quatre participes en -ants : la ménagerie des vices envahit le vers."
+   },
+   {
+    "source": "B",
+    "ref": "le-flacon",
+    "citation": "Décrépit, poudreux, sale, abject, visqueux, fêlé",
+    "commentaire": "Six adjectifs sans lien : l’objet se dégrade sous nos yeux."
+   },
+   {
+    "source": "F",
+    "ref": "le-geai-pare-des-plumes-du-paon",
+    "citation": "bafoué, / Berné, sifflé, moqué, joué",
+    "commentaire": "Le geai reçoit cinq participes comme cinq coups."
+   },
+   {
+    "source": "B",
+    "ref": "correspondances",
+    "citation": "Comme l’ambre, le musc, le benjoin et l’encens",
+    "commentaire": "L’énumération des parfums élargit peu à peu la sensation."
+   }
+  ],
+  "confusion": "Énumération, accumulation ou gradation ? Si les termes montent ou descendent en intensité, c’est une gradation. Si la liste est simplement longue et serrée, c’est une accumulation.",
+  "faq": [
+   {
+    "q": "Quelle est la différence entre énumération et accumulation ?",
+    "r": "Les deux sont des listes. L’accumulation insiste sur l’abondance : elle est longue, rapide, parfois désordonnée. L’énumération peut n’être qu’un inventaire."
+   }
+  ]
+ },
+ {
+  "slug": "anaphore",
+  "nom": "Anaphore",
+  "article": "une",
+  "categorie": "Amplification et atténuation",
+  "definition": "L’anaphore répète un même mot ou groupe de mots au début de plusieurs vers, phrases ou propositions qui se suivent.",
+  "reconnaitre": "Lisez seulement le début des vers ou des phrases. Si la même attaque revient, c’est une anaphore. Une répétition placée ailleurs est une simple répétition.",
+  "effet": "Elle martèle une idée, crée un rythme de prière, de plainte ou de discours, et relie des éléments différents sous une même attaque.",
+  "exemples": [
+   {
+    "source": "B",
+    "ref": "le-mort-joyeux",
+    "citation": "Je hais les testaments et je hais les tombeaux",
+    "commentaire": "« Je hais » ouvre les deux moitiés du vers : le refus est répété comme un serment."
+   },
+   {
+    "source": "R",
+    "ref": "morts-de-quatre-vingt-douze",
+    "citation": "Morts de Valmy, Morts de Fleurus, Morts d’Italie",
+    "commentaire": "Rimbaud fait l’appel des soldats de la Révolution, comme devant un monument."
+   },
+   {
+    "source": "B",
+    "ref": "elevation",
+    "citation": "Par delà le soleil, par delà les éthers",
+    "commentaire": "La reprise accompagne la montée de l’esprit, étage après étage."
+   },
+   {
+    "source": "B",
+    "ref": "lirreparable",
+    "citation": "Dans quel philtre, dans quel vin, dans quelle tisane",
+    "commentaire": "L’attaque interrogative revient : le poète cherche un remède et n’en trouve aucun."
+   },
+   {
+    "source": "X",
+    "ref": "Corneille, Horace, IV, 5",
+    "citation": "Rome, l’unique objet de mon ressentiment !",
+    "commentaire": "Camille commence quatre vers de suite par « Rome » pour maudire la ville."
+   }
+  ],
+  "confusion": "Anaphore ou répétition ? L’anaphore est une répétition placée en tête. Quand le mot revient en fin de phrase ou de vers, on parle d’épiphore. En grammaire, « anaphore » a un autre sens : la reprise d’un nom par un pronom.",
+  "faq": [
+   {
+    "q": "Quel est l’effet d’une anaphore ?",
+    "r": "Elle insiste et rythme. Selon le texte, elle donne le ton d’une prière, d’une colère, d’une plainte ou d’un discours politique."
+   }
+  ]
+ },
+ {
+  "slug": "litote",
+  "nom": "Litote",
+  "article": "une",
+  "categorie": "Amplification et atténuation",
+  "definition": "La litote dit moins pour faire entendre plus. Elle passe souvent par une négation : « ce n’est pas mauvais » pour « c’est très bon ».",
+  "reconnaitre": "Cherchez une tournure négative ou modérée qui semble trop faible pour la situation. Si le contexte montre que le locuteur pense beaucoup plus fort, c’est une litote.",
+  "effet": "Elle suggère la force d’un sentiment par la retenue, ou glisse une critique sous une apparence de politesse. Le lecteur complète, et c’est lui qui donne l’intensité.",
+  "exemples": [
+   {
+    "source": "O",
+    "ref": 177,
+    "citation": "Va, je ne te hais point",
+    "commentaire": "Chimène avoue son amour à Rodrigue en niant la haine : la pudeur rend l’aveu plus fort (Le Cid, III, 4)."
+   },
+   {
+    "source": "F",
+    "ref": "la-cigale-et-la-fourmi",
+    "citation": "La fourmi n’est pas prêteuse : / C’est là son moindre défaut.",
+    "commentaire": "« Pas prêteuse » veut dire avare, et la suite laisse penser qu’il y a pire."
+   },
+   {
+    "source": "F",
+    "ref": "le-lion-amoureux",
+    "citation": "Il fit fort peu de résistance.",
+    "commentaire": "Le roi des animaux se laisse limer les dents et les griffes : la formule est cruellement mesurée."
+   },
+   {
+    "source": "F",
+    "ref": "le-combat-des-rats-et-des-belettes",
+    "citation": "N’est pas petit embarras",
+    "commentaire": "Comprenez : un très gros embarras."
+   }
+  ],
+  "confusion": "Litote ou euphémisme ? La litote atténue la forme pour renforcer l’idée. L’euphémisme atténue pour adoucir une réalité pénible. L’intention est opposée.",
+  "faq": [
+   {
+    "q": "Pourquoi « Va, je ne te hais point » est-il une litote ?",
+    "r": "Parce que Chimène dit moins (« je ne te hais point ») pour faire comprendre plus : elle aime toujours Rodrigue, qui a tué son père."
+   },
+   {
+    "q": "Comment ne pas confondre litote et euphémisme ?",
+    "r": "Demandez-vous si l’auteur veut renforcer ou adoucir. Renforcer : litote. Adoucir : euphémisme."
+   }
+  ]
+ },
+ {
+  "slug": "euphemisme",
+  "nom": "Euphémisme",
+  "article": "un",
+  "categorie": "Amplification et atténuation",
+  "definition": "L’euphémisme remplace une expression brutale ou pénible par une formule plus douce. Il touche surtout la mort, la maladie, la violence et les sujets gênants.",
+  "reconnaitre": "Traduisez l’expression en langage direct. Si la version directe est nettement plus dure, vous tenez un euphémisme.",
+  "effet": "Il ménage le lecteur ou un personnage. Employé avec humour, il peut au contraire souligner ce qu’il prétend cacher : chez La Fontaine, la mort d’un malade devient une formalité.",
+  "exemples": [
+   {
+    "source": "F",
+    "ref": "les-medecins",
+    "citation": "Leur malade paya le tribut à nature",
+    "commentaire": "Le patient est mort : la formule solennelle cache l’échec des deux médecins."
+   },
+   {
+    "source": "F",
+    "ref": "les-medecins",
+    "citation": "irait voir ses aïeux",
+    "commentaire": "Même fable, même sujet : mourir, c’est rendre visite à ses ancêtres."
+   },
+   {
+    "source": "F",
+    "ref": "la-cour-du-lion",
+    "citation": "L’envoya chez Pluton faire le dégoûté",
+    "commentaire": "Pluton est le dieu des morts : l’ours vient d’être tué pour une grimace."
+   }
+  ],
+  "confusion": "Euphémisme ou litote ? L’euphémisme adoucit une réalité pénible. La litote feint d’affaiblir pour faire comprendre davantage.",
+  "faq": [
+   {
+    "q": "Quels sont des exemples courants d’euphémisme ?",
+    "r": "« Il nous a quittés » pour « il est mort », « les personnes âgées » pour « les vieux », « remercier un employé » pour « le renvoyer »."
+   }
+  ]
+ },
+ {
+  "slug": "metonymie-synecdoque",
+  "nom": "Métonymie et synecdoque",
+  "article": "une",
+  "categorie": "Substitution",
+  "definition": "La métonymie désigne une chose par une autre qui lui est liée : le contenant pour le contenu, l’auteur pour l’œuvre, le lieu pour ses habitants. La synecdoque est le cas où la partie désigne le tout, ou l’inverse.",
+  "reconnaitre": "Le mot employé n’est pas pris au sens strict, mais il n’y a pas d’image : le lien est logique. « Boire un verre » : on boit le contenu. « Une voile à l’horizon » : on voit un bateau.",
+  "effet": "Elle raccourcit la phrase et choisit le détail qui compte. Dire « les voiles » plutôt que « les bateaux », c’est montrer ce que l’œil aperçoit de loin.",
+  "exemples": [
+   {
+    "source": "X",
+    "ref": "Victor Hugo, « Demain, dès l’aube… », Les Contemplations",
+    "citation": "Ni les voiles au loin descendant vers Harfleur",
+    "commentaire": "Les voiles désignent les bateaux : la partie pour le tout, donc une synecdoque."
+   },
+   {
+    "source": "X",
+    "ref": "Corneille, Horace, IV, 5",
+    "citation": "Rome, l’unique objet de mon ressentiment !",
+    "commentaire": "« Rome » désigne l’État et le peuple romains : le lieu pour ceux qui l’habitent."
+   },
+   {
+    "source": "B",
+    "ref": "la-mort-des-pauvres",
+    "citation": "C’est la bourse du pauvre et sa patrie antique",
+    "commentaire": "« Le pauvre », au singulier, désigne tous les pauvres : l’individu vaut pour le groupe."
+   }
+  ],
+  "confusion": "Métonymie ou métaphore ? La métaphore repose sur une ressemblance, la métonymie sur un lien réel (cause, lieu, contenant, matière). Synecdoque ou métonymie ? La synecdoque est la variante où le lien est celui de la partie et du tout.",
+  "faq": [
+   {
+    "q": "Quelle est la différence entre métonymie et synecdoque ?",
+    "r": "La synecdoque remplace le tout par la partie ou l’inverse (« une voile » pour un bateau). La métonymie utilise tout autre lien logique : le contenant, le lieu, l’auteur, la cause."
+   }
+  ]
+ },
+ {
+  "slug": "periphrase",
+  "nom": "Périphrase",
+  "article": "une",
+  "categorie": "Substitution",
+  "definition": "La périphrase remplace un mot par une expression plus longue qui le décrit ou le définit, sans le nommer.",
+  "reconnaitre": "Essayez de remplacer le groupe de mots par un seul nom. Si c’est possible (« l’oiseau de Jupiter » = l’aigle), c’est une périphrase.",
+  "effet": "Elle évite une répétition, ennoblit, amuse ou attire l’attention sur une qualité précise. Dans les fables, elle donne souvent un ton faussement épique à de petites bêtes.",
+  "exemples": [
+   {
+    "source": "F",
+    "ref": "le-corbeau-voulant-imiter-laigle",
+    "citation": "L’oiseau de Jupiter",
+    "commentaire": "L’aigle, attribut du roi des dieux : le corbeau vise trop haut."
+   },
+   {
+    "source": "F",
+    "ref": "laigle-et-le-hibou",
+    "citation": "dit l’oiseau de Minerve",
+    "commentaire": "Le hibou, symbole de la déesse de la sagesse."
+   },
+   {
+    "source": "F",
+    "ref": "la-colombe-et-la-fourmi",
+    "citation": "Dès qu’il voit l’oiseau de Vénus",
+    "commentaire": "La colombe, consacrée à la déesse de l’amour."
+   },
+   {
+    "source": "F",
+    "ref": "lane-charge-deponges-et-lane-charge-de-sel",
+    "citation": "Deux coursiers à longues oreilles",
+    "commentaire": "Deux ânes : le mot noble « coursiers » fait sourire."
+   }
+  ],
+  "confusion": "Périphrase ou euphémisme ? L’euphémisme a pour but d’adoucir. Il peut prendre la forme d’une périphrase, mais toutes les périphrases n’adoucissent pas.",
+  "faq": [
+   {
+    "q": "Quels sont des exemples connus de périphrase ?",
+    "r": "« La capitale de la France » pour Paris, « le roi des animaux » pour le lion, « l’astre du jour » pour le soleil."
+   }
+  ]
+ },
+ {
+  "slug": "parallelisme",
+  "nom": "Parallélisme",
+  "article": "un",
+  "categorie": "Construction",
+  "definition": "Le parallélisme répète la même construction grammaticale dans deux phrases, deux vers ou deux moitiés de phrase.",
+  "reconnaitre": "Comparez la structure, pas les mots : sujet + verbe / sujet + verbe, nom + complément / nom + complément. L’ordre doit être le même des deux côtés.",
+  "effet": "Il crée un équilibre et facilite la comparaison : on voit tout de suite ce qui change d’un côté à l’autre. Il accompagne souvent une antithèse.",
+  "exemples": [
+   {
+    "source": "F",
+    "ref": "le-lion-devenu-vieux",
+    "citation": "Le loup, un coup de dent ; le bœuf, un coup de corne.",
+    "commentaire": "Même structure pour chaque agresseur : les coups pleuvent, et le verbe a disparu."
+   },
+   {
+    "source": "F",
+    "ref": "la-grenouille-et-le-rat",
+    "citation": "Il résiste ; elle tire",
+    "commentaire": "Deux pronoms, deux verbes : le combat tient en quatre mots."
+   },
+   {
+    "source": "F",
+    "ref": "le-cerf-se-voyant-dans-leau",
+    "citation": "Ce cerf blâme ses pieds qui le rendent agile ; / Il estime un bois qui lui nuit.",
+    "commentaire": "Les deux vers ont la même construction, mais le jugement du cerf est faux dans les deux cas."
+   },
+   {
+    "source": "F",
+    "ref": "laigle-la-laie-et-la-chatte",
+    "citation": "L’oiseau royal, en cas de mine ; / La laie, en cas d’irruption.",
+    "commentaire": "La chatte répartit les peurs avec symétrie : c’est sa ruse."
+   }
+  ],
+  "confusion": "Parallélisme ou chiasme ? Même ordre des deux côtés : parallélisme (A B / A B). Ordre inversé : chiasme (A B / B A).",
+  "faq": [
+   {
+    "q": "À quoi sert un parallélisme ?",
+    "r": "À équilibrer la phrase et à rendre une ressemblance ou une opposition immédiatement visible."
+   }
+  ]
+ },
+ {
+  "slug": "asyndete-polysyndete",
+  "nom": "Asyndète et polysyndète",
+  "article": "une",
+  "categorie": "Construction",
+  "definition": "L’asyndète supprime les mots de liaison (et, mais, car) entre des termes ou des propositions. La polysyndète fait l’inverse : elle répète la conjonction devant chaque terme.",
+  "reconnaitre": "Regardez ce qui sépare les éléments : seulement des virgules, c’est une asyndète ; un « et » ou un « ni » répété, c’est une polysyndète.",
+  "effet": "L’asyndète accélère et heurte. La polysyndète ralentit, alourdit ou donne l’impression d’un effort qui n’en finit pas.",
+  "exemples": [
+   {
+    "source": "F",
+    "ref": "le-vieillard-et-ses-enfants",
+    "citation": "On en vient au partage, on conteste, on chicane",
+    "commentaire": "Asyndète : la dispute des héritiers va vite."
+   },
+   {
+    "source": "F",
+    "ref": "la-grenouille-qui-se-veut-faire-aussi-grosse-que-le-buf",
+    "citation": "Envieuse, s’étend, et s’enfle, et se travaille",
+    "commentaire": "Polysyndète : chaque « et » ajoute un effort et du volume à la grenouille."
+   },
+   {
+    "source": "B",
+    "ref": "le-beau-navire",
+    "citation": "Suivant un rhythme doux, et paresseux, et lent",
+    "commentaire": "Polysyndète : la répétition imite le balancement de la démarche."
+   },
+   {
+    "source": "B",
+    "ref": "la-mort-des-pauvres",
+    "citation": "À travers la tempête, et la neige, et le givre",
+    "commentaire": "Polysyndète : les obstacles s’ajoutent un à un."
+   }
+  ],
+  "confusion": "Asyndète ou parataxe ? La parataxe est le fait de juxtaposer des propositions. L’asyndète désigne l’absence des liaisons que l’on attendrait, comme effet de style.",
+  "faq": [
+   {
+    "q": "Quel est l’effet d’une asyndète ?",
+    "r": "Elle accélère le rythme et laisse le lecteur rétablir lui-même le lien logique entre les éléments."
+   }
+  ]
+ },
+ {
+  "slug": "zeugme",
+  "nom": "Zeugme",
+  "article": "un",
+  "categorie": "Construction",
+  "definition": "Le zeugme rattache à un même mot, souvent un verbe, deux compléments qui ne vont pas ensemble : l’un concret, l’autre abstrait.",
+  "reconnaitre": "Trouvez le mot commun, puis lisez-le avec chaque complément. Si le sens change de l’un à l’autre, c’est un zeugme.",
+  "effet": "Il surprend, fait sourire ou élève un détail matériel au rang de qualité morale.",
+  "exemples": [
+   {
+    "source": "X",
+    "ref": "Victor Hugo, « Booz endormi », La Légende des siècles",
+    "citation": "Vêtu de probité candide et de lin blanc",
+    "commentaire": "« Vêtu » gouverne une vertu et une étoffe : la droiture de Booz se voit comme un habit."
+   },
+   {
+    "source": "B",
+    "ref": "spleen-pluviose-irrite-contre-la-ville-entiere",
+    "citation": "verse un froid ténébreux / Aux pâles habitants du voisin cimetière / Et la mortalité sur les faubourgs brumeux",
+    "commentaire": "« Verse » reçoit le froid, puis la mort elle-même."
+   }
+  ],
+  "confusion": "Zeugme ou énumération ? Dans une énumération, les termes sont du même ordre. Le zeugme associe des réalités de nature différente autour d’un seul mot.",
+  "faq": [
+   {
+    "q": "Quel est un exemple drôle de zeugme ?",
+    "r": "« Il prit son chapeau et la porte » : le verbe prendre change de sens entre les deux compléments."
+   }
+  ]
+ },
+ {
+  "slug": "anacoluthe",
+  "nom": "Anacoluthe",
+  "article": "une",
+  "categorie": "Construction",
+  "definition": "L’anacoluthe est une rupture de construction : la phrase commence d’une façon et continue d’une autre, sans respecter la grammaire attendue.",
+  "reconnaitre": "Cherchez le sujet du verbe principal. Si le groupe placé en tête ne s’y rattache pas, la construction est rompue.",
+  "effet": "Elle imite la vivacité de la parole ou de la pensée, et place en tête l’élément qui compte. Dans une copie, la même rupture serait une faute : ici, elle est voulue.",
+  "exemples": [
+   {
+    "source": "B",
+    "ref": "lalbatros",
+    "citation": "Exilé sur le sol au milieu des huées, / Ses ailes de géant l’empêchent de marcher.",
+    "commentaire": "« Exilé » se rapporte au poète, mais le sujet est « ses ailes » : la phrase trébuche comme l’oiseau."
+   },
+   {
+    "source": "X",
+    "ref": "Pascal, Pensées",
+    "citation": "Le nez de Cléopâtre, s’il eût été plus court, toute la face de la terre aurait changé.",
+    "commentaire": "Le nez, posé en tête, n’est le sujet d’aucun verbe principal : la cause minuscule est mise en valeur."
+   }
+  ],
+  "confusion": "Anacoluthe ou faute de syntaxe ? La construction est la même. Ce qui change, c’est l’intention et l’effet : l’anacoluthe d’un écrivain sert le sens.",
+  "faq": [
+   {
+    "q": "Pourquoi la fin de L’Albatros est-elle une anacoluthe ?",
+    "r": "Parce que le participe « exilé » désigne le poète alors que le sujet de la phrase est « ses ailes de géant »."
+   }
+  ]
+ },
+ {
+  "slug": "alliteration",
+  "nom": "Allitération",
+  "article": "une",
+  "categorie": "Sonorités",
+  "definition": "L’allitération est la répétition d’un même son de consonne dans des mots proches.",
+  "reconnaitre": "Lisez à voix haute et écoutez les sons, pas les lettres : « ph » et « f » donnent le même son. Il faut au moins trois retours rapprochés pour que l’effet s’entende.",
+  "effet": "Elle peut imiter un bruit (sifflement, choc, murmure), lier des mots entre eux ou créer une musique. Nommez toujours le son et son effet : « l’allitération en [s] imite le sifflement ».",
+  "exemples": [
+   {
+    "source": "O",
+    "ref": 179,
+    "citation": "Pour qui sont ces serpents qui sifflent sur vos têtes",
+    "commentaire": "Le son [s] revient cinq fois : on entend les serpents des Furies qu’Oreste croit voir (Andromaque, V, 5)."
+   },
+   {
+    "source": "F",
+    "ref": "le-torrent-et-la-riviere",
+    "citation": "Avec grand bruit et grand fracas",
+    "commentaire": "Les groupes [gr], [br] et [fr] font entendre le torrent."
+   }
+  ],
+  "confusion": "Allitération ou assonance ? L’allitération répète une consonne, l’assonance une voyelle. L’harmonie imitative est l’effet obtenu quand les sons imitent ce dont parle le texte.",
+  "faq": [
+   {
+    "q": "Quelle est l’allitération la plus célèbre ?",
+    "r": "« Pour qui sont ces serpents qui sifflent sur vos têtes ? », dans Andromaque de Racine, avec le son [s]."
+   },
+   {
+    "q": "Comment repérer une allitération ?",
+    "r": "Lisez le vers à voix haute et comptez les retours d’un même son de consonne dans des mots voisins."
+   }
+  ]
+ },
+ {
+  "slug": "assonance",
+  "nom": "Assonance",
+  "article": "une",
+  "categorie": "Sonorités",
+  "definition": "L’assonance est la répétition d’un même son de voyelle dans des mots proches.",
+  "reconnaitre": "Écoutez les voyelles à l’oral : « on », « an », « ou », « i ». Les voyelles nasales (on, an, in) s’entendent particulièrement bien.",
+  "effet": "Elle installe une atmosphère : les sons sourds et nasaux ralentissent et attristent, les sons aigus comme [i] peuvent exprimer la vivacité ou le cri. L’effet dépend toujours du sens du texte.",
+  "exemples": [
+   {
+    "source": "X",
+    "ref": "Verlaine, « Chanson d’automne », Poèmes saturniens",
+    "citation": "Les sanglots longs / Des violons / De l’automne",
+    "commentaire": "Le son [on] revient dans « longs » et « violons », avec le [o] de « sanglots » et d’« automne » : la plainte se prolonge."
+   }
+  ],
+  "confusion": "Assonance ou rime ? La rime relie des fins de vers. L’assonance peut se trouver n’importe où dans le vers. Assonance ou allitération ? Voyelle d’un côté, consonne de l’autre.",
+  "faq": [
+   {
+    "q": "Quelle est la différence entre assonance et allitération ?",
+    "r": "L’assonance répète un son de voyelle, l’allitération un son de consonne."
+   }
+  ]
+ },
+ {
+  "slug": "apostrophe",
+  "nom": "Apostrophe",
+  "article": "une",
+  "categorie": "Énonciation",
+  "definition": "L’apostrophe interpelle directement quelqu’un ou quelque chose : une personne, un absent, un animal, une idée. Elle s’accompagne souvent de « ô » et de la deuxième personne.",
+  "reconnaitre": "Le mot est détaché par des virgules et ne remplit aucune fonction dans la phrase : on pourrait l’enlever. Il nomme celui à qui l’on parle.",
+  "effet": "Elle rend présent un absent, donne au texte la force d’une parole vive, et installe une relation : prière, reproche, tendresse.",
+  "exemples": [
+   {
+    "source": "B",
+    "ref": "les-sept-vieillards",
+    "citation": "Fourmillante cité, cité pleine de rêves",
+    "commentaire": "Baudelaire parle à Paris comme à une personne."
+   },
+   {
+    "source": "R",
+    "ref": "le-dormeur-du-val",
+    "citation": "Nature, berce-le chaudement",
+    "commentaire": "Rimbaud s’adresse à la nature comme à une mère, juste avant de révéler la mort du soldat."
+   },
+   {
+    "source": "B",
+    "ref": "linvitation-au-voyage",
+    "citation": "Mon enfant, ma sœur",
+    "commentaire": "Deux noms tendres pour ouvrir l’invitation."
+   },
+   {
+    "source": "F",
+    "ref": "la-mort-et-le-malheureux",
+    "citation": "N’approche pas, ô Mort ! ô Mort, retire-toi !",
+    "commentaire": "L’homme avait appelé la Mort : il la chasse dès qu’elle vient."
+   }
+  ],
+  "confusion": "Ne confondez pas la figure de style avec le signe de ponctuation (’), qui porte le même nom. Quand la chose interpellée répond, il s’agit d’une prosopopée.",
+  "faq": [
+   {
+    "q": "Une apostrophe est-elle toujours introduite par « ô » ?",
+    "r": "Non. Le « ô » est fréquent en poésie, mais un simple nom détaché par une virgule suffit : « Nature, berce-le chaudement »."
+   }
+  ]
+ },
+ {
+  "slug": "prosopopee",
+  "nom": "Prosopopée",
+  "article": "une",
+  "categorie": "Énonciation",
+  "definition": "La prosopopée donne la parole à un mort, à un absent, à un animal, à un objet ou à une idée.",
+  "reconnaitre": "Demandez-vous qui dit « je ». Si c’est une pipe, le vin ou la Beauté, c’est une prosopopée.",
+  "effet": "Elle donne à une chose un point de vue et une autorité. Le lecteur écoute ce qui, d’ordinaire, se tait.",
+  "exemples": [
+   {
+    "source": "B",
+    "ref": "la-beaute",
+    "citation": "Je suis belle, ô mortels ! comme un rêve de pierre",
+    "commentaire": "La Beauté parle elle-même aux poètes, et les tient à distance."
+   },
+   {
+    "source": "B",
+    "ref": "la-pipe",
+    "citation": "Je suis la pipe d’un auteur",
+    "commentaire": "L’objet familier présente son maître avec humour."
+   },
+   {
+    "source": "B",
+    "ref": "lame-du-vin",
+    "citation": "Un soir, l’âme du vin chantait dans les bouteilles",
+    "commentaire": "Le vers annonce le discours du vin, qui occupe tout le poème."
+   }
+  ],
+  "confusion": "Prosopopée ou personnification ? La personnification donne un trait humain. La prosopopée donne la parole.",
+  "faq": [
+   {
+    "q": "Les fables utilisent-elles la prosopopée ?",
+    "r": "Oui, au sens large : les animaux et les objets y parlent. On réserve souvent le mot aux discours où une idée, un mort ou une chose prend solennellement la parole."
+   }
+  ]
+ },
+ {
+  "slug": "question-rhetorique",
+  "nom": "Question rhétorique",
+  "article": "une",
+  "categorie": "Énonciation",
+  "definition": "La question rhétorique, ou question oratoire, n’attend pas de réponse : celle-ci est évidente, et la question sert à affirmer.",
+  "reconnaitre": "Essayez de transformer la question en affirmation. « Peut-on illuminer un ciel bourbeux et noir ? » veut dire : on ne le peut pas. Si la transformation marche, la question est rhétorique.",
+  "effet": "Elle entraîne l’accord du lecteur, exprime l’indignation ou le désarroi, et anime un raisonnement.",
+  "exemples": [
+   {
+    "source": "B",
+    "ref": "lirreparable",
+    "citation": "Peut-on illuminer un ciel bourbeux et noir ?",
+    "commentaire": "La réponse est non : le remords ne s’efface pas."
+   },
+   {
+    "source": "F",
+    "ref": "le-rat-qui-sest-retire-du-monde",
+    "citation": "Le vivre et le couvert : que faut-il davantage ?",
+    "commentaire": "Le rat feint le détachement, bien installé dans son fromage."
+   },
+   {
+    "source": "F",
+    "ref": "la-mort-et-le-mourant",
+    "citation": "Est-il juste qu’on meure / Au pied levé ?",
+    "commentaire": "Le mourant plaide sa cause : il cherche moins une réponse qu’un délai."
+   },
+   {
+    "source": "B",
+    "ref": "danse-macabre",
+    "citation": "Vit-on jamais au bal une taille plus mince ?",
+    "commentaire": "La danseuse est un squelette : la question tourne à l’humour noir."
+   }
+  ],
+  "confusion": "Question rhétorique ou délibération ? Quand un personnage se demande vraiment quoi faire, la question est délibérative. Elle est rhétorique si la réponse est déjà contenue dans la question.",
+  "faq": [
+   {
+    "q": "Question rhétorique et question oratoire, est-ce la même chose ?",
+    "r": "Oui, les deux expressions désignent une question qui n’attend pas de réponse."
+   }
+  ]
+ },
+ {
+  "slug": "synesthesie",
+  "nom": "Synesthésie",
+  "article": "une",
+  "categorie": "Analogie",
+  "definition": "La synesthésie associe des sensations de sens différents : un parfum devient un son, une couleur a un goût, une voix a une odeur.",
+  "reconnaitre": "Relevez les mots qui renvoient à la vue, à l’ouïe, à l’odorat, au toucher, au goût. Si deux sens se mélangent dans la même image, c’est une synesthésie.",
+  "effet": "Elle suggère une unité cachée du monde. Baudelaire en fait un principe dans Correspondances, et les poètes symbolistes la reprennent.",
+  "exemples": [
+   {
+    "source": "B",
+    "ref": "correspondances",
+    "citation": "Les parfums, les couleurs et les sons se répondent",
+    "commentaire": "Le vers énonce le principe : trois sens dialoguent."
+   },
+   {
+    "source": "B",
+    "ref": "tout-entiere",
+    "citation": "Son haleine fait la musique",
+    "commentaire": "Une odeur produit un son."
+   },
+   {
+    "source": "B",
+    "ref": "harmonie-du-soir",
+    "citation": "Les sons et les parfums tournent dans l’air du soir",
+    "commentaire": "L’ouïe et l’odorat suivent le même mouvement de valse."
+   },
+   {
+    "source": "B",
+    "ref": "la-chevelure",
+    "citation": "À grands flots le parfum, le son et la couleur",
+    "commentaire": "Les trois sensations se boivent : le goût s’ajoute aux autres."
+   }
+  ],
+  "confusion": "Synesthésie ou simple description ? Une description peut énumérer plusieurs sens l’un après l’autre. La synesthésie les fait passer l’un dans l’autre.",
+  "faq": [
+   {
+    "q": "Quel poème de Baudelaire illustre la synesthésie ?",
+    "r": "Correspondances, avec le vers « Les parfums, les couleurs et les sons se répondent »."
+   }
+  ]
+ },
+ {
+  "slug": "enjambement-rejet",
+  "nom": "Enjambement, rejet et contre-rejet",
+  "article": "un",
+  "categorie": "Sonorités",
+  "definition": "Il y a enjambement quand la phrase déborde d’un vers sur le suivant. Le rejet isole un élément court au début du second vers. Le contre-rejet l’isole à la fin du premier.",
+  "reconnaitre": "Lisez sans vous arrêter en fin de vers. Si la grammaire vous oblige à continuer, il y a enjambement. S’il ne reste qu’un mot ou deux avant une pause au vers suivant, c’est un rejet.",
+  "effet": "Il casse la régularité du vers : le mot rejeté est mis en pleine lumière, le mouvement s’accélère ou trébuche. Rimbaud s’en sert pour bousculer l’alexandrin.",
+  "exemples": [
+   {
+    "source": "R",
+    "ref": "au-cabaret-vert",
+    "citation": "sous la table / Verte",
+    "commentaire": "L’adjectif de couleur est séparé de son nom : rejet désinvolte, comme les jambes qu’on allonge."
+   },
+   {
+    "source": "F",
+    "ref": "le-tresor-et-les-deux-hommes",
+    "citation": "trouve son argent / Absent.",
+    "commentaire": "Le mot attendu était « là » : le rejet fait tomber la mauvaise surprise."
+   },
+   {
+    "source": "R",
+    "ref": "le-chatiment-de-tartufe",
+    "citation": "en arrachant / Sa chaste robe noire",
+    "commentaire": "L’enjambement met le geste en suspens avant de dévoiler l’objet."
+   }
+  ],
+  "confusion": "Ce ne sont pas des figures de style au sens strict, mais des procédés de versification. On les commente avec la même méthode : nommer, citer, dire l’effet.",
+  "faq": [
+   {
+    "q": "Quelle est la différence entre rejet et enjambement ?",
+    "r": "L’enjambement est le débordement de la phrase sur le vers suivant. Le rejet est le cas où seul un élément bref passe au vers suivant."
+   }
+  ]
+ }
+]

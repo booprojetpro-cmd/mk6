@@ -100,14 +100,39 @@ def subpages(b, c):
         out.append(("livre-audio", "Livre audio", lambda b, c, d, reg: render_sub(b, c, d, reg, "livre-audio")))
     return out
 
+def subpages_legeres(b, lire):
+    """Œuvre sans fiche rédigée : livre audio (toujours s'il existe) et début en ligne (œuvres les plus demandées)."""
+    out = []
+    ch = lire_en_ligne_chap(b["id"]) if lire and b["id"] not in DEBUT_DOUTEUX else None
+    if ch and len(ch["texte"].split()) >= 500:
+        out.append(("lire-en-ligne", "Lire en ligne (début)", lambda b, c, d, reg: render_sub(b, c, d, reg, "lire-en-ligne")))
+    if b.get("audio"):
+        out.append(("livre-audio", "Livre audio", lambda b, c, d, reg: render_sub(b, c, d, reg, "livre-audio")))
+    return out
+
+# le découpage de ces éditions commence par une préface, une notice ou un autre chapitre que le premier : pas de page « lire en ligne »
+DEBUT_DOUTEUX = {196, 206, 336, 367, 371, 447, 449, 541, 619, 620}
+LEGERES = {}   # {id: sous-pages} pour les œuvres sans fiche rédigée, rempli par seo.py
+
 def lire_en_ligne_chap(book_id):
     d = oeuvre_cache(book_id)
     if not d or not d["promet"]: return None
     for c in d["chapitres"]:
-        if EXCL.match(c["titre"]) or re.match(r"(préface|introduction|avant-propos|notice|avertissement|dédicace)", c["titre"], re.I): continue
+        if EXCL.match(c["titre"]) or re.match(r"\W*((?:\w+ )?préface|introduction|avant-propos|notice|avertissement|dédicace|une comédie a|une comédie à propos|le roman »|à madame\b|à monseigneur|argument|vie de saint|avis\b|un mot de|quelques réflexions|lettre modérée)", c["titre"], re.I): continue
         if len(c["texte"].split()) < 150: continue
         return c
     return None
+
+def sans_titre(ps, titre):
+    """Retire les premiers paragraphes qui ne font que répéter le titre du chapitre."""
+    n = lambda x: re.sub(r"\W+", " ", x.lower()).strip()
+    while len(ps) > 1 and n(ps[0]) in n(titre): ps = ps[1:]
+    if re.fullmatch(r"\W*[IVXL]+\W*", titre): ps = [re.sub(r"^\W*[IVXL]+\W+(?=[A-ZÀ-Ý«—])", "", ps[0], count=1)] + ps[1:]
+    t = n(titre)
+    if len(t) > 6 and n(ps[0]).startswith(t):   # titre collé au premier paragraphe
+        m = re.match(r"\W*" + r"\W+".join(re.escape(w) for w in t.split()) + r"[\s.:—-]*", ps[0], re.I)
+        if m and ps[0][m.end():m.end() + 1].isupper(): ps = [ps[0][m.end():]] + ps[1:]
+    return ps
 
 def paras(lst):
     return "".join(f"<p>{inline(x)}</p>\n" for x in (lst if isinstance(lst, list) else [lst]))
@@ -148,11 +173,19 @@ def unite_de(c):
     if "partie" in t: return "partie par partie"
     return "chapitre par chapitre"
 H1 = {
-    "resume": "Résumé de {t}", "resume-par-chapitre": "{t} : résumé {u}", "personnages": "Les personnages de {t}",
-    "themes-et-analyse": "{t} : thèmes et analyse", "citations": "Citations de {t}", "fiche-bac": "{t} : fiche bac",
+    "resume": "Résumé {dt}", "resume-par-chapitre": "{t} : résumé {u}", "personnages": "Les personnages {dt}",
+    "themes-et-analyse": "{t} : thèmes et analyse", "citations": "Citations {dt}", "fiche-bac": "{t} : fiche bac",
     "quiz": "Quiz : {t}", "contexte-et-auteur": "{t} : contexte et auteur", "lire-en-ligne": "Lire {t} en ligne",
     "livre-audio": "{t} en livre audio",
 }
+
+AUDIOS = []   # rempli par seo.py : tous les livres qui ont un livre audio
+
+def faq_audio(tc, d, reel, langue):
+    out = [(f"Où écouter {tc} gratuitement ?", f"Sur cette page : le lecteur donne accès au livre audio complet, {langue}, sans inscription. Dans l’application PROMET, l’écoute reprend là où vous l’avez laissée.")]
+    if reel: out.append((f"Combien de temps dure le livre audio {de_titre(tc)} ?", f"{duree(d['ecoute_min'])} en version intégrale."))
+    out.append(("Qui lit ce livre audio ?", "Une voix de synthèse française des Éditions Promet. L’enregistrement est réécouté et corrigé avant publication." if langue == "en français" else "Une voix de synthèse des Éditions Promet. L’enregistrement est réécouté et corrigé avant publication."))
+    return out
 
 def render_sub(b, c, d, reg, kind, x=None, base="livres"):
     t, a, slug = b["title"], b["author"], b["slug"]
@@ -179,7 +212,7 @@ def render_sub(b, c, d, reg, kind, x=None, base="livres"):
         if len(h1) > 95: h1 = f"{tc}, {court} : explication linéaire"
         title = fit([f"{tc}, {court} : explication linéaire", f"{tc} {court} : explication linéaire", f"{court} : explication linéaire ({tc})"], f"Explication linéaire : {court}", 70)
     else:
-        h1 = H1[kind].format(t=tc, u=unite)
+        h1 = H1[kind].format(t=tc, u=unite, dt=de_titre(tc))
         title = fit([v.format(t=tc, n=len(c.get("quiz", [])), u=unite) for v in TITRES[kind]], h1)
         if kind == "personnages" and essai(b, c):
             h1 = f"{tc} : les figures et exemples cités"; title = fit([f"{tc} : figures et exemples cités", h1], h1)
@@ -194,11 +227,12 @@ def render_sub(b, c, d, reg, kind, x=None, base="livres"):
                  else (f"Lire {tc} dans PROMET" if len(tc) <= 30 else "Lire le livre dans PROMET")) if b.get("id") else "Découvrir les classiques sur PROMET"
     if kind == "resume":
         intro = c.get("resume_court", "")
-        if c.get("these_plan"): body += f'<section><h2>Thèse et plan de {E(tc)}</h2>{paras(c["these_plan"])}</section>\n'
+        if c.get("these_plan"): body += f'<section><h2>Thèse et plan {E(de_titre(tc))}</h2>{paras(c["these_plan"])}</section>\n'
         body += f'<section><h2>' + (f"Que dit {E(tc)} ? Le résumé complet" if essai(b, c) else f"Que raconte {E(tc)} ? Le résumé complet") + f'</h2>{paras(c["resume"])}</section>\n'
         if c.get("chapitres"): body += f'<p class="liens"><a href="resume-par-chapitre.html">Le résumé chapitre par chapitre →</a></p>\n'
     elif kind == "resume-par-chapitre":
         nch = [ch for ch in c["chapitres"] if not re.match(r"(préface|avant-propos|notice|introduction|liste des personnages|personnages|épître|dédicace|à |au )", ch["titre"], re.I)]
+        if unite == "scène par scène": nch = [ch for ch in nch if not ch["titre"].lower().startswith("prologue")] or nch
         nom = {"scène par scène": "scènes", "lettre par lettre": "lettres", "acte par acte": "actes", "soir par soir": "soirs", "partie par partie": "parties"}.get(unite, "chapitres")
         intro = f"{tc} {unite}, en {len(nch)} {nom} résumés dans l’ordre du texte, chacun avec une citation tirée de l’œuvre." + (" En bref : " + c["resume_court"] if c.get("resume_court") else "")
         body += '<nav class="toc"><ol>' + "".join(f'<li><a href="#ch{k+1}">{E(ch["titre"])}</a></li>' for k, ch in enumerate(c["chapitres"])) + '</ol></nav>\n'
@@ -221,7 +255,7 @@ def render_sub(b, c, d, reg, kind, x=None, base="livres"):
             for q in th.get("citations", []): body += f'<blockquote><p>{E(q)}</p></blockquote>'
             body += '</section>\n'
     elif kind == "citations":
-        intro = f"{len(c['citations'])} citations de {tc}, recopiées mot pour mot depuis le texte original et situées dans l’œuvre."
+        intro = f"{len(c['citations'])} citations {de_titre(tc)}, recopiées mot pour mot depuis le texte original et situées dans l’œuvre."
         for q in c["citations"]:
             body += f'<figure class="citation"><blockquote><p>{E(q["texte"])}</p></blockquote><figcaption>{E(q.get("chapitre", ""))}</figcaption>'
             if q.get("contexte"): body += f'<p>{inline(q["contexte"])}</p>'
@@ -279,12 +313,28 @@ def render_sub(b, c, d, reg, kind, x=None, base="livres"):
         ch = lire_en_ligne_chap(b["id"])
         intro = f"Voici le début de {tc} {de(a)}, tel qu’il figure dans l’édition Promet. La suite se lit gratuitement avec un compte FREE ou à l’unité dans l’application."
         sys_import = __import__("texte")
-        body += f'<section class="lecture"><h2>{E(re.sub(chr(10), " ", ch["titre"]))}</h2>' + "".join(f"<p>{E(pa)}</p>" for pa in sys_import.to_paragraphs(ch["texte"])[:80]) + '</section>\n'
-        cta = app_link(b["id"], slug, "lecture"); cta_label = f"Lire la suite de {tc}" if len(tc) <= 26 else "Lire la suite dans PROMET"
+        body += f'<section class="lecture"><h2>{E(re.sub(chr(10), " ", ch["titre"]))}</h2>' + "".join(f"<p>{E(pa)}</p>" for pa in sans_titre(sys_import.to_paragraphs(ch["texte"]), ch["titre"])[:80]) + '</section>\n'
+        cta = app_link(b["id"], slug, "lecture"); cta_label = f"Lire la suite {de_titre(tc)}" if len(tc) <= 26 else "Lire la suite dans PROMET"
     elif kind == "livre-audio":
-        intro = f"Écoutez {tc} {de(a)} en livre audio, lu en français" + (f" ({duree(d['ecoute_min'])})" if d.get("ecoute_reelle") else "") + ". Le texte se suit en parallèle dans PROMET."
+        reel = d.get("ecoute_reelle")
+        langue = "en français" if b.get("audio_lang", b["lang"]) == "fr" else "en anglais"
+        intro = f"Écoutez {tc} {de(a)} en livre audio gratuit, lu {langue} en version intégrale" + (f" ({duree(d['ecoute_min'])})" if reel else "") + ". L’écoute se lance ici, sans inscription ; l’application PROMET garde votre progression."
         body += f'<audio controls preload="none" src="{E(b["audio_url"])}" class="lecteur"></audio>\n'
         body += f'<p class="note">Lecture par voix de synthèse (chaîne Qwen3-TTS des Éditions Promet), relue et contrôlée. <a href="{p.rel("charte-editoriale.html")}">Notre méthode</a>. Enseignant ou CDI ? <a href="{p.rel("ressources-enseignants.html")}">Intégrez ce lecteur</a> dans votre ENT ou votre blog.</p>\n'
+        if d or reel:
+            rows = [("Durée d’écoute", duree(d["ecoute_min"]))] if reel else []
+            if reel and d["ecoute_min"] >= 50: rows += [("À raison de 20 min par jour", f"{-(-d['ecoute_min'] // 20)} jours")]
+            if d and b.get("audio_lang", b["lang"]) == b["lang"]: rows += [("Longueur du texte", f"{nb(d['mots'])} mots"), ("Lecture silencieuse", f"{duree(d['lecture_min'])} à 230 mots/min")]
+            if rows: body += '<table class="faits"><caption>' + E(tc) + " à l’écoute</caption>" + "".join(f'<tr><th scope="row">{E(k)}</th><td>{E(v)}</td></tr>' for k, v in rows) + "</table>\n"
+        body += f'<section><h2>De quoi parle {E(tc)} ?</h2><p>{E(c.get("resume_court") or b["synopsis"])}</p></section>\n'
+        inc = incipit(b["id"]) if b.get("audio_lang", b["lang"]) == b["lang"] else None
+        if inc: body += f'<section><h2>Les premières lignes</h2><blockquote class="incipit"><p>{E(inc)}</p></blockquote></section>\n'
+        chs = [y for y in table_chapitres(b["id"]) if not slugify(t).startswith(slugify(y))]
+        if chs and 2 < len(chs) <= 60: body += f'<section><h2>Sommaire</h2><ol class="sommaire">' + "".join(f"<li>{E(y)}</li>" for y in chs) + "</ol></section>\n"
+        body += ('<section class="faq"><h2>Questions fréquentes</h2>' + "".join(f"<details><summary>{E(q_)}</summary><p>{E(r_)}</p></details>" for q_, r_ in faq_audio(tc, d, reel, langue)) + "</section>\n")
+        lds.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q_, "acceptedAnswer": {"@type": "Answer", "text": r_}} for q_, r_ in faq_audio(tc, d, reel, langue)]})
+        voisins = sorted([y for y in AUDIOS if y["id"] != b["id"]], key=lambda y: (y["author"] != a, y["category"] != b.get("category"), (y["id"] * 7919 + b["id"] * 104729) % 1009))[:8]
+        if voisins: body += '<section><h2>Autres livres audio gratuits</h2><ul class="puces">' + "".join(f'<li><a href="{p.rel("livres/" + y["slug"] + "/livre-audio.html")}">{E(y["title"])}</a>, {E(y["author"])}</li>' for y in voisins) + f'</ul><p class="liens"><a href="{p.rel("livres/livres-audio.html")}">Tous les livres audio</a></p></section>\n'
         lds.append({"@context": "https://schema.org", "@type": "AudioObject", "name": f"{t} (livre audio)", "contentUrl": b["audio_url"],
                     "encodingFormat": "audio/mpeg", "inLanguage": b.get("audio_lang", b["lang"]), "publisher": {"@id": ORG_ID},
                     **({"duration": iso_duree(d["ecoute_min"])} if d.get("ecoute_reelle") else {})})
@@ -316,7 +366,7 @@ def render_sub(b, c, d, reg, kind, x=None, base="livres"):
     h += body
     h += f'<aside class="cta-fin"><h2>Lire {E(tc)} en entier</h2><p>' + ("Le texte intégral et le livre audio sont" if b.get("audio") else "Le texte intégral est") + f' sur PROMET : lecture dans le navigateur, progression synchronisée, sans publicité.</p><a class="bt gros" href="{E(cta)}">{E(cta_label)}</a></aside>\n'
     h += '</article>\n'
-    subs = subpages_hc(b, c) if base == "oeuvres" else subpages(b, c)
+    subs = subpages_hc(b, c) if base == "oeuvres" else (subpages(b, c) or LEGERES.get(b["id"], [])) if c else LEGERES.get(b["id"], [])
     h += f'<nav class="sous" aria-label="Autres fiches"><h2>Toutes les fiches sur {E(tc)}</h2><ul><li><a href="../{slug}.html">{E(tc)} : la fiche du livre</a></li>' + "".join(
         f'<li><a href="{s}.html"' + (' aria-current="page"' if s == kind else "") + f'>{E(lab)}</a></li>' for s, lab, _ in subs) + '</ul></nav>\n'
     write_page(p.path, h + p.foot((cta_label, cta)), reg)

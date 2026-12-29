@@ -1,0 +1,949 @@
+{
+ "id": 20,
+ "titre_court": "Le Prince",
+ "genre": "essai politique (traité)",
+ "genre_essai": true,
+ "date": "rédigé en 1513 ; première édition imprimée en 1532 (posthume)",
+ "reponse_directe": "Le Prince est un traité politique de Nicolas Machiavel, rédigé en 1513 et publié en 1532. En vingt-six chapitres, il explique comment un prince conquiert un État et comment il le garde. Machiavel y juge les actions des gouvernants à leurs résultats, d’après l’histoire romaine et l’Italie de son temps, et non d’après la morale.",
+ "resume_court": "Machiavel classe d’abord les principautés selon la manière dont on les obtient : héritage, armes, fortune, crime, faveur du peuple, Église. Il montre ensuite qu’un prince doit posséder sa propre armée. Il décrit alors la conduite à tenir : économe plutôt que généreux, craint plutôt qu’aimé, mais jamais haï, lion et renard à la fois. Les derniers chapitres expliquent les défaites italiennes, mesurent la part de la fortune et appellent les Médicis à chasser les armées étrangères.",
+ "resume": [
+  "Machiavel dédie son livre à Laurent de Médicis, petit-fils de Laurent le Magnifique. Il lui offre ce qu’il a de plus précieux, « la connaissance des actions des hommes élevés en pouvoir », tirée de son expérience et de ses lectures. Le ton est donné : pas d’ornements, des exemples et des règles.",
+  "Les chapitres I à XI classent les États. Machiavel écarte les républiques et ne garde que les principautés. Les héréditaires se conservent sans peine, car les sujets ont l’habitude d’obéir. Les nouvelles posent toutes les difficultés. Quand on ajoute un pays à un autre, il faut y habiter ou y fonder des colonies, protéger les faibles, abaisser les forts et prévoir le mal de loin. Les Romains l’ont fait, le roi de France Louis XII a fait le contraire et il a perdu l’Italie.",
+  "Restent les États entièrement nouveaux. Certains hommes les conquièrent par leur valeur, comme Moïse, Cyrus, Romulus et Thésée : ils peinent à prendre le pouvoir, mais le gardent facilement. D’autres le reçoivent de la fortune et des armes d’autrui. C’est le cas de César Borgia, fils du pape Alexandre VI, dont Machiavel raconte longuement l’ascension : il trompe les Orsini, pacifie la Romagne par un ministre cruel, puis fait exécuter ce ministre. La mort de son père et sa propre maladie le ruinent. D’autres encore montent par le crime, comme Agathocle et Oliverotto da Fermo, ou par la faveur de leurs concitoyens. Dans ce dernier cas, le prince doit surtout garder l’amitié du peuple, qui ne demande qu’à n’être pas opprimé. Les États de l’Église, eux, se maintiennent par la seule force de la religion.",
+  "Les chapitres XII à XIV traitent de l’armée. Machiavel accuse les troupes mercenaires d’avoir livré l’Italie aux étrangers : elles sont lâches, divisées et infidèles. Les troupes auxiliaires, prêtées par un allié, sont pires encore, puisque leur victoire vous met à leur merci. Un prince n’est en sûreté que s’il arme ses propres sujets, et la guerre doit rester son premier métier, même en temps de paix.",
+  "Les chapitres XV à XXIII, les plus célèbres, portent sur la conduite du prince. Machiavel annonce qu’il s’en tiendra à la réalité et non aux États imaginaires. Un prince qui veut durer doit apprendre à ne pas être toujours bon. Il vaut mieux passer pour avare que ruiner son peuple par des largesses. Il est plus sûr d’être craint que d’être aimé, à condition d’éviter la haine, donc de ne toucher ni aux biens ni aux femmes de ses sujets. Il faut savoir être renard et lion, ne pas tenir une promesse devenue nuisible, et paraître vertueux. L’examen des empereurs romains confirme que la haine et le mépris causent la chute des princes. Suivent des conseils pratiques : les forteresses ne valent pas l’affection du peuple, la neutralité est un mauvais calcul, un bon ministre pense au prince avant de penser à lui, et il faut n’écouter la vérité que de quelques hommes sages, choisis et interrogés.",
+  "Les trois derniers chapitres reviennent à l’Italie. Ses princes ont perdu leurs États par leur propre faute : mauvaises armées, peuple hostile ou grands mal surveillés. La fortune ne décide que de la moitié de nos actions, et l’on peut lui résister, comme on endigue un fleuve. Machiavel conseille même l’audace plutôt que la prudence. Le livre s’achève par un appel enflammé aux Médicis : que leur maison lève une armée nationale et libère l’Italie des barbares. Quatre vers de Pétrarque, qui promettent la victoire de la valeur italienne, ferment l’ouvrage."
+ ],
+ "these_plan": [
+  "Thèse. Un prince doit régler sa conduite sur la réalité des hommes et des circonstances, non sur un idéal moral : il fera le bien tant qu’il le peut et saura entrer dans le mal si la conservation de l’État l’exige. Le pouvoir solide repose sur des forces propres, sur l’absence de haine du peuple et sur la capacité de s’adapter à la fortune.",
+  "Première partie (chapitres I à XI) : les sortes de principautés. Machiavel procède par divisions successives : États héréditaires ou nouveaux, mixtes ou tout à fait nouveaux, acquis par la valeur, par la fortune, par le crime, par la faveur des citoyens ou par l’Église. À chaque voie correspondent des difficultés propres et des exemples.",
+  "Deuxième partie (chapitres XII à XIV) : les armes. Après avoir posé que « les principales bases sont de bonnes lois et de bonnes armes », il réfute l’usage des mercenaires et des auxiliaires, puis défend une armée composée de sujets et de citoyens, commandée par le prince lui-même.",
+  "Troisième partie (chapitres XV à XXIII) : la conduite du prince. Le chapitre XV énonce la méthode, les suivants l’appliquent à des couples de qualités (libéralité et avarice, clémence et cruauté, loyauté et ruse), avant une règle générale : éviter le mépris et la haine. Viennent enfin les forteresses, la réputation, les ministres et les flatteurs.",
+  "Quatrième partie (chapitres XXIV à XXVI) : le cas de l’Italie. Machiavel cherche les causes de la défaite des princes italiens, mesure le pouvoir de la fortune, puis passe de l’analyse à l’exhortation : le livre de conseils devient un appel à l’action."
+ ],
+ "chapitres": [
+  {
+   "titre": "Dédicace — À Laurent de Médicis",
+   "resume": "Machiavel offre son livre à Laurent, fils de Pierre de Médicis. D’autres donnent des chevaux ou des pierres précieuses ; lui donne son savoir, acquis par l’expérience et par l’étude des Anciens. Il annonce un style sans parure. Il répond d’avance au reproche de présomption : un homme de rang modeste peut parler des princes, comme un dessinateur descend dans la plaine pour bien voir les montagnes. Les dernières lignes glissent une plainte sur la fortune injuste dont il est victime.",
+   "citation": "pour bien connaître le naturel des peuples, il est nécessaire d’être prince ; et pour connaître également les princes, il faut être peuple"
+  },
+  {
+   "titre": "Chapitre I — Combien il y a de sortes de principautés",
+   "resume": "En quelques phrases, Machiavel dresse le plan de sa première partie. Tous les États sont des républiques ou des principautés. Les principautés sont héréditaires ou nouvelles. Les nouvelles le sont entièrement, comme Milan pour Francesco Sforza, ou s’ajoutent à un État plus ancien, comme Naples au royaume d’Espagne. Elles étaient auparavant libres ou soumises à un prince. On les acquiert enfin par ses propres armes ou par celles d’autrui, par la fortune ou par la valeur.",
+   "citation": "Les principautés sont ou héréditaires ou nouvelles."
+  },
+  {
+   "titre": "Chapitre II — Des principautés héréditaires",
+   "resume": "Machiavel laisse de côté les républiques, dont il dit avoir parlé ailleurs. Un État habitué à la famille de son prince se garde facilement : il suffit de ne pas dépasser les bornes fixées par les ancêtres et de composer avec les événements. Un prince de capacité ordinaire y parvient, et s’il est renversé, le premier revers de l’usurpateur le ramène. Le duc de Ferrare a ainsi résisté aux Vénitiens puis au pape Jules II. La longue durée fait oublier les anciens changements.",
+   "citation": "un prince héréditaire a bien moins de motifs et se trouve bien moins dans la nécessité de déplaire à ses sujets"
+  },
+  {
+   "titre": "Chapitre III — Des principautés mixtes",
+   "resume": "Une conquête ajoutée à un ancien État est fragile : ceux qui ont ouvert les portes sont déçus, les autres ont été lésés. Si le pays partage la langue et les mœurs du vainqueur, il suffit d’éteindre l’ancienne dynastie et de ne changer ni les lois ni les impôts. Sinon, il faut y habiter, fonder des colonies, protéger les faibles et abaisser les puissants. Les Romains savaient ainsi prévoir le mal de loin. Louis XII, lui, a commis six fautes en Italie, dont celle d’agrandir l’Église et d’y appeler l’Espagne. Machiavel rapporte sa réplique au cardinal d’Amboise : les Français n’entendent rien aux affaires d’État.",
+   "citation": "le prince qui en rend un autre puissant travaille à sa propre ruine"
+  },
+  {
+   "titre": "Chapitre IV — Pourquoi les États de Darius ne se révoltèrent pas",
+   "resume": "Machiavel résout une énigme : pourquoi les successeurs d’Alexandre ont-ils gardé l’Asie sans révolte ? Il distingue deux gouvernements. Dans l’un, un seul maître règne sur des serviteurs, comme en Turquie : l’État est difficile à conquérir, facile à conserver. Dans l’autre, le roi partage le pays avec des seigneurs aimés de leurs sujets, comme en France : on y entre aisément grâce aux mécontents, mais on s’y maintient mal. L’empire de Darius ressemblait à la Turquie. Le succès tient donc à la nature des États, pas au talent du vainqueur.",
+   "citation": "Cela ne tint point à l’habileté plus ou moins grande du conquérant, mais à la différente nature des États conquis."
+  },
+  {
+   "titre": "Chapitre V — Comment gouverner les États qui vivaient sous leurs propres lois",
+   "resume": "Pour tenir une cité habituée à la liberté, le conquérant a trois moyens : la détruire, y résider, ou lui laisser ses lois en échange d’un tribut et d’un petit gouvernement ami. Sparte a essayé le troisième à Athènes et à Thèbes, et les a perdues. Rome a rasé Capoue, Carthage et Numance, et les a gardées. Une république n’oublie jamais son nom ni ses institutions : Pise s’est soulevée contre Florence après un siècle de soumission. Un peuple accoutumé à un prince est au contraire facile à gagner.",
+   "citation": "Dans les républiques, au contraire, il existe un principe de vie bien plus actif, une haine bien plus profonde, un désir de vengeance bien plus ardent, qui ne laisse ni ne peut laisser un moment en repos le souvenir de l’antique liberté"
+  },
+  {
+   "titre": "Chapitre VI — Des principautés acquises par les armes et l’habileté",
+   "resume": "Il faut imiter les plus grands, comme l’archer qui vise plus haut que la cible. Moïse, Cyrus, Romulus et Thésée n’ont reçu de la fortune que l’occasion ; leur valeur a fait le reste. Ils ont peiné à fonder leur pouvoir parce que rien n’est plus périlleux que d’introduire des institutions nouvelles : ceux qui y perdent attaquent, ceux qui y gagneraient défendent mollement. Il faut donc pouvoir contraindre. Savonarola, désarmé, a péri dès que la foule a cessé de le croire. Hiéron de Syracuse fournit un exemple de moindre taille.",
+   "citation": "on a vu réussir tous les prophètes armés, et finir malheureusement ceux qui étaient désarmés"
+  },
+  {
+   "titre": "Chapitre VII — Des principautés acquises par les armes d’autrui et la fortune",
+   "resume": "Celui que la fortune élève monte sans effort et se maintient avec peine. Francesco Sforza a conquis Milan par sa valeur, César Borgia a reçu la Romagne grâce au pape son père. Machiavel suit pas à pas ce dernier : il gagne les nobles romains, attire les Orsini à Sinigaglia et les supprime, fait régner l’ordre par Ramiro d’Orco, puis expose le corps de ce ministre sur la place de Césène. La mort d’Alexandre VI et une grave maladie ruinent ses plans. Sa seule faute est d’avoir laissé élire pape Jules II, qu’il avait offensé.",
+   "citation": "Cet horrible spectacle satisfit le ressentiment des habitants, et les frappa en même temps de terreur."
+  },
+  {
+   "titre": "Chapitre VIII — De ceux qui sont devenus princes par des scélératesses",
+   "resume": "Deux hommes sont arrivés au pouvoir par le crime. Agathocle, fils de potier, fait massacrer le sénat de Syracuse et tient tête aux Carthaginois. Oliverotto da Fermo tue son oncle et les notables de sa ville au cours d’un festin ; il est étranglé un an après, pris au piège de César Borgia. Pourquoi l’un a-t-il duré ? Machiavel distingue les cruautés bien et mal employées : les premières se commettent d’un seul coup, par nécessité, puis cessent ; les secondes augmentent avec le temps. Les bienfaits doivent venir lentement.",
+   "citation": "on peut, par de tels moyens, acquérir du pouvoir, mais non de la gloire."
+  },
+  {
+   "titre": "Chapitre IX — De la principauté civile",
+   "resume": "Un citoyen peut devenir prince par la faveur des grands ou par celle du peuple. Les premiers veulent opprimer, le second veut ne pas l’être : son but est donc plus honnête et plus facile à satisfaire. Le prince porté par les grands se trouve entouré d’hommes qui se croient ses égaux. Même dans ce cas, il doit vite se concilier le peuple. Machiavel refuse le proverbe qui compare le peuple à de la boue. Il conseille enfin d’organiser l’État de telle sorte que les citoyens aient toujours besoin du prince.",
+   "citation": "il est d’une absolue nécessité qu’un prince possède l’amitié de son peuple, et que, s’il ne l’a pas, toute ressource lui manque dans l’adversité."
+  },
+  {
+   "titre": "Chapitre X — Comment mesurer les forces d’une principauté",
+   "resume": "Un prince est fort s’il peut lever une armée et livrer bataille. Les autres doivent bien fortifier leur capitale et ne pas compter sur le reste du pays. Les villes d’Allemagne servent de modèle : murs, artillerie, réserves pour un an, travail assuré au peuple, exercices militaires. Un ennemi peut difficilement tenir un siège toute une année. Et si les campagnes brûlent, les habitants s’attachent davantage à leur prince, parce qu’ils ont souffert pour lui. Deux conditions suffisent donc : une ville solide et un peuple sans haine.",
+   "citation": "Telle est, en effet, la nature des hommes, qu’ils s’attachent autant par les services qu’ils rendent, que par ceux qu’ils reçoivent."
+  },
+  {
+   "titre": "Chapitre XI — Des principautés ecclésiastiques",
+   "resume": "Les États de l’Église sont difficiles à acquérir, mais ils se gardent sans valeur ni fortune, soutenus par la religion. Machiavel feint de ne pas vouloir en parler, puis explique comment la papauté est devenue puissante. Autrefois, les barons romains, partagés entre Orsini et Colonna, la paralysaient. Alexandre VI, avec César Borgia, les a brisés pour agrandir son fils, et l’Église a hérité de ses conquêtes. Jules II a continué, cette fois au profit de l’Église. Léon X, pape régnant, reçoit une institution devenue très forte.",
+   "citation": "Ces princes seuls ont des États, et ils ne les défendent point ; ils ont des sujets, et ils ne les gouvernent point."
+  },
+  {
+   "titre": "Chapitre XII — Des milices et des troupes mercenaires",
+   "resume": "Tout État repose sur de bonnes lois et de bonnes armes, et les premières supposent les secondes. Machiavel attaque les mercenaires : ils servent pour une petite solde, fuient au combat et pillent en temps de paix. Un capitaine habile menace celui qui le paie, un mauvais le ruine. Carthage, Milan, Florence et Venise en donnent la preuve. L’histoire du système italien montre des chefs qui méprisent l’infanterie, évitent les combats de nuit et l’hiver, et font la guerre sans se tuer. Le résultat est l’asservissement du pays.",
+   "citation": "Ils veulent bien être soldats tant qu’on ne fait point la guerre ; mais sitôt qu’elle arrive ils ne savent que s’enfuir et déserter."
+  },
+  {
+   "titre": "Chapitre XIII — Des troupes auxiliaires, mixtes et propres",
+   "resume": "Les auxiliaires sont les soldats d’un allié puissant. Vaincus, ils vous entraînent dans leur défaite ; vainqueurs, ils vous tiennent. Jules II n’y a échappé que par chance, et l’empereur de Constantinople a ainsi fait entrer les Turcs en Grèce. César Borgia est passé des auxiliaires aux mercenaires, puis à ses propres soldats, et sa réputation a grandi à chaque étape. David refuse l’armure de Saül : les armes des autres ne vont jamais bien. La France, qui dépend des Suisses, et Rome, qui engagea des Goths, confirment la règle.",
+   "citation": "aucun prince n’est en sûreté s’il n’a des forces qui lui soient propres : se trouvant sans défense contre l’adversité, son sort dépend en entier de la fortune."
+  },
+  {
+   "titre": "Chapitre XIV — Des fonctions du prince par rapport à la milice",
+   "resume": "La guerre est le vrai métier du prince. La négliger fait perdre les États, la connaître permet d’en gagner : les Sforza ont vécu les deux. Un prince désarmé est méprisé et ne peut se fier à ses soldats. Il doit donc s’exercer en temps de paix. Pour le corps, la chasse l’endurcit et lui apprend le terrain. Pour l’esprit, il lit les historiens et imite un grand modèle, comme Scipion imitait Cyrus. Philopœmen, chef des Achéens, transformait chaque promenade en leçon de stratégie avec ses amis.",
+   "citation": "Mépriser l’art de la guerre, c’est faire le premier pas vers sa ruine ; le posséder parfaitement, c’est le moyen de s’élever au pouvoir."
+  },
+  {
+   "titre": "Chapitre XV — Des choses pour lesquelles les princes sont loués ou blâmés",
+   "resume": "Ce court chapitre ouvre la partie morale et fixe la méthode. Machiavel sait qu’il s’écarte de la route commune : il décrira les hommes tels qu’ils vivent, pas tels qu’ils devraient vivre. Celui qui veut toujours être homme de bien se perd parmi les méchants. Suit une liste de qualités opposées, généreux ou misérable, cruel ou compatissant, franc ou rusé. Aucun prince ne peut les réunir toutes. Il évitera les vices qui font perdre l’État et ne craindra pas trop les autres, car certaines vertus ruinent et certains vices protègent.",
+   "citation": "Il faut donc qu’un prince qui veut se maintenir apprenne à ne pas être toujours bon, et en user bien ou mal, selon la nécessité."
+  },
+  {
+   "titre": "Chapitre XVI — De la libéralité et de l’avarice",
+   "resume": "Être réputé généreux semble une qualité. Mais pour entretenir cette réputation, le prince dépense, puis accable son peuple d’impôts et devient odieux. Mieux vaut passer pour avare : avec le temps, ceux à qui l’on ne prend rien vous jugeront généreux. Jules II et le roi d’Espagne ont accompli de grandes choses par l’économie. La générosité n’est utile qu’à celui qui cherche le pouvoir, comme César, ou à celui qui distribue le butin pris à l’ennemi. Entre le mépris attaché à l’avare et la haine due au rapace, le choix est clair.",
+   "citation": "Enfin la libéralité, plus que toute autre chose, se dévore elle-même ; car, à mesure qu’on l’exerce, on perd la faculté de l’exercer encore : on devient pauvre, méprisé, ou bien rapace et odieux."
+  },
+  {
+   "titre": "Chapitre XVII — S’il vaut mieux être aimé que craint",
+   "resume": "Il est bon de passer pour clément, mais une clémence mal placée laisse grandir les désordres. La rigueur de César Borgia a pacifié la Romagne, la douceur de Florence a laissé détruire Pistoie. Faut-il être aimé ou craint ? Les deux, si possible ; sinon craint, car les hommes sont ingrats et l’amour cède à l’intérêt, tandis que la peur demeure. Il faut seulement éviter la haine, donc respecter les biens et les femmes des sujets. À l’armée, la dureté est nécessaire : Annibal fut obéi, Scipion, trop doux, vit ses soldats se révolter.",
+   "citation": "les hommes oublient plutôt la mort d’un père même que la perte de leur patrimoine"
+  },
+  {
+   "titre": "Chapitre XVIII — Comment les princes doivent tenir leur parole",
+   "resume": "Tenir parole est louable, mais les princes rusés ont vaincu les loyaux. On combat par les lois, propres à l’homme, et par la force, propre aux bêtes : le centaure Chiron, maître d’Achille, enseigne qu’il faut unir les deux. Parmi les bêtes, le prince imitera le renard, qui voit les pièges, et le lion, qui effraie les loups. Il rompra une promesse devenue nuisible, à condition de cacher sa ruse, comme Alexandre VI. Il lui suffit de paraître clément, fidèle, humain, sincère et surtout religieux. La foule juge sur l’apparence et sur le résultat.",
+   "citation": "tant qu’il le peut il ne s’écarte pas de la voie du bien, mais qu’au besoin il sache entrer dans celle du mal."
+  },
+  {
+   "titre": "Chapitre XIX — Qu’il faut éviter d’être méprisé et haï",
+   "resume": "C’est le chapitre le plus long. Le prince devient odieux s’il est rapace, méprisable s’il paraît irrésolu. Contre l’étranger, il lui faut de bonnes armes ; contre les complots, la bienveillance du peuple, qui décourage les conspirateurs. Le parlement de France est loué, car il protège les petits sans exposer le roi. Machiavel répond ensuite à une objection en passant en revue les empereurs de Marc-Aurèle à Maximin. Presque tous ont péri par la haine ou le mépris, surtout ceux qui devaient contenter des soldats avides. Septime-Sévère a réussi parce qu’il fut lion et renard.",
+   "citation": "un prince qui est aimé de son peuple a peu à craindre les conjurations ; mais s’il en est haï, tout, choses et hommes, est pour lui à redouter."
+  },
+  {
+   "titre": "Chapitre XX — Si les forteresses sont utiles ou nuisibles",
+   "resume": "Machiavel examine plusieurs moyens de garder un État. Un prince nouveau doit armer ses sujets, sauf dans un pays annexé. Diviser les villes, comme le faisaient les Vénitiens, est une faiblesse qui se paie en temps de guerre. Vaincre des ennemis grandit un prince, et d’anciens adversaires deviennent souvent des serviteurs zélés. Quant aux forteresses, elles servent à celui qui craint son peuple plus que l’étranger, et nuisent dans le cas contraire. La comtesse de Forli s’y sauva une fois, mais pas la seconde.",
+   "citation": "La meilleure forteresse qu’un prince puisse avoir est l’affection de ses peuples"
+  },
+  {
+   "titre": "Chapitre XXI — Comment un prince acquiert de la réputation",
+   "resume": "Rien n’illustre un prince comme les grandes entreprises. Ferdinand d’Aragon, parti de peu, a pris Grenade, persécuté les Maures sous couvert de religion, attaqué l’Afrique, l’Italie et la France, sans laisser à ses sujets le temps de respirer. Il faut aussi se déclarer franchement pour un camp : le neutre devient la proie du vainqueur sans gagner l’amitié du vaincu. On évitera toutefois de s’allier à plus puissant que soi. En paix, le prince honore les talents, encourage le commerce et l’agriculture, et offre des fêtes au peuple.",
+   "citation": "la prudence ne consiste qu’à examiner, à juger les inconvénients et à prendre comme bon ce qui est le moins mauvais."
+  },
+  {
+   "titre": "Chapitre XXII — Des secrétaires des princes",
+   "resume": "On juge un prince à son entourage. Le choix d’Antonio da Venafro comme ministre a suffi à faire passer Pandolfo Petrucci, seigneur de Sienne, pour un homme sage. Machiavel distingue trois esprits : ceux qui comprennent seuls, ceux qui comprennent quand on leur explique, ceux qui ne comprennent jamais. Le deuxième degré suffit pour bien choisir. Un bon ministre pense à l’État et jamais à lui-même. En retour, le prince doit le combler d’honneurs et de richesses, pour qu’il redoute tout changement.",
+   "citation": "Voyez-vous un ministre songer plus à lui-même qu’à vous, et rechercher son propre intérêt dans toutes ses actions, jugez aussitôt qu’il n’est pas tel qu’il doit être, et qu’il ne peut mériter votre confiance"
+  },
+  {
+   "titre": "Chapitre XXIII — Comment on doit fuir les flatteurs",
+   "resume": "Les cours sont pleines de flatteurs, et la vanité des princes les aide. Mais si chacun peut tout dire au souverain, il perd le respect. La solution est de choisir quelques hommes sages, à qui seuls il est permis de dire la vérité, et seulement quand on les interroge. Le prince écoute, décide seul, puis s’y tient. L’empereur Maximilien fait le contraire : il ne consulte personne, puis change d’avis à la première objection. Un prince sans jugement ne sera jamais bien conseillé, car il ne saura pas départager ses conseillers.",
+   "citation": "les bons conseils, de quelque part qu’ils viennent, sont le fruit de la sagesse du prince, et cette sagesse n’est point le fruit des bons conseils."
+  },
+  {
+   "titre": "Chapitre XXIV — Pourquoi les princes d’Italie ont perdu leurs États",
+   "resume": "Un prince nouveau qui suit ces règles sera plus solide qu’un prince ancien, car les hommes regardent le présent plus que le passé. Il aura une double gloire, alors que l’héritier qui perd son trône subit une double honte. Le roi de Naples et le duc de Milan ont commis les mêmes fautes : de mauvaises armées, un peuple hostile ou des grands négligés. Qu’ils n’accusent pas la fortune, mais leur lâcheté : ils n’ont pas prévu la tempête par beau temps et ont fui en espérant qu’on les rappellerait.",
+   "citation": "il n’y a pour un prince de défense bonne, certaine, et durable, que celle qui dépend de lui-même et de sa propre valeur."
+  },
+  {
+   "titre": "Chapitre XXV — Combien la fortune a de pouvoir",
+   "resume": "Beaucoup pensent que tout est réglé par Dieu et par la fortune. Machiavel leur accorde la moitié de nos actions, et garde l’autre pour notre liberté. La fortune est un fleuve en crue : on ne l’arrête pas, mais on construit des digues à l’avance. L’Italie n’en avait pas. Un même prince réussit puis échoue parce que les temps changent et que lui ne change pas. Jules II, toujours impétueux, eut la chance de vivre une époque qui lui convenait. Machiavel préfère finalement l’audace à la circonspection, dans une image brutale où la fortune est une femme.",
+   "citation": "la fortune dispose de la moitié de nos actions, mais qu’elle en laisse à peu près l’autre moitié en notre pouvoir."
+  },
+  {
+   "titre": "Chapitre XXVI — Exhortation à délivrer l’Italie des barbares",
+   "resume": "Le ton change : l’analyste devient orateur. L’Italie est assez malheureuse pour qu’un libérateur s’y illustre, comme Moïse parmi les Hébreux esclaves. Machiavel appelle la maison de Médicis, dont un membre est pape, à prendre la tête du pays. La guerre est juste quand elle est nécessaire. Les Italiens se battent bien en duel, mal en armée, faute de chefs : il faut donc une armée nationale et une infanterie nouvelle, capable de battre les Suisses et les Espagnols. Des questions passionnées et quatre vers de Pétrarque terminent le livre.",
+   "citation": "la guerre est toujours juste lorsqu’elle est nécessaire, et les armes sont sacrées lorsqu’elles sont l’unique ressource des opprimés."
+  }
+ ],
+ "personnages_intro": "Le Prince n’est pas un récit : ses personnages sont des exemples historiques, anciens et contemporains, que Machiavel examine comme des cas. Il en tire une règle, à imiter ou à éviter.",
+ "personnages": [
+  {
+   "nom": "César Borgia, duc de Valentinois",
+   "role": "fils du pape Alexandre VI, modèle du prince nouveau",
+   "description": "Il est l’exemple le plus développé du livre (chapitre VII), et il revient notamment aux chapitres XIII, XVII et XX. Il reçoit la Romagne grâce à son père et aux troupes françaises, donc par la fortune, puis fait tout pour ne plus dépendre d’elle : il gagne les nobles romains, attire les Orsini à Sinigaglia où il les supprime, et se dote de ses propres soldats. Pour pacifier la Romagne, il emploie le cruel Ramiro d’Orco, puis le fait exécuter afin de détourner la haine. Machiavel, qui dit lui avoir parlé, le propose comme modèle. Il ne lui reproche qu’une erreur : avoir laissé élire Jules II. Son échec montre aussi la limite de l’habileté, puisque la mort de son père et la maladie le ruinent en même temps.",
+   "citation": "César Borgia passait pour cruel, mais sa cruauté rétablit l’ordre et l’union dans la Romagne",
+   "citation_source": "chapitre XVII"
+  },
+  {
+   "nom": "Alexandre VI",
+   "role": "pape, père de César Borgia",
+   "description": "Rodrigo Borgia, pape de 1492 à 1503, sert deux démonstrations. Au chapitre XI, il est celui qui a le mieux montré ce qu’un pape peut faire avec de l’argent et des armes : il voulait agrandir son fils, et c’est l’Église qui a hérité de ses conquêtes. Au chapitre XVIII, il devient l’exemple du trompeur parfait. Il jure plus que personne, ne tient rien, et réussit toujours parce qu’il connaît le métier. Machiavel ne s’indigne pas : il constate un succès. Choisir un pape pour illustrer le mensonge politique est évidemment une provocation.",
+   "citation": "Alexandre VI ne fit jamais que tromper ; il ne pensait pas à autre chose, et il en eut toujours l’occasion et le moyen.",
+   "citation_source": "chapitre XVIII"
+  },
+  {
+   "nom": "Agathocle",
+   "role": "tyran de Syracuse, exemple antique de la conquête par le crime",
+   "description": "Fils d’un potier, il gravit tous les grades de l’armée, puis réunit un matin le peuple et le sénat de Syracuse et fait massacrer les sénateurs et les plus riches. Assiégé par les Carthaginois, il porte la guerre en Afrique et les oblige à traiter. Machiavel admire son courage et reconnaît que la fortune ne lui a presque rien donné. Il refuse pourtant de le ranger parmi les grands hommes : on obtient par le crime du pouvoir, pas de la gloire. Agathocle dure parce que ses cruautés ont été commises d’un coup. Le cas est essentiel pour nuancer l’image d’un Machiavel indifférent au bien et au mal.",
+   "citation": "sa cruauté, son inhumanité et ses nombreuses scélératesses, ne permettent pas de le compter au nombre des grands hommes",
+   "citation_source": "chapitre VIII"
+  },
+  {
+   "nom": "Oliverotto da Fermo",
+   "role": "condottiere, exemple moderne de la conquête par le crime",
+   "description": "Orphelin élevé par son oncle Jean Fogliani, formé aux armes par Paolo Vitelli, il ne supporte pas de servir les autres. Il annonce une visite à Fermo, se fait recevoir avec honneur, offre un festin à son oncle et aux notables, les entraîne dans une pièce retirée et les fait tuer par des soldats cachés. Il gouverne un an par la peur. Il est ensuite pris à Sinigaglia par César Borgia et étranglé avec Vitelozzo, son maître. Le récit, conduit comme une nouvelle, montre le trompeur trompé par plus habile que lui.",
+   "citation": "il lui semblait qu’il y avait de la servilité à être sous les ordres et à la solde d’autrui",
+   "citation_source": "chapitre VIII"
+  },
+  {
+   "nom": "Francesco Sforza",
+   "role": "condottiere devenu duc de Milan",
+   "description": "Il est le contraire exact de César Borgia au chapitre VII : simple particulier, il conquiert Milan par sa valeur, avec beaucoup de peine, et le garde sans difficulté. Mais au chapitre XII, Machiavel le montre sous un autre jour. Capitaine mercenaire payé par les Milanais, il se retourne contre eux après sa victoire. Il illustre donc à la fois la réussite personnelle et le danger des troupes louées. Au chapitre XIV, ses descendants perdent le duché parce qu’ils ont négligé les armes, et au chapitre XX, son château de Milan fait plus de tort que de bien à sa famille.",
+   "citation": "Francesco Sforza, par une grande valeur et par le seul emploi des moyens convenables, devint, de simple particulier, duc de Milan ; et ce qui lui avait coûté tant de travaux à acquérir, il eut peu de peine à le conserver.",
+   "citation_source": "chapitre VII"
+  },
+  {
+   "nom": "Louis XII",
+   "role": "roi de France, exemple des erreurs du conquérant",
+   "description": "Le chapitre III analyse son échec en Italie comme un médecin étudie une maladie. Appelé par les Vénitiens, il prend le Milanais et devient l’arbitre du pays, puis détruit lui-même sa position. Machiavel compte ses fautes : il ruine les faibles, renforce l’Église, introduit le roi d’Espagne à Naples, n’habite pas sa conquête, n’y envoie pas de colonies, et finit par dépouiller les Vénitiens. Aucun hasard dans cette défaite : elle découle des règles qu’il n’a pas suivies. Il sert de contre-modèle face aux Romains, qui prévoyaient tout de loin.",
+   "citation": "Louis XII a donc perdu la Lombardie pour ne s’être conformé à aucune des règles que suivent tous ceux qui, ayant acquis un État, veulent le conserver.",
+   "citation_source": "chapitre III"
+  },
+  {
+   "nom": "Jules II",
+   "role": "pape de 1503 à 1513, exemple de l’homme impétueux",
+   "description": "Il apparaît dans plusieurs chapitres avec des rôles différents. Son élection est la seule faute de César Borgia (chapitre VII). Il agrandit l’Église pour elle-même et non pour sa famille (chapitre XI). Il se met en danger en appelant des troupes espagnoles contre Ferrare (chapitre XIII). Il gagne sa réputation de générosité avant d’être pape, puis devient économe pour faire la guerre (chapitre XVI). Au chapitre XXV enfin, il réussit toujours parce que sa fougue convient à son époque. Machiavel ajoute qu’il aurait échoué s’il avait vécu assez longtemps pour devoir être prudent.",
+   "citation": "Jules obtint donc, par son impétuosité, ce qu’un autre n’aurait pas obtenu avec toute la prudence humaine",
+   "citation_source": "chapitre XXV"
+  },
+  {
+   "nom": "Moïse, Cyrus, Romulus et Thésée",
+   "role": "fondateurs d’États, modèles de la conquête par la valeur",
+   "description": "Le chapitre VI les présente comme les plus grands exemples : ils sont devenus princes par eux-mêmes. La fortune ne leur a offert qu’une occasion, toujours un malheur collectif : Israélites esclaves, Perses mécontents, Athéniens dispersés, Romulus abandonné à sa naissance. Leur talent fut de la saisir, et d’avoir des armes pour imposer leurs lois. Machiavel mêle sans hésiter un prophète biblique, un roi historique et des héros de légende : seul compte l’exemple. Moïse, Cyrus et Thésée reviennent au dernier chapitre, où ils annoncent le libérateur que l’Italie attend.",
+   "citation": "Sans cette occasion, les grandes qualités de leur âme seraient demeurées inutiles ; mais aussi, sans ces grandes qualités, l’occasion se serait vainement présentée.",
+   "citation_source": "chapitre VI"
+  },
+  {
+   "nom": "Hiéron de Syracuse",
+   "role": "simple citoyen élu général puis prince",
+   "description": "Machiavel l’ajoute aux fondateurs du chapitre VI comme un exemple d’un ordre inférieur, plus proche du lecteur. Les Syracusains opprimés le choisissent pour général, et ses services lui valent le pouvoir. Il supprime l’ancienne armée, en crée une nouvelle, change d’alliances, et bâtit sur ces bases un État solide. Au chapitre XIII, on apprend comment il a réglé la question des mercenaires : ne pouvant ni les garder ni les renvoyer, il les a fait tailler en pièces. Il réunit ainsi les deux conditions du succès selon Machiavel : des soldats et des alliés à soi.",
+   "citation": "ayant alors et des soldats et des alliés entièrement à lui, il put, sur de pareils fondements, élever l’édifice qu’il voulut",
+   "citation_source": "chapitre VI"
+  },
+  {
+   "nom": "Jérôme Savonarola",
+   "role": "prédicateur de Florence, exemple du prophète désarmé",
+   "description": "Ce dominicain a dominé la vie politique et religieuse de Florence après le départ des Médicis en 1494, avant d’être condamné et exécuté en 1498. Machiavel, qui a vécu ces événements dans sa ville, ne juge pas sa foi. Il retient une leçon de politique : ses institutions reposaient sur la seule persuasion, et elles se sont effondrées dès que la foule a cessé d’y croire. Il n’avait aucun moyen de forcer les incrédules. Face à Moïse, législateur armé, il prouve qu’une réforme sans force échoue.",
+   "citation": "toutes les institutions périrent aussitôt que le grand nombre eut commencé de ne plus croire en lui",
+   "citation_source": "chapitre VI"
+  },
+  {
+   "nom": "Ramiro d’Orco",
+   "role": "ministre de César Borgia en Romagne",
+   "description": "Cet homme cruel et rapide reçoit les pleins pouvoirs pour mettre fin aux vols et aux violences de la Romagne. Il rétablit l’ordre en peu de temps et se fait haïr. César Borgia n’a alors plus besoin de lui. Il installe un tribunal civil, puis fait exposer un matin le corps de son ministre, coupé en morceaux, sur la place de Césène. Le peuple est vengé et effrayé à la fois. L’épisode est l’un des plus célèbres du livre : il montre un pouvoir qui met en scène sa justice et se décharge sur un autre de ce qui est odieux, règle énoncée au chapitre XIX.",
+   "citation": "messer Ramiro d’Orco, homme cruel et expéditif, auquel il donna les plus amples pouvoirs",
+   "citation_source": "chapitre VII"
+  },
+  {
+   "nom": "Annibal et Scipion",
+   "role": "généraux ennemis, exemples de la dureté et de la douceur",
+   "description": "Le chapitre XVII les oppose pour trancher la question de la crainte et de l’amour. Annibal conduit en terre étrangère une armée immense, faite de peuples différents, sans la moindre révolte : sa cruauté, jointe à ses autres qualités, le rend à la fois vénéré et redouté. Scipion, homme presque sans égal, voit ses troupes se soulever en Espagne parce qu’il est trop indulgent. Machiavel se moque des historiens qui admirent les victoires d’Annibal et blâment la dureté qui les a permises. Il note que l’autorité du sénat a protégé la gloire de Scipion.",
+   "citation": "Les troupes qu’il commandait en Espagne se soulevèrent contre lui, et cette révolte ne put être attribuée qu’à sa clémence excessive, qui avait laissé prendre aux soldats beaucoup plus de licence que n’en comportait la discipline militaire.",
+   "citation_source": "chapitre XVII"
+  },
+  {
+   "nom": "Septime-Sévère",
+   "role": "empereur romain, à la fois lion et renard",
+   "description": "Il est la vedette du chapitre XIX. Prince nouveau, il marche sur Rome en prétendant venger Pertinax, se fait proclamer empereur, puis affronte deux rivaux. Il combat Niger ouvertement et trompe Albin en lui offrant le titre de César ; une fois Niger mort, il se retourne contre Albin et le tue. Il écrase le peuple d’impôts, mais son prestige empêche la haine d’éclater. Il est la preuve par l’histoire de la métaphore animale du chapitre XVIII. Machiavel recommande à un prince nouveau de prendre chez lui les moyens de fonder un pouvoir.",
+   "citation": "on y verra partout éclater et l’audace du lion et la finesse du renard",
+   "citation_source": "chapitre XIX"
+  },
+  {
+   "nom": "Marc-Aurèle et les autres empereurs romains",
+   "role": "série d’exemples sur la haine et le mépris",
+   "description": "Le chapitre XIX passe en revue les empereurs de Marc-Aurèle à Maximin. Marc-Aurèle, juste et respecté, meurt honoré, mais il avait hérité du trône et ne devait rien aux soldats. Pertinax et Alexandre-Sévère, aussi modérés que lui, sont tués : l’un déplaît à l’armée, l’autre passe pour faible. Commode se ridiculise dans l’arène, Caracalla massacre et meurt de la main d’un centurion, Maximin est méprisé pour son origine et haï pour sa cruauté. De cette galerie sort une règle : on ne copie pas un modèle, on prend chez chacun ce qui convient à sa situation.",
+   "citation": "la haine est autant le fruit des bonnes actions que des mauvaises",
+   "citation_source": "chapitre XIX"
+  },
+  {
+   "nom": "Ferdinand d’Aragon",
+   "role": "roi d’Espagne, exemple du prince qui sait s’illustrer",
+   "description": "Parti d’un petit royaume, il devient le premier roi de la chrétienté. Le chapitre XXI énumère ses entreprises : Grenade, la persécution des Maures, l’Afrique, l’Italie, la France. Elles s’enchaînent si vite que ses sujets, toujours dans l’attente, n’ont pas le temps de comploter. Machiavel insiste sur son usage de la religion, qu’il porte comme un manteau. L’expression de pieuse cruauté, appliquée à l’expulsion des Maures, unit deux mots contraires et laisse deviner l’ironie. Beaucoup de commentateurs le reconnaissent aussi dans le prince sans nom qui clôt le chapitre XVIII.",
+   "citation": "il s’appliqua avec une pieuse cruauté à persécuter les Maures et à en purger son royaume",
+   "citation_source": "chapitre XXI"
+  },
+  {
+   "nom": "Philopœmen",
+   "role": "chef des Achéens, modèle de l’entraînement en temps de paix",
+   "description": "Ce général grec n’apparaît qu’au chapitre XIV, dans un petit récit très vivant. En promenade avec ses amis, il s’arrête et pose des problèmes : si l’ennemi tenait cette colline, qui aurait l’avantage ? comment reculer, comment poursuivre ? Il écoute les avis, donne le sien et le justifie. Grâce à cet exercice continuel, aucun incident de guerre ne le surprend. Il incarne une idée qui traverse le livre : il faut préparer la difficulté quand tout est calme, comme on construit des digues avant la crue.",
+   "citation": "il ne pensait jamais qu’à l’art de la guerre",
+   "citation_source": "chapitre XIV"
+  },
+  {
+   "nom": "Pandolfo Petrucci et Antonio da Venafro",
+   "role": "seigneur de Sienne et son ministre",
+   "description": "Ce couple illustre le chapitre XXII sur les ministres. En choisissant Antonio da Venafro, Pandolfo prouve son jugement aux yeux de tous. Il n’a pas forcément un esprit supérieur, dit Machiavel, mais au moins un bon esprit, capable de reconnaître la valeur d’un autre. Pandolfo était déjà cité au chapitre XX : il employait plus volontiers ceux qui lui avaient d’abord paru suspects, parce qu’ils avaient quelque chose à se faire pardonner. Il représente un pouvoir discret, fondé sur la connaissance des hommes.",
+   "citation": "jugeaient par là même que Pandolfo était un prince très sage et très éclairé.",
+   "citation_source": "chapitre XXII"
+  },
+  {
+   "nom": "L’empereur Maximilien",
+   "role": "contre-exemple du prince mal conseillé",
+   "description": "Souverain du Saint-Empire à l’époque où Machiavel écrit, il figure au chapitre XXIII, à travers le témoignage du prêtre Lucas, son agent. Il ne dit ses projets à personne et ne demande aucun avis. Quand ses desseins sont connus, son entourage les critique et il les abandonne. Il cumule ainsi deux défauts opposés, le secret et la faiblesse. Machiavel lui oppose la bonne méthode : interroger quelques hommes sages, les écouter patiemment, décider seul, puis ne plus changer.",
+   "citation": "ce qu’il fait un jour, il le défait le lendemain",
+   "citation_source": "chapitre XXIII"
+  },
+  {
+   "nom": "Laurent de Médicis",
+   "role": "dédicataire du livre",
+   "description": "Le livre est offert à Laurent, fils de Pierre et petit-fils de Laurent le Magnifique, avec lequel il ne faut pas le confondre. Sa famille vient de reprendre le pouvoir à Florence et occupe le trône pontifical avec Léon X. Machiavel, écarté des affaires, lui propose son savoir et espère un emploi : la dédicace se termine sur l’évocation de ses malheurs. Le dernier chapitre s’adresse de nouveau à cette maison, appelée à lever une armée italienne et à chasser les étrangers. Le destinataire devient alors le héros possible du livre.",
+   "citation": "Que votre illustre maison prenne donc sur elle ce noble fardeau avec ce courage et cet espoir du succès qu’inspire une entreprise juste et légitime",
+   "citation_source": "chapitre XXVI"
+  }
+ ],
+ "analyse_intro": "Le Prince choque depuis cinq siècles parce qu’il sépare la question du pouvoir de celle du bien. L’analyse suit les questions que se posent les lecteurs : la morale, la crainte, la ruse, la fortune, le peuple, et la manière dont Machiavel écrit.",
+ "themes": [
+  {
+   "titre": "La fin justifie-t-elle les moyens chez Machiavel ?",
+   "texte": [
+    "La formule est attachée au nom de Machiavel, mais elle ne se trouve nulle part dans Le Prince. Le passage le plus proche est au chapitre XVIII : dans les actions des princes, « qui ne peuvent être scrutées devant un tribunal, ce que l’on considère, c’est le résultat ». La nuance est importante. Machiavel ne dit pas que le succès rend une action juste. Il dit que la foule la jugera ainsi, parce que « le vulgaire est toujours séduit par l’apparence et par l’événement ». C’est une observation sur l’opinion, dont le prince doit tenir compte.",
+    "D’autres pages empêchent d’en faire un éloge du crime. Agathocle, au chapitre VIII, a réussi par le massacre, et Machiavel lui refuse le rang de grand homme. Il s’excuse même d’écrire que des cruautés sont bien employées, « si toutefois le mot bien peut être jamais appliqué à ce qui est mal ». Le mal garde donc son nom. Il est seulement parfois nécessaire.",
+    "La fin poursuivie compte aussi : c’est la conservation de l’État. César Borgia est loué parce que sa dureté a ramené la paix en Romagne, alors que la douceur de Florence a laissé périr Pistoie. La violence qui ne sert qu’elle-même, celle de Commode ou de Caracalla, mène à la ruine. Il faudrait donc dire : la nécessité politique impose parfois des moyens que la morale condamne."
+   ],
+   "citations": [
+    "s’il y réussit, tous les moyens qu’il aura pris seront jugés honorables et loués par tout le monde",
+    "Les cruautés sont bien employées (si toutefois le mot bien peut être jamais appliqué à ce qui est mal), lorsqu’on les commet toutes à la fois, par le besoin de pourvoir à sa sûreté, lorsqu’on n’y persiste pas, et qu’on les fait tourner, autant qu’il est possible, à l’avantage des sujets."
+   ],
+   "citations_refs": [
+    "chapitre XVIII",
+    "chapitre VIII"
+   ]
+  },
+  {
+   "titre": "Vaut-il mieux être aimé ou craint selon Machiavel ?",
+   "texte": [
+    "Le chapitre XVII répond en trois temps. Le mieux serait de réunir l’amour et la crainte. Comme c’est très difficile, « il est plus sûr d’être craint que d’être aimé ». Mais cette crainte ne doit jamais devenir de la haine. La troisième proposition est la plus souvent oubliée, alors que Machiavel y revient dans la dernière phrase du chapitre et y consacre tout le chapitre XIX.",
+    "L’argument repose sur une image sombre des hommes, « ingrats, inconstants, dissimulés, tremblants devant les dangers, et avides de gain ». Dans le calme, ils promettent leur sang et leurs enfants ; au premier danger, ils s’éloignent. L’amour dépend d’une reconnaissance que l’intérêt efface ; la peur dépend du châtiment, que le prince maîtrise. La conclusion est une affaire de calcul : mieux vaut s’appuyer sur ce qui dépend de soi que « sur ce qui dépend des autres ».",
+    "Pour être craint sans être haï, il suffit de respecter les biens et les femmes des sujets, et de ne faire mourir personne sans raison manifeste. Machiavel ajoute une remarque d’une ironie noire : on pardonne plus vite la mort d’un père que la perte d’un héritage. Le couple Annibal et Scipion confirme la règle à l’armée. L’un, dur, fut toujours obéi ; l’autre, clément, dut affronter une révolte."
+   ],
+   "citations": [
+    "si l’une doit manquer, il est plus sûr d’être craint que d’être aimé.",
+    "on peut fort bien tout à la fois être craint et n’être pas haï"
+   ],
+   "citations_refs": [
+    "chapitre XVII",
+    "chapitre XVII"
+   ]
+  },
+  {
+   "titre": "Pourquoi le prince doit-il être à la fois lion et renard ?",
+   "texte": [
+    "L’image vient au chapitre XVIII, qui demande si un prince doit tenir parole. Machiavel part d’une distinction classique entre deux façons de combattre, par les lois et par la force, l’une humaine, l’autre animale. Comme les lois ne suffisent pas toujours, il faut savoir être homme et bête. La légende du centaure Chiron, moitié homme, moitié cheval, précepteur d’Achille, prête à cette idée l’autorité des Anciens.",
+    "La part animale se divise à son tour. Le lion a la force, mais il tombe dans les pièges. Le renard les voit, mais il ne résiste pas aux loups. Aucun ne suffit. Les princes qui ne sont que lions sont jugés « très-malhabiles », et l’on comprend que la ruse compte le plus dans ce chapitre : ceux qui ont le mieux agi en renard « sont ceux qui ont le plus prospéré ».",
+    "Concrètement, le renard rompt une promesse devenue nuisible et trouve toujours un prétexte. Surtout, il cache qu’il est renard. Alexandre VI est le virtuose de cet art. Au chapitre XIX, Septime-Sévère donne l’exemple complet : il attaque Niger de front, comme un lion, et endort Albin par de fausses promesses, comme un renard. Un siècle et demi plus tard, La Fontaine fera vivre les mêmes animaux dans ses fables, où le renard trompe souvent plus puissant que lui."
+   ],
+   "citations": [
+    "s’il n’est que lion, il n’apercevra point les piéges ; s’il n’est que renard, il ne se défendra point contre les loups",
+    "Les hommes sont si aveuglés, si entraînés par le besoin du moment, qu’un trompeur trouve toujours quelqu’un qui se laisse tromper."
+   ],
+   "citations_refs": [
+    "chapitre XVIII",
+    "chapitre XVIII"
+   ]
+  },
+  {
+   "titre": "Machiavel est-il immoral ? La morale du Prince",
+   "texte": [
+    "Machiavel ne propose pas une autre morale : il change de question. Avant lui, les livres destinés aux princes énuméraient les vertus du bon roi. Il annonce au chapitre XV qu’il va s’« écarter de la route commune » et préférer la réalité aux États imaginaires. Il décrit donc ce que font les hommes, et ce que doit faire celui qui gouverne parmi eux.",
+    "Son argument est un raisonnement sur les conséquences. Être toujours bon au milieu de gens qui ne le sont pas, c’est se condamner. Une vertu peut nuire : la générosité vide les caisses et accable le peuple, la clémence laisse grandir les désordres. Un défaut apparent peut protéger : l’économe passe pour avare, mais n’écrase personne d’impôts. Bien et mal ne disparaissent pas, ils cessent d’être des règles automatiques. Le prince doit suivre le bien autant qu’il le peut, « mais qu’au besoin il sache entrer dans celle du mal ».",
+    "Cette position explique la double réputation du livre. On y a vu un manuel pour tyrans, d’où l’adjectif machiavélique, synonyme de rusé et de perfide. D’autres, comme Rousseau dans Du contrat social, ont pensé que Machiavel, en feignant d’instruire les rois, ouvrait les yeux des peuples. Dans les deux cas, on reconnaît ce qui fait sa nouveauté : la politique y est étudiée pour elle-même, avec ses propres règles."
+   ],
+   "citations": [
+    "celui qui veut en tout et partout se montrer homme de bien ne peut manquer de périr au milieu de tant de méchants.",
+    "il y a certaines qualités qui semblent être des vertus et qui feraient la ruine du prince"
+   ],
+   "citations_refs": [
+    "chapitre XV",
+    "chapitre XV"
+   ]
+  },
+  {
+   "titre": "Quel est le rôle de la fortune et de la valeur dans Le Prince ?",
+   "texte": [
+    "Deux forces se partagent l’histoire. La fortune désigne le hasard, les circonstances, tout ce qui échappe au calcul. En face, le texte italien emploie le mot virtù, que Périès traduit selon les cas par vertu, valeur ou habileté. Il ne s’agit pas de la vertu morale : c’est l’énergie, le courage et l’intelligence de celui qui agit au bon moment.",
+    "Le partage structure les premiers chapitres. Moïse et Cyrus doivent peu à la fortune, qui ne leur donne qu’une occasion. César Borgia lui doit tout au départ, et cherche à s’en libérer. La règle est nette : moins on doit à la fortune, mieux on se maintient (chapitre VI). Au chapitre XXV, Machiavel estime que la fortune dirige la moitié de nos actions. Il la compare à un fleuve qui ravage la plaine là où personne n’a bâti de digue. Le malheur de l’Italie n’est donc pas une fatalité, mais une imprévoyance.",
+    "Une difficulté demeure. Pour toujours réussir, il faudrait changer de caractère avec les époques, ce qu’aucun homme ne sait faire. Jules II, impétueux, a eu la chance de vivre au bon moment. Machiavel tranche en faveur de l’audace, dans une comparaison qui choque aujourd’hui : la fortune serait une femme qu’il faut traiter durement. Cette image reflète les préjugés du temps et doit être commentée comme telle."
+   ],
+   "citations": [
+    "Si nous pouvions changer de caractère selon le temps et les circonstances, la fortune ne changerait jamais.",
+    "la fortune, qui montre surtout son pouvoir là où aucune résistance n’a été préparée, et porte ses fureurs là où elle sait qu’il n’y a point d’obstacle disposé pour l’arrêter."
+   ],
+   "citations_refs": [
+    "chapitre XXV",
+    "chapitre XXV"
+   ]
+  },
+  {
+   "titre": "Machiavel est-il du côté du prince ou du peuple ?",
+   "texte": [
+    "Le livre s’adresse à un prince, mais le peuple y tient une place inattendue. Dès le chapitre IX, Machiavel juge que son but est « plus équitable que celui des grands ». Les grands veulent dominer ; le peuple demande seulement à ne pas être opprimé. Il est aussi le plus nombreux, et on ne peut pas en changer, tandis que le prince peut faire et défaire les grands. Machiavel rejette donc le proverbe qui voit dans le peuple un sol de boue.",
+    "Cette idée revient comme un refrain. Le peuple protège des complots, puisque les conspirateurs comptent sur sa colère (chapitre XIX). Son affection vaut mieux que toutes les forteresses (chapitre XX). Il fournit les seuls soldats fiables (chapitres XIII et XX). Le conseil est intéressé, bien sûr : il s’agit de durer. Mais il impose au prince des limites réelles, ne pas piller, ne pas humilier, encourager le travail et le commerce.",
+    "Machiavel n’idéalise pas pour autant la foule. Elle change vite d’avis (chapitre VI), se laisse prendre aux apparences (chapitre XVIII) et jure fidélité tant que la mort est loin (chapitre IX). Il faut enfin se rappeler que l’auteur a servi une république et qu’il en admire la vitalité au chapitre V, où il lui reconnaît « un principe de vie bien plus actif »."
+   ],
+   "citations": [
+    "le peuple veut seulement n’être point opprimé",
+    "le peuple ne veut être ni commandé ni opprimé par les grands ; de l’autre, les grands désirent de commander et opprimer le peuple"
+   ],
+   "citations_refs": [
+    "chapitre IX",
+    "chapitre IX"
+   ]
+  },
+  {
+   "titre": "Comment Machiavel argumente-t-il ?",
+   "texte": [
+    "Sa méthode est d’abord celle de la division. Il pose une alternative, puis divise chaque branche : républiques ou principautés, héréditaires ou nouvelles, acquises par ses armes ou par celles d’autrui. Le chapitre I tient tout entier dans cette suite de ou. Le lecteur a l’impression d’un raisonnement auquel aucun cas n’échappe.",
+    "Vient ensuite l’exemple. Machiavel rapproche presque toujours un cas ancien et un cas récent : Agathocle et Oliverotto, les Romains et Louis XII, Hiéron et César Borgia. L’histoire est un réservoir d’expériences, car les hommes ne changent guère. L’auteur parle aussi en témoin : il raconte sa réplique au cardinal d’Amboise et une confidence de César Borgia. De ces cas il tire des maximes brèves, au présent, faciles à retenir : « les hommes doivent être ou caressés ou écrasés ».",
+    "Les images prennent le relais quand l’idée est difficile : l’archer qui vise haut, la maladie facile à guérir au début, le lion et le renard, le fleuve et ses digues. Enfin, le ton varie. Froid et précis pendant vingt-cinq chapitres, il devient lyrique au dernier, avec ses exclamations, ses questions en cascade et ses références bibliques. Le changement a un but : après avoir convaincu, il faut pousser à agir."
+   ],
+   "citations": [
+    "Les hommes marchent presque toujours dans des sentiers déjà battus ; presque toujours ils agissent par imitation",
+    "dans le principe, c’est une maladie facile à guérir, mais difficile à connaître, et qui, lorsqu’elle a fait des progrès, devient facile à connaître, mais difficile à guérir."
+   ],
+   "citations_refs": [
+    "chapitre VI",
+    "chapitre III"
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "texte": "pour bien connaître le naturel des peuples, il est nécessaire d’être prince ; et pour connaître également les princes, il faut être peuple.",
+   "chapitre": "Dédicace, Machiavel à Laurent de Médicis",
+   "contexte": "Machiavel se défend d’être présomptueux. Il vient de comparer l’écrivain politique au dessinateur qui descend dans la plaine pour voir les montagnes. Son rang modeste devient un avantage : on voit mieux le pouvoir d’en bas. La phrase annonce aussi que le livre peut servir au peuple autant qu’au prince."
+  },
+  {
+   "texte": "les hommes doivent être ou caressés ou écrasés : ils se vengent des injures légères ; ils ne le peuvent quand elles sont très-grandes",
+   "chapitre": "Chapitre III, Machiavel",
+   "contexte": "À propos des colonies, Machiavel explique qu’il vaut mieux léser peu de gens, mais complètement. Une petite offense laisse à la victime le désir et les moyens de se venger. La brutalité de l’alternative, sans moyen terme, est typique de son style et de sa logique d’efficacité."
+  },
+  {
+   "texte": "on n’évite point la guerre, on ne fait que la retarder à son propre désavantage.",
+   "chapitre": "Chapitre III, Machiavel",
+   "contexte": "Machiavel répond à ceux qui excusent Louis XII d’avoir cédé la Romagne et partagé Naples pour rester en paix. Selon lui, le conflit reporté se fera de toute façon, dans de moins bonnes conditions. C’est l’éloge de la prévoyance romaine contre l’attentisme."
+  },
+  {
+   "texte": "on a vu réussir tous les prophètes armés, et finir malheureusement ceux qui étaient désarmés",
+   "chapitre": "Chapitre VI, Machiavel",
+   "contexte": "La formule oppose Moïse à Savonarola. Les peuples se laissent persuader, mais ils changent vite d’avis. Un fondateur doit donc pouvoir imposer ses lois quand la foi faiblit. Conviction et force sont inséparables pour qui veut transformer un État."
+  },
+  {
+   "texte": "celui qui usurpe un État doit déterminer et exécuter tout d’un coup toutes les cruautés qu’il doit commettre, pour qu’il n’ait pas à y revenir tous les jours",
+   "chapitre": "Chapitre VIII, Machiavel",
+   "contexte": "C’est la leçon tirée du parcours d’Agathocle. Une violence unique est vite oubliée, une violence répétée entretient la peur et la haine. Pour les bienfaits, la règle s’inverse. Machiavel raisonne en psychologue : il étudie la mémoire et le goût des sujets."
+  },
+  {
+   "texte": "Qui se fonde sur le peuple se fonde sur la boue.",
+   "chapitre": "Chapitre IX, proverbe réfuté par Machiavel",
+   "contexte": "Attention au contresens : Machiavel cite ce proverbe pour le combattre. Il n’est vrai que pour un simple particulier. Un prince courageux, qui sait commander et a pris ses précautions, trouvera dans le peuple une base très solide."
+  },
+  {
+   "texte": "là où il n’y a point de bonnes armes, il ne peut y avoir de bonnes lois",
+   "chapitre": "Chapitre XII, Machiavel",
+   "contexte": "Machiavel ouvre ainsi sa partie sur l’armée. Il ne méprise pas les lois : il affirme qu’elles ne tiennent pas sans une force pour les défendre. L’Italie, livrée aux mercenaires puis envahie, en est la preuve sous ses yeux."
+  },
+  {
+   "texte": "Il faut donc qu’un prince qui veut se maintenir apprenne à ne pas être toujours bon, et en user bien ou mal, selon la nécessité.",
+   "chapitre": "Chapitre XV, Machiavel",
+   "contexte": "C’est la conclusion du passage sur la réalité des choses et le principe de toute la partie morale. Le verbe apprendre est étonnant : ne pas être bon devient un savoir. Le dernier mot, nécessité, fixe la limite de cette permission."
+  },
+  {
+   "texte": "il est plus sûr d’être craint que d’être aimé.",
+   "chapitre": "Chapitre XVII, Machiavel",
+   "contexte": "Réponse à la question la plus célèbre du livre. Le critère n’est pas ce qui est bon, mais ce qui est sûr. La phrase s’applique seulement si l’on ne peut pas être aimé et craint à la fois, et Machiavel ajoute aussitôt qu’il faut éviter la haine."
+  },
+  {
+   "texte": "les hommes oublient plutôt la mort d’un père même que la perte de leur patrimoine",
+   "chapitre": "Chapitre XVII, Machiavel",
+   "contexte": "Machiavel explique pourquoi un prince ne doit pas toucher aux biens de ses sujets. La comparaison est volontairement scandaleuse : elle place l’argent au-dessus des liens du sang. Le pessimisme sert ici à protéger la propriété contre le pouvoir."
+  },
+  {
+   "texte": "tâchera d’être tout à la fois renard et lion : car, s’il n’est que lion, il n’apercevra point les piéges ; s’il n’est que renard, il ne se défendra point contre les loups",
+   "chapitre": "Chapitre XVIII, Machiavel",
+   "contexte": "Après l’image du centaure, Machiavel précise la part animale du prince. Force et ruse se complètent, chacune corrige la faiblesse de l’autre. La construction en deux hypothèses parallèles rend la leçon facile à retenir."
+  },
+  {
+   "texte": "un trompeur trouve toujours quelqu’un qui se laisse tromper",
+   "chapitre": "Chapitre XVIII, Machiavel",
+   "contexte": "La maxime justifie la ruse du renard. Le succès du mensonge vient moins du talent du menteur que de l’aveuglement de ceux qui l’écoutent, pressés par leurs besoins. Elle précède l’exemple du pape Alexandre VI, et peut se lire comme un avertissement."
+  },
+  {
+   "texte": "les hommes, en général, jugent plus par leurs yeux que par leurs mains, tous étant à portée de voir, et peu de toucher.",
+   "chapitre": "Chapitre XVIII, Machiavel",
+   "contexte": "Machiavel explique pourquoi l’apparence des vertus suffit. La plupart des sujets voient le prince de loin ; quelques-uns seulement l’approchent, et ils se taisent. L’opposition des yeux et des mains décrit le pouvoir comme un spectacle."
+  },
+  {
+   "texte": "La meilleure forteresse qu’un prince puisse avoir est l’affection de ses peuples : s’il est haï, toutes les forteresses qu’il pourra avoir ne le sauveront pas",
+   "chapitre": "Chapitre XX, Machiavel",
+   "contexte": "Au terme d’un examen technique des citadelles, Machiavel donne une réponse politique. Des murs protègent moins qu’un peuple satisfait. L’exemple de la comtesse de Forli le montre : sa forteresse l’a sauvée une fois, puis n’a plus servi contre une population hostile."
+  },
+  {
+   "texte": "la fortune dispose de la moitié de nos actions, mais qu’elle en laisse à peu près l’autre moitié en notre pouvoir.",
+   "chapitre": "Chapitre XXV, Machiavel",
+   "contexte": "Machiavel refuse le fatalisme sans nier le hasard. Le partage par moitié n’est pas une mesure, il l’avance prudemment, comme une hypothèse. Il sauve ainsi la liberté humaine et donne un sens à tous les conseils du livre."
+  },
+  {
+   "texte": "la guerre est toujours juste lorsqu’elle est nécessaire, et les armes sont sacrées lorsqu’elles sont l’unique ressource des opprimés.",
+   "chapitre": "Chapitre XXVI, Machiavel aux Médicis",
+   "contexte": "Dans l’appel final, Machiavel justifie une guerre de libération contre les étrangers. La nécessité, qui excusait la ruse et la dureté, devient ici un droit des opprimés. L’adjectif sacrées montre combien le ton a changé."
+  }
+ ],
+ "explications": [
+  {
+   "slug": "chapitre-15-verite-effective",
+   "titre": "Chapitre XV : la vérité effective, dire la réalité des choses",
+   "extrait": "Il reste à examiner comment un prince doit en user et se conduire, soit envers ses sujets, soit envers ses amis.\nTant d’écrivains en ont parlé, que peut-être on me taxera de présomption si j’en parle encore ; d’autant plus qu’en traitant cette matière je vais m’écarter de la route commune.\nMais, dans le dessein que j’ai d’écrire des choses utiles pour celui qui me lira, il m’a paru qu’il valait mieux m’arrêter à la réalité des choses que de me livrer à de vaines spéculations.\nBien des gens ont imaginé des républiques et des principautés telles qu’on n’en a jamais vu ni connu.\nMais à quoi servent ces imaginations ?\nIl y a si loin de la manière dont on vit à celle dont on devrait vivre, qu’en n’étudiant que cette dernière on apprend plutôt à se ruiner qu’à se conserver : et celui qui veut en tout et partout se montrer homme de bien ne peut manquer de périr au milieu de tant de méchants.\nIl faut donc qu’un prince qui veut se maintenir apprenne à ne pas être toujours bon, et en user bien ou mal, selon la nécessité.\n[…] Ainsi l’un est réputé généreux et un autre misérable […] ; l’un est bienfaisant, et un autre avide ; l’un cruel, et un autre compatissant ; l’un sans foi, et un autre fidèle à sa parole ; l’un efféminé et craintif, et un autre ferme et courageux ; l’un débonnaire, et un autre orgueilleux ; l’un dissolu, et un autre chaste ; l’un franc, et un autre rusé ; l’un dur, et un autre facile ; l’un grave, et un autre léger ; l’un religieux, et un autre incrédule, etc.\nIl serait très-beau, sans doute, et chacun en conviendra, que toutes les bonnes qualités que je viens d’énoncer se trouvassent réunies dans un prince.\nMais, comme cela n’est guère possible, et que la condition humaine ne le comporte point, il faut qu’il ait au moins la prudence de fuir ces vices honteux qui lui feraient perdre ses États.\nQuant aux autres vices, je lui conseille de s’en préserver, s’il le peut ; mais s’il ne le peut pas, il n’y aura pas un grand inconvénient à ce qu’il s’y laisse aller avec moins de retenue ; il ne doit pas même craindre d’encourir l’imputation de certains défauts sans lesquels il lui serait difficile de se maintenir ; car, à bien examiner les choses, on trouve que, comme il y a certaines qualités qui semblent être des vertus et qui feraient la ruine du prince, de même il en est d’autres qui paraissent être des vices, et dont peuvent résulter néanmoins sa conservation et son bien-être.",
+   "situation": "Les chapitres I à XIV ont traité des sortes d’États et des armées. Le chapitre XV ouvre la partie consacrée à la conduite du prince. L’extrait en donne l’essentiel, avec deux coupures dans la liste des qualités : l’annonce d’une méthode nouvelle, la règle qui en découle, les couples de vertus et de vices, puis le conseil final. L’expression de vérité effective, souvent employée à propos de ce passage, traduit l’italien ; Périès écrit « la réalité des choses ».",
+   "problematique": "Comment Machiavel, en choisissant la réalité contre l’idéal, renverse-t-il la définition du bon prince ?",
+   "mouvements": [
+    {
+     "titre": "Une rupture de méthode : la réalité contre l’imagination",
+     "lignes": "l. 1 à 5",
+     "analyse": [
+      "L’ouverture paraît modeste. « Il reste à examiner » présente le chapitre comme une simple suite, et la double tournure « soit envers ses sujets, soit envers ses amis » annonce un plan sage. La ligne 2 prend une précaution : Machiavel s’attend à être taxé « de présomption ». C’est une captatio benevolentiae, l’art de gagner l’indulgence du lecteur. Mais la fin de la phrase retourne cette modestie en audace, avec la métaphore du chemin : « je vais m’écarter de la route commune ». L’auteur revendique la solitude du novateur.",
+      "La ligne 3 justifie l’écart par un but pratique : « écrire des choses utiles pour celui qui me lira ». L’utilité devient le critère d’un bon livre politique. La phrase est bâtie sur une comparaison de valeur, « il valait mieux », qui oppose « la réalité des choses » à « de vaines spéculations ». Le singulier et l’article défini donnent à la réalité un poids que le pluriel et l’adjectif retirent aux théories. La première personne, très présente (« j’ai », « m’a paru », « m’arrêter »), fait de cette méthode un choix assumé.",
+      "Les lignes 4 et 5 visent les prédécesseurs sans les nommer. « Bien des gens » est dédaigneux. Les républiques imaginées font penser à Platon et à toute la tradition des traités sur le roi parfait. Le rythme binaire « des républiques et des principautés » puis « vu ni connu » exécute l’adversaire en une phrase. La question rhétorique « Mais à quoi servent ces imaginations ? » l’achève : sa réponse est évidemment rien. Le mot imaginations, repris du verbe imaginer, transforme la pensée politique idéale en rêverie."
+     ]
+    },
+    {
+     "titre": "La règle nouvelle : apprendre à ne pas être toujours bon",
+     "lignes": "l. 6 à 7",
+     "analyse": [
+      "La ligne 6 énonce le fondement du raisonnement. La tournure intensive « Il y a si loin » mesure un écart entre deux propositions parallèles : « la manière dont on vit » et « celle dont on devrait vivre ». Le présent de l’indicatif s’oppose au conditionnel, ce qui est s’oppose à ce qui doit être. Toute la pensée de Machiavel tient dans cet intervalle. La conséquence est exprimée par un système d’intensité, si… que, et par une antithèse de verbes : on apprend « plutôt à se ruiner qu’à se conserver ». L’idéal n’est pas seulement inutile, il est dangereux.",
+      "Après les deux-points, la pensée se fait maxime. L’expression « en tout et partout » grossit l’obstination de l’honnête homme, et le verbe périr répond à cette naïveté. La fin de la phrase oppose un seul « homme de bien » à une foule, « tant de méchants ». Machiavel ne condamne pas la bonté : il montre qu’elle est minoritaire, donc vulnérable. Le pessimisme sur la nature humaine est la prémisse du raisonnement.",
+      "La ligne 7 tire la conclusion, soulignée par « donc » et par l’obligation « Il faut ». Le verbe apprendre est le plus surprenant. D’ordinaire, on apprend à être bon ; ici, le mal devient une compétence. Il faut pourtant lire la phrase entière. La négation ne porte que sur l’adverbe toujours : le prince reste bon le plus souvent. La relative « qui veut se maintenir » limite le conseil à un but précis, et le complément « selon la nécessité », placé à la fin, sert de garde-fou. Ce n’est pas le plaisir ou l’ambition qui autorise le mal, c’est une contrainte."
+     ]
+    },
+    {
+     "titre": "Des vertus trompeuses : la prudence comme seul guide",
+     "lignes": "l. 8 à 11",
+     "analyse": [
+      "La ligne 8 change de rythme. Les qualités défilent par couples, sur un même patron, « l’un » puis « un autre ». L’anaphore et les antithèses produisent un effet de balance : bienfaisant et avide, cruel et compatissant, franc et rusé. Le lecteur attend un classement en bien et mal, mais l’ordre varie : tantôt la qualité vient la première, tantôt le défaut. Le « etc. » final suggère une liste sans fin. Surtout, le verbe « est réputé » place tout le passage dans le domaine de l’opinion : il s’agit de ce que l’on dit des princes.",
+      "Les lignes 9 et 10 procèdent par concession. « Il serait très-beau, sans doute » accorde à la morale un hommage au conditionnel, aussitôt annulé par « Mais ». Deux arguments suivent : c’est impossible, et « la condition humaine ne le comporte point ». Le portrait du prince parfait est ainsi renvoyé parmi les imaginations de la ligne 5. La vertu qui reste est « la prudence », c’est-à-dire l’intelligence des conséquences. Les vices à fuir ne sont pas les plus graves, mais ceux « qui lui feraient perdre ses États » : le critère a changé.",
+      "La dernière phrase achève le renversement. Elle commence par un conseil encore moral, s’en préserver, puis assouplit la règle par degrés. Son sommet est une double antithèse : il y a des qualités « qui semblent être des vertus » et ruinent, d’autres « qui paraissent être des vices » et protègent. Les verbes sembler et paraître sont décisifs : les noms de vertu et de vice sont des apparences, que l’on doit « bien examiner ». La fin oppose « la ruine du prince » à « sa conservation et son bien-être ». Les chapitres XVI à XVIII appliqueront ce principe à la générosité, à la clémence et à la parole donnée."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez les propositions et la négation dans la phrase « Il faut donc qu’un prince qui veut se maintenir apprenne à ne pas être toujours bon, et en user bien ou mal, selon la nécessité. »",
+    "Réponse : la proposition principale est « Il faut donc », avec un verbe impersonnel. Elle commande une subordonnée conjonctive complétive, introduite par « que », dont le verbe « apprenne » est au subjonctif, mode exigé par l’expression de l’obligation. À l’intérieur, « qui veut se maintenir » est une subordonnée relative, complément de l’antécédent « prince » ; sa valeur est déterminative, car elle désigne seulement le prince qui a ce but. La négation « ne pas » porte ici sur un infinitif, « être », et ses deux éléments se placent donc devant lui. Elle est partielle, puisqu’elle porte sur l’adverbe toujours : ne pas être toujours bon ne veut pas dire être toujours mauvais. Le sens moral de la phrase dépend de cette portée."
+   ],
+   "conclusion": [
+    "Ce passage est le manifeste du livre. En quelques lignes, Machiavel définit une méthode, observer au lieu d’imaginer, puis en tire une conséquence scandaleuse : le bien n’est pas toujours bon à faire quand on gouverne. L’écriture accompagne le mouvement, de la précaution modeste à la maxime. La morale n’est pas niée, elle est subordonnée à la conservation de l’État."
+   ],
+   "ouverture": [
+    "On peut rapprocher ce texte de L’Utopie de Thomas More, publiée en 1516, presque au même moment. More critique la politique de son temps en décrivant une île imaginaire ; Machiavel refuse ce détour et regarde les princes réels. Les deux livres partent du même constat, l’écart entre ce qui est et ce qui devrait être, et choisissent chacun un bord."
+   ]
+  },
+  {
+   "slug": "chapitre-17-crainte-ou-amour",
+   "titre": "Chapitre XVII : vaut-il mieux être aimé que craint ?",
+   "extrait": "Sur cela s’est élevée la question de savoir : S’il vaut mieux être aimé que craint, ou être craint qu’aimé ?\nOn peut répondre que le meilleur serait d’être l’un et l’autre.\nMais, comme il est très-difficile que les deux choses existent ensemble, je dis que, si l’une doit manquer, il est plus sûr d’être craint que d’être aimé.\nOn peut, en effet, dire généralement des hommes qu’ils sont ingrats, inconstants, dissimulés, tremblants devant les dangers, et avides de gain ; que, tant que vous leur faites du bien, ils sont à vous, qu’ils vous offrent leur sang, leurs biens, leur vie, leurs enfants, tant, comme je l’ai dit, que le péril ne s’offre que dans l’éloignement ; mais que, lorsqu’il s’approche, ils se détournent bien vite.\nLe prince qui se serait entièrement reposé sur leur parole, et qui, dans cette confiance, n’aurait point pris d’autres mesures, serait bientôt perdu ; car toutes ces amitiés, achetées par des largesses, et non accordées par générosité et grandeur d’âme, sont quelquefois, il est vrai, bien méritées, mais on ne les possède pas effectivement ; et, au moment de les employer, elles manquent toujours.\nAjoutons qu’on appréhende beaucoup moins d’offenser celui qui se fait aimer que celui qui se fait craindre ; car l’amour tient par un lien de reconnaissance bien faible […], et qui cède au moindre motif d’intérêt personnel ; au lieu que la crainte résulte de la menace du châtiment, et cette peur ne s’évanouit jamais.\nCependant le prince qui veut se faire craindre doit s’y prendre de telle manière que, s’il ne gagne point l’affection, il ne s’attire pas non plus la haine ; ce qui, du reste, n’est point impossible ; car on peut fort bien tout à la fois être craint et n’être pas haï ; et c’est à quoi aussi il parviendra sûrement, en s’abstenant d’attenter, soit aux biens de ses sujets, soit à l’honneur de leurs femmes.\nS’il faut qu’il en fasse périr quelqu’un, il ne doit s’y décider que quand il y en aura une raison manifeste, et que cet acte de rigueur paraîtra bien justifié.\nMais il doit surtout se garder, avec d’autant plus de soin, d’attenter aux biens, que les hommes oublient plutôt la mort d’un père même que la perte de leur patrimoine, et que d’ailleurs il en aura des occasions plus fréquentes.\nLe prince qui s’est une fois livré à la rapine trouve toujours, pour s’emparer du bien de ses sujets, des raisons et des moyens qu’il n’a que plus rarement pour répandre leur sang.",
+   "situation": "Le chapitre XVII examine un deuxième couple de qualités, après la générosité et l’avarice : la cruauté et la clémence. Machiavel vient de défendre la rigueur de César Borgia et de rappeler qu’un prince nouveau ne peut éviter d’être dit cruel. L’extrait pose alors la question qui a rendu le chapitre célèbre, y répond, puis fixe une limite à la crainte. Une courte coupure est signalée à la ligne 6.",
+   "problematique": "Comment Machiavel fait-il d’une question morale un calcul politique, tout en imposant des limites au prince ?",
+   "mouvements": [
+    {
+     "titre": "Une question classique, une réponse qui surprend",
+     "lignes": "l. 1 à 3",
+     "analyse": [
+      "Le passage s’ouvre sur une question d’école, comme on en débattait depuis l’Antiquité. « Sur cela s’est élevée la question de savoir » lui donne une allure officielle. La formulation est construite en miroir : « aimé que craint », « craint qu’aimé ». Ce chiasme met les deux réponses à égalité et retarde le choix. Le lecteur est invité à peser avant de juger.",
+      "La ligne 2 semble éviter le débat. Le conditionnel « serait » et le superlatif « le meilleur » désignent un idéal où les deux sentiments se rejoignent. Machiavel commence donc par reconnaître la valeur de l’amour : son prince n’est pas un tyran par goût. Mais, fidèle à la méthode du chapitre XV, il ne s’arrête pas à ce qui devrait être.",
+      "« Mais » fait basculer la réponse à la ligne 3. La subordonnée de cause, « comme il est très-difficile que les deux choses existent ensemble », ramène à la réalité ; l’hypothèse « si l’une doit manquer » oblige à trancher. La conclusion tombe, courte et symétrique : « il est plus sûr d’être craint que d’être aimé ». Le mot important est l’adjectif sûr. Machiavel ne dit pas plus juste, ni plus beau. La question portait sur ce qui vaut mieux ; la réponse porte sur ce qui protège. Le « je dis » assume ce déplacement avec l’autorité d’un expert."
+     ]
+    },
+    {
+     "titre": "La démonstration : l’amour est fragile, la crainte est solide",
+     "lignes": "l. 4 à 6",
+     "analyse": [
+      "La ligne 4 apporte la preuve, « en effet ». Elle prend la forme d’un portrait de l’humanité. L’énumération « ingrats, inconstants, dissimulés, tremblants devant les dangers, et avides de gain » accumule cinq défauts, du plus moral au plus matériel. L’adverbe « généralement » en fait une loi, non une accusation contre quelques-uns. Machiavel passe alors au vous : « tant que vous leur faites du bien, ils sont à vous ». Le lecteur prend la place du prince et se sent menacé à son tour.",
+      "La suite est une petite comédie. Les courtisans offrent « leur sang, leurs biens, leur vie, leurs enfants » : la gradation est généreuse, presque ridicule, et le possessif répété imite leurs serments. Une seule condition la détruit, « que le péril ne s’offre que dans l’éloignement ». Le verbe offrir revient avec ironie : les hommes offrent tout tant que le danger ne s’offre pas. Il suffit qu’il s’approche pour qu’ils « se détournent bien vite ». La phrase longue se brise sur ce groupe bref, comme la fidélité elle-même.",
+      "La ligne 5 tire la conséquence pour celui qui a cru aux paroles : il « serait bientôt perdu ». Le vocabulaire du commerce envahit la phrase, avec des amitiés « achetées par des largesses ». Ces achats sont trompeurs : « on ne les possède pas effectivement », et au moment de s’en servir, ils manquent. La ligne 6 élargit l’explication par une antithèse. L’amour « tient par un lien », image d’un fil trop mince que l’intérêt suffit à rompre ; la crainte vient du châtiment et « ne s’évanouit jamais ». L’adverbe final répond au « bien faible » du début. L’amour dépend des autres, la peur dépend du prince."
+     ]
+    },
+    {
+     "titre": "La limite : se faire craindre sans se faire haïr",
+     "lignes": "l. 7 à 10",
+     "analyse": [
+      "« Cependant » introduit une restriction essentielle, souvent oubliée quand on cite le chapitre. Machiavel distingue trois sentiments là où l’on n’en voyait que deux : l’affection, la crainte et la haine. On peut « tout à la fois être craint et n’être pas haï ». La crainte est un moyen, la haine un danger. La condition est très concrète : ne toucher ni aux « biens de ses sujets », ni à « l’honneur de leurs femmes ». La construction en soit répété en fait deux interdits de même rang.",
+      "La ligne 8 encadre même la peine de mort. La négation restrictive « ne doit s’y décider que quand » exige « une raison manifeste », un acte qui paraisse « bien justifié ». Le verbe paraître n’est pas innocent : l’opinion est juge. Il n’empêche que cette règle interdit l’arbitraire. Le prince de Machiavel punit rarement et pour une cause visible, ce qui le sépare du tyran.",
+      "Les lignes 9 et 10 culminent dans une maxime cruelle : « les hommes oublient plutôt la mort d’un père même que la perte de leur patrimoine ». L’adverbe même souligne le scandale. Patrimoine et père ont la même racine latine : de l’héritage paternel, on regrette surtout les biens. L’ironie vise les hommes, mais l’argument protège les sujets. La dernière phrase ajoute une raison politique : la rapine est une pente, car on trouve « toujours » un prétexte pour prendre, « plus rarement » pour tuer. L’avidité ne connaît pas de fin, et c’est elle qui engendre la haine. Le conseil au prince finit donc en défense de la propriété."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez les subordonnées dans « On peut, en effet, dire généralement des hommes qu’ils sont ingrats, inconstants, dissimulés, tremblants devant les dangers, et avides de gain ; que, tant que vous leur faites du bien, ils sont à vous ».",
+    "Réponse : le verbe dire commande deux subordonnées conjonctives complétives, introduites chacune par « que » et juxtaposées par un point-virgule : « qu’ils sont ingrats » et la suite, puis « que […] ils sont à vous ». Elles sont compléments d’objet direct de dire, à l’indicatif, car elles énoncent des faits présentés comme certains. Dans la seconde s’insère « tant que vous leur faites du bien », subordonnée circonstancielle de temps, introduite par la locution « tant que ». Elle marque la durée, mais prend aussi une valeur de condition : la fidélité dure exactement autant que les bienfaits. Placée avant la principale dont elle dépend, elle annonce la réserve avant la promesse, et ruine d’avance le « ils sont à vous »."
+   ],
+   "conclusion": [
+    "Machiavel répond à la question posée, mais il en change les termes. Entre l’amour et la crainte, il choisit ce qui dépend du prince ; entre la crainte et la haine, il trace une frontière que le pouvoir ne doit pas franchir. Le pessimisme sur les hommes justifie la fermeté, et le calcul de l’intérêt impose la retenue. Le passage est donc moins un éloge de la terreur qu’une théorie de ses limites."
+   ],
+   "ouverture": [
+    "Corneille, dans Cinna, donne la réponse inverse. Auguste a régné par la crainte et les complots renaissent sans cesse ; il pardonne aux conjurés et gagne enfin leur fidélité. La clémence devient chez lui une force politique, autant qu’une grandeur morale. La pièce peut se lire comme un dialogue avec Machiavel, chez qui l’on trouve aussi l’idée que tout acte d’un prince produit un effet sur l’opinion."
+   ]
+  },
+  {
+   "slug": "chapitre-18-lion-et-renard",
+   "titre": "Chapitre XVIII : le lion et le renard",
+   "extrait": "On peut combattre de deux manières : ou avec les lois, ou avec la force.\nLa première est propre à l’homme, la seconde est celle des bêtes ; mais comme souvent celle-là ne suffit point, on est obligé de recourir à l’autre : il faut donc qu’un prince sache agir à propos, et en bête et en homme.\nC’est ce que les anciens écrivains ont enseigné allégoriquement, en racontant qu’Achille et plusieurs autres héros de l’antiquité avaient été confiés au centaure Chiron, pour qu’il les nourrît et les élevât.\nPar là, en effet, et par cet instituteur moitié homme et moitié bête, ils ont voulu signifier qu’un prince doit avoir en quelque sorte ces deux natures, et que l’une a besoin d’être soutenue par l’autre.\nLe prince, devant donc agir en bête, tâchera d’être tout à la fois renard et lion : car, s’il n’est que lion, il n’apercevra point les piéges ; s’il n’est que renard, il ne se défendra point contre les loups […].\nCeux qui s’en tiennent tout simplement à être lions sont très-malhabiles.\nUn prince bien avisé ne doit point accomplir sa promesse lorsque cet accomplissement lui serait nuisible, et que les raisons qui l’ont déterminé à promettre n’existent plus : tel est le précepte à donner.\nIl ne serait pas bon sans doute, si les hommes étaient tous gens de bien ; mais comme ils sont méchants, et qu’assurément ils ne vous tiendraient point leur parole, pourquoi devriez-vous leur tenir la vôtre ?\nEt d’ailleurs, un prince peut-il manquer de raisons légitimes pour colorer l’inexécution de ce qu’il a promis ?\nÀ ce propos on peut citer une infinité d’exemples modernes, et alléguer un très-grand nombre de traités de paix, d’accords de toute espèce, devenus vains et inutiles par l’infidélité des princes qui les avaient conclus.\nOn peut faire voir que ceux qui ont su le mieux agir en renard sont ceux qui ont le plus prospéré.\nMais pour cela, ce qui est absolument nécessaire, c’est de savoir bien déguiser cette nature de renard, et de posséder parfaitement l’art et de simuler et de dissimuler.\nLes hommes sont si aveuglés, si entraînés par le besoin du moment, qu’un trompeur trouve toujours quelqu’un qui se laisse tromper.",
+   "situation": "Le chapitre XVIII demande comment les princes doivent tenir leur parole. Machiavel vient de reconnaître que la loyauté est louable, puis de constater que les princes rusés l’ont emporté. L’extrait explique ce fait. Il passe par la fable du centaure et l’image des deux animaux, puis en tire une règle sur les promesses et sur l’art de cacher sa ruse. Une coupure, à la ligne 5, supprime la reprise de la même idée.",
+   "problematique": "Comment l’image animale permet-elle à Machiavel de rendre acceptable une leçon de tromperie ?",
+   "mouvements": [
+    {
+     "titre": "L’homme et la bête : la leçon du centaure",
+     "lignes": "l. 1 à 4",
+     "analyse": [
+      "Machiavel commence par une division, procédé qu’il affectionne : « ou avec les lois, ou avec la force ». L’idée vient de la tradition antique ; Cicéron, dans son traité Des devoirs, distinguait déjà deux façons de lutter et donnait la préférence à celle de l’homme. Machiavel reprend le même cadre à la ligne 2, « La première est propre à l’homme, la seconde est celle des bêtes », et le lecteur attend la condamnation de la force.",
+      "Elle ne vient pas. « Mais » introduit un constat, « souvent celle-là ne suffit point », qui rend l’autre voie obligatoire. Le vocabulaire est celui de la contrainte : « on est obligé », « il faut donc ». La bestialité n’est pas un vice, elle est un outil. L’expression « agir à propos » est la clé : la bonne conduite dépend du moment. La phrase se termine sur l’alliance paradoxale « et en bête et en homme », où la bête est nommée la première.",
+      "Pour faire admettre cette idée, Machiavel s’appuie sur la mythologie. Achille, modèle des héros, a été confié « au centaure Chiron ». L’adverbe « allégoriquement » invite à chercher un sens caché, et la ligne 4 le livre : « ils ont voulu signifier ». L’auteur se présente en simple interprète des Anciens, alors qu’il donne à la légende un sens très personnel. Le parallélisme « moitié homme et moitié bête » résume la nature du prince, et le dernier verbe, être « soutenue », affirme que chaque moitié sans l’autre s’effondre. L’autorité du mythe couvre l’audace de la thèse."
+     ]
+    },
+    {
+     "titre": "La force et la ruse : le lion et le renard",
+     "lignes": "l. 5 à 6",
+     "analyse": [
+      "L’image se précise. Dans la bête, Machiavel découvre à nouveau deux natures : « tout à la fois renard et lion ». Le renard est cité en premier, ce qui annonce la suite. Chez Cicéron, ces deux animaux représentaient deux formes d’injustice, la fraude et la violence. Machiavel garde les figures et inverse le jugement : elles deviennent deux qualités à acquérir.",
+      "La justification tient dans deux phrases jumelles : « s’il n’est que lion, il n’apercevra point les piéges ; s’il n’est que renard, il ne se défendra point contre les loups ». La négation restrictive ne… que signale l’insuffisance de chaque animal pris seul. Le futur donne à la conséquence la certitude d’une loi. Le monde politique devient une forêt peuplée de chasseurs et de loups, où le prince est une proie possible. L’image justifie la ruse comme une défense plutôt que comme une agression.",
+      "La ligne 6 rompt l’équilibre. Les princes qui se contentent de la force sont « très-malhabiles ». Le superlatif et l’adverbe « tout simplement » se moquent d’une bravoure sans intelligence. Rien de semblable n’est dit de ceux qui ne seraient que renards. La force brute impressionne, mais l’intelligence des pièges fait la différence. Le jugement ne porte pas sur le bien ou le mal : malhabile est un reproche d’artisan, adressé à qui connaît mal son métier."
+     ]
+    },
+    {
+     "titre": "La parole donnée : l’art de rompre et de feindre",
+     "lignes": "l. 7 à 13",
+     "analyse": [
+      "La ligne 7 applique l’image au problème du chapitre. La règle a deux conditions : que tenir sa promesse soit « nuisible », et que les raisons de promettre « n’existent plus ». La formule sèche « tel est le précepte à donner » a l’air d’une leçon d’école, ce qui rend son contenu plus choquant. La ligne 8 répond à l’objection morale par une hypothèse : le conseil serait mauvais « si les hommes étaient tous gens de bien ». L’imparfait et le conditionnel rejettent ce monde dans l’irréel. L’indicatif reprend aussitôt : « comme ils sont méchants ». L’argument est celui de la réciprocité, et la question finale met le lecteur en demeure de répondre.",
+      "Une deuxième question, à la ligne 9, ajoute l’ironie. Un prince manque-t-il jamais « de raisons légitimes pour colorer l’inexécution de ce qu’il a promis » ? Le verbe colorer, qui signifie donner une belle apparence, détruit l’adjectif « légitimes » au moment même où il est écrit. Les lignes 10 et 11 invoquent l’expérience, avec « une infinité d’exemples modernes », et mesurent le succès par deux superlatifs parallèles : ceux qui ont su « le mieux agir en renard » ont « le plus prospéré ».",
+      "La ligne 12 déplace enfin la ruse vers le théâtre. Le vrai renard doit « bien déguiser cette nature de renard ». La paire « et de simuler et de dissimuler » joue sur deux verbes presque semblables : montrer ce qui n’est pas, cacher ce qui est. Machiavel parle d’un « art », donc d’une technique qui s’apprend. La maxime finale explique pourquoi elle réussit : les hommes, « aveuglés » et pressés par le besoin, collaborent à leur propre erreur. Le rapprochement de deux mots de la même famille, « trompeur » et « tromper », referme le piège. Le conseil au prince est aussi, pour qui sait lire, un avertissement aux sujets."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez les deux phrases interrogatives : « pourquoi devriez-vous leur tenir la vôtre ? » et « Et d’ailleurs, un prince peut-il manquer de raisons légitimes pour colorer l’inexécution de ce qu’il a promis ? »",
+    "Réponse : ce sont deux interrogations directes, terminées par un point d’interrogation. La première est partielle : elle porte sur la cause, par l’adverbe interrogatif pourquoi, et l’on ne peut y répondre par oui ou non. Le sujet « vous » est inversé après le verbe, inversion simple du registre soutenu. La seconde est totale : elle porte sur l’ensemble de la phrase et appelle oui ou non. Son sujet est un groupe nominal, « un prince », repris après le verbe par le pronom « il » : c’est l’inversion complexe. Les deux questions sont rhétoriques. La première signifie que rien n’oblige à tenir parole, la seconde qu’un prétexte ne manque jamais. Elles associent le lecteur à une conclusion que l’auteur n’a pas besoin d’écrire."
+   ],
+   "conclusion": [
+    "L’image du lion et du renard rend simple et presque séduisante une idée difficile à admettre : la loyauté n’est pas toujours possible à celui qui gouverne. Machiavel l’appuie sur le mythe, sur la logique et sur l’expérience. Mais il décrit aussi, avec une lucidité ironique, un monde où la tromperie prospère grâce à la crédulité. Le texte arme le prince et déniaise le lecteur."
+   ],
+   "ouverture": [
+    "Dans Le Corbeau et le Renard, La Fontaine met en scène la même vérité : un flatteur vit grâce à celui qui l’écoute. Chez lui, le trompé reçoit au moins une leçon. Au chapitre XXIII, Machiavel reprend la question du côté de la victime et apprend au prince à se garder des flatteurs : le renard doit aussi se méfier des autres renards."
+   ]
+  },
+  {
+   "slug": "chapitre-25-la-fortune",
+   "titre": "Chapitre XXV : la fortune et le fleuve",
+   "extrait": "Je n’ignore point que bien des gens ont pensé et pensent encore que Dieu et la fortune régissent les choses de ce monde de telle manière que toute la prudence humaine ne peut en arrêter ni en régler le cours : d’où l’on peut conclure qu’il est inutile de s’en occuper avec tant de peine, et qu’il n’y a qu’à se soumettre et à laisser tout conduire par le sort.\nCette opinion s’est surtout propagée de notre temps par une conséquence de cette variété de grands événements que nous avons cités, dont nous sommes encore témoins, et qu’il ne nous était pas possible de prévoir : aussi suis-je assez enclin à la partager.\nNéanmoins, ne pouvant admettre que notre libre arbitre soit réduit à rien, j’imagine qu’il peut être vrai que la fortune dispose de la moitié de nos actions, mais qu’elle en laisse à peu près l’autre moitié en notre pouvoir.\nJe la compare à un fleuve impétueux qui, lorsqu’il déborde, inonde les plaines, renverse les arbres et les édifices, enlève les terres d’un côté et les emporte vers un autre : tout fuit devant ses ravages, tout cède à sa fureur ; rien n’y peut mettre obstacle.\nCependant, et quelque redoutable qu’il soit, les hommes ne laissent pas, lorsque l’orage a cessé, de chercher à pouvoir s’en garantir par des digues, des chaussées et autres travaux ; en sorte que […] les eaux se trouvent contenues dans un canal, et ne puissent plus se répandre avec autant de liberté et causer d’aussi grands ravages.\nIl en est de même de la fortune, qui montre surtout son pouvoir là où aucune résistance n’a été préparée, et porte ses fureurs là où elle sait qu’il n’y a point d’obstacle disposé pour l’arrêter.\nSi l’on considère l’Italie, qui est le théâtre et la source des grands changements que nous avons vus et que nous voyons s’opérer, on trouvera qu’elle ressemble à une vaste campagne qui n’est garantie par aucune sorte de défense.\nQue si elle avait été prémunie, comme l’Allemagne, l’Espagne et la France, contre le torrent, elle n’en aurait pas été inondée, ou du moins elle n’en aurait pas autant souffert.",
+   "situation": "Le chapitre XXIV vient d’accuser les princes italiens d’avoir perdu leurs États par leur propre lâcheté, et non par la faute de la fortune. L’avant-dernier chapitre généralise la question : que peut l’homme contre le hasard ? L’extrait en est le début. Machiavel y discute le fatalisme, propose un partage, le rend sensible par l’image d’un fleuve en crue, puis l’applique à l’Italie. Quelques mots sont coupés à la ligne 5, à propos des crues suivantes.",
+   "problematique": "Comment l’image du fleuve permet-elle à Machiavel de réconcilier la puissance du hasard et la liberté d’agir ?",
+   "mouvements": [
+    {
+     "titre": "Le fatalisme : une opinion tentante, mais refusée",
+     "lignes": "l. 1 à 3",
+     "analyse": [
+      "Machiavel commence par donner la parole à l’adversaire. La double négation « Je n’ignore point » est une litote polie : il connaît cette opinion et la prend au sérieux. Le doublet « ont pensé et pensent encore » lui donne l’épaisseur du temps. Deux puissances sont associées, « Dieu et la fortune », l’une chrétienne, l’autre héritée de la déesse romaine ; en face, « toute la prudence humaine » paraît vaincue d’avance. La conséquence s’exprime en verbes de renoncement : « se soumettre », « laisser tout conduire par le sort ».",
+      "La ligne 2 explique le succès de cette idée par l’histoire récente. Les guerres d’Italie, commencées en 1494, ont renversé des États en quelques semaines. Machiavel parle en témoin, avec un « nous » qui le réunit à ses lecteurs. L’aveu qui suit est inattendu : « aussi suis-je assez enclin à la partager ». L’adverbe assez tempère la confidence, mais elle montre un auteur que ses propres malheurs auraient pu rendre fataliste. La réfutation en sera plus forte.",
+      "« Néanmoins » ouvre la réponse. Elle repose moins sur une preuve que sur un refus : « ne pouvant admettre que notre libre arbitre soit réduit à rien ». Le terme de libre arbitre appartient à la philosophie et à la théologie ; il désigne la capacité de choisir. Vient alors le partage célèbre : « la moitié de nos actions » à la fortune, « à peu près l’autre moitié » à nous. Les précautions sont nombreuses, « j’imagine », « il peut être vrai », « à peu près ». Machiavel ne prétend pas mesurer : il pose l’hypothèse sans laquelle ses conseils n’auraient aucun sens."
+     ]
+    },
+    {
+     "titre": "Le fleuve et les digues : une image de l’action",
+     "lignes": "l. 4 à 6",
+     "analyse": [
+      "La comparaison est annoncée sans détour : « Je la compare à un fleuve impétueux ». Le tableau de la crue occupe toute la ligne 4. Les verbes de destruction s’enchaînent, « inonde », « renverse », « enlève », « emporte », dans une phrase qui déborde comme le fleuve. La fin est un rythme ternaire où le sujet devient absolu : « tout fuit », « tout cède », « rien n’y peut mettre obstacle ». Les mots « fureur » et « ravages » personnifient l’eau et lui donnent la violence d’une armée. À ce stade, l’image semble donner raison aux fatalistes.",
+      "La ligne 5 la retourne. « Cependant » et la concession « quelque redoutable qu’il soit » reconnaissent le danger et le dépassent. Le complément de temps est décisif : « lorsque l’orage a cessé ». On ne lutte pas contre la crue quand elle est là, on travaille avant la suivante. L’énumération « des digues, des chaussées et autres travaux » oppose à la nature les objets modestes de l’ingénieur. Le résultat reste mesuré : les eaux sont « contenues », les ravages moins « grands ». L’homme ne supprime pas la fortune, il la canalise.",
+      "La ligne 6 énonce le sens de l’image : « Il en est de même de la fortune ». Machiavel la personnifie, puisqu’elle « montre », « porte ses fureurs » et même « sait » où frapper. L’idée est renversante. La fortune n’est pas un hasard aveugle, elle s’abat « là où aucune résistance n’a été préparée ». Le participe passé, « préparée », puis « disposé », renvoie à un travail antérieur. Le malheur révèle donc une négligence. L’idée rappelle la maladie du chapitre III, facile à guérir quand on la voit venir."
+     ]
+    },
+    {
+     "titre": "L’application : l’Italie, une plaine sans digues",
+     "lignes": "l. 7 à 8",
+     "analyse": [
+      "L’image devient un instrument d’analyse. La relative « qui est le théâtre et la source des grands changements » donne à l’Italie un double rôle : elle subit les événements et elle les provoque. Le mot théâtre évoque un spectacle auquel l’auteur assiste, comme le souligne la répétition « que nous avons vus et que nous voyons s’opérer ». La comparaison se précise ensuite : le pays « ressemble à une vaste campagne qui n’est garantie par aucune sorte de défense ». La géographie de l’Italie, avec ses plaines ouvertes, se confond avec sa faiblesse militaire. Le mot défense appartient aux deux domaines, l’hydraulique et la guerre.",
+      "La dernière phrase est au conditionnel passé, mode du regret : « elle n’en aurait pas été inondée ». La subordonnée d’hypothèse, « Que si elle avait été prémunie », désigne la cause, un manque de préparation. Trois pays servent de contre-exemples : « l’Allemagne, l’Espagne et la France ». Ce sont justement les puissances d’où sont venues les armées qui ont envahi la péninsule, et le lecteur de l’époque le savait. L’inondation, c’est l’invasion. Les digues, ce sont les armées nationales réclamées aux chapitres XII et XIII.",
+      "Machiavel garde sa prudence jusqu’au bout, avec « ou du moins » : même bien défendue, l’Italie aurait souffert, mais moins. Il ne promet pas la victoire, il refuse l’excuse. Le raisonnement prépare le chapitre suivant : si le désastre vient d’une imprévoyance, un prince prévoyant peut encore le réparer. L’exhortation finale à délivrer le pays devient possible parce que l’avenir n’est pas écrit."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez les négations dans « Je n’ignore point que bien des gens ont pensé » et dans « rien n’y peut mettre obstacle ».",
+    "Réponse : dans la première phrase, la négation est formée de « ne » et de « point », forme plus littéraire que pas. Elle est totale, car elle porte sur le verbe entier. Comme ce verbe, ignorer, a lui-même un sens négatif, les deux négations s’annulent : je n’ignore point signifie je sais très bien. C’est une litote. Dans la seconde phrase, la négation est partielle : le pronom indéfini « rien », en fonction de sujet, s’associe à « ne » sans pas ni point. Elle porte sur un seul élément, l’obstacle possible, et l’exclut entièrement. Le pronom « y », qui représente le fleuve, se place devant « peut » et non devant l’infinitif dont il dépend, selon un ordre fréquent dans la langue classique. Cette négation absolue rend d’autant plus fort le « Cependant » qui suit."
+   ],
+   "conclusion": [
+    "Machiavel écoute les fatalistes, puis leur répond par une image plus que par un argument. Le fleuve garde sa violence, mais il ne détruit que les plaines sans défense. La liberté humaine se définit ainsi comme une prévoyance : elle agit avant l’événement. Appliquée à l’Italie, cette pensée transforme une plainte en accusation, et l’accusation en espoir."
+   ],
+   "ouverture": [
+    "La fin du chapitre complique cette belle confiance. Machiavel y observe que l’homme ne sait pas changer de caractère quand les temps changent, si bien que même le plus prudent finit par échouer. On peut comparer avec Pascal, qui, dans les Pensées, insiste lui aussi sur le poids du hasard dans l’histoire, mais en tire une leçon d’humilité et non un appel à construire des digues."
+   ]
+  }
+ ],
+ "fiche_bac": {
+  "intro": "Le Prince est une œuvre italienne lue ici en traduction. On le rencontre surtout en cours de français avec la littérature d’idées et l’humanisme, et en philosophie, où Machiavel figure parmi les auteurs du programme. Cette fiche rassemble les arguments et les exemples à connaître.",
+  "problematiques": [
+   "Le Prince est-il un manuel pour tyrans ou une leçon de lucidité politique ?",
+   "Comment Machiavel sépare-t-il la politique de la morale sans nier la différence entre le bien et le mal ?",
+   "Quelle place Machiavel laisse-t-il à la liberté humaine face à la fortune ?",
+   "Pourquoi le peuple est-il au centre d’un livre écrit pour un prince ?",
+   "Comment les exemples et les images servent-ils l’argumentation ?"
+  ],
+  "axes": [
+   {
+    "titre": "Axe 1 : une politique fondée sur la réalité",
+    "arguments": [
+     "Le chapitre XV rejette les États imaginaires et choisit « la réalité des choses » : la politique devient une étude des faits.",
+     "L’histoire fournit les preuves. Machiavel rapproche un cas ancien et un cas récent, comme les Romains et Louis XII au chapitre III, ou Agathocle et Oliverotto au chapitre VIII.",
+     "La nature humaine est supposée constante et peu fiable : les hommes sont « ingrats, inconstants, dissimulés » (chapitre XVII). Les conseils sont faits pour ces hommes-là."
+    ]
+   },
+   {
+    "titre": "Axe 2 : la morale soumise à la nécessité",
+    "arguments": [
+     "Un prince doit apprendre à ne pas être toujours bon, mais seulement « selon la nécessité » (chapitre XV).",
+     "Des vertus peuvent ruiner un État : la libéralité conduit à l’impôt (chapitre XVI), la clémence excessive laisse détruire Pistoie (chapitre XVII).",
+     "Le mal garde ses limites. Agathocle obtient le pouvoir sans la gloire (chapitre VIII), et le prince ne doit toucher ni aux biens ni aux femmes de ses sujets (chapitre XVII)."
+    ]
+   },
+   {
+    "titre": "Axe 3 : un pouvoir qui dépend du regard des autres",
+    "arguments": [
+     "La réputation compte plus que les qualités réelles : il suffit de paraître clément, fidèle et religieux (chapitre XVIII).",
+     "La haine et le mépris sont les deux causes de chute, comme le montrent les empereurs romains (chapitre XIX).",
+     "L’affection du peuple est « La meilleure forteresse qu’un prince puisse avoir » (chapitre XX)."
+    ]
+   },
+   {
+    "titre": "Axe 4 : agir contre la fortune",
+    "arguments": [
+     "Les grands fondateurs n’ont reçu du hasard qu’une occasion (chapitre VI).",
+     "César Borgia, porté par la fortune, travaille à s’en rendre indépendant, puis succombe à un double coup du sort (chapitre VII).",
+     "L’image du fleuve et des digues fait de la prévoyance la vraie liberté (chapitre XXV), et prépare l’appel à libérer l’Italie (chapitre XXVI)."
+    ]
+   }
+  ],
+  "sujets": [
+   "Dans quelle mesure peut-on dire que Le Prince est un livre dangereux ?",
+   "Machiavel écrit qu’un prince doit être renard et lion. En quoi cette image éclaire-t-elle l’ensemble de l’œuvre ?",
+   "Un gouvernant doit-il toujours dire la vérité ? Vous répondrez en vous appuyant sur Le Prince et sur vos lectures.",
+   "Selon Machiavel, l’homme est-il maître de son destin ?"
+  ],
+  "oeuvres_en_echo": [
+   "Discours de la servitude volontaire, La Boétie : le même siècle vu du côté des sujets. La Boétie demande pourquoi les peuples obéissent, Machiavel explique comment on les gouverne.",
+   "Cinna, Corneille : la clémence d’Auguste répond au chapitre XVII sur la crainte et l’amour.",
+   "Lorenzaccio, Musset : la Florence des Médicis en 1537, la ruse, le meurtre politique et ses effets décevants.",
+   "L’Utopie, Thomas More : la cité idéale contemporaine du Prince, à l’opposé de la méthode du chapitre XV.",
+   "Fables, La Fontaine : le lion et le renard y représentent aussi la force et la ruse des puissants."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "À qui Le Prince est-il dédié ?",
+   "choix": [
+    "Au pape Alexandre VI",
+    "À César Borgia",
+    "À Laurent de Médicis, fils de Pierre",
+    "À Louis XII"
+   ],
+   "bonne": 2,
+   "explication": "La dédicace s’adresse à Laurent, fils de Pierre de Médicis. Il s’agit du petit-fils de Laurent le Magnifique."
+  },
+  {
+   "q": "Combien de chapitres le livre compte-t-il ?",
+   "choix": [
+    "Vingt-six",
+    "Douze",
+    "Trente-six",
+    "Dix-huit"
+   ],
+   "bonne": 0,
+   "explication": "Le traité comprend une dédicace et vingt-six chapitres, du classement des principautés à l’exhortation finale."
+  },
+  {
+   "q": "Quel type d’État Machiavel écarte-t-il dès le chapitre II ?",
+   "choix": [
+    "Les principautés héréditaires",
+    "Les républiques",
+    "Les principautés mixtes",
+    "Les États de l’Église"
+   ],
+   "bonne": 1,
+   "explication": "Il annonce qu’il ne traitera pas des républiques, car il en a parlé ailleurs, et se limite aux principautés."
+  },
+  {
+   "q": "Que reproche Machiavel à Louis XII au chapitre III ?",
+   "choix": [
+    "D’avoir été trop cruel",
+    "De ne pas avoir assez de soldats",
+    "D’avoir refusé l’alliance de Venise",
+    "D’avoir renforcé l’Église et introduit l’Espagne en Italie"
+   ],
+   "bonne": 3,
+   "explication": "Le roi a affaibli ses amis et rendu puissants ses rivaux. Machiavel compte six fautes au total."
+  },
+  {
+   "q": "Que fait César Borgia de son ministre Ramiro d’Orco ?",
+   "choix": [
+    "Il le fait exécuter et expose son corps à Césène",
+    "Il le nomme gouverneur de Rome",
+    "Il l’exile à Venise",
+    "Il lui confie son armée"
+   ],
+   "bonne": 0,
+   "explication": "Ramiro a rétabli l’ordre par la cruauté. Sa mort détourne la haine du peuple et l’effraie en même temps (chapitre VII)."
+  },
+  {
+   "q": "Comment Oliverotto da Fermo prend-il le pouvoir ?",
+   "choix": [
+    "Par un héritage",
+    "Par une élection",
+    "En faisant tuer ses invités après un festin",
+    "En achetant la ville"
+   ],
+   "bonne": 2,
+   "explication": "Il invite son oncle et les notables, les attire dans une pièce retirée et les fait tuer par des soldats cachés (chapitre VIII)."
+  },
+  {
+   "q": "Selon Machiavel, quelles sont les cruautés bien employées ?",
+   "choix": [
+    "Celles qui durent longtemps",
+    "Celles que l’on commet toutes à la fois, par nécessité",
+    "Celles que l’on cache au peuple",
+    "Celles qui visent les pauvres"
+   ],
+   "bonne": 1,
+   "explication": "Le chapitre VIII oppose la violence unique, qui cesse, à celle qui se multiplie avec le temps."
+  },
+  {
+   "q": "Pourquoi les troupes auxiliaires sont-elles plus dangereuses que les mercenaires ?",
+   "choix": [
+    "Elles coûtent plus cher",
+    "Elles sont plus lâches",
+    "Elles refusent de combattre",
+    "Elles sont unies et obéissent à un autre que vous"
+   ],
+   "bonne": 3,
+   "explication": "Si elles gagnent, vous dépendez de leur maître. Des mercenaires, on craint la lâcheté ; des auxiliaires, la valeur (chapitre XIII)."
+  },
+  {
+   "q": "Que répond Machiavel à la question de l’amour et de la crainte ?",
+   "choix": [
+    "Il est plus sûr d’être craint, sans être haï",
+    "Il faut être aimé à tout prix",
+    "Il faut être craint et haï",
+    "La question n’a pas d’importance"
+   ],
+   "bonne": 0,
+   "explication": "L’idéal serait d’être les deux. À défaut, la crainte est plus sûre, mais la haine doit être évitée (chapitre XVII)."
+  },
+  {
+   "q": "Quels animaux le prince doit-il imiter au chapitre XVIII ?",
+   "choix": [
+    "L’aigle et le serpent",
+    "Le loup et l’agneau",
+    "Le lion et le renard",
+    "Le cheval et le chien"
+   ],
+   "bonne": 2,
+   "explication": "Le lion fait peur aux loups, le renard voit les pièges. L’un sans l’autre ne suffit pas."
+  },
+  {
+   "q": "Quel empereur romain est à la fois lion et renard ?",
+   "choix": [
+    "Marc-Aurèle",
+    "Septime-Sévère",
+    "Pertinax",
+    "Commode"
+   ],
+   "bonne": 1,
+   "explication": "Il attaque Niger de front et trompe Albin par de fausses promesses avant de l’éliminer (chapitre XIX)."
+  },
+  {
+   "q": "À quoi Machiavel compare-t-il la fortune au chapitre XXV ?",
+   "choix": [
+    "À une roue",
+    "À un orage de grêle",
+    "À un navire",
+    "À un fleuve en crue"
+   ],
+   "bonne": 3,
+   "explication": "Le fleuve ravage tout, mais des digues construites à temps limitent les dégâts."
+  },
+  {
+   "q": "Quelle phrase célèbre ne se trouve pas dans Le Prince ?",
+   "choix": [
+    "La fin justifie les moyens",
+    "Il est plus sûr d’être craint que d’être aimé",
+    "Les principautés sont ou héréditaires ou nouvelles",
+    "La fortune dispose de la moitié de nos actions"
+   ],
+   "bonne": 0,
+   "explication": "Machiavel écrit que l’on considère le résultat dans les actions des princes (chapitre XVIII), mais il n’emploie jamais cette formule."
+  },
+  {
+   "q": "Quel poète est cité à la dernière page ?",
+   "choix": [
+    "Dante",
+    "Virgile",
+    "Pétrarque",
+    "Homère"
+   ],
+   "bonne": 2,
+   "explication": "Quatre vers de Pétrarque annoncent la victoire de la valeur italienne. Virgile est cité, lui, au chapitre XVII."
+  }
+ ],
+ "contexte": {
+  "intro": "Le Prince naît d’une disgrâce personnelle et d’une catastrophe nationale : un haut fonctionnaire privé de son poste réfléchit aux raisons pour lesquelles l’Italie s’est effondrée.",
+  "auteur": [
+   "Nicolas Machiavel (Niccolò Machiavelli) naît à Florence en 1469. De 1498 à 1512, il travaille pour la République de Florence comme secrétaire de chancellerie. Il accomplit de nombreuses missions diplomatiques, en France, auprès de l’empereur et de César Borgia. Il s’occupe aussi de créer une milice florentine, ce qui explique sa passion pour les armées nationales. Plusieurs souvenirs passent dans le livre : il raconte sa conversation avec le cardinal d’Amboise et une confidence de César Borgia.",
+   "En 1512, les Médicis reprennent le pouvoir. Machiavel perd ses fonctions, puis il est soupçonné de complot, emprisonné et torturé en 1513. Libéré, il se retire à la campagne, près de Florence. Il y écrit Le Prince, dont il parle dans une lettre de décembre 1513 à son ami Francesco Vettori. Il compose aussi les Discours sur la première décade de Tite-Live, où il montre sa préférence pour la république, et une comédie, La Mandragore. Il meurt en 1527."
+  ],
+  "epoque": [
+   "À la fin du XVe siècle, l’Italie est partagée entre cinq puissances que le chapitre XI énumère : le pape, Venise, Naples, Milan et Florence. L’arrivée du roi de France Charles VIII, en 1494, rompt cet équilibre. Pendant des décennies, Français, Espagnols, Suisses et soldats de l’Empire se battent sur le sol italien. Les petites cours brillantes de la Renaissance s’avèrent incapables de se défendre.",
+   "Le livre appartient aussi à l’humanisme. Machiavel lit les historiens latins et grecs et cherche dans l’Antiquité des modèles pour le présent. Mais il rompt avec un genre très pratiqué, le miroir des princes, qui dressait le portrait du souverain vertueux. Érasme écrit au même moment, en 1516, un traité sur l’éducation du prince chrétien, dont l’esprit est tout opposé."
+  ],
+  "reception": [
+   "Le texte circule d’abord en manuscrit. Il n’est imprimé qu’en 1532, cinq ans après la mort de l’auteur, avec l’autorisation du pape Clément VII, un Médicis. Le succès s’accompagne vite de scandale, et l’Église met les œuvres de Machiavel à l’Index en 1559. Son nom donne au français les mots machiavélique et machiavélisme.",
+   "Les lectures s’opposent ensuite. Frédéric II de Prusse publie en 1740 un Anti-Machiavel, revu par Voltaire. Rousseau, dans Du contrat social, voit au contraire dans Le Prince un livre utile aux républicains, parce qu’il révèle aux peuples les secrets du pouvoir. Aujourd’hui, on considère souvent Machiavel comme l’un des fondateurs de la pensée politique moderne.",
+   "La traduction donnée par l’édition est celle de Jean-Vincent Périès, publiée au XIXe siècle. Sa langue est élégante et un peu ancienne. Elle rend par des mots variés le terme italien virtù, et par la réalité des choses l’expression que d’autres traducteurs rendent par la vérité effective."
+  ]
+ },
+ "faq_pages": {
+  "resume": [
+   {
+    "q": "Quel est le résumé du Prince de Machiavel ?",
+    "r": "Machiavel classe les principautés, explique comment on les conquiert et pourquoi il faut une armée à soi. Il décrit ensuite la conduite du prince : économe, craint sans être haï, capable de ruse et de force. Il finit par la fortune, à laquelle on peut résister, et par un appel aux Médicis pour libérer l’Italie des armées étrangères."
+   },
+   {
+    "q": "Combien de pages fait Le Prince de Machiavel ?",
+    "r": "Le livre est court : une dédicace et vingt-six chapitres, soit environ 34 000 mots. L’édition Promet compte 131 pages. Dans les autres éditions, le nombre varie avec le format, la préface et les notes. Le chapitre XIX est le plus long, les chapitres I et II tiennent en une ou deux pages."
+   },
+   {
+    "q": "Où trouver un extrait célèbre du Prince ?",
+    "r": "Les passages les plus étudiés sont au chapitre XV (la réalité des choses), au chapitre XVII (être aimé ou craint), au chapitre XVIII (le lion et le renard) et au chapitre XXV (la fortune comparée à un fleuve). Le récit de César Borgia, au chapitre VII, est aussi très souvent commenté."
+   }
+  ],
+  "personnages": [
+   {
+    "q": "Quels sont les personnages du Prince de Machiavel ?",
+    "r": "Le livre n’a pas de personnages de fiction. Machiavel y cite des figures réelles ou légendaires comme exemples : César Borgia, son père Alexandre VI, Jules II, Louis XII, Ferdinand d’Aragon, Francesco Sforza, et, pour l’Antiquité, Moïse, Cyrus, Agathocle, Annibal, Scipion et les empereurs romains."
+   },
+   {
+    "q": "Qui est le prince dont parle Machiavel ?",
+    "r": "Le prince est d’abord une figure générale : celui qui conquiert un État et veut le garder. César Borgia s’en approche le plus, et Machiavel le propose comme modèle au chapitre VII. Le livre est dédié à Laurent de Médicis, dont la famille est appelée, au dernier chapitre, à devenir ce prince libérateur."
+   }
+  ],
+  "themes-et-analyse": [
+   {
+    "q": "Quelle est la morale du Prince de Machiavel ?",
+    "r": "Le livre ne donne pas de morale au sens habituel. Sa leçon est politique : un prince doit rester dans la voie du bien quand il le peut, mais savoir en sortir quand la conservation de l’État l’exige. Il doit surtout éviter la haine du peuple, s’appuyer sur ses propres forces et prévoir les revers."
+   },
+   {
+    "q": "Comment faire une analyse du Prince de Machiavel ?",
+    "r": "On peut partir du chapitre XV, qui fixe la méthode : décrire les hommes tels qu’ils sont. On étudie ensuite trois tensions, entre bien et nécessité, entre être et paraître, entre fortune et liberté. Pour chacune, il faut un exemple précis, comme Agathocle, Alexandre VI ou l’image du fleuve."
+   },
+   {
+    "q": "Que mettre dans une fiche de lecture du Prince ?",
+    "r": "Une bonne fiche indique la date (rédaction en 1513, impression en 1532), le contexte des guerres d’Italie, la dédicace aux Médicis et le plan en quatre temps : sortes d’États, armées, conduite du prince, cas de l’Italie. Ajoutez trois exemples, César Borgia, Louis XII et Septime-Sévère, et quelques citations situées par chapitre."
+   }
+  ]
+ }
+}
