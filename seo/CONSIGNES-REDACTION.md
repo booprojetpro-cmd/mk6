@@ -15,7 +15,7 @@ Tu rédiges des fiches de littérature publiées sur editionspromet.fr. Elles do
 ## Méthode
 1. Lis la mission et le texte source en entier (par morceaux avec offset/limit si le fichier est long).
 2. Écris le fichier JSON demandé (UTF-8, JSON valide, apostrophes typographiques ’ autorisées).
-3. Lance le contrôle : `python3 outils/verifier_contenu.py <ton-fichier.json>` (depuis `/Users/oscar/Desktop/Éditions Promet/mk6-seo`).
+3. Lance le contrôle : `python3 outils/verifier_contenu.py <ton-fichier.json>` (depuis `/Users/oscar/Desktop/Promet/App/mk6-seo`).
 4. Corrige chaque erreur signalée (citation introuvable → recopie exacte depuis le texte ou supprime-la ; formule creuse → reformule ; trop court → développe avec du contenu réel) et relance jusqu'à obtenir ✓.
 5. Ne modifie aucun autre fichier du repo. Pas de git.
 

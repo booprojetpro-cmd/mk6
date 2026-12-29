@@ -1,0 +1,1054 @@
+{
+ "id": 223,
+ "titre_court": "Madame Bovary",
+ "genre": "roman réaliste (Mœurs de province)",
+ "date": "1857",
+ "reponse_directe": "Madame Bovary est un roman de Gustave Flaubert publié en volume en 1857. Emma Rouault, nourrie de lectures romanesques, épouse Charles Bovary, un médecin de campagne qui l’ennuie. En Normandie, elle cherche la passion auprès de deux amants, Rodolphe et Léon, s’endette et s’empoisonne à l’arsenic. Charles meurt après elle ; le pharmacien Homais triomphe.",
+ "resume_court": "Fille d’un fermier, élevée au couvent, Emma croit trouver dans le mariage la félicité promise par les livres. Un bal au château de la Vaubyessard lui fait mesurer la platitude de sa vie. À Yonville, elle se donne à Rodolphe, qui l’abandonne la veille de leur fuite, puis à Léon, un clerc de notaire timide. Le marchand Lheureux lui prête, lui vend et la ruine. Quand la saisie arrive, tous lui refusent leur aide : elle avale de l’arsenic et meurt dans d’atroces souffrances.",
+ "resume": [
+  "Le roman s’ouvre sur un enfant ridicule. Charles Bovary, quinze ans, entre au collège de Rouen avec une casquette grotesque et fait rire toute la classe. Travailleur sans éclat, il devient officier de santé, un grade inférieur à celui de docteur, et s’installe à Tostes. Sa mère le marie à une veuve de quarante-cinq ans, Héloïse Dubuc. Appelé à la ferme des Bertaux pour soigner la jambe cassée du père Rouault, il remarque Emma, la fille de la maison. Héloïse meurt ; Charles demande Emma en mariage et l’obtient.",
+  "Emma attendait du mariage la passion décrite dans les romans qu’elle lisait en cachette au couvent. Elle trouve un mari bon, amoureux et plat. Une invitation au bal du marquis d’Andervilliers, à la Vaubyessard, lui montre le luxe et la fait valser avec un vicomte. De retour à Tostes, elle s’enferme dans le regret et attend un événement qui ne vient pas. Sa santé se dégrade. Charles, inquiet, quitte sa clientèle pour Yonville-l’Abbaye. Emma est enceinte quand ils déménagent.",
+  "À Yonville, elle rencontre le pharmacien Homais, bavard et anticlérical, et Léon Dupuis, un jeune clerc de notaire qui aime comme elle les couchers de soleil et les poètes. Ils s’aiment sans se le dire. Emma accouche d’une fille, Berthe, alors qu’elle voulait un garçon. Elle joue la femme vertueuse, cherche en vain du secours auprès du curé Bournisien. Léon, las d’aimer sans résultat, part finir son droit à Paris.",
+  "Rodolphe Boulanger, propriétaire du château de la Huchette et séducteur expérimenté, décide de la conquérir. Il lui parle d’amour pendant les discours des comices agricoles, puis l’emmène à cheval dans la forêt, où elle se donne à lui. La liaison dure. Un instant, Emma tente de revenir à son mari : avec Homais, elle le pousse à opérer le pied bot d’Hippolyte. L’opération tourne à la gangrène et le docteur Canivet doit amputer la cuisse. Emma méprise désormais Charles et veut fuir avec Rodolphe. L’avant-veille du départ, celui-ci renonce ; il lui envoie une lettre de rupture au fond d’une corbeille d’abricots. Emma manque de se jeter par la fenêtre du grenier, tombe gravement malade, puis traverse une crise de dévotion.",
+  "Pour la distraire, Charles la conduit à l’opéra de Rouen. Elle y retrouve Léon, plus hardi qu’autrefois. Le lendemain de leurs retrouvailles, elle lui donne rendez-vous à la cathédrale ; une longue course en fiacre, stores baissés, fait d’elle sa maîtresse. Sous prétexte de leçons de piano, elle le rejoint chaque jeudi dans une chambre d’hôtel. Elle ment, dépense, signe des billets au marchand Lheureux, qui les renouvelle et les fait circuler. La passion s’use : l’adultère devient aussi monotone que le mariage.",
+  "Un jugement la condamne à payer huit mille francs sous vingt-quatre heures. L’huissier vient saisir les meubles. Emma sollicite Léon, qui se dérobe, le notaire Guillaumin, qui veut profiter d’elle, le percepteur Binet, enfin Rodolphe, qui dit ne pas avoir l’argent. Elle court chez Homais, se fait ouvrir par Justin la pièce où l’on garde l’arsenic et en mange à pleine main. Son agonie est longue. Elle reçoit l’extrême-onction, demande un miroir, entend sous la fenêtre la chanson d’un aveugle et meurt dans un éclat de rire.",
+  "Charles s’effondre. Il garde la chambre d’Emma intacte, se ruine pour les dettes, découvre les lettres de Léon et le portrait de Rodolphe. Rencontrant ce dernier, il lui pardonne et accuse la fatalité. Le lendemain, sa fille le trouve mort sur un banc du jardin, une mèche de cheveux noirs dans les mains. Berthe, orpheline et pauvre, travaille dans une filature de coton. Homais, lui, vient de recevoir la croix d’honneur."
+ ],
+ "chapitres": [
+  {
+   "titre": "Première partie, chapitre 1 — Le nouveau et sa casquette",
+   "resume": "Un groupe d’élèves raconte l’arrivée de Charles Bovary au collège de Rouen. Sa casquette compliquée et son nom bredouillé déclenchent un vacarme. Le récit remonte ensuite à ses parents : un père dépensier, une mère déçue qui reporte ses ambitions sur son fils. Charles étudie la médecine sans comprendre, échoue une première fois, puis devient officier de santé à Tostes. Sa mère lui fait épouser la veuve Dubuc, âgée de quarante-cinq ans, qui le surveille et le commande.",
+   "citation": "le nouveau tenait encore sa casquette sur ses deux genoux"
+  },
+  {
+   "titre": "Première partie, chapitre 2 — La ferme des Bertaux",
+   "resume": "Une nuit d’hiver, Charles est appelé aux Bertaux, où le père Rouault s’est cassé la jambe. La fracture est simple, la guérison fait sa réputation. Il remarque les ongles, les yeux et les cheveux noirs d’Emma, et revient bien plus souvent qu’il ne faut. Héloïse, jalouse, lui fait jurer de ne plus y aller. Mais un notaire s’enfuit avec l’argent de la veuve, on découvre qu’elle avait menti sur sa fortune, et elle meurt une semaine après la dispute.",
+   "citation": "Elle l’avait aimé, après tout."
+  },
+  {
+   "titre": "Première partie, chapitre 3 — La demande en mariage",
+   "resume": "Le père Rouault vient payer Charles et le consoler de son veuvage. Charles retourne aux Bertaux et retrouve Emma, qui coud, boit une goutte de liqueur en riant et parle de son ennui à la campagne. Il n’ose pas se déclarer. C’est le père qui devine et règle l’affaire : un auvent poussé contre le mur signifiera oui. Emma aurait voulu se marier à minuit, aux flambeaux ; on prépare une noce paysanne de quarante-trois convives.",
+   "citation": "S’il me la demande, se dit-il ; je la lui donne."
+  },
+  {
+   "titre": "Première partie, chapitre 4 — La noce",
+   "resume": "Les invités arrivent en carrioles, engoncés dans leurs habits de fête. Le cortège traverse les blés derrière un ménétrier. On mange jusqu’au soir sous le hangar, autour d’une pièce montée où un Amour se balance sur une escarpolette de chocolat. Charles, terne pendant la fête, rayonne le lendemain, tandis qu’Emma ne laisse rien paraître. Le père Rouault regarde partir sa fille et se souvient de ses propres noces. Les époux arrivent à Tostes.",
+   "citation": "Il se sentit triste comme une maison démeublée"
+  },
+  {
+   "titre": "Première partie, chapitre 5 — L’installation à Tostes",
+   "resume": "Emma visite une maison étroite : une salle au papier jaune, un cabinet, un jardin où un curé de plâtre lit son bréviaire. Dans la chambre, elle découvre le bouquet de mariée de la première épouse et songe à ce que deviendra le sien. Charles est comblé : il admire sa femme, touche sans cesse ses affaires, part au travail en ruminant son bonheur. Emma, elle, cherche en vain l’amour qu’elle croyait éprouver et s’interroge sur les mots lus dans les livres.",
+   "citation": "L’univers, pour lui, n’excédait pas le tour soyeux de son jupon"
+  },
+  {
+   "titre": "Première partie, chapitre 6 — L’éducation au couvent",
+   "resume": "Retour en arrière sur les lectures d’Emma. À treize ans, elle entre au couvent et y goûte surtout les parfums, les cierges et les images pieuses. Une vieille lingère prête en cachette des romans pleins d’amants et de clairs de lune. Emma se passionne pour Walter Scott, pour Marie Stuart, pour les gravures des keepsakes. À la mort de sa mère, elle joue la mélancolie, puis s’en lasse. Rentrée à la ferme, elle prend l’arrivée de Charles pour la passion attendue.",
+   "citation": "étant de tempérament plus sentimentale qu’artiste, cherchant des émotions et non des paysages"
+  },
+  {
+   "titre": "Première partie, chapitre 7 — La lune de miel manquée",
+   "resume": "Emma imagine les voyages qu’il aurait fallu faire pour être heureuse. Charles n’enseigne rien, ne désire rien, et la croit contente. Sa belle-mère critique ses dépenses. Emma tente de se donner de l’amour en récitant des vers au clair de lune, sans effet. Pendant ses promenades avec sa levrette Djali, elle regrette de s’être mariée et rêve à d’autres maris possibles. Fin septembre, une invitation tombe : le marquis d’Andervilliers convie le couple à la Vaubyessard.",
+   "citation": "La conversation de Charles était plate comme un trottoir de rue"
+  },
+  {
+   "titre": "Première partie, chapitre 8 — Le bal à la Vaubyessard",
+   "resume": "Emma découvre le château, les portraits d’ancêtres, un vieux duc qui passe pour avoir aimé Marie-Antoinette. Elle interdit à Charles de danser. Au bal, elle observe des hommes riches à l’aisance brutale, aperçoit derrière les vitres des visages de paysans, puis valse avec un vicomte jusqu’au vertige. Au retour, Charles ramasse un porte-cigares de soie verte. À Tostes, elle renvoie la bonne Nastasie. Le souvenir de la fête devient son occupation.",
+   "citation": "Son voyage à la Vaubyessard avait fait un trou dans sa vie"
+  },
+  {
+   "titre": "Première partie, chapitre 9 — L’ennui à Tostes",
+   "resume": "Emma rêve sur le porte-cigares, achète un plan de Paris, s’abonne à des journaux de mode. Elle attend une nouvelle invitation, qui ne vient pas, puis abandonne le piano, le dessin, la couture. Les repas avec Charles l’écœurent. Elle maigrit, tousse, s’emporte. Un médecin de Rouen parle de maladie nerveuse et conseille de changer d’air. En préparant le départ pour Yonville, elle se pique à son bouquet de mariage et le jette au feu. Elle est enceinte.",
+   "citation": "Au fond de son âme, cependant, elle attendait un événement."
+  },
+  {
+   "titre": "Deuxième partie, chapitre 1 — Yonville-l’Abbaye",
+   "resume": "Le narrateur décrit le bourg, sa rue unique, son église, son cimetière où le fossoyeur Lestiboudois cultive des pommes de terre, et surtout la pharmacie de M. Homais. À l’auberge du Lion d’or, madame Lefrançois attend la diligence. Homais y expose sa religion d’homme éclairé et attaque les prêtres. Le percepteur Binet dîne en silence à six heures précises. L’Hirondelle arrive enfin, en retard : la levrette d’Emma s’est enfuie pendant le voyage.",
+   "citation": "Il n’y a plus ensuite rien à voir dans Yonville."
+  },
+  {
+   "titre": "Deuxième partie, chapitre 2 — Le premier dîner avec Léon",
+   "resume": "Emma se chauffe le pied à la cheminée sous le regard de Léon Dupuis. À table, Homais accable Charles de considérations sur le climat. Pendant ce temps, Emma et Léon parlent de la mer, des montagnes, de musique allemande et de lecture. Ils échangent des lieux communs romantiques et y voient une rencontre d’âmes. Emma entre ensuite dans sa nouvelle maison, froide et en désordre, et se persuade que la suite sera forcément meilleure.",
+   "citation": "Je déteste les héros communs et les sentiments tempérés, comme il y en a dans la nature."
+  },
+  {
+   "titre": "Deuxième partie, chapitre 3 — La naissance de Berthe",
+   "resume": "Homais se montre serviable, car il exerce la médecine sans diplôme et craint une dénonciation. Les clients de Charles sont rares, l’argent manque. Emma espère un fils, parce qu’un homme est libre ; elle accouche d’une fille et s’évanouit. L’enfant est appelée Berthe, d’après un prénom entendu au château. Emma va la voir chez la nourrice, la mère Rolet, au bras de Léon. La promenade fait jaser, et le retour au bord de l’eau les trouble tous deux.",
+   "citation": "Un homme, au moins, est libre"
+  },
+  {
+   "titre": "Deuxième partie, chapitre 4 — Un amour muet",
+   "resume": "L’hiver, Emma guette le passage de Léon derrière son rideau. Le dimanche, on se réunit chez Homais : les maris jouent aux dominos puis s’endorment, tandis que Léon lit des vers à voix basse. Ils échangent des cadeaux, plantes grasses et tapis, qui font parler le village. Léon n’ose pas se déclarer. Emma ne s’interroge pas : elle croit que l’amour doit frapper comme la foudre, et ne reconnaît pas celui qui s’installe.",
+   "citation": "L’amour, croyait-elle, devait arriver tout à coup"
+  },
+  {
+   "titre": "Deuxième partie, chapitre 5 — La vertu et les écharpes",
+   "resume": "Pendant la visite d’une filature en construction, Emma compare le dos de Charles et le visage de Léon : elle comprend que le clerc l’aime. Le marchand Lheureux vient lui présenter ses écharpes et lui glisse qu’il prête aussi de l’argent. Emma joue alors l’épouse modèle, reprend Berthe, vante son mari. Léon la croit inaccessible. Sous cette façade, elle brûle de désir et de colère, et reporte toute sa haine sur Charles.",
+   "citation": "Mais elle était pleine de convoitises, de rage, de haine."
+  },
+  {
+   "titre": "Deuxième partie, chapitre 6 — Le curé, puis le départ de Léon",
+   "resume": "L’Angelus ramène Emma vers l’église. Elle veut confier sa souffrance à l’abbé Bournisien, qui surveille ses gamins et lui conseille du thé pour la digestion. De retour, elle repousse Berthe, qui se blesse la joue, et ment à Charles sur l’accident. Léon, lassé, décide de finir son droit à Paris. Leurs adieux tiennent en quelques mots sur la pluie. Le soir, Homais annonce que les comices agricoles auront sans doute lieu à Yonville.",
+   "citation": "ce ne sont pas les remèdes de la terre qu’il me faudrait."
+  },
+  {
+   "titre": "Deuxième partie, chapitre 7 — L’arrivée de Rodolphe",
+   "resume": "Emma regrette de n’avoir pas aimé Léon. Elle achète, change de coiffure, commence l’italien, crache du sang. Sa belle-mère accuse les romans et veut les interdire. Un jour de marché, Rodolphe Boulanger de la Huchette amène un domestique à saigner. Justin s’évanouit, Emma le soigne. Rodolphe, trente-quatre ans, la trouve jolie, devine son ennui et calcule froidement sa conquête, y compris la manière de se débarrasser d’elle plus tard.",
+   "citation": "Avec trois mots de galanterie, cela vous adorerait ; j’en suis sûr !"
+  },
+  {
+   "titre": "Deuxième partie, chapitre 8 — Les comices agricoles",
+   "resume": "Yonville est en fête. Homais fait l’important, Rodolphe promène Emma au milieu du bétail puis l’installe au premier étage de la mairie. En bas, le conseiller Lieuvain célèbre l’agriculture et la monarchie ; en haut, Rodolphe débite ses phrases d’amour. Les deux discours se coupent l’un l’autre. Une vieille servante, Catherine Leroux, reçoit vingt-cinq francs pour cinquante-quatre ans de service. Le feu d’artifice rate, mais l’article d’Homais célèbre une journée magnifique.",
+   "citation": "Ainsi se tenait, devant ces bourgeois épanouis, ce demi-siècle de servitude."
+  },
+  {
+   "titre": "Deuxième partie, chapitre 9 — La promenade à cheval",
+   "resume": "Rodolphe attend six semaines pour se faire désirer. Charles lui-même encourage sa femme à monter à cheval avec lui. Dans la forêt, après une brève résistance, Emma s’abandonne ; Rodolphe, le cigare aux dents, répare une bride. Le soir, devant sa glace, elle se répète qu’elle a un amant et se croit devenue l’héroïne de ses lectures. Elle court bientôt à l’aube jusqu’à la Huchette, si souvent que Rodolphe la juge imprudente.",
+   "citation": "J’ai un amant ! un amant !"
+  },
+  {
+   "titre": "Deuxième partie, chapitre 10 — L’habitude de l’adultère",
+   "resume": "Emma, revenant de chez Rodolphe, tombe sur Binet à l’affût des canards et tremble d’être dénoncée. Les amants se voient désormais la nuit, dans le jardin ou le cabinet de Charles. Emma devient sentimentale, Rodolphe négligent ; au bout de six mois, ils ressemblent à un couple marié. Une lettre maladroite et tendre du père Rouault rappelle à Emma son enfance. Elle embrasse sa fille, se repent et voudrait pouvoir aimer son mari.",
+   "citation": "Quel bonheur dans ce temps-là ! quelle liberté ! quel espoir ! quelle abondance d’illusions !"
+  },
+  {
+   "titre": "Deuxième partie, chapitre 11 — Le pied bot d’Hippolyte",
+   "resume": "Homais et Emma persuadent Charles d’opérer Hippolyte, le garçon d’écurie, qui se débrouillait très bien avec son pied bot. L’opération semble réussie et Homais rédige déjà un article triomphal. Mais la machine de bois et de fer provoque la gangrène. Le docteur Canivet, appelé de Neufchâtel, ampute la cuisse. Pendant que l’on entend les cris, Emma regarde son mari humilié et le hait. Le soir même, elle se jette dans les bras de Rodolphe.",
+   "citation": "Mais c’était peut-être un valgus !"
+  },
+  {
+   "titre": "Deuxième partie, chapitre 12 — Le projet de fuite",
+   "resume": "La liaison reprend, plus ardente. Emma offre des cadeaux, s’endette chez Lheureux, prend l’argent d’un client. Rodolphe, qui a trop entendu les mêmes mots, ne croit plus à sa sincérité. Après une dispute avec sa belle-mère, Emma supplie son amant de l’enlever. Pendant que Charles rêve à l’avenir de Berthe, elle rêve de cités de marbre. Le départ est fixé au lundi 4 septembre. L’avant-veille, Rodolphe la quitte en sachant qu’il ne partira pas.",
+   "citation": "la parole humaine est comme un chaudron fêlé où nous battons des mélodies à faire danser les ours, quand on voudrait attendrir les étoiles"
+  },
+  {
+   "titre": "Deuxième partie, chapitre 13 — La lettre de rupture",
+   "resume": "Rodolphe fouille sa boîte de souvenirs amoureux, puis compose une lettre pleine de grands mots, dont il commente lui-même l’effet. Il y laisse tomber une goutte d’eau en guise de larme et la cache sous des abricots. Emma lit au grenier, attirée par le vide, quand Charles l’appelle pour dîner. En voyant passer le tilbury de Rodolphe, elle s’effondre. Une fièvre cérébrale la tient quarante-trois jours, pendant lesquels Charles ne la quitte pas.",
+   "citation": "Voilà un mot qui fait toujours de l’effet"
+  },
+  {
+   "titre": "Deuxième partie, chapitre 14 — Dettes et dévotion",
+   "resume": "Lheureux profite de la maladie pour livrer le manteau du voyage et faire signer des billets à Charles. Emma, qui s’est crue mourante, a reçu la communion et veut devenir une sainte. Elle adresse à Dieu les mots qu’elle disait à son amant. Justin, admis dans sa chambre, l’aime en silence. Au printemps, elle se détache de l’église. Homais et Bournisien se disputent sur le théâtre, et Charles décide de l’emmener à l’opéra de Rouen.",
+   "citation": "Elle voulut devenir une sainte."
+  },
+  {
+   "titre": "Deuxième partie, chapitre 15 — À l’opéra de Rouen",
+   "resume": "On joue Lucie de Lamermoor avec le ténor Lagardy. Emma reconnaît dans la musique ses propres douleurs, se rappelle son mariage, puis se laisse emporter par le chanteur et s’imagine partager sa vie. Charles ne comprend pas l’intrigue et renverse de l’orgeat sur une spectatrice. À l’entracte, il a rencontré Léon, qui vient les saluer. Emma n’écoute plus. Charles, sans rien soupçonner, propose à sa femme de rester seule à Rouen.",
+   "citation": "Elle connaissait à présent la petitesse des passions que l’art exagérait."
+  },
+  {
+   "titre": "Troisième partie, chapitre 1 — La cathédrale et le fiacre",
+   "resume": "Léon, enhardi par ses années parisiennes, rejoint Emma à son hôtel. Ils embellissent leurs souvenirs et se plaignent de la vie. Elle lui donne rendez-vous à la cathédrale, puis écrit une lettre de refus. Le lendemain, un suisse leur impose la visite du monument. Léon, exaspéré, appelle un fiacre. La voiture roule des heures à travers Rouen, stores tendus ; le narrateur reste dehors et ne montre qu’une main nue jetant des morceaux de papier.",
+   "citation": "plus close qu’un tombeau et ballottée comme un navire"
+  },
+  {
+   "titre": "Troisième partie, chapitre 2 — Le capharnaüm et l’héritage",
+   "resume": "De retour à Yonville, Emma est convoquée chez Homais. Le pharmacien injurie Justin, qui a pris une bassine dans la réserve appelée capharnaüm, tout près du bocal d’arsenic. Au milieu de sa colère, il annonce à Emma la mort de son beau-père. Charles pleure, sa mère arrive, on prépare le deuil. Lheureux propose de nouvelles étoffes et suggère une procuration. Emma obtient ainsi de gérer les affaires et part pour Rouen consulter Léon.",
+   "citation": "Votre beau-père est mort !"
+  },
+  {
+   "titre": "Troisième partie, chapitre 3 — Trois jours à Rouen",
+   "resume": "Chapitre très court, consacré au bonheur des amants. Emma et Léon vivent trois jours à l’hôtel de Boulogne, sur le port, volets fermés. Le soir, une barque couverte les conduit dîner dans une île. Un détail trouble la fête : le batelier évoque une joyeuse compagnie qu’il a promenée peu avant, et Emma frissonne en reconnaissant Rodolphe. Au moment des adieux, elle organise leur correspondance secrète, qui passera par la mère Rolet.",
+   "citation": "Ce furent trois jours pleins, exquis, splendides, une vraie lune de miel."
+  },
+  {
+   "titre": "Troisième partie, chapitre 4 — Les leçons de piano",
+   "resume": "Léon néglige ses camarades et son travail, puis vient à Yonville revoir Emma. Ils cherchent un moyen de se retrouver régulièrement. Emma se prend alors d’une grande ardeur pour la musique, joue mal exprès devant Charles et soupire sur le prix des cours. Le mari finit par céder : elle ira une fois par semaine à Rouen prendre une leçon. Le prétexte est trouvé, et l’on juge même, au bout d’un mois, qu’elle a fait des progrès.",
+   "citation": "Vingt francs par cachet, c’est trop cher !"
+  },
+  {
+   "titre": "Troisième partie, chapitre 5 — Les jeudis",
+   "resume": "Chaque jeudi, l’Hirondelle conduit Emma à Rouen, où elle retrouve Léon dans une chambre qu’ils appellent la leur. Au retour, un mendiant aveugle effraie les voyageurs. Emma ment sans cesse ; une fausse quittance glissée dans une botte de Charles couvre l’affaire des leçons. Lheureux, qui l’a vue au bras de Léon, la pousse à vendre un bien de la succession et à signer d’autres billets. Une nuit, elle ne rentre pas, et Charles part la chercher.",
+   "citation": "il devenait sa maîtresse plutôt qu’elle n’était la sienne"
+  },
+  {
+   "titre": "Troisième partie, chapitre 6 — L’usure et le jugement",
+   "resume": "Homais vient à Rouen et accapare Léon ; Emma, furieuse d’attendre, commence à mépriser son amant. Elle exige toujours davantage, il s’effraie et songe à sa carrière. Chacun se lasse sans oser rompre. Après une nuit de bal masqué, Emma trouve chez elle un papier : un jugement lui ordonne de payer huit mille francs. Elle supplie Lheureux, qui rappelle froidement ses signatures et refuse tout nouveau délai.",
+   "citation": "Emma retrouvait dans l’adultère toutes les platitudes du mariage."
+  },
+  {
+   "titre": "Troisième partie, chapitre 7 — La saisie et les refus",
+   "resume": "L’huissier Hareng dresse l’inventaire des meubles. Emma cherche de l’argent à Rouen ; Léon promet sans conviction. À Yonville, le notaire Guillaumin la reçoit en déjeunant et tente de monnayer son aide ; elle s’enfuit indignée. Deux voisines l’épient chez Binet, qui continue de tourner ses morceaux de bois et la repousse. Réfugiée chez la mère Rolet, elle espère encore l’arrivée de Léon. Il ne vient pas. Elle pense alors à Rodolphe.",
+   "citation": "Je suis à plaindre, mais pas à vendre !"
+  },
+  {
+   "titre": "Troisième partie, chapitre 8 — L’arsenic et l’agonie",
+   "resume": "Rodolphe s’attendrit, puis se glace quand Emma demande trois mille francs. Elle s’enfuit, hallucinée, obtient de Justin la clef du capharnaüm et mange l’arsenic. La souffrance monte lentement. Charles sanglote, Canivet se trompe, le grand docteur Larivière ne peut plus rien, et Homais l’invite à déjeuner. Bournisien donne l’extrême-onction. Emma se regarde dans un miroir, entend la chanson de l’Aveugle, rit et meurt.",
+   "citation": "Une convulsion la rabattit sur le matelas. Tous s’approchèrent. Elle n’existait plus."
+  },
+  {
+   "titre": "Troisième partie, chapitre 9 — La veillée funèbre",
+   "resume": "Charles veut trois cercueils, la robe de noces et un velours vert, à la surprise de ses voisins. Homais invente une erreur de cuisine pour cacher le suicide. La nuit, il veille le corps avec Bournisien ; les deux ennemis se querellent sur la prière et la confession, s’endorment face à face, puis trinquent ensemble. Charles soulève le voile et pousse un cri d’horreur. Au matin arrive le père Rouault, qui s’évanouit devant le drap noir.",
+   "citation": "Nous finirons par nous entendre !"
+  },
+  {
+   "titre": "Troisième partie, chapitre 10 — L’enterrement",
+   "resume": "Le père Rouault a galopé toute la nuit en refusant de comprendre la lettre trop prudente d’Homais. L’église, le cortège dans la campagne en fleurs, la fosse : Charles souffre au milieu d’une nature joyeuse. Hippolyte est venu avec sa belle jambe de bois. Lheureux aussi assiste à la cérémonie et plaint le mari. La nuit, Rodolphe et Léon dorment ; Charles veille, et le petit Justin pleure, à genoux sur la tombe.",
+   "citation": "Rodolphe, qui, pour se distraire, avait battu le bois toute la journée, dormait tranquillement dans son château ; et Léon, là-bas, dormait aussi."
+  },
+  {
+   "titre": "Troisième partie, chapitre 11 — La mort de Charles et le triomphe d’Homais",
+   "resume": "Les créanciers réclament, Félicité s’enfuit avec la garde-robe, Léon se marie. Charles imite les goûts d’Emma et se ruine. Il découvre enfin les lettres de Léon et le portrait de Rodolphe. Il croise ce dernier au marché et lui dit qu’il ne lui en veut plus. Le lendemain, Berthe le trouve mort dans le jardin. L’enfant finit dans une filature. Homais, qui a fait enfermer l’Aveugle et chassé trois médecins, obtient la décoration qu’il convoitait.",
+   "citation": "Il vient de recevoir la croix d’honneur."
+  }
+ ],
+ "personnages_intro": "Flaubert entoure Emma d’une petite société normande où chacun poursuit son intérêt. Aucun personnage n’est un modèle : même la victime a ses torts, même le mari dupé a sa grandeur.",
+ "personnages": [
+  {
+   "nom": "Emma Bovary",
+   "role": "fille du père Rouault, épouse de Charles, héroïne du roman",
+   "description": "Belle, intelligente, élevée au-dessus de sa condition chez les Ursulines, Emma a appris l’amour dans les romans. Elle attend de la vie qu’elle ressemble aux livres et confond « les sensualités du luxe avec les joies du cœur ». Le mariage, la maternité, la religion et deux liaisons la déçoivent tour à tour. Elle ment, dépense, néglige sa fille ; elle a aussi une énergie et une fierté que personne n’égale autour d’elle. Son désir d’être un homme libre dit l’étroitesse du sort des femmes. Flaubert la juge avec ironie sans jamais la réduire à une sotte : à sa mort, le ton change et la pitié l’emporte.",
+   "citation": "Pourquoi, mon Dieu ! me suis-je mariée ?",
+   "citation_source": "première partie, chapitre 7"
+  },
+  {
+   "nom": "Charles Bovary",
+   "role": "officier de santé, mari d’Emma",
+   "description": "Le roman commence et finit presque avec lui. Écolier moqué, étudiant médiocre, il obéit à sa mère, puis à sa première femme, puis à Emma. Il aime sans savoir le dire et croit rendre heureuse une épouse qui le méprise. Sa maladresse coûte une jambe à Hippolyte. Pourtant, son amour est le seul du livre qui ne calcule pas. Après la mort d’Emma, il devient romanesque à son tour, adopte ses goûts, pardonne à Rodolphe et meurt de chagrin. Le ridicule du début se change en douleur.",
+   "citation": "C’est la faute de la fatalité !",
+   "citation_source": "troisième partie, chapitre 11"
+  },
+  {
+   "nom": "Rodolphe Boulanger",
+   "role": "propriétaire de la Huchette, premier amant d’Emma",
+   "description": "À trente-quatre ans, il est « de tempérament brutal et d’intelligence perspicace ». Il repère en quelques minutes l’ennui d’Emma et bâtit un plan de séduction. Son langage est un répertoire : âmes sœurs, destin, solitude au clair de lune. Il aime d’abord la candeur de sa maîtresse, puis s’en fatigue. Sa lettre de rupture, arrosée d’une fausse larme, est un sommet d’hypocrisie. Il refuse plus tard l’argent qui aurait pu la sauver. Il incarne le cynisme tranquille, puisqu’il dort bien la nuit de l’enterrement.",
+   "citation": "Oh ! je l’aurai !",
+   "citation_source": "deuxième partie, chapitre 7"
+  },
+  {
+   "nom": "Léon Dupuis",
+   "role": "clerc de notaire, second amant d’Emma",
+   "description": "Blond, timide, cultivé à la manière d’un jeune provincial, il partage avec Emma les clichés romantiques. À Yonville, il l’adore de loin et part sans rien avouer. Paris l’enhardit : à Rouen, il sait la conduire jusqu’au fiacre. Mais il reste faible. Emma le domine, l’effraie et finit par le mépriser. Quand elle lui demande de l’argent, il promet et disparaît. Devenu notaire à Yvetot, il épouse une demoiselle Lebœuf : le poète est rentré dans le rang.",
+   "citation": "Il est si doux, parmi les désenchantements de la vie, de pouvoir se reporter en idée sur de nobles caractères",
+   "citation_source": "deuxième partie, chapitre 2"
+  },
+  {
+   "nom": "Homais",
+   "role": "pharmacien d’Yonville",
+   "description": "Homais parle, écrit, conseille, étale son savoir et son nom en lettres d’or. Il se réclame de Voltaire et du progrès, mais son courage s’arrête où commence son intérêt : il exerce la médecine sans diplôme, pousse Charles à opérer puis l’abandonne devant Canivet. Il offre un déjeuner fin pendant l’agonie d’Emma. Sa victoire finale, la croix d’honneur, consacre la bêtise satisfaite. Flaubert en fait le vrai vainqueur du roman et le symbole de la bourgeoisie contente d’elle-même.",
+   "citation": "Il faut marcher avec son siècle !",
+   "citation_source": "deuxième partie, chapitre 1"
+  },
+  {
+   "nom": "Lheureux",
+   "role": "marchand de nouveautés et usurier",
+   "description": "Gascon devenu normand, poli « jusqu’à l’obséquiosité », Lheureux vend des écharpes et prête de l’argent. Il tente Emma par petites touches, devine ses liaisons, fait signer des billets, les renouvelle avec commissions et pousse à la procuration. Il a déjà ruiné le cafetier Tellier. C’est lui, plus que les amants, qui conduit Emma à la mort. Il assiste à l’enterrement en déplorant la perte d’une si bonne personne. Son nom même est une ironie.",
+   "citation": "Ah ! je te tiens !",
+   "citation_source": "deuxième partie, chapitre 12"
+  },
+  {
+   "nom": "L’abbé Bournisien",
+   "role": "curé d’Yonville",
+   "description": "Robuste, brave homme, taché de graisse et de tabac, il a pour souci ses catéchumènes et les vaches de la paroisse. Quand Emma vient lui parler de son âme, il comprend digestion et lui recommande du thé. Flaubert ne dénonce pas un mauvais prêtre, mais un esprit sourd à toute souffrance qui n’est pas matérielle. Face à Homais, il forme un couple comique : leurs disputes se terminent par un repas partagé auprès du cercueil.",
+   "citation": "nous sommes nés pour souffrir, comme dit saint Paul",
+   "citation_source": "deuxième partie, chapitre 6"
+  },
+  {
+   "nom": "Berthe Bovary",
+   "role": "fille d’Emma et de Charles",
+   "description": "Sa mère attendait un garçon. Mise en nourrice, puis reprise, repoussée, embrassée par accès, Berthe subit les humeurs d’Emma. Sa chute contre la commode montre une violence maternelle aussitôt couverte par un mensonge. Après le suicide, elle vit pauvrement auprès d’un père qui recoud ses poupées. C’est elle qui le découvre mort. Son destin dans une filature de coton est la conséquence sociale du drame, donnée sans commentaire.",
+   "citation": "Papa, viens donc !",
+   "citation_source": "troisième partie, chapitre 11"
+  },
+  {
+   "nom": "Le père Rouault",
+   "role": "fermier des Bertaux, père d’Emma",
+   "description": "Fermier aisé en apparence, plus doué pour le commerce que pour la terre, il laisse partir une fille trop instruite pour la ferme. Il est l’un des rares êtres tendres du livre : il se souvient de ses noces, envoie chaque année une dinde, plante un prunier pour sa petite-fille. Sa lettre pleine de fautes émeut Emma. À l’enterrement, sa douleur est sans phrases. Il finit paralysé et ne peut recueillir Berthe.",
+   "citation": "Ah ! c’est la fin pour moi, voyez-vous !",
+   "citation_source": "troisième partie, chapitre 10"
+  },
+  {
+   "nom": "Madame Bovary mère",
+   "role": "mère de Charles",
+   "description": "Mal mariée à un homme dépensier, elle a reporté sur son fils toutes ses ambitions. Elle choisit son métier, son poste, sa première épouse. Emma lui vole sa place, et la guerre entre les deux femmes traverse le roman. Elle voit juste sur les dépenses, mais accuse les romans de tout le mal. Après la mort d’Emma, elle espère reprendre Charles, puis se brouille avec lui pour un châle. Elle recueille Berthe et meurt la même année.",
+   "citation": "quelqu’un qui n’a pas de religion finit toujours par tourner mal",
+   "citation_source": "deuxième partie, chapitre 7"
+  },
+  {
+   "nom": "M. Bovary père",
+   "role": "père de Charles, ancien aide-chirurgien-major",
+   "description": "Bel homme hâbleur, il a épousé une dot, mangé l’argent, échoué dans la fabrique puis dans la culture. Il traite sa femme avec mépris et veut élever son fils à la spartiate. Lors du baptême de Berthe, il verse du champagne sur la tête de l’enfant, au grand scandale du curé. Sa mort soudaine, au début de la troisième partie, fournit un petit héritage que Lheureux et Emma se hâtent d’entamer.",
+   "citation": "avec du toupet, un homme réussit toujours dans le monde",
+   "citation_source": "première partie, chapitre 1"
+  },
+  {
+   "nom": "Justin",
+   "role": "élève en pharmacie, parent pauvre d’Homais",
+   "description": "Cet adolescent recueilli par charité sert de domestique au pharmacien. Il cire les bottines d’Emma, la regarde se coiffer, porte ses lettres à Rodolphe. Son amour, qu’elle ne remarque pas, est l’un des plus purs du roman. C’est pourtant lui qui l’éclaire jusqu’à l’arsenic. Il ne l’avoue pas, mais laisse tomber une pile d’assiettes quand on cherche l’origine du poison. La nuit de l’enterrement, il pleure seul sur la fosse.",
+   "citation": "Est-ce que c’est une dame comme Madame ?",
+   "citation_source": "deuxième partie, chapitre 12"
+  },
+  {
+   "nom": "Félicité",
+   "role": "bonne des Bovary",
+   "description": "Orpheline engagée à quatorze ans pour remplacer Nastasie, Félicité est façonnée par Emma, qui veut en faire une femme de chambre stylée. Elle grandit dans la maison, vole un peu de sucre, reçoit un amoureux, connaît les secrets de sa maîtresse. Elle la veille et la pleure sincèrement. Quelques semaines plus tard, elle s’enfuit avec Théodore en emportant les robes. Flaubert laisse coexister les deux vérités.",
+   "citation": "Ah ! ma pauvre maîtresse ! ma pauvre maîtresse !",
+   "citation_source": "troisième partie, chapitre 9"
+  },
+  {
+   "nom": "Héloïse Dubuc",
+   "role": "première femme de Charles",
+   "description": "Veuve d’un huissier de Dieppe, âgée de quarante-cinq ans, elle passe pour riche. Maigre, plaintive, jalouse, elle ouvre les lettres de son mari et écoute aux portes. Elle devine avant Charles qu’il aime la demoiselle des Bertaux. La fuite de son notaire révèle qu’elle a menti sur sa fortune ; la dispute la tue en huit jours. Son bouquet de mariée, resté dans la chambre, accueille Emma comme un présage."
+  },
+  {
+   "nom": "Hippolyte",
+   "role": "garçon d’écurie du Lion d’or",
+   "description": "Hippolyte Tautain boite, mais court et travaille mieux que d’autres. Convaincu par Homais, il se laisse opérer gratuitement. La gangrène le conduit à l’amputation. Il représente les humbles sur lesquels on essaie le progrès sans les écouter. Le bruit de son pilon sur les pavés poursuit Charles comme un remords. À l’enterrement d’Emma, il vient avec la belle jambe qu’elle lui avait offerte.",
+   "citation": "Quand est-ce que je serai guéri ?",
+   "citation_source": "deuxième partie, chapitre 11"
+  },
+  {
+   "nom": "Binet",
+   "role": "percepteur et capitaine des pompiers",
+   "description": "Ancien carabinier, ponctuel et muet, Binet dîne à heure fixe et passe ses loisirs à tourner des ronds de serviette dont personne n’a besoin. Le ronflement de son tour accompagne les moments graves, notamment la tentation du suicide au grenier. Il surprend Emma au petit matin et l’inquiète. Lorsqu’elle le supplie, à la fin, il recule, effaré. Il figure l’existence mécanique, satisfaite de son inutilité.",
+   "citation": "Moi, à votre place, j’aurais un tour !",
+   "citation_source": "deuxième partie, chapitre 6"
+  },
+  {
+   "nom": "L’Aveugle",
+   "role": "mendiant de la côte du Bois-Guillaume",
+   "description": "Ce misérable défiguré court après la diligence en chantant une chanson galante. Emma le croise au retour de ses jeudis et en reste glacée. Homais lui promet une pommade qui le guérira. Il réapparaît sous la fenêtre au moment exact de l’agonie, et sa voix provoque le dernier rire d’Emma. On peut voir en lui la mort, la misère ou le destin. Homais, qu’il gêne, finit par le faire enfermer à vie dans un hospice."
+  },
+  {
+   "nom": "Le docteur Larivière et Canivet",
+   "role": "médecins appelés au chevet d’Emma",
+   "description": "Canivet, docteur à Neufchâtel, sûr de lui et brutal, ampute Hippolyte puis se trompe de remède pour Emma. Larivière, maître de Charles et grand chirurgien, est l’une des rares figures admirables du livre : savant, généreux, sans vanité, il pleure devant la mourante. Il ne peut rien, et s’en va. Sa présence fait ressortir la médiocrité des autres et montre que le roman n’attaque pas la science, mais ses imitateurs.",
+   "citation": "Il n’y a plus rien à faire.",
+   "citation_source": "troisième partie, chapitre 8, Larivière"
+  },
+  {
+   "nom": "Catherine Leroux",
+   "role": "vieille servante de ferme récompensée aux comices",
+   "description": "Elle ne paraît que dans une page, au milieu des discours. Cinquante-quatre ans de travail lui valent une médaille de vingt-cinq francs. Ses mains déformées parlent à sa place. Effrayée par les messieurs en habit, elle promet l’argent au curé pour des messes. Flaubert suspend un instant l’ironie : devant elle, l’éloquence officielle et les phrases de Rodolphe sonnent creux.",
+   "citation": "Je la donnerai au curé de chez nous, pour qu’il me dise des messes.",
+   "citation_source": "deuxième partie, chapitre 8"
+  },
+  {
+   "nom": "Maître Guillaumin",
+   "role": "notaire d’Yonville, patron de Léon",
+   "description": "Il possède la plus belle maison du bourg et affecte un genre anglais. Il connaît les affaires de Lheureux, avec lequel il est lié. Quand Emma vient l’implorer, il continue son déjeuner, puis lui fait des avances. Elle le quitte avec mépris. Le personnage montre que la respectabilité couvre le même calcul que l’usure : l’argent se paie, et la détresse d’une femme devient une occasion."
+  },
+  {
+   "nom": "Madame Lefrançois",
+   "role": "aubergiste du Lion d’or",
+   "description": "Veuve énergique, elle nourrit une bonne partie du village et craint la concurrence du café de Tellier. Elle a du bon sens : elle défend son curé, se moque des prétentions agricoles d’Homais, soigne Hippolyte à coups de bouillon et de gigot. Elle aide à habiller la morte. À la fin, Charles lui rend visite pour parler d’Emma, mais elle n’écoute qu’à demi, prise par ses propres soucis.",
+   "citation": "Quelle bêtise ! quelle bêtise avec leur baraque de toile !",
+   "citation_source": "deuxième partie, chapitre 8"
+  },
+  {
+   "nom": "Le Vicomte",
+   "role": "danseur du bal de la Vaubyessard",
+   "description": "Il n’a pas de nom et ne prononce aucune réplique. Une valse suffit pour qu’il devienne l’image de l’homme idéal. Emma lui attribue le porte-cigares trouvé sur la route et le mêle à ses lectures. Son parfum de vanille et de citron lui revient aux comices, près de Rodolphe. Il prouve que le désir d’Emma vise moins une personne qu’un décor."
+  }
+ ],
+ "explications": [
+  {
+   "slug": "incipit-casquette",
+   "titre": "L’incipit : la casquette de Charles Bovary (I, 1)",
+   "extrait": "Nous étions à l’Étude, quand le Proviseur entra, suivi d’un nouveau habillé en bourgeois et d’un garçon de classe qui portait un grand pupitre.\nCeux qui dormaient se réveillèrent, et chacun se leva comme surpris dans son travail.\nLe Proviseur nous fit signe de nous rasseoir ; puis, se tournant vers le maître d’études :\n— Monsieur Roger, lui dit-il à demi-voix, voici un élève que je vous recommande, il entre en cinquième.\nSi son travail et sa conduite sont méritoires, il passera dans les grands, où l’appelle son âge.\nResté dans l’angle, derrière la porte, si bien qu’on l’apercevait à peine, le nouveau était un gars de la campagne, d’une quinzaine d’années environ, et plus haut de taille qu’aucun de nous tous.\nIl avait les cheveux coupés droit sur le front, comme un chantre de village, l’air raisonnable et fort embarrassé.\nQuoiqu’il ne fût pas large des épaules, son habit-veste de drap vert à boutons noirs devait le gêner aux entournures et laissait voir, par la fente des parements, des poignets rouges habitués à être nus.\nSes jambes, en bas bleus, sortaient d’un pantalon jaunâtre très tiré par les bretelles.\nIl était chaussé de souliers forts, mal cirés, garnis de clous.\nOn commença la récitation des leçons.\nIl les écouta de toutes ses oreilles, attentif comme au sermon, n’osant même croiser les cuisses, ni s’appuyer sur le coude, et, à deux heures, quand la cloche sonna, le maître d’études fut obligé de l’avertir, pour qu’il se mît avec nous dans les rangs.\nNous avions l’habitude, en entrant en classe, de jeter nos casquettes par terre, afin d’avoir ensuite nos mains plus libres ; il fallait, dès le seuil de la porte, les lancer sous le banc, de façon à frapper contre la muraille en faisant beaucoup de poussière ; c’était là le genre.\nMais, soit qu’il n’eût pas remarqué cette manœuvre ou qu’il n’eut osé s’y soumettre, la prière était finie que le nouveau tenait encore sa casquette sur ses deux genoux.\nC’était une de ces coiffures d’ordre composite, où l’on retrouve les éléments du bonnet à poil, du chapska, du chapeau rond, de la casquette de loutre et du bonnet de coton, une de ces pauvres choses, enfin, dont la laideur muette a des profondeurs d’expression comme le visage d’un imbécile.\nOvoïde et renflée de baleines, elle commençait par trois boudins circulaires ; puis s’alternaient, séparés par une bande rouge, des losanges de velours et de poils de lapin ; venait ensuite une façon de sac qui se terminait par un polygone cartonné, couvert d’une broderie en soutache compliquée, et d’où pendait, au bout d’un long cordon trop mince, un petit croisillon de fils d’or, en manière de gland.\nElle était neuve ; la visière brillait.\n— Levez-vous, dit le professeur.\nIl se leva ; sa casquette tomba.\nToute la classe se mit à rire.\nIl se baissa pour la reprendre.\nUn voisin la fit tomber d’un coup de coude, il la ramassa encore une fois.\n— Débarrassez-vous donc de votre casque, dit le professeur, qui était un homme d’esprit.",
+   "situation": "Ce sont les premières lignes du roman. Le lecteur connaît le titre, mais il rencontre d’abord un collégien sans nom. L’extrait va de l’entrée du nouvel élève à la première moquerie du professeur, en passant par la description de sa casquette. Le nom de Charles Bovary n’est pas encore prononcé.",
+   "problematique": "Comment cette entrée en classe, racontée par un groupe moqueur, fait-elle d’un objet ridicule le portrait et le destin d’un personnage ?",
+   "mouvements": [
+    {
+     "titre": "L’entrée d’un intrus",
+     "lignes": "l. 1 à 5",
+     "analyse": [
+      "Le premier mot, « Nous », surprend. Le narrateur est un ancien élève, fondu dans un groupe dont on ne saura rien. Ce « nous » crée une complicité entre la classe et le lecteur, aux dépens de celui qui entre. Il disparaîtra au cours du chapitre, comme un témoin qui se retire. L’imparfait « étions » pose une situation stable, que rompt le passé simple « entra ».",
+      "Le personnage n’a pas de nom : il est « un nouveau », mot en italique dans beaucoup d’éditions, simple étiquette scolaire. Dans la phrase, il vient après le Proviseur et avant « un garçon de classe qui portait un grand pupitre ». Il est donc pris entre une autorité et un meuble. Le participe « habillé en bourgeois » signale déjà un vêtement qui n’est pas le bon. Autour de lui, l’ironie touche aussi l’institution : à l’étude, on dort, et chacun se lève « comme surpris dans son travail » (l. 2). La comparaison dénonce la comédie collective.",
+      "Les paroles du Proviseur (l. 4) achèvent le portrait administratif. Charles entre en cinquième alors que son âge l’appelle « dans les grands ». Le retard est dit avec bienveillance, mais devant tous. L’hypothèse « Si son travail et sa conduite sont méritoires » annonce une vie de bonne volonté sans éclat. Avant d’avoir parlé, le garçon est déjà classé."
+     ]
+    },
+    {
+     "titre": "Un corps trop grand, une tenue trop petite",
+     "lignes": "l. 6 à 12",
+     "analyse": [
+      "Le portrait commence par un effacement : « Resté dans l’angle, derrière la porte », le nouveau s’aperçoit « à peine ». Or il est « plus haut de taille qu’aucun de nous tous ». Le contraste entre la taille et la gêne est comique. Flaubert suit ensuite un ordre descendant, des cheveux aux souliers, comme si le regard des élèves inspectait la victime. La comparaison avec « un chantre de village » le renvoie à la campagne et à l’église.",
+      "Tout ce qu’il porte le dénonce. L’habit-veste le serre, le pantalon est « très tiré par les bretelles », les souliers sont « mal cirés, garnis de clous ». Les couleurs jurent : vert, noir, rouge, bleu, jaunâtre. Les poignets « habitués à être nus » (l. 8) évoquent le travail des champs. Le verbe « devait » introduit une supposition du narrateur, qui reste à l’extérieur : personne ne demande au garçon ce qu’il éprouve.",
+      "Son attitude confirme le portrait. Il écoute « de toutes ses oreilles, attentif comme au sermon ». L’expression est élogieuse et moqueuse à la fois : il est sérieux, mais il ignore les usages. La double négation « n’osant même croiser les cuisses, ni s’appuyer sur le coude » fait de lui un corps empêché. Quand la cloche sonne, il faut l’avertir. Charles attendra toujours qu’on lui dise quoi faire : sa mère, sa première femme, Homais et Emma s’en chargeront."
+     ]
+    },
+    {
+     "titre": "La casquette, chef-d’œuvre de laideur",
+     "lignes": "l. 13 à 23",
+     "analyse": [
+      "Un rite sépare les initiés des autres : lancer sa casquette sous le banc. « C’était là le genre », conclut le narrateur avec le mot des collégiens. Charles garde la sienne « sur ses deux genoux ». L’objet, tenu comme un trésor, attire alors toute l’attention. Le narrateur propose deux explications, l’ignorance ou la peur, sans trancher.",
+      "La description (l. 15) relève du morceau de bravoure. Le terme « composite » appartient à l’architecture et ennoblit un couvre-chef raté. L’énumération, « du bonnet à poil, du chapska, du chapeau rond », mêle le soldat, le bourgeois et le paysan : la casquette veut tout être et n’est rien. Puis le narrateur l’ausculte avec des connecteurs de démonstration, « commençait par », « puis », « venait ensuite ». Les mots techniques, « polygone cartonné », « soutache », rendent l’objet impossible à imaginer. Plus on décrit, moins on voit.",
+      "La phrase centrale donne la clef. La casquette est « une de ces pauvres choses » dont « la laideur muette a des profondeurs d’expression comme le visage d’un imbécile ». L’objet prend un visage, et ce visage est celui de Charles. Le mot est cruel, mais l’adjectif « pauvres » et le nom « profondeurs » y mêlent de la pitié. Le roman tiendra cette double note jusqu’à la mort du mari. La chute, « Elle était neuve ; la visière brillait », est très brève : cette horreur a coûté de l’argent et on en était fier.",
+      "La scène devient ensuite mécanique. « Il se leva ; sa casquette tomba » (l. 19) : deux propositions juxtaposées, sans lien logique, imitent un gag. Un voisin insiste, Charles ramasse, la classe rit. Le professeur ajoute son mot, « casque », et le narrateur commente : c’était « un homme d’esprit ». La formule est une antiphrase. L’adulte se joint à la meute, et la bêtise n’est plus du côté de celui dont on se moque."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la proposition subordonnée dans « Quoiqu’il ne fût pas large des épaules, son habit-veste de drap vert à boutons noirs devait le gêner aux entournures » (l. 8).",
+    "Réponse : « Quoiqu’il ne fût pas large des épaules » est une proposition subordonnée conjonctive circonstancielle de concession, introduite par la conjonction « quoique ». Elle est placée en tête et dépend du verbe « devait ». Elle énonce un fait qui aurait dû empêcher l’autre : des épaules étroites devraient être à l’aise. Le verbe est au subjonctif, obligatoire après « quoique », et à l’imparfait par concordance avec le récit au passé. On peut la remplacer par une proposition coordonnée avec « mais ». L’effet est comique : même sur un corps mince, l’habit trouve le moyen d’être trop petit."
+   ],
+   "conclusion": [
+    "L’incipit déroute : l’héroïne manque et le premier Bovary est un garçon dont on rit. Flaubert installe ainsi sa méthode. Un objet décrit avec une précision excessive remplace l’analyse psychologique, et l’ironie frappe les rieurs autant que la victime. La maladresse, la soumission et la solitude de Charles sont déjà là."
+   ],
+   "ouverture": [
+    "À la fin du roman, Charles est de nouveau seul et silencieux, tenant dans ses mains non plus une casquette, mais une mèche de cheveux d’Emma. Les deux scènes encadrent le livre. On peut aussi comparer cette page avec la description de la pension Vauquer dans Le Père Goriot de Balzac : chez les deux romanciers, les choses parlent pour les êtres, mais Balzac explique ce que Flaubert laisse deviner."
+   ]
+  },
+  {
+   "slug": "ennui-tostes",
+   "titre": "L’ennui d’Emma à Tostes (I, 9)",
+   "extrait": "Au fond de son âme, cependant, elle attendait un événement.\nComme les matelots en détresse, elle promenait sur la solitude de sa vie des yeux désespérés, cherchant au loin quelque voile blanche dans les brumes de l’horizon.\nElle ne savait pas quel serait ce hasard, le vent qui le pousserait jusqu’à elle, vers quel rivage il la mènerait, s’il était chaloupe ou vaisseau à trois ponts, chargé d’angoisses ou plein de félicités jusqu’aux sabords.\nMais, chaque matin, à son réveil, elle l’espérait pour la journée, et elle écoutait tous les bruits, se levait en sursaut, s’étonnait qu’il ne vînt pas ; puis, au coucher du soleil, toujours plus triste, désirait être au lendemain.\nLe printemps reparut.\nElle eut des étouffements aux premières chaleurs, quand les poiriers fleurirent.\nDès le commencement de juillet, elle compta sur ses doigts combien de semaines lui restaient pour arriver au mois d’octobre, pensant que le marquis d’Andervilliers, peut-être, donnerait encore un bal à la Vaubyessard.\nMais tout septembre s’écoula sans lettres ni visites.\nAprès l’ennui de cette déception, son cœur de nouveau resta vide, et alors la série des mêmes journées recommença.\nElles allaient donc maintenant se suivre ainsi à la file, toujours pareilles, innombrables, et n’apportant rien !\nLes autres existences, si plates qu’elles fussent, avaient du moins la chance d’un événement.\nUne aventure amenait parfois des péripéties à l’infini, et le décor changeait.\nMais, pour elle, rien n’arrivait, Dieu l’avait voulu !\nL’avenir était un corridor tout noir, et qui avait au fond sa porte bien fermée.\nElle abandonna la musique.\nPourquoi jouer ? qui l’entendrait ?\nPuisqu’elle ne pourrait jamais, en robe de velours à manches courtes, sur un piano d’Érard, dans un concert, battant de ses doigts légers les touches d’ivoire, sentir, comme une brise, circuler autour d’elle un murmure d’extase, ce n’était pas la peine de s’ennuyer à étudier.\nElle laissa dans l’armoire ses cartons à dessin et la tapisserie.\nÀ quoi bon ? à quoi bon ?\nLa couture l’irritait.\n— J’ai tout lu, se disait-elle.\nEt elle restait à faire rougir les pincettes, ou regardant la pluie tomber.",
+   "situation": "Emma est mariée et vit à Tostes. Le bal de la Vaubyessard, à l’automne précédent, lui a laissé le regret d’une autre existence. Cet extrait du dernier chapitre de la première partie montre d’abord son attente, puis la déception d’une année sans nouvelle invitation, enfin l’abandon de ses occupations.",
+   "problematique": "Comment Flaubert rend-il sensible un ennui où, par définition, il ne se passe rien ?",
+   "mouvements": [
+    {
+     "titre": "L’attente d’un événement",
+     "lignes": "l. 1 à 4",
+     "analyse": [
+      "La première phrase tient en peu de mots : « elle attendait un événement ». L’article indéfini dit tout. Emma ne sait pas quoi, seulement que quelque chose doit arriver. L’imparfait étire cette attente, et « cependant » l’oppose à la vie tranquille que son mari croit partagée. Le complément « Au fond de son âme » place le drame à l’intérieur, là où Charles ne regarde pas.",
+      "Une image maritime se développe alors. Emma est comparée aux « matelots en détresse » (l. 2) et promène ses yeux « sur la solitude de sa vie ». La métaphore transforme la plaine normande en océan. La « voile blanche dans les brumes de l’horizon » vient tout droit des gravures romantiques. Flaubert est donc sérieux et ironique : la souffrance est réelle, mais elle emprunte des images toutes faites.",
+      "La phrase suivante épuise les possibles. Les interrogations indirectes s’enchaînent, « quel serait ce hasard », « vers quel rivage », « chaloupe ou vaisseau à trois ponts ». L’alternative finale, « chargé d’angoisses ou plein de félicités », montre qu’Emma accepterait même le malheur, pourvu qu’il soit intense. Puis le rythme redescend vers le quotidien (l. 4). « Chaque matin », « tous les bruits », « toujours plus triste » : l’espoir recommence et retombe comme une horloge."
+     ]
+    },
+    {
+     "titre": "L’année vide",
+     "lignes": "l. 5 à 14",
+     "analyse": [
+      "Les saisons remplacent les événements. « Le printemps reparut » : le préfixe du verbe marque la répétition. Emma souffre d’« étouffements », et son corps dit ce qu’elle tait. Elle compte « sur ses doigts » les semaines qui la séparent d’octobre, avec l’espoir naïf que le bal soit annuel. Le « peut-être » glissé au milieu de la phrase fragilise l’attente. La réponse tombe en une ligne : « tout septembre s’écoula sans lettres ni visites » (l. 8).",
+      "Vient alors le discours indirect libre. « Elles allaient donc maintenant se suivre ainsi à la file, toujours pareilles, innombrables, et n’apportant rien ! » Aucun verbe de pensée n’introduit la phrase, mais l’exclamation et le « donc » sont d’Emma. Le narrateur garde la troisième personne et l’imparfait. Le lecteur entend sa plainte sans savoir s’il faut la partager ou en sourire. C’est la signature du style de Flaubert.",
+      "Emma se compare aux autres, dont les vies sont « si plates » mais gardent « la chance d’un événement ». « Dieu l’avait voulu ! » : elle se donne une malchance exceptionnelle, donc presque flatteuse. La métaphore qui clôt le passage renverse celle du début. À l’horizon ouvert de la mer succède « un corridor tout noir », avec « au fond sa porte bien fermée » (l. 14). L’espace s’est refermé. L’adverbe « bien », familier, donne à l’image une netteté désespérante."
+     ]
+    },
+    {
+     "titre": "Le renoncement",
+     "lignes": "l. 15 à 22",
+     "analyse": [
+      "La troisième étape est celle des abandons. Phrase courte, passé simple : « Elle abandonna la musique. » Les questions qui suivent, « Pourquoi jouer ? qui l’entendrait ? », sont encore au discours indirect libre. Elles révèlent un malentendu. Emma n’aime pas la musique, elle aime être admirée en jouant.",
+      "La longue phrase conditionnelle le confirme (l. 17). Elle décrit d’abord le costume, « robe de velours à manches courtes », puis la marque du piano, puis les doigts, enfin le « murmure d’extase » du public. Le son n’est jamais évoqué. La chute, « ce n’était pas la peine de s’ennuyer à étudier », est d’une platitude comique après tant de rêve. Le verbe « s’ennuyer » rappelle le thème de la page.",
+      "Les activités disparaissent une à une : dessin, tapisserie, couture. Le refrain « À quoi bon ? à quoi bon ? » (l. 19) remplace tout raisonnement. Puis Emma prononce sa seule parole au discours direct : « J’ai tout lu ». La phrase est fausse et pathétique. Elle avoue que la lecture était sa seule porte de sortie, et que cette porte se ferme aussi. Il ne reste que des gestes sans but, « faire rougir les pincettes » et regarder tomber la pluie. L’imparfait final ne conclut rien : la scène pourrait durer toujours."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : quelle est la nature et la fonction des propositions dépendant de « savait » dans la phrase « Elle ne savait pas quel serait ce hasard, le vent qui le pousserait jusqu’à elle, vers quel rivage il la mènerait, s’il était chaloupe ou vaisseau à trois ponts » (l. 3) ?",
+    "Réponse : ce sont des propositions subordonnées interrogatives indirectes, compléments d’objet direct du verbe « savait ». Les deux premières sont partielles : « quel serait ce hasard » est introduite par un déterminant interrogatif attribut, « vers quel rivage il la mènerait » par un groupe interrogatif. La dernière est totale, introduite par « si », et propose une alternative avec « ou ». Le point d’interrogation disparaît et le pronom sujet « il » n’est plus placé après le verbe. Les conditionnels expriment le futur vu du passé. Cette série de questions sans réponse mime une rêverie qui cherche un objet."
+   ],
+   "conclusion": [
+    "Flaubert raconte l’absence d’événement par le rythme. L’attente s’élève, la déception revient, puis les gestes s’arrêtent. Les images passent de l’océan au couloir, et le discours indirect libre fait entendre une plainte à la fois touchante et empruntée aux livres. L’ennui n’est plus une humeur, c’est la forme même du temps."
+   ],
+   "ouverture": [
+    "Ce passage éclaire toute la suite : Rodolphe sera l’événement attendu, et il lui suffira de se présenter. On peut le rapprocher des poèmes de Baudelaire intitulés Spleen, dans Les Fleurs du mal, parus la même année 1857. Chez le poète aussi, l’horizon se ferme comme un couvercle et le temps s’alourdit. Baudelaire parle à la première personne ; Flaubert garde la distance du récit."
+   ]
+  },
+  {
+   "slug": "comices-agricoles",
+   "titre": "Les comices agricoles : la déclaration de Rodolphe (II, 8)",
+   "extrait": "— Ainsi, nous, disait-il, pourquoi nous sommes-nous connus ? quel hasard l’a voulu ?\nC’est qu’à travers l’éloignement, sans doute, comme deux fleuves qui coulent pour se rejoindre, nos pentes particulières nous avaient poussés l’un vers l’autre.\nEt il saisit sa main ; elle ne la retira pas.\n« Ensemble de bonnes cultures ! » cria le président.\n— Tantôt, par exemple, quand je suis venu chez vous…\n« À M. Bizet, de Quincampoix. »\n— Savais-je que je vous accompagnerais ?\n« Soixante et dix francs ! »\n— Cent fois même j’ai voulu partir, et je vous ai suivie, je suis resté.\n« Fumiers. »\n— Comme je resterais ce soir, demain, les autres jours, toute ma vie !\n« À M. Caron, d’Argueil, une médaille d’or ! »\n— Car jamais je n’ai trouvé dans la société de personne un charme aussi complet.\n« À M. Bain, de Givry-Saint-Martin ! »\n— Aussi, moi, j’emporterai votre souvenir.\n« Pour un bélier mérinos… »\n— Mais vous m’oublierez, j’aurai passé comme une ombre.\n« À M. Belot, de Notre-Dame… »\n— Oh ! non, n’est-ce pas, je serai quelque chose dans votre pensée, dans votre vie ?\n« Race porcine, prix ex aequo : à MM. Lehérissé et Cullembourg ; soixante francs ! »\nRodolphe lui serrait la main, et il la sentait toute chaude et frémissante comme une tourterelle captive qui veut reprendre sa volée ; mais, soit qu’elle essayât de la dégager ou bien qu’elle répondît à cette pression, elle fit un mouvement des doigts ; il s’écria :\n— Oh ! merci !\nVous ne me repoussez pas !\nVous êtes bonne ! vous comprenez que je suis à vous !\nLaissez que je vous voie, que je vous contemple !\nUn coup de vent qui arriva par les fenêtres fronça le tapis de la table, et, sur la Place, en bas, tous les grands bonnets des paysannes se soulevèrent, comme des ailes de papillons blancs qui s’agitent.\n« Emploi de tourteaux de graines oléagineuses », continua le président.\nIl se hâtait :\n« Engrais flamand, — culture du lin, — drainage, — baux à longs termes, — services de domestiques. »\nRodolphe ne parlait plus.\nIls se regardaient.\nUn désir suprême faisait frissonner leurs lèvres sèches ; et mollement, sans effort, leurs doigts se confondirent.",
+   "situation": "Rodolphe a entraîné Emma au premier étage de la mairie, dans la salle des délibérations. Par la fenêtre, ils dominent la place où se tiennent les comices. Le conseiller Lieuvain a fini son discours et le président du jury proclame maintenant les prix. L’extrait fait alterner cette distribution et la déclaration de Rodolphe.",
+   "problematique": "Comment le montage de deux discours simultanés ruine-t-il la déclaration d’amour au moment même où elle réussit ?",
+   "mouvements": [
+    {
+     "titre": "Le grand air du destin",
+     "lignes": "l. 1 à 3",
+     "analyse": [
+      "Rodolphe commence par une question sur l’origine : « pourquoi nous sommes-nous connus ? » Il parle d’eux comme d’un couple déjà formé. Le pronom « nous », répété, crée la relation qu’il prétend constater. La seconde question, « quel hasard l’a voulu ? », personnifie le hasard et prépare l’idée de fatalité. Le séducteur supprime ainsi la responsabilité : si le destin décide, Emma n’a rien à se reprocher.",
+      "L’image des « deux fleuves qui coulent pour se rejoindre » (l. 2) est un cliché. Elle a la douceur attendue, avec son rythme ample. Mais le mot « pentes » trahit l’orateur : on descend une pente, on y glisse. Le « sans doute » sent l’improvisation. Emma, elle, reconnaît le langage de ses romans et se laisse porter.",
+      "Le geste suit la phrase. « Et il saisit sa main ; elle ne la retira pas. » Un peu plus tôt, elle avait retiré la sienne : le lecteur mesure le progrès. Le point-virgule sépare l’attaque et le consentement. La négation est plus forte qu’un accord, car Emma cède en ne faisant rien. C’est à cet instant qu’éclate la voix du président, « Ensemble de bonnes cultures ! ». Le mot « ensemble » tombe comme un commentaire grotesque sur le couple."
+     ]
+    },
+    {
+     "titre": "Le duo de l’amour et du fumier",
+     "lignes": "l. 4 à 20",
+     "analyse": [
+      "Flaubert alterne alors une réplique et un prix, sans verbe de parole et sans transition. Le procédé, proche du montage au cinéma, laisse le lecteur faire le lien. Le rythme s’accélère, et chaque phrase de Rodolphe reçoit sa réponse. À « Cent fois même j’ai voulu partir, et je vous ai suivie, je suis resté » répond le seul mot « Fumiers » (l. 10). Aucun commentaire du narrateur n’est nécessaire. L’amour éternel tombe dans l’étable.",
+      "Les rapprochements ont chacun leur sens. « Savais-je que je vous accompagnerais ? » est suivi de « Soixante et dix francs ! » (l. 8) : le sentiment a un prix. La promesse « toute ma vie ! » reçoit « une médaille d’or », comme si l’éloquence du séducteur était elle aussi primée. Le « charme aussi complet » qu’il n’a « jamais » trouvé ailleurs côtoie les lauréats. Le bélier mérinos survient juste après l’évocation du souvenir et avant la plainte « j’aurai passé comme une ombre ».",
+      "Les deux langages se ressemblent plus qu’ils ne s’opposent. Tous deux sont faits de formules, tous deux classent et récompensent. Rodolphe accumule les hyperboles : « Cent fois », « toute ma vie », « jamais », « personne ». Il ment avec les mots usés de la passion, comme le conseiller mentait avec ceux du patriotisme. La dernière question, « je serai quelque chose dans votre pensée, dans votre vie ? », obtient pour réplique la « Race porcine » (l. 20). L’ironie est à son comble : le lecteur entend, Emma n’entend pas."
+     ]
+    },
+    {
+     "titre": "La victoire du corps",
+     "lignes": "l. 21 à 32",
+     "analyse": [
+      "Le récit reprend et l’attention passe aux mains. Celle d’Emma est « toute chaude et frémissante comme une tourterelle captive qui veut reprendre sa volée » (l. 21). La comparaison est vue par Rodolphe, qui est chasseur. Elle évoque aussi les gravures sentimentales que la jeune fille admirait au couvent. L’alternative « soit qu’elle essayât de la dégager ou bien qu’elle répondît » maintient le doute : le narrateur refuse de dire ce qu’elle veut.",
+      "Rodolphe, lui, interprète aussitôt : « Oh ! merci ! Vous ne me repoussez pas ! » Les exclamations se bousculent et l’impératif prend la forme d’une prière, « Laissez que je vous voie ». Il transforme un mouvement ambigu en aveu. Un coup de vent soulève alors les bonnets des paysannes « comme des ailes de papillons blancs » (l. 26). La poésie du passage est là, dans un détail que les deux amants ne regardent pas.",
+      "Le président se hâte, et ses rubriques se réduisent à des groupes nominaux séparés par des tirets (l. 29). En haut, le silence se fait : « Rodolphe ne parlait plus. » Les mots ont fini leur travail. Le désir est nommé sans détour, « suprême », et se lit sur des « lèvres sèches ». La dernière phrase glisse, avec ses deux adverbes et ses virgules, « mollement, sans effort, leurs doigts se confondirent ». Le verbe pronominal efface le responsable. Flaubert reconnaît la force du trouble, juste après avoir détruit le discours qui l’a produit."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez l’interrogation dans la phrase « Savais-je que je vous accompagnerais ? » (l. 7).",
+    "Réponse : c’est une interrogation directe et totale, à laquelle on pourrait répondre par oui ou non. Elle est marquée par l’inversion du sujet, « Savais-je », et par le point d’interrogation, dans un registre soutenu. Le verbe a pour complément une proposition subordonnée conjonctive, « que je vous accompagnerais », dont le conditionnel exprime un futur dans le passé. L’interrogation est rhétorique : Rodolphe n’attend pas de réponse, il affirme qu’il ne savait pas. La tournure lui permet de feindre la surprise et de présenter comme un hasard une rencontre qu’il avait calculée au chapitre précédent."
+   ],
+   "conclusion": [
+    "La scène réussit deux choses contraires. Elle montre une séduction efficace et détruit chacun des mots qui la servent. Le montage met à égalité la rhétorique amoureuse et la rhétorique officielle. Le lecteur rit, tout en voyant une femme se perdre parce qu’elle a cru aux phrases."
+   ],
+   "ouverture": [
+    "Juste après, l’arrivée de Catherine Leroux, presque muette et usée par cinquante-quatre ans de travail, oppose une vérité silencieuse à tous ces discours. On peut comparer Rodolphe au Valmont des Liaisons dangereuses de Laclos (1782) : lui aussi séduit par un langage appris. Mais Valmont est un virtuose, tandis que Rodolphe se contente de lieux communs, et cela suffit."
+   ]
+  },
+  {
+   "slug": "mort-emma",
+   "titre": "La mort d’Emma (III, 8)",
+   "extrait": "En effet, elle regarda tout autour d’elle, lentement, comme quelqu’un qui se réveille d’un songe ; puis, d’une voix distincte, elle demanda son miroir, et elle resta penchée dessus quelque temps, jusqu’au moment où de grosses larmes lui découlèrent des yeux.\nAlors elle se renversa la tête en poussant un soupir et retomba sur l’oreiller.\nSa poitrine aussitôt se mit à haleter rapidement.\nLa langue tout entière lui sortit hors de la bouche ; ses yeux, en roulant, pâlissaient comme deux globes de lampe qui s’éteignent, à la croire déjà morte, sans l’effrayante accélération de ses côtes, secouées par un souffle furieux, comme si l’âme eût fait des bonds pour se détacher.\nFélicité s’agenouilla devant le crucifix, et le pharmacien lui-même fléchit un peu les jarrets, tandis que M. Canivet regardait vaguement sur la place.\nBournisien s’était remis en prière, la figure inclinée contre le bord de la couche, avec sa longue soutane noire qui traînait derrière lui dans l’appartement.\nCharles était de l’autre côté, à genoux, les bras étendus vers Emma.\nIl avait pris ses mains et il les serrait, tressaillant à chaque battement de son cœur, comme au contrecoup d’une ruine qui tombe.\nÀ mesure que le râle devenait plus fort, l’ecclésiastique précipitait ses oraisons ; elles se mêlaient aux sanglots étouffés de Bovary, et quelquefois tout semblait disparaître dans le sourd murmure des syllabes latines, qui tintaient comme un glas de cloche.\nTout à coup, on entendit sur le trottoir un bruit de gros sabots, avec le frôlement d’un bâton ; et une voix s’éleva, une voix rauque, qui chantait :\nSouvent la chaleur d’un beau jour\nFait rêver fillette à l’amour.\nEmma se releva comme un cadavre que l’on galvanise, les cheveux dénoués, la prunelle fixe, béante.\nPour amasser diligemment\nLes épis que la faux moissonne,\nMa Nanette va s’inclinant\nVers le sillon qui nous les donne.\n— L’Aveugle ! s’écria-t-elle.\nEt Emma se mit à rire, d’un rire atroce, frénétique, désespéré, croyant voir la face hideuse du misérable, qui se dressait dans les ténèbres éternelles comme un épouvantement.\nIl souffla bien fort ce jour-là,\nEt le jupon court s’envola !\nUne convulsion la rabattit sur le matelas.\nTous s’approchèrent.\nElle n’existait plus.",
+   "situation": "Emma s’est empoisonnée à l’arsenic la veille. Les médecins ont renoncé et l’abbé Bournisien vient de donner l’extrême-onction. Un apaisement trompeur a rendu espoir à Charles. L’extrait commence avec ce dernier répit et va jusqu’à la mort, en présence du mari, du prêtre, de Félicité, d’Homais et de Canivet.",
+   "problematique": "Comment Flaubert refuse-t-il à son héroïne la belle mort romantique qu’elle aurait pu rêver ?",
+   "mouvements": [
+    {
+     "titre": "Le miroir, dernier face-à-face",
+     "lignes": "l. 1 à 2",
+     "analyse": [
+      "Le calme trompe Charles, et la locution « En effet » suit son illusion : on croirait à une guérison. Emma regarde « lentement, comme quelqu’un qui se réveille d’un songe » (l. 1). La comparaison résume sa vie. Elle a dormi dans les livres, et l’éveil coïncide avec la mort. Sa voix est « distincte », pour la dernière demande qu’elle formule.",
+      "Elle réclame son miroir. L’objet a accompagné toutes ses transformations : le soir de sa première faute, elle s’y était trouvée plus belle que jamais. Ici, le narrateur ne décrit pas ce qu’elle voit. Il note seulement la durée, « quelque temps », et le résultat, « de grosses larmes ». Pleure-t-elle sa beauté, sa vie, son erreur ? Le silence du texte laisse la question ouverte. C’est la règle d’impersonnalité de Flaubert.",
+      "Le mouvement se termine par une chute au sens propre. Emma se renverse, soupire, « retomba sur l’oreiller » (l. 2). Le passé simple rend le geste définitif, et le préfixe du verbe rappelle toutes les retombées de sa vie, après le bal, après Rodolphe, après Léon. Le lecteur attend alors une mort paisible. Un romancier sentimental aurait pu s’arrêter là, sur une larme et un soupir. Flaubert continue."
+     ]
+    },
+    {
+     "titre": "Le corps à l’agonie",
+     "lignes": "l. 3 à 9",
+     "analyse": [
+      "L’adverbe « aussitôt » brise l’attendrissement. La description devient clinique : la poitrine, la langue, les yeux, les côtes. Le corps se décompose en organes, sujets de verbes violents. « La langue tout entière lui sortit hors de la bouche » (l. 4) ôte toute grâce à l’agonisante. Les yeux sont comparés à « deux globes de lampe qui s’éteignent », image domestique et exacte. Fils de chirurgien, Flaubert regarde sans détourner les yeux.",
+      "Une seule image rappelle l’âme, et elle est physique : le souffle secoue les côtes « comme si l’âme eût fait des bonds pour se détacher » (l. 4). L’âme n’est pas un ange qui s’envole, mais un animal qui se débat. Le subjonctif et le « comme si » marquent la distance du narrateur, qui n’affirme rien sur l’au-delà.",
+      "Autour du lit, chacun joue son rôle. Félicité s’agenouille, Homais fléchit « un peu les jarrets », minimum de respect d’un libre penseur, Canivet regarde la place. Seul Charles est entièrement à elle. Il serre ses mains et tressaille à chaque battement de cœur, « comme au contrecoup d’une ruine qui tombe » (l. 8). La phrase suivante mêle les sons : râle, prières, sanglots, « syllabes latines » qui sonnent « comme un glas de cloche ». La scène atteint une grandeur funèbre, que l’irruption suivante va casser."
+     ]
+    },
+    {
+     "titre": "La chanson de l’Aveugle",
+     "lignes": "l. 10 à 24",
+     "analyse": [
+      "« Tout à coup » introduit un bruit de la rue : sabots, bâton, voix « rauque » (l. 10). La chanson parle de chaleur, de fillette et d’amour. Le contraste avec le latin du prêtre est brutal. Le mendiant qu’Emma croisait en revenant de ses rendez-vous chante, sans le savoir, l’histoire de sa vie : une jeune fille qui rêve à l’amour. Le hasard prend l’allure d’un jugement.",
+      "Emma se relève « comme un cadavre que l’on galvanise » (l. 13). Le verbe renvoie aux expériences électriques sur les corps morts : c’est une image de laboratoire, non de résurrection. Le couplet continue, avec sa moissonneuse penchée vers le sillon. La faux et le sillon peuvent se lire comme des images de la mort et de la terre. Emma prononce alors son dernier mot, « L’Aveugle ! » (l. 18). Ce n’est ni le nom d’un amant, ni celui de son enfant, ni celui de Dieu.",
+      "Son rire est qualifié trois fois, « atroce, frénétique, désespéré ». Elle croit voir la face du mendiant dressée « dans les ténèbres éternelles », ce qui défait la paix donnée par le sacrement. La chanson s’achève sur un jupon qui s’envole (l. 21). La grivoiserie accompagne l’agonie, et l’érotisme dont elle avait fait un idéal finit en refrain de carrefour.",
+      "La fin tient en trois phrases de plus en plus courtes. « Une convulsion la rabattit sur le matelas » : Emma est désormais l’objet du verbe. « Tous s’approchèrent. » Puis « Elle n’existait plus » (l. 24). Flaubert évite le verbe mourir. La négation constate une disparition, sans consolation ni morale. Après tant de rêves de grandeur, le dernier mot du chapitre est « plus »."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la subordonnée « comme si l’âme eût fait des bonds pour se détacher » (l. 4).",
+    "Réponse : c’est une proposition subordonnée circonstancielle de comparaison hypothétique, introduite par la locution « comme si ». Elle complète le participe « secouées » et compare l’agitation des côtes à une action imaginaire. Le verbe « eût fait » est au subjonctif plus-que-parfait, employé ici dans la langue littéraire à la place de l’indicatif plus-que-parfait « avait fait ». Il exprime l’irréel. Le groupe « pour se détacher » est un infinitif prépositionnel, complément circonstanciel de but. Grâce à cette tournure, le narrateur suggère le départ de l’âme sans le prendre à son compte : il donne une impression visuelle, pas une croyance."
+   ],
+   "conclusion": [
+    "La mort d’Emma est longue, laide et bruyante. Le miroir lui rend son image, le corps lui reprend toute beauté, et une chanson de rue remplace la musique qu’elle aimait. Flaubert mêle pourtant à cette cruauté une vraie compassion, portée par la douleur de Charles. Le réalisme n’exclut pas la pitié, il interdit seulement le mensonge."
+   ],
+   "ouverture": [
+    "On peut opposer cette scène à la mort d’Atala dans le récit de Chateaubriand (1801), où l’héroïne, elle aussi empoisonnée, s’éteint belle et sereine dans la lumière de la foi. Flaubert écrit contre cette tradition. Zola ira plus loin encore à la fin de Nana (1880), en détaillant le visage détruit de la courtisane morte de la variole."
+   ]
+  }
+ ],
+ "analyse_intro": "Madame Bovary raconte peu de choses : un mariage terne, deux liaisons, des dettes, un suicide. L’analyse doit donc porter sur la manière de raconter. Flaubert regarde une femme qui rêve, les gens qui l’entourent et les phrases toutes faites dont ils se servent. Les pages qui suivent partent de l’ennui et du bovarysme, passent par le style indirect libre et l’ironie, puis examinent la société, l’argent et la condition d’Emma.",
+ "themes": [
+  {
+   "titre": "Pourquoi Emma Bovary s’ennuie-t-elle ?",
+   "texte": [
+    "L’ennui d’Emma commence presque avec son mariage. Elle attendait la passion promise par les livres et trouve un mari paisible, une maison humide, des journées semblables. Au chapitre 7 de la première partie, elle se demande déjà : « Pourquoi, mon Dieu ! me suis-je mariée ? » La question restera sans réponse, car rien de grave ne lui arrive. Charles l’aime, il ne la bat pas, il gagne sa vie. C’est cette absence de motif avouable qui rend le mal si profond.",
+    "Flaubert le décrit par des images d’espace et de temps. L’ennui est une « araignée silencieuse » qui file sa toile dans l’ombre du cœur, l’avenir est un couloir fermé. Les saisons reviennent, les repas aussi. Le bal de la Vaubyessard, seule fête, creuse un trou dans cette existence au lieu de la remplir. L’imparfait répète les gestes jusqu’à l’écœurement.",
+    "Le déménagement à Yonville, puis les amants, ne guérissent rien. Avec Rodolphe comme avec Léon, l’habitude revient. Emma retrouve dans la faute la routine qu’elle fuyait dans le mariage. L’ennui n’est donc pas seulement l’effet de la province. Il vient de l’écart entre un désir sans objet précis et un monde qui n’offre que des objets médiocres."
+   ],
+   "citations": [
+    "Mais elle, sa vie était froide comme un grenier dont la lucarne est au nord, et l’ennui, araignée silencieuse, filait sa toile dans l’ombre à tous les coins de son cœur.",
+    "L’avenir était un corridor tout noir, et qui avait au fond sa porte bien fermée."
+   ],
+   "citations_refs": [
+    "Première partie, chapitre 7",
+    "Première partie, chapitre 9"
+   ]
+  },
+  {
+   "titre": "Qu’est-ce que le bovarysme ?",
+   "texte": [
+    "Le mot vient du roman, mais il ne s’y trouve pas. Il a été répandu par le philosophe Jules de Gaultier à la fin du dix-neuvième siècle, pour désigner le pouvoir de se concevoir autre que l’on est. Emma en est le modèle. Elle se voit en héroïne, en grande dame, en amante célèbre, et juge sa vie réelle depuis ces rôles.",
+    "Le chapitre 6 de la première partie donne l’origine du mal. Au couvent, Emma lit des romans prêtés en cachette par une vieille fille, puis Walter Scott, des keepsakes, des poèmes. Elle y cherche des émotions plutôt que des idées : elle est « de tempérament plus sentimentale qu’artiste, cherchant des émotions et non des paysages ». Même la religion lui plaît pour ses parfums et ses métaphores de fiancé céleste. Flaubert ne condamne pas la lecture. Il montre une lectrice qui prend les livres pour des promesses.",
+    "Après s’être donnée à Rodolphe, elle se répète « J’ai un amant ! un amant ! » et se rappelle les héroïnes de ses livres. Elle jouit moins de l’homme que du rôle enfin obtenu. À l’opéra de Rouen, devant Lucie de Lammermoor, elle confond encore le ténor et son propre destin. Emma n’est pourtant pas seule dans ce cas. Homais se rêve savant, Léon poète, Binet artiste. Chacun s’imagine plus grand, mais elle seule en meurt."
+   ],
+   "citations": [
+    "Et Emma cherchait à savoir ce que l’on entendait au juste dans la vie par les mots de félicité, de passion et d’ivresse, qui lui avaient paru si beaux dans les livres.",
+    "Elle se répétait : « J’ai un amant ! un amant ! » se délectant à cette idée comme à celle d’une autre puberté qui lui serait survenue."
+   ],
+   "citations_refs": [
+    "Première partie, chapitre 5",
+    "Deuxième partie, chapitre 9"
+   ]
+  },
+  {
+   "titre": "Qu’est-ce que le style indirect libre chez Flaubert ?",
+   "texte": [
+    "Le discours indirect libre rapporte les paroles ou les pensées d’un personnage sans guillemets, sans verbe introducteur et sans « que ». Il garde la troisième personne et les temps du récit, mais aussi les exclamations, les questions et le vocabulaire de celui qui pense. La phrase appartient donc à deux voix, celle du personnage et celle du narrateur.",
+    "On le reconnaît dans la rêverie d’Emma après sa première faute : « Elle allait donc posséder enfin ces joies de l’amour, cette fièvre du bonheur dont elle avait désespéré. » Personne ne dit « pensa-t-elle ». L’adverbe « enfin » et l’emphase viennent d’Emma. Le narrateur ne la corrige pas, il la laisse s’entendre. Au lecteur de décider si cette joie est émouvante ou naïve. Elle est souvent les deux.",
+    "Ce procédé explique une partie du scandale de 1857. Un romancier qui juge ses personnages rassure. Ici, personne ne dit clairement qu’Emma a tort. L’auteur se veut invisible, et ce retrait a pu passer pour une approbation. Il permet aussi une ironie très fine, puisque les idées reçues des uns et des autres entrent dans le récit sans être signalées. Pour l’étude d’un passage, il faut donc se demander à chaque phrase : qui parle ici ?",
+    "Le style de Flaubert tient aussi au rythme, aux comparaisons concrètes, à l’imparfait qui dure et aux chutes brèves. Au chapitre 12 de la deuxième partie, le narrateur prend un instant la parole pour défendre les amants maladroits, dont la parole ressemble à un « chaudron fêlé ». C’est l’un des rares moments où il s’engage."
+   ],
+   "citations": [
+    "Elle allait donc posséder enfin ces joies de l’amour, cette fièvre du bonheur dont elle avait désespéré.",
+    "la parole humaine est comme un chaudron fêlé où nous battons des mélodies à faire danser les ours, quand on voudrait attendrir les étoiles."
+   ],
+   "citations_refs": [
+    "Deuxième partie, chapitre 9",
+    "Deuxième partie, chapitre 12"
+   ]
+  },
+  {
+   "titre": "Comment fonctionne l’ironie dans Madame Bovary ?",
+   "texte": [
+    "L’ironie de Flaubert s’exprime rarement par un commentaire. Elle naît d’un voisinage. Aux comices, une promesse d’amour éternel est suivie d’un prix pour le fumier. À la cathédrale, un guide s’obstine à montrer des tombeaux à deux futurs amants. À la mort d’Emma, le prêtre et le pharmacien se disputent, puis mangent ensemble. Le montage suffit, le lecteur conclut.",
+    "Elle passe aussi par le langage. Les personnages parlent par clichés et ne s’en aperçoivent pas. Rodolphe récite la passion, Lieuvain récite la prospérité, Homais récite la science. Leurs phrases sont correctes et vides. La lettre de rupture de Rodolphe, sur laquelle il laisse tomber une goutte d’eau pour imiter une larme, montre un homme qui se relit comme un mauvais auteur content de lui.",
+    "Emma n’est pas épargnée : ses rêves aussi sont faits de lieux communs, avec gondoles et clairs de lune. Mais l’ironie la vise autrement. Elle croit à ses images et les paie. Le roman réserve ses coups les plus durs à ceux que rien n’atteint. La dernière ligne, qui récompense Homais, est l’ironie suprême : la sottise satisfaite survit et triomphe."
+   ],
+   "citations": [
+    "Il vient de recevoir la croix d’honneur.",
+    "Cent fois même j’ai voulu partir, et je vous ai suivie, je suis resté."
+   ],
+   "citations_refs": [
+    "Troisième partie, chapitre 11",
+    "Deuxième partie, chapitre 8, Rodolphe"
+   ]
+  },
+  {
+   "titre": "Madame Bovary est-il un roman réaliste ?",
+   "texte": [
+    "Le roman porte en sous-titre Mœurs de province, et il en remplit le programme. Flaubert décrit une noce normande, une ferme, une pharmacie, une auberge, un marché, une opération chirurgicale. Les prix, les distances et les métiers sont précis. L’empoisonnement d’Emma suit les symptômes de l’arsenic. Aucun héros, aucun crime mystérieux : la matière est celle d’un fait divers.",
+    "La petite société d’Yonville forme un tableau complet. Le curé Bournisien ne comprend que les maux du corps, le notaire reçoit et conseille selon son intérêt, le percepteur Binet tourne des ronds de serviette, le marchand prête à taux d’usure. Homais, pharmacien bavard, réunit les idées reçues d’une bourgeoisie qui se croit éclairée. Il pousse Charles à opérer le pied-bot d’Hippolyte et se dérobe quand la jambe doit être coupée.",
+    "Flaubert refusait pourtant d’être enfermé dans une école. Son réalisme n’est pas une photographie. Chaque détail est choisi, chaque phrase travaillée pour son rythme, et les objets prennent une valeur de symbole : la casquette, le bouquet de mariage brûlé, le curé de plâtre brisé, la levrette perdue. On peut donc parler de réalisme pour les sujets et de recherche artistique pour la forme. Les deux ne s’opposent pas, car la banalité du sujet oblige à tout demander au style."
+   ],
+   "citations": [
+    "La conversation de Charles était plate comme un trottoir de rue, et les idées de tout le monde y défilaient"
+   ],
+   "citations_refs": [
+    "Première partie, chapitre 7"
+   ]
+  },
+  {
+   "titre": "Quelle vision de l’amour et de l’adultère le roman donne-t-il ?",
+   "texte": [
+    "Trois hommes comptent dans la vie d’Emma, et chacun représente un malentendu. Charles l’aime sans la comprendre. Il croit qu’elle est heureuse, et cette certitude l’exaspère. Rodolphe la comprend assez pour la prendre, sans l’aimer. Léon l’aime un moment, puis prend peur. Aucun ne ressemble à l’amant de ses lectures.",
+    "Les deux liaisons se répondent. Avec Rodolphe, Emma est conquise, dans la forêt puis au jardin. Elle veut fuir, il l’abandonne par une lettre cachée sous des abricots. Avec Léon, elle dirige. Le jeune clerc devient presque la maîtresse, selon le renversement noté au chapitre 5 de la troisième partie. Les rendez-vous du jeudi à Rouen commencent dans l’ivresse et finissent dans la lassitude. Assise un jour devant les murs de son ancien couvent, elle s’avoue qu’elle n’a jamais été heureuse.",
+    "La phrase la plus dure du livre tire la leçon : « Emma retrouvait dans l’adultère toutes les platitudes du mariage. » L’accusation l’a relevée lors du procès, car elle dégrade à la fois la faute et l’institution. Le roman ne propose pas de modèle. Le seul amour durable est celui de Charles, maladroit, aveugle, fidèle au-delà de la mort et de la trahison. Il n’est ni reconnu ni récompensé."
+   ],
+   "citations": [
+    "Emma retrouvait dans l’adultère toutes les platitudes du mariage.",
+    "il devenait sa maîtresse plutôt qu’elle n’était la sienne."
+   ],
+   "citations_refs": [
+    "Troisième partie, chapitre 6",
+    "Troisième partie, chapitre 5"
+   ]
+  },
+  {
+   "titre": "Quel rôle l’argent joue-t-il dans la chute d’Emma ?",
+   "texte": [
+    "On retient souvent les amants et l’on oublie les billets. Pourtant Emma ne se tue pas parce qu’elle est quittée. Elle se tue après la saisie de ses meubles. Entre le désir et l’arsenic, il y a Lheureux, marchand d’étoffes et prêteur. Il a deviné avant tout le monde qu’une femme rêveuse achète. Écharpes, tapis, malle de voyage : il propose, elle signe. Au chapitre 5 de la troisième partie, il lui rend même l’argent qu’elle apporte et lui fait signer quatre nouveaux billets.",
+    "Le mécanisme est décrit avec exactitude. Un billet en remplace un autre, les intérêts s’ajoutent, une procuration donne à Emma le pouvoir de ruiner le ménage. Quand elle demande grâce, le marchand se retranche derrière un autre créancier. En deux jours, elle frappe à toutes les portes, à Rouen puis à Yonville. Le notaire voudrait l’acheter, et elle répond : « Je suis à plaindre, mais pas à vendre ! » Rodolphe, à qui elle demande trois mille francs, dit ne pas les avoir.",
+    "Le rêve romantique et le commerce se tiennent. Emma confond le luxe et la délicatesse du cœur, si bien que chaque élan sentimental devient une dépense. Le roman décrit ainsi une société où le crédit vend l’illusion d’une autre vie, puis présente la facture."
+   ],
+   "citations": [
+    "Je suis à plaindre, mais pas à vendre !"
+   ],
+   "citations_refs": [
+    "Troisième partie, chapitre 7, Emma"
+   ]
+  },
+  {
+   "titre": "Emma est-elle victime de sa condition de femme ?",
+   "texte": [
+    "Enceinte, Emma souhaite un fils, et ses raisons sont claires. Un homme « est libre », il peut voyager et traverser les passions. Une femme est « empêchée continuellement ». La réflexion, au chapitre 3 de la deuxième partie, dépasse son cas. Lorsqu’on lui annonce une fille, elle tourne la tête et s’évanouit.",
+    "Toute sa vie confirme ce constat. Son père la marie, son mari décide des lieux, sa belle-mère surveille ses livres et ses comptes. Elle n’a ni métier ni argent à elle. Ses amants, eux, partent quand ils veulent. Rodolphe s’éloigne en voiture, Léon étudie à Paris. Elle reste à la fenêtre, poste qu’elle occupe si souvent dans le livre.",
+    "Le roman ne fait pas d’elle une innocente. Elle repousse sa fille Berthe, ment, dépense, méprise un homme bon. Baudelaire avait remarqué dans un article l’énergie presque virile du personnage. Cette énergie, sans emploi, se retourne contre elle. Flaubert ne plaide pas une cause, mais il montre une force enfermée, et cette observation nourrit les lectures actuelles du roman."
+   ],
+   "citations": [
+    "Un homme, au moins, est libre ; il peut parcourir les passions et les pays, traverser les obstacles, mordre aux bonheurs les plus lointains.",
+    "Mais une femme est empêchée continuellement."
+   ],
+   "citations_refs": [
+    "Deuxième partie, chapitre 3",
+    "Deuxième partie, chapitre 3"
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "texte": "une de ces pauvres choses, enfin, dont la laideur muette a des profondeurs d’expression comme le visage d’un imbécile.",
+   "chapitre": "Première partie, chapitre 1",
+   "contexte": "Le narrateur décrit la casquette du nouvel élève, Charles Bovary. L’objet ridicule devient le portrait de son propriétaire. La phrase est cruelle, mais elle reconnaît à la laideur une profondeur et prépare la pitié que Charles inspirera à la fin."
+  },
+  {
+   "texte": "Et Emma cherchait à savoir ce que l’on entendait au juste dans la vie par les mots de félicité, de passion et d’ivresse, qui lui avaient paru si beaux dans les livres.",
+   "chapitre": "Première partie, chapitre 5",
+   "contexte": "Emma vient de se marier et ne ressent pas le bonheur attendu. Au lieu de douter des livres, elle doute de sa vie. Cette phrase résume le bovarysme : les mots ont précédé l’expérience et la condamnent d’avance."
+  },
+  {
+   "texte": "La conversation de Charles était plate comme un trottoir de rue, et les idées de tout le monde y défilaient",
+   "chapitre": "Première partie, chapitre 7",
+   "contexte": "Emma juge son mari peu après les noces. La comparaison, concrète et urbaine, traduit son mépris. Elle vise aussi la banalité générale : par la bouche de Charles passent les opinions communes, celles que Flaubert traque dans tout le roman."
+  },
+  {
+   "texte": "Pourquoi, mon Dieu ! me suis-je mariée ?",
+   "chapitre": "Première partie, chapitre 7, Emma",
+   "contexte": "Emma se promène avec sa levrette près d’une hêtraie. Elle prononce à voix basse la question que sa situation lui interdit de poser. Elle imagine ensuite d’autres maris possibles et la vie de ses anciennes camarades de couvent."
+  },
+  {
+   "texte": "Mais elle, sa vie était froide comme un grenier dont la lucarne est au nord, et l’ennui, araignée silencieuse, filait sa toile dans l’ombre à tous les coins de son cœur.",
+   "chapitre": "Première partie, chapitre 7",
+   "contexte": "Emma compare son sort à celui de ses amies, qu’elle suppose brillant. L’ennui devient un animal patient et le cœur une pièce abandonnée. C’est la citation la plus utile pour traiter le thème de l’ennui dans une dissertation."
+  },
+  {
+   "texte": "Au fond de son âme, cependant, elle attendait un événement.",
+   "chapitre": "Première partie, chapitre 9",
+   "contexte": "Après le bal, rien ne se passe à Tostes. La brièveté de la phrase et l’article indéfini montrent une attente sans objet. Emma guette une voile à l’horizon, sans savoir ce que ce navire pourrait lui apporter."
+  },
+  {
+   "texte": "L’avenir était un corridor tout noir, et qui avait au fond sa porte bien fermée.",
+   "chapitre": "Première partie, chapitre 9",
+   "contexte": "L’automne est revenu sans nouvelle invitation au château. Emma comprend que les journées vont se répéter. L’image de l’enfermement remplace celle de la mer et annonce une vie sans issue, jusqu’au suicide."
+  },
+  {
+   "texte": "Un homme, au moins, est libre ; il peut parcourir les passions et les pays, traverser les obstacles, mordre aux bonheurs les plus lointains.",
+   "chapitre": "Deuxième partie, chapitre 3",
+   "contexte": "Emma attend un enfant et souhaite un garçon. Au discours indirect libre, elle oppose la liberté masculine aux entraves imposées aux femmes. Elle accouche d’une fille, Berthe, et cette déception marque durablement leurs rapports."
+  },
+  {
+   "texte": "Fumiers.",
+   "chapitre": "Deuxième partie, chapitre 8, le président du jury",
+   "contexte": "Rodolphe vient de déclarer qu’il a voulu cent fois partir et qu’il est resté. Le mot lancé depuis l’estrade lui répond par hasard. Une seule rubrique agricole suffit à démasquer le séducteur, sans aucun commentaire du narrateur."
+  },
+  {
+   "texte": "Ainsi se tenait, devant ces bourgeois épanouis, ce demi-siècle de servitude.",
+   "chapitre": "Deuxième partie, chapitre 8",
+   "contexte": "La vieille servante Catherine Leroux monte sur l’estrade pour recevoir une médaille de vingt-cinq francs. L’expression réduit une personne à sa durée de travail. Après les grands discours, cette présence presque muette dénonce l’injustice mieux qu’une harangue."
+  },
+  {
+   "texte": "Elle se répétait : « J’ai un amant ! un amant ! » se délectant à cette idée comme à celle d’une autre puberté qui lui serait survenue.",
+   "chapitre": "Deuxième partie, chapitre 9",
+   "contexte": "Emma rentre de la promenade à cheval où elle a cédé à Rodolphe. Elle se regarde dans la glace et savoure le mot plus que l’homme. Elle croit rejoindre enfin les héroïnes adultères de ses lectures."
+  },
+  {
+   "texte": "la parole humaine est comme un chaudron fêlé où nous battons des mélodies à faire danser les ours, quand on voudrait attendrir les étoiles.",
+   "chapitre": "Deuxième partie, chapitre 12",
+   "contexte": "Rodolphe, blasé, ne croit plus aux serments d’Emma, car ses autres maîtresses disaient la même chose. Le narrateur le contredit : des mots usés peuvent porter un sentiment vrai. C’est une réflexion sur l’impuissance du langage, donc sur l’écriture."
+  },
+  {
+   "texte": "il devenait sa maîtresse plutôt qu’elle n’était la sienne.",
+   "chapitre": "Troisième partie, chapitre 5",
+   "contexte": "Dans la chambre d’hôtel de Rouen, Emma domine Léon, choisit, ordonne et impose ses goûts. Le renversement des rôles souligne l’énergie de l’héroïne et la faiblesse du jeune clerc, qui finira par se détacher d’elle."
+  },
+  {
+   "texte": "D’où venait donc cette insuffisance de la vie, cette pourriture instantanée des choses où elle s’appuyait",
+   "chapitre": "Troisième partie, chapitre 6",
+   "contexte": "Emma, lasse de Léon, s’interroge sur ce qui gâte chacun de ses bonheurs. La question est au discours indirect libre. Elle approche ici d’une vérité sur elle-même, mais ne trouve qu’un nouveau rêve pour lui répondre."
+  },
+  {
+   "texte": "Emma retrouvait dans l’adultère toutes les platitudes du mariage.",
+   "chapitre": "Troisième partie, chapitre 6",
+   "contexte": "Les amants se connaissent trop pour s’étonner encore. La formule a la sécheresse d’une maxime. Elle détruit l’opposition sur laquelle Emma avait bâti sa vie, celle d’un mariage ennuyeux et d’une passion qui sauverait de tout."
+  },
+  {
+   "texte": "Je suis à plaindre, mais pas à vendre !",
+   "chapitre": "Troisième partie, chapitre 7, Emma",
+   "contexte": "Menacée de saisie, Emma demande de l’argent au notaire Guillaumin, qui essaie de profiter de sa détresse. Elle refuse avec dignité. La réplique rappelle que son destin se joue aussi sur le terrain de l’argent."
+  },
+  {
+   "texte": "C’est la faute de la fatalité !",
+   "chapitre": "Troisième partie, chapitre 11, Charles",
+   "contexte": "Charles, qui a tout découvert, rencontre Rodolphe et lui pardonne. Il prononce le seul grand mot de sa vie. Or Rodolphe avait employé le même terme dans sa lettre de rupture : le cliché du séducteur devient sincère chez la victime."
+  },
+  {
+   "texte": "Il vient de recevoir la croix d’honneur.",
+   "chapitre": "Troisième partie, chapitre 11",
+   "contexte": "C’est la dernière phrase du roman. Emma et Charles sont morts, Berthe travaille dans une filature, et Homais est décoré. Le passage au présent donne à cette victoire une allure d’actualité : la médiocrité continue après le livre."
+  }
+ ],
+ "fiche_bac": {
+  "intro": "Cette fiche rassemble ce qu’il faut savoir mobiliser sur Madame Bovary : des problématiques, un plan de réflexion en trois axes et des sujets d’entraînement. Chaque argument renvoie à un épisode précis. Mieux vaut connaître cinq scènes avec exactitude que réciter une liste de thèmes.",
+  "problematiques": [
+   "Emma Bovary est-elle responsable de son malheur ou victime du monde où elle vit ?",
+   "Comment un roman peut-il intéresser avec des personnages et des événements médiocres ?",
+   "L’ironie de Flaubert empêche-t-elle le lecteur d’éprouver de la compassion ?",
+   "Madame Bovary condamne-t-il les rêves romantiques ou la société qui les étouffe ?",
+   "En quoi le discours indirect libre oblige-t-il le lecteur à juger par lui-même ?"
+  ],
+  "axes": [
+   {
+    "titre": "Le roman d’une illusion",
+    "arguments": [
+     "Emma apprend l’amour dans les livres. Au couvent, elle amasse des images de cavaliers, de gondoles et de clairs de lune (I, 6). Ces images décident de ses attentes avant toute expérience et rendent Charles décevant dès les premiers jours.",
+     "Le bal de la Vaubyessard donne une apparence de réalité au rêve (I, 8). Emma y voit des ducs, danse avec un vicomte et rapporte un porte-cigares. Une seule nuit suffit à gâter les années suivantes.",
+     "Les amants reçoivent des rôles qu’ils ne peuvent tenir. Rodolphe fuit au moment de l’enlèvement (II, 12-13), Léon s’effraie quand elle a besoin d’argent (III, 7). Emma aimait des personnages, elle rencontre des hommes prudents."
+    ]
+   },
+   {
+    "titre": "Une satire de la province et de la bourgeoisie",
+    "arguments": [
+     "Les comices réunissent toute la société autour de discours creux (II, 8). La médaille de Catherine Leroux révèle la réalité que ces phrases recouvrent : un demi-siècle de service pour vingt-cinq francs.",
+     "Homais incarne la fausse science. L’opération du pied-bot (II, 11), entreprise pour la gloire du bourg, coûte une jambe à Hippolyte. Le pharmacien n’en perd ni l’assurance ni la clientèle.",
+     "L’argent règle les rapports humains. Lheureux exploite les désirs d’Emma, Guillaumin veut négocier son aide, Rodolphe refuse la sienne (III, 7-8). La chute de l’héroïne est aussi une affaire de crédit."
+    ]
+   },
+   {
+    "titre": "Un art de l’ambiguïté",
+    "arguments": [
+     "Le discours indirect libre mêle la voix du personnage et celle du narrateur. Dans l’exaltation qui suit la promenade en forêt (II, 9), on ne sait pas si le récit partage la joie d’Emma ou s’en moque.",
+     "L’ironie n’exclut pas la pitié. L’agonie (III, 8) est horrible et sans embellissement, mais la douleur de Charles et la peur d’Emma émeuvent. Le personnage risible du premier chapitre meurt d’amour au dernier.",
+     "Flaubert transforme la banalité en matière d’art. Une casquette, un corridor, un chaudron deviennent des images qui pensent. Le roman montre que la beauté dépend moins du sujet que de la phrase."
+    ]
+   }
+  ],
+  "sujets": [
+   "Dissertation : Emma Bovary n’est-elle qu’une mauvaise lectrice ?",
+   "Dissertation : un personnage de roman doit-il être admirable pour nous intéresser ? Vous vous appuierez sur Madame Bovary et sur vos lectures.",
+   "Dissertation : dans Madame Bovary, l’ironie détruit-elle toute émotion ?",
+   "Commentaire : la mort d’Emma (III, 8), de la demande du miroir à la fin du chapitre.",
+   "Question d’oral : pourquoi le roman commence-t-il et finit-il sans Emma ?"
+  ],
+  "oeuvres_en_echo": [
+   "Honoré de Balzac, Le Père Goriot (1835) : la même attention aux objets et à l’argent, avec un narrateur qui explique davantage.",
+   "Stendhal, Le Rouge et le Noir (1830) : Julien Sorel se construit lui aussi d’après des livres, mais il agit et réussit avant de tomber.",
+   "Miguel de Cervantès, Don Quichotte (1605-1615) : l’ancêtre des lecteurs qui prennent les romans pour la vie.",
+   "Guy de Maupassant, Une vie (1883) : une jeune fille sortie du couvent, un mariage normand et la perte des illusions.",
+   "Léon Tolstoï, Anna Karénine (1878) : une autre femme adultère que la société isole et qui se donne la mort."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Quel objet du nouvel élève provoque les rires au début du roman ?",
+   "choix": [
+    "Son pupitre",
+    "Sa casquette",
+    "Ses lunettes",
+    "Son cartable"
+   ],
+   "bonne": 1,
+   "explication": "La casquette « d’ordre composite », tenue sur les genoux, tombe quand Charles se lève."
+  },
+  {
+   "q": "Qui est la première épouse de Charles ?",
+   "choix": [
+    "Emma Rouault",
+    "Félicité",
+    "Héloïse Dubuc",
+    "Mme Lefrançois"
+   ],
+   "bonne": 2,
+   "explication": "Sa mère lui a fait épouser cette veuve plus âgée, que l’on croyait riche. Elle meurt au chapitre 2."
+  },
+  {
+   "q": "Où Emma a-t-elle pris le goût des romans ?",
+   "choix": [
+    "Au couvent",
+    "À Rouen, chez Léon",
+    "À la Vaubyessard",
+    "Chez Homais"
+   ],
+   "bonne": 0,
+   "explication": "Une vieille fille qui venait travailler à la lingerie prêtait des romans aux grandes élèves (I, 6)."
+  },
+  {
+   "q": "Que garde Charles sur la route, au retour du bal, et qu’Emma conserve ?",
+   "choix": [
+    "Un éventail",
+    "Une bague",
+    "Un porte-cigares",
+    "Un gant"
+   ],
+   "bonne": 2,
+   "explication": "Il ramasse un porte-cigares. Emma imagine qu’il appartient au vicomte avec qui elle a dansé."
+  },
+  {
+   "q": "Pourquoi les Bovary quittent-ils Tostes ?",
+   "choix": [
+    "Charles y est ruiné",
+    "Emma y dépérit",
+    "Charles hérite d’une maison",
+    "Emma veut rejoindre Léon"
+   ],
+   "bonne": 1,
+   "explication": "Charles attribue le mal de sa femme à une influence locale et part pour Yonville-l’Abbaye."
+  },
+  {
+   "q": "Comment s’appelle la fille d’Emma et de Charles ?",
+   "choix": [
+    "Félicité",
+    "Justine",
+    "Catherine",
+    "Berthe"
+   ],
+   "bonne": 3,
+   "explication": "Emma choisit ce prénom parce qu’elle l’a entendu au château de la Vaubyessard."
+  },
+  {
+   "q": "Quel mot répond à Rodolphe, lorsqu’il assure être resté pour Emma ?",
+   "choix": [
+    "Fumiers",
+    "Bélier",
+    "Drainage",
+    "Lin"
+   ],
+   "bonne": 0,
+   "explication": "Pendant les comices, la distribution des prix ponctue la déclaration d’amour (II, 8)."
+  },
+  {
+   "q": "Qui pousse Charles à opérer Hippolyte de son pied-bot ?",
+   "choix": [
+    "Canivet et Binet",
+    "Homais et Emma",
+    "Rodolphe et Léon",
+    "Bournisien et Lheureux"
+   ],
+   "bonne": 1,
+   "explication": "Homais veut la gloire du bourg, Emma celle de son mari. L’opération finit par une amputation."
+  },
+  {
+   "q": "Comment Rodolphe fait-il parvenir sa lettre de rupture ?",
+   "choix": [
+    "Par la poste",
+    "Par Léon",
+    "Dans un panier d’abricots",
+    "Dans un livre"
+   ],
+   "bonne": 2,
+   "explication": "La lettre est cachée au fond de la corbeille. Emma, bouleversée, tombe gravement malade."
+  },
+  {
+   "q": "Où Emma retrouve-t-elle Léon par hasard ?",
+   "choix": [
+    "Au théâtre de Rouen",
+    "À la cathédrale",
+    "Aux comices",
+    "Chez le notaire"
+   ],
+   "bonne": 0,
+   "explication": "Charles l’emmène écouter Lucie de Lammermoor. Léon est dans la salle (II, 15)."
+  },
+  {
+   "q": "Quel prétexte Emma utilise-t-elle pour aller à Rouen chaque semaine ?",
+   "choix": [
+    "Des soins",
+    "Une amie malade",
+    "Des leçons de piano",
+    "Des achats"
+   ],
+   "bonne": 2,
+   "explication": "Les leçons n’ont jamais lieu : le jeudi, elle retrouve Léon à l’hôtel."
+  },
+  {
+   "q": "Qui donne à Emma l’accès à l’arsenic ?",
+   "choix": [
+    "Homais",
+    "Justin",
+    "Lheureux",
+    "Canivet"
+   ],
+   "bonne": 1,
+   "explication": "Le jeune garçon, amoureux d’elle, lui ouvre la réserve du pharmacien sans comprendre à temps."
+  },
+  {
+   "q": "Qui apparaît dans la dernière phrase du roman ?",
+   "choix": [
+    "Charles",
+    "Berthe",
+    "Homais",
+    "Rodolphe"
+   ],
+   "bonne": 2,
+   "explication": "Le pharmacien reçoit la croix d’honneur. Le roman s’achève sur sa réussite."
+  }
+ ],
+ "contexte": {
+  "intro": "Madame Bovary paraît au milieu du Second Empire, mais l’action se déroule un peu plus tôt, sous la monarchie de Juillet. Connaître la vie de Flaubert, ce décor politique et le procès de 1857 aide à comprendre pourquoi un sujet si ordinaire a fait tant de bruit.",
+  "auteur": [
+   "Gustave Flaubert naît à Rouen en 1821. Son père est chirurgien en chef de l’Hôtel-Dieu, et l’enfant grandit près de l’hôpital. On rattache souvent à cette origine son regard d’anatomiste. Le docteur Larivière, qui arrive trop tard au chevet d’Emma, passe pour un hommage à ce père.",
+   "Étudiant en droit sans goût, il est frappé en 1844 par une crise nerveuse qui interrompt ses études. Il se retire ensuite à Croisset, près de Rouen, au bord de la Seine, et se consacre à l’écriture. Il voyage en Orient avec Maxime Du Camp avant de commencer Madame Bovary en 1851.",
+   "La rédaction dure près de cinq ans. Ses lettres à Louise Colet racontent ce travail lent, les pages refaites, les phrases essayées à voix haute. Flaubert publie ensuite Salammbô, L’Éducation sentimentale et Trois contes. Il meurt à Croisset en 1880."
+  ],
+  "epoque": [
+   "Le roman se situe sous Louis-Philippe. La bourgeoisie des notaires, des marchands et des pharmaciens s’enrichit et prend confiance. Les discours des comices célèbrent le roi, le commerce et l’agriculture. Le progrès technique arrive lentement dans les campagnes, où la diligence relie encore le bourg à la ville.",
+   "Charles n’est pas docteur en médecine mais officier de santé, grade inférieur qui limitait son droit d’opérer. Cette précision explique sa clientèle modeste et la gravité de l’affaire du pied-bot. Quant aux épouses, le Code civil les place sous l’autorité du mari, et le divorce est supprimé depuis 1816. Emma ne peut donc pas se séparer légalement pour refaire sa vie.",
+   "En littérature, le romantisme s’est usé en modes et en images. La génération suivante observe le réel de plus près. Flaubert appartient aux deux mondes : il a aimé le lyrisme et il s’en méfie. On a souvent rapproché son intrigue de l’histoire de Delphine Delamare, épouse d’un officier de santé normand, sans que le roman s’y réduise."
+  ],
+  "reception": [
+   "Le texte paraît d’abord dans la Revue de Paris, à la fin de 1856, avec des coupures demandées par la revue. Le pouvoir poursuit l’auteur, le directeur et l’imprimeur pour outrage à la morale publique et religieuse. Le procureur Ernest Pinard dénonce la peinture séduisante de l’adultère.",
+   "L’avocat Jules Sénard défend un livre qui, selon lui, inspire l’horreur du vice. Flaubert est acquitté au début de 1857, et le volume sort au printemps avec une dédicace à son défenseur. La même année, Baudelaire est condamné pour Les Fleurs du mal. Il consacre aussi un article admiratif au roman.",
+   "Le scandale aide le succès, mais la gloire vient surtout des écrivains. Maupassant et Zola reconnaissent en Flaubert un maître. Au vingtième siècle, on admire l’effacement du narrateur et le travail de la phrase. Le nom de l’héroïne est passé dans la langue avec le bovarysme, et le roman a été adapté plusieurs fois au cinéma."
+  ]
+ },
+ "faq_pages": {
+  "resume": [
+   {
+    "q": "Comment finit Madame Bovary ?",
+    "r": "Ruinée et refusée par tous, Emma avale de l’arsenic et meurt après une longue agonie. Charles découvre ensuite les lettres de ses amants. Il meurt à son tour, au jardin, une mèche de cheveux dans les mains. Leur fille Berthe passe chez sa grand-mère, puis chez une tante pauvre qui l’envoie travailler dans une filature. Homais, lui, reçoit la croix d’honneur."
+   },
+   {
+    "q": "Quelle est la morale de Madame Bovary ?",
+    "r": "Flaubert n’en formule aucune. On peut lire le roman comme une mise en garde contre les rêves empruntés aux livres, mais la fin interdit une leçon simple. Les prudents et les menteurs prospèrent, tandis que ceux qui ont aimé meurent. Le livre laisse donc au lecteur la charge de juger."
+   },
+   {
+    "q": "Combien de pages compte Madame Bovary ?",
+    "r": "Le nombre varie selon l’édition : comptez en général entre 400 et 500 pages en format de poche, notes comprises. Le roman comporte trois parties et trente-cinq chapitres, neuf dans la première, quinze dans la deuxième et onze dans la troisième. Les chapitres sont de longueur très inégale."
+   },
+   {
+    "q": "Quel est le genre de Madame Bovary ?",
+    "r": "C’est un roman, sous-titré Mœurs de province. On le rattache au réalisme pour ses sujets ordinaires et ses descriptions exactes. Il contient aussi une satire de la bourgeoisie et le récit d’une désillusion. Flaubert se méfiait toutefois des étiquettes et cherchait avant tout la perfection du style."
+   }
+  ],
+  "resume-par-chapitre": [
+   {
+    "q": "Que se passe-t-il au chapitre 9 de la deuxième partie ?",
+    "r": "Rodolphe revient après six semaines d’absence calculée et propose à Emma des promenades à cheval pour sa santé. Charles approuve. Dans la forêt, elle résiste puis cède. Le soir, elle se répète avec ivresse qu’elle a un amant. Elle prend ensuite l’habitude de courir à la Huchette au petit matin."
+   },
+   {
+    "q": "Que raconte le chapitre 12 de la deuxième partie ?",
+    "r": "La liaison reprend avec plus de force. Emma couvre Rodolphe de cadeaux achetés à crédit et veut s’enfuir avec lui. Il se lasse de ses serments, ce qui amène la réflexion du narrateur sur le chaudron fêlé. Le départ est fixé, mais Rodolphe sait déjà qu’il ne viendra pas."
+   },
+   {
+    "q": "Que contient la première partie du roman ?",
+    "r": "Ses neuf chapitres vont de l’enfance de Charles au départ de Tostes. On y suit son premier mariage, la rencontre d’Emma aux Bertaux, la noce, l’éducation de la jeune femme au couvent, le bal au château et la montée de l’ennui. À la fin, Emma est enceinte."
+   }
+  ],
+  "personnages": [
+   {
+    "q": "Quels sont les personnages principaux et secondaires ?",
+    "r": "Emma et Charles Bovary occupent le centre, avec Rodolphe Boulanger, Léon Dupuis, Homais et Lheureux. Autour d’eux, on trouve Berthe, la mère de Charles, le père Rouault, l’abbé Bournisien, Justin, Félicité, Binet, Hippolyte ou encore l’Aveugle. Les seconds rôles composent le portrait complet d’un bourg normand."
+   },
+   {
+    "q": "Charles Bovary est-il un personnage ridicule ?",
+    "r": "Il l’est au début, avec sa casquette et sa timidité, puis aux yeux d’Emma. Mais il est aussi travailleur, bon et fidèle. Son chagrin final lui donne une grandeur inattendue. Flaubert commence et termine son roman avec lui, ce qui invite à ne pas partager trop vite le mépris de sa femme."
+   },
+   {
+    "q": "Pourquoi Homais est-il important ?",
+    "r": "Le pharmacien représente la bêtise sûre d’elle. Il parle de science et de progrès avec des formules apprises, provoque l’opération manquée d’Hippolyte et poursuit l’Aveugle de sa haine. Il ne souffre jamais de ses erreurs. Sa décoration finale montre quelle espèce d’homme la société récompense."
+   }
+  ],
+  "themes-et-analyse": [
+   {
+    "q": "Quels sont les thèmes principaux de Madame Bovary ?",
+    "r": "Les plus importants sont l’ennui, les illusions nées de la lecture, l’amour et l’adultère, l’argent, la condition des femmes et la médiocrité bourgeoise. Ils se tiennent entre eux. L’ennui pousse Emma vers les amants, le désir de luxe vers les dettes, et les dettes vers la mort."
+   },
+   {
+    "q": "Pourquoi Flaubert a-t-il été jugé pour ce roman ?",
+    "r": "En 1857, la justice lui reproche un outrage à la morale publique et religieuse. Elle vise les scènes d’adultère, l’extrême-onction et surtout l’absence de condamnation claire de l’héroïne. L’avocat Sénard obtient l’acquittement. Le procès a rendu le livre célèbre avant même sa parution en volume."
+   },
+   {
+    "q": "Flaubert a-t-il dit que Madame Bovary, c’était lui ?",
+    "r": "La formule lui est attribuée partout, mais on ne la trouve pas dans ses écrits. Elle repose sur un témoignage indirect et tardif. Dans ses lettres, il affirme plutôt n’avoir rien mis de sa vie dans ce livre. Il vaut donc mieux la citer avec prudence dans un devoir."
+   }
+  ],
+  "citations": [
+   {
+    "q": "Quelle citation utiliser sur l’ennui ?",
+    "r": "La plus parlante est celle de l’araignée silencieuse, au chapitre 7 de la première partie. On peut la compléter par l’image du corridor noir, au chapitre 9. La première montre une lente invasion du cœur, la seconde un avenir fermé. Ensemble, elles suffisent à construire un paragraphe de dissertation."
+   },
+   {
+    "q": "Quelle citation choisir sur l’amour ?",
+    "r": "Deux phrases se répondent. Après sa première faute, Emma se répète avec délices qu’elle a un amant (II, 9). Bien plus tard, le narrateur constate qu’elle retrouve dans l’adultère les platitudes du mariage (III, 6). Le rapprochement montre le trajet complet de l’illusion à la lassitude."
+   },
+   {
+    "q": "Comment citer Madame Bovary dans une dissertation ?",
+    "r": "Citez court et exactement, en indiquant la partie et le chapitre. Dites ensuite qui parle : le narrateur, un personnage ou les deux à la fois, au discours indirect libre. Commentez enfin un mot, une image ou un temps verbal. Une citation sans analyse n’apporte rien au raisonnement."
+   }
+  ],
+  "fiche-bac": [
+   {
+    "q": "Comment réussir une lecture linéaire de Madame Bovary ?",
+    "r": "Situez l’extrait dans l’histoire, lisez-le avec le ton juste, puis annoncez le projet de lecture. Suivez les mouvements du texte en expliquant les procédés précis. Repérez toujours le point de vue, le discours indirect libre et l’ironie. Terminez par une ouverture limitée à une seule œuvre bien connue."
+   },
+   {
+    "q": "Quels passages faut-il connaître en priorité ?",
+    "r": "Retenez l’entrée de Charles en classe, les lectures du couvent, le bal de la Vaubyessard, l’ennui à Tostes, les comices agricoles, la promenade en forêt, la rupture de Rodolphe et l’agonie d’Emma. Ces scènes couvrent les trois parties et permettent de traiter presque tous les sujets."
+   },
+   {
+    "q": "Emma Bovary est-elle une héroïne ?",
+    "r": "Elle est l’héroïne du livre par sa place, mais elle n’accomplit rien d’exemplaire. Elle ment, dépense et néglige sa fille. Son refus de la médiocrité et son énergie la distinguent pourtant de son entourage. On peut la dire antihéroïne, à condition de montrer aussi ce qui la rend émouvante."
+   }
+  ]
+ }
+}

@@ -112,13 +112,15 @@ def subpages_legeres(b, lire):
 
 # le découpage de ces éditions commence par une préface, une notice ou un autre chapitre que le premier : pas de page « lire en ligne »
 DEBUT_DOUTEUX = {196, 206, 336, 367, 371, 447, 449, 541, 619, 620}
+DEBUT_EST_CHAPITRE_1 = {447}   # la section « (début) » de ces éditions est le chapitre I lui-même, sans préface
 LEGERES = {}   # {id: sous-pages} pour les œuvres sans fiche rédigée, rempli par seo.py
 
 def lire_en_ligne_chap(book_id):
     d = oeuvre_cache(book_id)
     if not d or not d["promet"]: return None
+    if book_id in DEBUT_EST_CHAPITRE_1: return {**d["chapitres"][0], "titre": "I"}
     for c in d["chapitres"]:
-        if EXCL.match(c["titre"]) or re.match(r"\W*((?:\w+ )?préface|introduction|avant-propos|notice|avertissement|dédicace|une comédie a|une comédie à propos|le roman »|à madame\b|à monseigneur|argument|vie de saint|avis\b|un mot de|quelques réflexions|lettre modérée)", c["titre"], re.I): continue
+        if EXCL.match(c["titre"]) or re.match(r"\W*((?:\w+ )?préface|(?:\w+ )?placet|introduction|avant-propos|notice|avertissement|dédicace|une comédie a|une comédie à propos|le roman »|à madame\b|à monseigneur|argument|vie de saint|avis\b|un mot de|quelques réflexions|lettre modérée)", c["titre"], re.I): continue
         if len(c["texte"].split()) < 150: continue
         return c
     return None

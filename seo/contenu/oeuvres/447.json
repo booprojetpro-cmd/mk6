@@ -1,0 +1,902 @@
+{
+ "id": 447,
+ "titre_court": "Une vie",
+ "genre": "roman réaliste",
+ "date": "1883",
+ "reponse_directe": "Une vie raconte l’existence de Jeanne, jeune noble normande sortie du couvent en 1819, pleine de rêves d’amour. Mariée au vicomte Julien de Lamare, avare et infidèle, puis ruinée par son fils Paul, elle perd peu à peu ses illusions, ses parents et son château des Peuples.",
+ "resume_court": "À dix-sept ans, Jeanne épouse en quelques semaines un voisin séduisant. Le voyage de noces en Corse lui donne ses seuls jours de passion. Au retour, elle découvre que son mari la trompe avec Rosalie, sa sœur de lait, puis avec une amie, la comtesse de Fourville. Le comte tue les amants. Jeanne reporte tout son amour sur Paul, qui s’enfuit et la ruine. Rosalie revient la sauver et lui apporte, à la dernière page, une petite-fille.",
+ "resume": [
+  "Mai 1819. Jeanne Le Perthuis des Vauds quitte le couvent de Rouen où son père l’a fait élever à l’écart du monde. Elle s’installe avec ses parents, le baron et la baronne Adélaïde, aux Peuples, un château posé sur la falaise près d’Yport. Dès la première nuit, à sa fenêtre, elle imagine l’homme qu’elle aimera. Le curé, l’abbé Picot, présente bientôt à la famille le vicomte Julien de Lamare, beau garçon peu fortuné. Une promenade en barque à Étretat et le baptême d’un bateau suffisent : ils se fiancent, et le mariage a lieu le 15 août.",
+  "La nuit de noces est une première blessure, car personne n’a rien expliqué clairement à la jeune fille. En Corse, pourtant, Jeanne connaît quelques semaines de bonheur physique et de liberté. Mais Julien marchande les pourboires, puis garde pour lui l’argent que la baronne avait donné à sa fille. Revenu aux Peuples, il fait chambre à part, se néglige, économise sur tout et frappe le petit domestique Marius. Jeanne comprend qu’elle n’a plus rien à attendre.",
+  "Un matin de neige, Rosalie, la servante et sœur de lait de Jeanne, accouche dans la chambre de sa maîtresse. Elle refuse de nommer le père. Quelques semaines plus tard, malade et glacée, Jeanne va chercher de l’aide chez son mari et trouve Rosalie auprès de lui. Elle s’enfuit pieds nus dans la neige jusqu’au bord de la falaise. On la sauve. Rosalie avoue que la liaison a commencé le jour du premier dîner de Julien aux Peuples. Le curé réconcilie tout le monde, d’autant que Jeanne est enceinte, et l’on marie Rosalie à Désiré Lecoq en lui donnant une ferme.",
+  "La naissance de Paul transforme Jeanne en mère passionnée. Le couple fréquente les Fourville, un comte colossal et sa femme Gilberte. Jeanne découvre dans un bois que Gilberte et Julien sont amants ; elle se tait. La baronne meurt subitement. En la veillant, Jeanne lit ses vieilles lettres et apprend que sa mère a eu elle aussi un amant. Elle brûle tout pour épargner son père.",
+  "Jeanne veut un second enfant et l’obtient par une ruse que lui souffle l’abbé Picot. Son successeur, l’abbé Tolbiac, fanatique, exige qu’elle dénonce l’adultère. Elle refuse. Peu après, on voit le prêtre sortir du château des Fourville ; le comte surprend les amants dans une cabane de berger, la pousse dans la pente et les tue. Le soir même, Jeanne accouche d’une fille morte. Tout le monde croit à un accident ; elle garde le secret.",
+  "Paul, surnommé Poulet, grandit entre sa mère, son grand-père et tante Lison, qui le gâtent. Envoyé tard au collège du Havre, il s’endette, sèche les cours à l’aide de fausses lettres et s’enfuit avec une femme. De Londres puis de Paris, il n’écrit que pour demander de l’argent. Le baron hypothèque ses terres et meurt d’une attaque chez un homme d’affaires. Tante Lison le suit dans la tombe. Au cimetière, une robuste paysanne relève Jeanne : c’est Rosalie, veuve et à l’aise, qui revient la servir sans gages après vingt-quatre ans.",
+  "Rosalie prend les comptes en main et fait vendre les Peuples. Les deux femmes s’installent dans une petite maison à Batteville. Jeanne va chercher son fils à Paris, mais il a déménagé sans payer, et elle ne rencontre que ses créanciers. Elle s’enferme alors dans ses souvenirs, épingle au mur ses vieux calendriers et revisite une dernière fois le château vide. Une lettre de Paul arrive enfin : sa compagne se meurt après avoir donné naissance à une fille. Rosalie part pour Paris, fait célébrer le mariage et rapporte l’enfant. Dans la carriole, Jeanne sent la chaleur du bébé et le couvre de baisers. Paul doit rentrer le lendemain. Rosalie conclut que la vie n’est ni si bonne ni si mauvaise qu’on le croit."
+ ],
+ "chapitres": [
+  {
+   "titre": "Chapitre 1 — Le départ du couvent et la nuit à la fenêtre",
+   "resume": "Le 3 mai 1819, à Rouen, Jeanne attend que la pluie cesse pour partir. Elle sort du couvent, elle a dix-sept ans, et son père, le baron, veut lui apprendre la vie au milieu de la nature. Pendant le trajet en calèche, il remet à la baronne ce qui reste d’une ferme vendue : la famille se ruine par bonté. Aux Peuples, Jeanne découvre sa chambre et ses tapisseries de Pyrame et Thysbé. La nuit, elle ne dort pas. À sa fenêtre, elle rêve d’un époux sans visage, de deux enfants, puis salue le lever du soleil comme le début de son existence. Le lendemain, elle descend à Yport avec son père et voit la mer.",
+   "citation": "C’était son soleil ! son aurore ! le commencement de sa vie ! le lever de ses espérances !"
+  },
+  {
+   "titre": "Chapitre 2 — Une vie libre au bord de la mer",
+   "resume": "Jeanne lit, court sur la falaise et nage loin du rivage. Le baron projette des réformes agricoles et pêche avec les marins. La baronne, obèse et persuadée d’avoir une hypertrophie du cœur, fait chaque jour son exercice dans l’allée, au bras de Rosalie. Elle pleure aussi sur ses reliques, un tiroir plein de vieilles lettres dont le lecteur saura plus tard ce qu’il cache. L’abbé Picot, gros curé tolérant et bavard, vient dîner et parle d’un nouveau paroissien, le vicomte de Lamare, qui a vendu le château de son père pour payer des dettes et songe à un mariage avantageux.",
+   "citation": "Une vie charmante et libre commença pour Jeanne."
+  },
+  {
+   "titre": "Chapitre 3 — Julien, la promenade à Étretat et le baptême de la barque",
+   "resume": "À la sortie de la messe, le curé présente Julien de Lamare. Beau, à l’aise, il plaît à la baronne par sa connaissance des généalogies. Il revient régulièrement. Un jour, on navigue jusqu’à Étretat avec le père Lastique ; Jeanne et Julien se promènent seuls dans un bois et se parlent de leurs goûts. Le soir, elle se demande s’il est l’époux promis. Le baron organise ensuite le baptême d’une barque nommée Jeanne, dont les jeunes gens sont parrain et marraine. La cérémonie ressemble à une noce. Julien propose que ce soient leurs fiançailles, et Jeanne accepte d’un regard.",
+   "citation": "Comme je le répéterai souvent, ce nom-là !"
+  },
+  {
+   "titre": "Chapitre 4 — Les fiançailles, tante Lison et le mariage",
+   "resume": "Le baron transmet la demande de Julien et Jeanne dit oui. On invite seulement tante Lison, sœur effacée de la baronne, à qui personne ne prête attention. Un soir, elle éclate en sanglots en entendant Julien s’inquiéter des pieds mouillés de sa fiancée : nul ne lui a jamais parlé ainsi. Le mariage est célébré le 15 août. Le soir, la baronne refuse de renseigner sa fille ; le baron le fait en termes si vagues que Jeanne ne comprend pas. La nuit de noces, subie dans la peur et la douleur, lui laisse une désillusion profonde, tandis que son mari s’endort.",
+   "citation": "Pourquoi tomber si vite dans le mariage comme dans un trou ouvert sous vos pas ?"
+  },
+  {
+   "titre": "Chapitre 5 — Le voyage de noces en Corse",
+   "resume": "La baronne donne deux mille francs à sa fille. Le couple gagne Marseille puis Ajaccio. Jeanne s’enthousiasme pour les paysages, mais Julien discute chaque note et chaque pourboire, ce qui l’humilie. Dans le val d’Ota, près d’une source, elle découvre enfin le plaisir et se croit heureuse. À Évisa, une jeune Corse lui demande un pistolet pour tuer son beau-frère. À Bastia, Julien se fait confier la bourse. De retour à Paris, quand Jeanne réclame son argent pour ses achats, il ne lui rend que cent francs. Elle n’achète que le pistolet promis.",
+   "citation": "Il lui semblait qu’elle venait d’accomplir le tour du bonheur."
+  },
+  {
+   "titre": "Chapitre 6 — Le retour aux Peuples et l’ennui",
+   "resume": "Jeanne retrouve le château en automne et ne reconnaît plus rien de ce qu’elle aimait. Elle s’aperçoit que son avenir n’a plus de contenu. Julien fait chambre à part, laisse pousser sa barbe et gouverne la fortune de la famille en avare. Il fait repeindre les armoiries de la calèche pour aller chez les Briseville, petits nobles momifiés dans leur salon glacé. En route, il gifle puis bat le jeune Marius, et le baron doit l’arrêter. En janvier, les parents repartent pour Rouen. Une dernière promenade à Yport montre à Jeanne la solitude de chaque être.",
+   "citation": "Alors elle s’aperçut qu’elle n’avait plus rien à faire, plus jamais rien à faire."
+  },
+  {
+   "titre": "Chapitre 7 — L’accouchement de Rosalie et la fuite dans la neige",
+   "resume": "L’hiver se passe en parties de cartes. Rosalie, changée et triste, accouche brusquement dans la chambre de Jeanne. Julien veut la chasser ; Jeanne, qui ne soupçonne rien, la garde. Une nuit de gel, se croyant mourante, elle entre chez son mari et le trouve avec la servante. Elle s’enfuit pieds nus jusqu’à la falaise, pense à se tuer, puis à la douleur de ses parents. Après une longue fièvre, elle apprend qu’elle est enceinte. Devant le curé, Rosalie avoue tout. L’abbé Picot rappelle au baron ses propres aventures, prêche le pardon et réunit les mains des époux.",
+   "citation": "Oh ! sa vie était cassée, toute joie finie, toute attente impossible"
+  },
+  {
+   "titre": "Chapitre 8 — La naissance de Paul",
+   "resume": "Jeanne attend son enfant sans joie. Les Fourville viennent en voisins et Julien, soudain rasé et parfumé, retrouve son élégance devant la comtesse. Fin juillet, Jeanne accouche avant terme, dans la souffrance et la révolte contre son mari. Le premier cri du bébé la bouleverse : elle devient une mère exclusive, jusqu’à passer ses nuits près du berceau. Julien, jaloux et furieux, découvre que les parents de Jeanne donnent à Rosalie la ferme de Barville, qui vaut vingt mille francs. Il tente de réduire la somme, mais le paysan Désiré Lecoq marchande mieux que lui et épouse Rosalie.",
+   "citation": "Dès lors elle n’eut plus qu’une pensée : son enfant."
+  },
+  {
+   "titre": "Chapitre 9 — L’adultère de Gilberte et la mort de la baronne",
+   "resume": "Jeanne et Julien visitent les Fourville dans leur château au bord d’un étang, puis les Coutelier, sommet de la noblesse locale. Au printemps, des promenades à cheval réunissent les deux couples. Retournée seule au bois d’Étretat, Jeanne trouve les chevaux de Julien et de Gilberte attachés à un arbre et comprend. Elle choisit de se taire. La baronne, très affaiblie, meurt d’un coup pendant sa promenade. La nuit de la veillée, Jeanne lit ses lettres et découvre qu’elle a aimé Paul d’Ennemare, un ami du baron. Elle brûle toute la correspondance avant le jour.",
+   "citation": "Tout n’était donc que misère, chagrin, malheur et mort."
+  },
+  {
+   "titre": "Chapitre 10 — L’abbé Tolbiac et la cabane du berger",
+   "resume": "Paul tombe malade, et Jeanne désire un second enfant. Julien refuse ; l’abbé Picot conseille à Jeanne de se dire enceinte, et la ruse réussit. Le curé part, remplacé par l’abbé Tolbiac, jeune homme rigide qui pourchasse les amoureux. Il séduit d’abord Jeanne par sa ferveur, puis la maudit parce qu’elle refuse de dénoncer Julien. Il tue à coups de pied une chienne qui met bas, et le baron le jette dehors. En mai, le comte de Fourville surprend sa femme et Julien dans une cabane roulante et la précipite dans le ravin. Jeanne met au monde une fille morte.",
+   "citation": "J’sommes tous égaux, là-devant."
+  },
+  {
+   "titre": "Chapitre 11 — L’enfance de Paul, ses dettes et les deuils",
+   "resume": "Jeanne, son père et tante Lison vivent en adoration devant Paul, qu’ils appellent Poulet. On l’élève hors de l’Église et on le fatigue le moins possible. À quinze ans, il ne sait presque rien. Le baron impose le collège du Havre. À vingt ans, Paul joue, fait des dettes et s’enfuit avec une fille entretenue. Ses lettres réclament de l’argent, puis ses affaires font faillite. Le baron, qui a hypothéqué ses biens, meurt d’apoplexie ; l’abbé Tolbiac lui refuse l’église. Tante Lison meurt à son tour. Rosalie, devenue veuve, revient s’occuper de Jeanne et découvre l’étendue de la ruine.",
+   "citation": "Oh ! moi, je n’ai pas eu de chance. Tout a mal tourné pour moi."
+  },
+  {
+   "titre": "Chapitre 12 — La vente des Peuples",
+   "resume": "Rosalie dirige la maison, consulte un notaire et calcule ce qu’on peut sauver. Il faut vendre le château et cesser de payer pour Paul. Jeanne résiste, puis cède quand son fils demande encore dix mille francs. Elle signe la vente à M. Jeoffrin, ancien raffineur de sucre. Elle trie les meubles, fouille le grenier plein d’objets oubliés et fait la connaissance de Denis Lecoq, fils de Rosalie et de Julien, donc frère de Paul. Le jour du départ, sous la pluie, elle s’évanouit. La carriole éclabousse l’abbé Tolbiac, et l’on revient chercher Massacre, le vieux chien.",
+   "citation": "Te rappelles-tu, ma fille, comme il pleuvait quand nous sommes parties de Rouen pour venir ici…"
+  },
+  {
+   "titre": "Chapitre 13 — Batteville et le voyage à Paris",
+   "resume": "Dans la petite maison de Batteville, la mer manque à Jeanne. Massacre hurle la nuit et meurt. Paul demande l’autorisation d’épouser sa compagne ; Jeanne refuse et décide d’aller le reprendre. Elle prend pour la première fois le train, vêtue d’une robe à carreaux verts qui fait rire les passants. Rue du Sauvage, le portier lui apprend que Paul est parti sans payer. Elle erre dans Paris, s’adresse à la police, et ne voit venir que des créanciers, à qui elle donne tout. Rosalie lui envoie de quoi rentrer.",
+   "citation": "Et elle se sentait plus seule dans cette foule agitée, plus perdue, plus misérable qu’au milieu des champs déserts."
+  },
+  {
+   "titre": "Chapitre 14 — Les calendriers, le retour au château et la petite-fille",
+   "resume": "Jeanne ne bouge plus de son fauteuil et vit dans le passé. Elle retrouve ses anciens calendriers, les accroche aux murs et tente de reconstituer ses journées. Rosalie l’emmène aux Peuples : elle parcourt les pièces vides, croit voir ses parents devant la cheminée, embrasse les marques de la taille de Paul. Au retour, une lettre annonce que la compagne de Paul se meurt et qu’il a une fille. Rosalie va la chercher. À la gare, elle tend le bébé à Jeanne, qui l’embrasse follement, et prononce la phrase finale sur la vie.",
+   "citation": "La vie, voyez-vous, ça n’est jamais si bon ni si mauvais qu’on croit."
+  }
+ ],
+ "personnages_intro": "Le roman se resserre autour d’une famille, les Le Perthuis des Vauds, et de ses voisins. Jeanne est présente dans presque toutes les scènes ; les autres entrent dans sa vie, la déçoivent ou la quittent. Rosalie seule fait le chemin inverse : elle part, puis revient.",
+ "personnages": [
+  {
+   "nom": "Jeanne Le Perthuis des Vauds",
+   "role": "héroïne, fille du baron, épouse de Julien, mère de Paul",
+   "description": "Blonde aux yeux bleus, gaie et sportive, elle sort du couvent à dix-sept ans sans rien savoir du monde. Elle attend l’amour avant d’avoir rencontré quelqu’un, puis prête à Julien les qualités de son rêve. Chaque découverte lui retire une confiance : son mari, sa servante, son amie, sa mère, son fils. Elle n’est pas seulement victime. Elle subit, se tait, évite les décisions, et gâte Paul au point de le rendre incapable de vivre. Vieillie avant l’âge, les cheveux blancs, elle finit par vivre de souvenirs. Sa capacité d’espérer reste pourtant intacte : un beau jour de printemps ou la chaleur d’un nouveau-né suffisent à la réveiller. Maupassant fait d’elle une femme ordinaire, ce que dit déjà l’article indéfini du titre.",
+   "citation": "C’est moi qui n’ai pas eu de chance dans la vie.",
+   "citation_source": "chapitre 14, Jeanne"
+  },
+  {
+   "nom": "Julien de Lamare",
+   "role": "vicomte, mari de Jeanne",
+   "description": "Il a la beauté qui plaît aux femmes et déplaît aux hommes. Ruiné par les dettes de son père, il cherche un mariage avantageux et l’obtient en trois mois. Une fois marié, il cesse de jouer : barbe négligée, vieil habit taché, cognac. Il compte chaque sou, supprime même la galette que Jeanne mange le matin, frappe Marius et refuse que l’on dote Rosalie, dont il est pourtant le séducteur. Il redevient élégant quand il courtise Gilberte de Fourville. Il n’est pas un monstre de mélodrame : sa médiocrité, son égoïsme et sa certitude d’être dans son droit suffisent à détruire sa femme. Il meurt au chapitre 10, dans la cabane précipitée par le comte.",
+   "citation": "Je n’aime pas être volé.",
+   "citation_source": "chapitre 5, Julien"
+  },
+  {
+   "nom": "Le baron Simon-Jacques Le Perthuis des Vauds",
+   "role": "père de Jeanne",
+   "description": "Gentilhomme du siècle des Lumières, admirateur de Rousseau, il adore la nature et déteste les dogmes. Il a voulu protéger sa fille en la gardant ignorante, et cette idée généreuse la livre sans défense au mariage. Il donne sans compter, vend ses fermes l’une après l’autre et cède souvent devant Julien. Il sait pourtant arrêter les coups portés à Marius et jeter l’abbé Tolbiac hors de chez lui. Le curé Picot lui rappelle qu’il a lui aussi trompé sa femme, et sa colère tombe. Il est pourtant le seul à dire à Jeanne qu’elle sacrifie Paul à son propre bonheur. Il meurt d’une attaque en réglant les dettes de son petit-fils.",
+   "citation": "Que veux-tu, fillette, nous n’y pouvons rien.",
+   "citation_source": "chapitre 6, le baron"
+  },
+  {
+   "nom": "La baronne Adélaïde, dite petite mère",
+   "role": "mère de Jeanne",
+   "description": "Énorme, essoufflée, fière de sa maladie de cœur, elle fait sourire par ses manies : l’exercice quotidien dans l’allée, la passion des généalogies. Elle pleure en lisant Corinne et en remuant ses vieilles lettres. Jeanne lui ressemble plus qu’elle ne le croit, par le goût du rêve et des souvenirs. Sa mort, au chapitre 9, révèle une autre femme : elle a aimé Paul d’Ennemare, ami de son mari. La trace de son pied dans l’herbe, qui s’efface au chapitre suivant, devient l’image de l’oubli.",
+   "citation": "Ce sont mes reliques qui m’ont fait ça.",
+   "citation_source": "chapitre 9, la baronne"
+  },
+  {
+   "nom": "Rosalie",
+   "role": "servante et sœur de lait de Jeanne",
+   "description": "Au début, c’est une forte fille gaie que la famille traite presque comme une enfant de la maison. Prise par Julien le soir de son premier dîner au château, elle n’ose ni crier ni parler, et accouche au pied du lit de sa maîtresse. On la marie avec une ferme pour dot. Elle disparaît alors pendant vingt-quatre ans. Quand elle revient, veuve et prospère, les rôles sont inversés : elle commande, compte, gronde et soigne. Son bon sens paysan s’oppose aux rêveries de Jeanne, à qui elle rappelle que d’autres travaillent pour manger. C’est elle qui va chercher le bébé à Paris et qui a le dernier mot du roman.",
+   "citation": "Vous avez mal été mariée, v’là tout.",
+   "citation_source": "chapitre 11, Rosalie"
+  },
+  {
+   "nom": "Paul de Lamare, dit Poulet",
+   "role": "fils de Jeanne et de Julien",
+   "description": "Né avant terme, il devient l’idole de trois adultes. Il décide de tout, n’apprend rien et ne quitte la maison qu’à quinze ans. Au collège, il découvre les camarades, puis le jeu et les femmes. Le roman le montre ensuite presque uniquement par ses lettres, toutes construites de même : tendresse, catastrophe, demande d’argent. Il ruine sa mère sans méchanceté déclarée, avec l’inconscience d’un enfant gâté. La dernière lettre annonce une naissance et un deuil. Il doit revenir le lendemain, mais le récit s’arrête avant qu’on le voie.",
+   "citation": "Je serais une brute, si je ne lui témoignais pas ma reconnaissance.",
+   "citation_source": "chapitre 13, lettre de Paul"
+  },
+  {
+   "nom": "Tante Lison",
+   "role": "sœur de la baronne",
+   "description": "On ne la remarque pas quand elle arrive ni quand elle part. À vingt ans, elle s’est jetée à l’eau, et la famille en parle comme d’un caprice. Ses sanglots devant les fiancés, au chapitre 4, révèlent un besoin d’amour que personne n’a vu ; Jeanne et Julien ont surtout envie de rire. Plus tard, elle partage l’éducation de Paul, qui la néglige aussi. Elle annonce ce que Jeanne deviendra : une femme oubliée. Elle meurt à soixante-huit ans, en promettant de demander à Dieu d’avoir pitié de sa nièce.",
+   "citation": "Ma pauvre petite Jeanne, je vais demander au bon Dieu qu’il ait pitié de toi.",
+   "citation_source": "chapitre 11, tante Lison"
+  },
+  {
+   "nom": "L’abbé Picot",
+   "role": "curé d’Étouvent",
+   "description": "Gros, rouge et rieur, il connaît ses paroissiens et n’en attend pas l’impossible. C’est lui qui présente Julien à la famille, qui bénit le mariage, puis qui obtient le pardon de Jeanne en rappelant que les maris sont rarement fidèles. Sa bonhomie a donc un prix : elle excuse Julien et demande à la femme trompée de se résigner. Il lui conseille aussi le mensonge qui lui permettra d’avoir un second enfant. Jeanne le regrette quand il est nommé à Goderville.",
+   "citation": "Mariez-les, l’abbé, mariez-les, ne vous occupez pas d’autre chose.",
+   "citation_source": "chapitre 10, l’abbé Picot"
+  },
+  {
+   "nom": "L’abbé Tolbiac",
+   "role": "successeur de l’abbé Picot",
+   "description": "Très jeune, maigre, les yeux cernés, il veut gouverner le pays avec le château. Il hait l’amour, jette des pierres aux couples et refuse l’absolution. Sa violence éclate quand il massacre une chienne en train de mettre bas devant des enfants. Il presse Jeanne de dénoncer Julien, puis on le voit sortir de chez le comte de Fourville peu avant le meurtre : le narrateur laisse deviner le lien. Il refuse des funérailles religieuses au baron et guette encore le départ de Jeanne au chapitre 12.",
+   "citation": "Avec moi, il faudra que tout cela change.",
+   "citation_source": "chapitre 10, l’abbé Tolbiac"
+  },
+  {
+   "nom": "Gilberte de Fourville",
+   "role": "comtesse, maîtresse de Julien",
+   "description": "Pâle, blonde, les yeux exaltés, elle semble à Jeanne une châtelaine de conte et une amie sûre. Excellente cavalière, elle entraîne Julien dans de longues promenades. Ses colères puis sa joie soudaine marquent les étapes de la liaison, que Jeanne ne sait pas lire. Sa trahison blesse l’héroïne davantage que celle de Julien, dont elle n’attend plus rien. Quand l’abbé Tolbiac les surveille, elle et Julien changent seulement leurs précautions. Elle meurt avec lui dans la cabane du berger.",
+   "citation": "Oh ! quand vous serez guérie, nous galoperons tous les trois par le pays.",
+   "citation_source": "chapitre 8, Gilberte"
+  },
+  {
+   "nom": "Le comte de Fourville",
+   "role": "mari de Gilberte, chasseur",
+   "description": "Sa réputation d’ogre est fausse : ce géant roux adore sa femme, embrasse le petit Paul et souffre de ne pas avoir d’enfant. Jeanne et lui se comprennent, car tous deux sont droits et trompés. Au chapitre 9, son ombre immense sur les arbres de l’étang prépare le lecteur à sa force. Lorsqu’il sait la vérité, il rampe jusqu’à la cabane, la verrouille et la traîne vers le vide. Il éprouve un immense soulagement en apprenant que Gilberte est morte.",
+   "citation": "Je sens qu’elle m’aime. Jusqu’à présent je n’en étais pas sûr.",
+   "citation_source": "chapitre 9, le comte"
+  },
+  {
+   "nom": "Denis Lecoq",
+   "role": "fils de Rosalie et de Julien",
+   "description": "Demi-frère de Paul, il est son contraire. Élevé à la ferme, travailleur et marié, il a repris le bien de sa mère. Il apparaît au chapitre 12 pour le déménagement, et Jeanne cherche sur son visage les traits de Julien. C’est lui qui conduit la carriole du départ et qui éclabousse l’abbé Tolbiac. Jeanne, émue, aurait voulu l’embrasser et n’ose pas. Au dernier chapitre, il l’emmène revoir les Peuples. L’enfant illégitime que Julien voulait chasser réussit mieux que l’héritier choyé.",
+   "citation": "Bonjour, madame Jeanne, ça va bien ?",
+   "citation_source": "chapitre 12, Denis"
+  },
+  {
+   "nom": "Désiré Lecoq",
+   "role": "paysan, mari de Rosalie",
+   "description": "Il se présente en blouse neuve pour négocier son mariage. Le curé lui a promis vingt mille francs, Julien quinze cents : il vient vérifier. La scène du chapitre 8 est une comédie du marchandage normand, conclue par une poignée de main comme pour l’achat d’une vache. Rosalie dira plus tard qu’il fut un brave homme et qu’il sut amasser du bien. Julien, lui, croyait régler l’affaire à bas prix et découvre trop tard que la ferme est donnée. Ce mariage d’argent aura mieux réussi que le mariage d’amour de Jeanne.",
+   "citation": "I n’est qu’les bons comptes qui font les bons amis",
+   "citation_source": "chapitre 8, Désiré Lecoq"
+  },
+  {
+   "nom": "La compagne de Paul",
+   "role": "femme aimée par Paul, puis son épouse",
+   "description": "Elle n’a pas de nom et ne paraît jamais en scène. Jeanne l’imagine toute-puissante et la hait comme une voleuse d’enfant. Les lettres de Paul donnent une autre image : elle a dépensé pour lui tout ce qu’elle avait et partage sa misère. Le narrateur ne tranche pas. Paul demande à l’épouser au chapitre 13, Jeanne refuse, et l’union n’est célébrée que sur son lit de mort. Sa mort provoque chez Jeanne une joie que le texte juge abominable, et sa fille devient l’espoir des dernières lignes."
+  },
+  {
+   "nom": "Marius, Ludivine et le père Simon",
+   "role": "domestiques des Peuples",
+   "description": "Ludivine tient la cuisine, le père Simon conduit la calèche avant que Julien, par économie, ne l’envoie au jardin. Marius, jeune vacher noyé dans une livrée trop grande, déclenche un fou rire général, puis reçoit les coups de Julien. Le vieux Simon part chercher le médecin, retrouve Jeanne dans la neige et court le pays pour nourrir les chiots. Leur sort suit celui de la maison : Marius se marie et part, les deux autres vieillissent sur place et reçoivent de Jeanne une petite rente quand le château est vendu."
+  },
+  {
+   "nom": "Les Briseville et les Coutelier",
+   "role": "nobles du voisinage",
+   "description": "Les Briseville vivent cachés dans un salon couvert de housses et consacrent leurs journées à écrire à des parents titrés. Le marquis et la marquise de Coutelier, plus puissants, reçoivent comme des souverains. Jeanne et son père s’amusent à imiter les premiers ; les seconds les paralysent. Ces visites donnent au roman sa part de satire : une caste figée, occupée d’armoiries. Au chapitre 11, la marquise rompt avec Jeanne parce que Paul n’a pas fait sa première communion.",
+   "citation": "La société se divise en deux classes : les gens qui croient en Dieu et ceux qui n’y croient pas.",
+   "citation_source": "chapitre 11, la marquise de Coutelier"
+  },
+  {
+   "nom": "Le père Lastique",
+   "role": "marin d’Yport",
+   "description": "Ce vieux matelot à la pipe toujours allumée emmène Jeanne, son père et Julien à Étretat. C’est lui qui dit tout haut que les jeunes gens feraient un beau couple. Son nez rouge, assailli par une mouche, provoque le fou rire du déjeuner. Il devient patron de la barque offerte par le baron. Pour Jeanne, son nom reste lié au bonheur des débuts : elle l’évoque sur le bateau de Corse, puis au bord de la falaise, la nuit où elle pense mourir.",
+   "citation": "M’est avis que ça ferait un joli couple tout de même.",
+   "citation_source": "chapitre 3, le père Lastique"
+  },
+  {
+   "nom": "Paul d’Ennemare",
+   "role": "ami du baron, ancien amant de la baronne",
+   "description": "Il n’existe que par ses lettres, que Jeanne ouvre en veillant sa mère. Il y supplie, donne des rendez-vous et demande chaque fois que l’on brûle le papier, ce que la baronne n’a pas fait. Le baron l’appelait affectueusement son pauvre vieux Paul et ne semble rien avoir su. Un simple billet d’acceptation à dîner, signé de son nom, permet à Jeanne de l’identifier. Ce fantôme suffit à ruiner l’image que Jeanne gardait de sa famille.",
+   "citation": "Surtout brûle cette lettre.",
+   "citation_source": "chapitre 9, lettre de Paul d’Ennemare"
+  },
+  {
+   "nom": "La veuve Dentu",
+   "role": "sage-femme et garde du pays",
+   "description": "Elle soigne Rosalie après son accouchement, assiste Jeanne à la naissance de Paul, puis arrive au château à la mort de la baronne, comme si elle l’avait devinée. Accueillir les nouveau-nés et laver les morts sont pour elle un même métier. Son calme professionnel contraste avec l’affolement de la famille et rappelle que naissances et décès sont, au village, des faits ordinaires. La nuit de la veillée, elle s’endort tranquillement dans un fauteuil, comme une personne chez elle partout où la mort est entrée.",
+   "citation": "je m’y connais, elle a passé",
+   "citation_source": "chapitre 9, la veuve Dentu"
+  },
+  {
+   "nom": "Massacre",
+   "role": "chien des Peuples",
+   "description": "Seul survivant de la portée dont l’abbé Tolbiac a tué la mère, il est nourri par une chatte, puis au biberon par Jeanne. Le baron lui donne son nom. Compagnon d’enfance de Paul, dont il partage le lit, il est ensuite oublié, retrouvé aveugle dans l’écurie, puis emmené à Batteville, où il hurle chaque nuit avant de mourir. Jeanne se reconnaît en lui au dernier chapitre : une vieille créature arrachée à sa maison.",
+   "citation": "je suis comme « Massacre » aux derniers jours",
+   "citation_source": "chapitre 14, Jeanne"
+  }
+ ],
+ "analyse_intro": "Une vie suit une femme de dix-sept ans jusqu’à la vieillesse, sans intrigue à énigme. L’intérêt vient des échos : un lieu, un objet ou une saison reviennent et mesurent ce que Jeanne a perdu.",
+ "themes": [
+  {
+   "titre": "Pourquoi Une vie est-il un roman de la désillusion ?",
+   "texte": [
+    "Au premier chapitre, Jeanne a déjà vécu son bonheur en pensée. Elle ne connaît pas encore Julien, mais elle a prévu l’amour, la maison et les deux enfants. La réalité ne peut que décevoir un rêve aussi complet. Maupassant organise le roman comme une suite de pertes : la nuit de noces détruit l’idée de l’amour, l’affaire de la bourse celle de la confiance, la faute de Rosalie celle du couple, la liaison de Gilberte celle de l’amitié, les lettres de la baronne celle de la famille, la fuite de Paul celle de la maternité.",
+    "Le même décor sert de mesure. Le val d’Ota, le bois d’Étretat, l’allée de la baronne sont revus plus tard, et le contraste fait mal. Au chapitre 6, il suffit de quelques semaines pour que le jardin de mai devienne un lieu de mort. Au dernier chapitre, le château est vide.",
+    "Jeanne n’apprend pas vraiment à moins rêver. Elle déplace son attente, du mari vers le fils, puis vers la petite-fille. La désillusion est donc aussi le portrait d’un caractère, incapable de vivre sans espérer."
+   ],
+   "citations": [
+    "Voilà donc ce qu’il appelle être sa femme ; c’est cela ! c’est cela !",
+    "On pleure parfois des illusions avec autant de tristesse que les morts.",
+    "Elle marchait à pas muets, toute seule dans l’immense château silencieux, comme à travers un cimetière."
+   ],
+   "citations_refs": [
+    "chapitre 4, Jeanne",
+    "chapitre 9, narrateur",
+    "chapitre 14, narrateur"
+   ]
+  },
+  {
+   "titre": "Quelle image du mariage Maupassant donne-t-il ?",
+   "texte": [
+    "Le mariage de Jeanne se décide en quelques semaines. On connaît la famille de Julien, ses revenus, ses alliances ; personne ne s’interroge sur son caractère. Le baron rappelle bien que sa fille est plus riche que le prétendant, mais il écarte la question par délicatesse. Rosalie résumera l’erreur au chapitre 11 : on ne se marie pas sans connaître son futur.",
+    "L’ignorance de la jeune fille aggrave tout. Sa mère refuse de lui parler, son père le fait par allusions et lui dit surtout qu’elle appartient à son mari. Le romancier dénonce ainsi une éducation qui prétend protéger et qui désarme. Ensuite, la loi et l’habitude donnent le pouvoir au mari : Julien gère l’argent, choisit les visites, commande et frappe les domestiques.",
+    "Quand l’infidélité éclate, chacun conseille de pardonner. Le curé juge la chose banale, le baron se tait parce qu’il a fait de même, la baronne sourit à ses souvenirs. Jeanne se retrouve seule à trouver cela grave. Le roman oppose à ce mariage d’inclination l’union arrangée de Rosalie et de Désiré Lecoq, marchandée comme une vente, et qui réussit."
+   ],
+   "citations": [
+    "tu appartiens tout entière à ton mari",
+    "Il était devenu un étranger pour elle, un étranger dont l’âme et le cœur lui restaient fermés.",
+    "On n’se marie pas comme ça aussi, sans seulement connaître son prétendu."
+   ],
+   "citations_refs": [
+    "chapitre 4, le baron",
+    "chapitre 6, narrateur",
+    "chapitre 11, Rosalie"
+   ]
+  },
+  {
+   "titre": "Quel rôle jouent la nature et les saisons dans Une vie ?",
+   "texte": [
+    "Le paysage accompagne Jeanne à chaque étape. Le printemps et l’été portent l’espoir : arrivée aux Peuples en mai, mariage en août, chaleur de la Corse. L’automne et l’hiver apportent la déception : retour sous les feuilles mortes, découverte de la trahison dans la neige, départ du château sous une pluie d’automne, voyage à Paris en décembre. La fin revient au printemps.",
+    "La nature n’est pourtant pas une simple image des sentiments. Elle est souvent indifférente, ou même ironique. La nuit où Jeanne veille sa mère est tiède et parfumée, et l’aube est rose. L’héroïne s’étonne que tant de beauté existe sans bonheur. La tempête du chapitre 10, elle, sert d’alibi au crime du comte.",
+    "Le baron voit dans la nature une divinité qui crée sans but. L’abbé Tolbiac la hait et tue une chienne qui met bas. Entre les deux, Jeanne aime les paysages, mais s’effraie de la vie animale quand elle la retrouve chez les hommes. La mer, enfin, ouvre et ferme son histoire : elle lui manque cruellement à Batteville."
+   ],
+   "citations": [
+    "trois seules choses étaient vraiment belles dans la création : la lumière, l’espace et l’eau",
+    "Oh ! comme j’ai envie de voir la mer !",
+    "car peut-on, malgré la rigueur acharnée du sort, ne pas espérer toujours, quand il fait beau ?"
+   ],
+   "citations_refs": [
+    "chapitre 3, narrateur",
+    "chapitre 13, Jeanne",
+    "chapitre 14, narrateur"
+   ]
+  },
+  {
+   "titre": "Pourquoi l’argent provoque-t-il la ruine de la famille ?",
+   "texte": [
+    "Dès le voyage en calèche, le baron vient de vendre une neuvième ferme sur trente et une. Lui et sa femme donnent, prêtent, ne comptent pas. Leur générosité est sympathique, mais le narrateur la compare à un trou sans fond. Une noblesse terrienne vit sur un capital qu’elle ne sait plus gérer.",
+    "Julien représente l’excès contraire. Il rogne les salaires, vend les chevaux, oblige les fermiers à fournir une bête chacun, ce qui donne un attelage ridicule. Il tient cependant à ses armoiries. Son avarice n’enrichit personne et empoisonne la vie quotidienne.",
+    "Paul achève la ruine. Il doit d’abord quinze mille francs, puis quatre-vingt-cinq mille ; sa faillite laisse un déficit de deux cent trente-cinq mille. Chaque lettre apporte un chiffre. La Bourse et les compagnies de paquebots appartiennent à une époque nouvelle que la famille ne comprend pas. Le château passe à un ancien raffineur de sucre. Seule Rosalie, paysanne, connaît la valeur des choses : elle calcule, coupe les dépenses et sauve de quoi vivre."
+   ],
+   "citations": [
+    "Mais c’est fait pour être dépensé, l’argent.",
+    "Les petits ruisseaux font les grandes rivières.",
+    "sans argent, il n’y a plus que des manants"
+   ],
+   "citations_refs": [
+    "chapitre 7, la baronne",
+    "chapitre 7, Julien",
+    "chapitre 11, Rosalie"
+   ]
+  },
+  {
+   "titre": "Comment Maupassant critique-t-il la religion ?",
+   "texte": [
+    "Deux prêtres se succèdent et s’opposent. L’abbé Picot est gourmand, tolérant, peu exigeant. Il arrange les mariages, ferme les yeux et cherche la paix. Sa douceur aide parfois, mais elle laisse les choses en l’état : après l’aveu de Rosalie, il réunit les mains des époux comme on règle une affaire.",
+    "L’abbé Tolbiac veut au contraire tout purifier. Il confond la foi et la domination, et compte sur l’appui du château pour se faire obéir. Sa haine de l’amour devient cruauté. Le meurtre de la chienne, devant des enfants qui regardaient sans malice, montre de quel côté se trouve l’impureté. Le narrateur suggère ensuite qu’il a averti le comte.",
+    "Le baron défend une religion de la nature, sans Église. Jeanne hésite entre ces voix. Elle a une foi de sentiment, se laisse séduire par l’exaltation de Tolbiac, puis s’éloigne. Dans le malheur, elle retourne en cachette demander l’absolution. Face à la marquise de Coutelier, elle trouve la formule la plus ferme de tout le roman et refuse un Dieu réservé à un camp."
+   ],
+   "citations": [
+    "Vous croyez, madame, au Dieu d’un parti. Moi, je crois au Dieu des honnêtes gens.",
+    "Cet homme-là, c’est un inquisiteur !",
+    "Voyons, monsieur le baron, entre nous, il a fait comme tout le monde."
+   ],
+   "citations_refs": [
+    "chapitre 11, Jeanne",
+    "chapitre 10, le baron",
+    "chapitre 7, l’abbé Picot"
+   ]
+  },
+  {
+   "titre": "Jeanne est-elle une bonne mère ?",
+   "texte": [
+    "La naissance de Paul sauve Jeanne du désespoir. Le narrateur parle d’une mère fanatique, d’autant plus exaltée que l’épouse a été déçue. L’enfant doit remplacer tout ce que Julien n’a pas donné. Elle est jalouse de la nourrice, puis du baron, puis de la compagne de son fils.",
+    "Cet amour empêche Paul de grandir. À dix ans, on interrompt ses leçons pour ne pas le fatiguer. À vingt ans, sa mère lui demande encore s’il a froid aux pieds. Le baron prononce l’accusation la plus lucide : elle sacrifie l’enfant à son propre bonheur. Quand Paul s’enfuit, il est incapable de travailler et revient toujours à la même source d’argent.",
+    "Maupassant ne fait pourtant pas de Jeanne une coupable. Son excès vient de sa solitude, et sa douleur est réelle. Le surnom de Poulet, qu’elle trace du doigt dans le vide au dernier chapitre, est à la fois ridicule et déchirant. L’arrivée de la petite-fille pose la question une seconde fois."
+   ],
+   "citations": [
+    "J’ai été si malheureuse… si malheureuse !",
+    "tu sacrifies ton enfant à ton bonheur particulier",
+    "Tu n’as pas froid aux pieds, Poulet ?"
+   ],
+   "citations_refs": [
+    "chapitre 11, Jeanne",
+    "chapitre 11, le baron",
+    "chapitre 11, Jeanne"
+   ]
+  },
+  {
+   "titre": "Quelle est la morale d’Une vie ?",
+   "texte": [
+    "La phrase finale ressemble à une morale : la vie n’est jamais si bonne ni si mauvaise qu’on le croit. Elle est dite par Rosalie, non par le narrateur, et il faut la recevoir comme la leçon d’un personnage. Rosalie a été séduite, éloignée, puis elle a travaillé et prospéré. Elle parle d’expérience.",
+    "Cette sagesse corrige Jeanne sur deux points. La jeune fille attendait trop, la vieille femme n’attend plus rien. Entre l’illusion et le désespoir, la servante propose de prendre les jours comme ils viennent. Le roman, lui, paraît plus sombre que sa conclusion : les malheurs y sont nombreux et les joies très courtes.",
+    "On peut donc lire la fin de deux façons. Soit la naissance de l’enfant prouve que rien n’est jamais fini. Soit le cycle recommence, avec les mêmes baisers excessifs et les mêmes espoirs. Maupassant n’impose pas de réponse. Le titre va dans ce sens : une vie parmi d’autres, ni exemplaire ni exceptionnelle."
+   ],
+   "citations": [
+    "La vie, voyez-vous, ça n’est jamais si bon ni si mauvais qu’on croit.",
+    "Ça n’est pas toujours gai, la vie.",
+    "Il y a toujours un moment où il faut se séparer"
+   ],
+   "citations_refs": [
+    "chapitre 14, Rosalie",
+    "chapitre 6, Jeanne",
+    "chapitre 14, Rosalie"
+   ]
+  },
+  {
+   "titre": "Comment Maupassant rend-il cette existence si vraie ?",
+   "texte": [
+    "Le récit s’appuie sur des faits mesurables. On sait que la baronne donne deux mille francs, que la ferme de Barville en vaut vingt mille, que l’échelle du salon marque un mètre cinquante-huit quand Paul a quinze ans. Les lieux ont un nom et une place sur la carte, et les paysans parlent leur langue, avec ses élisions et ses calculs.",
+    "Le narrateur commente peu. Il préfère montrer une scène et laisser le lecteur juger : une bourse que l’on tend, un attelage grotesque, des fermiers qui discutent de matelas devant deux cadavres. Le point de vue est le plus souvent celui de Jeanne. Nous découvrons les trahisons avec elle, parfois un peu avant elle, car les indices sont donnés : les larmes de Rosalie le soir des noces, la pâleur de Julien quand le comte embrasse sa femme.",
+    "Les objets font le reste. La pendule en forme de ruche, la chaise du Renard et de la Cigogne, le banc du platane vieillissent avec l’héroïne. Quand Jeanne heurte du pied un morceau de bois pourri et reconnaît ce banc, le temps devient visible sans un mot d’explication."
+   ],
+   "citations": [
+    "c’était le dernier fragment du banc où elle s’était assise si souvent avec tous les siens",
+    "Mais y s’ront pleins d’sang, ces matelas",
+    "I n’est qu’les bons comptes qui font les bons amis"
+   ],
+   "citations_refs": [
+    "chapitre 14, narrateur",
+    "chapitre 10, une paysanne",
+    "chapitre 8, Désiré Lecoq"
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "texte": "La vie, voyez-vous, ça n’est jamais si bon ni si mauvais qu’on croit.",
+   "chapitre": "Chapitre 14, Rosalie",
+   "contexte": "Dernière phrase du roman. Dans la carriole, Jeanne vient d’embrasser sa petite-fille avec emportement. La servante calme sa maîtresse et tire, dans sa langue de paysanne, une leçon de mesure : ni les rêves de la jeunesse ni le désespoir de la vieillesse ne disent toute la vérité."
+  },
+  {
+   "texte": "C’était son soleil ! son aurore ! le commencement de sa vie ! le lever de ses espérances !",
+   "chapitre": "Chapitre 1, narrateur",
+   "contexte": "Jeanne a passé sa première nuit aux Peuples à la fenêtre et voit le jour se lever. Le discours indirect libre fait entendre son exaltation. Le possessif, répété, montre qu’elle croit le monde fait pour elle. Au chapitre 9, une autre aurore lui paraîtra incompréhensible."
+  },
+  {
+   "texte": "Pourquoi tomber si vite dans le mariage comme dans un trou ouvert sous vos pas ?",
+   "chapitre": "Chapitre 4, narrateur (pensées de Jeanne)",
+   "contexte": "Le soir de ses noces, pendant que Rosalie en larmes la déshabille, Jeanne s’aperçoit que Julien est presque un inconnu. L’image de la chute annonce le malheur. Elle revient au chapitre 7, quand Jeanne se voit tombée dans un trou sans bords."
+  },
+  {
+   "texte": "deux personnes ne se pénètrent jamais jusqu’à l’âme",
+   "chapitre": "Chapitre 5, narrateur",
+   "contexte": "À Ajaccio, Julien n’a pas compris la gêne de sa femme devant les gens de l’hôtel. Jeanne découvre que l’on peut marcher côte à côte et rester seul. Cette idée de la solitude de chaque être dépasse son couple et revient dans tout le roman."
+  },
+  {
+   "texte": "Alors elle s’aperçut qu’elle n’avait plus rien à faire, plus jamais rien à faire.",
+   "chapitre": "Chapitre 6, narrateur",
+   "contexte": "Jeanne rentre du voyage de noces et range ses affaires. Son attente est comblée, donc son avenir est vide. La répétition, aggravée par l’adverbe jamais, transforme un moment d’ennui en condamnation. C’est le vrai début de sa désillusion."
+  },
+  {
+   "texte": "Ça n’est pas toujours gai, la vie.",
+   "chapitre": "Chapitre 6, Jeanne",
+   "contexte": "La veille du départ de ses parents, Jeanne remonte d’Yport avec son père, dans la nuit. Les lumières isolées des fermes lui font sentir la séparation des êtres. Le baron ne peut que répondre qu’on n’y peut rien. La formule prépare celle de Rosalie, à la fin."
+  },
+  {
+   "texte": "Les petits ruisseaux font les grandes rivières.",
+   "chapitre": "Chapitre 7, Julien",
+   "contexte": "Julien répète ce proverbe en souriant chaque fois qu’il a retiré quelques sous à un salaire ou à une note. Jeanne, élevée dans une maison où l’on donne sans compter, en souffre comme d’une piqûre. Une phrase toute faite suffit à peindre l’avarice satisfaite."
+  },
+  {
+   "texte": "Oh ! sa vie était cassée, toute joie finie, toute attente impossible",
+   "chapitre": "Chapitre 7, narrateur (pensées de Jeanne)",
+   "contexte": "Jeanne a surpris Julien avec Rosalie et s’est enfuie dans la neige jusqu’à la falaise. Elle revoit la promenade à Étretat et le baptême de la barque. Le participe cassée, très concret, compare son existence à un objet qu’on ne réparera pas."
+  },
+  {
+   "texte": "Madame, il faut toujours pardonner.",
+   "chapitre": "Chapitre 7, l’abbé Picot",
+   "contexte": "Le curé s’adresse à Jeanne alitée, juste après l’aveu de Rosalie. Il invoque l’enfant à naître pour sauver le mariage. La phrase est chrétienne, mais elle demande tout l’effort à la victime ; Julien, lui, n’a exprimé aucun regret."
+  },
+  {
+   "texte": "On pleure parfois des illusions avec autant de tristesse que les morts.",
+   "chapitre": "Chapitre 9, narrateur",
+   "contexte": "Jeanne vient de comprendre que Gilberte, qu’elle croyait son amie, est la maîtresse de Julien. Elle n’est plus jalouse : elle pleure la fin d’une confiance. Le présent de vérité générale étend cette peine au lecteur. Le vrai deuil, celui de la baronne, suit de peu."
+  },
+  {
+   "texte": "Tout n’était donc que misère, chagrin, malheur et mort.",
+   "chapitre": "Chapitre 9, narrateur (pensées de Jeanne)",
+   "contexte": "Pendant la veillée de sa mère, Jeanne repasse ses déceptions avant même d’avoir ouvert les lettres. L’accumulation de quatre noms et la tournure restrictive expriment un pessimisme complet. La découverte qui suit va encore l’aggraver."
+  },
+  {
+   "texte": "J’sommes tous égaux, là-devant.",
+   "chapitre": "Chapitre 10, le vieux mendiant",
+   "contexte": "Une femme vient de dire qu’il aurait mieux valu que le mendiant meure à la place des deux nobles. Il montre les corps de Julien et de Gilberte et réplique en patois. La mort supprime les rangs, au moment où les paysans calculent déjà leur récompense."
+  },
+  {
+   "texte": "Vous croyez, madame, au Dieu d’un parti. Moi, je crois au Dieu des honnêtes gens.",
+   "chapitre": "Chapitre 11, Jeanne",
+   "contexte": "La marquise de Coutelier reproche à Jeanne de ne pas fréquenter l’église et de n’avoir pas fait communier son fils. D’ordinaire soumise, Jeanne se lève et répond. C’est l’une de ses rares révoltes, et une critique nette de la religion mondaine."
+  },
+  {
+   "texte": "Vous avez mal été mariée, v’là tout.",
+   "chapitre": "Chapitre 11, Rosalie",
+   "contexte": "Jeanne accuse la fatalité de s’acharner sur elle. Rosalie refuse ce grand mot et nomme une cause précise. L’ancienne servante, qui a elle-même souffert par Julien, donne un diagnostic social : le malheur vient d’un mariage conclu trop vite."
+  },
+  {
+   "texte": "Oh ! vieille folle ! vieille folle !",
+   "chapitre": "Chapitre 14, Jeanne",
+   "contexte": "Au printemps, Jeanne se surprend à bâtir des projets comme à seize ans, puis la réalité retombe. Elle se moque d’elle-même en rentrant. L’exclamation mêle la lucidité et la tristesse, et rappelle le surnom que lui donnaient les fermiers."
+  }
+ ],
+ "explications": [
+  {
+   "slug": "incipit-jeanne-a-la-fenetre",
+   "titre": "L’incipit : Jeanne à la fenêtre (chapitre 1)",
+   "extrait": "Jeanne, ayant fini ses malles, s’approcha de la fenêtre, mais la pluie ne cessait pas.\nL’averse, toute la nuit, avait sonné contre les carreaux et les toits.\nLe ciel, bas et chargé d’eau, semblait crevé, se vidant sur la terre, la délayant en bouillie, la fondant comme du sucre.\nDes rafales passaient, pleines d’une chaleur lourde.\nLe ronflement des ruisseaux débordés emplissait les rues désertes où les maisons, comme des éponges, buvaient l’humidité qui pénétrait au-dedans et faisait suer les murs de la cave au grenier.\nJeanne, sortie la veille du couvent, libre enfin pour toujours, prête à saisir tous les bonheurs de la vie dont elle rêvait depuis si longtemps, craignait que son père hésitât à partir si le temps ne s’éclaircissait pas, et pour la centième fois depuis le matin elle interrogeait l’horizon.\nPuis, elle s’aperçut qu’elle avait oublié de mettre son calendrier dans son sac de voyage.\nElle cueillit sur le mur le petit carton divisé par mois, et portant au milieu d’un dessin la date de l’année courante, 1819, en chiffres d’or.\nPuis, elle biffa à coups de crayon les quatre premières colonnes, rayant chaque nom de saint jusqu’au 2 mai, jour de sa sortie du couvent.\nUne voix, derrière la porte, appela :\n— Jeannette !\nJeanne répondit :\n— Entre, papa.\nEt son père parut.\nLe baron Simon-Jacques Le Perthuis des Vauds était un gentilhomme de l’autre siècle, maniaque et bon.\nDisciple enthousiaste de J.-J. Rousseau, il avait des tendresses d’amant pour la nature, les champs, les bois, les bêtes.\n[…] Homme de théorie, il méditait tout un plan d’éducation pour sa fille, voulant la faire heureuse, bonne, droite et tendre.\nElle était demeurée jusqu’à douze ans dans la maison, puis, malgré les pleurs de la mère, elle fut mise au Sacré-Cœur.\nIl l’avait tenue là sévèrement enfermée, cloîtrée, ignorée et ignorante des choses humaines.\nIl voulait qu’on la lui rendît chaste à dix-sept ans pour la tremper lui-même dans une sorte de bain de poésie raisonnable ; et, par les champs, au milieu de la terre fécondée, ouvrir son âme, dégourdir son ignorance à l’aspect de l’amour naïf, des tendresses simples des animaux, des lois sereines de la vie.\nElle sortait maintenant du couvent, radieuse, pleine de sèves et d’appétits de bonheur, prête à toutes les joies, à tous les hasards charmants que, dans le désœuvrement des jours, la longueur des nuits, la solitude des espérances, son esprit avait déjà parcourus.",
+   "situation": "Ce sont les premières lignes du roman. Jeanne a quitté la veille le couvent où elle a passé toute son adolescence. Ses malles sont prêtes, mais une pluie violente menace de retarder le départ pour la campagne. Le passage présente la jeune fille, puis son père et le projet d’éducation qu’il a formé pour elle.",
+   "problematique": "Comment ce début plein d’élan laisse-t-il déjà deviner les déceptions à venir ?",
+   "mouvements": [
+    {
+     "titre": "Une impatience arrêtée par la pluie",
+     "lignes": "l. 1 à 6",
+     "analyse": [
+      "Le prénom de l’héroïne est le premier mot du roman. Aucune description, aucune date : Maupassant nous place dans une chambre, au milieu d’une action. Le participe composé « ayant fini ses malles » montre une jeune fille prête. Le verbe « s’approcha » continue l’élan, mais la conjonction « mais » le coupe aussitôt : « mais la pluie ne cessait pas ». En une phrase, le désir rencontre un obstacle. Le roman entier répétera ce mouvement.",
+      "La fenêtre a une valeur symbolique. Elle ouvre sur le monde et en sépare. Jeanne regarde, attend, ne peut rien. Elle reprendra cette posture la nuit suivante, puis à son retour de Corse, puis dans sa vieillesse.",
+      "Les phrases suivantes (l. 2 à 5) développent le déluge. L’accumulation de participes présents, « se vidant », « la délayant », « la fondant », donne une impression de durée et de dissolution. Les comparaisons sont familières : la terre fond « comme du sucre », les maisons boivent l’eau « comme des éponges ». Le ciel est personnifié, il « semblait crevé ». Ce paysage liquide et lourd contraste avec la joie du personnage.",
+      "La longue phrase de la ligne 6 revient à elle. Trois groupes apposés la définissent : « sortie la veille du couvent », « libre enfin pour toujours », « prête à saisir tous les bonheurs de la vie ». Le rythme s’élargit avec l’espoir. Mais l’expression absolue « pour toujours » est ironique pour qui connaît la suite : mariée trois mois plus tard, Jeanne ne sera libre que le temps d’un été. Le verbe principal, « craignait », glisse déjà l’inquiétude dans l’enthousiasme."
+     ]
+    },
+    {
+     "titre": "Le calendrier : effacer le passé",
+     "lignes": "l. 7 à 14",
+     "analyse": [
+      "Un objet banal occupe trois phrases. Jeanne « cueillit » le calendrier sur le mur : le verbe, qu’on attendrait pour une fleur, dit sa fraîcheur. Il donne aussi, sans explication du narrateur, le cadre historique, « 1819, en chiffres d’or ». L’or annonce une année précieuse, celle du mariage.",
+      "Le geste suivant est plus brutal. Elle « biffa à coups de crayon les quatre premières colonnes » : le verbe et le complément de manière montrent une rature énergique. Jeanne veut supprimer le temps du couvent. Le participe « rayant » insiste. Les noms de saints barrés un à un suggèrent une rupture avec l’éducation religieuse autant qu’avec les mois passés.",
+      "Cet objet n’est pas un simple détail réaliste. Au dernier chapitre, Jeanne retrouvera ce même carton et cherchera au contraire à faire revivre chaque jour. L’incipit et la fin se répondent : la jeune fille raye le passé, la vieille femme le reconstitue. Le temps, sujet profond du livre, est posé dès la première page.",
+      "Le court dialogue change le ton. Le diminutif « Jeannette », la réponse « Entre, papa », les phrases réduites au minimum peignent une affection simple. Jeanne est encore une enfant pour son père. L’entrée du baron est racontée en quatre mots et prépare le portrait."
+     ]
+    },
+    {
+     "titre": "Le baron et son projet d’éducation",
+     "lignes": "l. 15 à 21",
+     "analyse": [
+      "Le nom complet, « Simon-Jacques Le Perthuis des Vauds », sent l’ancienne noblesse et son prénom rappelle Jean-Jacques Rousseau, cité à la phrase suivante. Le baron est « de l’autre siècle », « maniaque et bon ». L’alliance de ces deux adjectifs résume le regard du narrateur, tendre et moqueur. L’énumération « la nature, les champs, les bois, les bêtes » montre un amour réel, un peu vague.",
+      "La formule « Homme de théorie » (l. 17) est un jugement. Le baron veut faire sa fille « heureuse, bonne, droite et tendre » : le verbe faire la traite comme une œuvre à réaliser. Pour y parvenir, il l’a enfermée. La série de participes « enfermée, cloîtrée, ignorée et ignorante » est sévère, et le jeu entre les deux derniers mots souligne le paradoxe : personne ne la connaît, elle ne connaît rien.",
+      "Son programme (l. 20) mêle les contraires : « une sorte de bain de poésie raisonnable ». L’expression fait sourire. Le baron compte sur le spectacle des champs pour expliquer l’amour à sa fille ; il n’imagine pas qu’elle puisse se marier avant d’avoir compris. Le lecteur mesurera l’échec de cette pédagogie le soir des noces.",
+      "La dernière phrase revient à Jeanne, « radieuse, pleine de sèves et d’appétits de bonheur ». Le vocabulaire végétal en fait une plante au printemps. Mais la fin de la phrase inquiète : tous les hasards du bonheur, « son esprit avait déjà parcourus ». Elle a donc tout vécu en imagination avant de vivre. Le roman montrera la distance entre ces songes et les faits."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la négation dans la proposition « mais la pluie ne cessait pas ». Réponse : la négation est formée de deux éléments, l’adverbe ne et l’adverbe pas, qui encadrent le verbe conjugué cessait. C’est une négation totale : elle porte sur l’ensemble de la proposition, et l’on peut lui faire correspondre la question totale, la pluie cessait-elle ? À la forme affirmative, on dirait la pluie cessait. L’imparfait donne au refus du ciel une durée indéfinie. Reliée à la proposition précédente par la conjonction de coordination mais, cette négation oppose l’attente de Jeanne à la réalité. Elle place un refus dès la première phrase du roman."
+   ],
+   "conclusion": [
+    "L’incipit présente une héroïne pleine de désirs et un père plein de principes. Il informe avec précision sur le lieu, l’année et la famille, mais ses images travaillent en silence : la fenêtre fermée, la pluie, les jours rayés et l’ignorance entretenue annoncent un bonheur fragile."
+   ],
+   "ouverture": [
+    "On peut rapprocher cette page de Madame Bovary, de Flaubert. Emma, elle aussi, a rêvé l’amour au couvent avant de découvrir le mariage. La différence tient à la source du rêve : Emma le puise dans ses lectures, Jeanne dans la nature et la solitude. Dans le roman lui-même, il faut comparer l’extrait avec le chapitre 14, où le calendrier de 1819 reparaît."
+   ]
+  },
+  {
+   "slug": "desillusion-conjugale-la-bourse",
+   "titre": "La désillusion conjugale : l’argent repris (chapitre 5)",
+   "extrait": "En arrivant à Bastia, il fallut payer le guide.\nJulien fouilla dans ses poches.\nNe trouvant point ce qu’il lui fallait, il dit à Jeanne :\n— Puisque tu ne te sers pas des deux mille francs de ta mère, donne-les-moi donc à porter.\nIls seront plus en sûreté dans ma ceinture, et cela m’évitera de faire de la monnaie.\nEt elle lui tendit sa bourse.\n[…] Le lendemain de leur arrivée, elle dit à Julien :\n— Mon chéri, veux-tu me rendre l’argent de maman parce que je vais faire mes emplettes ?\nIl se tourna vers elle avec un visage mécontent.\n— Combien te faut-il ?\nElle fut surprise et balbutia :\n— Mais… ce que tu voudras.\nIl reprit :\n— Je vais te donner cent francs ; surtout ne les gaspille pas.\nElle ne savait plus que dire, interdite, et confuse.\nEnfin elle prononça en hésitant :\n— Mais… je… t’avais remis cet argent pour…\nIl ne la laissa pas achever.\n— Oui, parfaitement.\nQue ce soit dans ta poche ou dans la mienne, qu’importe, du moment que nous avons la même bourse.\nJe ne t’en refuse point, n’est-ce pas, puisque je te donne cent francs.\nElle prit les cinq pièces d’or, sans ajouter un mot, mais elle n’osa plus en demander d’autres et n’acheta rien que le pistolet.",
+   "situation": "Le voyage de noces en Corse s’achève. Au départ, la baronne avait remis à sa fille deux mille francs pour ses dépenses. L’extrait réunit deux moments : à Bastia, Julien se fait confier la bourse ; quelques semaines plus tard, à Paris, Jeanne lui redemande cet argent pour ses achats.",
+   "problematique": "Comment une simple conversation sur une bourse révèle-t-elle le vrai visage du mari ?",
+   "mouvements": [
+    {
+     "titre": "Une demande qui paraît raisonnable",
+     "lignes": "l. 1 à 6",
+     "analyse": [
+      "La scène commence par une circonstance ordinaire, payer un guide. Julien « fouilla dans ses poches » : le geste semble spontané. Le groupe participial « Ne trouvant point ce qu’il lui fallait » fournit une excuse. Rien n’accuse encore le personnage, et le narrateur ne commente pas.",
+      "La réplique est pourtant habile. Elle s’ouvre par « Puisque », conjonction qui présente la cause comme une évidence partagée : Jeanne ne se servirait pas de son argent. Julien rappelle l’origine de la somme, « des deux mille francs de ta mère », ce qui prouve qu’il n’a rien oublié depuis le premier jour. L’impératif « donne-les-moi » est adouci par l’adverbe donc et par le verbe « porter » : il ne demande pas à posséder, seulement à garder.",
+      "Deux arguments suivent (l. 5), la sécurité et la commodité. Le mot « ceinture » est concret : l’argent passe contre le corps du mari. L’expression « faire de la monnaie » réduit l’affaire à un détail pratique.",
+      "La réponse de Jeanne tient en une phrase narrative : « Et elle lui tendit sa bourse. » Elle ne parle pas, ne calcule pas. La conjonction Et marque l’enchaînement immédiat, comme si la confiance allait de soi. Le possessif « sa » rappelle à qui appartient ce qu’elle donne. Élevée dans une famille où l’argent ne compte pas, elle n’imagine pas un piège."
+     ]
+    },
+    {
+     "titre": "Le renversement : demander son propre bien",
+     "lignes": "l. 7 à 14",
+     "analyse": [
+      "À Paris, la situation s’inverse. Jeanne emploie un mot tendre, « Mon chéri », et une forme polie, « veux-tu me rendre ». Le verbe rendre est exact : l’argent est à elle. Mais elle éprouve le besoin de se justifier, « parce que je vais faire mes emplettes ». Elle parle déjà comme quelqu’un qui dépend d’un autre.",
+      "La réaction de Julien est d’abord physique : « un visage mécontent ». Sa question, « Combien te faut-il ? », feint de ne pas comprendre. Jeanne réclamait un bien, il propose une allocation. En une question, la propriétaire devient une solliciteuse. Sa réponse le confirme : les points de suspension et la concession « ce que tu voudras » traduisent sa surprise et sa soumission.",
+      "La réplique suivante (l. 14) est brutale par son calme. Le verbe donner remplace rendre. La somme est vingt fois inférieure à celle de la baronne. L’ordre « surtout ne les gaspille pas » achève l’humiliation : Julien parle en père sévère à une enfant dépensière. L’ironie est nette, puisque Jeanne n’a encore rien acheté.",
+      "Tout passe par le dialogue. Maupassant ne dit pas que Julien est avare ou malhonnête. Il laisse les verbes se répondre, et le lecteur tire la conclusion avant l’héroïne."
+     ]
+    },
+    {
+     "titre": "Le silence d’une épouse",
+     "lignes": "l. 15 à 22",
+     "analyse": [
+      "Le récit s’attarde sur le trouble de Jeanne, « interdite, et confuse ». Elle a raison et se sent coupable. Sa protestation est hachée par la ponctuation, « Mais… je… t’avais remis cet argent pour… ». Chaque mot coûte. La phrase reste inachevée, car Julien « ne la laissa pas achever » : il lui prend la parole après lui avoir pris sa bourse.",
+      "Son dernier argument (l. 20) est un sophisme. Il invoque l’union du couple, « nous avons la même bourse », pour justifier un partage à sens unique. La question « qu’importe » n’attend aucune réponse. Il ajoute « Je ne t’en refuse point, n’est-ce pas », et force ainsi l’accord de sa femme. Le pronom nous sert ici à effacer le tu.",
+      "La fin est muette. Jeanne « prit les cinq pièces d’or, sans ajouter un mot ». Les négations s’accumulent : « sans », « n’osa plus », « n’acheta rien ». Le voyage se termine par un renoncement. Elle garde pourtant une fidélité à elle-même : avec le peu qu’elle a reçu, elle tient la promesse faite à la jeune Corse. L’objet est étrange dans un voyage de noces. Ce pistolet destiné à une femme qui se défend souligne, par contraste, que Jeanne ne se défend pas.",
+      "La désillusion ne vient donc pas d’une grande scène. Elle naît d’une phrase polie, d’un chiffre et d’un silence. L’épouse découvre qu’elle a perdu, avec sa bourse, le droit de décider."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la proposition subordonnée dans « Puisque tu ne te sers pas des deux mille francs de ta mère, donne-les-moi donc à porter. » Réponse : la proposition introduite par la conjonction de subordination puisque a pour verbe te sers. C’est une subordonnée circonstancielle de cause, complément circonstanciel de la principale donne-les-moi donc à porter. Elle est mobile : on pourrait la placer après la principale. Puisque se distingue de parce que : il présente la cause comme déjà connue et admise par l’interlocuteur. Julien n’explique pas, il s’appuie sur une évidence qu’il fabrique. La syntaxe participe ainsi à la manipulation. On note aussi l’impératif suivi de deux pronoms compléments, les et moi."
+   ],
+   "conclusion": [
+    "En quelques répliques, l’amoureux du val d’Ota cède la place à un maître. Maupassant montre la domination conjugale à l’échelle d’un porte-monnaie, sans commentaire. La scène prépare le chapitre 6, où Julien prendra la direction de toute la fortune."
+   ],
+   "ouverture": [
+    "Le passage peut être comparé à L’École des femmes, de Molière, où Arnolphe veut gouverner entièrement Agnès, gardée dans l’ignorance. La comédie punit le tyran ; le roman réaliste laisse la jeune femme sans recours. On peut aussi lire en parallèle le chapitre 13 : à Paris de nouveau, Jeanne donnera tout son argent, cette fois aux créanciers de son fils."
+   ]
+  },
+  {
+   "slug": "lettres-de-la-baronne",
+   "titre": "La veillée funèbre : la découverte des lettres (chapitre 9)",
+   "extrait": "Elle délia un autre paquet.\nC’était une écriture nouvelle.\nElle commença : « Je ne peux plus me passer de tes caresses.\nJe t’aime à devenir fou. »\nRien de plus ; pas de nom.\nElle retourna le papier sans comprendre.\nL’adresse portait bien « Madame la baronne Le Perthuis des Vauds ».\nAlors elle ouvrit la suivante : « Viens ce soir, dès qu’il sera sorti.\nNous aurons une heure.\nJe t’adore. »\n[…] Jeanne, interdite, ne comprenait pas.\nQu’était-ce que cela ?\nÀ qui, pour qui, de qui ces paroles d’amour ?\nElle continua, retrouvant toujours des déclarations éperdues, des rendez-vous avec des recommandations de prudence, puis toujours, à la fin, ces quatre mots : « Surtout brûle cette lettre. »\nEnfin elle ouvrit un billet banal, une simple acceptation à dîner, mais de la même écriture et signée : « Paul d’Ennemare », celui que le baron appelait, quand il parlait encore de lui : « Mon pauvre vieux Paul », et dont la femme avait été la meilleure amie de la baronne.\nAlors Jeanne, brusquement, fut effleurée d’un doute qui devint tout de suite une certitude.\nSa mère l’avait eu pour amant.\nEt soudain, la tête éperdue, elle rejeta d’une secousse ces papiers infâmes, comme elle eût rejeté quelque bête venimeuse montée sur elle, et elle courut à la fenêtre, et elle se mit à pleurer affreusement avec des cris involontaires qui lui déchiraient la gorge ; puis, tout son être se brisant, elle s’affaissa au pied de la muraille, et, cachant son visage pour qu’on n’entendît point ses gémissements, elle sanglota, abîmée dans un désespoir insondable.",
+   "situation": "La baronne est morte dans la journée. Jeanne a voulu la veiller seule. Pour se rapprocher d’elle, elle a sorti du secrétaire les vieilles lettres de famille et les lit près du lit, comme un livre de prières. Après la correspondance des grands-parents, elle ouvre un autre paquet.",
+   "problematique": "Comment la lecture d’une correspondance transforme-t-elle un acte de piété en catastrophe intime ?",
+   "mouvements": [
+    {
+     "titre": "Des mots d’amour sans signature",
+     "lignes": "l. 1 à 10",
+     "analyse": [
+      "La phrase d’ouverture est courte et neutre : « Elle délia un autre paquet. » Le verbe délier a cependant un double sens, car Jeanne dénoue une ficelle et un secret. La remarque « C’était une écriture nouvelle » introduit un inconnu. L’adjectif crée une attente.",
+      "Maupassant place ensuite la lettre sous nos yeux, au discours direct. Nous lisons en même temps que Jeanne. Le contraste est violent avec les nouvelles de famille qui précédaient : « Je ne peux plus me passer de tes caresses. » Le présent rend la passion actuelle, alors que la destinataire est morte, étendue à côté. L’hyperbole « à devenir fou » appartient au langage des amants.",
+      "La réaction est notée par une phrase sans verbe : « Rien de plus ; pas de nom. » C’est le ton d’une enquête. Jeanne cherche un indice et retourne le papier « sans comprendre ». L’adresse, elle, est claire : « Madame la baronne Le Perthuis des Vauds ». Le titre officiel, qui porte le nom du mari, se heurte au tutoiement de l’inconnu.",
+      "La lettre suivante (l. 8) ajoute une preuve : « Viens ce soir, dès qu’il sera sorti. » Le pronom il désigne le baron sans le nommer. L’homme que Jeanne aime tant devient, dans cette phrase, un gêneur dont on guette le départ. Le futur « Nous aurons une heure » donne à la liaison un caractère pressé et clandestin."
+     ]
+    },
+    {
+     "titre": "L’enquête et la certitude",
+     "lignes": "l. 11 à 17",
+     "analyse": [
+      "Le narrateur montre une conscience qui refuse de conclure. « Jeanne, interdite, ne comprenait pas » : le verbe est à l’imparfait, l’incompréhension dure. Elle se change en questions au discours indirect libre, « Qu’était-ce que cela ? », puis « À qui, pour qui, de qui ces paroles d’amour ? ». Le rythme ternaire et les trois prépositions tournent autour d’une réponse que Jeanne connaît déjà.",
+      "La lecture reprend (l. 14). Le mot « toujours », répété, indique que la liaison fut longue. La consigne « Surtout brûle cette lettre » est tragiquement ironique : la baronne n’a pas obéi, par fidélité à ses souvenirs. Ce qu’elle appelait ses reliques la trahit.",
+      "L’identification vient d’un document sans intérêt, « un billet banal, une simple acceptation à dîner ». La vérité se loge dans la chose la plus plate, ce qui est très caractéristique du réalisme. La signature désigne « Paul d’Ennemare », un familier. Le baron l’appelait « Mon pauvre vieux Paul », et sa femme était « la meilleure amie de la baronne ». Deux amitiés s’écroulent en une phrase. Le lecteur songe aussi au prénom du fils de Jeanne, le même.",
+      "Le passage du soupçon au savoir est instantané : « un doute qui devint tout de suite une certitude ». La phrase suivante tombe, brève, sans adverbe ni image : « Sa mère l’avait eu pour amant. » Ce constat sec contraste avec les longues phrases qui l’entourent."
+     ]
+    },
+    {
+     "titre": "L’effondrement",
+     "lignes": "l. 18",
+     "analyse": [
+      "La dernière phrase est très longue. Elle enchaîne les actions par la conjonction et : Jeanne rejette les lettres, court à la fenêtre, pleure, s’affaisse, sanglote. La syntaxe suit la perte de contrôle, et l’adverbe « soudain » marque la rupture.",
+      "Les papiers changent de nature. Quelques instants plus tôt, Jeanne pensait déposer les lettres de famille dans le cercueil comme des fleurs ; celles-ci sont « infâmes ». La comparaison avec « quelque bête venimeuse montée sur elle » exprime un dégoût physique. La vérité est un poison qui touche la peau.",
+      "Jeanne court à la fenêtre, lieu de ses espérances au chapitre 1. Elle y avait pleuré de joie devant l’aurore ; elle y pleure maintenant « affreusement avec des cris involontaires ». La même posture mesure le chemin parcouru entre la jeune fille et la femme.",
+      "Un détail émeut : elle cache son visage « pour qu’on n’entendît point ses gémissements ». Même au comble de la douleur, elle protège le secret. Quelques lignes plus loin, elle brûlera tout pour épargner son père. Le dernier adjectif, « insondable », dit une peine sans fond. Jeanne perd sa mère une seconde fois : après la vivante, l’image qu’elle s’en faisait."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : relevez et analysez les interrogations dans « À qui, pour qui, de qui ces paroles d’amour ? » Réponse : il s’agit d’une interrogation partielle, car elle porte sur un élément précis et ne peut recevoir pour réponse oui ou non. Elle utilise trois fois le pronom interrogatif qui, introduit par trois prépositions différentes, à, pour et de, qui visent le destinataire et l’auteur des lettres. La phrase est elliptique : le verbe est absent, et l’on pourrait rétablir étaient. Cette absence traduit la hâte et le choc. Aucun verbe introducteur ne signale que Jeanne s’interroge : la question relève du discours indirect libre et nous place dans sa pensée."
+   ],
+   "conclusion": [
+    "La scène unit la mort et l’amour, la tendresse filiale et le scandale. Maupassant ne condamne pas la baronne. Il montre qu’on ignore tout de ceux qu’on aime le plus. Pour Jeanne, c’est la fin de la confiance : au chapitre suivant, le narrateur dira que sa dernière croyance est tombée."
+   ],
+   "ouverture": [
+    "Dans Pierre et Jean, roman de Maupassant paru en 1888, un fils découvre à son tour que sa mère a eu un amant, à partir d’un héritage et d’un portrait. La même blessure y devient le sujet du livre entier. On peut aussi relire le chapitre 2, où Rosalie apporte le tiroir aux souvenirs : le lecteur averti y voit l’indice."
+   ]
+  },
+  {
+   "slug": "excipit-la-vie-voyez-vous",
+   "titre": "L’excipit : « La vie, voyez-vous… » (chapitre 14)",
+   "extrait": "Le soleil baissait vers l’horizon, inondant de clarté les plaines verdoyantes, tachées de place en place par l’or des colzas en fleur, et par le sang des coquelicots.\nUne quiétude infinie planait sur la terre tranquille où germaient les sèves.\nLa carriole allait grand train, le paysan claquant de la langue pour exciter son cheval.\nEt Jeanne regardait droit devant elle en l’air, dans le ciel que coupait, comme des fusées, le vol cintré des hirondelles.\nEt soudain une tiédeur douce, une chaleur de vie traversant ses robes, gagna ses jambes, pénétra sa chair ; c’était la chaleur du petit être qui dormait sur ses genoux.\nAlors une émotion infinie l’envahit.\nElle découvrit brusquement la figure de l’enfant qu’elle n’avait pas encore vue : la fille de son fils.\nEt comme la frêle créature, frappée par la lumière vive, ouvrait ses yeux bleus en remuant la bouche, Jeanne se mit à l’embrasser furieusement, la soulevant dans ses bras, la criblant de baisers.\nMais Rosalie, contente et bourrue, l’arrêta.\n— Voyons, voyons, madame Jeanne, finissez ; vous allez la faire crier.\nPuis elle ajouta, répondant sans doute à sa propre pensée :\n— La vie, voyez-vous, ça n’est jamais si bon ni si mauvais qu’on croit.",
+   "situation": "Rosalie revient de Paris avec la fille nouveau-née de Paul, dont la mère vient de mourir. Jeanne l’attendait à la gare de Beuzeville. Elle a pris l’enfant sans la regarder, et les deux femmes sont montées dans une carriole. L’extrait raconte le trajet du retour et termine le roman.",
+   "problematique": "Cette fin est-elle heureuse, ou seulement suspendue entre l’espoir et la résignation ?",
+   "mouvements": [
+    {
+     "titre": "Un paysage apaisé",
+     "lignes": "l. 1 à 3",
+     "analyse": [
+      "Le roman s’ouvrait sur une averse ; il se ferme dans la lumière. Le soleil baisse, ce qui convient à une héroïne vieillie, mais il continue d’éclairer, « inondant de clarté les plaines verdoyantes ». Le verbe inonder reprend l’image de l’eau de la première page et la change en clarté.",
+      "Les couleurs sont franches : le vert des champs, « l’or des colzas en fleur », « le sang des coquelicots ». Le mot sang garde une trace de violence et de souffrance au milieu de la beauté. La nature de Maupassant n’est jamais tout à fait consolante, elle contient la vie entière.",
+      "La phrase suivante (l. 2) installe le calme : « Une quiétude infinie planait sur la terre tranquille où germaient les sèves. » Au premier chapitre, Jeanne était « pleine de sèves ». La force vitale est passée d’elle à la terre, et bientôt à l’enfant. Le verbe germer annonce ce renouveau.",
+      "La carriole apporte une note familière. Le paysan « claquant de la langue » ramène le tableau à une scène de campagne. Le véhicule avance « grand train » : le temps, qui semblait arrêté depuis l’installation à Batteville, se remet en marche. Maupassant évite ainsi la grandeur facile d’un coucher de soleil final."
+     ]
+    },
+    {
+     "titre": "La chaleur de l’enfant",
+     "lignes": "l. 4 à 7",
+     "analyse": [
+      "Jeanne regarde d’abord ailleurs, « droit devant elle en l’air ». Elle n’a pas encore accepté ce qu’elle tient. Le vol des hirondelles, comparé à des « fusées », rappelle pourtant les oiseaux de sa jeunesse, quand elle nageait à Yport.",
+      "L’émotion ne vient pas d’une idée mais d’une sensation. L’adverbe « soudain » la déclenche. La phrase progresse par degrés : « une tiédeur douce », puis « une chaleur de vie », qui traverse les robes, « gagna ses jambes, pénétra sa chair ». Les verbes suivent un chemin de l’extérieur vers l’intérieur. L’explication n’arrive qu’ensuite : « c’était la chaleur du petit être qui dormait sur ses genoux ». Jeanne sent avant de comprendre.",
+      "Le corps, qui fut pour elle un lieu de peur puis de dégoût, redevient source de joie. Le mot chair n’a ici plus rien de honteux. La ligne 6 répond au paysage : l’adjectif « infinie » passe de la quiétude à l’émotion.",
+      "Le geste décisif est de découvrir le visage. Le groupe « la fille de son fils », placé après deux points, est très simple. Il relie trois générations et reconnaît l’enfant. Jeanne avait mis au monde une fille morte au chapitre 10 ; la vie lui en rend une."
+     ]
+    },
+    {
+     "titre": "Des baisers et une maxime",
+     "lignes": "l. 8 à 12",
+     "analyse": [
+      "L’enfant « ouvrait ses yeux bleus » : ce sont les yeux de Jeanne au chapitre 1. L’héroïne réagit avec excès. L’adverbe « furieusement » et l’expression « la criblant de baisers » rappellent la mère exaltée qui a étouffé Paul. L’espoir contient donc une menace : Jeanne pourrait recommencer. Le lecteur est libre de s’en réjouir ou de s’en inquiéter.",
+      "Rosalie intervient, « contente et bourrue ». L’antithèse la peint tout entière. Sa réplique, « finissez ; vous allez la faire crier », est une remarque de bon sens. Elle protège le bébé et ramène sa maîtresse à la mesure.",
+      "La dernière phrase lui revient. Le narrateur précise qu’elle répond « sans doute à sa propre pensée », façon de ne pas en faire la leçon officielle du livre. La maxime est au présent de vérité générale, dans une langue orale : l’adresse « voyez-vous », la reprise de La vie par ça. Le mot du titre reparaît, mais l’article a changé. On passe d’une vie à la vie, d’un cas particulier à une loi.",
+      "La structure symétrique « jamais si bon ni si mauvais » refuse les deux extrêmes, le rêve de Jeanne à dix-sept ans et son désespoir de vieille femme. La sagesse vient d’une servante trahie, chassée, puis revenue. Elle ne promet pas le bonheur, elle corrige l’illusion et le découragement. Après tant de malheurs, le lecteur peut la trouver juste ou un peu courte : cette hésitation fait la force de la fin."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la proposition subordonnée dans « c’était la chaleur du petit être qui dormait sur ses genoux ». Réponse : la proposition qui dormait sur ses genoux est une subordonnée relative, introduite par le pronom relatif qui. Son antécédent est le groupe nominal petit être. Le pronom qui est sujet du verbe dormait. La relative est complément de l’antécédent, donc expansion du nom ; elle a une valeur déterminative, car elle précise de quel être il s’agit. Le sens est retardé : la phrase nomme d’abord la chaleur, puis l’être, puis sa position. Le lecteur découvre la cause de la sensation dans le même ordre que Jeanne."
+   ],
+   "conclusion": [
+    "L’excipit rassemble les motifs du roman : la lumière, les sèves, la route, l’enfant. Il ouvre un avenir sans garantir qu’il sera heureux. Paul n’est pas encore là, et Jeanne n’a pas changé. La parole de Rosalie laisse le livre en équilibre."
+   ],
+   "ouverture": [
+    "La fin de Bel-Ami, autre roman de Maupassant, offre un contraste utile : Georges Duroy, vainqueur, sort de l’église en rêvant de nouvelles conquêtes. Ici, l’avenir tient dans une carriole de campagne. On peut aussi penser à Un cœur simple, de Flaubert, dont l’héroïne, Félicité, est une servante normande qui survit à ceux qu’elle aime."
+   ]
+  }
+ ],
+ "fiche_bac": {
+  "intro": "Une vie convient à une lecture cursive ou à une dissertation sur le roman et ses personnages. Retenez cinq moments : la nuit à la fenêtre, le mariage, la fuite dans la neige, la veillée de la baronne et le retour en carriole.",
+  "problematiques": [
+   "Un personnage passif peut-il être une véritable héroïne de roman ?",
+   "Jeanne est-elle victime des autres, de son éducation ou d’elle-même ?",
+   "En quoi Une vie est-il un roman d’apprentissage inversé ?",
+   "Comment le romancier fait-il sentir le passage du temps ?",
+   "La fin du roman est-elle optimiste ?"
+  ],
+  "axes": [
+   {
+    "titre": "Axe 1 : une héroïne sans défense",
+    "arguments": [
+     "Son éducation l’a tenue dans l’ignorance : le baron la voulait « ignorée et ignorante des choses humaines ». Elle entre donc dans le mariage sans rien comprendre.",
+     "Elle évite l’affrontement. Dans l’affaire de la bourse, elle se tait ; après avoir découvert la liaison de Gilberte, elle décide de feindre.",
+     "Elle sait pourtant s’opposer quand l’injustice la touche : elle garde Rosalie malgré Julien et répond à la marquise de Coutelier."
+    ]
+   },
+   {
+    "titre": "Axe 2 : un tableau critique de la société",
+    "arguments": [
+     "La noblesse provinciale est figée. Les Briseville ressemblent à des « conserves de noblesse », et le château est racheté par un industriel du sucre.",
+     "Les hommes décident et s’excusent entre eux : au chapitre 7, le curé rappelle au baron ses propres aventures.",
+     "Les paysans ne sont pas idéalisés. Désiré Lecoq marchande son mariage, et les témoins de la mort de Julien discutent du prix des matelas."
+    ]
+   },
+   {
+    "titre": "Axe 3 : un roman du temps et de la mémoire",
+    "arguments": [
+     "Les objets passent d’une époque à l’autre : la pendule à l’abeille, les reliques de la baronne, l’échelle de Poulet, les calendriers.",
+     "Le récit accélère. Dix chapitres couvrent les premières années, puis les suivantes défilent en quelques pages, comme dans le souvenir de Jeanne.",
+     "Les lieux sont visités deux fois : le bois d’Étretat devient celui de l’adultère, le château habité devient un cimetière."
+    ]
+   }
+  ],
+  "sujets": [
+   "Un roman doit-il raconter des vies exceptionnelles pour intéresser son lecteur ? Vous répondrez en vous appuyant sur Une vie et sur vos lectures.",
+   "Dans quelle mesure peut-on dire qu’Une vie est le récit d’une éducation manquée ?",
+   "Le personnage de roman n’est-il que le jouet des circonstances ? Vous discuterez cette idée à partir de l’œuvre de Maupassant."
+  ],
+  "oeuvres_en_echo": [
+   "Madame Bovary, de Flaubert : une autre femme mariée en Normandie, qui rêve et se heurte à l’ennui, mais qui se révolte.",
+   "Un cœur simple, de Flaubert : la vie entière d’une servante normande, faite d’attachements perdus.",
+   "Pierre et Jean, de Maupassant : le secret d’une mère découvert par son fils.",
+   "Bel-Ami, de Maupassant : le parcours opposé, celui d’un homme qui prend au lieu de subir."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "D’où sort Jeanne au début du roman ?",
+   "choix": [
+    "D’un pensionnat parisien",
+    "Du couvent du Sacré-Cœur, à Rouen",
+    "D’un hôpital",
+    "D’un château de Corse"
+   ],
+   "bonne": 1,
+   "explication": "Elle a quitté le couvent la veille, le 2 mai 1819 (chapitre 1)."
+  },
+  {
+   "q": "Comment s’appelle le château de la famille ?",
+   "choix": [
+    "Les Peuples",
+    "La Vrillette",
+    "Reminil",
+    "Barville"
+   ],
+   "bonne": 0,
+   "explication": "Il tire son nom des peupliers, appelés peuples en Normandie (chapitre 1)."
+  },
+  {
+   "q": "Qui présente Julien de Lamare à la baronne et à Jeanne ?",
+   "choix": [
+    "Le père Lastique",
+    "Tante Lison",
+    "L’abbé Picot",
+    "Le comte de Fourville"
+   ],
+   "bonne": 2,
+   "explication": "Le curé le fait à la sortie de la messe (chapitre 3)."
+  },
+  {
+   "q": "Quelle cérémonie sert de fiançailles à Jeanne et Julien ?",
+   "choix": [
+    "Un bal",
+    "Une messe de minuit",
+    "Un enterrement",
+    "Le baptême d’une barque"
+   ],
+   "bonne": 3,
+   "explication": "Parrain et marraine du bateau, ils s’engagent pendant la bénédiction (chapitre 3)."
+  },
+  {
+   "q": "Pourquoi tante Lison pleure-t-elle avant le mariage ?",
+   "choix": [
+    "Elle désapprouve Julien",
+    "Personne ne lui a jamais parlé avec tendresse",
+    "Elle a perdu son ouvrage",
+    "Elle doit rentrer à Versailles"
+   ],
+   "bonne": 1,
+   "explication": "La question de Julien sur les pieds mouillés de Jeanne lui rappelle qu’elle n’a jamais été aimée (chapitre 4)."
+  },
+  {
+   "q": "Combien Julien rend-il à Jeanne sur ses deux mille francs ?",
+   "choix": [
+    "Cent francs",
+    "Mille francs",
+    "Rien",
+    "Cinq cents francs"
+   ],
+   "bonne": 0,
+   "explication": "À Paris, il lui donne cinq pièces d’or en lui recommandant de ne pas gaspiller (chapitre 5)."
+  },
+  {
+   "q": "Qui est le père de l’enfant de Rosalie ?",
+   "choix": [
+    "Désiré Lecoq",
+    "Marius",
+    "Julien",
+    "Le baron"
+   ],
+   "bonne": 2,
+   "explication": "Rosalie l’avoue devant Jeanne, ses parents et le curé (chapitre 7)."
+  },
+  {
+   "q": "Que découvre Jeanne pendant la veillée de sa mère ?",
+   "choix": [
+    "Un testament",
+    "Des dettes",
+    "Une lettre de Julien",
+    "Des lettres d’un amant"
+   ],
+   "bonne": 3,
+   "explication": "Elles sont de Paul d’Ennemare, un ami du baron (chapitre 9)."
+  },
+  {
+   "q": "Comment meurent Julien et Gilberte ?",
+   "choix": [
+    "Dans une cabane de berger précipitée dans un ravin",
+    "Noyés près d’Étretat",
+    "Dans un duel",
+    "D’une chute de cheval"
+   ],
+   "bonne": 0,
+   "explication": "Le comte de Fourville pousse la cabane roulante dans la pente (chapitre 10)."
+  },
+  {
+   "q": "Quel surnom donne-t-on à Paul ?",
+   "choix": [
+    "Massacre",
+    "Poulet",
+    "Jeannot",
+    "Trébuche"
+   ],
+   "bonne": 1,
+   "explication": "Enfant, il prononce ainsi Paulet, le petit nom inventé par sa mère (chapitre 11)."
+  },
+  {
+   "q": "Pourquoi faut-il vendre le château ?",
+   "choix": [
+    "Il a brûlé",
+    "Jeanne veut vivre à Paris",
+    "Les dettes de Paul ont fait hypothéquer les terres",
+    "Le baron l’a perdu au jeu"
+   ],
+   "bonne": 2,
+   "explication": "Rosalie calcule que la vente est le seul moyen de garder un revenu (chapitre 12)."
+  },
+  {
+   "q": "Que rapporte Rosalie de Paris à la dernière page ?",
+   "choix": [
+    "De l’argent",
+    "La fille de Paul",
+    "Une lettre de Paul",
+    "Les meubles de Paul"
+   ],
+   "bonne": 1,
+   "explication": "La mère vient de mourir ; Paul doit arriver le lendemain (chapitre 14)."
+  },
+  {
+   "q": "Qui prononce la dernière phrase du roman ?",
+   "choix": [
+    "Jeanne",
+    "Paul",
+    "Le narrateur",
+    "Rosalie"
+   ],
+   "bonne": 3,
+   "explication": "La servante conclut sur la vie, ni si bonne ni si mauvaise qu’on croit (chapitre 14)."
+  }
+ ],
+ "contexte": {
+  "intro": "Une vie paraît en 1883. C’est le premier roman de Maupassant, déjà connu comme conteur. L’action, elle, commence en 1819 et traverse la première moitié du siècle.",
+  "auteur": [
+   "Guy de Maupassant naît en Normandie en 1850 et passe une partie de son enfance à Étretat. Il connaît donc les falaises, les pêcheurs et les fermes qu’il décrit. Ses parents se séparent quand il est jeune, et il reste très attaché à sa mère. Gustave Flaubert, ami de la famille, guide ses débuts et lui apprend à observer.",
+   "La nouvelle Boule de suif le fait connaître en 1880, l’année où Flaubert meurt. Suivent des recueils de contes, puis Une vie en 1883, Bel-Ami en 1885, Pierre et Jean en 1888. Malade, Maupassant meurt en 1893."
+  ],
+  "epoque": [
+   "L’histoire débute sous la Restauration : la monarchie est revenue après Napoléon, que le capitaine du bateau de Corse évoque comme un prisonnier encore vivant. La noblesse de province garde ses titres, mais sa fortune en terres s’amenuise. À la fin du livre, le chemin de fer relie Paris au Havre et un industriel achète le château.",
+   "Le Code civil place alors la femme mariée sous l’autorité de son mari. Le divorce, supprimé en 1816, n’est rétabli qu’en 1884, un an après la parution du roman. Jeanne n’a donc guère d’issue légale quand elle découvre la conduite de Julien.",
+   "Quand Maupassant écrit, le roman réaliste et naturaliste domine, avec Flaubert comme modèle et Zola comme chef de file. Une vie en retient le goût des existences ordinaires et l’effacement du narrateur."
+  ],
+  "reception": [
+   "Le roman est publié en feuilleton dans le journal Gil Blas, puis en volume, en 1883, avec le sous-titre L’Humble Vérité. Il rencontre le succès. Tolstoï, plus tard, en fera un grand éloge.",
+   "Le cinéma l’a adapté plusieurs fois, notamment Alexandre Astruc en 1958 et Stéphane Brizé en 2016. On l’étudie pour son portrait de femme et pour sa vision du temps."
+  ]
+ },
+ "faq_pages": {
+  "resume": [
+   {
+    "q": "Comment se termine Une vie de Maupassant ?",
+    "r": "Rosalie ramène de Paris la fille nouveau-née de Paul, dont la mère vient de mourir. Dans la carriole, Jeanne sent la chaleur du bébé et l’embrasse avec passion. Paul doit revenir le lendemain. La servante conclut par une phrase devenue célèbre sur la vie, ni si bonne ni si mauvaise qu’on le croit."
+   },
+   {
+    "q": "Combien de chapitres compte Une vie ?",
+    "r": "Le roman compte quatorze chapitres. Les dix premiers vont de la sortie du couvent, en mai 1819, à la mort de Julien. Les quatre derniers couvrent plus de vingt ans : l’enfance et les dettes de Paul, la vente du château, le voyage à Paris et l’arrivée de la petite-fille."
+   },
+   {
+    "q": "Une vie est-il tiré d’une histoire vraie ?",
+    "r": "Rien dans le texte ne l’indique : Jeanne et Julien sont des personnages inventés. En revanche, les lieux existent. Yport, Étretat, Fécamp, Goderville ou le val d’Ota en Corse sont réels, et Maupassant connaissait bien la côte normande. Cette précision donne au récit son air de vérité."
+   },
+   {
+    "q": "Que se passe-t-il dans le chapitre 1 d’Une vie ?",
+    "r": "Jeanne quitte Rouen sous la pluie avec ses parents et Rosalie. Elle découvre le château des Peuples remis à neuf, puis passe la nuit à sa fenêtre à rêver d’amour. Au matin, elle salue le soleil comme le début de sa vie et descend voir la mer à Yport."
+   }
+  ],
+  "personnages": [
+   {
+    "q": "Qui sont les personnages principaux d’Une vie ?",
+    "r": "Jeanne est l’héroïne. Autour d’elle se trouvent son mari Julien de Lamare, ses parents le baron et la baronne, sa servante Rosalie et son fils Paul. Tante Lison, les deux curés Picot et Tolbiac, le comte et la comtesse de Fourville jouent aussi un rôle décisif."
+   },
+   {
+    "q": "Pourquoi Rosalie revient-elle auprès de Jeanne ?",
+    "r": "Elle ne veut pas laisser son ancienne maîtresse seule après la mort du baron et de tante Lison. Veuve, à l’aise, son fils installé, elle vient la servir sans gages. Elle estime devoir sa ferme à la famille et regrette d’avoir dû quitter la maison."
+   },
+   {
+    "q": "Qui tue Julien dans Une vie ?",
+    "r": "Le comte de Fourville. Il surprend Julien et sa femme Gilberte dans une cabane de berger montée sur roues, ferme le verrou, tire la cabane vers la pente et la lâche. Les paysans croient à un coup de vent. Jeanne, qui a vu le comte passer, connaît la vérité et se tait."
+   }
+  ],
+  "themes-et-analyse": [
+   {
+    "q": "Que signifie le titre Une vie ?",
+    "r": "L’article indéfini annonce une existence parmi d’autres, sans exploit ni destin exceptionnel. Le roman suit Jeanne de dix-sept ans à la vieillesse. La dernière phrase reprend le mot avec l’article défini, la vie : le cas particulier devient une réflexion générale."
+   },
+   {
+    "q": "Une vie est-il un roman réaliste ou naturaliste ?",
+    "r": "Il est surtout réaliste. Maupassant décrit avec exactitude un milieu, des lieux, des sommes d’argent, un parler paysan, et laisse les faits parler. L’attention au corps et à l’hérédité, comme le goût du rêve transmis par la baronne, le rapproche aussi du naturalisme, sans démonstration scientifique."
+   },
+   {
+    "q": "Comment faire l’analyse du chapitre 4 d’Une vie ?",
+    "r": "On peut suivre trois étapes : les fiançailles, avec les larmes de tante Lison ; la noce, où la fête paysanne contraste avec la gêne des maîtres ; la nuit, où l’ignorance de Jeanne se heurte à la hâte de Julien. Le fil conducteur est le silence : personne ne dit clairement les choses."
+   }
+  ]
+ }
+}

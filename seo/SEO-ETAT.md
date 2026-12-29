@@ -6,7 +6,7 @@ Plan, objectifs et calcul à rebours : [PLAN.md](PLAN.md). Règles des agents : 
 ## Objectif
 1 000 €/mois venant de Google et des IA en juin 2027. Il faut environ 25 000 visites SEO par mois, soit environ 30 pages « tête » et 400 pages de longue traîne en top 5 (voir le calcul dans PLAN.md).
 
-## Où en est-on (dernière mise à jour : 20/12/2026, fin de soirée)
+## Où en est-on (dernière mise à jour : 29/12/2026)
 
 | Vague | Commit | Contenu |
 |---|---|---|
@@ -16,12 +16,15 @@ Plan, objectifs et calcul à rebours : [PLAN.md](PLAN.md). Règles des agents : 
 | 1c | 3df238e | 245 fables de La Fontaine ; gabarit corrigé après l'évaluation qualité (6,3/10) : fiche d'identité, sommaire, vers numérotés, fautes et doublons |
 | 1d | 928450b | 127 poèmes des Fleurs du mal ; Le Cid, Dom Juan, Les Fourberies de Scapin, Phèdre ; fiches bac enrichies (grammaire, ouverture, citations attribuées) ; ressources profs/CDI + 22 lecteurs audio intégrables |
 | 1e | 7dee081 | Andromaque, Le Misanthrope, Le Bourgeois gentilhomme, Le Malade imaginaire, Le Médecin malgré lui, Le Jeu de l'amour et du hasard, Cyrano de Bergerac, Le Dernier Jour d'un condamné, Boule de suif, Pierre et Jean ; numérotation théâtre corrigée (didascalies et indications de jeu non numérotées, références recalées) |
+| 2a | 6ca63176 | 29 pages figures de style (105 exemples), 9 guides de méthode du bac, pages livre audio enrichies, carrefours (fiches de lecture, explications linéaires, quiz), morales des fables, 3 listes, pages « lire en ligne » de niveau A ; Le Prince, Le Horla, Alice, Antigone, Roméo et Juliette, Hamlet ; vraies dates de mise à jour |
+| 2b | 9aa8eca0, b9ed3b29, 97fcd596 | Ruy Blas, Le Colonel Chabert, Tartuffe, L'Avare, L'École des femmes, Le Mariage de Figaro ; citations par thème (8 thèmes) ; intros de 22 auteurs ; Bel-Ami, Le Père Goriot, Britannicus, Bérénice, Macbeth, Le Barbier de Séville ; guides points de vue, types de discours, vocabulaire du théâtre, schéma narratif |
+| 2c | (commit du 29/12, 10 h) | Madame Bovary, La Peau de chagrin, Une vie, L'Art de la guerre ; « lire en ligne » de Tartuffe et d'Une vie corrigés |
 
-1 685 pages publiées, 417 fiches de contenu validées ; verifier_seo : 0 erreur. IndexNow : tout le site soumis le 20/12 (1 392 URL, réponse 200), puis les nouveautés (vague 1e comprise).
+2 094 pages publiées, 2 114 URL dans les sitemaps, 439 fiches de contenu validées ; verifier_seo : 0 erreur.
 
-### À reprendre (vague 1f, interrompue le 20/12 vers 22 h par la limite d'usage)
-Les 12 agents se sont arrêtés avant d'écrire leur fiche : Le Prince (20), Madame Bovary (223), Manon Lescaut (96, source OCR), Bel-Ami (446), La Peau de chagrin (241), Alice (202), Antigone (187), Roméo et Juliette (185), Le Mariage de Figaro (197), Hamlet (184), Ruy Blas (181), Le Père Goriot (225). Les dossiers sont prêts dans seo-cache/pour-agents/. À relancer, 6 agents à la fois au plus pour ne pas épuiser la limite : prompt court « Lis seo/MISSION-OEUVRE.txt et exécute-le avec __ID__=…, __TITRE__=…, __AUTEUR__=… » + note propre à l'œuvre (texte des notes : scratchpad vague1f.json, à réécrire si perdu).
-Le Horla (70) : texte propre Wikisource (recueil Ollendorff 1895, mêmes 14 nouvelles que l'app) installé dans seo/sources/oeuvres/70.txt, dossier agent prêt : à lancer avec les autres.
+### À faire ensuite (œuvres)
+Dans l'ordre : Germinal (227), Les Liaisons dangereuses (228), Le Rouge et le Noir (224), Au Bonheur des Dames (307), Les Hauts de Hurlevent (103), Frankenstein (238), Le Tour du monde en quatre-vingts jours (166), Apologie de Socrate (367), Dorian Gray (239), Les Misérables (222, par tranches). Manon Lescaut (96) : source OCR inutilisable, reprendre le texte sur Wikisource avant d'écrire.
+Explications linéaires demandées dans les recherches et pas encore écrites : Le Mariage de Figaro I, 8 ; Britannicus II, 3 ; Le Barbier de Séville I, 1, II, 11 et III, 4.
 
 ## Chaîne de production (toujours dans cet ordre)
 1. `seo-venv/bin/python outils/extraire_textes.py`, puis `texte.py` et `donnees.py` (uniquement si les PDF changent)
@@ -29,16 +32,16 @@ Le Horla (70) : texte propre Wikisource (recueil Ollendorff 1895, mêmes 14 nouv
 3. `seo-venv/bin/python outils/seo.py` (génère tout, y compris les sitemaps, robots.txt et llms.txt)
 4. `seo-venv/bin/python outils/verifier_seo.py` doit donner 0 erreur
 5. `git add` des chemins précis (jamais `ebook/Éthique-à-Nicomaque.pdf`), un commit par vague, push sur main
-6. Après le déploiement (5 à 8 min) : contrôle HTTP 200 sur un échantillon, puis `python3 outils/indexnow.py --depuis <date>`
+6. Après le déploiement (10 à 15 min ; attendre la fin d'un déploiement avant de pousser le suivant) : contrôle HTTP 200 sur un échantillon, puis `python3 outils/indexnow.py --depuis <date>`
 
-Clone de travail : `~/Desktop/Éditions Promet/mk6-seo` (sparse, sans audio/). Cache hors repo : `~/Desktop/Éditions Promet/seo-cache/`.
+Clone de travail : `~/Desktop/Promet/App/mk6-seo` (sparse, sans audio/ ; faire `git pull` avant de travailler). Cache hors repo : `~/Desktop/Promet/Moteur et outils/seo-cache/`.
 
 ## Prochaines étapes
-1. Vague 1f : intégrer les 12 fiches en cours (vérifier, générer, pousser), puis continuer le niveau A dans l'ordre de `seo/mots-cles.csv` (colonne niveau = A). Privilégier les œuvres de moins de 60 000 mots ; pour les romans longs (Les Misérables, Monte-Cristo…), découper la lecture par tranches de chapitres (`preparer_agent.py <id> "<titre>" a b`) et produire des notes avant la fiche (méthode Pot-Bouille).
-2. Le Horla (70) : source Wikisource prête, rédiger la fiche (recueil, explications sur la nouvelle Le Horla).
+1. Finir les œuvres listées plus haut, puis le niveau A de `seo/mots-cles.csv`, en commençant par les moins de 60 000 mots.
+2. Lire l'export Search Console d'Oscar : retravailler d'abord les pages classées entre la 5e et la 20e place.
 3. Nouvelle évaluation qualité sur un échantillon (fable, poème Baudelaire, Le Cid, Candide résumé) : objectif ≥ 8/10.
 4. Bac 2028 : Poèmes saturniens (Verlaine, Wikisource, hors catalogue).
-5. Guides de méthode (explication linéaire, dissertation, commentaire) et pages notions.
+5. Pages notions (registres, genres, mouvements littéraires), sur le modèle de `outils/pages_methode.py`.
 6. Niveaux B puis C.
 
 ## Leçons apprises (à respecter)
@@ -48,6 +51,15 @@ Clone de travail : `~/Desktop/Éditions Promet/mk6-seo` (sparse, sans audio/). C
 - Au théâtre, la numérotation des scènes de nos éditions diffère parfois des éditions scolaires (Scapin, la galère = II, 7 en classe ; Dom Juan, les paysannes = II, 4) : le dire dans la fiche.
 - Numérotation théâtre : la règle de la page (fonction `locuteur` de pages_contenu.py) exclut noms seuls, « NOM (didascalie) : », « Nom, indication. », didascalies seules et noms de groupe. Si on change la règle, recaler les références « l. N » des fiches (script modèle : seo-cache/scratch/renumerote.py).
 - Ne jamais committer pendant qu'un agent modifie une fiche : une fiche modifiée et pas encore revalidée disparaît du site à la génération. Lancer `verifier_contenu.py` sur tout avant `seo.py`.
+
+- Le contenu de `seo/contenu/methode/` (figures, guides, citations par thème, auteurs) n'est PAS contrôlé par `verifier_contenu.py` : vérifier chaque citation dans la source avant de publier.
+- La date « mise à jour » ne bouge que si le contenu de la page change (`write_page` dans `outils/commun.py`). Ne pas la forcer.
+- Tout nouveau dossier de pages doit être ajouté au `git add` (oubli possible : `citations/`, `methode/`).
+- « Lire en ligne » : les textes qui commencent par une préface sont exclus à la main (`DEBUT_DOUTEUX` dans `outils/pages_contenu.py`).
+- Dates et adaptations du contexte des fiches 2a à 2c : écrites de mémoire par les rédacteurs, à relire en ligne.
+
+- Demander à chaque rédacteur s'il a lu l'œuvre EN ENTIER : pour La Peau de chagrin, la première version contenait quatre erreurs sur les passages survolés, alors que le contrôle automatique était au vert (il ne vérifie que les citations).
+- Relire les premières lignes de chaque page « lire en ligne » d'une nouvelle œuvre (préface, placet, chapitre II…).
 
 ## Indicateurs à suivre chaque mois
 - Search Console : clics, impressions, pages indexées, 20 premières requêtes (export à demander à Oscar).
@@ -72,6 +84,9 @@ Clone de travail : `~/Desktop/Éditions Promet/mk6-seo` (sparse, sans audio/). C
 - URL des réseaux sociaux de la marque (pour sameAs et VideoObject).
 
 ## Points de vigilance
+- L'Art de la guerre (2) : le texte du catalogue est présenté comme la traduction Amiot (1772), mais il semble mêlé à une traduction plus récente (il cite Mei Yao-tchen, passe du « vous » au « tu »). Les pages disent « attribuée au père Amiot ». Vérifier l'origine et les droits du texte.
+- Carmen (101) : le texte du catalogue contient d'autres nouvelles et n'est pas découpé ; isoler Carmen avant d'écrire la fiche.
+- `locuteur()` (pages_contenu.py) prend un vers comme « Narcisse, c'en est fait, … » pour un nom de personnage : contourné dans Britannicus par une espace insécable, à garder.
 - Lettres d'une Péruvienne : Wikisource n'a que l'édition de 1747 (38 lettres), alors que les classes utilisent celle de 1752 (41 lettres). Les pages le précisent.
 - Thérèse Raquin : le PDF de l'app est un OCR de mauvaise qualité ; la source de référence est `seo/sources/oeuvres/108.txt` (Wikisource).
 - Aucune redirection n'est possible sur GitHub Pages : ne jamais changer une URL publiée.
