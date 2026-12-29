@@ -1,0 +1,967 @@
+{
+ "id": 181,
+ "titre_court": "Ruy Blas",
+ "genre": "drame romantique en cinq actes et en vers",
+ "date": "1838",
+ "reponse_directe": "Ruy Blas est un drame romantique en cinq actes et en vers de Victor Hugo, créé le 8 novembre 1838. À Madrid, vers la fin du XVIIe siècle, un laquais, Ruy Blas, aime en secret la reine d’Espagne. Son maître, don Salluste, le fait passer pour un noble afin de se venger d’elle.",
+ "resume_court": "Banni pour avoir refusé d’épouser une suivante, don Salluste donne à son valet le nom et le rang de son cousin don César, puis lui ordonne de séduire la reine. Le faux don César devient en six mois duc et ministre tout-puissant, dénonce les pilleurs du royaume et s’entend dire qu’il est aimé. Le maître revient alors réclamer son dû. Démasqué par son propre aveu, le laquais tue le marquis, boit du poison et meurt pardonné, appelé enfin par son vrai nom.",
+ "resume": [
+  "L’action se passe à Madrid, dans les années 1690, sous le règne de Charles II. Don Salluste de Bazan, marquis de Finlas et président redouté des alcades de cour, vient d’être disgracié : il a séduit une suivante de la reine, doña Maria de Neubourg, et refusé de l’épouser. Avant de partir, il prépare sa vengeance. Il s’adresse d’abord à son cousin don César, noble ruiné qui vit parmi les voleurs sous le nom de Zafari. César accepte l’argent, puis le rend avec mépris quand il comprend qu’il s’agit de perdre une femme. Salluste fait semblant d’avoir plaisanté, mais le livre à des alguazils qui le vendront aux corsaires d’Afrique.",
+  "Entre-temps, César a reconnu dans le laquais de Salluste un ancien compagnon de misère, Ruy Blas. Celui-ci lui avoue son secret : il aime la reine, il lui dépose chaque nuit des fleurs bleues dans le parc et vient d’y glisser une lettre. Salluste a tout entendu. Il dicte à Ruy Blas deux papiers : un billet d’amour signé César, puis un engagement à le servir comme un bon domestique. Il lui passe une épée, un manteau, et le présente à la cour comme don César, revenu des Indes. Son dernier ordre est de plaire à la reine et de devenir son amant.",
+  "L’acte II montre la reine, jeune Allemande prisonnière de l’étiquette et délaissée par un mari toujours à la chasse. Elle garde sur son cœur la lettre d’un inconnu et un morceau de dentelle taché de sang. Un nouvel écuyer lui apporte un message du roi : c’est Ruy Blas, blessé à la main. À l’écriture et à la dentelle, elle reconnaît l’homme des fleurs. Le vieux don Guritan, amoureux jaloux, provoque le jeune homme en duel. Avertie par sa suivante Casilda, la reine éloigne Guritan en l’envoyant porter une cassette à son père, à Neubourg.",
+  "Six mois plus tard, à l’acte III, le faux don César est duc d’Olmedo et ministre tout-puissant. Il surprend les conseillers en train de se partager les revenus de l’État et les accable dans la tirade qui commence par « Bon appétit ! messieurs ! ». La reine, cachée derrière une tapisserie, a tout écouté. Elle paraît, l’admire, et ils s’avouent leur amour. Resté seul, Ruy Blas se croit au sommet du bonheur. Une main se pose sur son épaule : don Salluste, en livrée, est revenu. Il l’humilie, lui fait fermer la fenêtre et ramasser son mouchoir, puis lui rappelle le papier signé. Ruy Blas doit l’attendre le lendemain dans la maison secrète.",
+  "L’acte IV est presque une comédie. Ruy Blas envoie son page prier don Guritan d’empêcher la reine de sortir, puis va prier dans une église. À peine est-il parti que le vrai don César, échappé des pirates, tombe par la cheminée. Il mange, boit, reçoit l’argent destiné au complot, confirme sans comprendre le rendez-vous de la reine et tue en duel don Guritan, qui n’a donc prévenu personne. Salluste, qui voit son plan menacé, le fait arrêter en l’accusant d’être le voleur Matalobos.",
+  "À l’acte V, la nuit, Ruy Blas croit la reine sauvée et s’apprête à boire du poison. Elle entre : elle a reçu le billet que Salluste avait dicté au premier acte. Don Salluste surgit et lui propose un marché : signer sa renonciation au trône et fuir avec don César, ou subir le scandale. Elle va céder quand Ruy Blas déchire l’acte et crie son nom et sa condition. Salluste triomphe et insulte la reine. Ruy Blas lui prend son épée, le pousse dans un cabinet et le tue. Il demande ensuite pardon à la reine. Elle refuse ; il boit le poison. Elle comprend trop tard, pardonne, dit qu’elle l’aime et l’appelle Ruy Blas. Il meurt sur un mot : « Merci ! »"
+ ],
+ "chapitres": [
+  {
+   "titre": "Acte I, scène 1 — La disgrâce de don Salluste",
+   "resume": "Au petit matin, dans le salon de Danaé du palais royal, don Salluste annonce à son vieux serviteur Gudiel qu’il est chassé de la cour. Il a séduit une suivante de la reine, elle a porté plainte, il a refusé le mariage ordonné. Vingt ans d’ambition s’effondrent. Furieux d’être bientôt la risée de tous, il jure de se venger de la reine sans savoir encore comment. Il fait préparer son départ, puis demande à son laquais Ruy Blas de faire monter un homme aperçu sur la place. L’homme entre en haillons : c’est don César. Ruy Blas et lui se regardent avec surprise, et Salluste le remarque.",
+   "citation": "Je me vengerai, va ! Comment ? je ne sais pas ; / Mais je veux que ce soit effrayant !"
+  },
+  {
+   "titre": "Acte I, scène 2 — Don César refuse le complot",
+   "resume": "Salluste énumère les méfaits de son cousin, mêlé à des vols et à des bagarres. César répond avec esprit : il a dépensé sa fortune, changé de nom, il dort dehors et s’en trouve heureux. Salluste lui propose de payer ses dettes et de lui rendre son rang en échange d’un service. César est prêt à tout jusqu’au moment où il apprend qu’il s’agit de se venger d’une femme. Il jette la bourse aux pieds du marquis et préfère ses voleurs aux gens de cour. Salluste prétend avoir voulu l’éprouver et sort chercher cinq cents ducats, laissant César avec Ruy Blas.",
+   "citation": "Je vis avec les loups, non avec les serpents."
+  },
+  {
+   "titre": "Acte I, scène 3 — Ruy Blas avoue qu’il aime la reine",
+   "resume": "Les deux hommes se retrouvent après quatre ans de séparation : ils ont vagabondé ensemble, et Ruy Blas prend César pour un homme du peuple nommé Zafari. Orphelin instruit dans un collège, rêveur sans métier, il est devenu laquais pour manger. Il porte la livrée depuis le matin même. Mais sa vraie souffrance est ailleurs : il aime la reine, est jaloux du roi, franchit la nuit les murs du parc pour déposer des fleurs bleues sur un banc et y a joint une lettre. Salluste, revenu, a écouté à la porte. Il ordonne tout bas à trois alguazils d’enlever César et de le vendre aux corsaires. César partage son or avec son ami, qui refuse, et s’en va.",
+   "citation": "Sous l’habit d’un valet les passions d’un roi !"
+  },
+  {
+   "titre": "Acte I, scène 4 — Les deux papiers dictés",
+   "resume": "Seul avec Ruy Blas, don Salluste vérifie que personne ne l’a vu en livrée, lui fait ôter cet habit et le fait écrire. Le premier texte est un billet d’amour qui appelle au secours une dame et lui donne rendez-vous dans sa maison ; Ruy Blas doit le signer César. Le second est un engagement par lequel il se reconnaît laquais du marquis et promet de le servir en toute occasion ; il le signe de son nom. Salluste range les deux feuilles, passe une épée au cou du jeune homme et jette sur lui son propre manteau au moment où un grand seigneur arrive.",
+   "citation": "Les femmes aiment fort à sauver qui les perd."
+  },
+  {
+   "titre": "Acte I, scène 5 — Ruy Blas devient don César",
+   "resume": "Salluste présente son valet au marquis del Basto, au marquis de Santa-Cruz et au comte d’Albe comme son cousin don César, de retour des Indes. Personne n’ose avouer qu’il ne le reconnaît pas. Santa-Cruz, presque aveugle, affirme l’avoir vu naître et promet de lui trouver un emploi auprès du roi ou de la reine. On annonce la reine : elle traverse la galerie sous un dais. Ruy Blas, ébloui, reste tête nue ; Salluste lui met un chapeau, signe des grands d’Espagne, et lui donne sa maison secrète. Le jeune homme demande ses ordres. La réponse du marquis clôt l’acte.",
+   "citation": "De plaire à cette femme et d’être son amant."
+  },
+  {
+   "titre": "Acte II, scène 1 — La reine prisonnière de l’étiquette",
+   "resume": "Dans un salon du palais, la reine confie à Casilda la peur que lui inspire encore Salluste, bien qu’il soit exilé. Elle s’ennuie : en six mois elle a passé douze jours avec le roi. Elle veut sortir, jouer, goûter ; à chaque fois, la duchesse d’Albuquerque se lève, fait une révérence et oppose le règlement. Elle évoque l’Allemagne de son enfance, où elle courait dans les herbes avec sa sœur. Un chant de lavandières célèbre l’amour ; elle voudrait les voir, mais une reine d’Espagne ne regarde pas à la fenêtre. On la laisse seule à ses dévotions.",
+   "citation": "Aujourd’hui je suis reine. Autrefois j’étais libre !"
+  },
+  {
+   "titre": "Acte II, scène 2 — La lettre de l’inconnu",
+   "resume": "Seule, la reine pense à l’homme qui lui apporte des fleurs et s’est blessé aux pointes de fer du mur : elle y a vu l’empreinte d’une main sanglante et ramassé un morceau de dentelle. Depuis trois jours, il n’est pas revenu. Elle se sent placée entre un homme qui la hait et un homme qui l’aime. Elle tente de prier la Vierge, jette sur la table la lettre, les fleurs et la dentelle, puis revient à la lettre et la relit. L’inconnu s’y compare à un ver de terre amoureux d’une étoile. Un huissier annonce une lettre du roi, qu’elle accueille comme un secours.",
+   "citation": "Qui souffre, ver de terre amoureux d’une étoile ;"
+  },
+  {
+   "titre": "Acte II, scène 3 — La main blessée",
+   "resume": "La duchesse ouvre la lettre royale : le roi signale du vent et six loups tués. La reine remarque que l’écriture du message est celle de la lettre d’amour. Le porteur est un nouvel écuyer, don César de Bazan : c’est Ruy Blas, qui a écrit sous la dictée du roi. Don Guritan lui apprend qu’il devra ouvrir la porte au roi s’il vient la nuit chez la reine ; il pâlit et s’évanouit. Sa main bandée apparaît, sa manchette porte la même dentelle que le morceau trouvé. La reine et lui se reconnaissent sans un mot. Avant de sortir, elle lui fait entendre que le roi ne viendra pas.",
+   "citation": "Madame, il fait grand vent et j’ai tué six loups."
+  },
+  {
+   "titre": "Acte II, scène 4 — Don Guritan provoque Ruy Blas",
+   "resume": "Don Guritan, majordome de cinquante-cinq ans, mesure du regard l’épée de Ruy Blas et raconte avec gravité comment il a tué, au fil de sa vie, trois rivaux en amour et l’esclave de l’un d’eux. Il en vient au fait : tous deux aiment la même femme, il se sait trop vieux pour plaire, il propose donc de tuer son concurrent le lendemain à l’aube, derrière la chapelle. Ruy Blas accepte avec sang-froid. Casilda, entrée sans bruit, entend le rendez-vous et court avertir la reine. Guritan, resté seul, admire le courage du jeune homme.",
+   "citation": "Vous êtes écuyer, moi je suis majordome."
+  },
+  {
+   "titre": "Acte II, scène 5 — La cassette de Neubourg",
+   "resume": "La reine entre avec une petite boîte de reliques. En souriant, elle fait jurer à don Guritan de lui obéir, puis lui ordonne de partir aussitôt porter l’objet à son père, l’électeur de Neubourg, à plus de cinq cents lieues. Le vieil homme cherche des excuses en répliques de plus en plus brèves ; elle l’interrompt et finit par l’embrasser. Il cède, écrit un mot à son adversaire pour remettre le duel et monte dans la voiture préparée. La dernière phrase de la reine livre la vraie raison de cette comédie : elle a protégé Ruy Blas.",
+   "citation": "Dieu s’est fait homme ; soit. Le diable s’est fait femme."
+  },
+  {
+   "titre": "Acte III, scène 1 — Les ministres se partagent l’Espagne",
+   "resume": "Six mois ont passé. Dans la salle du conseil, les ministres commentent l’ascension du faux don César, devenu duc d’Olmedo et secrétaire universel grâce à la reine. Ils s’étonnent de son honnêteté et de la maison aux volets clos où il vit avec deux muets. Puis viennent les affaires publiques, c’est-à-dire les leurs : un neveu à placer, un cousin à nommer, les impôts sur le tabac, le sel, la neige ou l’arsenic à redistribuer. Covadenga se plaint de n’avoir rien. La querelle monte. Ruy Blas, entré par le fond, écoute sans être vu.",
+   "citation": "Donnez-moi l’arsenic, je vous cède les nègres !"
+  },
+  {
+   "titre": "Acte III, scène 2 — « Bon appétit ! messieurs ! »",
+   "resume": "Ruy Blas interrompt le marchandage et accable les conseillers dans une tirade d’une centaine de vers. Il dresse la liste des territoires perdus, des vaisseaux détruits, des impôts arrachés au peuple, décrit l’insécurité et la justice vendue, puis appelle au secours l’ombre de Charles-Quint. Camporeal et Priego démissionnent ; il les exile sur leurs terres. Les autres se soumettent et se demandent s’il sera un Richelieu. Une lettre anonyme l’avertit d’un complot pour enlever quelqu’un de très grand. Son page lui annonce le retour de don Guritan. Il congédie tout le monde. La tapisserie s’écarte : la reine paraît.",
+   "citation": "Triste comme un lion mangé par la vermine !"
+  },
+  {
+   "titre": "Acte III, scène 3 — L’aveu de Ruy Blas et de la reine",
+   "resume": "La reine a tout entendu depuis un cabinet secret, creusé autrefois pour qu’un roi puisse espionner ses ministres. Elle admire le courage du duc et lui demande d’où lui vient tant de savoir et d’autorité. Il répond par un aveu : c’est parce qu’il l’aime. Elle avoue à son tour que c’est elle qui, depuis six mois, le fait monter vers le pouvoir et vient l’écouter chaque jour. Elle lui confie une mission, sauver l’État et le peuple, et l’aimer. Elle s’en remet à son honneur, l’embrasse au front et disparaît. Elle croit toujours parler à don César.",
+   "citation": "Oui, je vais tout lui dire. / Est-ce un crime ?"
+  },
+  {
+   "titre": "Acte III, scène 4 — Le rêve étoilé",
+   "resume": "Resté seul, Ruy Blas laisse éclater sa joie. Il est ministre, il est aimé, il se croit au-dessus du roi. Il revoit les détails de l’apparition, le petit diadème, l’aigle ciselé sur le bracelet, comme pour s’assurer qu’il n’a pas rêvé. Il jure devant Dieu que la reine peut se fier à son bras et à son cœur. Pendant ce serment, un homme en grand manteau est entré par le fond. Il s’approche lentement et lui pose la main sur l’épaule. Le manteau tombe : don Salluste porte la livrée des pages de Ruy Blas.",
+   "citation": "Donc je marche vivant dans mon rêve étoilé !"
+  },
+  {
+   "titre": "Acte III, scène 5 — Le maître et le valet",
+   "resume": "Don Salluste s’assied et couvre sa tête ; Ruy Blas reste debout, tête nue. Le ministre parle du salut de l’Espagne, le marquis lui demande de fermer la croisée puis de ramasser son mouchoir. Il se moque de la vertu et du bien public, puis donne ses ordres : attendre le lendemain dans la maison secrète, avec un carrosse prêt. Ruy Blas supplie, s’agenouille, avoue qu’il aime la reine ; Salluste le savait. Il se révolte et menace de le faire arrêter. Le marquis lui récite alors l’engagement signé au premier acte. Si Ruy Blas désobéit, la reine sera déshonorée. Il se soumet.",
+   "citation": "Vous n’êtes que le gant, et moi je suis la main."
+  },
+  {
+   "titre": "Acte IV, scène 1 — Le plan de Ruy Blas",
+   "resume": "Le lendemain matin, dans la maison mystérieuse, Ruy Blas cherche comment sauver la reine sans deviner le piège exact. Il sent sa raison vaciller. Une idée lui vient : don Guritan aime la reine et il est loyal. Il envoie son page lui faire des excuses pour le duel et le prier d’avertir la reine de ne pas quitter le palais pendant trois jours ; il joint un mot de sa main. Rassuré, il ordonne aux deux muets de laisser agir l’homme qui viendra et de laisser entrer les autres. Puis il sort prier. À cet instant, un grand bruit retentit dans la cheminée.",
+   "citation": "Je sens le piége, mais je ne vois pas."
+  },
+  {
+   "titre": "Acte IV, scène 2 — Don César tombe par la cheminée",
+   "resume": "Le vrai don César, poursuivi par les alguazils, s’est introduit par le toit. Il résume ses aventures : l’enlèvement, les corsaires, le bagne, la fuite. Il échange son manteau en guenilles contre un manteau brodé trouvé dans un coffre, qui est celui de Salluste, et chausse des bottines neuves. Il inspecte la maison sans fenêtre accessible, découvre un garde-manger, s’attable et porte un toast au soleil qui fait les bons vins. Il se promet de reparaître à Madrid sous son vrai nom pour se venger de son cousin. On frappe : un laquais entre avec une lourde sacoche.",
+   "citation": "Maison mystérieuse et propre aux tragédies."
+  },
+  {
+   "titre": "Acte IV, scène 3 — Le laquais et la sacoche d’or",
+   "resume": "Le laquais demande don César de Bazan. César, qui l’est vraiment, reçoit sans comprendre une somme énorme envoyée par Salluste au faux don César. Les deux hommes échangent des phrases creuses sur celui qu’on sait et ce qu’on sait. César remplit ses poches, fait boire le laquais et l’envoie distribuer l’or à ses amis : la belle Lucinda, un gros diable au nez rouge et l’ivrogne Goulatromba. Il lui recommande de laisser les pauvres ramasser les écus tombés. Resté seul, il se demande comment employer honnêtement le reste, quand la porte se rouvre sur une vieille femme.",
+   "citation": "Donner parfois un peu de joie aux créatures."
+  },
+  {
+   "titre": "Acte IV, scène 4 — La duègne et le rendez-vous",
+   "resume": "Une duègne vient demander si don César a bien fixé un rendez-vous pour la nuit à une dame dont elle ignore le nom. Elle exige une confirmation écrite d’une autre main que la sienne. César, ravi de cette bonne fortune, fait écrire le mot « Venez » au dos de la lettre par l’un des muets. Il paie la vieille femme, qui multiplie les révérences et revient deux fois passer la tête à la porte. Il ne sait pas que la dame est la reine et qu’il vient de refermer le piège. Don Guritan paraît alors, deux longues épées sous le bras.",
+   "citation": "Tout cela me paraît bien beau. — Gare la fin."
+  },
+  {
+   "titre": "Acte IV, scène 5 — Le duel avec don Guritan",
+   "resume": "Don Guritan revient furieux de Neubourg : la boîte contenait un mot demandant qu’on garde longtemps ce vieux fou. Il cherche don César de Bazan pour le tuer et a fait enfermer le page sans l’écouter. César lui répond qu’il est don César ; le vieil homme, qui attend Ruy Blas, croit à une moquerie. Les deux hommes comparent leurs malheurs de voyageurs, puis César raille les rubans de Guritan. L’insulte suffit. Ils sortent se battre derrière le mur. Une porte secrète s’ouvre, et don Salluste entre dans la pièce vide.",
+   "citation": "Je redeviens César à l’état naturel !"
+  },
+  {
+   "titre": "Acte IV, scène 6 — L’inquiétude de don Salluste",
+   "resume": "Dans ce monologue très bref, le marquis constate que rien n’est prêt et que la table est couverte de restes. Gudiel a vu le page de Ruy Blas aller chez don Guritan ; Salluste comprend que son valet a tenté de prévenir la reine par cette voie, qu’il n’avait pas prévue. Les muets ne peuvent rien lui apprendre. Pour la première fois, le maître du complot ne maîtrise plus ce qui se passe chez lui. La porte s’ouvre : don César rentre, l’épée nue à la main, et la jette sur un fauteuil.",
+   "citation": "Je n’avais pas prévu ce don Guritan-là !"
+  },
+  {
+   "titre": "Acte IV, scène 7 — César raconte ses exploits",
+   "resume": "César éclate de rire en découvrant son cousin et se vante d’avoir tout dérangé. À mesure qu’il parle, Salluste passe de la peur au soulagement : l’argent est perdu, mais le rendez-vous de la dame a été confirmé et don Guritan est mort avant d’avoir rien dit. Le hasard a travaillé pour lui. Il veut éloigner César en lui laissant l’or ; celui-ci refuse, car il devine une victime et veut la sauver. Il annonce qu’il criera son nom sur les toits et appelle par la fenêtre des alguazils qui passent dans la rue.",
+   "citation": "Toute intrigue de cour est une échelle double."
+  },
+  {
+   "titre": "Acte IV, scène 8 — L’arrestation de don César",
+   "resume": "L’alcade entre. Avant que César ait pu s’expliquer, Salluste le désigne comme le voleur Matalobos. Tout accuse le malheureux : le manteau porte le nom de Salluste, le pourpoint les armes du comte d’Albe, ses poches débordent d’or et de billets adressés au comte. Un alguazil annonce qu’un homme vient d’être tué, et l’épée de César est sanglante. Il dit la vérité, personne ne la croit. On l’emmène. Salluste n’a besoin que de vingt-quatre heures, et il vient de les gagner. César le quitte en le regardant fixement.",
+   "citation": "Je gagne tout en gagnant vingt-quatre heures."
+  },
+  {
+   "titre": "Acte V, scène 1 — Le monologue de Ruy Blas",
+   "resume": "La nuit est tombée sur la même chambre. Ruy Blas a marché tout le jour dans la ville. Il croit que son page a trouvé don Guritan et que la reine est hors de danger. Il peut donc mourir. Sous une longue robe noire, il a remis sa livrée, pour que le mort soit bien le valet et non le duc. Il pose une fiole de poison sur la table, pleure, revoit la main, la robe, le sourire de celle qu’il ne verra plus. Au moment où il saisit la fiole, la porte du fond s’ouvre et la reine entre.",
+   "citation": "Meurs avec ta livrée enfin sous ton linceul !"
+  },
+  {
+   "titre": "Acte V, scène 2 — La reine tombe dans le piège",
+   "resume": "La reine vient au secours de celui qu’elle appelle don César : elle a reçu un billet de sa main. Ruy Blas lit et reconnaît le texte que Salluste lui a dicté au premier acte, qu’il avait oublié. Il la supplie de partir sans pouvoir lui dire pourquoi. Elle croit qu’il veut l’écarter d’un danger et décide de rester. Il passe du vouvoiement au tutoiement, lui crie qu’il l’aime et qu’elle doit fuir. Il apprend enfin qu’un homme masqué lui a ouvert la porte. Cet homme paraît au fond de la chambre et ôte son masque.",
+   "citation": "Je ne t’ai pas écrit. Je suis un démon. Fuis !"
+  },
+  {
+   "titre": "Acte V, scène 3 — Le tigre et le lion",
+   "resume": "Don Salluste tient la reine, seule à minuit chez un homme. Il lui propose de signer une lettre au roi, de renoncer à sa couronne et de partir pour le Portugal avec don César. Elle va prendre la plume quand Ruy Blas arrache le parchemin et révèle son nom et sa livrée. Salluste savoure sa revanche : il a donné à la reine un laquais pour amant. Ruy Blas a poussé le verrou ; il tire l’épée du marquis. Malgré les prières de la reine, il refuse un duel à cet homme sans âme et l’entraîne dans le cabinet, d’où il revient seul.",
+   "citation": "J’ai l’habit d’un laquais, et vous en avez l’âme !"
+  },
+  {
+   "titre": "Acte V, scène 4 — La mort de Ruy Blas",
+   "resume": "À genoux, à distance, Ruy Blas s’explique : son amour l’a perdu, mais il n’a pas l’âme vile. Il demande pardon. La reine répond par un refus répété. Il va vers la table, vide la fiole et dit que ses maux sont finis. Elle l’appelle encore don César, l’interroge, pardonne ; il lui rappelle son nom, et elle le prononce en le prenant dans ses bras. Elle apprend alors qu’il s’est empoisonné et crie qu’elle l’aime. Il la bénit, lui dit de fuir, lui promet le secret. Appelé Ruy Blas une dernière fois, il se ranime pour la remercier et meurt.",
+   "citation": "Je m’appelle Ruy Blas."
+  }
+ ],
+ "personnages_intro": "Quatre figures portent le drame : Ruy Blas, la reine, don Salluste et don César. Autour d’elles, une cour vieillie, des ministres avides et des serviteurs. Les noms sont ceux de la liste donnée par Hugo.",
+ "personnages": [
+  {
+   "nom": "Ruy Blas",
+   "role": "laquais de don Salluste, devenu duc d’Olmedo et ministre sous le nom de don César",
+   "description": "Orphelin né dans le peuple, instruit par charité dans un collège, Ruy Blas a rêvé de changer le monde avant de devenir laquais pour ne pas mourir de faim. Il aime la reine sans espoir. Son maître l’habille en grand seigneur, et l’imposture révèle sa vraie valeur : devenu ministre, il défend l’État et le peuple contre des nobles qui les pillent. Mais il n’est libre qu’en apparence. Au retour de don Salluste, il redevient en quelques répliques le valet qui ferme la fenêtre. Il hésite, supplie, se trompe de plan. Il ne retrouve sa grandeur qu’en disant son nom devant la reine, à l’acte V, au prix de son amour. Dans la préface, Hugo voit en lui le peuple, qui a l’avenir et n’a pas le présent. Il meurt heureux d’être aimé sous son nom véritable.",
+   "citation": "Je m’appelle Ruy Blas, et je suis un laquais !",
+   "citation_source": "Acte V, scène 3, Ruy Blas"
+  },
+  {
+   "nom": "La reine, doña Maria de Neubourg",
+   "role": "épouse du roi Charles II, aimée de Ruy Blas",
+   "description": "Jeune princesse allemande, reine depuis un an au début de l’acte II, elle étouffe dans un palais où l’étiquette règle les sorties, les jeux et les repas. Son mari chasse et ne lui écrit que pour compter ses loups. Elle est pieuse, généreuse avec les mendiants et les lavandières, vive aussi : la façon dont elle expédie don Guritan à Neubourg montre de l’humour et de la décision. L’amour d’un inconnu lui rend le goût de vivre. Elle fait la carrière du faux don César et lui confie le royaume. À l’acte V, la révélation la brise ; elle refuse d’abord de pardonner, puis accepte d’aimer un laquais au moment où elle le perd. La préface la présente comme malheureuse à la fois comme femme et comme reine.",
+   "citation": "Reine pour tous, pour vous je ne suis qu’une femme.",
+   "citation_source": "Acte III, scène 3, la reine à Ruy Blas"
+  },
+  {
+   "nom": "Don Salluste de Bazan",
+   "role": "marquis de Finlas, ministre disgracié, maître de Ruy Blas",
+   "description": "Grand seigneur puissant depuis vingt ans, il tombe pour avoir refusé d’épouser une suivante qu’il a séduite. Il ne se reproche rien : il veut détruire la reine, et il choisit pour arme l’amour d’un valet. Sa force tient à sa patience et à son sang-froid. Il dicte des papiers qui serviront des mois plus tard, revient en livrée parce que personne ne regarde un domestique, donne des ordres d’une voix égale. Il méprise le bien public, la vertu et les hommes, qu’il traite en objets. Il a pourtant une faiblesse : il ne croit pas qu’un laquais puisse sacrifier son bonheur. C’est ce qui le perd à l’acte V. Dans ses notes, Hugo le compare à Satan devenu grand d’Espagne.",
+   "citation": "Un laquais, d’argile humble ou choisie, / N’est qu’un vase où je veux verser ma fantaisie.",
+   "citation_source": "Acte III, scène 5, don Salluste à Ruy Blas"
+  },
+  {
+   "nom": "Don César de Bazan",
+   "role": "cousin de don Salluste, comte de Garofa, vagabond sous le nom de Zafari",
+   "description": "Noble ruiné par ses fêtes avant vingt ans, il vit avec les gueux de Madrid, vole un peu, rime beaucoup et dort à la belle étoile. Il a perdu ses palais, pas son honneur : il refuse l’or de son cousin dès qu’il s’agit de nuire à une femme. Vendu aux corsaires, il s’évade et retombe par une cheminée au milieu du complot. L’acte IV lui appartient tout entier. Sa gaieté, ses festins et ses quiproquos y apportent le comique du drame. Le hasard est pourtant cruel : en croyant tout démolir, il aide Salluste, puisqu’il confirme le rendez-vous et tue le seul messager. On l’arrête au moment où il dit enfin son vrai nom. Il est le double inversé de Ruy Blas : un noble dans la peau d’un gueux.",
+   "citation": "J’aime beaucoup faire rire les femmes.",
+   "citation_source": "Acte I, scène 2, don César"
+  },
+  {
+   "nom": "Don Guritan",
+   "role": "comte d’Oñate, majordome de la reine, amoureux d’elle",
+   "description": "Grand, sec, moustaches grises, couvert de rubans jusque sur les souliers, don Guritan a environ cinquante-cinq ans et passe ses journées à contempler la reine. Casilda le compare à un héron au bord de l’eau. Il est ridicule par son âge et par ses habits, mais Hugo ne le méprise pas : il est brave, tient sa parole et reconnaît le courage de son adversaire. Il provoque Ruy Blas en duel, puis se laisse envoyer à Neubourg pour un baiser. À son retour, il enferme le page sans l’écouter et meurt sous l’épée de don César. Cette colère d’amoureux trompé empêche l’avertissement d’arriver et condamne Ruy Blas.",
+   "citation": "Donc vous me faites peur. A la table où je jeûne / Voir un jeune affamé s’asseoir avec des dents / Effrayantes",
+   "citation_source": "Acte II, scène 4, don Guritan à Ruy Blas"
+  },
+  {
+   "nom": "Casilda",
+   "role": "suivante et confidente de la reine",
+   "description": "Jeune, jolie et moqueuse, Casilda dit tout haut ce que la reine n’ose pas penser. Elle se moque de la duchesse, du vieux Guritan et du billet du roi sur les six loups ; elle réclame de voir enfin un visage jeune dans cette cour. Elle propose même à sa maîtresse de la faire sortir la nuit en secret. Son rôle est aussi dramatique : c’est elle qui surprend le projet de duel et prévient la reine, ce qui sauve Ruy Blas à l’acte II. Elle ne paraît plus ensuite.",
+   "citation": "Madame ! cette cour vénérable m’assomme.",
+   "citation_source": "Acte II, scène 1, Casilda à la reine"
+  },
+  {
+   "nom": "La duchesse d’Albuquerque",
+   "role": "camerera mayor, gardienne de l’étiquette",
+   "description": "Vieille femme en noir, doña Juana de la Cueva dirige la maison de la reine. Elle parle peu et toujours pour interdire, avec une révérence avant chaque refus. Sortir, jouer aux cartes, goûter avec sa suivante, regarder par la fenêtre : tout est contraire à la règle. Elle n’est ni méchante ni hypocrite ; elle applique un règlement. C’est ce qui la rend à la fois comique et étouffante. À travers elle, Hugo fait sentir le poids d’une monarchie figée, où la souveraine a moins de liberté que les lavandières qui chantent au dehors.",
+   "citation": "Quand le roi n’est pas là, la reine mange seule.",
+   "citation_source": "Acte II, scène 1, la duchesse à la reine"
+  },
+  {
+   "nom": "Le comte de Camporeal et le marquis de Priego",
+   "role": "conseillers du roi, exilés par Ruy Blas",
+   "description": "Ces deux grands seigneurs siègent au conseil privé. Camporeal est le plus bavard : il surveille le duc d’Olmedo depuis six mois, doute de son honnêteté et calcule ce que rapporterait la maison de la reine. Priego conseille la prudence, avec une maxime cynique sur l’art de mordre le roi et de baiser le favori. Tous deux touchent des impôts considérables. Après la tirade de Ruy Blas, ils sont les seuls à relever la tête et remettent leur démission par écrit. Le ministre les renvoie sur leurs terres sans discuter. Salluste reprochera à Ruy Blas d’avoir ainsi traité un parent.",
+   "citation": "Mordez le roi, baisez le favori.",
+   "citation_source": "Acte III, scène 1, le marquis de Priego"
+  },
+  {
+   "nom": "Don Manuel Arias",
+   "role": "président de Castille",
+   "description": "Il ouvre l’acte III en s’étonnant de la fortune trop rapide du duc d’Olmedo, dont il devine l’origine : la faveur de la reine. Il parle à mots couverts, en homme de cour prudent. Quand Ruy Blas a chassé deux ministres, il se garde bien de protester. Il fait seulement remarquer que le nouveau maître sera grand s’il en a le temps, et qu’il pourrait finir comme Olivarès plutôt que comme Richelieu. Cette réserve annonce la chute, alors que la scène semble consacrer un triomphe.",
+   "citation": "Elle règne sur nous, et don César sur elle.",
+   "citation_source": "Acte III, scène 1, don Manuel Arias"
+  },
+  {
+   "nom": "Covadenga, Montazgo et Antonio Ubilla",
+   "role": "conseillers qui se disputent les revenus de l’État",
+   "description": "Ces trois ministres donnent au début de l’acte III son allure de farce. Montazgo réclame un poste d’alcade pour son neveu, Ubilla un poste de bailli pour son cousin, et ils se serrent la main. Covadenga, secrétaire des îles, demande qu’on refasse les parts parce qu’il dit n’avoir rien, alors que ses collègues énumèrent ses profits. Ils parlent de l’impôt comme d’un gâteau. Quand Ruy Blas les surprend, ils se taisent, consternés, puis se rangent derrière lui. Ubilla, le moins cynique des trois, le croit honnête et lui prédit un destin de grand ministre.",
+   "citation": "Le revenu d’Espagne en cent mains est épars,",
+   "citation_source": "Acte III, scène 1, Covadenga"
+  },
+  {
+   "nom": "Le marquis de Santa-Cruz",
+   "role": "don Alvar de Bazan, vieux seigneur influent, parent de don Salluste",
+   "description": "Vieillard à moustache blanche et à grande perruque, il appartient à la même famille que Salluste et que César. Il y voit très mal et refuse de l’admettre. Pour ne pas se trahir, il jure avoir vu naître le faux don César et l’adopte sur-le-champ. Son crédit au conseil de Castille fait le reste : c’est lui qui recommande le jeune homme comme écuyer de la reine. Ce bref personnage comique est donc un rouage du complot. Il montre une noblesse aveugle au sens propre, trompée par sa vanité.",
+   "citation": "Pardieu ! je l’ai vu naître !",
+   "citation_source": "Acte I, scène 5, le marquis de Santa-Cruz"
+  },
+  {
+   "nom": "Le marquis del Basto et le comte d’Albe",
+   "role": "courtisans présentés à Ruy Blas",
+   "description": "Ils paraissent à la fin de l’acte I. Le marquis del Basto trouve le faux don César bien changé, mais se contente de l’explication de Salluste : dix ans d’absence. Le comte d’Albe ne pense qu’à ses habits et se plaint qu’on lui ait volé un pourpoint de satin rose. Or le public a vu ce pourpoint sur don César dès la scène 2. Le vêtement reviendra à l’acte IV, avec les billets doux du comte dans les poches, et servira de preuve contre César. Un détail de comédie devient un ressort de l’intrigue.",
+   "citation": "Matalobos me l’a volé.",
+   "citation_source": "Acte I, scène 5, le comte d’Albe"
+  },
+  {
+   "nom": "Gudiel",
+   "role": "vieux serviteur et confident de don Salluste",
+   "description": "Gudiel n’apparaît que dans la première scène, vêtu de noir, l’épée au côté. Il parle à peine, mais sa présence permet à Salluste d’exposer sa disgrâce et sa haine. Le marquis se dit son élève et rappelle vingt ans de services communs dans des affaires qu’il ne précise pas. On comprend que Gudiel connaît ses crimes et ne s’en étonne plus. À l’acte IV, il agit encore dans l’ombre : c’est lui qui a vu le page se rendre chez don Guritan et qui a averti son maître.",
+   "citation": "D’où vient le coup, monseigneur ?",
+   "citation_source": "Acte I, scène 1, Gudiel"
+  },
+  {
+   "nom": "Le Page",
+   "role": "jeune serviteur dévoué de Ruy Blas",
+   "description": "Ce garçon en livrée couleur de feu sert le duc d’Olmedo. À l’acte III, il annonce le retour de don Guritan. À l’acte IV, Ruy Blas lui confie la mission la plus grave de la pièce : faire prévenir la reine. L’enfant promet et part en courant, mais Guritan l’enferme sans vouloir l’entendre. Ruy Blas croira jusqu’au bout que le message est passé. La fidélité ne suffit donc pas. Le costume du page sert aussi à Salluste, qui emprunte la même livrée pour entrer au palais sans être reconnu.",
+   "citation": "Je vous suis dévoué. Vous êtes un bon maître.",
+   "citation_source": "Acte IV, scène 1, le page"
+  },
+  {
+   "nom": "Le Laquais, la Duègne et les deux muets",
+   "role": "instruments involontaires du complot à l’acte IV",
+   "description": "Ces figures sans nom ou presque passent dans la maison secrète. Le laquais apporte l’or de Salluste et répète une consigne qu’il ne comprend pas ; César le fait boire et l’envoie dépenser l’argent en ville. La duègne, qui dit s’appeler dame Oliva, vient vérifier le rendez-vous d’une dame inconnue d’elle. Les muets noirs obéissent à qui les sonne : l’un écrit le mot fatal au dos du billet. Aucun ne sait ce qu’il fait. Hugo tire de cette ignorance un comique de mots et de gestes, et en même temps le resserrement du piège.",
+   "citation": "Vient de qui vous savez pour ce que vous savez.",
+   "citation_source": "Acte IV, scène 3, le laquais"
+  },
+  {
+   "nom": "L’Alcade, les alguazils et l’huissier",
+   "role": "représentants de l’ordre et de la cour",
+   "description": "Les alguazils servent d’abord d’hommes de main : à l’acte I, trois d’entre eux enlèvent don César sur l’ordre de Salluste. À l’acte IV, un alcade et sa troupe entrent dans la maison et croient tout ce que dit le grand seigneur bien habillé. Le vrai noble en guenilles est arrêté, le vrai criminel sert de témoin. L’huissier, lui, annonce : la reine à l’acte I, la lettre du roi à l’acte II, les ambassadeurs à l’acte III. Ces rôles brefs confirment ce que disait la tirade de Ruy Blas sur une justice sévère au pauvre et complaisante au riche.",
+   "citation": "Qui donc nous appelait ?",
+   "citation_source": "Acte IV, scène 8, l’alcade"
+  }
+ ],
+ "analyse_intro": "Hugo donne lui-même plusieurs clés dans sa préface : le peuple qui aspire à s’élever, un homme qui aime une femme, un laquais qui aime une reine. Les questions qui suivent partent de ces pistes et les confrontent au texte des cinq actes.",
+ "themes": [
+  {
+   "titre": "Pourquoi Ruy Blas est-il un drame romantique ?",
+   "texte": [
+    "Hugo définit le drame dans la préface : une troisième forme, qui tient de la tragédie par les passions et de la comédie par les caractères. La pièce applique ce programme. L’acte II s’ouvre sur les refus répétés d’une duchesse à révérences et finit sur l’angoisse d’une reine ; l’acte IV fait tomber un ivrogne par la cheminée, juste avant une nuit de poison et de meurtre. Les vers les plus lyriques voisinent avec un pâté et du vin de Xérès.",
+    "Les règles classiques sont malmenées. L’action s’étend sur plus de six mois et passe du palais à une maison cachée. Le meurtre de don Salluste a lieu derrière une porte, mais le suicide de Ruy Blas se déroule sous les yeux du public. Le vers lui-même est désarticulé : l’alexandrin est coupé entre plusieurs voix, comme dans la scène du départ de don Guritan, où un seul vers peut contenir quatre répliques.",
+    "Le héros est enfin typiquement romantique. Il est jeune, seul, d’origine obscure, déchiré entre un génie qu’il sent en lui et la place que la société lui donne. Il résume ce déchirement devant don César : il porte « Sous l’habit d’un valet les passions d’un roi ! ». La couleur locale compte aussi : meubles, blasons, titres et noms espagnols, que Hugo assure dans ses notes avoir vérifiés."
+   ],
+   "citations": [
+    "Sous l’habit d’un valet les passions d’un roi !",
+    "Donc je marche vivant dans mon rêve étoilé !"
+   ]
+  },
+  {
+   "titre": "Que représente Ruy Blas, le laquais amoureux d’une reine ?",
+   "texte": [
+    "La préface répond nettement : « Le peuple, ce serait Ruy Blas. » Hugo décrit ce peuple comme orphelin, pauvre, intelligent et fort, placé très bas et regardant très haut. Le personnage correspond trait pour trait. Il est orphelin, il a étudié, il rêvait de projets pour l’Espagne et il porte la livrée. Quand on lui donne un titre volé, il gouverne mieux que les nobles de naissance.",
+    "La pièce pose donc une question politique : la valeur d’un homme vient-elle de son sang ou de son mérite ? L’acte III répond en faveur du mérite. Les conseillers ont des aïeux, mais, leur dit Ruy Blas, « pas d’œuvres ». La reine va plus loin et couronne son ministre en paroles : « Sois fier, car le génie est ta couronne à toi ! »",
+    "Mais Hugo ne raconte pas une victoire. Ruy Blas ne monte que grâce à un mensonge et à la volonté d’un maître. Dès qu’il doit choisir entre sa mission et la peur d’être reconnu, il plie. L’ascension du peuple est promise, pas accomplie. C’est le sens de l’image de la lettre, « ver de terre amoureux d’une étoile » : la distance entre l’homme d’en bas et la lumière d’en haut est si grande qu’elle ne se franchit que dans l’amour, et pour un instant."
+   ],
+   "citations": [
+    "Le peuple, ce serait Ruy Blas.",
+    "Sois fier, car le génie est ta couronne à toi !"
+   ]
+  },
+  {
+   "titre": "Comment Hugo montre-t-il la décadence de l’Espagne ?",
+   "texte": [
+    "La scène se passe à la fin du règne de Charles II, dernier roi d’Espagne de la maison d’Autriche. Hugo écrit dans la préface que le soleil de cette dynastie se lève dans Hernani et se couche dans Ruy Blas. Le roi n’apparaît jamais. On sait seulement qu’il chasse, qu’il dicte des billets, qu’il vit à l’Escurial près d’un tombeau. Son absence dit tout de l’État.",
+    "Le pouvoir vacant est livré aux appétits. À l’acte III, les ministres troquent des emplois et des impôts comme des marchands : « Donnez-moi l’arsenic, je vous cède les nègres ! » La tirade de Ruy Blas dresse ensuite le bilan : provinces perdues, trois cents vaisseaux coulés, soldats sans solde, juges vendus. L’image finale de l’aigle impérial plumé et cuit dans une marmite réduit la grandeur de Charles-Quint à une soupe de brigands.",
+    "La cour elle-même est un tombeau. La reine y vit entourée de vieillards, interdite de fenêtre et de fleurs. Le pays est à son image : une façade magnifique, avec dais, toisons d’or et révérences, et le vide derrière. Écrite sous la monarchie de Juillet, cette peinture d’un régime où chacun s’enrichit pouvait aussi parler aux spectateurs de 1838."
+   ],
+   "citations": [
+    "Ce pays qui fut pourpre et n’est plus que haillon !",
+    "L’Espagne est un égout où vient l’impureté / De toute nation."
+   ]
+  },
+  {
+   "titre": "Pourquoi le nom et le costume comptent-ils autant dans la pièce ?",
+   "texte": [
+    "Presque personne ne porte son vrai nom. Le noble don César se fait appeler Zafari, le laquais Ruy Blas devient don César, puis duc d’Olmedo, et don Salluste signe ses billets galants du nom de son cousin. L’habit suit le nom. À l’acte I, il suffit d’un manteau et d’un chapeau pour qu’un valet devienne grand d’Espagne. À l’acte III, Salluste entre au palais en livrée, sûr que nul ne regarde un domestique.",
+    "Ruy Blas a compris très tôt le piège du costume. Quand César lui demande si sa livrée est un déguisement, il répond : « Non, je suis déguisé quand je suis autrement. » La phrase s’éclaire ensuite dans l’autre sens : le manteau de duc cache un valet, mais la livrée cachait un homme d’État.",
+    "À l’acte V, tout s’inverse. Sous la robe noire, Ruy Blas a remis son habit de laquais ; il l’ouvre au moment de l’aveu. Se nommer devient un acte héroïque, puisqu’il y perd la reine. Dans la dernière scène, elle continue à l’appeler don César, il la corrige, et le pardon tant attendu passe par les deux syllabes de son vrai nom. L’identité n’est plus donnée par le vêtement, mais par la parole d’un être aimé."
+   ],
+   "citations": [
+    "Non, je suis déguisé quand je suis autrement.",
+    "J’ai l’habit d’un laquais, et vous en avez l’âme !"
+   ]
+  },
+  {
+   "titre": "Comment don Salluste domine-t-il Ruy Blas à l’acte III, scène 5 ?",
+   "texte": [
+    "La scène suit immédiatement le triomphe de Ruy Blas, et elle le défait point par point. Le marquis porte une livrée, le duc un manteau de velours ; pourtant c’est le premier qui s’assied et se couvre, le second qui reste debout, tête nue. Hugo fait passer la domination par des gestes minuscules. Pendant que Ruy Blas parle de la guerre qui menace, Salluste l’interrompt : « Faites-moi le plaisir de fermer la croisée. » Puis : « Pardon ! ramassez-moi mon mouchoir. » Ruy Blas hésite et obéit.",
+    "Le dialogue oppose aussi deux morales. L’un affirme que « Le salut de l’Espagne est dans nos probités ». L’autre traite la vertu de clinquant et la popularité de gloire bon marché. Il parle bas, sourit, donne des ordres pratiques.",
+    "Ruy Blas essaie toutes les armes : l’argument, la prière à genoux, la révolte, la menace d’arrestation, la négation. Chacune échoue, car Salluste détient le papier signé et surtout menace la reine. La formule « Vous n’êtes que le gant, et moi je suis la main. » résume le rapport : l’un agit, l’autre a la volonté. La dernière réplique est d’une ironie féroce, puisque Salluste salue le ministre en se disant son valet devant les conseillers qui rentrent."
+   ],
+   "citations": [
+    "Vous n’êtes que le gant, et moi je suis la main.",
+    "Je relève le front sous le pied qui m’écrase."
+   ]
+  },
+  {
+   "titre": "Quelle image de l’amour la pièce donne-t-elle ?",
+   "texte": [
+    "L’amour de Ruy Blas est d’abord une adoration à distance. Il ne demande rien, dépose des fleurs, écrit une lettre sans signature. Son vocabulaire est celui de la religion et de la lumière : la reine est un ange, une étoile, un ciel. Lui se place toujours en bas, dans l’ombre ou à genoux. L’image de l’astre revient de la lettre de l’acte II au rêve étoilé de l’acte III.",
+    "La reine aime autrement. Elle s’ennuie, elle est négligée, et cet inconnu qui saigne pour elle comble un manque. Elle l’avoue avec simplicité : « Mais enfin il faut bien que j’aime quelqu’un, moi ! » Puis l’admiration s’ajoute à la tendresse, quand elle l’entend parler en homme d’État. C’est elle qui agit, protège, élève, embrasse au front.",
+    "Cet amour rend Ruy Blas grand et vulnérable à la fois. Il lui donne le courage de gouverner, mais c’est par lui que Salluste le tient. Il reste chaste et n’existe pleinement qu’à la dernière minute, quand le mensonge est levé. La reine dit alors qu’elle l’aime en sachant qui il est. L’amour efface la différence de rang, mais la mort seule rend cette égalité possible."
+   ],
+   "citations": [
+    "Je vous aime de loin, d’en bas, du fond de l’ombre ;",
+    "Mais enfin il faut bien que j’aime quelqu’un, moi !"
+   ]
+  },
+  {
+   "titre": "À quoi sert l’acte IV et le personnage de don César ?",
+   "texte": [
+    "Au moment le plus tendu, Hugo confie la scène à un personnage qu’on croyait vendu aux pirates. Don César arrive par la cheminée, boit, bavarde et distribue de l’or. Le comique est partout : comique de gestes quand il se cherche des poches pour y mettre l’or, comique de mots avec le laquais qui parle de « ce que vous savez », quiproquo avec la duègne et don Guritan, qui cherchent tous un autre don César que lui.",
+    "Cet intermède n’est pas gratuit. Hugo écrit dans la préface que la comédie embrouille l’action, et c’est ce qui se passe. Chaque plaisanterie resserre le nœud. En faisant écrire « Venez », César envoie la reine dans le piège ; en tuant Guritan, il supprime le seul homme qui pouvait la retenir. Il croit avoir tout démoli et Salluste respire. Le spectateur rit et s’inquiète en même temps.",
+    "César offre aussi un contraste moral. Il est libre parce qu’il n’a rien, généreux parce qu’il ne calcule pas. Il pense aux pauvres que les écus tombés rendront heureux un soir. Son arrestation, au moment où il dit la vérité, prépare la tonalité de l’acte V : dans ce monde, un honnête homme mal vêtu n’est pas cru."
+   ],
+   "citations": [
+    "D’abord, ceci n’est point le vin d’un méchant homme,",
+    "Dans ce monde, rempli de sombres aventures, / Donner parfois un peu de joie aux créatures."
+   ]
+  },
+  {
+   "titre": "Quelle est la morale de Ruy Blas ?",
+   "texte": [
+    "Hugo ne fait pas énoncer de leçon, mais le drame en suggère plusieurs. La première oppose la naissance et la valeur. Le marquis agit bassement, le valet parle et meurt noblement. Le vers où Ruy Blas dit à Salluste qu’il a l’habit d’un laquais mais que l’autre en a l’âme renverse la hiérarchie sociale.",
+    "La deuxième concerne le mensonge. Ruy Blas n’a pas voulu tromper la reine ; il s’est laissé porter, puis il a profité de son faux nom sans rien dire. Il le reconnaît devant elle : « La faute est consommée ! » Sa mort est une expiation, mot qu’il prépare dès le monologue de l’acte V en parlant du crime à expier. Il aurait pu garder le silence et fuir avec elle ; il choisit la vérité.",
+    "La troisième est politique. Une noblesse qui ne vit plus que d’intrigues entraîne le pays dans sa chute, et le peuple, seul capable de le relever, n’a pas encore de place. L’issue reste ouverte. Salluste est puni, la reine est sauve et le secret sera gardé, mais l’Espagne a perdu l’homme qui voulait la sauver. La pièce laisse au spectateur l’idée d’un gâchis plutôt que d’un ordre rétabli."
+   ],
+   "citations": [
+    "Je ne suis point coupable autant que vous croyez.",
+    "Car elle a consolé mon cœur crucifié, / Vivant par son amour, mourant, par sa pitié !"
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "texte": "Le sujet philosophique de Ruy Blas, c’est le peuple aspirant aux régions élevées ; le sujet humain, c’est un homme qui aime une femme ; le sujet dramatique, c’est un laquais qui aime une reine.",
+   "chapitre": "Préface, Victor Hugo",
+   "contexte": "Hugo résume sa pièce en trois niveaux de lecture, du plus général au plus concret. Il précise que la foule ne voit que le troisième et qu’elle a raison. La phrase donne un plan tout prêt pour une dissertation : sens politique, sens humain, sens théâtral."
+  },
+  {
+   "texte": "Les femmes aiment fort à sauver qui les perd.",
+   "chapitre": "Acte I, scène 4, don Salluste",
+   "contexte": "Salluste commente en riant le billet qu’il vient de dicter à Ruy Blas. Il compte sur la générosité de la reine pour l’attirer dans un piège. Le vers a l’allure d’une maxime galante, mais il annonce exactement l’acte V : la reine viendra parce qu’elle croira un homme en danger."
+  },
+  {
+   "texte": "Je vis avec les loups, non avec les serpents.",
+   "chapitre": "Acte I, scène 2, don César",
+   "contexte": "César vient de refuser l’or de son cousin. Les loups sont les voleurs de Madrid, violents mais francs ; les serpents, les courtisans qui mordent en rampant. L’image animale reviendra : la reine sentira sur sa main une bouche de serpent, et Ruy Blas écrasera à l’acte V celui qu’il appelle serpent."
+  },
+  {
+   "texte": "Oui, je le sais, la faim est une porte basse : / Et par nécessité, lorsqu’il faut qu’il y passe, / Le plus grand est celui qui se courbe le plus.",
+   "chapitre": "Acte I, scène 3, don César",
+   "contexte": "César console Ruy Blas, honteux d’être devenu laquais pour manger. La métaphore de la porte basse retourne l’idée d’humiliation : se courber par nécessité n’enlève rien à la grandeur. Le vers formule d’avance la morale sociale du drame, où la noblesse ne dépend pas de l’habit."
+  },
+  {
+   "texte": "Ce misérable fou qui porte avec effroi / Sous l’habit d’un valet les passions d’un roi !",
+   "chapitre": "Acte I, scène 3, Ruy Blas",
+   "contexte": "Ruy Blas vient d’avouer son amour pour la reine et supplie son ami de l’abandonner. L’antithèse entre le valet et le roi, l’habit et les passions, définit tout le personnage : un être divisé entre ce qu’il paraît et ce qu’il est. C’est la citation la plus utile pour une dissertation sur le héros."
+  },
+  {
+   "texte": "De plaire à cette femme et d’être son amant.",
+   "chapitre": "Acte I, scène 5, don Salluste",
+   "contexte": "Dernier vers de l’acte I. Ruy Blas, ébloui par le passage de la reine, demande à son maître ce qu’il lui ordonne. La réponse tombe comme un ordre de service. Elle lui commande ce qu’il désire le plus et ce qui le perdra. L’action est lancée."
+  },
+  {
+   "texte": "Aujourd’hui je suis reine. Autrefois j’étais libre !",
+   "chapitre": "Acte II, scène 1, la reine",
+   "contexte": "La reine se souvient de l’Allemagne, de sa sœur et des paysans à qui elle parlait. Le parallélisme des deux phrases, avec l’opposition des adverbes et des temps, fait de la couronne une prison. Elle prépare ainsi sa réceptivité à l’amour d’un inconnu."
+  },
+  {
+   "texte": "Qui souffre, ver de terre amoureux d’une étoile ;",
+   "chapitre": "Acte II, scène 2, lettre de Ruy Blas lue par la reine",
+   "contexte": "Phrase la plus célèbre de la lettre anonyme. L’image oppose le plus bas et le plus haut, la terre et le ciel, l’obscurité et la lumière. Elle dit l’humilité de l’amoureux et sa folie. La reine la relit chaque jour depuis un mois en se promettant de la déchirer."
+  },
+  {
+   "texte": "Madame, il fait grand vent et j’ai tué six loups.",
+   "chapitre": "Acte II, scène 3, lettre du roi lue par la duchesse",
+   "contexte": "Tout le message de Charles II à son épouse tient dans ce vers. La reine espérait un mot tendre. Le comique vient de la platitude ; il est cruel, car il suit la relecture de la lettre passionnée. Casilda s’en moque, la reine y perd son dernier recours contre son amour."
+  },
+  {
+   "texte": "Bon appétit ! messieurs !",
+   "chapitre": "Acte III, scène 2, Ruy Blas",
+   "contexte": "Ruy Blas interrompt les ministres qui se disputent les impôts. La formule de politesse, banale à table, devient une accusation : ils mangent l’Espagne. L’ironie donne le ton de la tirade et annonce sa dernière image, celle de l’aigle impérial cuit dans une marmite."
+  },
+  {
+   "texte": "L’Espagne et sa vertu, l’Espagne et sa grandeur, / Tout s’en va.",
+   "chapitre": "Acte III, scène 2, Ruy Blas",
+   "contexte": "Au début de son bilan, Ruy Blas oppose un vers entier, ample et symétrique, à trois mots brutaux. Le rejet produit un effet de chute, comme si la phrase s’effondrait avec le royaume. Le vers montre que le ministre pense d’abord au pays, non à sa carrière."
+  },
+  {
+   "texte": "Parce que je vous aime !",
+   "chapitre": "Acte III, scène 3, Ruy Blas à la reine",
+   "contexte": "La reine demande au ministre d’où lui viennent son savoir et sa force. Il répond par cinq mots simples qui complètent l’alexandrin commencé par elle. L’aveu politique et l’aveu amoureux se confondent : il défend l’État parce que sa ruine menacerait celle qu’il aime."
+  },
+  {
+   "texte": "Je suis plus que le roi puisque la reine m’aime !",
+   "chapitre": "Acte III, scène 4, Ruy Blas",
+   "contexte": "Seul après l’aveu, Ruy Blas mesure son bonheur. Le raisonnement ressemble à une déduction logique, mais il exprime un vertige d’orgueil. Le spectateur, qui n’a pas oublié don Salluste, entend l’ironie tragique : quelques vers plus loin, une main se pose sur son épaule."
+  },
+  {
+   "texte": "Le salut de l’Espagne est dans nos probités.",
+   "chapitre": "Acte III, scène 5, Ruy Blas",
+   "contexte": "Ruy Blas tente encore de parler en ministre devant son ancien maître. Il croit que l’honnêteté des gouvernants peut sauver un pays. Salluste ne discute même pas : il lui fait ramasser un mouchoir. Le geste réduit l’homme d’État à son état de domestique."
+  },
+  {
+   "texte": "La popularité ? c’est la gloire en gros sous.",
+   "chapitre": "Acte III, scène 5, don Salluste",
+   "contexte": "Salluste se moque du ministre aimé du peuple. La métaphore monétaire rabaisse la gloire à une petite monnaie, bonne pour les pauvres. Le vers a le brillant d’un mot d’esprit ; il montre un cynisme de grand seigneur pour qui le bien public n’est qu’un sujet de conversation."
+  },
+  {
+   "texte": "Vous n’êtes que le gant, et moi je suis la main.",
+   "chapitre": "Acte III, scène 5, don Salluste",
+   "contexte": "Ruy Blas vient de se révolter et de nier. Salluste lui répond par une métaphore : un gant n’a ni force ni volonté sans la main qui le remplit. Le duc d’Olmedo n’est qu’une enveloppe. Le vers résume la domination du maître sur le valet au moment où il va sortir sa preuve."
+  },
+  {
+   "texte": "Toute intrigue de cour est une échelle double.",
+   "chapitre": "Acte IV, scène 7, don César",
+   "contexte": "César explique à son cousin ce qu’il devine de ses projets : d’un côté monte la victime, de l’autre le bourreau. Il veut tirer l’échelle et tout faire tomber. L’image est drôle et juste, mais elle vient trop tard, car il a déjà confirmé le rendez-vous sans le savoir."
+  },
+  {
+   "texte": "Je m’appelle Ruy Blas, et je suis un laquais !",
+   "chapitre": "Acte V, scène 3, Ruy Blas",
+   "contexte": "La reine allait signer sa renonciation pour partir avec don César. Ruy Blas aurait pu se taire et être heureux. Il rompt le silence en donnant son nom et son état, deux vérités qui le condamnent. Ce vers est le sommet moral de la pièce : le valet cesse d’obéir."
+  },
+  {
+   "texte": "J’ai l’habit d’un laquais, et vous en avez l’âme !",
+   "chapitre": "Acte V, scène 3, Ruy Blas à don Salluste",
+   "contexte": "Vêtu de sa livrée, Ruy Blas répond à son maître devant la reine. Le vers est construit sur une symétrie parfaite entre l’habit et l’âme, le paraître et l’être. Le mot laquais change de sens : il ne désigne plus une condition, mais une bassesse, et elle est du côté du marquis."
+  },
+  {
+   "texte": "Car elle a consolé mon cœur crucifié, / Vivant par son amour, mourant, par sa pitié !",
+   "chapitre": "Acte V, scène 4, Ruy Blas",
+   "contexte": "Mourant dans les bras de la reine, Ruy Blas prie pour elle. Le participe crucifié donne à sa mort une couleur chrétienne, celle d’un sacrifice. Le dernier vers, en deux moitiés parallèles, réunit sa vie et sa mort sous le signe de la même femme."
+  }
+ ],
+ "explications": [
+  {
+   "slug": "acte-1-scene-1",
+   "titre": "Acte I, scène 1 : la disgrâce de don Salluste",
+   "extrait": "DON SALLUSTE.\nRuy Blas, fermez la porte,—ouvrez cette fenêtre. […]\nIls dorment encore tous ici,—le jour va naître. […]\nAh ! c’est un coup de foudre !.. — oui, mon règne est passé,\nGudiel !—renvoyé, disgracié, chassé !—\nAh ! tout perdre en un jour !—L’aventure est secrète\nEncor, n’en parle pas. — Oui, pour une amourette,\n— Chose, à mon âge, sotte et folle, j’en convien !—\nAvec une suivante, une fille de rien !\nSéduite, beau malheur ! parce que la donzelle\nEst à la reine, et vient de Neubourg avec elle,\nQue cette créature a pleuré contre moi,\nEt traîné son enfant dans les chambres du roi ;\nOrdre de l’épouser. Je refuse. On m’exile !\nOn m’exile ! Et vingt ans d’un labeur difficile,\nVingt ans d’ambition, de travaux nuit et jour ;\nLe président haï des alcades de cour,\nDont nul ne prononçait le nom sans épouvante ;\nLe chef de la maison de Bazan, qui s’en vante ;\nMon crédit, mon pouvoir, tout ce que je rêvais,\nTout ce que je faisais et tout ce que j’avais :\nCharge, emplois, honneurs, tout en un instant s’écroule\nAu milieu des éclats de rire de la foule !\nGUDIEL.\nNul ne le sait encor, monseigneur.\nDON SALLUSTE.\nMais demain !\nDemain, on le saura !—Nous serons en chemin !\nJe ne veux pas tomber, non, je veux disparaître ! […]\n— Tu m’agrafes toujours comme on agrafe un prêtre,\nTu serres mon pourpoint, et j’étouffe, mon cher !— […]\nOh ! mais je vais construire, et sans en avoir l’air,\nUne sape profonde, obscure et souterraine !\n— Chassé !— […]\nGUDIEL.\nD’où vient le coup, monseigneur ?\nDON SALLUSTE.\nDe la reine.\nOh ! je me vengerai, Gudiel ! tu m’entends ?\nToi dont je suis l’élève, et qui depuis vingt ans\nM’as aidé, m’as servi dans les choses passées,\nTu sais bien jusqu’où vont dans l’ombre mes pensées,\nComme un bon architecte au coup d’œil exercé\nConnaît la profondeur du puits qu’il a creusé.",
+   "situation": "L’extrait ouvre la pièce, au lever du jour, dans un salon du palais royal de Madrid. Don Salluste entre avec Ruy Blas, en livrée, et Gudiel, son vieux serviteur, chargé de paquets de voyage. Le marquis vient d’être banni de la cour. Il raconte à Gudiel les raisons de sa chute et laisse paraître son désir de vengeance. Les coupures […] correspondent à des indications de jeu.",
+   "problematique": "Comment cette ouverture fait-elle du récit d’une disgrâce le point de départ d’un complot ?",
+   "mouvements": [
+    {
+     "titre": "Un puissant tombé en un jour",
+     "lignes": "l. 1 à 13 (du début à « On m’exile ! »)",
+     "analyse": [
+      "La pièce commence par un ordre : « Ruy Blas, fermez la porte,—ouvrez cette fenêtre. » Le premier mot est le nom du héros, mais il est prononcé par un maître qui commande. Les deux impératifs, réunis dans un seul vers, montrent un homme habitué à être obéi. Ils préparent aussi un écho : à l’acte III, scène 5, le même Salluste demandera au ministre de fermer la croisée. Le vers suivant donne l’heure et l’ambiance : « Ils dorment encore tous ici,—le jour va naître. » On parle bas, avant que la cour ne s’éveille.",
+      "La nouvelle éclate ensuite dans un style haché. L’exclamation « Ah ! c’est un coup de foudre !.. » est suivie d’une accumulation de participes, « renvoyé, disgracié, chassé », qui disent trois fois la même chute. Le mot « règne » est révélateur : Salluste parle de lui comme d’un roi. Les tirets et les points d’exclamation traduisent la colère de quelqu’un qui se retient depuis trop longtemps.",
+      "L’exposition passe par ce trouble. On apprend la cause, « une amourette » avec « une fille de rien », attachée à la reine. Le vocabulaire est méprisant : « la donzelle », « cette créature ». Salluste reconnaît une sottise due à l’âge, jamais une faute. L’enfant traîné dans les chambres du roi n’est évoqué que comme une gêne. Le spectateur comprend donc à la fois les faits et la dureté de celui qui les raconte. La phrase nominale « Ordre de l’épouser. » et les deux phrases brèves qui la suivent, « Je refuse. On m’exile ! », résument l’affaire comme un procès-verbal."
+     ]
+    },
+    {
+     "titre": "Le bilan d’un ambitieux humilié",
+     "lignes": "l. 14 à 28 (de « Et vingt ans » à « mon cher ! »)",
+     "analyse": [
+      "La reprise de « On m’exile ! » d’un vers à l’autre relance la plainte. La phrase s’allonge alors pour mesurer ce qui est perdu. La reprise de « vingt ans » insiste sur la durée d’un travail détruit en un instant. Salluste se désigne par ses titres, « Le président haï des alcades de cour », « Le chef de la maison de Bazan ». L’adjectif « haï » est prononcé avec fierté : être craint était sa gloire, comme le confirme le mot « épouvante » à la fin du vers suivant.",
+      "L’énumération « Charge, emplois, honneurs » se brise sur le verbe « s’écroule ». L’enjambement rejette au vers suivant ce qui blesse le plus : « Au milieu des éclats de rire de la foule ! » Salluste souffre moins de la perte que du ridicule. Cette peur du rire explique la forme de sa vengeance. À l’acte V, il annoncera à la reine que Madrid va rire d’elle. Il veut lui rendre exactement ce qu’il a subi.",
+      "Le vers « Je ne veux pas tomber, non, je veux disparaître ! » oppose deux verbes de fin. Tomber, c’est être vu à terre ; disparaître, c’est rester maître de sa sortie et pouvoir agir dans l’ombre. Le corps parle aussi : « j’étouffe », dit-il en se plaignant de son pourpoint trop serré. Le détail, presque comique avec la comparaison du prêtre, rend concrète la rage qu’il contient."
+     ]
+    },
+    {
+     "titre": "L’annonce d’une vengeance souterraine",
+     "lignes": "l. 29 à 39 (de « Oh ! mais je vais construire » à la fin)",
+     "analyse": [
+      "Le « mais » de la ligne 29 marque un tournant : de la plainte on passe au projet. Le verbe « construire » s’oppose à « s’écroule ». Salluste devient bâtisseur, mais ce qu’il bâtit est « Une sape profonde, obscure et souterraine ! », c’est-à-dire une galerie creusée pour faire tomber un mur. Les trois adjectifs dessinent le lieu du mal, la profondeur et la nuit, que tout le drame associera au personnage.",
+      "Le nom de l’ennemie arrive tard, dans une réplique de trois syllabes : « De la reine. » Gudiel a posé la question que se posait le public. La brièveté de la réponse lui donne le poids d’une condamnation. Le futur « je me vengerai » suit aussitôt et fixe l’enjeu de l’intrigue.",
+      "L’extrait s’achève sur une comparaison développée : « Comme un bon architecte au coup d’œil exercé / Connaît la profondeur du puits qu’il a creusé. » Elle flatte Gudiel, mais elle parle surtout de Salluste, dont l’âme est un puits. Elle prolonge l’image du chantier et suggère un passé criminel, ces « choses passées » que nul ne précise. Le spectateur est averti : cet homme est patient, méthodique, et il ne reculera pas."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez les propositions dans « Tu sais bien jusqu’où vont dans l’ombre mes pensées » (l. 37).",
+    "Réponse : la phrase contient deux verbes conjugués, « sais » et « vont », donc deux propositions. « Tu sais bien » est la proposition principale. « jusqu’où vont dans l’ombre mes pensées » est une proposition subordonnée interrogative indirecte partielle, complément d’objet direct du verbe « sais ». Elle est introduite par l’adverbe interrogatif « où » précédé de la préposition « jusqu’ », qui interroge sur le lieu. On peut rétablir la question directe : jusqu’où vont mes pensées ? Le sujet « mes pensées » est placé après le verbe, inversion fréquente dans ce type de subordonnée et utile ici à la rime avec « passées ». Effet : la construction laisse la réponse en suspens. Salluste indique que ses projets sont noirs sans dire lesquels, et l’inquiétude du public commence."
+   ],
+   "conclusion": [
+    "Cette scène remplit son rôle d’exposition : lieu, moment, cause de l’exil, ennemie désignée. Elle le fait par le portrait d’un homme blessé dans son orgueil, qui passe en quarante vers de la fureur au calcul. Le complot n’a pas encore de forme, mais il a déjà un auteur, une cible et un style, celui de la sape.",
+    "Le héros éponyme, lui, n’a reçu que des ordres. Sa place dans la première scène, silencieux et en livrée, dit d’avance ce qu’il sera pour Salluste : un outil à portée de main."
+   ],
+   "ouverture": [
+    "On peut comparer cette ouverture à celle de Lorenzaccio de Musset (1834), autre drame romantique, qui commence lui aussi dans l’ombre avec un puissant sans scrupules, le duc de Florence, attendant une jeune fille. Dans les deux pièces, la séduction d’une femme sans défense révèle la corruption d’une cour avant même que l’intrigue politique soit nouée."
+   ]
+  },
+  {
+   "slug": "acte-3-scene-2",
+   "titre": "Acte III, scène 2 : la tirade « Bon appétit ! messieurs ! »",
+   "extrait": "RUY BLAS, survenant.\nBon appétit ! messieurs !— […] O ministres intègres !\nConseillers vertueux ! voilà votre façon\nDe servir, serviteurs qui pillez la maison !\nDonc vous n’avez pas honte et vous choisissez l’heure,\nL’heure sombre où l’Espagne agonisante pleure !\nDonc vous n’avez ici pas d’autres intérêts\nQue d’emplir votre poche et vous enfuir après !\nSoyez flétris devant votre pays qui tombe,\nFossoyeurs qui venez le voler dans sa tombe !\n— Mais voyez, regardez, ayez quelque pudeur.\nL’Espagne et sa vertu, l’Espagne et sa grandeur,\nTout s’en va. […]\nEt vous osez !…—Messieurs, en vingt ans, songez-y,\nLe peuple,—j’en ai fait le compte, et c’est ainsi !—\nPortant sa charge énorme et sous laquelle il ploie,\nPour vous, pour vos plaisirs, pour vos filles de joie,\nLe peuple misérable, et qu’on pressure encor,\nA sué quatre cent trente millions d’or ! […]\n— Charles-Quint ! dans ces temps d’opprobre et de terreur,\nQue fais-tu dans ta tombe, ô puissant empereur ?\nOh ! lève-toi ! viens voir !—Les bons font place aux pires.\nCe royaume effrayant, fait d’un amas d’empires,\nPenche… Il nous faut ton bras ! au secours, Charles-Quint !\nCar l’Espagne se meurt ! car l’Espagne s’éteint !\nTon globe, qui brillait dans ta droite profonde,\nSoleil éblouissant, qui faisait croire au monde\nQue le jour désormais se levait à Madrid,\nMaintenant, astre mort, dans l’ombre s’amoindrit,\nLune aux trois quarts rongée et qui décroît encore,\nEt que d’un autre peuple effacera l’aurore !\nHélas ! ton héritage est en proie aux vendeurs.\nTes rayons, ils en font des piastres ! Tes splendeurs,\nOn les souille !—O géant ! se peut-il que tu dormes ? —\nOn vend ton sceptre au poids ! un tas de nains difformes\nSe taillent des pourpoints dans ton manteau de roi ;\nEt l’aigle impérial qui, jadis, sous ta loi,\nCouvrait le monde entier de tonnerre, et de flamme,\nCuit, pauvre oiseau plumé, dans leur marmite infâme !",
+   "situation": "Six mois après son arrivée à la cour, Ruy Blas, sous le nom de don César, est devenu duc d’Olmedo et ministre. Les conseillers du roi viennent de se quereller pour se partager impôts et emplois. Il les écoutait sans être vu et les interrompt. L’extrait réunit trois moments de sa tirade : l’attaque, l’évocation du peuple et l’appel final à Charles-Quint. Les coupures sont signalées par […].",
+   "problematique": "Comment Ruy Blas fait-il d’une dispute de ministres le procès d’une noblesse qui dévore son pays ?",
+   "mouvements": [
+    {
+     "titre": "Une entrée en scène accusatrice",
+     "lignes": "l. 1 à 12 (du début à « Tout s’en va. »)",
+     "analyse": [
+      "L’attaque est ironique. « Bon appétit ! messieurs ! » détourne une formule de politesse : les ministres sont à table, mais ce qu’ils mangent est l’Espagne. Hugo coupe l’alexandrin par une longue indication de jeu, qui montre les conseillers saisis de surprise et Ruy Blas se couvrant, bras croisés. Le second hémistiche tombe après ce silence : « O ministres intègres ! » L’éloge est une antiphrase, reprise par « Conseillers vertueux ! ».",
+      "L’ironie laisse vite place à l’accusation directe. Le jeu sur « servir » et « serviteurs » rappelle le vrai sens du mot ministre, celui qui sert, pour le contredire aussitôt avec « qui pillez la maison ». La remarque a une saveur particulière dans la bouche d’un ancien laquais, seul à savoir ce que servir veut dire. L’anaphore de « Donc vous n’avez » donne au discours la rigueur d’un réquisitoire : les faits sont établis, on en tire les conséquences.",
+      "Le pays est personnifié : l’Espagne « agonisante pleure », puis elle « tombe ». Les ministres deviennent des « Fossoyeurs » qui volent un mort « dans sa tombe ». La métaphore filée de la mort commence ici et ira jusqu’au tombeau de Charles-Quint. L’impératif passif « Soyez flétris » ressemble à une sentence. Enfin, le vers « L’Espagne et sa vertu, l’Espagne et sa grandeur, » s’étale en deux moitiés égales avant le rejet « Tout s’en va. » La syntaxe s’écroule avec l’empire. La suite de la tirade, coupée ici, énumère les provinces perdues."
+     ]
+    },
+    {
+     "titre": "Le peuple, victime oubliée",
+     "lignes": "l. 13 à 18 (de « Et vous osez » à « millions d’or »)",
+     "analyse": [
+      "La phrase « Et vous osez !… » reste inachevée. Les points de suspension marquent l’indignation d’un homme à qui les mots manquent, puis il se reprend et passe aux chiffres. Il insiste sur sa méthode : « j’en ai fait le compte, et c’est ainsi ! » L’orateur n’est pas seulement un homme en colère, il a étudié les dossiers. La reine, cachée, admirera justement ce savoir dans la scène suivante.",
+      "Le sujet « Le peuple » est posé en tête de vers, puis suspendu. Il faut attendre quatre vers pour trouver son verbe. Entre les deux s’accumulent une apposition, « Portant sa charge énorme et sous laquelle il ploie », et trois compléments de but, « Pour vous, pour vos plaisirs, pour vos filles de joie ». La syntaxe elle-même fait porter au mot peuple un poids qui s’alourdit. La reprise « Le peuple misérable » relance la phrase épuisée.",
+      "Le verbe arrive enfin : « A sué quatre cent trente millions d’or ! » L’image est physique et violente. L’or des ministres est la sueur des pauvres. Le nombre énorme occupe presque tout le vers. La gradation des bénéficiaires, de la personne à ses plaisirs puis à ses débauches, rend l’injustice insupportable. On reconnaît la préface, où Hugo voit dans son héros le peuple lui-même. Celui qui parle au nom des misérables a dormi dans la rue avant de siéger au conseil ; les ministres l’ignorent, le spectateur le sait."
+     ]
+    },
+    {
+     "titre": "L’appel à Charles-Quint",
+     "lignes": "l. 19 à 38 (de « Charles-Quint ! » à la fin)",
+     "analyse": [
+      "L’apostrophe change d’interlocuteur. Les vivants ne valant rien, Ruy Blas s’adresse à un mort. Les questions et les impératifs, « Que fais-tu dans ta tombe », « lève-toi ! viens voir ! », donnent au passage le ton d’une prière ou d’une évocation magique. Le tutoiement solennel place le laquais face à l’empereur. Le verbe « Penche… », rejeté en tête de vers et suivi de points de suspension, imite le déséquilibre du royaume. Le parallélisme « Car l’Espagne se meurt ! car l’Espagne s’éteint ! » sonne comme un glas et amène l’image de la lumière.",
+      "Une grande métaphore astrale se développe alors. Le globe que l’empereur tenait dans sa main est un « Soleil éblouissant » ; il devient « astre mort », puis « Lune aux trois quarts rongée ». La phrase suit cette décroissance sur six vers et se termine sur l’aurore d’un autre peuple. Hugo rejoint l’idée de sa préface : Ruy Blas est le crépuscule de la maison d’Autriche. L’adverbe « Maintenant » sépare nettement la gloire d’hier et la nuit d’aujourd’hui.",
+      "La fin ramène brutalement au bas et au trivial. Les rayons sont changés en « piastres », le sceptre se vend « au poids », des « nains difformes » se taillent des habits dans le manteau royal. Le contraste entre le « géant » et les nains résume la dégénérescence des grands. Le dernier tableau joue sur la même chute. L’aigle « Couvrait le monde entier de tonnerre, et de flamme » ; le voici « pauvre oiseau plumé » qui « Cuit » dans une marmite. Le verbe en tête de vers fait tout l’effet, et la rime de « flamme » et d’« infâme » accuse l’écart. Le mélange du sublime et du grotesque, principe du drame romantique, tient dans ces trois vers. La boucle est fermée : on était entré par un souhait de bon appétit, on sort devant le plat."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez les subordonnées relatives dans « Ton globe, qui brillait dans ta droite profonde, / Soleil éblouissant, qui faisait croire au monde / Que le jour désormais se levait à Madrid » (l. 25 à 27).",
+    "Réponse : on relève deux propositions subordonnées relatives, « qui brillait dans ta droite profonde » et « qui faisait croire au monde… ». Le pronom relatif « qui » a pour antécédent « Ton globe » dans la première, « Soleil éblouissant » dans la seconde ; il est chaque fois sujet du verbe. Isolées par des virgules, ces relatives sont explicatives : on pourrait les supprimer sans changer l’identité de l’objet. « Soleil éblouissant » est une apposition à « Ton globe ». Enfin, « Que le jour désormais se levait à Madrid » est une subordonnée conjonctive complétive, complément d’objet du verbe « croire ». Effet : les expansions retardent le verbe principal, « s’amoindrit », qui n’arrive qu’à la ligne 28. La phrase laisse briller la gloire passée avant de l’éteindre."
+   ],
+   "conclusion": [
+    "La tirade progresse de l’ironie à l’indignation, puis à la vision. Ruy Blas y parle en procureur, en économiste et en poète. Il rend au mot servir son sens et fait entendre deux absents, le peuple et le grand empereur, contre des ministres réduits à des mangeurs.",
+    "Son éloquence prouve sa valeur, mais elle repose sur un faux nom. La reine écoute derrière la tapisserie, et Salluste reviendra bientôt. Le plus beau moment politique du héros est aussi celui qui précède sa chute."
+   ],
+   "ouverture": [
+    "Dans Hernani (1830), acte IV, don Carlos médite devant le tombeau de Charlemagne au moment de devenir l’empereur Charles-Quint. Ruy Blas appelle ce même Charles-Quint au fond de sa tombe. Les deux monologues se répondent, comme le veut la préface : l’un accompagne le lever d’un empire, l’autre son coucher."
+   ]
+  },
+  {
+   "slug": "acte-3-scene-3",
+   "titre": "Acte III, scène 3 : l’aveu de Ruy Blas et de la reine",
+   "extrait": "LA REINE\n[…] Mais où donc avez-vous appris toutes ces choses ?\nD’où vient que vous savez les effets et les causes ?\nVous n’ignorez donc rien ? D’où vient que votre voix\nParlait comme devrait parler celle des rois ?\nPourquoi donc étiez-vous, comme eût été Dieu même,\nSi terrible et si grand ?\nRUY BLAS.\nParce que je vous aime !\nParce que je sens bien, moi qu’ils haïssent tous,\nQue ce qu’ils font crouler s’écroulera sur vous !\nParce que rien n’effraye une ardeur si profonde,\nEt que, pour vous sauver, je sauverais le monde !\nJe suis un malheureux qui vous aime d’amour.\nHélas ! je pense à vous comme l’aveugle au jour,\nMadame, écoutez-moi. J’ai des rêves sans nombre.\nJe vous aime de loin, d’en bas, du fond de l’ombre ;\nJe n’oserais toucher le bout de votre doigt,\nEt vous m’éblouissez comme un ange qu’on voit !\n— Vraiment, j’ai bien souffert. Si vous saviez, madame !\nJe vous parle à présent. Six mois, cachant ma flamme\nJ’ai fui. Je vous fuyais et je souffrais beaucoup.\nJe ne m’occupe pas de ces hommes du tout,\nJe vous aime. — O mon Dieu ! j’ose le dire en face\nA Votre Majesté. Que faut-il que je fasse ?\nSi vous disiez : Meurs ! je mourrais. J’ai l’effroi\nDans le cœur. Pardonnez !\nLA REINE.\nOh ! parle ! ravis-moi !\nJamais on ne m’a dit ces choses-là. J’écoute !\nTon âme, en me parlant, me bouleverse toute.\nJ’ai besoin de tes yeux, j’ai besoin de ta voix.\nOh ! c’est moi qui souffrais ! Si tu savais ! cent fois,\nCent fois, depuis six mois que ton regard m’évite…\n— Mais non, je ne dois pas dire cela si vite.\nJe suis bien malheureuse. Oh ! je me tais, j’ai peur !\nRUY BLAS, qui l’écoute avec ravissement.\nO madame ! achevez ! vous m’emplissez le cœur !",
+   "situation": "Ruy Blas vient de chasser deux ministres. La reine, qui a tout entendu depuis un cabinet secret, sort de derrière la tapisserie et le félicite. Depuis six mois, ils s’évitaient. L’extrait va des questions admiratives de la reine au moment où, bouleversée, elle s’apprête à avouer à son tour. Elle croit toujours parler à don César de Bazan.",
+   "problematique": "Comment l’échange fait-il passer les personnages de l’admiration politique à l’aveu amoureux ?",
+   "mouvements": [
+    {
+     "titre": "Les questions d’une reine éblouie",
+     "lignes": "l. 1 à 6 (du début à « Si terrible et si grand ? »)",
+     "analyse": [
+      "La reine enchaîne cinq questions. Elles portent toutes sur l’origine d’une force qu’elle ne s’explique pas : « où », « D’où vient », répété, « Pourquoi ». Elle s’étonne d’abord du savoir, « toutes ces choses », « les effets et les causes », puis de la voix, puis de l’homme entier. La gradation monte jusqu’à deux comparaisons immenses. Ruy Blas parlait « comme devrait parler celle des rois » ; il était « comme eût été Dieu même ».",
+      "Le conditionnel « devrait » contient une critique discrète. Le vrai roi ne parle pas ainsi : la reine a dit un peu plus tôt que Charles II assistait aux conseils sans un mot, puis partait à la chasse. L’éloge du ministre est un reproche au mari. Elle compare sans le savoir un laquais à un souverain et à Dieu, ce qui crée une ironie dramatique dont Ruy Blas doit souffrir.",
+      "La dernière question, « Si terrible et si grand ? », occupe un hémistiche. Il manque six syllabes au vers. La reine s’arrête, et cette place vide appelle une réponse. Tout le discours politique était une manière d’ouvrir la porte à une parole plus intime. Le vouvoiement garde encore la distance officielle."
+     ]
+    },
+    {
+     "titre": "L’aveu de Ruy Blas",
+     "lignes": "l. 7 à 25 (de « Parce que je vous aime ! » à « Pardonnez ! »)",
+     "analyse": [
+      "L’aveu achève le vers commencé par la reine : « Parce que je vous aime ! » Les deux voix forment un seul alexandrin avant même de s’être accordées. La réponse prend la forme d’une explication logique, et l’anaphore de « Parce que » semble ordonner un raisonnement. Mais la cause est un sentiment. La politique découle de l’amour : si l’État croule, il « s’écroulera sur vous ». L’hyperbole « pour vous sauver, je sauverais le monde ! » renverse l’ordre habituel des valeurs, avec un conditionnel qui dit à la fois le désir et l’impossible.",
+      "Le ton change à la ligne 12. Le ministre s’efface, il reste « un malheureux ». Les images opposent l’ombre et la lumière. Il pense à elle « comme l’aveugle au jour », il l’aime « de loin, d’en bas, du fond de l’ombre » : trois compléments de lieu qui creusent la distance à chaque pas. La reine l’éblouit « comme un ange qu’on voit ». On retrouve la lettre de l’acte II, son ver de terre et son étoile. Pour la reine, qui a reconnu depuis longtemps l’homme des fleurs, ces mots confirment. Pour le public, « d’en bas » a un sens caché : il désigne la livrée. Ruy Blas frôle l’aveu de son imposture sans le faire.",
+      "La syntaxe devient haletante. Le rejet « J’ai fui. » isole un verbe bref, puis la phrase reprend au même verbe, « Je vous fuyais ». Les mots « Je vous aime » reviennent pour la troisième fois, dans un vers que coupe aussitôt une exclamation à Dieu. Il n’ose croire à son audace et rappelle le rang de celle qui l’écoute : « A Votre Majesté. » Enfin il se soumet tout entier : « Si vous disiez : Meurs ! je mourrais. » La formule paraît galante ; le dénouement la prendra au mot. Le dernier impératif, « Pardonnez ! », annonce aussi la dernière scène, où il demandera le même pardon à genoux."
+     ]
+    },
+    {
+     "titre": "Le trouble de la reine",
+     "lignes": "l. 26 à 34 (de « Oh ! parle ! » à la fin)",
+     "analyse": [
+      "La réponse ne laisse aucun doute. La reine passe d’un coup au tutoiement : « Oh ! parle ! ravis-moi ! » L’étiquette, qui l’étouffait à l’acte II, tombe en un impératif. Le verbe ravir a son sens fort, enlever à soi-même. Elle donne ensuite une raison touchante de son émotion : « Jamais on ne m’a dit ces choses-là. » L’adverbe en tête de vers résume une vie sans amour, avec un mari dont les lettres parlent de vent et de loups.",
+      "Son lyrisme est plus physique que celui de Ruy Blas. Il parlait d’ange et d’ombre ; elle parle des « yeux » et de la « voix ». Le parallélisme « J’ai besoin de tes yeux, j’ai besoin de ta voix. » transforme l’amour en nécessité, comme une soif. Elle renverse aussi la plainte de Ruy Blas. Il disait avoir souffert ; elle répond « c’est moi qui souffrais ! », avec une tournure emphatique qui réclame sa part. Les deux douleurs parallèles se découvrent.",
+      "Puis elle se retient. Les points de suspension interrompent la confidence, le tiret marque un retour sur soi : « Mais non, je ne dois pas dire cela si vite. » La contradiction « je me tais, j’ai peur ! » dit une parole qui voudrait à la fois sortir et rester cachée. La reine se souvient de son rang et de son mariage. Cette hésitation crée une attente que relance Ruy Blas : « O madame ! achevez ! » Lui garde le vous et le titre. L’écart entre le tu de la reine et le madame du ministre rappelle, au cœur de l’accord, qu’il se sait indigne et qu’il ment par omission."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez l’expression de l’hypothèse dans « Si vous disiez : Meurs ! je mourrais. » (l. 24).",
+    "Réponse : la phrase exprime une hypothèse par une proposition subordonnée circonstancielle de condition, « Si vous disiez : Meurs ! », introduite par la conjonction « Si ». Son verbe est à l’imparfait de l’indicatif. La principale, « je mourrais », est au conditionnel présent. Ce système imparfait et conditionnel exprime un fait présenté comme possible ou imaginé, ici le potentiel : l’ordre pourrait être donné. La subordonnée contient des paroles rapportées au discours direct, réduites à un impératif, « Meurs ! ». Effet : le verbe mourir est répété de l’ordre à l’exécution, sans rien entre les deux. L’obéissance serait immédiate. Le spectateur entend une promesse d’amant ; l’acte V, où Ruy Blas s’empoisonne après le refus de la reine, en fera une réalité."
+   ],
+   "conclusion": [
+    "L’amour naît ici d’un discours politique. La reine admire un homme d’État, il répond en amant, elle perd à son tour le langage de la cour. L’alexandrin partagé, les images de lumière et le jeu du vous et du tu donnent à l’aveu sa progression.",
+    "La scène est heureuse, mais fragile. La reine aime don César, et celui qu’elle aime n’ose pas dire qu’il n’est pas don César. Le mot pardon, prononcé trop tôt, laisse entrevoir la catastrophe."
+   ],
+   "ouverture": [
+    "Dans Le Cid de Corneille (1637), acte III, scène 4, Rodrigue et Chimène s’avouent aussi leur amour malgré un obstacle terrible, la mort du comte. Mais tous deux savent exactement qui est l’autre. Chez Hugo, l’obstacle principal est caché à la reine : l’aveu amoureux dissimule l’aveu social, repoussé à l’acte V, scène 3."
+   ]
+  },
+  {
+   "slug": "acte-5-scene-4",
+   "titre": "Acte V, scène 4 : le dénouement, la mort de Ruy Blas",
+   "extrait": "LA REINE.\nQue voulez-vous ?\nRUY BLAS, joignant les mains.\nQue vous me pardonniez, madame !\nLA REINE.\nJamais.\nRUY BLAS.\nJamais ! […] Bien sûr ?\nLA REINE.\nNon, jamais !\nRUY BLAS.\n[…] Triste flamme,\nÉteins-toi !\nLA REINE, se levant et courant à lui.\nQue fait-il ?\nRUY BLAS, posant la fiole.\nRien. Mes maux sont finis.\nRien. Vous me maudissez, et moi je vous bénis.\nVoilà tout.\nLA REINE, éperdue.\nDon César !\nRUY BLAS.\nQuand je pense, pauvre ange,\nQue vous m’avez aimé !\nLA REINE.\nQuel est ce philtre étrange ?\nQu’avez-vous fait ? Dis-moi ! réponds-moi ! parle-moi !\nCésar ! je te pardonne et t’aime et je te croi !\nRUY BLAS.\nJe m’appelle Ruy Blas.\nLA REINE, l’entourant de ses bras.\nRuy Blas, je vous pardonne !\nMais qu’avez-vous fait là ? Parle, je te l’ordonne !\nCe n’est pas du poison, cette affreuse liqueur ?\nDis ?\nRUY BLAS.\nSi ! c’est du poison. Mais j’ai la joie au cœur. […]\nPermettez, ô mon Dieu ! justice souveraine !\nQue ce pauvre laquais bénisse cette reine,\nCar elle a consolé mon cœur crucifié,\nVivant par son amour, mourant, par sa pitié !\nLA REINE.\nDu poison ! Dieu ! c’est moi qui l’ai tué ! Je t’aime !\nSi j’avais pardonné ?…\nRUY BLAS, défaillant.\nJ’aurais agi de même. […]\nJe ne pouvais plus vivre. Adieu ! […] Fuyez d’ici !\n— Tout restera secret. — Je meurs ! […]\nLA REINE, se jetant sur son corps.\nRuy Blas !\nRUY BLAS\n[…] Merci !",
+   "situation": "C’est la fin de la dernière scène. Ruy Blas a révélé qu’il était un laquais et vient de tuer don Salluste. Revenu auprès de la reine, il est tombé à genoux et lui a expliqué qu’il n’a pas l’âme vile. Une fiole de poison attend sur la table depuis le début de l’acte. L’extrait commence quand la reine lui demande ce qu’il veut. Les coupures […] correspondent à des indications de jeu.",
+   "problematique": "Comment ce dénouement transforme-t-il la mort du laquais en reconnaissance de son nom et de son amour ?",
+   "mouvements": [
+    {
+     "titre": "Le refus de la reine et le poison",
+     "lignes": "l. 1 à 14 (du début à « Que vous m’avez aimé ! »)",
+     "analyse": [
+      "Le dialogue est réduit à l’essentiel. À la question froide « Que voulez-vous ? » répond une demande unique : « Que vous me pardonniez, madame ! » Le mot madame maintient la distance entre la reine et le valet. Puis vient un « Jamais », que Ruy Blas répète comme un écho incrédule. Il insiste avec deux mots presque enfantins, « Bien sûr ? », et la reine confirme. Le même vers passe d’une bouche à l’autre, coupé en répliques de deux ou trois syllabes. Cette fragmentation donne au refus la brutalité d’une porte fermée.",
+      "Entre ces mots, les gestes comptent. Ruy Blas se lève, marche lentement vers la table, prend la fiole et la vide d’un trait. La reine ne comprend pas. Lui parle à sa propre vie : « Triste flamme, / Éteins-toi ! » L’apostrophe reprend l’image du feu et de l’astre qui l’accompagne depuis la lettre de l’acte II. La flamme désigne la vie autant que l’amour, selon un usage ancien de la poésie galante. Le ver de terre amoureux d’une étoile éteint lui-même sa petite lumière.",
+      "Aux questions de la reine, il oppose un mensonge apaisant : « Rien. Mes maux sont finis. » La répétition de « Rien » banalise le geste et retarde la révélation. Le spectateur sait, elle non. Le vers « Vous me maudissez, et moi je vous bénis. » oppose les deux verbes par leur sens et les rapproche par leur construction. Il répond à la malédiction par une bénédiction, attitude chrétienne qui prépare la prière du troisième temps. Le tendre « pauvre ange » montre enfin qu’il plaint celle qui le condamne."
+     ]
+    },
+    {
+     "titre": "Le pardon et le vrai nom",
+     "lignes": "l. 15 à 23 (de « Quel est ce philtre étrange ? » à « la joie au cœur »)",
+     "analyse": [
+      "La reine s’alarme et son langage se défait. Quatre phrases brèves se pressent dans un seul vers : « Qu’avez-vous fait ? Dis-moi ! réponds-moi ! parle-moi ! » Le passage du vous au tu trahit l’amour avant qu’il soit avoué. L’inquiétude obtient ce que la prière n’avait pas obtenu. Trois verbes coordonnés disent tout à la fois : « je te pardonne et t’aime et je te croi ! » La forme sans s de croi, licence admise en poésie, permet la rime pour l’œil avec « moi ».",
+      "Mais elle a commencé par « César ! ». Le pardon s’adresse encore au faux nom. Ruy Blas la reprend avec une simplicité grave : « Je m’appelle Ruy Blas. » La même phrase, à la scène précédente, était un cri de révolte contre Salluste, complété par le mot laquais. Ici, il ne reste que le nom. Il ne veut pas d’un amour destiné à un autre.",
+      "La reine comprend. Elle l’entoure de ses bras et répète : « Ruy Blas, je vous pardonne ! » Le nom est placé en tête, à la place même de César. C’est la véritable reconnaissance de la pièce, au sens théâtral du terme : une identité est enfin dite et acceptée. Elle arrive trop tard. Les questions reprennent, jusqu’au mot « poison », que la reine prononce pour le nier. La réponse, « Si ! c’est du poison. », est suivie d’une antithèse : « Mais j’ai la joie au cœur. » La mort et le bonheur se rejoignent dans le même vers."
+     ]
+    },
+    {
+     "titre": "Une mort apaisée",
+     "lignes": "l. 24 à 34 (de « Permettez, ô mon Dieu ! » à la fin)",
+     "analyse": [
+      "Le rythme s’élargit pour une prière de quatre vers, adressée à la « justice souveraine ». Ruy Blas ne demande rien pour lui, seulement le droit de bénir. Les groupes « ce pauvre laquais » et « cette reine », placés dans le même vers, réunissent les deux extrêmes de la société que séparait toute l’intrigue. Le mot laquais n’est plus une honte. L’adjectif « crucifié » fait de lui une figure de sacrifié. Le dernier vers équilibre deux hémistiches, « Vivant par son amour, mourant, par sa pitié ! », et donne un sens à sa vie comme à sa mort.",
+      "La reine brise ce calme. Ses exclamations se heurtent : poison, Dieu, culpabilité, amour. Elle s’accuse, « c’est moi qui l’ai tué ! », et dit enfin « Je t’aime ! » à celui dont elle connaît le nom et la condition. L’hypothèse « Si j’avais pardonné ?… » ouvre la possibilité d’un autre dénouement. Ruy Blas la referme pour la délivrer du remords : « J’aurais agi de même. » Il explique qu’il ne pouvait plus vivre. Sa mort est une expiation choisie, non l’effet d’un refus.",
+      "Ses dernières pensées sont pour elle. « Fuyez d’ici ! », « Tout restera secret. » : l’amant redevient protecteur, et le serviteur fidèle garde le secret. La fin tient en deux répliques. La reine se jette sur lui en criant « Ruy Blas ! », sans titre, sans faux nom. Hugo précise que le mourant « se réveille à son nom prononcé par la reine ». Il répond « Merci ! », dernier mot de la pièce. Ce mot simple, presque quotidien, vaut mieux qu’une tirade. Il remercie d’avoir été aimé, et surtout d’avoir été nommé."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la négation dans « Je ne pouvais plus vivre. » (l. 31) et comparez-la avec « Non, jamais ! » (l. 5).",
+    "Réponse : dans « Je ne pouvais plus vivre », la négation est composée de deux éléments, l’adverbe « ne » et l’adverbe « plus », qui encadrent le verbe conjugué « pouvais ». Elle est partielle et temporelle : elle nie la suite d’une situation qui existait auparavant. Ruy Blas a pu vivre, ce n’est plus possible. Dans « Non, jamais ! », la phrase n’a pas de verbe. « Non » reprend et nie toute la demande de pardon, « jamais » exclut tout moment du temps ; l’adverbe a ici un sens négatif sans « ne ». Effet : la reine ferme l’avenir par un mot absolu, qu’elle démentira quelques vers plus loin. Ruy Blas, lui, constate sans crier la fin d’une vie devenue impossible."
+   ],
+   "conclusion": [
+    "Le dénouement repose sur un décalage. La reine refuse quand le pardon pourrait sauver, elle pardonne quand le poison a déjà agi. Entre les deux, le nom de don César cède la place à celui de Ruy Blas, et l’amour survit à la vérité.",
+    "La mort du héros est donc une défaite et un accomplissement. Socialement, le laquais n’a pas sa place auprès de la reine. Mais il meurt nommé, pardonné et aimé, ce qu’aucun titre ne lui avait donné."
+   ],
+   "ouverture": [
+    "Hernani (1830) s’achève aussi par le poison : Hernani et doña Sol le partagent le soir de leurs noces, à cause d’un serment fait à un vieillard. Dans Ruy Blas, le héros boit seul et la reine survit. On peut encore penser à l’héroïne de Racine dans Phèdre, qui a pris du poison et vient avouer sa faute sur scène avant de mourir."
+   ]
+  }
+ ],
+ "fiche_bac": {
+  "intro": "Ruy Blas se prête bien à l’étude du théâtre au lycée : maître et valet, mélange des registres, critique du pouvoir, héros romantique. Voici des problématiques, des axes et des exemples précis pour l’écrit comme pour l’oral.",
+  "problematiques": [
+   "En quoi Ruy Blas illustre-t-il la définition du drame donnée par Hugo dans sa préface ?",
+   "Comment un laquais peut-il devenir le personnage le plus noble de la pièce ?",
+   "Le déguisement cache-t-il ou révèle-t-il l’identité des personnages ?",
+   "Quel rôle le comique tient-il dans une intrigue qui finit par trois morts ?",
+   "Comment Hugo utilise-t-il l’Espagne de Charles II pour parler du pouvoir ?"
+  ],
+  "axes": [
+   {
+    "titre": "Axe 1 : un drame qui mêle les genres",
+    "arguments": [
+     "La pièce alterne scènes comiques et scènes graves. L’acte II oppose les révérences de la duchesse au monologue angoissé de la reine ; l’acte IV intercale le festin de don César entre la peur de Ruy Blas et la nuit du dénouement.",
+     "Le comique n’est pas un simple repos. En confirmant le rendez-vous à la duègne (IV, 4) et en tuant don Guritan (IV, 5), César fait réussir sans le savoir le piège de Salluste.",
+     "Dans la préface, Hugo associe chaque homme à un genre : Salluste serait le Drame, César la Comédie, Ruy Blas la Tragédie. Le premier noue l’action, le deuxième l’embrouille, le troisième la tranche.",
+     "Le vers suit ces changements de ton : ample dans l’appel à Charles-Quint, haché dans le départ de don Guritan, où la reine et le majordome se partagent un même alexandrin en plusieurs répliques."
+    ]
+   },
+   {
+    "titre": "Axe 2 : le maître et le valet, un ordre renversé",
+    "arguments": [
+     "Salluste a la naissance, Ruy Blas la grandeur. Le second gouverne en pensant au peuple, alors que le premier traite le salut de l’Espagne de mot creux (III, 5).",
+     "La domination passe par des gestes : fermer une fenêtre, ramasser un mouchoir. À l’acte V, Ruy Blas rappelle justement cette fenêtre avant de tuer son maître.",
+     "L’aveu de l’acte V retourne les mots : « J’ai l’habit d’un laquais, et vous en avez l’âme ! » La bassesse change de camp.",
+     "Don César offre une autre inversion : ce noble vit en gueux et garde plus d’honneur que son cousin resté à la cour."
+    ]
+   },
+   {
+    "titre": "Axe 3 : une critique du pouvoir",
+    "arguments": [
+     "Le roi est absent. Il ne se manifeste que par une lettre sur le vent et les loups (II, 3), et la reine raconte qu’il se taisait au conseil pendant qu’on pillait son bien (III, 3).",
+     "La scène du partage des impôts (III, 1) prépare la tirade : le spectateur a vu la corruption avant de l’entendre dénoncer.",
+     "Ruy Blas donne une voix au peuple qui « A sué quatre cent trente millions d’or ! ». La préface fait de lui le peuple lui-même.",
+     "Le réformateur échoue pourtant, car son pouvoir repose sur la faveur et sur un faux nom. La pièce critique le système sans montrer encore ce qui le remplacera."
+    ]
+   },
+   {
+    "titre": "Axe 4 : un amour impossible",
+    "arguments": [
+     "L’espace figure la distance : lui en bas, elle en haut. La lettre oppose le ver de terre à l’étoile, et l’aveu de l’acte III reprend l’ombre et la lumière.",
+     "Le mensonge rend l’amour possible et le menace. La reine s’adresse à don César jusque dans la dernière scène.",
+     "Le pardon n’arrive qu’avec le vrai nom et la mort. Le dernier mot du héros, « Merci ! », répond à la reine qui vient de dire Ruy Blas."
+    ]
+   }
+  ],
+  "sujets": [
+   "Dans la préface, Hugo écrit que le sujet dramatique de sa pièce est un laquais qui aime une reine. Cette formule suffit-elle à rendre compte de Ruy Blas ?",
+   "Ruy Blas est-il un héros ou une victime ?",
+   "Selon vous, le personnage de don César est-il indispensable à l’action de Ruy Blas ?",
+   "Le théâtre est-il un bon moyen de dénoncer les abus du pouvoir ? Vous répondrez en vous appuyant sur Ruy Blas et sur d’autres pièces.",
+   "Commentaire : la scène du mouchoir et de la fenêtre (acte III, scène 5), de l’entrée de don Salluste à la révolte de Ruy Blas."
+  ],
+  "oeuvres_en_echo": [
+   "Victor Hugo, Hernani (1830) : autre drame espagnol en vers. La préface de Ruy Blas compare les deux pièces, l’une au lever, l’autre au coucher de la maison d’Autriche.",
+   "Beaumarchais, Le Mariage de Figaro (1784) : un valet plus habile que son maître y critique les privilèges de la naissance, sur un ton de comédie.",
+   "Marivaux, Le Jeu de l’amour et du hasard (1730) : maîtres et valets échangent leurs habits ; l’ordre social est rétabli à la fin, à l’inverse du drame de Hugo.",
+   "Alfred de Musset, Lorenzaccio (1834) : un héros romantique masqué, dans une cour corrompue, tue un puissant et en meurt.",
+   "Molière, Les Précieuses ridicules (1659) : deux prétendants éconduits se vengent de deux jeunes femmes en leur envoyant leurs valets déguisés en nobles. L’intrigue est proche, l’effet est une farce."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Pourquoi don Salluste est-il exilé ?",
+   "choix": [
+    "Il a volé le trésor royal",
+    "Il a refusé d’épouser une suivante de la reine qu’il avait séduite",
+    "Il a tué un grand d’Espagne en duel",
+    "Il a insulté le roi au conseil"
+   ],
+   "bonne": 1,
+   "explication": "Il l’explique lui-même à Gudiel à l’acte I, scène 1 : la reine a ordonné le mariage, il a refusé, on l’a banni."
+  },
+  {
+   "q": "Sous quel nom don César vit-il parmi les voleurs ?",
+   "choix": [
+    "Zafari",
+    "Matalobos",
+    "Goulatromba",
+    "Gil"
+   ],
+   "bonne": 0,
+   "explication": "Ruy Blas ne le connaît que sous le nom de Zafari (I, 3). Matalobos est un célèbre voleur de Madrid, avec qui Salluste fera semblant de le confondre."
+  },
+  {
+   "q": "Que dépose Ruy Blas pour la reine dans le parc ?",
+   "choix": [
+    "Des poèmes en allemand",
+    "Un bijou",
+    "Des fleurs bleues d’Allemagne",
+    "Une cassette de reliques"
+   ],
+   "bonne": 2,
+   "explication": "Il fait chaque jour une lieue pour trouver ces fleurs qu’elle aime (I, 3). La veille du début de la pièce, il a glissé une lettre dans le bouquet."
+  },
+  {
+   "q": "Quels papiers don Salluste dicte-t-il à Ruy Blas ?",
+   "choix": [
+    "Un testament et une lettre au roi",
+    "Deux lettres à don Guritan",
+    "Un ordre d’arrestation et un reçu",
+    "Un billet de rendez-vous et un engagement de domestique"
+   ],
+   "bonne": 3,
+   "explication": "À l’acte I, scène 4, le billet est signé César et l’engagement porte le vrai nom de Ruy Blas. Le premier attire la reine à l’acte V, le second fait plier le ministre à l’acte III."
+  },
+  {
+   "q": "Que dit la lettre du roi à la reine ?",
+   "choix": [
+    "Qu’il revient le soir même",
+    "Qu’il fait grand vent et qu’il a tué six loups",
+    "Qu’il abdique",
+    "Qu’il lui offre un nouvel écuyer"
+   ],
+   "bonne": 1,
+   "explication": "La duchesse la lit à l’acte II, scène 3. La platitude du message pousse la reine vers l’inconnu qui lui écrit des mots d’amour."
+  },
+  {
+   "q": "Comment la reine reconnaît-elle l’auteur de la lettre anonyme ?",
+   "choix": [
+    "À sa voix",
+    "À une bague",
+    "À son écriture et à la dentelle de sa manchette",
+    "Grâce à un aveu de Casilda"
+   ],
+   "bonne": 2,
+   "explication": "Elle compare l’écriture du message royal, dicté à Ruy Blas, puis voit la même dentelle que le morceau trouvé sur le mur (II, 3)."
+  },
+  {
+   "q": "Comment la reine empêche-t-elle le duel de l’acte II ?",
+   "choix": [
+    "Elle envoie don Guritan à Neubourg",
+    "Elle fait arrêter don Guritan",
+    "Elle exile Ruy Blas",
+    "Elle prévient le roi"
+   ],
+   "bonne": 0,
+   "explication": "À la scène 5, elle lui fait jurer d’obéir puis le charge de porter une boîte à son père, à plus de cinq cents lieues."
+  },
+  {
+   "q": "Où se trouve la reine pendant la tirade « Bon appétit ! messieurs ! » ?",
+   "choix": [
+    "À la chasse avec le roi",
+    "Dans la salle du conseil, sur le trône",
+    "Dans sa chambre",
+    "Dans un cabinet secret, derrière une tapisserie"
+   ],
+   "bonne": 3,
+   "explication": "Elle l’avoue à la scène suivante (III, 3) : elle vient chaque jour y écouter le ministre."
+  },
+  {
+   "q": "Quel empereur Ruy Blas appelle-t-il au secours de l’Espagne ?",
+   "choix": [
+    "Charlemagne",
+    "Charles-Quint",
+    "Auguste",
+    "Napoléon"
+   ],
+   "bonne": 1,
+   "explication": "La fin de la tirade (III, 2) l’invite à se lever de sa tombe pour voir son empire en ruine."
+  },
+  {
+   "q": "Quel ordre humiliant don Salluste donne-t-il au ministre ?",
+   "choix": [
+    "Lui servir à boire",
+    "Cirer ses bottes",
+    "Fermer la croisée et ramasser son mouchoir",
+    "Porter sa livrée au conseil"
+   ],
+   "bonne": 2,
+   "explication": "À l’acte III, scène 5, Ruy Blas hésite, puis obéit. Ces deux gestes le remettent à sa place de valet."
+  },
+  {
+   "q": "Par où don César entre-t-il à l’acte IV ?",
+   "choix": [
+    "Par la cheminée",
+    "Par la porte secrète",
+    "Par une fenêtre brisée",
+    "Par la cave"
+   ],
+   "bonne": 0,
+   "explication": "Poursuivi par les alguazils, il a grimpé sur le toit et tombe dans la chambre (IV, 2)."
+  },
+  {
+   "q": "Pourquoi l’avertissement de Ruy Blas n’arrive-t-il jamais à la reine ?",
+   "choix": [
+    "Le page trahit son maître",
+    "La reine refuse de lire le mot",
+    "Les muets volent la lettre",
+    "Don Guritan enferme le page, puis meurt en duel"
+   ],
+   "bonne": 3,
+   "explication": "Guritan le raconte à la scène 5 de l’acte IV, avant de se battre avec don César, qui le tue."
+  },
+  {
+   "q": "Que doit signer la reine à l’acte V, scène 3 ?",
+   "choix": [
+    "L’exil de Ruy Blas",
+    "Une lettre au roi consentant à la rupture de son mariage",
+    "La grâce de don Salluste",
+    "Un contrat de mariage avec don César"
+   ],
+   "bonne": 1,
+   "explication": "Salluste lui promet le secret et une voiture pour le Portugal si elle renonce à la couronne. Ruy Blas déchire le parchemin."
+  },
+  {
+   "q": "Quel est le dernier mot de Ruy Blas ?",
+   "choix": [
+    "Adieu",
+    "Jamais",
+    "Merci",
+    "Pardon"
+   ],
+   "bonne": 2,
+   "explication": "La reine vient de l’appeler par son vrai nom. Hugo indique qu’il se réveille à ce nom pour la remercier (V, 4)."
+  }
+ ],
+ "contexte": {
+  "intro": "Ruy Blas est créé à Paris le 8 novembre 1838, pour l’ouverture du théâtre de la Renaissance, huit ans après la bataille d’Hernani.",
+  "auteur": [
+   "Victor Hugo naît à Besançon en 1802 et meurt à Paris en 1885. Poète reconnu très jeune, il devient le chef de file des romantiques. En 1827, la préface de Cromwell réclame un théâtre libéré des unités de temps et de lieu, où le sublime côtoie le grotesque. En 1830, Hernani provoque à la Comédie-Française un affrontement resté célèbre entre partisans et adversaires du drame.",
+   "Entre 1830 et 1838, il écrit plusieurs pièces, dont Le roi s’amuse, interdit après la première en 1832, Lucrèce Borgia et Marie Tudor en 1833, puis Angelo, tyran de Padoue en 1835. Ruy Blas revient à l’Espagne et au vers. Hugo a alors trente-six ans et a déjà publié Notre-Dame de Paris. Il entrera à l’Académie française en 1841. Le défenseur des misérables et l’opposant à Napoléon III, exilé de 1851 à 1870, s’annoncent dans le discours du laquais ministre."
+  ],
+  "epoque": [
+   "La pièce est écrite sous Louis-Philippe. La monarchie de Juillet, issue de la révolution de 1830, favorise la bourgeoisie d’affaires, et la question du peuple reste posée. Hugo n’attaque pas le régime en face : il place l’action en Espagne, vers 1695. Mais ses ministres occupés à s’enrichir et son héros sorti de rien parlent aussi à la France de son temps.",
+   "L’arrière-plan historique est réel. Charles II, dernier Habsbourg d’Espagne, règne de 1665 à 1700, malade et sans enfant. Il a épousé en secondes noces Marie-Anne de Neubourg, princesse allemande. Sa mort ouvre la guerre de Succession d’Espagne. L’intrigue, elle, est inventée : aucun laquais n’a gouverné sous le nom d’un grand seigneur. Hugo revendique cependant, dans les notes de la pièce, l’exactitude des blasons, des monnaies, des titres et des chiffres.",
+   "La création a lieu dans la salle Ventadour, où s’installe une troupe nouvelle ouverte au drame romantique. Frédérick Lemaître, grand acteur populaire du boulevard, joue Ruy Blas. Dans ses notes, Hugo parle de cette soirée comme d’une transfiguration de l’acteur."
+  ],
+  "reception": [
+   "La critique est partagée en 1838. Les adversaires du romantisme jugent invraisemblable qu’un laquais devienne ministre et aimé d’une reine, et le mélange de farce et de tragédie choque encore. Le public, lui, est attiré par la situation et par le jeu de Frédérick Lemaître.",
+   "La pièce est reprise avec éclat en 1872, à l’Odéon, après le retour d’exil de Hugo ; Sarah Bernhardt y joue la reine. Elle entre ensuite au répertoire de la Comédie-Française. Au XXe siècle, Gérard Philipe interprète le rôle-titre au Théâtre national populaire dirigé par Jean Vilar.",
+   "Le cinéma s’en est emparé. Jean Cocteau en écrit l’adaptation filmée par Pierre Billon en 1948, avec Jean Marais. En 1971, La Folie des grandeurs de Gérard Oury en tire une comédie très libre, avec Louis de Funès en don Salluste et Yves Montand en Blaze. Ruy Blas reste avec Hernani l’un des drames de Hugo les plus joués et les plus étudiés."
+  ]
+ },
+ "faq_pages": {
+  "resume": [
+   {
+    "q": "Quel est le résumé court de Ruy Blas ?",
+    "r": "Un marquis chassé de la cour se venge de la reine d’Espagne en lui envoyant son laquais déguisé en noble. Le laquais, qui l’aime vraiment, devient ministre et se fait aimer. Quand le piège se referme, il avoue qui il est, tue son maître, s’empoisonne et meurt pardonné par la reine."
+   },
+   {
+    "q": "Quelle est la fin de Ruy Blas ?",
+    "r": "À l’acte V, Ruy Blas tue don Salluste, puis demande pardon à la reine. Elle refuse, il boit du poison. Elle lui pardonne trop tard, l’appelle par son vrai nom et lui dit qu’elle l’aime. Il lui conseille de fuir, promet que tout restera secret et meurt en la remerciant."
+   },
+   {
+    "q": "Combien de pages compte Ruy Blas ?",
+    "r": "Le nombre de pages change selon l’édition, le format et les notes. La mesure fiable est celle du texte : cinq actes et vingt-sept scènes en vers, précédés d’une préface de Hugo. L’acte IV est le plus découpé, avec huit scènes ; l’acte V n’en a que quatre."
+   },
+   {
+    "q": "Que se passe-t-il dans l’acte 1 de Ruy Blas ?",
+    "r": "Don Salluste, disgracié, cherche à se venger de la reine. Son cousin don César refuse de l’aider et il le fait enlever. Il apprend que son laquais Ruy Blas aime la reine, lui dicte deux papiers compromettants, puis le présente à la cour sous le nom de don César."
+   }
+  ],
+  "resume-par-chapitre": [
+   {
+    "q": "Que se passe-t-il dans la scène finale de Ruy Blas ?",
+    "r": "La scène 4 de l’acte V réunit seulement la reine et Ruy Blas, juste après la mort de don Salluste. Il se justifie à genoux, elle refuse deux fois son pardon, il vide la fiole. Elle cède alors, le prend dans ses bras et prononce son nom. Il meurt sur le mot « Merci ! »."
+   },
+   {
+    "q": "Quels sont les titres des cinq actes ?",
+    "r": "Hugo donne un titre à chaque acte : Don Salluste, La reine d’Espagne, Ruy Blas, Don César, puis Le tigre et le lion. Les quatre premiers mettent un personnage au centre ; le dernier désigne l’affrontement du marquis et de son laquais."
+   }
+  ],
+  "personnages": [
+   {
+    "q": "Quels sont les personnages principaux de Ruy Blas ?",
+    "r": "Ils sont quatre : Ruy Blas, le laquais devenu ministre ; la reine, doña Maria de Neubourg ; don Salluste de Bazan, le marquis qui se venge ; don César de Bazan, son cousin ruiné et généreux. Don Guritan, Casilda et la duchesse d’Albuquerque sont les principaux rôles secondaires."
+   },
+   {
+    "q": "Quel est le lien entre don César et Ruy Blas ?",
+    "r": "Ce sont d’anciens compagnons de misère. Ruy Blas appelle César frère et le croit homme du peuple, sous le nom de Zafari. Salluste remarque leur ressemblance et donne au laquais l’identité de son cousin. Les deux amis ne se revoient plus après l’acte I."
+   },
+   {
+    "q": "Qui est la reine dans Ruy Blas ?",
+    "r": "C’est doña Maria de Neubourg, seconde épouse du roi Charles II. Venue d’Allemagne, elle s’ennuie à la cour de Madrid. Hugo s’inspire d’une reine réelle, Marie-Anne de Neubourg, mais son amour pour un laquais est inventé."
+   }
+  ],
+  "themes-et-analyse": [
+   {
+    "q": "Quels sont les thèmes principaux de Ruy Blas ?",
+    "r": "L’amour impossible, le rapport entre maître et valet, le masque et l’identité, la corruption du pouvoir, la place du peuple et la vengeance. Ils se croisent dans le même personnage : un laquais aimé d’une reine, ministre honnête sous un faux nom et instrument d’un complot."
+   },
+   {
+    "q": "Pourquoi Ruy Blas se suicide-t-il ?",
+    "r": "Il a décidé de mourir dès le début de l’acte V, avant l’arrivée de la reine, pour expier son mensonge. Le refus du pardon précipite le geste. Quand la reine s’accuse, il lui répond « J’aurais agi de même » : après la révélation, il ne pouvait plus vivre."
+   },
+   {
+    "q": "Ruy Blas est-il une tragédie ?",
+    "r": "Non, c’est un drame romantique. Le dénouement est tragique, avec meurtre et suicide, mais la pièce contient des scènes comiques, un héros du peuple, plusieurs lieux et une action de plus de six mois, ce que la tragédie classique n’admet pas."
+   }
+  ],
+  "citations": [
+   {
+    "q": "Quelle citation de Ruy Blas sur l’amour retenir ?",
+    "r": "La plus connue vient de la lettre anonyme lue par la reine : « ver de terre amoureux d’une étoile ». On peut y ajouter l’aveu de l’acte III, « Je vous aime de loin, d’en bas, du fond de l’ombre », qui reprend la même opposition entre le bas et le haut."
+   },
+   {
+    "q": "Quelles citations de Ruy Blas utiliser dans une dissertation ?",
+    "r": "Pour le héros double : « Sous l’habit d’un valet les passions d’un roi ! » Pour la domination : « Vous n’êtes que le gant, et moi je suis la main. » Pour le renversement social : « J’ai l’habit d’un laquais, et vous en avez l’âme ! » Indiquez toujours l’acte et la scène."
+   }
+  ],
+  "fiche-bac": [
+   {
+    "q": "Quels passages de Ruy Blas préparer pour une explication linéaire ?",
+    "r": "Les plus utiles sont l’ouverture (I, 1), l’aveu à don César (I, 3), la tirade aux ministres (III, 2), la déclaration à la reine (III, 3), la scène du mouchoir (III, 5) et la mort de Ruy Blas (V, 4). Ils couvrent la vengeance, la politique, l’amour et le dénouement."
+   }
+  ]
+ }
+}

@@ -1,0 +1,983 @@
+{
+ "id": 190,
+ "titre_court": "L’Avare",
+ "genre": "comédie en cinq actes et en prose",
+ "date": "1668",
+ "reponse_directe": "L’Avare est une comédie de Molière en cinq actes et en prose, créée le 9 septembre 1668. À Paris, le riche Harpagon veut marier ses enfants selon son intérêt et épouser Mariane, que son fils Cléante aime. Le vol de sa cassette, puis une reconnaissance, permettent aux jeunes gens de se marier.",
+ "resume_court": "Harpagon a enterré dix mille écus dans son jardin et soupçonne tout le monde. Il destine sa fille Élise au vieil Anselme, qui la prend sans dot, alors qu’elle s’est promise à Valère, entré chez lui comme intendant. Il est aussi le rival de son fils. Quand le valet La Flèche dérobe le trésor, l’avare perd la tête. Anselme se découvre père de Valère et de Mariane, Cléante échange la cassette contre son mariage, et Harpagon retrouve son or.",
+ "resume": [
+  "La scène est à Paris, dans la maison d’Harpagon, veuf et père de deux enfants. Dans l’acte I, Élise, sa fille, s’inquiète : elle s’est engagée avec Valère, qui l’a sauvée de la noyade et qui s’est fait domestique de son père pour rester près d’elle. Cléante, le fils, confie de son côté qu’il aime Mariane, une jeune fille sans fortune qui vit avec sa mère malade. Harpagon, lui, chasse et fouille le valet La Flèche, car il a peur pour les dix mille écus en or qu’il vient d’enterrer dans son jardin. Il annonce ensuite ses décisions : il épousera lui-même Mariane, Cléante aura une veuve, Élise prendra le soir même le seigneur Anselme, qui l’accepte sans dot. Pris pour arbitre, Valère feint d’approuver le père afin de gagner du temps.",
+  "Dans l’acte II, Cléante cherche à emprunter quinze mille francs. Le prêteur exige un intérêt énorme et veut remplacer une partie de la somme par de vieux meubles et un lézard empaillé. Le courtier, maître Simon, met les deux parties en présence : l’usurier est Harpagon, l’emprunteur est son fils. Chacun accuse l’autre. Arrive Frosine, une entremetteuse chargée du mariage avec Mariane. Elle flatte le vieillard et prétend que la jeune fille n’aime que les hommes âgés, mais elle ne parvient pas à lui tirer un sou.",
+  "L’acte III est celui du souper. Harpagon distribue ses ordres : épargner les meubles, couper le vin d’eau, prévoir des plats qui rassasient vite. Maître Jacques, à la fois cuisinier et cocher, lui répète ce qu’on dit de lui en ville et reçoit des coups de bâton ; Valère le frappe à son tour, et le domestique jure de se venger. Mariane découvre avec horreur le mari qu’on lui destine, puis reconnaît dans le fils de la maison le jeune homme qu’elle aime. Sous couvert de parler pour son père, Cléante lui déclare son amour et lui fait garder le diamant d’Harpagon.",
+  "Dans l’acte IV, Harpagon surprend son fils baisant la main de Mariane. Il lui fait croire qu’il renonce à elle, obtient ainsi l’aveu de son amour, puis exige qu’il l’oublie. Maître Jacques croit réconcilier les deux hommes en disant à chacun que l’autre cède ; la querelle repart de plus belle et le père maudit et déshérite son fils. La Flèche surgit alors avec la cassette, qu’il a déterrée. Harpagon, seul en scène, hurle au voleur, se saisit de son propre bras et accuse jusqu’au public.",
+  "L’acte V s’ouvre sur l’enquête d’un commissaire. Pour se venger, maître Jacques accuse Valère. Celui-ci croit qu’on lui reproche ses fiançailles secrètes et avoue ; Harpagon parle de son or, Valère parle d’Élise, et le malentendu dure toute la scène. Menacé de la potence, le jeune homme révèle sa naissance : il est le fils d’un noble napolitain, don Thomas d’Alburci. Mariane reconnaît en lui son frère, et Anselme se découvre leur père à tous deux, séparé d’eux depuis un naufrage survenu seize ans plus tôt. Cléante propose alors un marché : la cassette contre Mariane. Harpagon accepte, à condition de ne rien payer. Anselme prend à sa charge les deux mariages, un habit neuf pour l’avare et les frais du commissaire. Tous partent annoncer la nouvelle à la mère de Mariane ; Harpagon, lui, va retrouver sa chère cassette."
+ ],
+ "chapitres": [
+  {
+   "titre": "Acte I, scène 1 — Élise et Valère, un amour secret",
+   "resume": "Valère trouve Élise mélancolique : regrette-t-elle leur engagement ? Elle le rassure, mais craint la colère de son père, le jugement du monde et surtout l’inconstance des hommes. Leur histoire se reconstitue peu à peu : il l’a sauvée des eaux, puis s’est fait domestique d’Harpagon pour vivre près d’elle. Valère explique sa méthode, flatter l’avare en imitant ses manies, et dit attendre des nouvelles de ses parents. Il conseille à Élise de gagner l’appui de son frère Cléante, qui arrive.",
+   "citation": "Tous les hommes sont semblables par les paroles ; et ce n’est que les actions qui les découvrent différents."
+  },
+  {
+   "titre": "Acte I, scène 2 — Cléante confie son amour à sa sœur",
+   "resume": "Cléante annonce à Élise qu’il aime. Il récite d’avance tous les conseils de prudence qu’elle pourrait lui donner, pour mieux les écarter. Celle qu’il aime s’appelle Mariane ; elle soigne une mère presque toujours malade et vit pauvrement. L’avarice de son père l’empêche de l’aider, et il s’endette même pour s’habiller. S’il rencontre un refus, il partira avec elle ; il cherche déjà de l’argent à emprunter. Élise laisse entendre qu’elle a, elle aussi, un secret, mais la voix d’Harpagon les interrompt.",
+   "citation": "Bien des choses, ma sœur, enveloppées dans un mot. J’aime."
+  },
+  {
+   "titre": "Acte I, scène 3 — Harpagon fouille La Flèche",
+   "resume": "Première apparition d’Harpagon, en pleine colère. Il chasse La Flèche, le valet de son fils, qu’il traite d’espion et de voleur. À force de se défendre, il se trahit : il demande au valet s’il n’ira pas raconter qu’il a de l’argent caché. Avant de le laisser partir, il examine ses mains, en réclame d’autres, tâte ses hauts-de-chausses et vide ses poches. La Flèche maudit les avaricieux sans nommer personne. Il sort sans qu’on ait rien trouvé sur lui.",
+   "citation": "La peste soit de l’avarice et des avaricieux !"
+  },
+  {
+   "titre": "Acte I, scène 4 — Harpagon seul avec son souci (début de I, 4 en édition scolaire)",
+   "resume": "Resté seul, Harpagon peste contre le valet boiteux qui l’incommode, puis il expose son tourment : garder chez soi une grosse somme est une peine continuelle. Il envie ceux dont l’argent est bien placé. Il a cherché dans toute la maison une cachette sûre et se méfie des coffres-forts, qui attirent selon lui les voleurs en premier. Ce court monologue apprend au spectateur que l’argent caché existe bel et bien.",
+   "citation": "les coffres-forts me sont suspects et je ne veux jamais m’y fier"
+  },
+  {
+   "titre": "Acte I, scène 5 — Harpagon annonce qu’il épouse Mariane (suite de I, 4 en édition scolaire)",
+   "resume": "Harpagon lâche tout haut son secret : dix mille écus en or enterrés dans le jardin. Apercevant ses enfants, il craint d’avoir été entendu et jure qu’il est pauvre. Il reproche à Cléante ses rubans et ses perruques, et calcule ce que cet argent rapporterait une fois placé. Vient alors le sujet du mariage. Il fait l’éloge de Mariane, que Cléante approuve point par point, croyant qu’on la lui destine. Quand le père révèle qu’il la veut pour lui, le fils, pris d’un éblouissement, se retire.",
+   "citation": "Cela ne sera rien. Allez vite boire dans la cuisine un grand verre d’eau claire."
+  },
+  {
+   "titre": "Acte I, scène 6 — Élise refuse Anselme (fin de I, 4 en édition scolaire)",
+   "resume": "Harpagon poursuit ses annonces : Cléante aura une veuve et Élise épousera le soir même le seigneur Anselme, un homme riche qui n’a pas plus de cinquante ans. Élise refuse en faisant la révérence ; son père la contrefait et retourne chaque formule contre elle. Le ton monte jusqu’à un échange de non et de si, puis elle menace de se tuer. Voyant approcher Valère, Harpagon propose de le prendre pour juge, et sa fille accepte.",
+   "citation": "Mais a-t-on jamais vu un père marier sa fille de la sorte ?"
+  },
+  {
+   "titre": "Acte I, scène 7 — « Sans dot ! » (début de I, 5 en édition scolaire)",
+   "resume": "Valère donne raison à Harpagon avant même de connaître la question. En apprenant qu’il s’agit de marier Élise à Anselme, il tente d’objecter sans choquer : le délai, l’inclination, la différence d’âge, le bonheur de toute une vie. Il prête ces arguments à d’autres que lui. Harpagon les balaie tous par deux mots, sa seule raison : Anselme prend la jeune fille sans dot. Un chien aboie dans le jardin ; l’avare, inquiet pour son trésor, court voir ce qui se passe.",
+   "citation": "Sans dot ! Le moyen de résister à une raison comme celle-là ?"
+  },
+  {
+   "titre": "Acte I, scène 8 — Le plan de Valère (suite de I, 5 en édition scolaire)",
+   "resume": "Élise reproche à Valère d’avoir abondé dans le sens de son père. Il se justifie : heurter de front un esprit pareil gâterait tout, il faut paraître céder pour mieux le conduire où l’on veut. Comme le mariage est prévu pour le soir même, il propose de demander un délai et de feindre une maladie. Élise redoute que les médecins découvrent la ruse ; Valère se moque de leur science, trait fréquent chez Molière.",
+   "citation": "il y a de certains esprits qu’il ne faut prendre qu’en biaisant"
+  },
+  {
+   "titre": "Acte I, scène 9 — Harpagon revient trop tôt (suite de I, 5 en édition scolaire)",
+   "resume": "Le trésor est intact et Harpagon revient sans être vu. Valère est justement en train de proposer la fuite à Élise. Dès qu’il aperçoit le père, il change de discours au milieu de sa phrase et se met à prêcher l’obéissance : une fille doit accepter le mari qu’on lui donne, surtout sans dot. Harpagon, ravi, lui confie tout pouvoir sur elle. L’amoureux reçoit ainsi du père lui-même le droit de rester auprès de celle qu’il aime.",
+   "citation": "Oui, il faut qu’une fille obéisse à son père."
+  },
+  {
+   "titre": "Acte I, scène 10 — Valère, un domestique parfait (fin de I, 5 en édition scolaire)",
+   "resume": "Valère sort derrière Élise sous prétexte de continuer ses leçons, et Harpagon annonce un petit tour en ville. En s’éloignant, l’intendant élève la voix pour que le maître l’entende : l’argent vaut mieux que tout, et l’absence de dot remplace beauté, jeunesse, naissance et honneur. L’avare, qui prend cette ironie pour de la sagesse, se félicite d’avoir un tel serviteur. L’acte s’achève sur sa complète méprise.",
+   "citation": "sans dot tient lieu de beauté, de jeunesse, de naissance, d’honneur, de sagesse, et de probité"
+  },
+  {
+   "titre": "Acte II, scène 1 — Le prêt et le lézard empaillé",
+   "resume": "La Flèche rapporte à Cléante la réponse d’un prêteur qui cache son nom. L’intérêt semble d’abord honnête, au denier dix-huit ; mais un second intérêt s’y ajoute, et le total dépasse le denier quatre, soit plus de vingt-cinq pour cent. Sur quinze mille francs, trois mille seront versés en vieilleries : un lit, des mousquets, un luth, un jeu de l’oie, une peau de lézard remplie de foin. Cléante enrage, mais il est obligé de tout accepter. La Flèche avoue que l’avarice du père lui donne envie de le voler.",
+   "citation": "Voilà où les jeunes gens sont réduits par la maudite avarice des pères ; et on s’étonne, après cela, que les fils souhaitent qu’ils meurent !"
+  },
+  {
+   "titre": "Acte II, scène 2 — L’usurier était le père",
+   "resume": "Maître Simon vante à Harpagon son futur client : famille très riche, mère déjà morte, et un père qui mourra avant huit mois, promesse que l’avare trouve rassurante. Cléante et La Flèche entrent et reconnaissent le courtier. Celui-ci, croyant bien faire, présente l’emprunteur au prêteur. Père et fils découvrent en même temps qui est l’autre et s’indignent dans des phrases symétriques. Maître Simon s’enfuit et La Flèche va se cacher.",
+   "citation": "La charité, maître Simon, nous oblige à faire plaisir aux personnes, lorsque nous le pouvons."
+  },
+  {
+   "titre": "Acte II, scène 3 — Père et fils s’accusent (fin de II, 2 en édition scolaire)",
+   "resume": "Le face-à-face est bref et violent. Harpagon reproche à Cléante ses emprunts et ses dépenses ; Cléante lui renvoie ses usures et la honte qu’il jette sur sa condition. Les répliques se répondent mot pour mot. Le fils finit par demander lequel est le plus coupable, celui qui achète un argent dont il a besoin ou celui qui prend un argent dont il n’a pas l’usage. À court de réponse, le père le chasse et décide de le surveiller davantage.",
+   "citation": "Qui est plus criminel, à votre avis, ou celui qui achète un argent dont il a besoin, ou bien celui qui vole un argent dont il n’a que faire ?"
+  },
+  {
+   "titre": "Acte II, scène 4 — Un petit tour au trésor (II, 3 en édition scolaire)",
+   "resume": "Frosine, femme d’intrigue, se présente pour parler à Harpagon. Il la prie d’attendre un moment et sort aussitôt : il veut faire une visite à son argent. Cette scène de trois répliques suffit à montrer une obsession. Rien ne peut commencer, pas même une conversation sur son propre mariage, avant que l’avare ait vérifié que sa cachette est intacte.",
+   "citation": "Il est à propos que je fasse un petit tour à mon argent."
+  },
+  {
+   "titre": "Acte II, scène 5 — La Flèche dépeint Harpagon (II, 4 en édition scolaire)",
+   "resume": "La Flèche s’amuse encore de l’aventure quand il rencontre Frosine, une vieille connaissance. Elle vit d’adresse et espère une récompense pour l’affaire qu’elle traite avec le maître. Il l’avertit qu’elle n’obtiendra rien. Il fait d’Harpagon un portrait féroce : prodigue en paroles aimables, il ne donne jamais, pas même le bonjour, qu’il prête. Frosine se croit plus habile que lui et se vante de savoir toucher le cœur des hommes.",
+   "citation": "Le seigneur Harpagon est, de tous les humains, l’humain le moins humain, le mortel de tous les mortels le plus dur et le plus serré."
+  },
+  {
+   "titre": "Acte II, scène 6 — Frosine flatte l’avare (II, 5 en édition scolaire)",
+   "resume": "Frosine complimente Harpagon sur sa mine, lit dans sa main plus de cent ans de vie et assure que Mariane déteste les jeunes gens. Pour la dot, elle invente un calcul : la jeune fille mange peu, s’habille simplement et ne joue pas, ce qui vaut douze mille livres par an. L’avare répond qu’il doit toucher quelque chose de réel. Quand elle demande de l’argent pour son procès, il devient sérieux ; quand elle reparle de Mariane, il redevient gai. Il s’en va sans rien donner, et elle le maudit.",
+   "citation": "C’est une raillerie que de vouloir me constituer son dot de toutes les dépenses qu’elle ne fera point."
+  },
+  {
+   "titre": "Acte III, scène 1 — Dame Claude et le balai (début de III, 1 en édition scolaire)",
+   "resume": "Harpagon réunit la maisonnée pour préparer le souper donné à Anselme et à Mariane. Il commence par dame Claude, qui tient un balai. Elle devra nettoyer partout, mais sans frotter trop fort, de peur d’user les meubles. Elle surveillera aussi les bouteilles : toute perte ou toute casse sera retenue sur ses gages. Maître Jacques glisse en aparté un premier commentaire moqueur sur cette punition si profitable.",
+   "citation": "prenez garde de ne point frotter les meubles trop fort, de peur de les user"
+  },
+  {
+   "titre": "Acte III, scène 2 — Les laquais Brindavoine et La Merluche (suite de III, 1 en édition scolaire)",
+   "resume": "C’est le tour des deux laquais. Ils rinceront les verres et serviront à boire seulement quand on aura réclamé plusieurs fois, en portant toujours beaucoup d’eau. Leurs habits sont en ruine : le pourpoint de Brindavoine a une grande tache d’huile, le haut-de-chausses de La Merluche est troué par-derrière. Harpagon ne remplace rien. Il leur apprend à cacher la tache avec un chapeau et le trou en restant face aux invités.",
+   "citation": "Rangez cela adroitement du côté de la muraille, et présentez toujours le devant au monde."
+  },
+  {
+   "titre": "Acte III, scène 3 — Les ordres à Élise (suite de III, 1 en édition scolaire)",
+   "resume": "Harpagon charge sa fille de surveiller ce que l’on desservira pour que rien ne se perde. Elle doit aussi faire bon accueil à Mariane, qui vient lui rendre visite et l’emmènera à la foire. Élise répond par trois mots dociles, que son père salue d’une insulte. En quelques lignes, il a réduit sa fille au rôle de gardienne des restes.",
+   "citation": "vous aurez l’œil sur ce que l’on desservira, et prendrez garde qu’il ne s’en fasse aucun dégât"
+  },
+  {
+   "titre": "Acte III, scène 4 — Les ordres à Cléante (suite de III, 1 en édition scolaire)",
+   "resume": "Harpagon pardonne à son fils l’affaire de l’emprunt, à condition qu’il ne fasse pas mauvais visage à sa future belle-mère. Cléante répond avec une franchise à double sens : il ne peut pas promettre d’être content de ce mariage, mais il promet de très bien recevoir Mariane. Le père croit à une soumission. Le spectateur, qui connaît l’amour du jeune homme, entend tout autre chose et attend la rencontre.",
+   "citation": "pour ce qui est de la bien recevoir et de lui faire bon visage, je vous promets de vous obéir ponctuellement sur ce chapitre"
+  },
+  {
+   "titre": "Acte III, scène 5 — Maître Jacques, cuisinier et cocher (fin de III, 1 en édition scolaire)",
+   "resume": "Maître Jacques change de casaque selon qu’on parle au cuisinier ou au cocher. Le premier réclame de l’argent pour un vrai repas ; Harpagon lui ferme la bouche à chaque plat, tandis que Valère vante la frugalité. L’avare, enthousiaste, veut faire graver la maxime en lettres d’or, mais la répète à l’envers. Le cocher défend ensuite ses chevaux affamés. Invité à dire ce qu’on raconte de son maître, il rapporte toutes les moqueries de la ville et reçoit des coups de bâton pour sa sincérité.",
+   "citation": "Vous êtes la fable et la risée de tout le monde"
+  },
+  {
+   "titre": "Acte III, scène 6 — Valère bat maître Jacques (III, 2 en édition scolaire)",
+   "resume": "Valère rit du domestique battu. Vexé, maître Jacques joue les braves ; l’intendant recule par politesse, puis se retourne, avance à son tour et lui donne de vrais coups de bâton. La situation s’est inversée en quelques répliques. Seul, maître Jacques tire deux leçons : il ne dira plus la vérité, et il se vengera de ce flatteur. Cette petite scène de farce prépare la fausse accusation de l’acte V.",
+   "citation": "Peste soit la sincérité ! c’est un mauvais métier : désormais j’y renonce, et je ne veux plus dire vrai."
+  },
+  {
+   "titre": "Acte III, scène 7 — L’arrivée de Mariane (III, 3 en édition scolaire)",
+   "resume": "Frosine amène Mariane chez Harpagon et demande à maître Jacques si son maître est au logis. Encore meurtri, le domestique répond qu’il ne le sait que trop, et part l’annoncer. Cette transition de quelques lignes fait entrer dans la maison celle dont tout le monde parle depuis le premier acte sans que le spectateur l’ait vue. L’humeur de maître Jacques donne d’avance à la jeune fille une idée de l’accueil.",
+   "citation": "Oui, vraiment il y est ; je ne le sais que trop."
+  },
+  {
+   "titre": "Acte III, scène 8 — Les craintes de Mariane (III, 4 en édition scolaire)",
+   "resume": "Mariane avoue son angoisse : elle va voir le supplice auquel on veut l’attacher. Elle pense à un jeune homme qui lui a rendu visite et dont elle ignore l’identité. Frosine lui conseille le vieux mari riche, puisqu’il mourra vite et la laissera libre. Mariane trouve étrange de fonder son bonheur sur la mort de quelqu’un. L’édition numérote cette scène VII pour la deuxième fois ; il s’agit de la huitième.",
+   "citation": "la mort ne suit pas tous les projets que nous faisons"
+  },
+  {
+   "titre": "Acte III, scène 9 — Le compliment aux lunettes (III, 5 en édition scolaire)",
+   "resume": "Harpagon se présente lunettes sur le nez, parce que Frosine lui a fait croire que Mariane les adore. Il en tire un compliment laborieux : on observe les astres avec des lunettes, donc Mariane est un astre. Il répète le mot jusqu’au ridicule. La jeune fille ne répond rien, et il s’en étonne auprès de Frosine, qui explique ce silence par la surprise et la pudeur.",
+   "citation": "je maintiens et garantis que vous êtes un astre, mais un astre, le plus bel astre qui soit dans le pays des astres"
+  },
+  {
+   "titre": "Acte III, scène 10 — Élise salue Mariane (III, 6 en édition scolaire)",
+   "resume": "Élise et Mariane échangent des politesses. Harpagon présente sa fille par un proverbe désobligeant. Mariane le trouve déplaisant et le dit tout bas à Frosine ; lui demande ce qu’elle a dit, et l’entremetteuse traduit l’insulte en compliment. Il remercie, elle murmure une nouvelle injure, il remercie encore. Le comique naît de cet écart entre ce qui est dit, ce qui est traduit et ce qui est compris.",
+   "citation": "Vous voyez qu’elle est grande ; mais mauvaise herbe croît toujours."
+  },
+  {
+   "titre": "Acte III, scène 11 — La déclaration déguisée de Cléante (début de III, 7 en édition scolaire)",
+   "resume": "Cléante entre et Mariane reconnaît le jeune homme qu’elle aime. Tous deux se parlent à mots couverts devant Harpagon. Le fils déclare qu’il ne souhaite pas la voir devenir sa belle-mère ; elle répond que l’idée lui déplaît autant. Le père, qui ne comprend rien, s’excuse de l’impertinence de son fils. Sommé de changer de langage, Cléante feint de parler à la place d’Harpagon et adresse à Mariane une véritable déclaration d’amour.",
+   "citation": "souffrez, Madame, que je me mette ici à la place de mon père"
+  },
+  {
+   "titre": "Acte III, scène 12 — Le diamant d’Harpagon (fin de III, 7 en édition scolaire)",
+   "resume": "Harpagon s’excuse de n’avoir prévu aucune collation ; Cléante a commandé des oranges, des citrons doux et des confitures au nom de son père. Puis il ôte du doigt de l’avare un diamant, le fait admirer à Mariane et l’oblige à le garder comme un cadeau. Harpagon enrage tout bas, insulte et menace son fils, qui présente chaque signe de colère comme une preuve d’insistance. Mariane garde la bague en promettant de la rendre plus tard.",
+   "citation": "Il me fait signe de vous le faire accepter."
+  },
+  {
+   "titre": "Acte III, scène 13 — L’homme qui apporte de l’argent (III, 8 en édition scolaire)",
+   "resume": "Brindavoine annonce qu’un homme demande Harpagon. Le maître se dit occupé et veut le renvoyer à une autre fois. Le laquais précise que ce visiteur apporte de l’argent. Aussitôt, Harpagon s’excuse auprès de ses invités et sort. Il suffit d’un mot pour que la future épouse passe au second plan : la hiérarchie de ses amours est établie en trois répliques.",
+   "citation": "Je vous demande pardon. Je reviens tout à l’heure."
+  },
+  {
+   "titre": "Acte III, scène 14 — La chute d’Harpagon (début de III, 9 en édition scolaire)",
+   "resume": "La Merluche accourt et renverse Harpagon. Au lieu de penser à un accident, l’avare soupçonne ses débiteurs d’avoir payé le laquais pour lui rompre le cou. La nouvelle était que les deux chevaux n’ont plus de fers. Le départ pour la foire est donc retardé. Cléante profite du contretemps pour faire les honneurs de la maison et emmener Mariane au jardin, où il fera servir la collation.",
+   "citation": "Le traître assurément a reçu de l’argent de mes débiteurs pour me faire rompre le cou."
+  },
+  {
+   "titre": "Acte III, scène 15 — Sauver les restes (fin de III, 9 en édition scolaire)",
+   "resume": "Harpagon retient Valère et lui demande de surveiller la collation pour en sauver le plus possible et le renvoyer au marchand. L’intendant acquiesce. Resté seul, l’avare s’en prend à ce fils qui veut le ruiner. L’acte se ferme sur son inquiétude pour des fruits et des confitures, alors que Cléante, au même moment, se promène au jardin avec celle que son père compte épouser.",
+   "citation": "Ô fils impertinent ! as-tu envie de me ruiner ?"
+  },
+  {
+   "titre": "Acte IV, scène 1 — Les jeunes gens cherchent une ruse",
+   "resume": "Cléante, Mariane, Élise et Frosine se concertent. Mariane aime Cléante, mais elle respecte sa mère et s’en remet à lui, dans les limites de l’honneur. Frosine regrette d’avoir arrangé le mauvais mariage et imagine un moyen de le défaire : une amie jouerait une riche marquise de Basse-Bretagne, éprise d’Harpagon et prête à lui donner tout son bien. Le plan paraît bon, mais il ne sera jamais exécuté, car les événements vont plus vite.",
+   "citation": "il vous aime fort, je le sais, mais il aime un peu plus l’argent"
+  },
+  {
+   "titre": "Acte IV, scène 2 — Un baisemain suspect",
+   "resume": "Harpagon entre sans être vu et surprend Cléante baisant la main de Mariane. Il note que la jeune fille ne s’en défend guère et soupçonne un mystère. Il ne montre rien : il annonce que le carrosse est prêt. Cléante propose d’accompagner les dames puisque son père reste. Harpagon l’en empêche et le garde près de lui, sous prétexte qu’il a besoin de ses services.",
+   "citation": "mon fils baise la main de sa prétendue belle-mère ; et sa prétendue belle-mère ne s’en défend pas fort !"
+  },
+  {
+   "titre": "Acte IV, scène 3 — Le piège du père",
+   "resume": "Harpagon demande à Cléante ce qu’il pense de Mariane. Le fils, prudent, la dénigre. Le père soupire : il songeait à la lui céder. Cléante se dit prêt à l’épouser par obéissance ; Harpagon refuse de le forcer. Le jeune homme avoue alors qu’il aime et qu’il a parlé à la mère. C’était un piège : le père exige qu’il renonce. Le fils tient tête, le ton monte, et Harpagon réclame un bâton.",
+   "citation": "Ce ne sont point ici des choses où les enfants soient obligés de déférer aux pères, et l’amour ne connoît personne."
+  },
+  {
+   "titre": "Acte IV, scène 4 — La fausse paix de maître Jacques",
+   "resume": "Maître Jacques s’interpose et chacun le prend pour juge. Il va de l’un à l’autre, donne raison aux deux et invente des concessions. À Harpagon, il dit que Cléante se soumettra si on le traite mieux ; à Cléante, que son père accordera tout s’il se montre doux. Il les laisse face à face, persuadés d’avoir gagné. L’avare promet une récompense, fouille dans sa poche et n’en tire que son mouchoir.",
+   "citation": "vous voilà d’accord maintenant ; et vous alliez vous quereller, faute de vous entendre"
+  },
+  {
+   "titre": "Acte IV, scène 5 — La malédiction",
+   "resume": "Père et fils échangent excuses et tendresses, jusqu’à ce que Cléante remercie Harpagon de lui accorder Mariane. Le malentendu éclate. En répliques de plus en plus courtes, le père défend à son fils de paraître devant lui, l’abandonne, le renie, le déshérite et le maudit. Cléante répond à chaque coup avec insolence. Rousseau, cité dans la notice de l’édition, a reproché à Molière de faire aimer ce fils irrespectueux.",
+   "citation": "Je n’ai que faire de vos dons."
+  },
+  {
+   "titre": "Acte IV, scène 6 — La Flèche vole la cassette",
+   "resume": "La Flèche sort du jardin avec une cassette et presse Cléante de le suivre. Il a guetté l’occasion toute la journée et tient enfin le trésor d’Harpagon. Le jeune homme, stupéfait, n’a que le temps de demander comment il a fait. Des cris se font entendre : le propriétaire a découvert le vol. Maître et valet se sauvent ensemble, laissant la scène vide pour l’entrée de l’avare.",
+   "citation": "Le trésor de votre père, que j’ai attrapé."
+  },
+  {
+   "titre": "Acte IV, scène 7 — « Au voleur ! », le monologue d’Harpagon",
+   "resume": "Harpagon revient du jardin en criant, sans chapeau. Il cherche le voleur partout, saisit son propre bras et croit l’avoir arrêté. Il pleure son argent comme un ami disparu, se déclare mort et enterré, puis reprend espoir. Il veut faire torturer toute sa maison, lui compris. Se tournant vers la salle, il accuse les spectateurs qui rient. Il appelle enfin juges et bourreaux et promet de se pendre si l’argent n’est pas retrouvé.",
+   "citation": "Sans toi, il m’est impossible de vivre."
+  },
+  {
+   "titre": "Acte V, scène 1 — Le commissaire enquête",
+   "resume": "Un commissaire sûr de son expérience prend l’affaire en main. Harpagon décrit la somme volée, dix mille écus en louis d’or et en pistoles, et juge qu’aucun supplice ne serait assez grand. Quand on lui demande qui il soupçonne, il répond qu’il faut arrêter la ville et les faubourgs. Le commissaire recommande la douceur : mieux vaut réunir discrètement des preuves et n’effaroucher personne.",
+   "citation": "Tout le monde ; et je veux que vous arrêtiez prisonniers la ville et les faubourgs."
+  },
+  {
+   "titre": "Acte V, scène 2 — Maître Jacques accuse Valère",
+   "resume": "Maître Jacques parle d’égorger et de pendre : il s’agit d’un cochon de lait, mais Harpagon croit qu’on tient le voleur. Interrogé, le domestique voit l’occasion de se venger des coups reçus et désigne Valère. Il n’a rien vu et tire ses renseignements des questions elles-mêmes : l’argent était au jardin, donc il y a vu Valère ; la cassette est petite et grise, donc il la dit gris-rouge. Harpagon tient cette déposition pour une preuve.",
+   "citation": "Elle est faite… elle est faite comme une cassette."
+  },
+  {
+   "titre": "Acte V, scène 3 — Le quiproquo de la cassette",
+   "resume": "Harpagon somme Valère d’avouer son crime. Le jeune homme croit que ses fiançailles avec Élise sont découvertes et reconnaît tout. L’un parle d’un trésor, l’autre d’une femme, et les mêmes mots conviennent aux deux. L’avare s’étonne d’entendre louer la pudeur et les yeux de sa cassette. L’équivoque ne se dissipe que lorsque Valère nomme clairement la jeune fille et la promesse signée. Pour le père, c’est un second malheur après le premier.",
+   "citation": "Les beaux yeux de ma cassette ! Il parle d’elle comme un amant d’une maîtresse."
+  },
+  {
+   "titre": "Acte V, scène 4 — Élise supplie son père",
+   "resume": "Harpagon promet à Élise quatre bonnes murailles et à Valère la potence, puis la roue. Élise se jette à ses genoux et lui rappelle que Valère l’a sauvée de la noyade : sans lui, il n’aurait plus de fille. Le père répond qu’il aurait mieux valu la laisser se noyer que d’en arriver là. Maître Jacques savoure sa vengeance à voix basse, et Frosine assiste, embarrassée, à la scène.",
+   "citation": "il valoit bien mieux pour moi qu’il te laissât noyer que de faire ce qu’il a fait"
+  },
+  {
+   "titre": "Acte V, scène 5 — La reconnaissance",
+   "resume": "Anselme, venu signer le contrat, refuse d’épouser une femme qui s’est donnée à un autre. Valère révèle qu’il est le fils de don Thomas d’Alburci, noble napolitain. Anselme le met à l’épreuve ; Valère cite un cachet de rubis, un bracelet d’agate et le vieux domestique Pedro. Mariane reconnaît son frère, et Anselme déclare qu’il est don Thomas, leur père, séparé des siens par un naufrage. Harpagon n’en retient qu’une chose : il lui réclame les dix mille écus.",
+   "citation": "Capable ou non capable, je veux ravoir mon argent."
+  },
+  {
+   "titre": "Acte V, scène 6 — Le double mariage et la cassette",
+   "resume": "Cléante arrive avec un marché : Mariane ou la cassette. Harpagon veut d’abord savoir si l’on n’a rien ôté du coffret. Anselme consent aux deux unions et accepte tout payer : les noces, un habit pour Harpagon et les écritures du commissaire. L’avare offrait à celui-ci de pendre maître Jacques en guise de salaire ; Anselme demande qu’on lui pardonne. La famille part retrouver la mère de Mariane, tandis qu’Harpagon court à son trésor.",
+   "citation": "Et moi, voir ma chère cassette."
+  }
+ ],
+ "personnages_intro": "La pièce oppose un père avare à deux couples d’amoureux, autour desquels s’agitent valets, entremetteuse et gens de justice. Les noms et les fonctions sont ceux de la liste des personnages de l’édition.",
+ "personnages": [
+  {
+   "nom": "Harpagon",
+   "role": "père de Cléante et d’Élise, avare, usurier et amoureux de Mariane",
+   "description": "Harpagon a soixante ans bien comptés, une toux qui le prend de temps en temps et une grande fortune qu’il nie posséder. Il a enterré dix mille écus dans son jardin et va les vérifier dès qu’il le peut. Son avarice touche à tout : la nourriture, les habits des laquais, l’avoine des chevaux, le mariage de ses enfants. Il prête à un taux d’usurier et se découvre créancier de son propre fils. Il est aussi un vieil amoureux, prêt à se laisser flatter par Frosine, mais jamais au point d’ouvrir sa bourse. Soupçonneux avec tous, il fait confiance au seul Valère, qui le trompe. Le vol de sa cassette lui fait perdre la raison au point de s’arrêter lui-même. Il ne change pas : à la dernière réplique, il part retrouver son or pendant que les autres partent retrouver une mère.",
+   "citation": "Hélas ! mon pauvre argent ! mon pauvre argent ! mon cher ami !",
+   "citation_source": "acte IV, scène 7"
+  },
+  {
+   "nom": "Cléante",
+   "role": "fils d’Harpagon, amoureux de Mariane",
+   "description": "Cléante aime les beaux habits, se dit heureux au jeu, emprunte et souffre de dépendre d’un père qui lui refuse tout. Il aime Mariane pour sa beauté, mais aussi pour les soins qu’elle donne à sa mère. Cet amour fait de lui le rival d’Harpagon, et l’emprunt fait de lui son client. Il a de l’esprit : au troisième acte, il déclare sa flamme sous les yeux du vieillard et offre à Mariane le diamant paternel. Il a aussi de l’insolence. Sa réponse à la malédiction a choqué Rousseau, que cite la notice. Il n’a pas volé la cassette, mais il se sert du vol pour obtenir la main de Mariane. Molière ne fait pas de lui un modèle : il montre ce que l’avarice d’un père produit chez un fils.",
+   "citation": "C’est vous qui allez sur les miennes, et je suis le premier en date.",
+   "citation_source": "acte IV, scène 3"
+  },
+  {
+   "nom": "Élise",
+   "role": "fille d’Harpagon, amoureuse de Valère",
+   "description": "Élise ouvre la pièce par une inquiétude. Elle s’est engagée avec Valère, qui l’a sauvée des eaux, et redoute le blâme autant que l’inconstance des hommes. Réservée devant son frère, elle sait résister à son père : elle répond à l’ordre d’épouser Anselme par des révérences et des refus répétés, et menace de se tuer. Au dernier acte, elle se jette aux pieds d’Harpagon pour défendre celui qu’elle aime. Son père la traite en dépense dont il faut se débarrasser au plus bas prix. Son mariage dépend finalement d’Anselme, qui renonce à elle et l’accueille comme belle-fille.",
+   "citation": "Je me tuerai plutôt que d’épouser un tel mari.",
+   "citation_source": "acte I, scène 6 (I, 4 en édition scolaire)"
+  },
+  {
+   "nom": "Valère",
+   "role": "fils d’Anselme, amoureux d’Élise, intendant d’Harpagon",
+   "description": "Valère a sauvé Élise de la noyade et s’est fait domestique de son père pour rester près d’elle. Il a compris que la flatterie est le plus sûr moyen de plaire à un maniaque : il approuve l’avarice, cite des maximes de frugalité et applaudit au mariage sans dot, tout en préparant sa rupture. Ce jeu a un prix. Il humilie maître Jacques et le bat, ce qui lui vaut d’être accusé du vol. Au cinquième acte, sa noblesse se révèle, au sens propre : il est le fils de don Thomas d’Alburci, sauvé d’un naufrage à sept ans et élevé par un capitaine espagnol. Le flatteur habile et l’amoureux sincère sont une seule et même personne, et la pièce laisse voir cette contradiction.",
+   "citation": "La sincérité souffre un peu au métier que je fais ; mais, quand on a besoin des hommes, il faut bien s’ajuster à eux",
+   "citation_source": "acte I, scène 1"
+  },
+  {
+   "nom": "Mariane",
+   "role": "jeune fille pauvre, aimée de Cléante et d’Harpagon",
+   "description": "On parle de Mariane pendant deux actes avant de la voir. Elle vit modestement avec sa mère malade, qu’elle soigne avec tendresse. Elle a accepté de rencontrer Harpagon par obéissance, et sa première vue la consterne. Elle retrouve alors en Cléante le visiteur dont elle ignorait l’identité. Elle lui répond avec finesse, sans que le vieillard comprenne. Elle refuse de se révolter ouvertement et veut le consentement de sa mère. Au cinquième acte, elle raconte la captivité chez les corsaires, dix ans d’esclavage et le retour à Naples, et reconnaît en Valère son frère. Elle devient ainsi la fille du riche Anselme.",
+   "citation": "c’est une étrange affaire, lorsque, pour être heureuse, il faut souhaiter ou attendre le trépas de quelqu’un",
+   "citation_source": "acte III, scène 8 (III, 4 en édition scolaire)"
+  },
+  {
+   "nom": "Anselme",
+   "role": "riche seigneur, promis à Élise, père de Valère et de Mariane",
+   "description": "Anselme n’apparaît qu’à la fin, mais son nom pèse sur l’action dès le premier acte : c’est le mari de cinquante ans qu’Harpagon destine à sa fille parce qu’il ne demande pas de dot. On attend un second vieillard ridicule ; on découvre un homme raisonnable, qui refuse d’épouser une femme par force. Il se nomme en réalité don Thomas d’Alburci. Il croyait sa famille morte dans un naufrage depuis seize ans. Il règle toutes les difficultés parce qu’il accepte de payer : les noces, l’habit, le commissaire. Il est le contraire exact d’Harpagon, un père qui donne.",
+   "citation": "Ce n’est pas mon dessein de me faire épouser par force, et de rien prétendre à un cœur qui se seroit donné",
+   "citation_source": "acte V, scène 5"
+  },
+  {
+   "nom": "Frosine",
+   "role": "femme d’intrigue, entremetteuse",
+   "description": "Frosine vit de services et de petites affaires. Elle négocie le mariage d’Harpagon avec Mariane et connaît l’art de la flatterie : elle promet au vieillard plus de cent ans de vie et une épouse qui n’aime que les barbes grises. Elle échoue pourtant à lui soutirer de quoi payer son procès. Elle voit les choses sans illusion et conseille à Mariane un mari vieux pour devenir vite veuve. Quand elle apprend l’amour des jeunes gens, elle change de camp et propose de tromper l’avare avec une fausse marquise. Son plan reste sans suite, mais il montre sa souplesse.",
+   "citation": "je sais l’art de traire les hommes",
+   "citation_source": "acte II, scène 5 (II, 4 en édition scolaire)"
+  },
+  {
+   "nom": "Maître Simon",
+   "role": "courtier",
+   "description": "Maître Simon sert d’intermédiaire entre ceux qui prêtent et ceux qui empruntent. Zélé, il vante Cléante à Harpagon sans savoir que les deux hommes sont père et fils. Il transmet comme un avantage la mort prochaine du père de l’emprunteur, c’est-à-dire de l’homme à qui il parle. En les présentant l’un à l’autre, il provoque la crise de l’acte II, puis s’enfuit. Son rôle tient en une scène, mais il révèle l’usure d’Harpagon à sa famille.",
+   "citation": "il s’obligera, si vous voulez, que son père mourra avant qu’il soit huit mois",
+   "citation_source": "acte II, scène 2"
+  },
+  {
+   "nom": "Maître Jacques",
+   "role": "cuisinier et cocher d’Harpagon",
+   "description": "Maître Jacques cumule deux métiers, parce que son maître économise un salaire, et change de casaque pour passer de l’un à l’autre. Il aime ses chevaux, pour lesquels il se prive de manger, et, malgré tout, Harpagon. Sa franchise lui coûte cher : il rapporte les moqueries de la ville et reçoit des coups, puis Valère le bat à son tour. Il en conclut qu’il vaut mieux mentir. Il réconcilie faussement le père et le fils, puis accuse l’intendant du vol. Ce mensonge manque de le faire pendre. Son dernier mot résume sa malchance : puni pour avoir dit vrai, il l’est encore pour avoir menti. Molière en fait un personnage de farce, mais aussi un témoin lucide.",
+   "citation": "On me donne des coups de bâton pour dire vrai, et on me veut pendre pour mentir !",
+   "citation_source": "acte V, scène 6"
+  },
+  {
+   "nom": "La Flèche",
+   "role": "valet de Cléante",
+   "description": "La Flèche est le valet insolent et débrouillard de la comédie. Fouillé et chassé au premier acte, il se défend par des sous-entendus et maudit les avaricieux sans nommer personne. Harpagon le traite de boiteux ; l’édition indique que le rôle était tenu par Béjart cadet. Il négocie l’emprunt de Cléante, dresse devant Frosine un portrait cruel du maître et avoue deux fois son envie de le voler. Au quatrième acte, il passe à l’action et déterre la cassette, donnant raison trop tard aux soupçons de l’avare. Ce vol sert surtout son maître, qui l’échange contre un mariage.",
+   "citation": "J’ai guigné ceci tout le jour.",
+   "citation_source": "acte IV, scène 6"
+  },
+  {
+   "nom": "Dame Claude",
+   "role": "servante d’Harpagon",
+   "description": "Dame Claude paraît au début de l’acte III, un balai à la main, et ne prononce aucune réplique. Harpagon lui recommande de ne pas user les meubles en les frottant et la rend responsable des bouteilles sur ses gages. On apprend au cinquième acte qu’elle connaissait le secret d’Élise : Valère la cite comme témoin de leur engagement. Élise craignait d’ailleurs, dès la première scène, que la servante ne parle. Muette sur scène, elle a donc bien gardé le secret."
+  },
+  {
+   "nom": "Brindavoine",
+   "role": "laquais d’Harpagon",
+   "description": "Brindavoine doit rincer les verres et servir le moins de vin possible. Son pourpoint porte une grande tache d’huile de lampe ; son maître lui montre comment la cacher avec un chapeau plutôt que de lui donner un habit propre. C’est lui qui annonce l’homme venu apporter de l’argent, nouvelle qui fait oublier à Harpagon ses invités. Son nom, comme celui de son camarade, est un sobriquet de farce : il évoque l’avoine, dont les chevaux de la maison sont justement privés.",
+   "citation": "un des devants de mon pourpoint est couvert d’une grande tache de l’huile de la lampe",
+   "citation_source": "acte III, scène 2 (III, 1 en édition scolaire)"
+  },
+  {
+   "nom": "La Merluche",
+   "role": "laquais d’Harpagon",
+   "description": "La Merluche porte le nom d’un poisson séché, nourriture maigre qui convient à cette maison. Son haut-de-chausses est troué par-derrière, et il reçoit l’ordre de présenter toujours le devant aux invités. Il revient en courant à la fin de l’acte III, renverse Harpagon et annonce que les deux chevaux sont déferrés. L’avare voit dans cette chute un complot de ses débiteurs. Le laquais apporte ainsi un moment de farce physique au milieu d’une intrigue d’argent et d’amour.",
+   "citation": "Vous dire que vos deux chevaux sont déferrés.",
+   "citation_source": "acte III, scène 14 (III, 9 en édition scolaire)"
+  },
+  {
+   "nom": "Le Commissaire et son clerc",
+   "role": "officier de justice chargé de l’enquête, et son aide",
+   "description": "Le commissaire est appelé par Harpagon après le vol. Il se flatte de son expérience et compte les gens qu’il a fait pendre. Il conseille la douceur, mais ses questions soufflent les réponses à maître Jacques, qui n’a rien vu. Il fait consigner une accusation sans preuve. Au dénouement, il réclame le prix de ses écritures ; Harpagon lui propose un homme à pendre en paiement, et c’est Anselme qui règle. Son clerc figure dans la liste des personnages sans avoir de réplique.",
+   "citation": "Qui me payera mes écritures ?",
+   "citation_source": "acte V, scène 6"
+  }
+ ],
+ "analyse_intro": "L’Avare fait rire d’un vice qui abîme une famille entière. Voici les questions que posent le plus souvent les élèves, avec des réponses appuyées sur le texte de l’édition.",
+ "themes": [
+  {
+   "titre": "Quelle est la morale de L’Avare ?",
+   "texte": [
+    "Aucun personnage n’énonce de morale à la fin de la pièce. La leçon se tire de l’action : à force d’aimer l’argent, Harpagon a perdu tout le reste. Son fils lui souhaite la mort dès l’acte II, sa fille s’est fiancée en secret, son intendant le trompe, son valet le vole et la ville se moque de lui. Il finit entouré de monde et pourtant seul, pressé de rejoindre son coffret.",
+    "Molière ne le punit pas vraiment. L’avare récupère sa cassette, ne donne aucune dot et gagne même un habit. Il n’est pas guéri non plus. Ce dénouement est plus lucide qu’une conversion : le vice reste ce qu’il est, et les autres doivent s’organiser sans lui. C’est la générosité d’Anselme, non le repentir d’Harpagon, qui rend le bonheur possible.",
+    "La pièce ne donne pas pour autant raison à tous ses adversaires. Cléante emprunte sans compter et insulte son père, Valère ment, La Flèche vole. Rousseau en a conclu que la comédie enseignait le mépris des parents. La notice de l’édition lui oppose Saint-Marc Girardin, pour qui la comédie fait punir les vices les uns par les autres. On peut retenir cette idée : l’avarice du père fabrique les défauts des enfants."
+   ],
+   "citations": [
+    "Et moi, voir ma chère cassette.",
+    "Voilà où les jeunes gens sont réduits par la maudite avarice des pères"
+   ]
+  },
+  {
+   "titre": "Comment Molière rend-il Harpagon comique ?",
+   "texte": [
+    "Le comique de caractère vient d’une idée fixe. Quelle que soit la situation, Harpagon la ramène à l’argent : devant un fils bien habillé, il calcule un intérêt ; devant une belle jeune fille, il demande la dot ; devant l’homme qui a sauvé sa fille de la noyade, il regrette le sauvetage. Cette raideur rend ses réactions prévisibles, et le spectateur rit de les voir arriver.",
+    "Le comique de mots repose sur la répétition. Le refrain de l’absence de dot revient à l’acte I, celui de l’argent à l’acte III, quand l’avare reproche aux autres d’en parler toujours et répète lui-même le mot. Il y a aussi les lapsus : il veut graver une maxime en or et l’énonce à l’envers. Le comique de gestes appartient à la farce : fouille, coups de bâton, main posée sur la bouche du cuisinier, chute de l’acte III, mouchoir tiré à la place d’une récompense.",
+    "Le comique de situation est le plus construit. L’usurier rencontre son fils, le rival prononce une déclaration d’amour au nom de son père, l’accusé avoue un crime dont on ne l’accuse pas. Chaque fois, le public en sait plus qu’Harpagon, et son aveuglement fait rire autant que son avarice."
+   ],
+   "citations": [
+    "Quand il y a à manger pour huit, il y en a bien pour dix.",
+    "Il faut vivre pour manger, et non pas manger pour vi… Non, ce n’est pas cela."
+   ]
+  },
+  {
+   "titre": "Pourquoi l’argent détruit-il la famille d’Harpagon ?",
+   "texte": [
+    "Dans cette maison, les liens du sang sont devenus des rapports de compte. Harpagon traite ses enfants d’ennemis parce qu’ils disent qu’il a du bien. Il voit en Élise une charge à placer au meilleur prix et apprend sans émotion, à l’acte II, que le père de l’emprunteur doit mourir sous huit mois. Il ignore que ce père, c’est lui. L’ironie est violente : sans le savoir, il se réjouit de sa propre mort.",
+    "Les enfants répondent par la dissimulation. Cléante prétend gagner au jeu, Élise cache ses fiançailles, et tous deux envisagent de quitter la maison. L’absence de la mère, regrettée dès l’acte I, scène 2, laisse la famille sans médiateur. Les seuls à remplir ce rôle sont des domestiques : maître Jacques essaie de réconcilier le père et le fils, et son mensonge aggrave tout.",
+    "La rupture se consomme à l’acte IV, scène 5. Le père défend, abandonne, renonce, déshérite, maudit ; le fils accepte chaque perte d’un mot. Le terme de dons, dans la dernière réplique, est cruel : le seul don qu’Harpagon fasse à son fils est une malédiction. En face, Anselme, qui retrouve ses enfants, commence par les embrasser et finit par payer."
+   ],
+   "citations": [
+    "Cela est étrange, que mes propres enfants me trahissent, et deviennent mes ennemis.",
+    "Je n’ai que faire de vos dons."
+   ]
+  },
+  {
+   "titre": "Que dit L’Avare du mariage arrangé ?",
+   "texte": [
+    "Au premier acte, Harpagon règle trois mariages en quelques minutes, sans consulter personne : Mariane pour lui, une veuve pour Cléante, Anselme pour Élise. Il exerce un pouvoir que la société de son temps reconnaît au père. Cléante le rappelle lui-même à sa sœur : les parents sont maîtres des vœux de leurs enfants. Le scandale ne tient donc pas à l’autorité, mais à l’usage que l’avare en fait.",
+    "Face à lui, plusieurs voix défendent l’inclination, c’est-à-dire le penchant du cœur. Valère glisse dans ses flatteries une vraie plaidoirie sur un engagement qui dure jusqu’à la mort. Mariane refuse de bâtir son bonheur sur le décès d’un mari. Harpagon lui-même, quand il tend un piège à Cléante, soutient qu’un mariage sans inclination ne peut pas être heureux : il connaît la règle et ne l’applique ni à sa fille ni à lui.",
+    "Le dénouement respecte pourtant l’ordre établi. Les jeunes gens épousent ceux qu’ils aiment, mais avec l’accord des pères, et Mariane précise que le consentement de sa mère ne suffit plus depuis qu’elle a retrouvé Anselme. Molière critique les pères qui sacrifient leurs enfants, sans proposer de se passer d’eux."
+   ],
+   "citations": [
+    "Non, non. Un mariage ne sauroit être heureux où l’inclination n’est pas.",
+    "qu’il y va d’être heureux ou malheureux toute sa vie"
+   ]
+  },
+  {
+   "titre": "Pourquoi tout le monde ment-il à Harpagon ?",
+   "texte": [
+    "Presque tous les personnages jouent un rôle devant Harpagon. Valère, déguisé en intendant, expose sa théorie dès la première scène : pour gagner les hommes, il faut adopter leurs manies et louer leurs défauts. Frosine applique la même recette avec un vieillard qui se veut séduisant. Cléante se dit chanceux au jeu, puis indifférent à Mariane. La Flèche parle à son bonnet. La vérité n’a pas sa place auprès d’un homme qui soupçonne tout.",
+    "L’exception est maître Jacques. Il aime son maître et, sur sa demande, lui dit ce que la ville pense de lui. Il est battu aussitôt. La scène démontre que le tyran domestique fabrique lui-même le mensonge dont il est victime. Après cette leçon, le cuisinier ment à son tour, et son mensonge met Valère en danger de mort.",
+    "Harpagon n’est pas seulement trompé, il trompe aussi. Il jure qu’il est pauvre, cache son nom d’usurier, feint de céder Mariane pour arracher un aveu. Le paradoxe est qu’il se méfie des honnêtes gens et se fie au seul homme qui l’abuse chaque jour. La méfiance ne le rend pas clairvoyant : on obtient tout de lui, sauf de l’argent, en parlant comme lui."
+   ],
+   "citations": [
+    "les plus fins toujours sont de grandes dupes du côté de la flatterie",
+    "Je vous l’avais bien dit que je vous fâcherois de vous dire la vérité."
+   ]
+  },
+  {
+   "titre": "Harpagon est-il un personnage comique ou tragique ?",
+   "texte": [
+    "Molière a placé son avare dans des situations qui pourraient être graves : un père maudit son fils, une fille parle de se tuer, un homme se croit ruiné et veut mourir. Le monologue de l’acte IV emprunte à la tragédie ses apostrophes, ses questions sans réponse et ses adieux à la vie. Une note de l’édition, reprise de Voltaire, compare même le piège tendu à Cléante à celui du roi Mithridate chez Racine.",
+    "Tout est pourtant ramené au rire. L’être cher que pleure Harpagon est une somme d’argent, l’assassin qu’il arrête est sa propre main, et le public accusé rit plus fort. La disproportion entre les mots et leur objet empêche la pitié de s’installer. Les menaces restent sans effet : personne n’est pendu, personne ne meurt.",
+    "Il reste une inquiétude. L’avare fait souffrir ceux qui dépendent de lui et ne s’en aperçoit pas. Certains metteurs en scène insistent sur sa cruauté ou sur sa solitude, d’autres sur la farce, et le texte permet les deux. On répondra donc que le registre est comique, mais que ce comique laisse voir une folie qui, sans Anselme, aurait détruit deux jeunes couples."
+   ],
+   "citations": [
+    "C’en est fait ; je n’en puis plus ; je me meurs ; je suis mort ; je suis enterré.",
+    "Ils me regardent tous, et se mettent à rire."
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "texte": "il n’y a rien de si impertinent et de si ridicule qu’on ne fasse avaler, lorsqu’on l’assaisonne en louanges",
+   "chapitre": "Acte I, scène 1, Valère",
+   "contexte": "Valère explique à Élise comment il a gagné la confiance d’Harpagon. La métaphore culinaire assimile la flatterie à une sauce qui fait tout passer. Cette théorie annonce les scènes où il applaudit l’avare, et aussi la méthode de Frosine à l’acte II."
+  },
+  {
+   "texte": "La peste soit de l’avarice et des avaricieux !",
+   "chapitre": "Acte I, scène 3, La Flèche",
+   "contexte": "Le valet, fouillé par Harpagon, lâche cette malédiction en aparté. Sommé de répéter, il la redit tout haut sans nommer personne. Le mot vise à la fois un vice et ceux qui le pratiquent : l’avare se reconnaît tout seul, et le public avec lui."
+  },
+  {
+   "texte": "Sans dot ! Le moyen de résister à une raison comme celle-là ?",
+   "chapitre": "Acte I, scène 7 (I, 5 en édition scolaire), Valère",
+   "contexte": "Valère reprend la formule d’Harpagon après avoir vu tous ses arguments écrasés par elle. L’avare y entend une approbation, Élise et le spectateur une moquerie. Le double sens permet au jeune homme de rester dans les bonnes grâces du maître tout en condamnant ce mariage."
+  },
+  {
+   "texte": "Heureux qui peut avoir un domestique de la sorte !",
+   "chapitre": "Acte I, scène 10 (I, 5 en édition scolaire), Harpagon",
+   "contexte": "L’avare félicite Valère, qui vient de placer l’argent au-dessus de tout. La phrase est ironique malgré celui qui la prononce : ce domestique modèle aime sa fille en secret et prépare une fuite. Elle clôt le premier acte sur l’aveuglement du père."
+  },
+  {
+   "texte": "Comment, mon père ! c’est vous qui vous portez à ces honteuses actions !",
+   "chapitre": "Acte II, scène 2, Cléante",
+   "contexte": "L’emprunteur découvre que l’usurier est son père. Sa réplique est calquée sur celle qu’Harpagon vient de lui lancer. La symétrie met les deux hommes à égalité dans la honte et retourne le reproche moral contre celui qui devait donner l’exemple."
+  },
+  {
+   "texte": "donner est un mot pour qui il a tant d’aversion, qu’il ne dit jamais, Je vous donne, mais Je vous prête le bonjour",
+   "chapitre": "Acte II, scène 5 (II, 4 en édition scolaire), La Flèche",
+   "contexte": "La Flèche décrit son maître à Frosine. L’avarice a gagné jusqu’au langage : même une politesse devient un prêt. L’exagération fait rire, mais elle dit juste, puisque Harpagon ne donnera rien à Frosine dans la scène suivante."
+  },
+  {
+   "texte": "il faut manger pour vivre, et non pas vivre pour manger",
+   "chapitre": "Acte III, scène 5 (III, 1 en édition scolaire), Valère",
+   "contexte": "Valère cite un ancien pour défendre un repas chiche. La maxime, traduite du latin selon une note de l’édition, recommande la mesure ; Harpagon n’y voit qu’une économie. Il veut la faire graver en lettres d’or, et se trompe en la répétant."
+  },
+  {
+   "texte": "jamais on ne parle de vous que sous les noms d’avare, de ladre, de vilain et de fesse-matthieu",
+   "chapitre": "Acte III, scène 5 (III, 1 en édition scolaire), maître Jacques",
+   "contexte": "Maître Jacques, à qui l’on a demandé la vérité, conclut ainsi la liste des moqueries qui courent la ville. L’accumulation de synonymes donne le portrait public d’Harpagon. La réponse du maître est immédiate : il le bat."
+  },
+  {
+   "texte": "Mais le mal que j’y trouve, c’est que votre père est votre père.",
+   "chapitre": "Acte IV, scène 1, Frosine",
+   "contexte": "Frosine réfléchit avec les amoureux au moyen de rompre le mariage. La tautologie fait sourire, mais elle nomme l’obstacle : le rival de Cléante est aussi celui dont il dépend. Il ne suffit pas de le vaincre, il faut encore obtenir son accord."
+  },
+  {
+   "texte": "Au voleur ! au voleur ! à l’assassin ! au meurtrier ! Justice, juste ciel !",
+   "chapitre": "Acte IV, scène 7, Harpagon",
+   "contexte": "Premiers mots du monologue. L’avare revient du jardin où sa cassette a disparu. En passant du voleur à l’assassin, il met le vol sur le même plan qu’un meurtre : lui prendre son or, c’est lui prendre la vie."
+  },
+  {
+   "texte": "Ce ne sont point ici des choses où les enfants soient obligés de déférer aux pères, et l’amour ne connoît personne.",
+   "chapitre": "Acte IV, scène 3, Cléante",
+   "contexte": "Harpagon vient de rappeler à son fils le respect qu’il lui doit. Cléante trace une limite à l’autorité paternelle : elle s’arrête devant l’amour. La réplique marque le passage de la ruse à la révolte ouverte et prépare la malédiction de la scène 5."
+  },
+  {
+   "texte": "Je veux faire pendre tout le monde ; et si je ne retrouve mon argent, je me pendrai moi-même après.",
+   "chapitre": "Acte IV, scène 7, Harpagon",
+   "contexte": "Dernière phrase du monologue et de l’acte. La colère s’étend à l’humanité entière, puis se retourne contre celui qui parle. L’ordre des actions est absurde et logique à la fois : sans son argent, Harpagon n’a plus de raison d’exister."
+  },
+  {
+   "texte": "Voici justement ce qu’il me faut pour me venger de notre intendant.",
+   "chapitre": "Acte V, scène 2, maître Jacques",
+   "contexte": "Maître Jacques, interrogé par le commissaire, comprend qu’il peut perdre Valère. L’aparté met le public dans la confidence : la déposition qui suit sera fausse. Le domestique battu pour sa franchise passe au mensonge, et l’enquête part sur une mauvaise piste."
+  },
+  {
+   "texte": "Les beaux yeux de ma cassette ! Il parle d’elle comme un amant d’une maîtresse.",
+   "chapitre": "Acte V, scène 3, Harpagon",
+   "contexte": "Valère vient de louer les yeux d’Élise. Harpagon, persuadé qu’il s’agit de son coffret, répète les mots avec stupeur. Le spectateur rit deux fois : du malentendu, et de la justesse de la remarque, car l’avare aime bien sa cassette comme une femme."
+  },
+  {
+   "texte": "Oui, pourvu que, pour les noces, vous me fassiez faire un habit.",
+   "chapitre": "Acte V, scène 6, Harpagon",
+   "contexte": "Anselme vient d’accepter de payer les deux mariages et demande à Harpagon s’il est satisfait. L’avare trouve encore quelque chose à gagner. Cette ultime demande prouve qu’il n’a rien appris de la journée et ramène le dénouement romanesque à la comédie."
+  }
+ ],
+ "explications": [
+  {
+   "slug": "acte-1-scene-3",
+   "titre": "Acte I, scène 3 : Harpagon fouille La Flèche",
+   "extrait": "Harpagon\nAttends : ne m’emportes-tu rien ?\nLa Flèche\nQue vous emporterois-je ?\nHarpagon\nTiens, viens çà, que je voie. Montre-moi tes mains.\nLa Flèche\nLes voilà.\nHarpagon\nLes autres.\nLa Flèche\nLes autres ?\nHarpagon\nOui.\nLa Flèche\nLes voilà.\nHarpagon, montrant les hauts-de-chausses de la Flèche.\nN’as-tu rien mis ici dedans ?\nLa Flèche\nVoyez vous-même.\nHarpagon, tâtant le bas des hauts-de-chausses de la Flèche.\nCes grands hauts-de-chausses sont propres à devenir les recéleurs des choses qu’on dérobe ; et je voudrais qu’on en eût fait pendre quelqu’un.\nLa Flèche, à part.\nAh ! qu’un homme comme cela mériterait bien ce qu’il craint ! Et que j’aurais de joie à le voler !\nHarpagon\nEuh ?\nLa Flèche\nQuoi ?\nHarpagon\nQu’est-ce que tu parles de voler ?\nLa Flèche\nJe vous dis que vous fouillez bien partout, pour voir si je vous ai volé.\nHarpagon\nC’est ce que je veux faire. […]\nLa Flèche, à part.\nLa peste soit de l’avarice et des avaricieux !\nHarpagon\nComment ? que dis-tu ?\nLa Flèche\nCe que je dis ?\nHarpagon\nOui ; qu’est-ce que tu dis d’avarice et d’avaricieux ?\nLa Flèche\nJe dis que la peste soit de l’avarice et des avaricieux.\nHarpagon\nDe qui veux-tu parler ?\nLa Flèche\nDes avaricieux.\nHarpagon\nEt qui sont-ils, ces avaricieux ?\nLa Flèche\nDes vilains et des ladres.\nHarpagon\nMais qui est-ce que tu entends par là ?\nLa Flèche\nDe quoi vous mettez-vous en peine ?\nHarpagon\nJe me mets en peine de ce qu’il faut.\nLa Flèche\nEst-ce que vous croyez que je veux parler de vous ?\nHarpagon\nJe crois ce que je crois ; mais je veux que tu me dises à qui tu parles quand tu dis cela.\nLa Flèche\nJe parle… je parle à mon bonnet.\nHarpagon\nEt moi, je pourrois bien parler à ta barrette.\nLa Flèche\nM’empêcherez-vous de maudire les avaricieux ?\nHarpagon\nNon ; mais je t’empêcherai de jaser et d’être insolent. Tais-toi.\nLa Flèche\nJe ne nomme personne.\nHarpagon\nJe te rosserai si tu parles.\nLa Flèche\nQui se sent morveux, qu’il se mouche.",
+   "situation": "Harpagon vient d’entrer en scène pour la première fois, en chassant La Flèche, le valet de son fils, qu’il accuse de l’espionner. Il a laissé échapper sa peur qu’on lui sache de l’argent caché. Dans l’extrait, au moment où le valet accepte de sortir, l’avare le retient pour le fouiller, puis l’interroge sur ce qu’il marmonne contre les avaricieux.",
+   "problematique": "Comment cette fouille de farce fait-elle le portrait d’un avare avant même qu’il ait parlé de son trésor ?",
+   "mouvements": [
+    {
+     "titre": "Une fouille absurde",
+     "lignes": "l. 1 à 10 (de « Attends » à « Voyez vous-même »)",
+     "analyse": [
+      "L’extrait s’ouvre sur une contradiction. Harpagon voulait que La Flèche déguerpisse ; dès que celui-ci obéit, il le rappelle : « Attends : ne m’emportes-tu rien ? » (l. 1). La question négative montre que la réponse est déjà faite dans son esprit. L’idée du vol est plus forte que le désir de se débarrasser du valet, et le personnage se définit ainsi par un soupçon, avant tout discours sur l’argent.",
+      "Le rythme est celui d’un interrogatoire. Les ordres se succèdent à l’impératif, « Tiens, viens çà », « Montre-moi tes mains » (l. 3), et les réponses tiennent en deux ou trois mots. La Flèche est coopératif jusqu’à l’insolence : « Les voilà. » (l. 4). Sa docilité ôte tout motif à la colère du maître et rend celle-ci plus ridicule.",
+      "Le sommet comique est la réplique « Les autres. » (l. 5). Harpagon a vu deux mains et en réclame d’autres. Molière adapte ici un trait de l’Aululaire de Plaute, où le vieillard demande la troisième main ; une note de l’édition le signale et juge d’ailleurs l’effet peu vraisemblable. Cette invraisemblance a un sens : la peur fait perdre à l’avare jusqu’au compte des mains humaines. Le valet s’étonne, « Les autres ? » (l. 6), puis se prête au jeu et remontre les mêmes, « Les voilà. » (l. 8). La reprise des mêmes mots, à la ligne 4 et à la ligne 8, forme une boucle mécanique : la vérification n’a rien vérifié.",
+      "La fouille descend alors vers le vêtement. La didascalie indique que le maître montre les hauts-de-chausses de son domestique, et la question « N’as-tu rien mis ici dedans ? » (l. 9) fait passer la scène du dialogue au geste. « Voyez vous-même. » (l. 10) : l’invitation est une provocation, car elle oblige le maître à s’abaisser pour chercher."
+     ]
+    },
+    {
+     "titre": "Le vol passe des soupçons aux paroles",
+     "lignes": "l. 11 à 17 (de « Ces grands hauts-de-chausses » à « C’est ce que je veux faire »)",
+     "analyse": [
+      "Harpagon tâte le vêtement et généralise aussitôt : « Ces grands hauts-de-chausses sont propres à devenir les recéleurs des choses qu’on dérobe » (l. 11). Le vocabulaire est judiciaire. Le mot « recéleurs » personnifie une culotte et en fait une complice. L’avare va plus loin et voudrait « qu’on en eût fait pendre quelqu’un ». La disproportion entre la faute, imaginaire, et la peine, capitale, annonce déjà le monologue de l’acte IV, où il réclamera des potences pour tout le monde.",
+      "La réponse de La Flèche est un aparté, donc une confidence faite au public : « Ah ! qu’un homme comme cela mériterait bien ce qu’il craint ! » (l. 12). La phrase énonce une loi de la pièce : à force de craindre le vol, l’avare le provoque. « Et que j’aurais de joie à le voler ! » prépare le dénouement de loin, puisque c’est bien ce valet qui déterrera la cassette. Le spectateur d’une première représentation y voit une plaisanterie ; le lecteur averti, une promesse.",
+      "Le mot dangereux a été entendu à moitié. « Euh ? » (l. 13), « Quoi ? » (l. 14) : deux syllabes suffisent à relancer l’enquête. Harpagon a l’oreille faite pour un seul verbe, « voler » (l. 15). La Flèche se rattrape avec esprit. Il conserve le mot, mais il en change le sujet et le sens : « vous fouillez bien partout, pour voir si je vous ai volé » (l. 16). Il transforme son souhait en constat, et la phrase devient irréprochable.",
+      "L’avare, loin de percevoir la critique, l’approuve : « C’est ce que je veux faire. » (l. 17). Il revendique ce qui devrait lui faire honte. Le comique de caractère tient à cette franchise involontaire : Harpagon ne se voit pas tel que les autres le voient."
+     ]
+    },
+    {
+     "titre": "Une joute verbale sur les avaricieux",
+     "lignes": "l. 18 à 38 (de « La peste soit de l’avarice » à la fin)",
+     "analyse": [
+      "L’imprécation « La peste soit de l’avarice et des avaricieux ! » (l. 18) déplace l’affrontement des poches vers les mots. Le valet fouillé n’avait rien à cacher sur lui ; ce qu’il cachait, c’était son opinion. Harpagon exige qu’il la répète, et La Flèche obéit exactement (l. 22). La formule, dite d’abord à part, est maintenant prononcée en face, avec la permission du maître.",
+      "Suit une série de questions par lesquelles Harpagon s’enferme lui-même : « De qui veux-tu parler ? » (l. 23), « Et qui sont-ils, ces avaricieux ? » (l. 25), « Mais qui est-ce que tu entends par là ? » (l. 27). Il cherche un nom et redoute d’entendre le sien. Les réponses sont des esquives : une tautologie, « Des avaricieux. » (l. 24), puis deux synonymes injurieux, « Des vilains et des ladres. » (l. 26). Le valet accumule les insultes sans jamais commettre l’insolence d’accuser quelqu’un.",
+      "Le rapport de force s’inverse quand c’est La Flèche qui interroge : « Est-ce que vous croyez que je veux parler de vous ? » (l. 30). Répondre oui serait avouer. Harpagon se réfugie dans une formule vide, « Je crois ce que je crois » (l. 31). Le valet feint de reculer, « je parle à mon bonnet » (l. 32), et le maître, privé d’arguments, menace : la « barrette » (l. 33) est un autre nom du bonnet, et parler à la barrette de quelqu’un, selon la note de l’édition, signifie le réprimander et même le frapper.",
+      "La chute donne la victoire au valet. « Je ne nomme personne. » (l. 36) rappelle qu’il a respecté la lettre de l’interdiction ; le proverbe « Qui se sent morveux, qu’il se mouche. » (l. 38) achève la démonstration. Harpagon s’est reconnu dans le portrait, donc il est avare. Le maître garde le bâton, le domestique garde le dernier mot."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez les propositions subordonnées dans la phrase « Je crois ce que je crois ; mais je veux que tu me dises à qui tu parles quand tu dis cela. » (l. 31).",
+    "Réponse : la phrase contient deux propositions coordonnées par « mais », dont chacune sert de principale. Dans la première, « que je crois » est une proposition subordonnée relative ; son antécédent est le pronom démonstratif « ce », et l’ensemble est complément d’objet de « crois ». Dans la seconde, « que tu me dises » ouvre une subordonnée complétive, complément d’objet de « veux » ; son verbe est au subjonctif parce que la principale exprime une volonté. À l’intérieur, « à qui tu parles » est une interrogative indirecte partielle, complément d’objet de « dises ». Enfin « quand tu dis cela » est une circonstancielle de temps. L’empilement des subordonnées traduit l’embarras d’Harpagon, qui veut savoir sans dire ce qu’il redoute."
+   ],
+   "conclusion": [
+    "En quelques gestes et une série de questions, la scène a installé le caractère d’Harpagon : méfiant, violent, obsédé par le vol et incapable de se reconnaître dans un miroir qu’on lui tend. Le portrait est fait par l’action et par le regard du valet, non par une explication.",
+    "La fouille n’a rien donné, mais elle a servi l’intrigue. Le public sait maintenant qu’il y a un trésor à craindre et un valet qui aimerait le prendre. L’acte IV tiendra cette promesse."
+   ],
+   "ouverture": [
+    "On peut rapprocher cette scène du Barbier de Séville (1775) de Beaumarchais : à l’acte I, Figaro y répond au comte Almaviva, son ancien maître, avec la même insolence prudente et le même sens de la formule. Dans la pièce elle-même, elle fait pendant à la scène 2 de l’acte V : Harpagon y interroge encore un domestique sur un vol, mais cette fois ses questions fabriquent un faux coupable."
+   ]
+  },
+  {
+   "slug": "sans-dot",
+   "titre": "Acte I, scène 7 (scène 5 en édition scolaire) : « Sans dot ! »",
+   "extrait": "Harpagon\nComment ?\nLe seigneur Anselme est un parti considérable ; c’est un gentilhomme qui est noble, doux, posé, sage et fort accommodé, et auquel il ne reste aucun enfant de son premier mariage.\nSauroit-elle mieux rencontrer ?\nValère\nCela est vrai.\nMais elle pourroit vous dire que c’est un peu précipiter les choses, et qu’il faudrait au moins quelque temps pour voir si son inclination pourra s’accommoder avec.\nHarpagon\nC’est une occasion qu’il faut prendre vite aux cheveux.\nJe trouve ici un avantage qu’ailleurs je ne trouverois pas ; et il s’engage à la prendre sans dot.\nValère\nSans dot ?\nHarpagon\nOui.\nValère\nAh ! je ne dis plus rien.\nVoyez-vous ? voilà une raison tout à fait convaincante ; il se faut rendre à cela.\nHarpagon\nC’est pour moi une épargne considérable.\nValère\nAssurément ; cela ne reçoit point de contradiction.\nIl est vrai que votre fille vous peut représenter que le mariage est une plus grande affaire qu’on ne peut croire ; qu’il y va d’être heureux ou malheureux toute sa vie ; et qu’un engagement qui doit durer jusqu’à la mort ne se doit jamais faire qu’avec de grandes précautions.\nHarpagon\nSans dot !\nValère\nVous avez raison : voilà qui décide tout ; cela s’entend.\nIl y a des gens qui pourraient vous dire qu’en de telles occasions l’inclination d’une fille est une chose, sans doute, où l’on doit avoir de l’égard ; et que cette grande inégalité d’âge, d’humeur et de sentiments, rend un mariage sujet à des accidents fâcheux.\nHarpagon\nSans dot !\nValère\nAh ! il n’y a pas de réplique à cela ; on le sait bien !\nQui diantre peut aller là contre ?\nCe n’est pas qu’il n’y ait quantité de pères qui aimeroient mieux ménager la satisfaction de leurs filles, que l’argent qu’ils pourroient donner ; qui ne les voudroient point sacrifier à l’intérêt, et chercheroient, plus que toute autre chose, à mettre dans un mariage cette douce conformité qui, sans cesse, y maintient l’honneur, la tranquillité et la joie ; et que…\nHarpagon\nSans dot !\nValère\nIl est vrai ; cela ferme la bouche à tout.\nSans dot ! Le moyen de résister à une raison comme celle-là ?",
+   "situation": "Harpagon a promis Élise au seigneur Anselme, et la jeune fille a refusé. Tous deux ont pris pour juge Valère, intendant de la maison, qu’Élise aime en secret. Celui-ci a donné raison au père avant de savoir de quoi il s’agissait. L’extrait commence quand Harpagon vante le mari choisi et que Valère cherche à faire entendre des objections. L’édition suivie numérote ce passage scène 7 ; il appartient à la scène 5 dans les éditions scolaires.",
+   "problematique": "Comment Molière oppose-t-il, dans un dialogue de comédie, la raison du cœur à une idée fixe que rien n’entame ?",
+   "mouvements": [
+    {
+     "titre": "Un parti présenté comme une bonne affaire",
+     "lignes": "l. 1 à 12 (de « Comment ? » à « une épargne considérable »)",
+     "analyse": [
+      "Harpagon fait l’article. Anselme est « un parti considérable » (l. 2), et l’énumération des qualités, « noble, doux, posé, sage et fort accommodé », se termine par la seule qui compte : « accommodé » veut dire riche. L’absence d’enfant du premier lit est notée comme un avantage d’héritage. La formule « un gentilhomme qui est noble » semble redondante ; selon une note de l’édition, elle vise les faux nobles, nombreux à l’époque. La question « Sauroit-elle mieux rencontrer ? » (l. 3) n’attend pas de réponse.",
+      "Valère emploie la méthode qu’il a exposée à la première scène. Il approuve d’abord, « Cela est vrai. » (l. 4), et place son objection ensuite, après « Mais » (l. 5). Il ne parle pas en son nom : c’est Élise qui « pourroit » dire que c’est « un peu précipiter les choses ». Le conditionnel, la modalisation et le discours rapporté adoucissent la critique. Le mot « inclination » apporte pourtant l’idée essentielle, celle du penchant amoureux.",
+      "Harpagon répond par le vocabulaire du commerce. Le mariage est une « occasion » (l. 6), un « avantage » (l. 7). L’argument décisif arrive en fin de phrase, là où l’accent tombe : Anselme « s’engage à la prendre sans dot ». Le pronom « la » désigne Élise comme une marchandise dont on se défait à bon compte.",
+      "La reprise interrogative de Valère, « Sans dot ? » (l. 8), peut se jouer comme une stupeur ou comme une admiration feinte. Il choisit la seconde : « Ah ! je ne dis plus rien. » (l. 10). L’expression « une raison tout à fait convaincante » (l. 11) est une antiphrase, c’est-à-dire qu’il faut comprendre le contraire. Harpagon la prend au pied de la lettre et précise : « C’est pour moi une épargne considérable. » (l. 12). Le pronom « moi » dit tout : il s’agit du mariage de sa fille, et il ne parle que de lui."
+     ]
+    },
+    {
+     "titre": "Deux plaidoyers brisés par deux mots",
+     "lignes": "l. 13 à 18 (de « Assurément » au deuxième « Sans dot ! » exclamatif)",
+     "analyse": [
+      "Le deuxième mouvement installe un mécanisme : Valère acquiesce, développe une longue objection, et Harpagon l’interrompt. L’approbation ouvre chaque réplique, « Assurément ; cela ne reçoit point de contradiction. » (l. 13), « Vous avez raison : voilà qui décide tout » (l. 16). Elle joue le rôle d’un sauf-conduit.",
+      "La première objection porte sur la gravité de l’engagement (l. 14). Trois subordonnées s’enchaînent et s’élargissent : le mariage est une grande affaire, « il y va d’être heureux ou malheureux toute sa vie », il « doit durer jusqu’à la mort ». L’opposition entre bonheur et malheur, le mot mort placé au cœur de la phrase donnent à la comédie, pour quelques secondes, un ton sérieux. Valère parle ici pour lui autant que pour Élise.",
+      "La réponse est minuscule : « Sans dot ! » (l. 15). Deux mots sans verbe contre une période de plusieurs lignes. Harpagon ne réfute pas, il n’a peut-être pas écouté. Le contraste de longueur est la source du rire, et il montre aussi une surdité.",
+      "La deuxième objection prend plus de détours encore. Valère cite « des gens » anonymes (l. 17), qui eux-mêmes « pourraient » parler. Sous cette prudence, l’attaque est plus directe : il dénonce une « grande inégalité d’âge, d’humeur et de sentiments » et prévoit des « accidents fâcheux ». L’expression est polie, mais tout spectateur du temps comprend qu’elle désigne l’infidélité, risque classique du mari trop vieux dans la comédie. Harpagon, qui veut lui-même épouser une jeune fille, aurait intérêt à entendre. Il répète : « Sans dot ! » (l. 18). La formule est devenue un refrain, et le rire naît maintenant de l’attente."
+     ]
+    },
+    {
+     "titre": "La formule passe dans la bouche de Valère",
+     "lignes": "l. 19 à 24 (de « Ah ! il n’y a pas de réplique » à la fin)",
+     "analyse": [
+      "Valère change d’échelle. Après la jeune fille et les gens, il évoque « quantité de pères » (l. 21) : la comparaison vise directement Harpagon, puisqu’elle décrit ce qu’il devrait être. Ces pères préfèrent « la satisfaction de leurs filles » à « l’argent qu’ils pourroient donner » et refusent de les « sacrifier à l’intérêt ». Le verbe est fort. Il range l’avare parmi les pères qui immolent leur enfant, et l’intérêt parmi les idoles.",
+      "La phrase est la plus longue de la scène. Elle commence par une précaution négative, « Ce n’est pas qu’il n’y ait », puis déploie des relatives et s’achève sur un idéal du couple : une « douce conformité » qui entretient « l’honneur, la tranquillité et la joie ». Le rythme ternaire et les sonorités apaisées dessinent le mariage que Valère voudrait pour Élise. Il se laisse emporter ; son « et que… » reste en suspens, coupé net par le troisième « Sans dot ! » (l. 22). Plus l’élan était beau, plus la chute est comique.",
+      "Vaincu, il adopte la formule. « Il est vrai ; cela ferme la bouche à tout. » (l. 23) décrit exactement ce qui vient de se passer : l’argument n’a pas convaincu, il a empêché de parler. La dernière ligne cite l’avare et l’imite : « Sans dot ! Le moyen de résister à une raison comme celle-là ? » (l. 24). La question rhétorique est une moquerie à peine voilée.",
+      "La double énonciation joue ici à plein. Harpagon entend un disciple, Élise un allié maladroit, le public un parodiste. Le mot « raison », appliqué à une manie, résume l’ironie du passage : celui qui raisonne n’est pas celui qui l’emporte."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : étudiez l’expression de la négation dans la proposition « un engagement qui doit durer jusqu’à la mort ne se doit jamais faire qu’avec de grandes précautions » (l. 14).",
+    "Réponse : la négation combine deux éléments. D’abord ne associé à jamais nie l’action pour toute la durée : l’adverbe « jamais » a une valeur temporelle et porte sur le groupe verbal. Mais ne associé à que introduit une exception : c’est la négation restrictive, équivalente à seulement. Le sens complet est donc qu’un tel engagement doit toujours se faire avec de grandes précautions, et seulement ainsi. La négation restrictive ne nie pas le complément « avec de grandes précautions », elle le met en relief. On remarque aussi la place ancienne du pronom : « ne se doit jamais faire », là où le français actuel dit : ne doit jamais se faire. La tournure donne à la phrase l’allure d’une maxime, que deux mots d’Harpagon suffiront à écarter."
+   ],
+   "conclusion": [
+    "Le passage met face à face un discours souple, nuancé, de plus en plus ample, et une formule figée. Valère défend le consentement et le bonheur ; Harpagon n’oppose aucune idée, seulement un chiffre égal à zéro. Le comique de répétition fait sentir ce que l’avarice a de mécanique.",
+    "La scène se termine peu après sur un aboiement qui envoie Harpagon vérifier son trésor : l’argent, qui a déjà tenu lieu d’argument, sert aussi de conclusion."
+   ],
+   "ouverture": [
+    "Dans Tartuffe (1669), Orgon veut de même imposer à sa fille Mariane un mari qu’elle déteste, et il oppose à toutes les objections son admiration pour le faux dévot. Molière y utilise aussi un refrain célèbre, celui du pauvre homme, à l’acte I. Dans les deux pièces, la répétition révèle un père que sa passion a rendu sourd à sa famille."
+   ]
+  },
+  {
+   "slug": "acte-4-scene-7",
+   "titre": "Acte IV, scène 7 : le monologue d’Harpagon, « Au voleur ! »",
+   "extrait": "Au voleur ! au voleur ! à l’assassin ! au meurtrier !\nJustice, juste ciel ! Je suis perdu, je suis assassiné ; on m’a coupé la gorge : on m’a dérobé mon argent.\nQui peut-ce être ? Qu’est-il devenu ? Où est-il ? Où se cache-t-il ?\nQue ferai-je pour le trouver ? Où courir ? Où ne pas courir ?\nN’est-il point là ? n’est-il point ici ?\nQui est-ce ? Arrête. (À lui-même, se prenant par le bras.) Rends-moi mon argent, coquin… Ah ! c’est moi !\nMon esprit est troublé, et j’ignore où je suis, qui je suis, et ce que je fais.\nHélas ! mon pauvre argent ! mon pauvre argent ! mon cher ami ! on m’a privé de toi ; et puisque tu m’es enlevé, j’ai perdu mon support, ma consolation, ma joie : tout est fini pour moi, et je n’ai plus que faire au monde.\nSans toi, il m’est impossible de vivre.\nC’en est fait ; je n’en puis plus ; je me meurs ; je suis mort ; je suis enterré.\nN’y a-t-il personne qui veuille me ressusciter, en me rendant mon cher argent, ou en m’apprenant qui l’a pris ?\nEuh ! que dites-vous ? Ce n’est personne.\nIl faut, qui que ce soit qui ait fait le coup, qu’avec beaucoup de soin on ait épié l’heure ; et l’on a choisi justement le temps que je parlais à mon traître de fils.\nSortons. Je veux aller quérir la justice, et faire donner la question à toute ma maison ; à servantes, à valets, à fils, à fille, et à moi aussi.\nQue de gens assemblés !\nJe ne jette mes regards sur personne qui ne me donne des soupçons, et tout me semble mon voleur.\nHé ! de quoi est-ce qu’on parle là ? de celui qui m’a dérobé ?\nQuel bruit fait-on là-haut ? Est-ce mon voleur qui y est ?\nDe grâce, si l’on sait des nouvelles de mon voleur, je supplie que l’on m’en dise.\nN’est-il point caché là parmi vous ?\nIls me regardent tous, et se mettent à rire.\nVous verrez qu’ils ont part, sans doute, au vol que l’on m’a fait.\nAllons, vite, des commissaires, des archers, des prévôts, des juges, des gênes, des potences, et des bourreaux !\nJe veux faire pendre tout le monde ; et si je ne retrouve mon argent, je me pendrai moi-même après.",
+   "situation": "La Flèche vient de déterrer la cassette et de s’enfuir avec Cléante. Harpagon sort du jardin, sans chapeau, et se retrouve seul en scène. Son monologue forme à lui seul la dernière scène de l’acte IV. L’extrait donne la tirade entière, depuis les cris d’alarme jusqu’à la menace finale.",
+   "problematique": "Comment Molière fait-il rire d’un désespoir exprimé avec les accents de la tragédie ?",
+   "mouvements": [
+    {
+     "titre": "La panique d’un homme qui se cherche lui-même",
+     "lignes": "l. 1 à 7 (de « Au voleur ! » à « ce que je fais »)",
+     "analyse": [
+      "Le monologue commence hors de la parole organisée, par des cris. La gradation est rapide : du « voleur » on passe à l’« assassin », puis au « meurtrier » (l. 1). Harpagon appelle ensuite la « Justice » et le « juste ciel » (l. 2), et la suite des participes associe le crime de sang au crime d’argent : « je suis assassiné ; on m’a coupé la gorge : on m’a dérobé mon argent ». La vraie nouvelle arrive en dernier. L’ordre des propositions établit une équivalence : prendre l’argent, c’est tuer l’homme.",
+      "Une rafale de questions très courtes suit (l. 3 à 5). Les interrogatives n’ont pas de destinataire et s’annulent : « Où courir ? Où ne pas courir ? » (l. 4), « N’est-il point là ? n’est-il point ici ? » (l. 5). Le rythme haché, l’absence de liaison dessinent le jeu de l’acteur, qui tourne sur lui-même. La syntaxe tient lieu de mise en scène.",
+      "Le coup de théâtre est un gag. Harpagon croit saisir quelqu’un, « Arrête. », et la didascalie précise qu’il se prend par le bras (l. 6). « Rends-moi mon argent, coquin… Ah ! c’est moi ! » Le geste relève de la farce, mais il a une portée symbolique : l’avare est son propre voleur, car son vice l’a privé de tout ce que l’argent aurait pu lui donner.",
+      "La ligne 7 tire la conséquence de cette confusion : « j’ignore où je suis, qui je suis, et ce que je fais ». Le rythme ternaire et le vocabulaire de l’égarement appartiennent à la scène de folie tragique. L’identité d’Harpagon tenait dans sa cassette ; la cassette disparue, il n’a plus de nom. Molière développe ici un passage de l’Aululaire de Plaute, dont l’édition donne la traduction en note, avec les mêmes questions affolées."
+     ]
+    },
+    {
+     "titre": "L’oraison funèbre d’un trésor",
+     "lignes": "l. 8 à 14 (de « Hélas ! mon pauvre argent ! » à « et à moi aussi »)",
+     "analyse": [
+      "Le ton bascule de la colère à la plainte. L’argent devient un être cher auquel on parle : « mon pauvre argent ! mon pauvre argent ! mon cher ami ! » (l. 8). L’apostrophe, la répétition et la personnification composent une déploration. L’adjectif « pauvre », appliqué à l’argent, est un trait d’esprit involontaire. Le passage au tutoiement, « on m’a privé de toi », accentue la parodie : c’est la langue d’un amant séparé de celle qu’il aime.",
+      "L’énumération « mon support, ma consolation, ma joie » utilise les mots qu’on réserve à une épouse, à un enfant ou à Dieu. Harpagon n’a jamais parlé ainsi de Cléante ni d’Élise. La formule « Sans toi, il m’est impossible de vivre. » (l. 9) serait bouleversante dans une tragédie. Elle est risible parce que son objet est une boîte, et révélatrice, parce qu’elle est vraie.",
+      "La mort est alors jouée en accéléré : « je n’en puis plus ; je me meurs ; je suis mort ; je suis enterré » (l. 10). La gradation franchit une limite, puisqu’un mort ne peut pas annoncer son enterrement. Le mot rappelle aussi la cachette : l’argent était enterré, l’avare prend sa place. Il réclame aussitôt qu’on veuille bien le « ressusciter » (l. 11), et la condition du miracle est de rendre l’argent. Le vocabulaire religieux est mis au service d’une créance.",
+      "L’espoir relance la folie. « Euh ! que dites-vous ? Ce n’est personne. » (l. 12) : il répond à une voix imaginaire. Un raisonnement s’esquisse pourtant, car il comprend qu’on a guetté le moment où il parlait à son « traître de fils » (l. 13). Il touche juste sans le savoir. Mais la déduction tourne à l’absurde : il veut soumettre à la « question », c’est-à-dire à la torture, toute sa maison, « à servantes, à valets, à fils, à fille, et à moi aussi » (l. 14). Les enfants sont placés après les domestiques, et le dernier suspect est l’enquêteur."
+     ]
+    },
+    {
+     "titre": "Le public mis en accusation",
+     "lignes": "l. 15 à 24 (de « Que de gens assemblés ! » à la fin)",
+     "analyse": [
+      "« Que de gens assemblés ! » (l. 15) : Harpagon aperçoit la salle. Il rompt l’illusion théâtrale, qui veut que le personnage ignore les spectateurs. Le procédé vient de Plaute ; Voltaire, cité dans la notice, se demandait s’il était à propos. Il est cohérent avec le personnage : un homme qui soupçonne tout le monde finit par soupçonner ceux qui le regardent. « tout me semble mon voleur » (l. 16) étend l’accusation aux choses mêmes.",
+      "L’avare tend l’oreille vers le parterre, puis vers les galeries : « Quel bruit fait-on là-haut ? » (l. 18). Le lieu réel du théâtre entre dans la fiction. De la menace, il passe à la supplique, « De grâce » (l. 19), puis au soupçon direct : « N’est-il point caché là parmi vous ? » (l. 20). Le « vous » transforme chaque spectateur en suspect.",
+      "« Ils me regardent tous, et se mettent à rire. » (l. 21) est l’un des traits les plus habiles de la scène. Molière est sûr de son effet : à cet instant, la salle rit, et le personnage commente ce rire en direct. Il l’interprète comme une preuve de complicité, « ils ont part, sans doute, au vol » (l. 22). Le comique se nourrit de lui-même. Le spectateur se trouve aussi interrogé, car il est du côté du voleur et s’en amuse.",
+      "La fin repart en cris. L’accumulation « des commissaires, des archers, des prévôts, des juges, des gênes, des potences, et des bourreaux » (l. 23) suit l’ordre d’une procédure, de l’enquête à l’exécution. Les gênes désignent la torture. La dernière phrase pousse la logique à bout : « Je veux faire pendre tout le monde », puis « je me pendrai moi-même après » (l. 24). L’adverbe final, « après », est d’une précision comique : même son suicide est inscrit dans un ordre du jour. Il dit aussi qu’Harpagon, sans son or, n’imagine plus de lendemain."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez l’interrogation dans la phrase « N’y a-t-il personne qui veuille me ressusciter, en me rendant mon cher argent, ou en m’apprenant qui l’a pris ? » (l. 11).",
+    "Réponse : c’est une interrogation directe totale, puisqu’elle appelle une réponse par oui ou par non. Elle est marquée par l’inversion du sujet « il » avec un t de liaison et par le point d’interrogation. La forme est interro-négative : « ne » est associé au pronom indéfini « personne ». Elle exprime moins une demande d’information qu’un appel au secours. La relative « qui veuille me ressusciter » a pour antécédent « personne » ; son verbe est au subjonctif parce que l’existence de cette personne est incertaine. Une seconde interrogation est enchâssée : « qui l’a pris » est une interrogative indirecte partielle, complément d’objet de « apprenant », sans inversion ni ponctuation propre. Harpagon pose ainsi deux questions en une : qui m’aidera, et qui est le coupable ?"
+   ],
+   "conclusion": [
+    "Le monologue suit une progression nette : panique, deuil, accusation générale. Il emprunte à la tragédie ses questions, ses apostrophes et ses adieux à la vie, mais il les applique à une cassette et les coupe par des gags. La parodie n’affaiblit pas le personnage : elle montre jusqu’où va sa folie.",
+    "Placée au sommet de l’acte IV, la scène révèle ce que la pièce disait par petites touches. Harpagon n’a pas de l’argent, il est son argent. L’acte V pourra jouer sur cette confusion en faisant parler de la cassette comme d’une femme."
+   ],
+   "ouverture": [
+    "Dans Le Savetier et le Financier (Fables, livre VIII), La Fontaine montre un homme à qui cent écus enlèvent le sommeil et qui finit par les rendre pour retrouver ses chansons ; une note de l’édition fait d’ailleurs ce rapprochement à propos de l’avare de Plaute. Harpagon fait le chemin inverse : il veut mourir dès que l’argent ne trouble plus ses nuits."
+   ]
+  },
+  {
+   "slug": "acte-5-scene-3",
+   "titre": "Acte V, scène 3 : le quiproquo de la cassette",
+   "extrait": "Harpagon\nIl n’est pas question d’honneur là-dedans. Mais, dis-moi, qui t’a porté à cette action ?\nValère\nHélas ! me le demandez-vous ?\nHarpagon\nOui, vraiment, je te le demande.\nValère\nUn dieu qui porte les excuses de tout ce qu’il fait faire, l’Amour.\nHarpagon\nL’Amour ?\nValère\nOui.\nHarpagon\nBel amour, bel amour, ma foi ! l’amour de mes louis d’or !\nValère\nNon, Monsieur, ce ne sont point vos richesses qui m’ont tenté ; ce n’est pas cela qui m’a ébloui ; et je proteste de ne prétendre rien à tous vos biens, pourvu que vous me laissiez celui que j’ai.\nHarpagon\nNon ferai, de par tous les diables ; je ne te le laisserai pas.\nMais voyez quelle insolence, de vouloir retenir le vol qu’il m’a fait !\nValère\nAppelez-vous cela un vol ?\nHarpagon\nSi je l’appelle un vol ? un trésor comme celui-là !\nValère\nC’est un trésor, il est vrai, et le plus précieux que vous ayez, sans doute ; mais ce ne sera pas le perdre que de me le laisser.\nJe vous le demande à genoux, ce trésor plein de charmes ; et, pour bien faire, il faut que vous me l’accordiez.\nHarpagon\nJe n’en ferai rien. Qu’est-ce à dire cela ?\nValère\nNous nous sommes promis une foi mutuelle, et avons fait serment de ne nous point abandonner.\nHarpagon\nLe serment est admirable, et la promesse plaisante !\nValère\nOui, nous nous sommes engagés d’être l’un à l’autre à jamais.\nHarpagon\nJe vous en empêcherai bien, je vous assure.\nValère\nRien que la mort ne nous peut séparer.\nHarpagon\nC’est être bien endiablé après mon argent ! […]\nValère\nMoi ? Je ne l’ai point enlevée ; et elle est encore chez vous.\nHarpagon, à part.\nÔ ma chère cassette ! (Haut.) Elle n’est point sortie de ma maison ?\nValère\nNon, Monsieur.\nHarpagon\nHé ! dis-moi donc un peu : tu n’y as point touché ?\nValère\nMoi, y toucher ! Ah ! vous lui faites tort, aussi bien qu’à moi ; et c’est d’une ardeur toute pure et respectueuse que j’ai brûlé pour elle.\nHarpagon, à part.\nBrûlé pour ma cassette !\nValère\nJ’aimerois mieux mourir que de lui avoir fait paroître aucune pensée offensante : elle est trop sage et trop honnête pour cela.\nHarpagon, à part.\nMa cassette trop honnête !\nValère\nTous mes désirs se sont bornés à jouir de sa vue ; et rien de criminel n’a profané la passion que ses beaux yeux m’ont inspirée.\nHarpagon, à part.\nLes beaux yeux de ma cassette ! Il parle d’elle comme un amant d’une maîtresse.",
+   "situation": "Pour se venger des coups reçus, maître Jacques a accusé Valère du vol. Harpagon a sommé l’intendant d’avouer son crime, et le jeune homme, persuadé que ses fiançailles avec Élise sont découvertes, a reconnu une offense. L’extrait réunit deux moments du malentendu : l’aveu d’amour, puis, après une coupe où Valère assure que la fille d’Harpagon n’est pas coupable, l’éloge de celle qu’il aime.",
+   "problematique": "Comment un malentendu sur un simple pronom révèle-t-il la vraie passion d’Harpagon ?",
+   "mouvements": [
+    {
+     "titre": "Un mot pour deux passions : l’amour",
+     "lignes": "l. 1 à 10 (de « Il n’est pas question d’honneur » à « le vol qu’il m’a fait »)",
+     "analyse": [
+      "Harpagon écarte d’emblée ce qui aurait dû l’alerter. Valère vient de parler de réparation ; il réplique : « Il n’est pas question d’honneur là-dedans. » (l. 1). Pour un père, l’honneur d’une fille serait la première inquiétude. Pour lui, l’affaire est financière. Sa question, « qui t’a porté à cette action ? », reste vague et ne nomme ni le vol ni l’argent. Le quiproquo a besoin de ces termes généraux.",
+      "Valère répond dans une autre langue. L’interjection « Hélas ! » (l. 2) et la périphrase « Un dieu qui porte les excuses de tout ce qu’il fait faire, l’Amour. » (l. 4) appartiennent au style galant. L’allégorie arrive en fin de phrase, comme une révélation. Une note de l’édition rappelle que, chez Plaute, le jeune homme invoquait déjà l’impulsion d’un dieu.",
+      "Le mot tombe dans l’oreille d’Harpagon comme une incongruité : « L’Amour ? » (l. 5). Il pourrait être détrompé, il traduit : « Bel amour, bel amour, ma foi ! l’amour de mes louis d’or ! » (l. 7). La répétition ironique et le complément du nom installent l’équivoque pour toute la scène. L’avare entend amour et comprend cupidité, parce que ce sont pour lui deux noms de la même chose.",
+      "Valère précise pourtant : « ce ne sont point vos richesses qui m’ont tenté » (l. 8). La phrase devrait dissiper l’erreur, mais il ajoute une condition maladroite, qu’on lui laisse le bien qu’il a. Il désigne Élise ; Harpagon comprend la cassette. D’où sa colère : « Mais voyez quelle insolence, de vouloir retenir le vol qu’il m’a fait ! » (l. 10). Chaque explication épaissit le malentendu, ce qui donne au dialogue son mouvement."
+     ]
+    },
+    {
+     "titre": "Un trésor que l’on demande à genoux",
+     "lignes": "l. 11 à 21 (de « Appelez-vous cela un vol ? » à « après mon argent »)",
+     "analyse": [
+      "Le mot « trésor » prend le relais. C’est Harpagon qui l’introduit au sens propre, « un trésor comme celui-là ! » (l. 12), et Valère l’accepte au sens figuré : « C’est un trésor, il est vrai, et le plus précieux que vous ayez » (l. 13). La métaphore amoureuse et la réalité comptable utilisent le même nom. Le jeune homme croit flatter un père fier de sa fille ; or l’avare n’a jamais eu cette fierté.",
+      "L’image du soupirant « à genoux » devant un « trésor plein de charmes » (l. 14) est comique parce que le spectateur voit deux scènes à la fois. Dans l’une, un amoureux demande une main ; dans l’autre, un voleur demande poliment à garder son butin. La réponse « Je n’en ferai rien. » (l. 15) convient aux deux.",
+      "Le vocabulaire du serment renforce l’absurde : « une foi mutuelle », « serment de ne nous point abandonner » (l. 16), « engagés d’être l’un à l’autre à jamais » (l. 18). Appliqués à une cassette, ces pluriels sont délirants, puisqu’un coffret ne promet rien. Harpagon s’étonne à peine. Il juge « Le serment est admirable, et la promesse plaisante ! » (l. 17), avec une ironie qui se retourne contre lui : lui aussi vit avec son argent comme avec un partenaire.",
+      "« Rien que la mort ne nous peut séparer. » (l. 20) atteint le ton des grands amants. L’avare n’y voit que de l’acharnement : « C’est être bien endiablé après mon argent ! » (l. 21). Il prononce enfin le mot clair, mais Valère ne le relève pas, ou n’y entend qu’un soupçon d’intérêt sur la dot. Molière fait durer le malentendu au-delà du vraisemblable et compte sur le plaisir du public, qui attend le mot suivant."
+     ]
+    },
+    {
+     "titre": "Les beaux yeux de la cassette",
+     "lignes": "l. 22 à 31 (de « Moi ? Je ne l’ai point enlevée » à la fin)",
+     "analyse": [
+      "Le pronom féminin prend toute la place. « Je ne l’ai point enlevée ; et elle est encore chez vous. » (l. 22) : le verbe enlever se dit d’un objet qu’on emporte et d’une jeune fille qu’on ravit, et « elle » peut remplacer cassette ou Élise. Harpagon respire. Son aparté, « Ô ma chère cassette ! » (l. 23), livre au public la clé du malentendu et le nom de sa bien-aimée. L’adjectif « chère » a deux sens, aimée et coûteuse.",
+      "L’avare veut alors s’assurer que rien ne manque : « tu n’y as point touché ? » (l. 25). La question porte sur des pièces d’or ; Valère l’entend comme une atteinte à la vertu et s’indigne, « Moi, y toucher ! » (l. 26). Il proteste d’une « ardeur toute pure et respectueuse » et du verbe « brûlé », métaphore usée de la passion.",
+      "Les apartés d’Harpagon forment une série parfaitement réglée. À chaque réplique galante, il reprend un mot et lui ajoute le nom de son coffret : « Brûlé pour ma cassette ! » (l. 27), « Ma cassette trop honnête ! » (l. 29), « Les beaux yeux de ma cassette ! » (l. 31). Le comique suit une gradation, du feu à la vertu, puis au visage. Le langage précieux, pris au pied de la lettre, devient absurde, et Molière s’amuse au passage des clichés amoureux.",
+      "La dernière phrase est un commentaire : « Il parle d’elle comme un amant d’une maîtresse. » (l. 31). Harpagon formule la solution de l’énigme sans la comprendre. Il définit en même temps son propre cas. Au quatrième acte, il appelait son argent son ami, sa consolation, sa joie ; il parlait lui aussi en amant. L’intendant amoureux et le maître avare partagent le même discours. Seul l’objet diffère, et cette différence fait toute la satire."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : étudiez les pronoms personnels dans la réplique « Moi ? Je ne l’ai point enlevée ; et elle est encore chez vous. » (l. 22). En quoi servent-ils le quiproquo ?",
+    "Réponse : la réplique contient cinq pronoms personnels. « Moi » est une forme tonique, employée seule pour exprimer l’étonnement ; « Je » en est la forme conjointe, sujet du verbe enlever au passé composé. « L’ » est un pronom élidé, complément d’objet direct placé avant l’auxiliaire avoir ; le participe « enlevée » s’accorde avec lui au féminin singulier. « Elle », sujet de « est », a le même référent. « Vous » désigne Harpagon. Les pronoms de la première et de la deuxième personne renvoient aux interlocuteurs et sont sans ambiguïté. Ceux de la troisième, au contraire, tirent leur sens du contexte : pour Valère, il s’agit d’Élise, dont il vient d’être question ; pour Harpagon, de sa cassette. Les deux noms sont féminins singuliers, et l’accord du participe ne permet pas de trancher. La grammaire rend l’erreur possible."
+   ],
+   "conclusion": [
+    "Le quiproquo repose sur des mots communs à l’amour et à l’argent : amour, trésor, enlever, toucher, brûler. Molière en tire une série d’effets comiques, mais il démontre aussi une thèse sur son personnage. Si l’équivoque dure, c’est qu’Harpagon aime sa cassette comme Valère aime Élise.",
+    "Le malentendu a une fonction dramatique : en croyant se justifier d’un vol, Valère révèle ses fiançailles. L’avare n’y gagne pas son argent, il apprend un second malheur, et l’intrigue amoureuse peut aller vers la reconnaissance."
+   ],
+   "ouverture": [
+    "La notice cite Voltaire, pour qui Plaute avait inventé cette situation sans savoir en profiter. Dans L’École des femmes (1662), Molière avait déjà joué d’une équivoque semblable : Agnès avoue qu’Horace lui a pris quelque chose, et Arnolfe craint le pire avant d’apprendre qu’il s’agit d’un ruban. Là, le public devance l’inquiétude du jaloux ; ici, il devance l’avare."
+   ]
+  }
+ ],
+ "fiche_bac": {
+  "intro": "L’Avare se prête bien à une étude sur la comédie de caractère, sur l’argent au théâtre et sur l’autorité des pères. Les pistes ci-dessous renvoient à la numérotation de l’édition ; la correspondance avec les éditions scolaires est donnée dans le résumé scène par scène.",
+  "problematiques": [
+   "Comment Molière fait-il d’un vice destructeur un sujet de comédie ?",
+   "En quoi l’avarice d’Harpagon corrompt-elle toutes les relations de la pièce ?",
+   "Le rire de L’Avare corrige-t-il le vice ou se contente-t-il de le montrer ?",
+   "Quelle place la pièce laisse-t-elle à la sincérité dans un monde gouverné par l’argent ?",
+   "Le dénouement de L’Avare est-il vraiment heureux ?"
+  ],
+  "axes": [
+   {
+    "titre": "Axe 1 : une comédie qui exploite toutes les formes du rire",
+    "arguments": [
+     "La farce : la fouille du valet (I, 3), les bastonnades de maître Jacques (III, 5 et 6), Harpagon renversé par La Merluche (III, 14).",
+     "La répétition : les deux mots du mariage sans dot (I, 7) et le mot argent, qu’Harpagon reproche aux autres et prononce plus qu’eux (III, 5).",
+     "Le quiproquo : l’usurier découvre que son client est son fils (II, 2), et Valère avoue un amour à un homme qui cherche un voleur (V, 3)."
+    ]
+   },
+   {
+    "titre": "Axe 2 : l’argent à la place des sentiments",
+    "arguments": [
+     "Harpagon juge un mariage à son coût. Il choisit Anselme parce qu’il ne demande rien, et exige de Mariane qu’elle apporte quelque chose (I, 6 et 7 ; II, 6).",
+     "Il quitte sa future épouse pour un homme qui lui apporte de l’argent (III, 13).",
+     "Il pleure sa cassette avec les mots de l’amour (IV, 7) et répond à sa fille à genoux qu’il aurait mieux valu la laisser se noyer (V, 4)."
+    ]
+   },
+   {
+    "titre": "Axe 3 : une famille et une société déréglées",
+    "arguments": [
+     "Le père devient l’ennemi : il est à la fois le créancier et le rival de Cléante (II, 3 ; IV, 3), jusqu’à la malédiction (IV, 5).",
+     "La vérité est punie : maître Jacques est battu pour avoir parlé franchement, puis menacé de la corde pour avoir menti (III, 5 ; V, 6).",
+     "L’ordre revient de l’extérieur, grâce à Anselme, père généreux et vrai gentilhomme. Harpagon, lui, ne change pas (V, 5 et 6)."
+    ]
+   }
+  ],
+  "sujets": [
+   "Peut-on rire de tout chez Harpagon ? Vous répondrez en vous appuyant sur L’Avare et sur d’autres comédies que vous connaissez.",
+   "Une comédie doit-elle corriger les défauts de son temps pour être réussie ?",
+   "Dans L’Avare, les jeunes gens valent-ils mieux que le père contre lequel ils luttent ?",
+   "Harpagon est-il la victime ou le responsable de sa solitude ?"
+  ],
+  "oeuvres_en_echo": [
+   "Plaute, La Marmite (Aulularia) : le modèle latin, où le vieil Euclion cache un trésor trouvé chez lui. La comparaison montre ce que Molière ajoute : la richesse, l’usure et la rivalité avec le fils.",
+   "Molière, Tartuffe (1669) : un autre père aveuglé par une idée fixe, prêt à sacrifier sa fille, et un imposteur qui réussit par la flatterie.",
+   "Molière, Le Malade imaginaire (1673) : Argan choisit un gendre médecin pour son propre avantage, comme Harpagon choisit un gendre qui ne coûte rien.",
+   "Balzac, Eugénie Grandet (1833) : le père Grandet transpose l’avarice dans le roman réaliste ; sa fille en souffre sans que le rire vienne la secourir."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Où Harpagon a-t-il caché ses dix mille écus ?",
+   "choix": [
+    "Dans un coffre-fort",
+    "Sous son matelas",
+    "Dans son jardin",
+    "Chez un notaire"
+   ],
+   "bonne": 2,
+   "explication": "Il le dit à voix haute à l’acte I, scène 5 : il les a enterrés dans son jardin. Il se méfie des coffres-forts, qui attirent les voleurs."
+  },
+  {
+   "q": "Comment Valère a-t-il rencontré Élise ?",
+   "choix": [
+    "En la sauvant de la noyade",
+    "À la foire",
+    "En livrant une lettre de Cléante",
+    "Lors d’un bal"
+   ],
+   "bonne": 0,
+   "explication": "À l’acte I, scène 1, Élise rappelle qu’il a risqué sa vie pour la tirer de l’eau. Elle le redit à son père à l’acte V, scène 4."
+  },
+  {
+   "q": "Pourquoi Harpagon tient-il à marier Élise au seigneur Anselme ?",
+   "choix": [
+    "Parce qu’il est jeune",
+    "Parce qu’elle l’aime",
+    "Parce qu’il est son ami d’enfance",
+    "Parce qu’il la prend sans dot"
+   ],
+   "bonne": 3,
+   "explication": "C’est son seul argument, répété trois fois sous forme d’exclamation à l’acte I, scène 7 (I, 5 en édition scolaire)."
+  },
+  {
+   "q": "Qui est le prêteur auquel Cléante veut emprunter quinze mille francs ?",
+   "choix": [
+    "Maître Simon",
+    "Son propre père",
+    "Anselme",
+    "Frosine"
+   ],
+   "bonne": 1,
+   "explication": "Maître Simon n’est que le courtier. À l’acte II, scène 2, il met face à face l’emprunteur et l’usurier : ce sont Cléante et Harpagon."
+  },
+  {
+   "q": "Quel objet insolite figure dans la liste imposée à l’emprunteur ?",
+   "choix": [
+    "Un perroquet",
+    "Une cassette vide",
+    "Une peau de lézard remplie de foin",
+    "Un carrosse sans roues"
+   ],
+   "bonne": 2,
+   "explication": "La Flèche lit le mémoire à l’acte II, scène 1 : la peau mesure trois pieds et demi et peut se pendre au plancher d’une chambre, c’est-à-dire au plafond."
+  },
+  {
+   "q": "Quel âge Harpagon avoue-t-il à Frosine ?",
+   "choix": [
+    "Cinquante ans",
+    "Soixante ans",
+    "Cinquante-six ans",
+    "Soixante-dix ans"
+   ],
+   "bonne": 1,
+   "explication": "À l’acte II, scène 6, il dit en avoir soixante bien comptés. Cinquante-six ans est l’âge du fiancé que Mariane aurait refusé, selon l’invention de Frosine."
+  },
+  {
+   "q": "Quels sont les deux emplois de maître Jacques ?",
+   "choix": [
+    "Cuisinier et cocher",
+    "Jardinier et portier",
+    "Intendant et laquais",
+    "Tailleur et cuisinier"
+   ],
+   "bonne": 0,
+   "explication": "À l’acte III, scène 5, il change de casaque selon le métier auquel son maître s’adresse."
+  },
+  {
+   "q": "Que Cléante fait-il garder à Mariane devant son père ?",
+   "choix": [
+    "Une lettre",
+    "Une bourse",
+    "Un portrait",
+    "Un diamant"
+   ],
+   "bonne": 3,
+   "explication": "À l’acte III, scène 12 (III, 7 en édition scolaire), il retire la bague du doigt d’Harpagon et la présente comme un cadeau de celui-ci."
+  },
+  {
+   "q": "Qui vole la cassette ?",
+   "choix": [
+    "Valère",
+    "La Flèche",
+    "Maître Jacques",
+    "Brindavoine"
+   ],
+   "bonne": 1,
+   "explication": "À l’acte IV, scène 6, La Flèche sort du jardin avec le trésor. Valère sera accusé à tort à l’acte suivant."
+  },
+  {
+   "q": "Dans son monologue, qui Harpagon attrape-t-il en croyant tenir le voleur ?",
+   "choix": [
+    "La Flèche",
+    "Un spectateur",
+    "Lui-même",
+    "Cléante"
+   ],
+   "bonne": 2,
+   "explication": "À l’acte IV, scène 7, la didascalie précise qu’il se prend lui-même par le bras."
+  },
+  {
+   "q": "Pourquoi maître Jacques accuse-t-il Valère ?",
+   "choix": [
+    "Pour se venger des coups reçus",
+    "Parce qu’il l’a vu voler",
+    "Parce qu’on le paie",
+    "Pour protéger La Flèche"
+   ],
+   "bonne": 0,
+   "explication": "Il le dit en aparté à l’acte V, scène 2 : il a sur le cœur les coups de bâton et la faveur de l’intendant."
+  },
+  {
+   "q": "Qui est en réalité Anselme ?",
+   "choix": [
+    "Le frère d’Harpagon",
+    "Un usurier déguisé",
+    "Un capitaine espagnol",
+    "Don Thomas d’Alburci, père de Valère et de Mariane"
+   ],
+   "bonne": 3,
+   "explication": "La reconnaissance a lieu à l’acte V, scène 5. Le capitaine espagnol est l’homme qui a recueilli et élevé Valère après le naufrage."
+  },
+  {
+   "q": "Que réclame Harpagon pour assister aux noces ?",
+   "choix": [
+    "Une dot",
+    "Un habit",
+    "Le diamant",
+    "Un carrosse"
+   ],
+   "bonne": 1,
+   "explication": "À l’acte V, scène 6, Anselme paie déjà les deux mariages ; l’avare demande en plus qu’on lui fasse faire un habit."
+  }
+ ],
+ "contexte": {
+  "intro": "Molière crée L’Avare le 9 septembre 1668, à Paris, au théâtre du Palais-Royal, et tient lui-même le rôle d’Harpagon.",
+  "auteur": [
+   "Molière, de son vrai nom Jean-Baptiste Poquelin, est baptisé à Paris en 1622. Fils d’un tapissier du roi, il renonce à la charge paternelle pour le théâtre et fonde l’Illustre-Théâtre en 1643 avec Madeleine Béjart. Après l’échec de cette troupe, il joue longtemps en province et revient à Paris en 1658, où il obtient la protection de Monsieur, frère de Louis XIV, puis celle du roi.",
+   "Il est à la fois auteur, acteur et chef de troupe. En 1668, il a déjà donné L’École des femmes, Dom Juan et Le Misanthrope. Il meurt en février 1673, quelques heures après une représentation du Malade imaginaire.",
+   "La liste des acteurs donnée par l’édition montre combien l’écriture est liée à la troupe : Molière joue Harpagon, La Grange joue Cléante, Magdeleine Béjart joue Frosine et Hubert maître Jacques. On relie souvent la toux d’Harpagon à la santé de l’auteur, et le surnom de boiteux donné à La Flèche à la démarche de son interprète, Béjart cadet."
+  ],
+  "epoque": [
+   "L’année 1668 est très productive : Molière donne aussi Amphitryon, imité de Plaute, et George Dandin. Tartuffe reste interdit en public et ne sera autorisé qu’en février 1669. La troupe a besoin de pièces nouvelles.",
+   "Pour L’Avare, Molière s’inspire de l’Aulularia de Plaute, dont le titre est souvent traduit par La Marmite. Il lui prend le trésor enterré, la fouille du valet, les cris après le vol et la confusion entre la fille et le trésor. Les notes de l’édition signalent aussi des dettes envers Boisrobert, pour l’usurier face à son fils, et envers l’Arioste, pour les flatteries de Frosine.",
+   "L’arrière-plan est celui de la bourgeoisie riche du règne de Louis XIV. Harpagon a un intendant, un carrosse, des laquais, mais il refuse les dépenses de son rang. L’argent liquide est rare, on emprunte chez le notaire ou par courtier, et la dot est une question centrale des mariages. Le père a légalement un pouvoir étendu sur ses enfants."
+  ],
+  "reception": [
+   "Les premières représentations sont accueillies avec froideur. Voltaire, cité dans la notice de l’édition, l’explique par un préjugé contre les grandes comédies en prose, alors que le public attendait des vers. La notice rapporte que d’autres critiques contestent cette explication, et que Boileau défendait la pièce.",
+   "Au dix-huitième siècle, Rousseau lui reproche d’être immorale, parce qu’elle fait rire d’un fils qui manque de respect à son père. Au siècle suivant, Saint-Marc Girardin répond que Molière oppose deux vices, l’avarice et la prodigalité, qui se punissent l’un l’autre. La notice reproduit ce débat.",
+   "La pièce est devenue l’une des plus jouées de Molière, et le nom d’Harpagon est passé dans la langue pour désigner un avare. Au cinéma, Louis de Funès a interprété le rôle dans un film de 1980 qu’il a réalisé avec Jean Girault."
+  ]
+ },
+ "faq_pages": {
+  "resume": [
+   {
+    "q": "Quel est le résumé court de L’Avare de Molière ?",
+    "r": "Harpagon, riche et avare, veut épouser Mariane, aimée de son fils Cléante, et donner sa fille Élise à Anselme sans payer de dot. Élise aime Valère, déguisé en intendant. Le valet La Flèche vole la cassette du père. Anselme se révèle être le père de Valère et de Mariane ; les deux couples se marient et Harpagon retrouve son argent."
+   },
+   {
+    "q": "Que se passe-t-il dans l’acte 1 de L’Avare ?",
+    "r": "L’acte I présente les deux amours cachées, celle d’Élise pour Valère et celle de Cléante pour Mariane. Harpagon fouille et chasse La Flèche, puis avoue malgré lui qu’il a enterré dix mille écus. Il annonce qu’il épouse Mariane et qu’Élise doit prendre Anselme le soir même. Valère feint de l’approuver."
+   },
+   {
+    "q": "Quel est le résumé de l’acte 2 de L’Avare ?",
+    "r": "Cléante veut emprunter quinze mille francs à un inconnu qui exige un intérêt énorme. Il découvre que l’usurier est son père. Tous deux s’accusent violemment. Frosine flatte ensuite Harpagon, lui assure que Mariane préfère les vieillards et tente en vain d’obtenir de l’argent pour son procès."
+   },
+   {
+    "q": "Quel est le résumé de l’acte 3 de L’Avare ?",
+    "r": "Harpagon prépare un souper au moindre coût. Maître Jacques lui dit la vérité sur sa réputation et se fait battre, d’abord par lui, puis par Valère. Mariane arrive, trouve le vieillard repoussant et reconnaît en Cléante celui qu’elle aime. Le jeune homme lui déclare son amour devant son père et lui donne le diamant de celui-ci."
+   },
+   {
+    "q": "Que se passe-t-il dans l’acte 4 de L’Avare ?",
+    "r": "Harpagon feint de céder Mariane à Cléante pour lui faire avouer son amour, puis lui ordonne d’y renoncer. Maître Jacques croit les réconcilier, mais la dispute reprend et le père maudit son fils. La Flèche vole la cassette. L’acte finit par le monologue où l’avare crie au voleur."
+   },
+   {
+    "q": "Comment se termine L’Avare ?",
+    "r": "Anselme reconnaît en Valère et Mariane les enfants qu’il croyait morts dans un naufrage. Cléante promet de rendre la cassette si son père lui laisse épouser Mariane. Harpagon accepte parce qu’Anselme paie les deux mariages, un habit et le commissaire. La dernière réplique de l’avare est pour sa chère cassette."
+   }
+  ],
+  "resume-par-chapitre": [
+   {
+    "q": "Quelle est la scène 4 de l’acte 1 de L’Avare ?",
+    "r": "Dans les éditions scolaires, la scène 4 de l’acte I réunit Harpagon, Cléante et Élise : l’avare parle de son argent enterré, reproche à son fils ses dépenses, annonce qu’il épouse Mariane et destine Élise à Anselme. L’édition suivie ici la découpe en trois scènes, numérotées 4, 5 et 6."
+   },
+   {
+    "q": "Que se passe-t-il dans la scène 7 de l’acte 3 de L’Avare ?",
+    "r": "Dans les éditions scolaires, c’est la scène où Cléante déclare son amour à Mariane sous les yeux de son père, puis lui offre le diamant de celui-ci. Elle correspond aux scènes 11 et 12 de l’édition suivie ici. Dans cette dernière, la scène VII est la courte arrivée de Mariane et de Frosine chez Harpagon."
+   },
+   {
+    "q": "Pourquoi la numérotation des scènes de L’Avare change-t-elle selon les éditions ?",
+    "r": "Certaines éditions ouvrent une nouvelle scène à chaque entrée ou sortie de personnage. L’édition suivie ici compte ainsi 10 scènes à l’acte I, 6 à l’acte II et 15 à l’acte III, contre 5, 5 et 9 dans les éditions scolaires. Les actes IV et V sont numérotés de la même façon dans les deux cas. Le texte est le même."
+   }
+  ],
+  "personnages": [
+   {
+    "q": "Qui sont les personnages principaux de L’Avare ?",
+    "r": "Harpagon est l’avare. Ses enfants sont Cléante, amoureux de Mariane, et Élise, amoureuse de Valère. Valère sert Harpagon comme intendant pour rester près d’Élise. Mariane est la jeune fille que le père et le fils veulent épouser. Anselme, promis à Élise, se révèle le père de Valère et de Mariane."
+   },
+   {
+    "q": "Quels sont les personnages secondaires de L’Avare ?",
+    "r": "Ce sont Frosine, l’entremetteuse ; La Flèche, valet de Cléante ; maître Jacques, cuisinier et cocher ; maître Simon, courtier ; dame Claude, servante ; les laquais Brindavoine et La Merluche ; enfin un commissaire et son clerc. La Flèche et maître Jacques pèsent le plus sur l’intrigue : l’un vole la cassette, l’autre accuse Valère."
+   },
+   {
+    "q": "Quel est le caractère d’Harpagon ?",
+    "r": "Harpagon est avare, méfiant, autoritaire et colérique. Il soupçonne ses enfants, ses valets et même le public. Il est aussi crédule dès qu’on le flatte : Valère et Frosine le manœuvrent sans peine, mais ne lui tirent pas d’argent. Il ne change pas au cours de la pièce."
+   }
+  ],
+  "themes-et-analyse": [
+   {
+    "q": "Quels sont les thèmes principaux de L’Avare ?",
+    "r": "Les thèmes principaux sont l’argent et l’avarice, le conflit entre père et enfants, le mariage imposé opposé au mariage d’amour, le mensonge et la flatterie, enfin la folie d’une idée fixe. Ils se rejoignent dans la cassette, qu’Harpagon aime plus que sa famille."
+   },
+   {
+    "q": "Comment commencer un commentaire composé sur L’Avare ?",
+    "r": "Situez la scène dans l’intrigue, nommez les personnages et dites ce que chacun sait. Relevez ensuite les procédés comiques : répétition, aparté, quiproquo, gestes. Un plan efficace étudie d’abord le comique de la scène, puis ce qu’elle révèle de l’avarice d’Harpagon, avec des citations courtes pour chaque idée."
+   },
+   {
+    "q": "Pourquoi L’Avare est-il une comédie de caractère ?",
+    "r": "Parce que l’intrigue sert à éclairer un tempérament. Prêt, repas, mariage, vol : chaque situation met l’avarice d’Harpagon à l’épreuve sous un angle nouveau. La pièce contient aussi de la farce, une intrigue amoureuse et une reconnaissance romanesque, mais tout tourne autour de lui."
+   }
+  ],
+  "citations": [
+   {
+    "q": "Quelle est la citation la plus célèbre de L’Avare ?",
+    "r": "Les plus connues sont le « Sans dot ! » d’Harpagon à l’acte I et le début de son monologue : « Au voleur ! au voleur ! à l’assassin ! au meurtrier ! » (acte IV, scène 7). On cite aussi « Les beaux yeux de ma cassette ! », à l’acte V, scène 3."
+   }
+  ],
+  "contexte-et-auteur": [
+   {
+    "q": "Quel acteur a créé le rôle d’Harpagon ?",
+    "r": "Molière lui-même jouait Harpagon à la création, en 1668. L’édition indique aussi La Grange en Cléante, Du Croisy en Valère, Magdeleine Béjart en Frosine, Hubert en maître Jacques et Béjart cadet en La Flèche. Au cinéma, Louis de Funès a repris le rôle de l’avare en 1980."
+   }
+  ]
+ }
+}

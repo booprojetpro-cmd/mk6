@@ -1,0 +1,90 @@
+{
+ "Jules Verne": {
+  "bio": "Jules Verne (1828-1905), né à Nantes, a inventé le roman d’aventures scientifiques. Avec son éditeur Hetzel, il a publié la série des Voyages extraordinaires, où la géographie, les machines et l’humour font avancer l’histoire.",
+  "commencer": "Commencez par {166}, rapide et drôle, ou {353}, plus mystérieux. Pour un grand roman de la mer, prenez {146}. Et pour une heure de lecture seulement, {80} est un récit de chasse comique, à écouter aussi en livre audio."
+ },
+ "Émile Zola": {
+  "bio": "Émile Zola (1840-1902) est le chef de file du naturalisme. Son cycle des Rougon-Macquart suit en vingt romans une famille sous le Second Empire, du grand magasin à la mine. Il s’engage dans l’affaire Dreyfus avec J’accuse… ! en 1898.",
+  "commencer": "{108} est la meilleure porte d’entrée : court, sombre, sans lien avec le cycle, et au programme du bac 2027 en voie technologique. Ensuite, {227} pour la lutte ouvrière, {307} pour le commerce, et {630} pour la satire bourgeoise, au programme de la voie générale."
+ },
+ "Alexandre Dumas": {
+  "bio": "Alexandre Dumas (1802-1870) a fait du roman historique un spectacle. Publiés en feuilleton, souvent avec l’aide d’Auguste Maquet, ses livres enchaînent duels, évasions et secrets de cour.",
+  "commencer": "{164} se lit pour l’amitié et le rythme, {27} pour la plus célèbre vengeance de la littérature. {435} est bien plus court et donne une bonne idée de son art. La suite des mousquetaires commence avec {430}."
+ },
+ "George Sand": {
+  "bio": "George Sand (1804-1876), de son vrai nom Aurore Dupin, a écrit des romans d’amour et de critique sociale, puis des romans champêtres situés dans le Berry. Elle a vécu de sa plume et défendu l’indépendance des femmes.",
+  "commencer": "Pour découvrir les romans champêtres, lisez {449}, puis {300} et {590}. {55} raconte la révolte d’une femme mal mariée. {50} est une courte histoire de fantômes, disponible en livre audio."
+ },
+ "Honoré de Balzac": {
+  "bio": "Honoré de Balzac (1799-1850) a réuni ses romans sous le titre La Comédie humaine, avec des personnages qui reviennent d’un livre à l’autre. Argent, ambition et héritages y font agir toute la société.",
+  "commencer": "Trois récits brefs permettent d’entrer dans son monde : {535}, {487} et {418}, tous disponibles en livre audio. Pour un grand roman, {225} reste le meilleur point de départ ; {445} suit l’ascension et la chute d’un jeune poète."
+ },
+ "Guy de Maupassant": {
+  "bio": "Guy de Maupassant (1850-1893), élève de Flaubert, a écrit environ trois cents nouvelles et six romans. Son style est net et rapide, son regard sur les hommes sans illusion.",
+  "commencer": "{521} l’a rendu célèbre et se lit en une heure et demie. Pour le fantastique, {70} est aussi en livre audio. Côté romans, {305} est court, {446} raconte l’ascension d’un séducteur et {447} la désillusion d’une femme."
+ },
+ "Comtesse de Ségur": {
+  "bio": "La comtesse de Ségur (1799-1874), née Sophie Rostopchine à Saint-Pétersbourg, a commencé à publier à plus de cinquante ans, pour ses petits-enfants. Ses romans mêlent bêtises, leçons et dialogues très vivants.",
+  "commencer": "La trilogie de Fleurville se lit dans l’ordre du récit : {199}, {200}, puis {612}. {201} est raconté par un âne, et {613} plaît aux enfants qui aiment les farces."
+ },
+ "Alphonse Daudet": {
+  "bio": "Alphonse Daudet (1840-1897), né à Nîmes, a peint la Provence avec tendresse et ironie. Il est aussi l’auteur de romans réalistes sur la vie parisienne.",
+  "commencer": "{519} réunit de courts récits, dont La Chèvre de monsieur Seguin : c’est le livre à ouvrir en premier. {253} fait rire d’un vantard, et {218} s’inspire de sa jeunesse difficile."
+ },
+ "Théophile Gautier": {
+  "bio": "Théophile Gautier (1811-1872), poète et critique, a défendu « l’art pour l’art ». Ses récits aiment les époques disparues, les objets précieux et le surnaturel.",
+  "commencer": "{69} est une courte histoire de vampire. {175} est un roman de cape et d’épée avec une troupe de comédiens, et {176} transporte le lecteur dans l’Égypte ancienne."
+ },
+ "Victor Hugo": {
+  "bio": "Victor Hugo (1802-1885) a dominé le XIXe siècle comme poète, romancier et auteur de théâtre. Opposé à Napoléon III, il a passé près de vingt ans en exil. Il a combattu la peine de mort et la misère.",
+  "commencer": "{338} se lit en peu de temps et montre l’écrivain engagé. {222} et {169} sont les deux grands romans. Au théâtre, {181} est un modèle du drame romantique, et {180} a provoqué une bataille le soir de sa première."
+ },
+ "Molière": {
+  "bio": "Molière (1622-1673), de son vrai nom Jean-Baptiste Poquelin, était auteur, comédien et chef de troupe. Il a fait rire de l’avarice, de l’hypocrisie, de la prétention et des médecins.",
+  "commencer": "Pour rire tout de suite : {194} et {456}. Pour les grandes comédies de caractère : {190}, {189} et {188}. {191} est plus étrange, avec sa statue qui parle, et {193} est sa dernière pièce."
+ },
+ "Maurice Leblanc": {
+  "bio": "Maurice Leblanc (1864-1941) a créé Arsène Lupin en 1905 : un voleur élégant, qui change d’identité et se moque de la police.",
+  "commencer": "Commencez par {112}, un recueil de nouvelles qui présente le personnage. Viennent ensuite {432}, où il affronte un détective anglais, puis {63}, avec son énigme à déchiffrer, et {61}, plus sombre."
+ },
+ "Voltaire": {
+  "bio": "Voltaire (1694-1778), de son vrai nom François-Marie Arouet, est la grande voix des Lumières. Contes, histoire, théâtre, pamphlets : il a combattu le fanatisme et l’injustice.",
+  "commencer": "{365} est son conte le plus lu. {359}, encore plus bref, envoie un géant visiter la Terre ; les deux existent en livre audio. {684} et {685} poursuivent dans la même veine, et {335} défend la famille Calas."
+ },
+ "Gustave Flaubert": {
+  "bio": "Gustave Flaubert (1821-1880) travaillait chaque phrase pendant des jours. Madame Bovary lui valut un procès en 1857, dont il sortit acquitté.",
+  "commencer": "{520} réunit trois récits courts, dont Un cœur simple : une excellente entrée. {223} est le grand roman de l’ennui et du désir. {441} suit une génération qui rate sa vie, et {171} se passe à Carthage."
+ },
+ "Stendhal": {
+  "bio": "Stendhal (1783-1842), de son vrai nom Henri Beyle, aimait l’Italie, la musique et l’énergie. Ses héros sont jeunes, ambitieux et lucides, et sa phrase va vite.",
+  "commencer": "{224} raconte l’ascension de Julien Sorel sous la Restauration. {439}, écrit en moins de deux mois, se passe en Italie. {6} est un essai, célèbre pour l’idée de cristallisation."
+ },
+ "William Shakespeare": {
+  "bio": "William Shakespeare (1564-1616) était auteur, acteur et associé d’une troupe londonienne. On lui attribue une quarantaine de pièces : tragédies, comédies et drames historiques.",
+  "commencer": "{185} et {186} sont les tragédies les plus courtes et les plus rapides. {184} est plus longue et plus méditative. Pour une comédie, choisissez {459}."
+ },
+ "Jean Racine": {
+  "bio": "Jean Racine (1639-1699) a porté la tragédie classique à sa perfection. Ses personnages savent que leur passion les perd, et ne peuvent pas y renoncer.",
+  "commencer": "{179} est la plus facile à suivre : chacun aime celui qui ne l’aime pas. {178} est la plus célèbre, {451} la plus simple par son action, et {541} montre la naissance d’un tyran, Néron."
+ },
+ "Charles Baudelaire": {
+  "bio": "Charles Baudelaire (1821-1867), poète et critique d’art, a changé la poésie avec Les Fleurs du mal. Le recueil fut condamné en 1857 et six poèmes en furent retirés.",
+  "commencer": "{226} est le livre à lire : nous expliquons 127 de ses poèmes, un par un. {697} rassemble ses notes intimes, et {420} contient ses idées sur la modernité."
+ },
+ "Jean-Jacques Rousseau": {
+  "bio": "Jean-Jacques Rousseau (1712-1778), né à Genève, a pensé la politique, l’éducation et l’intimité. Il s’est brouillé avec la plupart des philosophes de son temps.",
+  "commencer": "{337} est le plus accessible : dix promenades, dix méditations. {319} fonde la souveraineté du peuple. {527} invente l’autobiographie moderne, et {489} cherche l’origine des inégalités."
+ },
+ "Denis Diderot": {
+  "bio": "Denis Diderot (1713-1784) a dirigé l’Encyclopédie avec d’Alembert pendant plus de vingt ans. Ses romans et dialogues, audacieux, ont souvent été publiés après sa mort.",
+  "commencer": "{551} est bref et discute la morale européenne. {642} joue avec le lecteur et avec l’idée de destin. {643} dénonce les vocations forcées."
+ },
+ "H. G. Wells": {
+  "bio": "Herbert George Wells (1866-1946) est, avec Jules Verne, l’un des pères de la science-fiction. Il part d’une hypothèse simple et en tire une critique de la société.",
+  "commencer": "{360} est le plus court. {160} raconte l’arrivée des Martiens, {361} la chute d’un savant devenu invisible, et {362} pose la question des limites de la science."
+ },
+ "Prosper Mérimée": {
+  "bio": "Prosper Mérimée (1803-1870), écrivain et inspecteur des monuments historiques, a donné à la nouvelle française sa sécheresse et son mystère.",
+  "commencer": "{73} est un modèle de récit fantastique, à lire ou à écouter en moins d’une heure. {101} a inspiré l’opéra de Bizet, et {654} raconte une vengeance corse."
+ }
+}

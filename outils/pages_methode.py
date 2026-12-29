@@ -1,6 +1,7 @@
 """Pages de méthode et pages carrefours :
   methode/<guide>.html, methode/figures-de-style.html, methode/figures-de-style/<figure>.html   (seo/contenu/methode/*.json)
   fiches-de-lecture.html, explications-lineaires.html, quiz-litterature.html                    (tirées des fiches validées)
+  citations/index.html, citations/<theme>.html                                                  (citations des fiches validées, classées par thème)
   listes/morales-des-fables-de-la-fontaine.html, listes/poemes-courts-a-apprendre.html          (tirées des textes validés)
 Les citations des figures sont recontrôlées à chaque génération : une citation introuvable arrête tout."""
 import json, os, re
@@ -15,6 +16,12 @@ MID = [("Méthode", SITE + "/methode/index.html")]
 def charge(nom):
     f = os.path.join(MET, nom)
     return json.load(open(f, encoding="utf-8")) if os.path.exists(f) else []
+
+def maj(s): return s[:1].upper() + s[1:]
+
+def auteurs():
+    f = os.path.join(MET, "auteurs.json")
+    return json.load(open(f, encoding="utf-8")) if os.path.exists(f) else {}
 
 def norm(s): return re.sub(r"\W+", " ", s.lower().replace("œ", "oe")).strip()
 
@@ -207,3 +214,56 @@ def generate(books, data, contenus, textes, reg):
             return h
         PS.simple_page("listes/poemes-courts-a-apprendre.html", "Poèmes courts à apprendre par cœur : texte et explication", "Les poèmes et fables les plus courts de La Fontaine, Baudelaire et Rimbaud, classés par nombre de vers, avec texte intégral, explication et méthode pour apprendre.",
                        "Poèmes courts à apprendre par cœur", body, reg, ML)
+
+    # ---------- citations par thème ----------
+    TH = charge("citations.json")
+    fiches = {(str(b["id"]) if b["id"] else b["slug"]): (b, c, base) for b, c, base in O}
+    MC = [("Citations", SITE + "/citations/index.html")]
+    def lignes(q_): return "<br>".join(E(v) for v in re.split(r" / |\n", q_))
+    def resolues(t):
+        """Sections avec les citations encore présentes dans les fiches validées (texte exact)."""
+        out = []
+        for sec in t["sections"]:
+            l = []
+            for r in sec["citations"]:
+                if r["oeuvre"] not in fiches: continue
+                b, c, base = fiches[r["oeuvre"]]
+                q_ = next((x for x in c.get("citations", []) if x["texte"] == r["citation"]), None)
+                if q_: l.append((q_, b, base))
+            if l: out.append((sec["titre"], l))
+        return out
+    tous = [(t, resolues(t)) for t in TH]
+    compte = lambda t, r: sum(len(l) for _, l in r) + len(t["fables"])
+    for t, r in tous:
+        n = compte(t, r)
+        fh, fl = faq_html(t["faq"])
+        def body(p, t=t, r=r, fh=fh):
+            h = f'<p class="reponse">{E(t["reponse"])}</p>\n'
+            for titre, l in r:
+                h += f'<section><h2>{E(titre)}</h2>'
+                for q_, b, base in l:
+                    h += f'<figure class="citation"><blockquote><p>{lignes(q_["texte"])}</p></blockquote><figcaption>{E(b["author"])}, <a href="{p.rel(f"{base}/{b["slug"]}/citations.html")}">{E(b["title"])}</a>' + (f', {E(q_["chapitre"])}' if q_.get("chapitre") else "") + "</figcaption>"
+                    if q_.get("contexte"): h += f'<p>{PC.inline(q_["contexte"])}</p>'
+                    h += "</figure>\n"
+                h += "</section>\n"
+            if t["fables"]:
+                h += "<section><h2>Dans les Fables de La Fontaine</h2>"
+                for x in t["fables"]:
+                    src = open(os.path.join(PC.SOURCES, "textes", "203", x["texte"] + ".txt"), encoding="utf-8").read()
+                    if norm(x["citation"]) not in norm(src): raise SystemExit(f"citations.json : introuvable dans {x['texte']}")
+                    h += f'<figure class="citation"><blockquote><p>{lignes(x["citation"])}</p></blockquote><figcaption>La Fontaine, <a href="{p.rel("livres/" + bf["slug"] + "/" + x["texte"] + ".html")}">{E(titres.get(("203", x["texte"]), x["texte"]))}</a></figcaption><p>{E(x["commentaire"])}</p></figure>\n'
+                h += "</section>\n"
+            h += f'<section><h2>Comment les utiliser dans un devoir ?</h2><p>{E(t["usage"])}</p></section>\n' + fh
+            h += '<nav class="sous" aria-label="Autres thèmes"><h2>Citations par thème</h2><ul>' + "".join(f'<li><a href="{y["slug"]}.html"' + (' aria-current="page"' if y is t else "") + f'>{E(maj(y["nom"]))}</a></li>' for y, _ in tous) + "</ul></nav>\n"
+            return h
+        path = f"citations/{t['slug']}.html"
+        PS.simple_page(path, re.sub(r"\b\d+ phrases", f"{n} phrases", t["titre"]), t["description"], f"Citations sur {t['nom']}", body, reg, MC, [cours_ld(f"Citations sur {t['nom']}", t["description"], f"{SITE}/{path}"), fl])
+    if TH:
+        def body(p):
+            h = '<p class="reponse">Des citations classées par thème, recopiées depuis le texte des œuvres et jamais de seconde main. Chacune est donnée avec son auteur, son passage et son sens.</p>\n<div class="defile"><table class="faits mots"><tr><th scope="col">Thème</th><th scope="col">Citations</th><th scope="col">Exemple</th></tr>'
+            for t, r in tous:
+                q_, b, _ = r[0][1][0]
+                h += f'<tr><td><a href="{t["slug"]}.html"><strong>{E(maj(t["nom"]))}</strong></a></td><td>{compte(t, r)}</td><td>« {E(q_["texte"])} » ({E(b["author"])})</td></tr>'
+            h += '</table></div>\n<section><h2>Citations par œuvre</h2><ul class="puces">' + "".join(f'<li><a href="{p.rel(f"{base}/{b["slug"]}/citations.html")}">{E(b["title"])}</a>, {E(b["author"])} ({len(c["citations"])} citations)</li>' for b, c, base in O if c.get("citations")) + "</ul></section>\n"
+            return h
+        PS.simple_page("citations/index.html", "Citations littéraires par thème et par œuvre", "Citations sur l’amour, la liberté, la mort, l’argent, le courage… tirées des classiques, vérifiées dans le texte et expliquées, par thème et par œuvre.", "Citations littéraires", body, reg)

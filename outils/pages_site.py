@@ -292,7 +292,7 @@ def ressources(books, reg):
 
 # ---------- sitemaps, robots, llms ----------
 GROUPES = [("livres", r"^livres/[^/]+\.html$"), ("fiches", r"^(livres|oeuvres)/[^/]+/.+\.html$"), ("oeuvres", r"^oeuvres/[^/]+\.html$"),
-           ("methode", r"^methode/"), ("listes-etudes", r"^(listes|etudes)/"), ("pages", r".*")]
+           ("methode", r"^(methode|citations)/"), ("listes-etudes", r"^(listes|etudes)/"), ("pages", r".*")]
 STATIC = ["index.html", "catalogue.html", "app.html", "defi-lecture-2027.html", "tarif.html", "faq.html", "mode-de-lecture.html", "obtenir-gratuitement.html",
           "seulement-chez-nous.html", "relations.html", "presse.html", "telechargement.html", "devenir-auteur.html", "devenir-partenaire.html", "affiliation.html",
           "mentions-legales.html", "conditions-utilisation.html", "confidentialite.html", "nous-contacter.html", "acheter-carte-cadeau.html"]

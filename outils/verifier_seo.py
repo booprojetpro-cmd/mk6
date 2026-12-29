@@ -8,7 +8,7 @@ from collections import defaultdict
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://editionspromet.fr"
 pages = sorted(set(glob.glob(R + "/livres/**/*.html", recursive=True) + glob.glob(R + "/oeuvres/**/*.html", recursive=True)
-                   + glob.glob(R + "/methode/**/*.html", recursive=True) + glob.glob(R + "/listes/*.html") + glob.glob(R + "/etudes/*.html")
+                   + glob.glob(R + "/methode/**/*.html", recursive=True) + glob.glob(R + "/citations/*.html") + glob.glob(R + "/listes/*.html") + glob.glob(R + "/etudes/*.html")
                    + [R + "/" + p for p in ("a-propos.html", "charte-editoriale.html", "bac-francais-2027.html", "ressources-enseignants.html", "fiches-de-lecture.html", "explications-lineaires.html", "quiz-litterature.html") if os.path.exists(R + "/" + p)]))
 bad, warn = 0, 0
 titles, descs, inbound = defaultdict(list), defaultdict(list), defaultdict(int)

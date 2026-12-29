@@ -1,0 +1,936 @@
+{
+ "id": 189,
+ "titre_court": "Tartuffe",
+ "genre": "comédie en cinq actes et en vers",
+ "date": "1669 (première version en 1664)",
+ "reponse_directe": "Tartuffe est une comédie de Molière en cinq actes et en vers. À Paris, Orgon héberge un faux dévot, Tartuffe, qui se sert de la religion pour prendre sa fille, son argent et sa maison, et qui tente de séduire sa femme Elmire. Démasqué, l’imposteur est arrêté sur ordre du roi.",
+ "resume_court": "Une maison bourgeoise est coupée en deux par un invité. Orgon et sa mère vénèrent Tartuffe ; Elmire, Damis, Mariane, Cléante et la servante Dorine voient en lui un hypocrite. Orgon lui promet sa fille, chasse son fils et donne tous ses biens. Caché sous une table, il entend enfin le faux dévot faire la cour à sa femme. Trop tard : la maison ne lui appartient plus. Il faut l’intervention du prince pour le sauver de la ruine et de la prison.",
+ "resume": [
+  "Acte I. La pièce s’ouvre sur une dispute. Madame Pernelle, mère d’Orgon, quitte la maison de son fils en distribuant des reproches à chacun. Un seul homme trouve grâce à ses yeux : Tartuffe, un dévot pauvre qu’Orgon a recueilli. Damis, le fils, et Dorine, la suivante, le tiennent pour un hypocrite. Orgon rentre après deux jours à la campagne. Dorine lui apprend que sa femme Elmire a été malade ; il ne demande que des nouvelles de Tartuffe. Son beau-frère Cléante essaie de lui faire distinguer la vraie dévotion de la fausse, sans succès. Il l’interroge aussi sur le mariage promis entre Mariane et Valère : Orgon esquive.",
+  "Acte II. Orgon annonce à sa fille Mariane qu’elle épousera Tartuffe. Mariane, qui aime Valère, n’ose pas résister ; c’est Dorine qui coupe la parole au père et se moque du futur mari. Restée seule avec la jeune fille, elle lui reproche sa faiblesse. Valère arrive, chacun attend de l’autre un aveu, et les deux amoureux se fâchent par dépit. Dorine les réconcilie et propose de gagner du temps en feignant une maladie ou de mauvais présages.",
+  "Acte III. Tartuffe paraît enfin. Il parle de sa haire et de sa discipline, tend un mouchoir à Dorine pour qu’elle couvre sa poitrine, puis reste seul avec Elmire et lui déclare sa flamme dans le langage de la prière. Elmire promet de se taire s’il renonce à Mariane. Mais Damis, caché dans un cabinet, a tout entendu et le dénonce à son père. Tartuffe s’accuse lui-même d’être le plus grand des pécheurs, et Orgon y voit une preuve d’humilité. Il chasse son fils, le déshérite, le maudit, et décide de donner tous ses biens à Tartuffe.",
+  "Acte IV. Cléante demande à Tartuffe de réconcilier le père et le fils ; l’imposteur invoque l’intérêt du ciel, puis s’éclipse. Mariane supplie son père à genoux de la laisser entrer au couvent plutôt que d’épouser cet homme. Orgon tient bon. Elmire lui propose alors une preuve. Elle le fait cacher sous une table, convoque Tartuffe et feint de répondre à son amour. Il réclame des gages concrets et explique comment on s’arrange avec le ciel. Elmire tousse pour avertir son mari, qui ne sort que lorsque Tartuffe s’est moqué de lui. Orgon chasse l’imposteur ; celui-ci répond que la maison lui appartient.",
+  "Acte V. Orgon s’inquiète aussi d’une cassette : elle contient les papiers compromettants d’un ami en fuite, et il l’a confiée à Tartuffe. Madame Pernelle refuse encore de croire à la trahison, jusqu’à l’arrivée de Monsieur Loyal, huissier, qui ordonne à la famille de vider les lieux avant le lendemain. Valère accourt : Tartuffe a livré la cassette au prince et un ordre d’arrestation vise Orgon. Il lui offre son carrosse et mille louis pour fuir. Tartuffe entre avec un Exempt, officier chargé de l’arrestation. Coup de théâtre : c’est Tartuffe que l’Exempt emmène en prison. Le prince a reconnu en lui un fourbe déjà connu sous un autre nom. Il annule la donation et pardonne à Orgon, en souvenir de sa fidélité passée. Cléante retient son beau-frère d’insulter le vaincu, et Orgon annonce le mariage de Mariane et de Valère."
+ ],
+ "chapitres": [
+  {
+   "titre": "Acte I, scène 1 — Madame Pernelle quitte la maison",
+   "resume": "Madame Pernelle s’en va, furieuse, suivie de sa servante Flipote. Elmire tente de la retenir. La vieille dame fait le procès de chacun : Dorine parle trop, Damis est un sot, Mariane cache son jeu, Elmire est trop dépensière et Cléante donne de mauvais conseils. Elle n’admire que Tartuffe. Damis et Dorine répondent que cet inconnu, arrivé sans souliers, fait la loi chez eux et n’est qu’un hypocrite. Cléante conseille de laisser parler les médisants. Dorine se moque des prudes qui condamnent les plaisirs qu’elles n’ont plus. Madame Pernelle sort en giflant Flipote.",
+   "citation": "Tout son fait, croyez-moi, n’est rien qu’hypocrisie."
+  },
+  {
+   "titre": "Acte I, scène 2 — Le portrait d’un homme envoûté",
+   "resume": "Restés seuls, Cléante et Dorine parlent d’Orgon. Selon la suivante, il est bien plus atteint que sa mère. Il s’était conduit en homme sage pendant les troubles et avait servi son prince avec courage ; depuis qu’il connaît Tartuffe, il en est « hébété ». Il l’appelle son frère, l’aime plus que toute sa famille, lui donne la meilleure place à table et les meilleurs morceaux. Tartuffe en profite pour lui prendre de l’argent. Son valet Laurent fait lui aussi la morale et a déchiré un mouchoir trouvé dans un livre de piété.",
+   "citation": "Il l’admire à tous coups, le cite à tout propos"
+  },
+  {
+   "titre": "Acte I, scène 3 — Elmire annonce le retour d’Orgon",
+   "resume": "Scène de transition très brève. Elmire revient de la porte, où elle a dû écouter jusqu’au bout les reproches de sa belle-mère, et dit à Cléante qu’il a eu de la chance d’y échapper. Elle a aperçu son mari, qui ne l’a pas vue, et monte l’attendre à l’étage. Cléante préfère rester en bas pour le saluer rapidement. Molière prépare ainsi l’entrée d’Orgon et éloigne Elmire, dont la santé va être le sujet de la conversation suivante."
+  },
+  {
+   "titre": "Acte I, scène 4 — Damis s’inquiète du mariage de sa sœur",
+   "resume": "Damis demande à Cléante de parler à Orgon du mariage de Mariane. Il soupçonne Tartuffe de s’y opposer et de pousser son père à le retarder. Il a une raison personnelle de s’en soucier : il aime la sœur de Valère, le fiancé de Mariane, et les deux unions sont liées. Dorine l’interrompt parce qu’Orgon entre. Beaucoup d’éditions rattachent ces quelques vers à la scène 3 ; la numérotation de la suite de l’acte est alors décalée d’une unité.",
+   "citation": "J’ai soupçon que Tartuffe à son effet s’oppose"
+  },
+  {
+   "titre": "Acte I, scène 5 — « Le pauvre homme ! » (scène 4 dans d’autres éditions)",
+   "resume": "Orgon rentre de la campagne et demande des nouvelles à Dorine. Elle lui raconte la maladie d’Elmire : fièvre, mal de tête, nuit sans sommeil, saignée. À chaque étape, Orgon demande « Et Tartuffe ? ». La servante décrit alors un homme en pleine santé, qui a mangé deux perdrix et la moitié d’un gigot, dormi au chaud et bu quatre grands coups de vin. Quatre fois Orgon s’attendrit sur lui avec la même exclamation. Dorine sort en annonçant avec ironie qu’elle va dire à Elmire combien son mari s’intéresse à sa guérison.",
+   "citation": "Et fort dévotement il mangea deux perdrix, / Avec une moitié de gigot en hachis."
+  },
+  {
+   "titre": "Acte I, scène 6 — Orgon et Cléante (scène 5 dans d’autres éditions)",
+   "resume": "Cléante dit à Orgon que Dorine s’est moquée de lui. Orgon raconte sa rencontre avec Tartuffe à l’église : soupirs, baisers à la terre, aumônes ostensibles. Il admire même un homme qui se reproche d’avoir tué une puce avec trop de colère. Cléante répond par deux longues tirades : il faut distinguer le masque du visage, les charlatans de la piété et les croyants sincères, qui sont discrets et indulgents. Orgon l’écoute avec ironie. Interrogé sur le mariage promis à Valère, il ne donne que des réponses évasives et s’en va. Cléante craint le pire.",
+   "citation": "Et je verrais mourir frère, enfants, mère et femme, / Que je m’en soucierais autant que de cela."
+  },
+  {
+   "titre": "Acte II, scène 1 — Un père prépare le terrain",
+   "resume": "Orgon fait venir Mariane et vérifie que personne n’écoute dans le petit cabinet voisin. Il la félicite de sa douceur et lui rappelle qu’elle doit d’abord chercher à lui plaire. Mariane se dit prête à obéir. Il lui demande alors ce qu’elle pense de Tartuffe, en l’avertissant de bien peser sa réponse. La jeune fille, prise au piège, déclare qu’elle en dira ce qu’il voudra. L’autorité paternelle s’exerce ici sous une apparence de tendresse.",
+   "citation": "Hélas ! j’en dirai, moi, tout ce que vous voudrez."
+  },
+  {
+   "titre": "Acte II, scène 2 — Dorine contre Orgon",
+   "resume": "Orgon ordonne à Mariane d’aimer Tartuffe et de l’épouser. La jeune fille est stupéfaite. Dorine, entrée sans être vue, prend la parole à sa place : elle feint d’abord de ne pas croire à ce projet, puis en montre les dangers. Un gueux ne convient pas à une riche famille ; un mari détesté pousse sa femme à l’infidélité. Orgon défend la noblesse prétendue de Tartuffe. La suivante l’interrompt sans cesse, il perd patience, essaie de la gifler et la manque. Hors de lui, il sort prendre l’air.",
+   "citation": "Ah ! vous êtes dévot, et vous vous emportez ?"
+  },
+  {
+   "titre": "Acte II, scène 3 — Dorine secoue Mariane",
+   "resume": "Dorine reproche à Mariane son silence. La jeune fille invoque le pouvoir absolu d’un père et avoue qu’elle se tuera si on la force. La suivante se moque de ce recours et change de méthode : par ironie, elle vante les mérites du futur époux, son oreille rouge et son teint fleuri, puis la vie qui attend Mariane dans une petite ville de province. Elle conclut par un verbe inventé pour l’occasion. Mariane désespérée veut partir ; Dorine a pitié d’elle et promet son aide.",
+   "citation": "Non, vous serez, ma foi, tartufiée."
+  },
+  {
+   "titre": "Acte II, scène 4 — Le dépit amoureux de Mariane et Valère",
+   "resume": "Valère vient d’apprendre le projet de mariage. Mariane lui dit qu’elle ne sait que faire et lui demande conseil ; vexé, il lui conseille d’épouser Tartuffe. Chacun, blessé, prétend se passer de l’autre. Valère fait plusieurs fausses sorties, en espérant être rappelé. Dorine court de l’un à l’autre, les ramène par la main et les force à se réconcilier. Elle donne ensuite un plan : Mariane fera semblant d’obéir et trouvera des prétextes pour retarder la noce, pendant que Valère fera agir ses amis. Mariane promet de n’être qu’à lui.",
+   "citation": "Vous vous aimez tous deux plus que vous ne pensez."
+  },
+  {
+   "titre": "Acte III, scène 1 — Damis veut faire un éclat",
+   "resume": "Damis, furieux, veut affronter Tartuffe. Dorine le calme : mieux vaut laisser agir Elmire, qui a de l’influence sur l’imposteur. La suivante soupçonne même celui-ci d’être amoureux d’elle. Elmire l’a fait appeler pour connaître ses intentions au sujet du mariage. Dorine demande à Damis de partir, car l’entretien doit avoir lieu en tête à tête. Le jeune homme refuse et se cache dans un cabinet au fond du théâtre : ce choix va faire échouer le plan d’Elmire.",
+   "citation": "Sur l’esprit de Tartuffe elle a quelque crédit"
+  },
+  {
+   "titre": "Acte III, scène 2 — L’entrée de Tartuffe",
+   "resume": "Tartuffe paraît pour la première fois. Dès qu’il voit Dorine, il parle à son valet Laurent de ses instruments de pénitence et annonce qu’il va porter des aumônes aux prisonniers. Il tend ensuite un mouchoir à la suivante pour qu’elle cache sa poitrine. Dorine réplique qu’il est bien sensible à la tentation, tandis que lui, nu de la tête aux pieds, ne la tenterait pas. Quand elle annonce la visite d’Elmire, il s’adoucit aussitôt : la servante comprend qu’elle avait vu juste.",
+   "citation": "Couvrez ce sein que je ne saurais voir."
+  },
+  {
+   "titre": "Acte III, scène 3 — La déclaration à Elmire",
+   "resume": "Tartuffe accueille Elmire par des vœux pieux, puis se rapproche : il lui serre les doigts, pose la main sur son genou, touche son fichu. Elmire recule et ramène la conversation sur Mariane. Il répond que son bonheur est ailleurs et lui déclare son amour avec les mots de la prière. Elle s’étonne qu’un dévot parle ainsi ; il plaide la faiblesse humaine et lui promet une liaison secrète. Elmire garde son calme : elle ne dira rien à son mari s’il renonce à Mariane et soutient le mariage avec Valère.",
+   "citation": "Ah ! pour être dévot, je n’en suis pas moins homme"
+  },
+  {
+   "titre": "Acte III, scène 4 — Damis sort de sa cachette",
+   "resume": "Damis surgit du cabinet : il a tout entendu et veut tout révéler à son père. Elmire essaie de l’en dissuader. Elle a promis le silence, elle n’aime pas les scandales et pense qu’une femme peut repousser ce genre d’avances sans alerter son mari. Mais Damis tient enfin sa vengeance contre celui qui gouverne Orgon et contrarie ses propres amours. Il refuse de laisser passer l’occasion. Orgon arrive justement.",
+   "citation": "Ce n’est point mon humeur de faire des éclats"
+  },
+  {
+   "titre": "Acte III, scène 5 — L’accusation",
+   "resume": "Damis annonce à Orgon que Tartuffe a déclaré sa passion à Elmire et qu’il cherche à le déshonorer. Il ajoute que sa belle-mère voulait garder le secret, mais que se taire serait offenser son père. Elmire confirme à demi-mot : selon elle, une épouse n’a pas à troubler la tranquillité de son mari pour de vains propos, et il suffit de savoir se défendre. Elle regrette que Damis ne l’ait pas écoutée, puis quitte la scène.",
+   "citation": "Et qu’il suffit, pour nous, de savoir nous défendre."
+  },
+  {
+   "titre": "Acte III, scène 6 — Damis chassé par son père",
+   "resume": "Au lieu de nier, Tartuffe s’accuse de tous les crimes et demande à être chassé. Il ne ment pas : il se dit scélérat, et il l’est. Orgon prend cet aveu pour de l’humilité et se retourne contre son fils. Tartuffe se met à genoux en faveur de Damis ; Orgon s’agenouille à son tour, en larmes. Plus on attaque son protégé, plus il s’attache à lui. Il décide de hâter le mariage, exige que Damis demande pardon, puis, devant son refus, le chasse, le déshérite et le maudit.",
+   "citation": "Oui, mon frère, je suis un méchant, un coupable"
+  },
+  {
+   "titre": "Acte III, scène 7 — La donation",
+   "resume": "Tartuffe joue la victime et propose de quitter la maison pour ramener la paix. Orgon le supplie de rester. Quand l’imposteur parle d’éviter Elmire, Orgon exige au contraire qu’il la voie à toute heure, pour faire enrager le monde. Il fait plus : il veut l’avoir pour gendre et pour unique héritier, et va signer une donation de tous ses biens. Tartuffe accepte en invoquant la volonté du ciel. L’édition suivie ici imprime un vers qui rappelle le Notre Père ; une note signale que les autres éditions en donnent un différent.",
+   "citation": "La volonté du ciel soit faite en toute chose !"
+  },
+  {
+   "titre": "Acte IV, scène 1 — Cléante face à Tartuffe",
+   "resume": "Cléante prévient Tartuffe que toute la ville parle de l’affaire et lui demande, en chrétien, de réconcilier Damis et son père. Tartuffe assure qu’il a pardonné, mais que l’intérêt du ciel lui interdit de vivre avec le jeune homme. Cléante attaque alors la donation : la religion ordonne-t-elle de dépouiller un héritier légitime ? Tartuffe prétend n’accepter ces biens que pour éviter qu’ils tombent en de mauvaises mains. À court d’arguments, il regarde l’heure, trois heures et demie, et se retire pour un devoir pieux.",
+   "citation": "Des intérêts du ciel pourquoi vous chargez-vous ?"
+  },
+  {
+   "titre": "Acte IV, scène 2 — L’appel de Dorine",
+   "resume": "Dorine entre avec Elmire et Mariane et demande à Cléante de se joindre à elles. Orgon a fixé la signature du contrat de mariage au soir même, et la jeune fille est au désespoir. Le père va arriver d’un instant à l’autre : il faut unir toutes les forces, par la persuasion ou par la ruse, pour faire tomber ce projet. En sept vers, la scène rassemble le camp des adversaires de Tartuffe et annonce le stratagème.",
+   "citation": "Et tâchons d’ébranler, de force ou d’industrie, / Ce malheureux dessein qui nous a tous troublés."
+  },
+  {
+   "titre": "Acte IV, scène 3 — Mariane supplie, Elmire propose une preuve",
+   "resume": "Orgon apporte le contrat. Mariane se jette à ses genoux : elle lui abandonne sa part de fortune et demande à entrer au couvent plutôt que d’épouser un homme qu’elle abhorre. Orgon se sent attendri, se reprend et lui répond que ce mariage mortifiera ses sens. Il fait taire Dorine et Cléante. À Elmire, il objecte qu’elle était trop calme pour avoir été vraiment offensée. Elle défend une vertu sans cris, puis lui propose de lui faire voir la vérité. Il accepte le défi. Elle fait appeler Tartuffe.",
+   "citation": "Je veux une vertu qui ne soit point diablesse"
+  },
+  {
+   "titre": "Acte IV, scène 4 — Orgon sous la table",
+   "resume": "Elmire fait approcher une table et ordonne à son mari de se mettre dessous. Orgon trouve la demande étrange, mais il obéit. Elle le prévient : elle va tenir des propos surprenants, qu’il ne devra pas lui reprocher, car elle ne feint que pour faire tomber le masque de l’hypocrite. Elle lui confie aussi le soin de l’arrêter dès qu’il sera convaincu. L’accord est clair : la durée de l’épreuve dépend de lui. Cette précision rendra comique, et cruel, son silence de la scène suivante.",
+   "citation": "Et les choses n’iront que jusqu’où vous voudrez."
+  },
+  {
+   "titre": "Acte IV, scène 5 — Tartuffe piégé par Elmire",
+   "resume": "Elmire fait croire à Tartuffe qu’elle l’aime. Il se méfie de ce changement et réclame des preuves concrètes de cet amour. Elle lui oppose la crainte du ciel ; il répond qu’on trouve avec lui des accommodements et que le péché caché n’en est plus un. Elmire tousse de plus en plus fort, frappe sur la table, mais Orgon ne bouge pas. Elle feint de céder, en des termes qui s’adressent aussi à son mari, et envoie Tartuffe vérifier la galerie. Il se moque alors d’Orgon, un homme facile à mener par le nez.",
+   "citation": "C’est un homme, entre nous, à mener par le nez."
+  },
+  {
+   "titre": "Acte IV, scène 6 — Orgon sort de sa cachette",
+   "resume": "Orgon quitte le dessous de la table, assommé par ce qu’il vient d’entendre. Elmire se venge de son long silence par l’ironie : pourquoi sortir si tôt ? Il devrait attendre d’être tout à fait sûr et ne pas se fier à de simples conjectures. Elle retourne ainsi contre lui les arguments qu’il lui opposait. Orgon déclare que l’enfer n’a rien produit de plus méchant. Elmire le place derrière elle au moment où Tartuffe revient.",
+   "citation": "Voilà, je vous l’avoue, un abominable homme !"
+  },
+  {
+   "titre": "Acte IV, scène 7 — « La maison m’appartient »",
+   "resume": "Tartuffe revient, sûr de son succès, et s’avance les bras ouverts vers Elmire. Elle se retire et il se trouve face à Orgon. Celui-ci lui reproche de vouloir épouser la fille et séduire la femme, puis le met à la porte. Elmire précise que la ruse n’est pas dans son caractère et qu’on l’y a forcée. Tartuffe cesse alors de jouer l’humilité : en vertu de la donation, c’est à Orgon de sortir. Il promet de punir ceux qui l’offensent et de venger le ciel.",
+   "citation": "C’est à vous d’en sortir, vous qui parlez en maître."
+  },
+  {
+   "titre": "Acte IV, scène 8 — La cassette",
+   "resume": "Elmire ne comprend pas la menace de Tartuffe. Orgon, confus, lui avoue la donation, qui est déjà signée. Mais une autre affaire l’inquiète davantage. Il ne s’explique pas et court vérifier si une certaine cassette est encore à l’étage. L’acte se ferme sur cette question. La victoire obtenue grâce à la table se change en danger, et le spectateur attend de savoir ce que contient cet objet jamais mentionné jusque-là.",
+   "citation": "Je vois ma faute aux choses qu’il me dit"
+  },
+  {
+   "titre": "Acte V, scène 1 — Le secret d’Orgon",
+   "resume": "Orgon explique à Cléante ce qui l’affole. La cassette contient les papiers d’Argas, un ami en fuite, dont la vie et les biens dépendent de ce secret. Il l’a remise à Tartuffe, qui l’avait persuadé qu’il pourrait ainsi nier la posséder sans mentir tout à fait. Cléante juge la situation grave. Orgon jure de haïr désormais tous les gens de bien ; son beau-frère lui reproche de passer d’un excès à l’autre et l’invite à distinguer la vertu de ses apparences.",
+   "citation": "Et toujours d’un excès vous vous jetez dans l’autre."
+  },
+  {
+   "titre": "Acte V, scène 2 — Le retour de Damis",
+   "resume": "Damis revient dans la maison dont il avait été chassé. Il a appris que Tartuffe retourne contre Orgon les bienfaits qu’il en a reçus. Le père et le fils se retrouvent sans un reproche. Toujours emporté, le jeune homme veut couper les oreilles du traître, puis l’assommer. Cléante l’arrête : sous le règne présent, la violence ne règle pas les affaires. Cette remarque prépare le dénouement, où la justice du roi remplacera la vengeance privée.",
+   "citation": "Laissez-moi, je lui veux couper les deux oreilles."
+  },
+  {
+   "titre": "Acte V, scène 3 — Madame Pernelle ne veut rien croire",
+   "resume": "Orgon raconte à sa mère la trahison de Tartuffe. Elle refuse de l’admettre : les gens de bien sont toujours enviés, on aura inventé des histoires, il ne faut pas juger sur ce qu’on voit. Orgon s’exaspère de ne pas être cru alors qu’il a tout vu. Dorine souligne l’ironie de la situation : il subit ce qu’il faisait subir aux autres. Cléante et Elmire cherchent comment éviter le pire. Un inconnu se présente à la porte.",
+   "citation": "Je l’ai vu, dis-je, vu, de mes propres yeux vu, / Ce qu’on appelle vu."
+  },
+  {
+   "titre": "Acte V, scène 4 — Monsieur Loyal, huissier",
+   "resume": "Monsieur Loyal se présente avec des manières douces et se dit ami de la famille. Il est huissier et vient de la part de Tartuffe : Orgon doit quitter la maison avec les siens et emporter ses meubles. Il accorde un délai jusqu’au lendemain, mais passera la nuit sur place avec dix hommes. Damis et Dorine le menacent de coups de bâton, Orgon rêve de lui donner un coup de poing, et Cléante abrège l’entretien en prenant le papier. L’huissier parle comme son client, avec le ciel à la bouche.",
+   "citation": "Ce Monsieur Loyal porte un air bien déloyal."
+  },
+  {
+   "titre": "Acte V, scène 5 — Madame Pernelle tombe des nues",
+   "resume": "L’exploit de l’huissier suffit à convaincre Madame Pernelle : elle est stupéfaite. Dorine reprend par ironie les raisonnements d’Orgon : Tartuffe agit par charité, puisqu’il débarrasse son bienfaiteur de richesses qui l’empêcheraient de faire son salut. Orgon la fait taire. Elmire propose de rendre publique l’ingratitude de Tartuffe, dans l’espoir que cette perfidie fasse annuler le contrat. La famille est unie pour la première fois, mais elle n’a aucun moyen sûr de se défendre.",
+   "citation": "Je suis toute ébaubie, et je tombe des nues !"
+  },
+  {
+   "titre": "Acte V, scène 6 — Valère offre la fuite",
+   "resume": "Valère apporte une nouvelle plus grave encore. Un ami bien informé l’a averti que Tartuffe a remis la cassette au prince une heure plus tôt et accusé Orgon de garder les secrets d’un criminel d’État. Un ordre d’arrestation est donné, et Tartuffe accompagne lui-même l’officier. Le jeune homme, à qui Orgon refusait sa fille, met à sa disposition son carrosse et mille louis et veut l’accompagner dans sa fuite. Orgon le remercie et s’apprête à partir.",
+   "citation": "L’homme est, je vous l’avoue, un méchant animal !"
+  },
+  {
+   "titre": "Acte V, scène 7 — L’Exempt arrête Tartuffe",
+   "resume": "Tartuffe arrive avec un Exempt et annonce à Orgon qu’il est prisonnier. Il justifie son ingratitude par son devoir envers le prince. Cléante lui demande pourquoi il a attendu d’être chassé pour dénoncer son hôte. Agacé, Tartuffe presse l’officier d’agir : celui-ci l’arrête, lui. L’Exempt explique que le prince a reconnu un fourbe célèbre, connu sous un autre nom, et l’a laissé aller jusqu’au bout de son audace. Le contrat est annulé, les papiers sont rendus, et la faute d’Orgon est pardonnée parce qu’il a autrefois défendu les droits du roi.",
+   "citation": "Nous vivons sous un prince ennemi de la fraude"
+  },
+  {
+   "titre": "Acte V, scène 8 — Le pardon et le mariage",
+   "resume": "Orgon commence à insulter Tartuffe que l’on emmène ; Cléante l’en empêche. Il faut laisser un misérable à son sort et souhaiter plutôt qu’il se corrige. Il invite son beau-frère à aller remercier le roi à genoux. Orgon accepte ce conseil, pour la première fois de la pièce. Il annonce ensuite qu’un doux mariage récompensera l’amour sincère de Valère. La comédie se termine selon l’usage, par une union, après être passée tout près de la catastrophe.",
+   "citation": "Et par un doux hymen couronner en Valère / La flamme d’un amant généreux et sincère."
+  }
+ ],
+ "personnages_intro": "La maison d’Orgon est partagée en deux camps : Orgon et sa mère défendent Tartuffe, tous les autres le combattent. La liste de Molière compte douze personnages ; il faut y ajouter Laurent, le valet de Tartuffe.",
+ "personnages": [
+  {
+   "nom": "Tartuffe",
+   "role": "faux dévot recueilli par Orgon",
+   "description": "Tartuffe est arrivé pauvre, sans souliers, et s’est fait remarquer d’Orgon à l’église par ses soupirs et ses génuflexions. Le portrait qu’en fait Dorine contredit son personnage de pénitent : il est gros, il a le teint frais, il mange et dort bien. Il n’entre en scène qu’à l’acte III. Il convoite trois choses : la fille d’Orgon, sa fortune et sa femme. Son arme est le langage religieux, qu’il plie à tous les usages : séduire Elmire, justifier la donation, chasser Damis. Il est habile, puisqu’il se sauve de l’accusation en s’accusant lui-même. Son point faible est le désir qu’il a d’Elmire : c’est par là qu’elle le démasque. Une fois découvert, il menace, puis dénonce son bienfaiteur. L’Exempt révèle qu’il était un escroc déjà connu sous un autre nom. Du début à la fin, il ne quitte jamais son masque : aucun monologue ne le montre seul avec lui-même.",
+   "citation": "Et ce n’est pas pécher que pécher en silence.",
+   "citation_source": "acte IV, scène 5"
+  },
+  {
+   "nom": "Orgon",
+   "role": "maître de maison, mari d’Elmire, père de Damis et de Mariane",
+   "description": "Orgon est un riche bourgeois de Paris qui a bien servi le roi pendant les troubles. Sa rencontre avec Tartuffe l’a changé : il n’aime plus que lui et se vante de pouvoir regarder mourir les siens sans chagrin. Molière jouait ce rôle, qui est le plus comique de la pièce. Orgon n’est pas un hypocrite : il croit sincèrement ce qu’il dit. Mais la dévotion lui sert aussi à commander. Il impose un mari à sa fille, chasse son fils et répète qu’il est le maître, alors qu’un autre décide pour lui. Il ne se rend qu’à l’évidence, après avoir tout entendu sous la table. Il passe alors à l’excès inverse et veut haïr tous les gens de bien. À la dernière scène, il accepte enfin un conseil de Cléante et tient sa promesse envers Valère.",
+   "citation": "Faire enrager le monde est ma plus grande joie",
+   "citation_source": "acte III, scène 7"
+  },
+  {
+   "nom": "Elmire",
+   "role": "seconde femme d’Orgon, belle-mère de Damis et de Mariane",
+   "description": "Elmire aime les visites et la toilette, ce que sa belle-mère lui reproche, mais elle est fidèle et maîtresse d’elle-même. Quand Tartuffe lui déclare son amour, elle ne crie pas : elle négocie son silence contre le mariage de Mariane et de Valère. Elle pense qu’une femme peut refuser sans scandale. Orgon prend ce calme pour une preuve de mensonge. Elle invente donc le stratagème de la table, à l’acte IV, et joue devant Tartuffe un rôle qui lui déplaît. Elle est la seule à vaincre l’hypocrite sur son terrain, celui de la comédie : elle feint à son tour, mais pour faire paraître la vérité. Son ironie est redoutable, surtout quand elle demande à son mari de retourner sous le tapis.",
+   "citation": "Je veux une vertu qui ne soit point diablesse",
+   "citation_source": "acte IV, scène 3"
+  },
+  {
+   "nom": "Dorine",
+   "role": "suivante de Mariane",
+   "description": "Dorine est une servante au parler franc, que Madame Pernelle juge trop forte en gueule. Elle voit clair avant tout le monde : dès la première scène, elle traite Tartuffe d’hypocrite et devine qu’il est jaloux d’Elmire. Elle dit à Orgon ce que Mariane n’ose pas dire, l’interrompt et le pousse à bout. Son arme est l’ironie : elle vante Tartuffe pour faire réagir la jeune fille, elle félicite Orgon de s’être soucié de la santé de sa femme. Elle réconcilie aussi les amoureux et met au point le plan qui doit retarder le mariage. Elle n’a aucun pouvoir dans la maison et c’est pourtant elle qui mène l’acte II. Elle rappelle à Orgon trompé, puis non cru par sa mère, la justice de ce retour des choses.",
+   "citation": "Que d’affectation et de forfanterie !",
+   "citation_source": "acte III, scène 2"
+  },
+  {
+   "nom": "Cléante",
+   "role": "beau-frère d’Orgon, frère d’Elmire",
+   "description": "Cléante est l’homme qui raisonne. À l’acte I, il explique à Orgon qu’il y a de faux dévots comme il y a de faux braves, et qu’on reconnaît les vrais à leur discrétion et à leur indulgence. À l’acte IV, il met Tartuffe face à ses contradictions et l’oblige à fuir la discussion. À l’acte V, il empêche Damis de recourir à la violence, puis Orgon d’insulter un vaincu. Il défend toujours la mesure. Ses arguments sont justes, mais ils ne convainquent personne avant la dernière scène : la raison seule ne guérit pas un homme aveuglé. Molière a besoin de lui pour montrer que la pièce attaque l’hypocrisie et non la foi.",
+   "citation": "Les hommes, la plupart, sont étrangement faits ; / Dans la juste nature on ne les voit jamais",
+   "citation_source": "acte I, scène 6"
+  },
+  {
+   "nom": "Mme Pernelle",
+   "role": "mère d’Orgon",
+   "description": "Madame Pernelle ouvre la pièce en claquant la porte. Dévote et autoritaire, elle regrette le temps de la première femme d’Orgon et condamne les visites, les bals et les conversations. Elle admire Tartuffe sans réserve. Son rôle est encadré de deux scènes qui se répondent : à l’acte I elle accuse tout le monde, à l’acte V elle est la dernière à défendre l’imposteur, contre son propre fils qui a tout vu. Elle fait comprendre d’où vient l’entêtement d’Orgon. Il faut l’arrivée de l’huissier pour qu’elle ouvre les yeux.",
+   "citation": "La vertu dans le monde est toujours poursuivie",
+   "citation_source": "acte V, scène 3"
+  },
+  {
+   "nom": "Mariane",
+   "role": "fille d’Orgon, amoureuse de Valère",
+   "description": "Mariane est douce, timide et obéissante. Quand son père lui impose Tartuffe, elle reste presque muette et Dorine doit parler pour elle. Elle aime Valère, mais n’ose ni résister à Orgon ni avouer clairement au jeune homme sa détresse, d’où leur brouille de l’acte II. Elle gagne en force à l’acte IV : à genoux, elle supplie son père avec éloquence et préfère le couvent à un mari qu’elle abhorre. À travers elle, Molière montre ce que devient une jeune fille dans une famille où le père peut disposer de sa personne.",
+   "citation": "Mais je ne serai point à d’autre qu’à Valère.",
+   "citation_source": "acte II, scène 4"
+  },
+  {
+   "nom": "Valère",
+   "role": "jeune homme aimé de Mariane",
+   "description": "Valère a reçu d’Orgon la promesse d’épouser Mariane, puis la voit retirée sans explication. Orgon le soupçonne d’être joueur et un peu libertin, parce qu’il ne se montre pas à l’église. À l’acte II, il est susceptible et comique, avec ses fausses sorties. À l’acte V, il se montre généreux : il avertit celui qui l’a trahi, lui offre mille louis, son carrosse et sa compagnie. Le contraste avec Tartuffe est net : l’homme suspecté de peu de religion secourt son prochain, le dévot le livre. Il épousera Mariane.",
+   "citation": "Ma plus grande espérance, à vrai dire, est en vous.",
+   "citation_source": "acte II, scène 4"
+  },
+  {
+   "nom": "Damis",
+   "role": "fils d’Orgon",
+   "description": "Damis est jeune, franc et colérique. Il déteste Tartuffe, qui surveille la maison et gêne aussi son projet d’épouser la sœur de Valère. À l’acte III, il se cache pour écouter l’entretien avec Elmire et révèle tout à son père. Cette vérité dite trop vite se retourne contre lui : il est chassé, déshérité et maudit. Il revient à l’acte V pour soutenir Orgon, sans rancune, mais toujours prêt à frapper. Son emportement fait ressortir la patience d’Elmire et la prudence de Cléante.",
+   "citation": "Il faudra que j’en vienne à quelque grand éclat.",
+   "citation_source": "acte I, scène 1"
+  },
+  {
+   "nom": "Monsieur Loyal",
+   "role": "huissier (sergent) envoyé par Tartuffe",
+   "description": "Monsieur Loyal n’apparaît que dans une scène, la quatrième de l’acte V. Né en Normandie, huissier depuis quarante ans, il vient sommer Orgon de quitter sa maison. Son nom est ironique, et Dorine le remarque aussitôt. Il ressemble à son client : il parle avec douceur, invoque le ciel, prétend rendre service en étant sans pitié. Il annonce une expulsion comme une faveur. Avec lui, Molière étend sa satire : l’hypocrisie a des complices dans le monde de la justice.",
+   "citation": "Je m’appelle Loyal, natif de Normandie",
+   "citation_source": "acte V, scène 4"
+  },
+  {
+   "nom": "L’Exempt",
+   "role": "officier du prince",
+   "description": "L’Exempt est l’officier chargé de procéder à l’arrestation. Il accompagne Tartuffe à l’acte V, scène 7, et reste d’abord silencieux, ce qui laisse croire qu’il vient prendre Orgon. Il parle ensuite au nom du prince, dans une longue tirade qui renverse la situation : il arrête le dénonciateur, rend les papiers et annonce le pardon. Il n’a ni nom ni caractère propre, car il est la voix du pouvoir royal. Par lui, un personnage absent de la scène, le roi, dénoue l’intrigue.",
+   "citation": "Un prince dont les yeux se font jour dans les cœurs",
+   "citation_source": "acte V, scène 7"
+  },
+  {
+   "nom": "Flipote",
+   "role": "servante de Madame Pernelle",
+   "description": "Flipote accompagne Madame Pernelle dans la première scène et ne prononce pas un mot. Elle est pourtant la première personne nommée de la pièce, puisque sa maîtresse l’appelle dès le premier vers. À la fin de la scène, elle reçoit un soufflet sans avoir rien fait. Ce geste de farce fait rire, et il dit beaucoup : la vieille dame qui donne des leçons de piété à toute la famille manque de charité envers sa domestique.",
+   "citation": "Allons, Flipote, allons ; que d’eux je me délivre.",
+   "citation_source": "acte I, scène 1, Madame Pernelle"
+  },
+  {
+   "nom": "Laurent",
+   "role": "valet de Tartuffe",
+   "description": "Laurent ne figure pas dans la liste des personnages, mais il est cité plusieurs fois. Il imite son maître en tout : il a renseigné Orgon sur la pauvreté de Tartuffe, il sermonne les femmes de la maison, jette leurs rubans et leur rouge. C’est à lui que s’adressent les premiers mots de Tartuffe, à l’acte III, scène 2, au sujet de la haire et de la discipline. Il ne répond pas : l’ordre est destiné à Dorine, qui écoute. Le valet sert d’accessoire à la comédie de la piété.",
+   "citation": "Laurent, serrez ma haire avec ma discipline",
+   "citation_source": "acte III, scène 2, Tartuffe"
+  }
+ ],
+ "analyse_intro": "Tartuffe pose une question simple : comment reconnaître un homme sincère d’un homme qui joue la sincérité ? Les réponses ci-dessous partent toutes de scènes précises.",
+ "themes": [
+  {
+   "titre": "Comment Molière dénonce-t-il l’hypocrisie religieuse ?",
+   "texte": [
+    "En grec ancien, le mot dont vient hypocrite désignait l’acteur, et Tartuffe se comporte comme tel. Il a un costume et des accessoires, la haire et la discipline, un partenaire muet, Laurent, et un public choisi. À l’église, il se plaçait en face d’Orgon ; chez lui, il ne parle de pénitence qu’au moment où il aperçoit Dorine. Molière donne au spectateur les moyens de voir le jeu : le corps dément le discours. Celui qui prêche le jeûne mange deux perdrix et une moitié de gigot (I, 5).",
+    "Le langage est le second outil du faux dévot. Il emploie les mots de la prière pour parler d’amour : il attend d’Elmire sa béatitude et lui promet une dévotion sans pareille (III, 3). À l’acte IV, scène 5, il va plus loin et explique qu’une bonne intention rectifie une mauvaise action. Une note de l’édition rapproche ces vers de la septième Provinciale, où Pascal attaque cette façon d’excuser les fautes.",
+    "L’hypocrisie est dangereuse parce qu’elle prend pour bouclier ce que tout le monde respecte. Cléante le dit : ces gens se servent d’armes sacrées contre leurs victimes. Attaquer Tartuffe, c’est risquer de passer pour impie. Orgon traite d’ailleurs son beau-frère de libertin. Dans sa préface, Molière défend la comédie par son utilité : on accepte d’être méchant, on n’accepte pas d’être ridicule."
+   ],
+   "citations": [
+    "Font de dévotion métier et marchandise",
+    "Le ciel défend, de vrai, certains contentements ; / Mais on trouve avec lui des accommodements."
+   ]
+  },
+  {
+   "titre": "Pourquoi Tartuffe n’entre-t-il en scène qu’à l’acte III ?",
+   "texte": [
+    "Pendant deux actes, on ne parle que de lui sans le voir. Molière s’en explique dans la préface : « J’ai employé pour cela deux actes entiers à préparer la venue de mon scélérat. » Il voulait que le public sache dès le début à qui il avait affaire, sans confondre un instant l’hypocrite avec un vrai croyant. Les portraits se contredisent : un saint pour Orgon et sa mère, un parasite pour Dorine et Damis. Les faits rapportés tranchent en faveur des seconds.",
+    "Cette attente a un second effet : elle montre l’emprise de Tartuffe avant de montrer l’homme. Il n’a pas besoin d’être là pour décider du mariage, des visites et de l’humeur d’Orgon. Le retard excite aussi la curiosité. Quand il paraît enfin (III, 2), ses premiers mots sont un ordre à son valet, lancé pour être entendu de Dorine : « Laurent, serrez ma haire avec ma discipline ». Le spectateur, averti, rit aussitôt de cette mise en scène.",
+    "La suite de la scène confirme le portrait. Tartuffe tend un mouchoir à la suivante et lui demande de couvrir sa poitrine. En dénonçant la tentation, il avoue qu’il la ressent. Dorine le lui fait remarquer avec une franchise qui le met en fuite, jusqu’à ce qu’elle prononce le nom de sa maîtresse. Une courte scène suffit : l’homme est tel qu’on l’avait décrit."
+   ],
+   "citations": [
+    "Couvrez ce sein que je ne saurais voir. / Par de pareils objets les âmes sont blessées",
+    "Vous êtes donc bien tendre à la tentation"
+   ]
+  },
+  {
+   "titre": "Pourquoi Orgon se laisse-t-il tromper par Tartuffe ?",
+   "texte": [
+    "Orgon n’est pas un imbécile : Dorine rappelle qu’il passait pour un homme sage et courageux. Il a été conquis par des signes extérieurs, les soupirs à l’église, l’eau bénite offerte à la porte, les aumônes redonnées aux pauvres sous ses yeux. Il croit ce qu’il voit et ne se demande jamais pour qui ces gestes sont faits. Quand il essaie de décrire Tartuffe, il ne trouve pas ses mots : « C’est un homme… qui… ah !… un homme… un homme enfin. » Son admiration est vide.",
+    "Cette soumission lui apporte pourtant quelque chose. Au nom du ciel, Orgon peut tout exiger. Il impose un gendre, chasse un fils, fait taire une épouse. À l’acte III, scène 6, il crie qu’il veut être obéi et qu’il est le maître ; à la scène suivante, il avoue que faire enrager le monde est sa plus grande joie. La dévotion devient le masque d’une tyrannie domestique. Orgon est à la fois la victime de Tartuffe et le tyran des siens.",
+    "Aucun raisonnement ne le détrompe. Cléante échoue, Damis échoue, Mariane l’émeut à peine. Elmire comprend qu’il faut lui faire entendre la vérité de ses propres oreilles. Même alors, il attend, sous la table, que son amour-propre soit touché : il ne sort qu’après avoir entendu Tartuffe se moquer de lui. Sa mère, à l’acte V, lui rejoue la même surdité."
+   ],
+   "citations": [
+    "Il m’enseigne à n’avoir affection pour rien ; / De toutes amitiés il détache mon âme",
+    "Non ; on est aisément dupé par ce qu’on aime, / Et l’amour-propre engage à se tromper soi-même."
+   ]
+  },
+  {
+   "titre": "Molière attaque-t-il la religion dans Tartuffe ?",
+   "texte": [
+    "C’est ce que ses ennemis ont prétendu, et Molière leur a répondu dans la préface et dans les placets adressés au roi. Sa thèse est constante : il vise les faux dévots, qu’il appelle « ces faux-monnayeurs en dévotion », et non les croyants. Dans la pièce, Cléante porte cette distinction. À l’acte I, scène 6, il compare l’hypocrisie à un masque et à une fausse monnaie. Il cite aussi en exemple des hommes pieux et discrets, qui corrigent les autres par leur conduite et non par des sermons.",
+    "Cette défense a ses limites, et c’est ce qui rend la question intéressante. Tartuffe parle si bien le langage de la foi que le spectateur peut finir par se méfier de ce langage lui-même. Orgon, lui, est un croyant sincère, et il devient inhumain. La notice de l’édition résume bien le débat : elle pense que Molière voulait seulement flétrir un vice, mais qu’il a fourni des armes contre des croyants sincères.",
+    "La morale de la pièce est donc une morale de la mesure. Quand Orgon, détrompé, jure de haïr tous les gens de bien, Cléante lui reproche de passer d’un excès à l’autre (V, 1). Il lui demande de séparer la vertu de ses apparences et de ne pas accorder trop vite son estime. S’il faut se tromper, ajoute-t-il, mieux vaut trop de confiance que trop de mépris. Le jugement et l’indulgence valent mieux que l’enthousiasme et la haine."
+   ],
+   "citations": [
+    "Hé quoi ! vous ne ferez nulle distinction / Entre l’hypocrisie et la dévotion ?",
+    "Démêlez la vertu d’avec ses apparences, / Ne hasardez jamais votre estime trop tôt"
+   ]
+  },
+  {
+   "titre": "Qu’est-ce qui fait rire dans Tartuffe ?",
+   "texte": [
+    "Le sujet est grave : une famille manque d’être ruinée. Molière en fait pourtant une comédie, d’abord par les répétitions. À l’acte I, scène 5, Orgon répond à chaque détail de la maladie d’Elmire par la même question, puis la même exclamation. Ce mécanisme montre un homme réduit à une idée fixe. L’effet revient au dernier acte, quand Dorine, devant Orgon ruiné, lui renvoie son exclamation : « Le pauvre homme ! »",
+    "Le comique de gestes vient de la farce. Flipote reçoit une gifle dès la première scène ; Orgon vise Dorine et la manque (II, 2) ; il se jette à genoux en face de Tartuffe agenouillé (III, 6) ; il se cache sous une table (IV, 4). Le comique de situation tient souvent à un personnage caché ou mal informé : Damis dans le cabinet, Orgon sous le tapis, Tartuffe qui presse l’officier venu l’arrêter.",
+    "Il y a enfin le comique de mots. Dorine invente le verbe qui dit le mariage avec Tartuffe et joue sur le nom de Monsieur Loyal. Elmire, quand elle tousse, tient un double discours que son interlocuteur ne comprend pas. Ce rire n’efface pas la menace. À la fin de l’acte IV, quand Tartuffe déclare que la maison est à lui, il s’arrête net : la comédie touche au drame."
+   ],
+   "citations": [
+    "Je l’ai vu, dis-je, vu, de mes propres yeux vu",
+    "Quoi ! vous sortez si tôt ? Vous vous moquez des gens."
+   ]
+  },
+  {
+   "titre": "Quel rôle les femmes tiennent-elles face à Orgon et à Tartuffe ?",
+   "texte": [
+    "Dans la maison d’Orgon, le père a tous les droits. Mariane le reconnaît : devant une autorité si grande, elle n’a jamais eu la force de rien dire. Elle risque un mariage forcé avec un homme qu’elle déteste. Molière fait entendre contre cet abus deux voix différentes. Dorine attaque de front et soutient qu’un père est responsable des fautes d’une fille mal mariée. Mariane, à l’acte IV, plaide avec des larmes et demande le couvent comme un refuge.",
+    "Elmire choisit une troisième voie : la ruse. Elle n’a pas le pouvoir de renvoyer Tartuffe et son mari ne la croit pas. Elle utilise ce qu’elle a, son esprit et le désir de l’hypocrite. À ceux qui attendent d’une femme honnête des cris, elle répond qu’une froideur discrète suffit à décourager un homme. Elle se moque des prudes toujours en guerre.",
+    "Les hommes raisonnables ou courageux, Cléante et Damis, échouent. Ce sont une servante et une épouse qui voient juste et qui agissent. Leur victoire reste incomplète, car la donation est déjà signée. La loi appartient aux hommes, et c’est un autre homme, le roi, qui devra la corriger."
+   ],
+   "citations": [
+    "Et qui donne à sa fille un homme qu’elle hait, / Est responsable au ciel des fautes qu’elle fait.",
+    "Et crois que d’un refus la discrète froideur / N’en est pas moins puissante à rebuter un cœur."
+   ]
+  },
+  {
+   "titre": "Pourquoi le roi intervient-il au dénouement de Tartuffe ?",
+   "texte": [
+    "À l’acte V, Tartuffe a gagné. Il possède la maison, il a livré la cassette, il vient faire arrêter Orgon. La famille n’a plus de recours, puisque le contrat est en règle et que la faute politique est réelle. Seul un pouvoir supérieur à la loi peut la sauver. L’Exempt annonce que le prince a percé le fourbe à jour, casse la donation et pardonne à Orgon. Ce secours venu de l’extérieur est un deus ex machina, une intervention qui dénoue d’un coup une situation bloquée ; la note de Sainte-Beuve, dans l’édition, emploie l’expression.",
+    "Molière l’avait pourtant préparé. Dès l’acte I, scène 2, Dorine rappelle qu’Orgon a servi son prince pendant les troubles. L’Exempt présente le pardon comme la récompense de cette fidélité. À l’acte V, scène 2, Cléante dit déjà que l’on vit sous un règne où la violence n’arrange rien.",
+    "Ce dénouement est aussi un remerciement. Louis XIV avait fini par autoriser la pièce, après des années d’interdiction. L’éloge d’un prince que les imposteurs ne trompent pas est un compliment et une leçon : le bon roi est celui qui sait faire la différence que Cléante demandait à Orgon. Reste une inquiétude. Sans ce miracle, l’hypocrite l’emportait."
+   ],
+   "citations": [
+    "Nous vivons sous un prince ennemi de la fraude",
+    "D’une bonne action verser la récompense"
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "texte": "Et c’est tout justement la cour du roi Pétaud.",
+   "chapitre": "Acte I, scène 1, Madame Pernelle",
+   "contexte": "Madame Pernelle résume ce qu’elle pense de la maison de son fils : un lieu où chacun commande et où personne n’obéit. Le roi Pétaud est une figure proverbiale du désordre. La formule est comique, car elle décrit bien une famille en crise, mais se trompe de coupable : le trouble vient de Tartuffe."
+  },
+  {
+   "texte": "Tout son fait, croyez-moi, n’est rien qu’hypocrisie.",
+   "chapitre": "Acte I, scène 1, Dorine",
+   "contexte": "Dorine répond à Madame Pernelle, qui prend Tartuffe pour un saint. Le mot essentiel de la pièce est prononcé dès la première scène, par une servante. Le spectateur sait donc à quoi s’en tenir deux actes avant de voir le personnage."
+  },
+  {
+   "texte": "Le pauvre homme !",
+   "chapitre": "Acte I, scène 5, Orgon",
+   "contexte": "Orgon s’exclame ainsi quatre fois, chaque fois que Dorine lui apprend que Tartuffe a bien mangé, bien bu ou bien dormi pendant qu’Elmire était malade. L’adjectif est absurde pour un homme en si bonne santé. La répétition fait rire et révèle une idée fixe."
+  },
+  {
+   "texte": "C’est un homme… qui… ah !… un homme… un homme enfin.",
+   "chapitre": "Acte I, scène 6, Orgon",
+   "contexte": "Orgon veut expliquer à Cléante les qualités de Tartuffe et n’y parvient pas. Les points de suspension et la répétition du même nom montrent une admiration sans contenu. Orgon est ébloui, mais il est incapable de dire par quoi."
+  },
+  {
+   "texte": "C’est être libertin que d’avoir de bons yeux",
+   "chapitre": "Acte I, scène 6, Cléante",
+   "contexte": "Orgon vient d’accuser Cléante de libertinage, c’est-à-dire de libre pensée. Son beau-frère répond que les faux dévots traitent d’impie quiconque les voit tels qu’ils sont. La phrase résume le procédé dont Molière lui-même se plaint dans sa préface."
+  },
+  {
+   "texte": "Et rendre même honneur au masque qu’au visage",
+   "chapitre": "Acte I, scène 6, Cléante",
+   "contexte": "Cléante reproche à Orgon de confondre l’hypocrisie et la dévotion. L’image du masque, empruntée au théâtre, revient à l’acte IV quand Elmire promet de faire tomber celui de Tartuffe. Elle dit le sujet de la pièce : l’écart entre ce qu’on montre et ce qu’on est."
+  },
+  {
+   "texte": "Que ces francs charlatans, que ces dévots de place",
+   "chapitre": "Acte I, scène 6, Cléante",
+   "contexte": "Dans sa grande tirade, Cléante attaque ceux qui affichent leur piété pour en tirer profit. Les dévots de place sont comparés aux valets qui attendaient sur les places publiques qu’on les engage : leur foi est à louer. Le mot charlatans les range parmi les vendeurs de faux remèdes."
+  },
+  {
+   "texte": "Non, vous serez, ma foi, tartufiée.",
+   "chapitre": "Acte II, scène 3, Dorine",
+   "contexte": "Mariane supplie Dorine de l’aider ; la servante feint de l’abandonner à son sort. Elle fabrique un verbe à partir du nom de Tartuffe, comme si l’épouser était une maladie. Le mot est drôle et il vise juste : la jeune fille perdrait jusqu’à son identité."
+  },
+  {
+   "texte": "Laurent, serrez ma haire avec ma discipline",
+   "chapitre": "Acte III, scène 2, Tartuffe",
+   "contexte": "Ce sont les premiers mots de Tartuffe. La haire est une chemise de crin et la discipline un fouet, deux instruments de pénitence. Un vrai pénitent les cacherait ; lui les nomme à voix haute dès qu’il aperçoit Dorine. L’hypocrite se trahit en voulant se montrer."
+  },
+  {
+   "texte": "Couvrez ce sein que je ne saurais voir.",
+   "chapitre": "Acte III, scène 2, Tartuffe",
+   "contexte": "Tartuffe tend un mouchoir à Dorine. Il se donne l’air d’un homme pudique, mais son regard s’est porté sur ce qu’il condamne. La servante lui répond que la chair fait sur lui grande impression. Le vers est devenu l’exemple même de la fausse pudeur."
+  },
+  {
+   "texte": "Ah ! pour être dévot, je n’en suis pas moins homme",
+   "chapitre": "Acte III, scène 3, Tartuffe",
+   "contexte": "Elmire s’étonne qu’un dévot lui déclare son amour. Tartuffe s’excuse par la faiblesse humaine : être pieux n’empêche pas de désirer. L’argument serait recevable chez un homme sincère. Ici, il sert à demander une faveur coupable en gardant sa réputation."
+  },
+  {
+   "texte": "De l’amour sans scandale, et du plaisir sans peur.",
+   "chapitre": "Acte III, scène 3, Tartuffe",
+   "contexte": "Tartuffe conclut sa seconde tirade à Elmire par une offre. À la différence des galants de cour, qui se vantent, un homme comme lui sait se taire. Le vers, construit en deux moitiés égales, ressemble à un slogan : la réputation du dévot garantit le secret de la faute."
+  },
+  {
+   "texte": "Je tâte votre habit : l’étoffe en est moelleuse.",
+   "chapitre": "Acte III, scène 3, Tartuffe",
+   "contexte": "Elmire demande à Tartuffe ce que fait sa main sur son genou. Il trouve une excuse ridicule, l’intérêt pour un tissu. Le geste dit le contraire des paroles pieuses qui précèdent. Molière fait passer la vérité par le corps, avant l’aveu en vers."
+  },
+  {
+   "texte": "La volonté du ciel soit faite en toute chose !",
+   "chapitre": "Acte III, scène 7, Tartuffe",
+   "contexte": "Orgon vient d’offrir sa fille et tous ses biens. Tartuffe accepte par une formule qui rappelle le Notre Père. Il ne remercie pas, il se soumet : son enrichissement devient un acte d’obéissance. C’est le sommet de son pouvoir sur Orgon."
+  },
+  {
+   "texte": "Le ciel défend, de vrai, certains contentements ; / Mais on trouve avec lui des accommodements.",
+   "chapitre": "Acte IV, scène 5, Tartuffe",
+   "contexte": "Elmire feint de craindre le péché. Tartuffe la rassure comme on négocie un contrat. L’édition reproduit une note de Molière qui rappelle que c’est un scélérat qui parle : l’auteur craignait qu’on lui attribue cette morale. Orgon, sous la table, entend tout."
+  },
+  {
+   "texte": "Et ce n’est pas pécher que pécher en silence.",
+   "chapitre": "Acte IV, scène 5, Tartuffe",
+   "contexte": "C’est la conclusion du raisonnement de Tartuffe à Elmire : la faute n’existe que si on la voit. La répétition du verbe pécher rend le paradoxe évident. Pour l’hypocrite, seule compte l’opinion des autres, et Dieu, qui voit tout, est oublié."
+  },
+  {
+   "texte": "C’est un homme, entre nous, à mener par le nez.",
+   "chapitre": "Acte IV, scène 5, Tartuffe",
+   "contexte": "Elmire demande à Tartuffe de vérifier que son mari n’est pas dans la galerie. Il répond avec mépris qu’Orgon n’est pas à craindre. Or Orgon l’écoute sous la table. Cette insulte, plus que la cour faite à sa femme, semble achever de le détromper."
+  },
+  {
+   "texte": "C’est à vous d’en sortir, vous qui parlez en maître.",
+   "chapitre": "Acte IV, scène 7, Tartuffe",
+   "contexte": "Orgon ordonne à Tartuffe de quitter la maison. Celui-ci renverse la situation : grâce à la donation, il est chez lui. Le ton doux disparaît. Orgon, qui répétait qu’il était le maître, découvre qu’il a lui-même donné ce titre à son ennemi."
+  },
+  {
+   "texte": "Je suis toute ébaubie, et je tombe des nues !",
+   "chapitre": "Acte V, scène 5, Madame Pernelle",
+   "contexte": "Après la visite de l’huissier, Madame Pernelle comprend enfin qui est Tartuffe. Les deux expressions familières disent la même stupeur. Elle qui avait réponse à tout depuis la première scène n’a plus rien à enseigner à personne."
+  },
+  {
+   "texte": "Nous vivons sous un prince ennemi de la fraude",
+   "chapitre": "Acte V, scène 7, l’Exempt",
+   "contexte": "L’Exempt vient d’arrêter Tartuffe et rassure Orgon. Il commence l’éloge du prince, que les imposteurs ne peuvent tromper. Le vers donne la clé du dénouement : le roi possède la clairvoyance qui a manqué à Orgon. C’est aussi un hommage de Molière à Louis XIV."
+  }
+ ],
+ "explications": [
+  {
+   "slug": "acte-1-scene-1",
+   "titre": "Acte I, scène 1 : une exposition en pleine dispute",
+   "extrait": "MADAME PERNELLE\nAllons, Flipote, allons ; que d’eux je me délivre.\nELMIRE\nVous marchez d’un tel pas, qu’on a peine à vous suivre.\nMADAME PERNELLE\nLaissez, ma bru, laissez ; ne venez pas plus loin ;\nCe sont toutes façons dont je n’ai pas besoin.\nELMIRE\nDe ce que l’on vous doit envers vous on s’acquitte.\nMais, ma mère, d’où vient que vous sortez si vite ?\nMADAME PERNELLE\nC’est que je ne puis voir tout ce ménage-ci,\nEt que de me complaire on ne prend nul souci.\nOui, je sors de chez vous fort mal édifiée :\nDans toutes mes leçons j’y suis contrariée ;\nOn n’y respecte rien, chacun y parle haut,\nEt c’est tout justement la cour du roi Pétaud. […]\nDAMIS\nVotre Monsieur Tartuffe est bien heureux, sans doute…\nMADAME PERNELLE\nC’est un homme de bien qu’il faut que l’on écoute ;\nEt je ne puis souffrir sans me mettre en courroux,\nDe le voir querellé par un fou comme vous.\nDAMIS\nQuoi ! je souffrirai, moi, qu’un cagot de critique\nVienne usurper céans un pouvoir tyrannique ;\nEt que nous ne puissions à rien nous divertir,\nSi ce beau monsieur-là n’y daigne consentir ?\nDORINE\nS’il le faut écouter, et croire à ses maximes,\nOn ne peut faire rien, qu’on ne fasse des crimes ;\nCar il contrôle tout, ce critique zélé.\nMADAME PERNELLE\nEt tout ce qu’il contrôle est fort bien contrôlé.\nC’est au chemin du ciel qu’il prétend vous conduire :\nEt mon fils à l’aimer vous devrait tous induire. […]\nDORINE\nCertes, c’est une chose aussi qui scandalise\nDe voir qu’un inconnu céans s’impatronise ;\nQu’un gueux, qui, quand il vint, n’avait pas de souliers,\nEt dont l’habit entier valait bien six deniers,\nEn vienne jusque-là que de se méconnaître,\nDe contrarier tout, et de faire le maître.\nMADAME PERNELLE\nEh ! merci de ma vie, il en irait bien mieux\nSi tout se gouvernait par ses ordres pieux.\nDORINE\nIl passe pour un saint dans votre fantaisie :\nTout son fait, croyez-moi, n’est rien qu’hypocrisie.",
+   "situation": "Le rideau se lève sur un départ. Madame Pernelle quitte la maison de son fils Orgon, absent, et sa belle-fille Elmire essaie de la retenir. L’extrait réunit trois moments de la scène : les reproches de la vieille dame à toute la maison, la querelle avec Damis et Dorine au sujet de Tartuffe, puis le portrait que la suivante fait de lui. Tartuffe, lui, n’est pas là.",
+   "problematique": "Comment Molière fait-il d’une querelle de famille une exposition vivante, qui impose Tartuffe avant même son entrée en scène ?",
+   "mouvements": [
+    {
+     "titre": "Une sortie fracassante",
+     "lignes": "l. 1 à 12 (du début à « la cour du roi Pétaud »)",
+     "analyse": [
+      "La pièce commence par un ordre et par un mouvement : « Allons, Flipote, allons ». La répétition de l’impératif donne le rythme d’une marche forcée. Au lieu d’une conversation tranquille où deux personnages s’informeraient de la situation, Molière montre des gens qui courent après une femme en colère. Elmire le souligne : « Vous marchez d’un tel pas, qu’on a peine à vous suivre. » Cette subordonnée de conséquence sert d’indication de mise en scène. Le spectateur est jeté au milieu d’une action déjà commencée.",
+      "Le dialogue renseigne pourtant avec précision. Les mots d’adresse, « ma bru » et « ma mère », situent les deux femmes : une belle-mère, une belle-fille. Leurs manières les opposent. Elmire reste polie et s’en tient au devoir : « De ce que l’on vous doit envers vous on s’acquitte. » Madame Pernelle repousse cette politesse, où elle ne voit que des « façons », c’est-à-dire des cérémonies. Le mot introduit discrètement un thème de la pièce, la différence entre les gestes et les sentiments.",
+      "À la question de sa bru, la vieille dame répond par un réquisitoire. La première personne domine : « je ne puis voir », « je sors », « j’y suis contrariée ». Elle se dit « fort mal édifiée », terme du vocabulaire religieux : une maison devrait donner de bons exemples. Mais son grief réel apparaît vite, on n’écoute pas ses « leçons ». Elle confond la morale et son autorité. La chute sur « la cour du roi Pétaud » est une image populaire du désordre. L’hyperbole fait rire, et elle annonce une vérité : cette maison n’a plus de véritable maître."
+     ]
+    },
+    {
+     "titre": "Tartuffe, sujet de discorde",
+     "lignes": "l. 13 à 26 (de « Votre Monsieur Tartuffe » à « vous devrait tous induire »)",
+     "analyse": [
+      "C’est Damis qui prononce le nom de Tartuffe, avec un possessif chargé de mépris : « Votre Monsieur Tartuffe est bien heureux ». Le titre de politesse est ironique, le possessif rejette le personnage dans le camp adverse. Madame Pernelle riposte aussitôt par une définition : « C’est un homme de bien ». L’expression désigne alors l’homme vertueux et pieux. Toute la comédie va consister à vérifier si elle convient à Tartuffe. Deux camps se dessinent en quelques vers.",
+      "La réplique de Damis est une protestation indignée. L’exclamation « Quoi ! » et le pronom « moi », détaché au milieu du vers, font entendre la fougue du jeune homme. Son vocabulaire est politique : Tartuffe vient « usurper céans un pouvoir tyrannique ». L’enjeu n’est donc pas seulement moral, il touche au gouvernement de la maison. Le mot « cagot », injure contre les faux dévots, répond à l’homme de bien. L’expression « ce beau monsieur-là » achève de le rabaisser.",
+      "Dorine appuie Damis avec plus de finesse. Elle raisonne par l’absurde : si l’on suivait ses maximes, « On ne peut faire rien, qu’on ne fasse des crimes ». L’adjectif « zélé » est à double sens, car le zèle est l’ardeur du croyant, mais il devient ici une manie de surveiller. Madame Pernelle reprend le verbe de la servante pour le retourner : « Et tout ce qu’il contrôle est fort bien contrôlé. » Cette répétition ne prouve rien ; elle montre un esprit qui affirme au lieu d’argumenter. Le vers suivant place Tartuffe sur le « chemin du ciel », mais avec un verbe révélateur, « conduire ». Le guide spirituel est aussi un homme qui dirige."
+     ]
+    },
+    {
+     "titre": "Le portrait de l’imposteur par Dorine",
+     "lignes": "l. 27 à 36 (de « Certes, c’est une chose » à la fin)",
+     "analyse": [
+      "Dorine passe de l’ironie au portrait. Elle retourne contre Tartuffe le vocabulaire des dévots : ce qui « scandalise », ce ne sont pas les visites ou les bals, c’est de voir « qu’un inconnu céans s’impatronise ». Le verbe signifie s’établir en maître. Il est long, occupe la fin du vers et imite l’installation pesante du personnage. L’adverbe « céans », qui veut dire ici dedans, était déjà dans la bouche de Damis : la maison est un territoire envahi.",
+      "La phrase s’étend ensuite sur quatre vers, portée par la reprise de la conjonction. Dorine oppose un avant et un après. Avant : un « gueux », sans « souliers », dont l’habit « valait bien six deniers », somme dérisoire que l’adverbe « bien » feint de trouver élevée. Après : un homme qui en vient à « se méconnaître », c’est-à-dire à oublier ce qu’il est, puis à « contrarier tout, et de faire le maître ». La gradation raconte une ascension sociale. Le reproche ne vise pas la pauvreté, mais l’usage que Tartuffe a fait de la charité reçue.",
+      "Le dernier échange oppose deux regards. Madame Pernelle rêve d’une maison gouvernée par des « ordres pieux », alliance de mots qui lie dévotion et commandement. Dorine répond par une antithèse entre l’apparence et la réalité : « Il passe pour un saint dans votre fantaisie ». Le verbe et le mot « fantaisie », qui désigne l’imagination, renvoient la sainteté à une illusion. La réalité tient en un mot, placé à la rime et mis en valeur par la restriction : « Tout son fait, croyez-moi, n’est rien qu’hypocrisie. » Le mot clé de la comédie est lâché. Le spectateur entendra désormais tous les discours de Tartuffe avec cet avertissement."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la négation dans le vers « Tout son fait, croyez-moi, n’est rien qu’hypocrisie. » (l. 36).",
+    "Réponse : la négation est formée de l’adverbe « n’ », du pronom « rien » et de « qu’ ». Il s’agit d’une négation restrictive, ou exceptive : elle ne nie pas la phrase entière, elle exclut tout ce qui n’est pas le mot placé après « qu’ ». On peut la remplacer par l’adverbe seulement : son comportement est seulement de l’hypocrisie. Le pronom « rien » renforce la tournure habituelle ne… que. Le groupe « croyez-moi », à l’impératif, est une proposition incise qui sollicite l’adhésion de Madame Pernelle. Effet : Dorine n’accorde aucune exception. Le sujet « Tout son fait » dit la totalité, la restriction la réduit à un seul défaut."
+   ],
+   "conclusion": [
+    "Cette première scène remplit toutes les fonctions d’une exposition : elle présente la famille, le conflit et le personnage absent. Elle le fait par une dispute, si bien que l’information passe dans l’action. Le spectateur choisit son camp en riant, car celle qui défend Tartuffe est aussi la plus injuste.",
+    "Molière a surtout installé le problème de la pièce : le même homme est un saint pour les uns et un hypocrite pour les autres. Il faudra attendre l’acte III pour le voir, et l’acte V pour que Madame Pernelle change d’avis."
+   ],
+   "ouverture": [
+    "Le Misanthrope, joué en 1666, commence lui aussi au milieu d’une querelle : Alceste refuse de parler à son ami Philinte et veut être laissé seul. Dans les deux pièces, Molière lance l’action par la colère et pose dès les premiers vers la question de la sincérité. Alceste dénonce la fausse politesse ; Dorine, elle, démasque la fausse piété."
+   ]
+  },
+  {
+   "slug": "acte-3-scene-3",
+   "titre": "Acte III, scène 3 : la déclaration de Tartuffe à Elmire",
+   "extrait": "TARTUFFE\nL’amour qui nous attache aux beautés éternelles\nN’étouffe pas en nous l’amour des temporelles :\nNos sens facilement peuvent être charmés\nDes ouvrages parfaits que le ciel a formés.\nSes attraits réfléchis brillent dans vos pareilles ;\nMais il étale en vous ses plus rares merveilles :\nIl a sur votre face épanché des beautés\nDont les yeux sont surpris, et les cœurs transportés ;\nEt je n’ai pu vous voir, parfaite créature,\nSans admirer en vous l’auteur de la nature,\nEt d’une ardente amour sentir mon cœur atteint,\nAu plus beau des portraits où lui-même il s’est peint.\nD’abord j’appréhendai que cette ardeur secrète\nNe fût du noir esprit une surprise adroite,\nEt même à fuir vos yeux mon cœur se résolut,\nVous croyant un obstacle à faire mon salut.\nMais enfin je connus, ô beauté tout aimable,\nQue cette passion peut n’être point coupable,\nQue je puis l’ajuster avecque la pudeur,\nEt c’est ce qui m’y fait abandonner mon cœur.\nCe m’est, je le confesse, une audace bien grande\nQue d’oser de ce cœur vous adresser l’offrande :\nMais j’attends en mes vœux tout de votre bonté,\nEt rien des vains efforts de mon infirmité.\nEn vous est mon espoir, mon bien, ma quiétude ;\nDe vous dépend ma peine ou ma béatitude ;\nEt je vais être enfin, par votre seul arrêt,\nHeureux, si vous voulez ; malheureux, s’il vous plaît.\nELMIRE\nLa déclaration est tout à fait galante ;\nMais elle est, à vrai dire, un peu bien surprenante.\nVous deviez, ce me semble, armer mieux votre sein,\nEt raisonner un peu sur un pareil dessein.\nUn dévot comme vous, et que partout on nomme…\nTARTUFFE\nAh ! pour être dévot, je n’en suis pas moins homme :\nEt, lorsqu’on vient à voir vos célestes appas,\nUn cœur se laisse prendre, et ne raisonne pas.",
+   "situation": "Elmire a fait venir Tartuffe pour l’interroger sur le projet de mariage avec Mariane. Ils sont seuls, du moins le croient-ils, car Damis écoute dans un cabinet. Tartuffe vient de répondre que le bonheur qu’il souhaite est ailleurs, et elle a feint de comprendre qu’il ne pense qu’au ciel. L’extrait contient la déclaration d’amour de Tartuffe, la réponse ironique d’Elmire et le début de sa défense.",
+   "problematique": "Comment Tartuffe détourne-t-il le langage de la dévotion pour en faire un instrument de séduction ?",
+   "mouvements": [
+    {
+     "titre": "Louer Dieu pour louer Elmire",
+     "lignes": "l. 1 à 12 (du début à « lui-même il s’est peint »)",
+     "analyse": [
+      "Tartuffe ne commence pas par un aveu, mais par une thèse. « L’amour qui nous attache aux beautés éternelles / N’étouffe pas en nous l’amour des temporelles » : la phrase a l’allure d’une maxime, au présent de vérité générale, avec un « nous » qui l’inclut dans l’humanité. Le même mot, amour, désigne la foi et le désir. L’antithèse entre l’éternel et le temporel, placée à la rime, devrait séparer deux mondes ; la négation les rend compatibles. Tout le stratagème est dans cette confusion.",
+      "Le raisonnement progresse par étapes. Les « sens » peuvent être « charmés » par les ouvrages du ciel ; or les femmes sont des ouvrages du ciel, et Elmire est la plus réussie. Les pronoms suivent ce mouvement : on passe de « nos sens » à « vos pareilles », puis à « vous ». Le superlatif « ses plus rares merveilles » isole la jeune femme. Admirer son visage devient un exercice de piété. L’argument n’est pas absurde en soi, et c’est ce qui le rend habile : il emprunte à la religion l’idée que la création reflète le Créateur.",
+      "Le premier « je » apparaît tard, au vers 9 de l’extrait. La double négation « je n’ai pu vous voir […] Sans admirer » présente l’émotion comme involontaire. L’apostrophe « parfaite créature » joue sur deux sens : être créé par Dieu, et femme désirable. Les verbes glissent aussi : « admirer en vous l’auteur de la nature » est un acte de foi, « d’une ardente amour sentir mon cœur atteint » est un aveu. Entre les deux, il n’y a qu’un « Et ». La métaphore finale du portrait, où Dieu « s’est peint », referme la démonstration sur une flatterie énorme."
+     ]
+    },
+    {
+     "titre": "De la confession à la prière amoureuse",
+     "lignes": "l. 13 à 28 (de « D’abord j’appréhendai » à « s’il vous plaît »)",
+     "analyse": [
+      "Tartuffe raconte ensuite un combat intérieur. Les repères « D’abord » et « Mais enfin » organisent un petit récit au passé simple, sur le modèle d’une confession. Il a craint que son ardeur ne soit une ruse du « noir esprit », le diable ; il a voulu « fuir » les yeux d’Elmire, « un obstacle à faire mon salut ». Ces scrupules le montrent vertueux et rendent sa défaite plus flatteuse pour elle. Mais la solution tombe vite : la passion « peut n’être point coupable ». Le verbe « ajuster » révèle le procédé. Il n’a pas vaincu son désir, il a arrangé sa conscience, comme on arrange un vêtement.",
+      "L’aveu prend alors la forme d’une prière. Les mots de la religion se pressent : « offrande », « vœux », « bonté », « infirmité », « béatitude ». Tartuffe se place aux pieds d’Elmire comme le fidèle devant Dieu. Il attend tout de sa grâce et n’espère rien de ses propres forces. L’humilité est outrée, car celle qu’il adore est la femme de son hôte. Un spectateur croyant pouvait trouver ce mélange choquant ; il l’est, et c’est l’hypocrite que Molière charge de cette profanation.",
+      "Le rythme soutient la prière. Les vers 25 et 26 commencent tous deux par le complément : « En vous est mon espoir », « De vous dépend ma peine ». Cette inversion place Elmire au centre. L’énumération « mon espoir, mon bien, ma quiétude » élève le ton. La tirade s’achève sur un vers coupé en deux moitiés égales : « Heureux, si vous voulez ; malheureux, s’il vous plaît. » L’antithèse et le parallélisme sont ceux de la poésie galante. Le dévot a tout à coup le style d’un séducteur de salon. La formule de politesse finale, prise à la lettre, laisse à Elmire une responsabilité qu’elle n’a pas demandée."
+     ]
+    },
+    {
+     "titre": "L’ironie d’Elmire et l’excuse de Tartuffe",
+     "lignes": "l. 29 à 36 (de « La déclaration est tout à fait galante » à la fin)",
+     "analyse": [
+      "Elmire ne crie pas et ne s’indigne pas. Elle juge la tirade comme un morceau littéraire : « La déclaration est tout à fait galante ». Le mot « galante » appartient au vocabulaire amoureux et mondain. En l’employant, elle retire au discours son habillage religieux et l’appelle par son nom. Le vers suivant corrige l’éloge par une litote prudente, « un peu bien surprenante ». Cette mesure est une arme : elle garde le contrôle de l’entretien et peut continuer à négocier.",
+      "Elle rappelle ensuite Tartuffe à son rôle. Il aurait dû « armer mieux » son sein et « raisonner un peu ». L’image militaire reprend celle du combat contre la tentation, dont il venait de se vanter. Les adverbes « mieux » et « un peu » soulignent l’insuffisance de sa résistance. « Un dévot comme vous, et que partout on nomme… » : la phrase, laissée en suspens, vise la réputation, seul bien auquel Tartuffe tienne vraiment. Les points de suspension valent une menace polie.",
+      "Tartuffe lui coupe la parole. « Ah ! pour être dévot, je n’en suis pas moins homme » : le vers répond au mot « dévot » par le mot « homme », qui complète aussi la rime. L’hypocrite revendique sa faiblesse. Il cesse un instant de prétendre à la sainteté et utilise l’humanité comme excuse. Il reprend tout de suite le langage sacré avec les « célestes appas », alliance de l’adjectif religieux et d’un nom sensuel. L’opposition entre le « cœur » et le raisonnement conclut l’échange : « Un cœur se laisse prendre, et ne raisonne pas. » La phrase est savoureuse chez un homme qui vient de raisonner pendant vingt-huit vers."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez le groupe « pour être dévot » dans le vers « Ah ! pour être dévot, je n’en suis pas moins homme » (l. 34).",
+    "Réponse : « pour être dévot » est un groupe infinitif introduit par la préposition « pour ». Son sujet implicite est le même que celui du verbe principal, « je ». Il est complément circonstanciel. En français moderne, pour suivi de l’infinitif exprime d’ordinaire le but. Ici, le sens est différent : la préposition indique une cause (parce que je suis dévot) dont la négation qui suit refuse la conséquence attendue. L’ensemble équivaut à une concession : bien que je sois dévot, je suis homme. La principale « je n’en suis pas moins homme » associe une négation totale (ne… pas) et le comparatif « moins » ; le pronom « en » reprend l’idée précédente. Effet : Tartuffe réunit en un seul vers deux états que l’on croyait contraires."
+   ],
+   "conclusion": [
+    "La déclaration repose sur un détournement. Tartuffe garde le lexique, les images et le ton de la prière, mais il en change le destinataire. Il se croit habile, et il l’est ; pourtant chaque vers le dénonce, puisque le public entend à la fois le dévot et le désir.",
+    "Elmire, par son calme, obtient ce qu’elle voulait savoir : Tartuffe ne souhaite pas vraiment épouser Mariane. Cet entretien prépare aussi celui de l’acte IV, où elle retournera contre lui l’aveu qu’il vient de faire."
+   ],
+   "ouverture": [
+    "Dans Les Liaisons dangereuses de Laclos (1782), le vicomte de Valmont feint lui aussi des sentiments de piété pour séduire une femme vertueuse, la présidente de Tourvel. Les deux séducteurs utilisent la foi comme un masque. La différence tient au genre : chez Molière, le spectateur rit de l’imposteur parce qu’Elmire n’est pas dupe ; chez Laclos, la victime succombe."
+   ]
+  },
+  {
+   "slug": "acte-4-scene-5",
+   "titre": "Acte IV, scène 5 : Orgon sous la table",
+   "extrait": "ELMIRE\nMais comment consentir à ce que vous voulez,\nSans offenser le ciel, dont toujours vous parlez ?\nTARTUFFE\nSi ce n’est que le ciel qu’à mes vœux on oppose,\nLever un tel obstacle est à moi peu de chose ;\nEt cela ne doit pas retenir votre cœur.\nELMIRE\nMais des arrêts du ciel on nous fait tant de peur !\nTARTUFFE\nJe puis vous dissiper ces craintes ridicules,\nMadame, et je sais l’art de lever les scrupules.\nLe ciel défend, de vrai, certains contentements ;\nMais on trouve avec lui des accommodements.\nSelon divers besoins, il est une science\nD’étendre les liens de notre conscience,\nEt de rectifier le mal de l’action\nAvec la pureté de notre intention.\nDe ces secrets, madame, on saura vous instruire ;\nVous n’avez seulement qu’à vous laisser conduire.\nContentez mon désir, et n’ayez point d’effroi ;\nJe vous réponds de tout, et prends le mal sur moi.\n(Elmire tousse plus fort.)\nVous toussez fort, madame.\nELMIRE\nOui, je suis au supplice.\nTARTUFFE\nVous plaît-il un morceau de ce jus de réglisse ?\nELMIRE\nC’est un rhume obstiné, sans doute ; et je vois bien\nQue tous les jus du monde ici ne feront rien.\nTARTUFFE\nCela, certe, est fâcheux.\nELMIRE\nOui, plus qu’on ne peut dire.\nTARTUFFE\nEnfin votre scrupule est facile à détruire.\nVous êtes assurée ici d’un plein secret,\nEt le mal n’est jamais que dans l’éclat qu’on fait.\nLe scandale du monde est ce qui fait l’offense,\nEt ce n’est pas pécher que pécher en silence.",
+   "situation": "Elmire veut ouvrir les yeux de son mari. Elle l’a caché sous la table et feint devant Tartuffe de partager son amour. Méfiant, celui-ci exige des preuves immédiates. L’extrait commence au moment où elle lui oppose un dernier obstacle, la crainte du ciel. Il y répond par un exposé de morale, tandis qu’elle tousse pour avertir Orgon, qui ne se montre pas.",
+   "problematique": "Comment cette scène, par le jeu du spectateur caché, conduit-elle l’hypocrite à dévoiler lui-même sa morale ?",
+   "mouvements": [
+    {
+     "titre": "Le ciel, dernier obstacle",
+     "lignes": "l. 1 à 6 (du début à « tant de peur »)",
+     "analyse": [
+      "Elmire pose une question qui est un piège : « Mais comment consentir à ce que vous voulez, / Sans offenser le ciel, dont toujours vous parlez ? » La relative finale est ironique. L’adverbe « toujours » rappelle à Tartuffe que le ciel est son sujet favori. Elle l’oblige à choisir entre sa réputation et son désir, et elle le fait devant un témoin qu’il ignore. La question s’adresse à l’un, la réponse est destinée à l’autre.",
+      "Tartuffe tombe dans le piège sans hésiter. « Si ce n’est que le ciel qu’à mes vœux on oppose » : la restriction est énorme. Celui qui invoquait l’intérêt du ciel pour refuser de pardonner à Damis, au début de l’acte, le réduit ici à un détail. Le mot « obstacle » en fait un simple empêchement matériel, et l’expression « peu de chose » le balaie. À la scène 3 de l’acte III, Elmire était un obstacle à son salut ; c’est maintenant le ciel qui fait obstacle à son plaisir. Le renversement est complet.",
+      "Elmire insiste : « Mais des arrêts du ciel on nous fait tant de peur ! » Elle joue la femme timide, qui répète ce qu’on lui a appris. Le pronom « on » peut désigner les prêtres, les dévots, et Tartuffe lui-même. Le mot « arrêts », terme de justice, présente Dieu comme un juge. Elle ne discute pas, elle relance : son rôle est de le faire parler. Chaque réplique d’Elmire commence par la même conjonction d’opposition, « Mais », et provoque une explication plus compromettante que la précédente."
+     ]
+    },
+    {
+     "titre": "Une leçon de morale arrangeante",
+     "lignes": "l. 7 à 18 (de « Je puis vous dissiper » à « prends le mal sur moi »)",
+     "analyse": [
+      "Tartuffe prend le ton d’un directeur de conscience. La crainte du péché devient « ces craintes ridicules » : l’homme qui s’accusait d’avoir tué une puce se moque des scrupules. Il présente son savoir comme un métier : « je sais l’art de lever les scrupules ». Les mots « art » et « science » donnent à la tromperie l’apparence d’une technique. Le futur « on saura vous instruire » et le verbe « conduire » reprennent la relation du maître et de l’élève, celle qu’il entretient déjà avec Orgon.",
+      "Le cœur du passage est un marchandage : « Le ciel défend, de vrai, certains contentements ; / Mais on trouve avec lui des accommodements. » Le premier vers fait une concession, soulignée par « de vrai » ; le second l’annule. Les deux noms à la rime, longs et abstraits, se répondent et adoucissent la chose : le plaisir coupable est un contentement, la faute un arrangement. Le ciel devient un partenaire avec qui l’on traite. Le « on » efface toute responsabilité.",
+      "Vient ensuite la théorie. Il s’agit d’« étendre les liens de notre conscience », image d’une corde que l’on desserre, puis de « rectifier le mal de l’action / Avec la pureté de notre intention ». L’opposition entre l’action et l’intention rappelle la direction d’intention, que Pascal reproche à certains casuistes dans Les Provinciales : si le but est pur, l’acte serait excusé. Dans la bouche de Tartuffe, l’idée se détruit d’elle-même, puisque son intention n’a rien de pur. La fin de la tirade abandonne d’ailleurs la théorie pour l’ordre direct : « Contentez mon désir, et n’ayez point d’effroi ». Le désir est nommé sans détour, et Tartuffe offre de prendre « le mal » sur lui, comme si une faute pouvait se transférer d’une personne à l’autre."
+     ]
+    },
+    {
+     "titre": "La toux d’Elmire et le péché en silence",
+     "lignes": "l. 19 à 30 (de « Vous toussez fort, madame » à la fin)",
+     "analyse": [
+      "La didascalie « Elmire tousse plus fort » fait basculer la scène dans la farce. La toux est un signal destiné au mari. Tartuffe la prend pour un malaise, le spectateur comprend, et Orgon ne bouge pas. Le comique naît de cette différence d’information. « Oui, je suis au supplice » est à double sens : supplice du rhume pour Tartuffe, supplice de la situation pour elle, reproche pour Orgon. La même ambiguïté se trouve dans « Oui, plus qu’on ne peut dire ».",
+      "Le détail du « jus de réglisse » est d’un prosaïsme calculé. Après les grands mots de conscience et d’intention, on parle d’un remède contre la toux. L’alexandrin se brise en courtes répliques, le rythme s’accélère, et la tension monte : jusqu’où Orgon laissera-t-il aller les choses ? Elmire le dit à mots couverts, « tous les jus du monde ici ne feront rien ». Le remède serait que son mari sorte de sa cachette.",
+      "Tartuffe revient à sa démonstration avec impatience : « Enfin votre scrupule est facile à détruire. » Il promet un « plein secret », ce qui est ironique, puisqu’un homme l’écoute sous la table. Puis il livre le fond de sa pensée en trois vers : « le mal n’est jamais que dans l’éclat qu’on fait », le « scandale » seul constitue « l’offense », et la conclusion claque comme une maxime : « Et ce n’est pas pécher que pécher en silence. » Le verbe répété nie et affirme la même chose. L’hypocrisie n’est plus un défaut qu’on lui reproche, c’est une doctrine qu’il professe. Le silence qu’il vante est démenti par la scène elle-même : sa faute est en train d’être entendue."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la phrase « Si ce n’est que le ciel qu’à mes vœux on oppose, / Lever un tel obstacle est à moi peu de chose » (l. 3 et 4).",
+    "Réponse : la phrase est complexe. Elle s’ouvre par une proposition subordonnée conjonctive introduite par « Si », complément circonstanciel de condition. Dans cette subordonnée, la négation (ne… que) est restrictive : elle signifie seulement le ciel. La tournure (ce n’est que… que) met en valeur « le ciel », complément d’objet direct logique de « oppose ». La principale a pour sujet un groupe à l’infinitif, « Lever un tel obstacle », et pour verbe « est », suivi de l’attribut « peu de chose ». Le présent dans les deux propositions présente l’hypothèse comme un fait. Effet : l’obstacle le plus grand pour un croyant est introduit par une restriction et conclu par une quantité négligeable."
+   ],
+   "conclusion": [
+    "Molière utilise un procédé de farce, le mari caché, pour une révélation sérieuse. Tartuffe n’est pas démasqué par une accusation, comme avec Damis, mais par ses propres paroles. Il expose une morale où Dieu ne compte plus et où seul le regard des autres fait la faute.",
+    "La scène accuse aussi Orgon. Son silence sous la table dure trop longtemps : il laisse sa femme en danger et n’interviendra qu’après s’être entendu traiter d’homme à mener par le nez. L’aveuglement a donc deux responsables, celui qui trompe et celui qui veut l’être."
+   ],
+   "ouverture": [
+    "Dans Dom Juan (acte V, scène 2), que Molière fait jouer en 1665, le héros décide de contrefaire le dévot et explique à son valet Sganarelle les avantages de ce vice à la mode. Les deux personnages exposent la même stratégie. Dom Juan le fait avec cynisme, devant un complice ; Tartuffe se croit seul avec Elmire et parle encore comme un maître de morale."
+   ]
+  },
+  {
+   "slug": "acte-5-scene-7",
+   "titre": "Acte V, scène 7 : l’Exempt et le dénouement",
+   "extrait": "TARTUFFE, à l’Exempt\nDélivrez-moi, monsieur, de la criaillerie ;\nEt daignez accomplir votre ordre, je vous prie.\nL’EXEMPT\nOui, c’est trop demeurer, sans doute, à l’accomplir ;\nVotre bouche à propos m’invite à le remplir :\nEt, pour l’exécuter, suivez-moi tout à l’heure\nDans la prison qu’on doit vous donner pour demeure.\nTARTUFFE\nQui ? moi, monsieur ?\nL’EXEMPT\nOui, vous.\nTARTUFFE\nPourquoi donc la prison ?\nL’EXEMPT\nCe n’est pas vous à qui j’en veux rendre raison.\n(À Orgon.)\nRemettez-vous, monsieur, d’une alarme si chaude.\nNous vivons sous un prince ennemi de la fraude,\nUn prince dont les yeux se font jour dans les cœurs,\nEt que ne peut tromper tout l’art des imposteurs.\nD’un fin discernement sa grande âme pourvue\nSur les choses toujours jette une droite vue ;\nChez elle jamais rien ne surprend trop d’accès,\nEt sa ferme raison ne tombe en nul excès.\nIl donne aux gens de bien une gloire immortelle :\nMais sans aveuglement il fait briller ce zèle,\nEt l’amour pour les vrais ne ferme point son cœur\nÀ tout ce que les faux doivent donner d’horreur.\nCelui-ci n’était pas pour le pouvoir surprendre,\nEt de pièges plus fins on le voit se défendre.\nD’abord il a percé, par ses vives clartés\nDes replis de son cœur toutes les lâchetés.\nVenant vous accuser, il s’est trahi lui-même,\nEt, par un juste trait de l’équité suprême,\nS’est découvert au prince un fourbe renommé,\nDont sous un autre nom il était informé ; […]\nOui, de tous vos papiers, dont il se dit le maître,\nIl veut qu’entre vos mains je dépouille le traître.",
+   "situation": "Tartuffe est revenu dans la maison avec un officier pour faire arrêter Orgon, dont il a livré la cassette au prince. Toute la famille l’accuse d’ingratitude. L’extrait commence quand il demande à l’Exempt d’en finir. L’officier l’arrête lui-même, puis explique à Orgon, dans une longue tirade ici coupée, comment le prince a reconnu l’imposteur.",
+   "problematique": "Comment ce coup de théâtre transforme-t-il la défaite de l’hypocrite en éloge du pouvoir royal ?",
+   "mouvements": [
+    {
+     "titre": "L’accusateur accusé",
+     "lignes": "l. 1 à 10 (du début à « rendre raison »)",
+     "analyse": [
+      "Tartuffe parle d’abord en vainqueur. Deux impératifs, « Délivrez-moi » et « daignez accomplir », s’adressent à l’officier comme à un exécutant. Le nom « criaillerie » réduit les plaintes de la famille à un bruit désagréable. Il est pressé, et cette impatience est ce qui le perd. Il réclame l’exécution d’un ordre dont il ignore le contenu. Le spectateur, à ce moment, ne sait pas davantage ce qui se prépare.",
+      "L’Exempt, resté muet jusque-là, répond avec une politesse ambiguë : « Votre bouche à propos m’invite à le remplir ». L’expression « à propos » est ironique, et la cible de l’ordre n’est pas encore nommée. Elle l’est au vers suivant, par un impératif et un pronom : « suivez-moi tout à l’heure ». L’expression signifie, dans la langue du dix-septième siècle, tout de suite. Le mot « prison », retardé jusqu’au vers 6 de l’extrait, tombe sur celui qui le destinait à un autre.",
+      "L’alexandrin éclate ensuite en trois fragments : « Qui ? moi, monsieur ? », « Oui, vous. », « Pourquoi donc la prison ? » Le maître du beau langage n’a plus que des questions courtes. Il passe du rôle de l’accusateur à celui de l’accusé en un vers. L’Exempt refuse de s’expliquer : « Ce n’est pas vous à qui j’en veux rendre raison. » Tartuffe est exclu du dialogue, et il ne parlera plus jusqu’à la fin de la pièce. Pour un personnage dont la parole était la seule force, ce silence est la vraie punition."
+     ]
+    },
+    {
+     "titre": "Un prince que l’on ne trompe pas",
+     "lignes": "l. 11 à 24 (de « Remettez-vous, monsieur » à « se défendre »)",
+     "analyse": [
+      "L’officier se tourne vers Orgon et change de ton. « Remettez-vous » rassure à la fois le personnage et le public. Puis commence un éloge. La phrase « Nous vivons sous un prince ennemi de la fraude » énonce une vérité générale au présent, avec un « nous » qui réunit la scène et la salle. Le mot « prince » est répété au début du vers suivant et développé par deux relatives. Louis XIV n’est pas nommé, mais chacun le reconnaît.",
+      "Le portrait insiste sur le regard. Les « yeux » du prince « se font jour dans les cœurs », il a un « fin discernement » et une « droite vue ». Il possède exactement ce qui manquait à Orgon. Le vocabulaire de la raison domine : « sa ferme raison ne tombe en nul excès ». Cette mesure était l’idéal défendu par Cléante depuis l’acte I. Le roi réunit donc la puissance et la sagesse, alors que, dans la maison, celui qui commandait ne savait pas juger et celui qui jugeait bien ne commandait pas.",
+      "Les vers 19 à 22 appliquent cette lucidité à la question religieuse. Le prince honore les « gens de bien », mais « sans aveuglement ». Une antithèse oppose « les vrais » et « les faux », « l’amour » et l’« horreur ». C’est la distinction que Molière réclame dans sa préface. En la plaçant dans la bouche du représentant du roi, il s’abrite derrière une autorité incontestable : attaquer la pièce reviendrait à contredire le souverain. L’éloge est sincère ou intéressé, il est en tout cas utile. Les deux derniers vers réduisent Tartuffe à un pronom méprisant, « Celui-ci », et sa ruse à un piège grossier."
+     ]
+    },
+    {
+     "titre": "L’imposteur percé à jour",
+     "lignes": "l. 25 à 32 (de « D’abord il a percé » à la fin)",
+     "analyse": [
+      "L’Exempt passe au récit et explique ce que la scène ne montrait pas. Le verbe « percé » et les « vives clartés » prolongent la métaphore de la lumière, opposée aux « replis » du cœur de Tartuffe. L’image du tissu plié convient à un homme qui cache toujours quelque chose. L’expression « toutes les lâchetés » étend l’accusation : l’affaire d’Orgon n’est qu’un épisode.",
+      "Le vers 27 donne la morale de l’intrigue : « Venant vous accuser, il s’est trahi lui-même ». Le participe présent et le verbe pronominal montrent un trompeur pris à son propre jeu. L’audace qui devait achever sa victoire a causé sa perte. L’Exempt y voit « un juste trait de l’équité suprême », ce qui suggère une justice du ciel. Tartuffe invoquait sans cesse le ciel pour couvrir ses fautes ; il semble ici que le ciel lui réponde.",
+      "La révélation finale change la nature du personnage. C’est « un fourbe renommé », connu « sous un autre nom ». Tartuffe n’est donc pas seulement un mauvais dévot, c’est un escroc de profession, et même son nom était faux. Molière se protège ainsi : le coupable est un criminel, non un homme d’Église. Les deux derniers vers réparent les dégâts. Tartuffe « se dit le maître » des papiers, mais le prince les fait reprendre, et l’expression « je dépouille le traître » retourne contre lui son projet. Celui qui voulait dépouiller Orgon est dépouillé à son tour. La suite de la tirade annule le contrat et accorde le pardon à Orgon."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez les propositions subordonnées dans « Un prince dont les yeux se font jour dans les cœurs, / Et que ne peut tromper tout l’art des imposteurs. » (l. 13 et 14).",
+    "Réponse : ces deux vers contiennent deux propositions subordonnées relatives, coordonnées par « Et ». Elles ont le même antécédent, « Un prince », dont elles sont des compléments. Dans la première, le pronom relatif « dont » est complément du nom « yeux » : les yeux de ce prince se font jour dans les cœurs. Dans la seconde, le pronom « que » est complément d’objet direct de l’infinitif « tromper ». Le sujet du verbe « peut » est placé après lui : c’est le groupe « tout l’art des imposteurs ». Cette inversion rejette le mot imposteurs à la rime. La négation se réduit à « ne », sans pas, comme souvent avec pouvoir. Effet : le prince est d’abord celui qui voit, puis celui qu’on ne trompe pas."
+   ],
+   "conclusion": [
+    "Ce dénouement surprend parce qu’il vient d’en haut. Aucun membre de la famille n’a sauvé Orgon : il a fallu un roi. Molière termine sa comédie dans la joie, rend hommage au souverain qui a fini par autoriser la pièce et répète, par une voix officielle, la différence entre vrais et faux dévots.",
+    "La fin reste pourtant troublante. L’Exempt n’explique le salut d’Orgon que par une clairvoyance exceptionnelle. Dans une maison ordinaire, sous un prince ordinaire, la donation aurait été appliquée et l’imposteur aurait gagné."
+   ],
+   "ouverture": [
+    "Dans L’Avare (1668), la situation se débloque aussi grâce à un secours venu de l’extérieur : le seigneur Anselme retrouve ses enfants perdus et rend les mariages possibles. Le hasard y joue le rôle que tient ici le roi. Dans les deux comédies, le caractère du père n’est pas vraiment guéri par l’intrigue : il faut un événement imprévu pour que les jeunes gens soient heureux."
+   ]
+  }
+ ],
+ "fiche_bac": {
+  "intro": "Tartuffe se prête aux grandes questions de l’objet d’étude sur le théâtre : la comédie doit-elle corriger les mœurs, comment un personnage joue-t-il un rôle dans son propre rôle, jusqu’où peut-on rire d’un sujet grave ? Voici de quoi préparer une dissertation ou l’entretien oral.",
+  "problematiques": [
+   "Comment Molière fait-il rire d’un personnage dangereux ?",
+   "En quoi Tartuffe est-il une pièce sur le théâtre et le masque ?",
+   "Orgon est-il une victime ou un tyran ?",
+   "Le dénouement de Tartuffe est-il heureux ou inquiétant ?",
+   "Comment la pièce distingue-t-elle la vraie dévotion de la fausse ?"
+  ],
+  "axes": [
+   {
+    "titre": "Axe 1 : une comédie qui démasque l’hypocrisie",
+    "arguments": [
+     "Tartuffe est annoncé pendant deux actes par des portraits opposés. Le mot hypocrisie est prononcé par Dorine dès la première scène, si bien que le spectateur n’est jamais trompé.",
+     "Son langage pieux est démenti par son corps : il mange et dort bien (I, 5), tend un mouchoir à Dorine parce qu’il a regardé sa poitrine (III, 2), pose la main sur le genou d’Elmire (III, 3).",
+     "La scène 5 de l’acte IV fait de lui un théoricien de la faute cachée. Il se condamne par ses propres paroles : « Et ce n’est pas pécher que pécher en silence. »"
+    ]
+   },
+   {
+    "titre": "Axe 2 : une satire de l’aveuglement et du pouvoir du père",
+    "arguments": [
+     "Orgon répète la même question et la même exclamation pendant qu’on lui décrit la maladie de sa femme (I, 5). Le comique de répétition signale une obsession.",
+     "La dévotion lui sert à commander : il veut marier Mariane contre son gré (II, 2), chasse et déshérite Damis (III, 6), donne le bien de la famille (III, 7).",
+     "Il subit à son tour ce qu’il infligeait : à l’acte V, scène 3, sa mère refuse de le croire. Dorine en tire la leçon : « Vous ne vouliez point croire, et l’on ne vous croit pas. »"
+    ]
+   },
+   {
+    "titre": "Axe 3 : une pièce au bord du drame",
+    "arguments": [
+     "À la fin de l’acte IV, Tartuffe déclare que la maison lui appartient. La ruse d’Elmire a réussi, mais elle ne suffit pas : la donation est signée et la cassette a disparu.",
+     "L’acte V accumule les menaces : l’huissier (scène 4), l’ordre d’arrestation (scène 6), l’arrivée de l’Exempt (scène 7). Les personnages parlent de fuite et de prison.",
+     "Seule l’intervention du roi rétablit la comédie. Ce dénouement rend hommage à Louis XIV, mais il laisse entendre que, sans lui, l’hypocrite gagnait."
+    ]
+   }
+  ],
+  "sujets": [
+   "Dans sa préface, Molière affirme que l’emploi de la comédie est de corriger les vices des hommes. Dans quelle mesure Tartuffe remplit-il cette fonction ?",
+   "Tartuffe n’est-il qu’un personnage comique ? Vous répondrez en vous appuyant sur la pièce et sur vos lectures.",
+   "Peut-on dire que, dans Tartuffe, tous les personnages jouent la comédie ?",
+   "Le véritable sujet de la pièce est-il l’hypocrisie de Tartuffe ou l’aveuglement d’Orgon ?"
+  ],
+  "oeuvres_en_echo": [
+   "Dom Juan de Molière (1665) : au dernier acte, le héros choisit à son tour de contrefaire le dévot et fait l’éloge de l’hypocrisie comme vice à la mode.",
+   "Le Misanthrope de Molière (1666) : la même question de la sincérité, posée cette fois dans un salon mondain.",
+   "Les Caractères de La Bruyère : le portrait d’Onuphre répond à Tartuffe. Ce faux dévot plus prudent se garde bien de nommer sa haire et sa discipline.",
+   "Les Provinciales de Pascal : une critique des accommodements avec la morale, que l’on retrouve dans les arguments de Tartuffe à Elmire.",
+   "Le Malade imaginaire de Molière (1673) : un autre père obsédé, Argan, que son entourage détrompe par une ruse et qui veut marier sa fille selon sa manie."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Qui prononce le premier vers de la pièce ?",
+   "choix": [
+    "Orgon",
+    "Madame Pernelle",
+    "Tartuffe",
+    "Elmire"
+   ],
+   "bonne": 1,
+   "explication": "Madame Pernelle appelle sa servante Flipote et quitte la maison de son fils (acte I, scène 1)."
+  },
+  {
+   "q": "À quel acte Tartuffe entre-t-il en scène ?",
+   "choix": [
+    "Acte I",
+    "Acte II",
+    "Acte III",
+    "Acte IV"
+   ],
+   "bonne": 2,
+   "explication": "Il paraît à l’acte III, scène 2. Molière dit dans sa préface avoir employé deux actes à préparer sa venue."
+  },
+  {
+   "q": "Quelle exclamation Orgon répète-t-il quand Dorine lui parle de Tartuffe ?",
+   "choix": [
+    "« Le pauvre homme ! »",
+    "« Voyez la langue ! »",
+    "« Que le ciel soit loué ! »",
+    "« Quel homme ! »"
+   ],
+   "bonne": 0,
+   "explication": "Il la répète quatre fois à l’acte I, scène 5, alors que c’est Elmire qui a été malade."
+  },
+  {
+   "q": "Où Orgon a-t-il rencontré Tartuffe ?",
+   "choix": [
+    "À la cour",
+    "À la campagne",
+    "Au marché",
+    "À l’église"
+   ],
+   "bonne": 3,
+   "explication": "Orgon raconte à Cléante que Tartuffe venait chaque jour à l’église se mettre à genoux en face de lui (acte I, scène 6)."
+  },
+  {
+   "q": "À qui Orgon avait-il d’abord promis sa fille Mariane ?",
+   "choix": [
+    "Damis",
+    "Valère",
+    "Cléante",
+    "Laurent"
+   ],
+   "bonne": 1,
+   "explication": "Cléante lui rappelle à l’acte I, scène 6, que Valère a sa parole."
+  },
+  {
+   "q": "Quel mot Dorine invente-t-elle pour parler du mariage de Mariane ?",
+   "choix": [
+    "Pernellée",
+    "Dévotée",
+    "Tartufiée",
+    "Orgonisée"
+   ],
+   "bonne": 2,
+   "explication": "« Non, vous serez, ma foi, tartufiée. » (acte II, scène 3)."
+  },
+  {
+   "q": "Que demande Tartuffe à Dorine quand il la voit ?",
+   "choix": [
+    "De lui servir à souper",
+    "De se couvrir la poitrine avec un mouchoir",
+    "De prier avec lui",
+    "D’appeler Orgon"
+   ],
+   "bonne": 1,
+   "explication": "Il feint d’être choqué : « Couvrez ce sein que je ne saurais voir. » (acte III, scène 2)."
+  },
+  {
+   "q": "Qui surprend la déclaration de Tartuffe à Elmire ?",
+   "choix": [
+    "Damis, caché dans un cabinet",
+    "Orgon, caché sous une table",
+    "Dorine, derrière la porte",
+    "Valère, dans la galerie"
+   ],
+   "bonne": 0,
+   "explication": "Damis se cache à l’acte III, scène 1, et sort de sa cachette à la scène 4. Orgon, lui, se cache à l’acte IV."
+  },
+  {
+   "q": "Comment Tartuffe réagit-il à l’accusation de Damis ?",
+   "choix": [
+    "Il s’enfuit",
+    "Il accuse Elmire",
+    "Il se bat avec Damis",
+    "Il se déclare coupable de tous les crimes"
+   ],
+   "bonne": 3,
+   "explication": "Il se dit le plus grand des scélérats (acte III, scène 6). Orgon y voit de l’humilité et chasse son fils."
+  },
+  {
+   "q": "Que fait Elmire pour avertir son mari caché sous la table ?",
+   "choix": [
+    "Elle chante",
+    "Elle tousse",
+    "Elle laisse tomber un livre",
+    "Elle appelle Dorine"
+   ],
+   "bonne": 1,
+   "explication": "Elle tousse de plus en plus fort, puis frappe sur la table (acte IV, scène 5). Orgon tarde à sortir."
+  },
+  {
+   "q": "Que contient la cassette confiée à Tartuffe ?",
+   "choix": [
+    "Des bijoux d’Elmire",
+    "L’acte de mariage",
+    "Les papiers d’un ami en fuite",
+    "L’or de Madame Pernelle"
+   ],
+   "bonne": 2,
+   "explication": "Ce sont les papiers d’Argas, dont dépendent sa vie et ses biens (acte V, scène 1)."
+  },
+  {
+   "q": "Qui est Monsieur Loyal ?",
+   "choix": [
+    "Un huissier",
+    "Un médecin",
+    "Un notaire",
+    "Un prêtre"
+   ],
+   "bonne": 0,
+   "explication": "Il vient signifier à Orgon l’ordre de quitter la maison avec les siens (acte V, scène 4)."
+  },
+  {
+   "q": "Qui l’Exempt arrête-t-il à la fin de la pièce ?",
+   "choix": [
+    "Orgon",
+    "Valère",
+    "Damis",
+    "Tartuffe"
+   ],
+   "bonne": 3,
+   "explication": "Le prince a reconnu en Tartuffe un fourbe connu sous un autre nom (acte V, scène 7)."
+  },
+  {
+   "q": "Quel rôle Molière jouait-il dans la pièce ?",
+   "choix": [
+    "Tartuffe",
+    "Cléante",
+    "Orgon",
+    "Valère"
+   ],
+   "bonne": 2,
+   "explication": "La distribution donnée par l’édition attribue Orgon à Molière, Tartuffe à Du Croisy et Elmire à Armande Béjart."
+  }
+ ],
+ "contexte": {
+  "intro": "Molière a mis cinq ans à obtenir le droit de jouer librement Tartuffe : écrite en 1664, la pièce n’est autorisée qu’en 1669.",
+  "auteur": [
+   "Molière, de son vrai nom Jean-Baptiste Poquelin, naît à Paris en 1622. Fils d’un tapissier du roi, il choisit le théâtre et fonde en 1643 l’Illustre Théâtre avec Madeleine Béjart. Après l’échec de cette première troupe, il joue pendant des années en province. Il revient à Paris en 1658 et gagne la faveur du jeune Louis XIV.",
+   "Il est à la fois auteur, comédien et chef de troupe, et il écrit pour des acteurs qu’il connaît. Dans Tartuffe, il joue Orgon ; sa femme Armande Béjart est Elmire et Madeleine Béjart est Dorine. Du Croisy tient le rôle de Tartuffe et La Grange celui de Valère. Il meurt en 1673, quelques heures après une représentation du Malade imaginaire."
+  ],
+  "epoque": [
+   "Au dix-septième siècle, la religion catholique règle la vie publique et privée. Les familles aisées peuvent avoir un directeur de conscience, qui conseille les fidèles sur leur conduite. Tartuffe occupe cette place chez Orgon, sans être prêtre. Des groupes de dévots influents surveillent les mœurs et condamnent souvent le théâtre. Louis XIV, encore jeune, aime les fêtes et protège les comédiens, mais il doit compter avec l’Église.",
+   "Les troubles dont parle Dorine désignent la Fronde, une révolte contre le pouvoir royal qui a marqué l’enfance du roi, entre 1648 et 1653. Orgon y a pris le parti du prince. Ce détail, placé dès l’acte I, explique le pardon du dernier acte.",
+   "La pièce respecte les règles de la comédie classique : cinq actes en alexandrins, un seul lieu, la maison d’Orgon à Paris, et une action qui tient en une journée. À l’acte IV, Tartuffe donne même l’heure : trois heures et demie."
+  ],
+  "reception": [
+   "Trois actes sont joués devant le roi en mai 1664, pendant les fêtes de Versailles. Les dévots protestent et la pièce ne peut pas être donnée au public. Un curé parisien publie un texte violent contre l’auteur. Molière se défend par un premier placet, c’est-à-dire une demande écrite adressée au roi.",
+   "Le 5 août 1667, il présente une version adoucie, sous le titre L’Imposteur ; le héros s’appelle Panulphe et porte l’habit d’un homme du monde. Elle est interdite dès le lendemain par le premier président Lamoignon, et l’archevêque de Paris menace d’excommunication ceux qui la joueraient, la liraient ou l’écouteraient. Molière envoie deux comédiens porter un second placet au roi, au siège de Lille.",
+   "Le 5 février 1669, la pièce est enfin autorisée sous le nom de Tartuffe. Le succès est immense : la notice de l’édition compte quarante-quatre représentations de suite. Des prédicateurs comme Bourdaloue continuent de la condamner. Le nom du personnage est entré dans la langue : un tartuffe est un hypocrite."
+  ]
+ },
+ "faq_pages": {
+  "resume": [
+   {
+    "q": "Que se passe-t-il dans l’acte 1 de Tartuffe ?",
+    "r": "Madame Pernelle quitte la maison en critiquant tout le monde, sauf Tartuffe. Dorine raconte à Cléante combien Orgon est entiché de lui. Orgon rentre de la campagne et ne s’inquiète que du faux dévot, alors que sa femme a été malade. Cléante tente en vain de lui ouvrir les yeux et s’alarme de le voir hésiter sur le mariage promis à Valère."
+   },
+   {
+    "q": "Que se passe-t-il dans l’acte 2 de Tartuffe ?",
+    "r": "Orgon ordonne à Mariane d’épouser Tartuffe. Elle n’ose pas refuser ; Dorine proteste à sa place. Mariane et Valère se disputent par dépit, chacun croyant que l’autre renonce. Dorine les réconcilie et conseille à la jeune fille de faire semblant d’accepter, puis de retarder le mariage sous divers prétextes."
+   },
+   {
+    "q": "Que se passe-t-il dans l’acte 3 de Tartuffe ?",
+    "r": "Tartuffe entre en scène, fait la morale à Dorine, puis déclare son amour à Elmire. Damis, caché, révèle tout à son père. Tartuffe joue le pécheur repentant et Orgon le croit. Il chasse et maudit son fils, puis décide de donner tous ses biens à l’imposteur."
+   },
+   {
+    "q": "Quelle scène est l’acte 1, scène 5 de Tartuffe ?",
+    "r": "Cela dépend de l’édition. Dans la plupart des éditions scolaires, l’acte I a cinq scènes et la scène 5 est la discussion entre Orgon et Cléante sur les vrais et les faux dévots. Dans l’édition Promet, l’acte I en compte six : ce débat est la scène 6, et la scène 5 contient les répliques sur le pauvre homme."
+   },
+   {
+    "q": "Comment se termine Tartuffe ?",
+    "r": "Tartuffe vient faire arrêter Orgon, mais l’Exempt arrête Tartuffe lui-même. Le prince a découvert que c’était un escroc déjà connu. Il annule la donation, rend les papiers et pardonne à Orgon. Celui-ci accorde la main de Mariane à Valère."
+   }
+  ],
+  "personnages": [
+   {
+    "q": "Quels sont les personnages principaux de Tartuffe ?",
+    "r": "Les personnages principaux sont Tartuffe, le faux dévot ; Orgon, le maître de maison qu’il trompe ; Elmire, la femme d’Orgon, qui le démasque ; Dorine, la suivante lucide ; et Cléante, le beau-frère raisonnable. Mariane, Valère, Damis et Madame Pernelle complètent la famille et ses proches."
+   },
+   {
+    "q": "Quels sont les liens entre les personnages de Tartuffe ?",
+    "r": "Orgon est le fils de Madame Pernelle. D’un premier mariage, il a deux enfants, Damis et Mariane. Elmire est sa seconde épouse et Cléante est le frère d’Elmire. Mariane aime Valère, et Damis aime la sœur de Valère. Dorine est la suivante de Mariane. Tartuffe, étranger à la famille, est l’hôte d’Orgon ; Laurent est son valet."
+   },
+   {
+    "q": "Combien y a-t-il de personnages dans Tartuffe ?",
+    "r": "La liste placée en tête de la pièce compte douze personnages : Madame Pernelle, Orgon, Elmire, Damis, Mariane, Valère, Cléante, Tartuffe, Dorine, Monsieur Loyal, un Exempt et Flipote. Laurent, le valet de Tartuffe, est nommé dans l’acte III, mais il ne parle pas."
+   }
+  ],
+  "themes-et-analyse": [
+   {
+    "q": "Quels sont les thèmes principaux de Tartuffe ?",
+    "r": "Le thème central est l’hypocrisie religieuse. Il s’accompagne de l’aveuglement d’Orgon, de l’autorité abusive du père, du mariage forcé, du désir caché sous la piété et de la justice du roi. La pièce réfléchit aussi au théâtre, puisque Tartuffe joue un rôle et qu’Elmire en joue un autre pour le démasquer."
+   },
+   {
+    "q": "Quelle est la morale de Tartuffe ?",
+    "r": "La pièce n’a pas de morale écrite, mais Cléante en donne l’esprit : il faut distinguer la vertu de ses apparences et ne tomber dans aucun excès. Ne pas croire un homme sur ses grimaces, et ne pas mépriser tous les croyants à cause d’un imposteur. Orgon commet successivement les deux erreurs."
+   }
+  ],
+  "citations": [
+   {
+    "q": "Quelle citation de Tartuffe parle le mieux de l’hypocrisie ?",
+    "r": "On retient souvent celle de l’acte IV, scène 5 : « Et ce n’est pas pécher que pécher en silence. » Tartuffe y avoue que seul le scandale compte à ses yeux. Dorine offre une formule plus directe à l’acte I, scène 1 : « Tout son fait, croyez-moi, n’est rien qu’hypocrisie. »"
+   }
+  ],
+  "fiche-bac": [
+   {
+    "q": "Que faut-il retenir de Tartuffe pour une fiche de lecture ?",
+    "r": "Une comédie de Molière en cinq actes et en vers, jouée d’abord en 1664, autorisée en 1669. Un faux dévot s’empare d’une famille grâce à la crédulité du père. Trois scènes sont à connaître : l’exposition (I, 1), la déclaration à Elmire (III, 3) et Orgon sous la table (IV, 5). L’enjeu est de séparer la vraie piété de la fausse."
+   }
+  ]
+ }
+}

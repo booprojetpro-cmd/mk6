@@ -219,7 +219,7 @@ def main():
         if b["id"] not in contenus:
             l = PC.subpages_legeres(b, b["id"] in demandees and b["lang"] == "fr" and data.get(b["id"], {}).get("mots", 0) > 3000)
             if l: PC.LEGERES[b["id"]] = l
-    memoriser_pages([f for d_ in ("livres", "oeuvres", "listes", "etudes", "methode") for f in glob.glob(os.path.join(ROOT, d_, "**", "*.html"), recursive=True)]
+    memoriser_pages([f for d_ in ("livres", "oeuvres", "listes", "etudes", "methode", "citations") for f in glob.glob(os.path.join(ROOT, d_, "**", "*.html"), recursive=True)]
                     + [f for f in glob.glob(os.path.join(ROOT, "*.html")) if "%%" not in f and os.path.relpath(f, ROOT) in LASTMOD])
     # on repart de zéro dans livres/ (pages générées uniquement ; seo.css et img/ restent)
     for f in glob.glob(os.path.join(OUT, "*.html")) + glob.glob(os.path.join(OUT, "*", "*.html")):
@@ -245,8 +245,14 @@ def main():
         tot = sum(data.get(x["id"], {}).get("mots", 0) for x in lst)
         intro = f"Les {len(lst)} livres de {E(a)} sur PROMET, du plus court au plus long"
         intro += f" : {nb(tot)} mots au total, soit environ {duree(tot / 230)} de lecture." if tot else "."
-        listing(f"livres/{s}.html", trunc(f"{a} : {len(lst)} livres à lire en ligne | Éditions Promet", 65),
-                f"{a} : ses livres", intro, lst, data, reg)
+        x = PM.auteurs().get(a)
+        extra = ""
+        if x:
+            byid_ = {y["id"]: y for y in books}
+            lien_ = lambda m: f'<a href="{byid_[int(m[1])]["slug"]}.html">{E(byid_[int(m[1])]["title"])}</a>'
+            extra = f'<div class="redac"><section><h2>Qui est {E(a)} ?</h2><p>{E(x["bio"])}</p></section>\n<section><h2>Par quel livre commencer ?</h2><p>{re.sub(r"{(\d+)}", lien_, E(x["commencer"]))}</p></section></div>\n<h2>Tous ses livres sur PROMET</h2>\n'
+        listing(f"livres/{s}.html", trunc(f"{a} : ses livres et par où commencer" if x else f"{a} : {len(lst)} livres à lire en ligne | Éditions Promet", 65),
+                f"{a} : ses livres", intro, lst, data, reg, extra)
     listing("livres/livres-audio.html", f"{len(al)} livres audio gratuits à écouter en ligne | Éditions Promet", "Livres audio",
             f"{len(al)} classiques à écouter sur PROMET, avec le texte à suivre en parallèle. Durées réelles, du plus court au plus long.",
             sorted(al, key=lambda x: data.get(x["id"], {}).get("ecoute_min", 0)), data, reg)

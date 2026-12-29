@@ -1,0 +1,905 @@
+{
+ "id": 458,
+ "titre_court": "L’École des femmes",
+ "genre": "comédie en cinq actes et en vers",
+ "date": "1662",
+ "reponse_directe": "L’École des femmes est une comédie en cinq actes et en vers de Molière, créée le 26 décembre 1662. Arnolphe, 42 ans, a fait élever Agnès dans l’ignorance pour l’épouser sans risquer d’être trompé. Mais la jeune fille tombe amoureuse d’Horace et, malgré toutes les précautions du tuteur, finit par lui échapper.",
+ "resume_court": "Un bourgeois obsédé par le cocuage croit avoir trouvé la parade : une épouse sotte, formée au couvent selon ses ordres. À son retour de voyage, un jeune homme lui confie, sans savoir à qui il parle, qu’il courtise la belle enfermée. Informé de tout, le jaloux échoue pourtant à chaque acte. Au dénouement, le père d’Agnès revient d’Amérique, la destine justement à Horace, et Arnolphe s’enfuit sans pouvoir parler.",
+ "resume": [
+  "Acte I. Arnolphe annonce à son ami Chrysalde qu’il se marie le lendemain. Chrysalde s’inquiète : Arnolphe se moque depuis toujours des maris trompés, et la ville entière rira de lui à la première mésaventure. Arnolphe se croit à l’abri. Il a remarqué Agnès quand elle avait quatre ans, l’a obtenue d’une paysanne pauvre, l’a fait élever dans un petit couvent pour la garder ignorante, puis l’a logée à l’écart avec deux valets aussi simples qu’elle, Alain et Georgette. Il veut aussi qu’on l’appelle désormais monsieur de la Souche. Rentré chez lui après dix jours d’absence, il trouve Agnès à sa couture et s’en félicite. Mais il rencontre Horace, le fils de son ami Oronte, et lui prête cent pistoles. Le jeune homme lui raconte alors qu’il est amoureux d’une certaine Agnès, gardée par un jaloux ridicule nommé de la Zousse ou Souche. Arnolphe se tait et souffre.",
+  "Acte II. Furieux, Arnolphe terrorise ses valets, puis se calme pour interroger Agnès. Elle lui annonce que le petit chat est mort, puis raconte tout sans gêne : les révérences échangées depuis le balcon, la vieille femme venue lui dire qu’elle avait blessé un jeune homme, les visites, la cassette offerte, les baisers sur les mains et les bras, le ruban emporté. Arnolphe, soulagé que rien de plus grave ne soit arrivé, lui explique que ces caresses sont un péché que seul le mariage efface. Agnès demande aussitôt à être mariée et croit que ce sera avec Horace. Arnolphe la détrompe et lui ordonne de chasser le galant en lui jetant une pierre.",
+  "Acte III. Agnès a obéi. Arnolphe, ravi, lui fait un long discours sur les devoirs de l’épouse, la menace de l’enfer et lui fait lire les Maximes du mariage. Resté seul, il se vante de pouvoir la modeler comme un morceau de cire. Horace revient et lui apprend la vérité : avec la pierre, Agnès a lancé une lettre où elle avoue son amour et sa peur d’être trompée. Arnolphe doit rire avec lui, puis découvre, seul, qu’il aime vraiment la jeune fille.",
+  "Acte IV. Le tuteur prépare sa défense. Un notaire venu dresser le contrat croit que ses paroles s’adressent à lui, et la scène tourne au dialogue de sourds. Arnolphe fait répéter à ses valets la manière de repousser Horace. Mais celui-ci lui révèle qu’il vient d’être caché par Agnès dans une armoire pendant que le jaloux cassait des vases, et qu’il doit monter la nuit même par une échelle. Chrysalde conseille à son ami de prendre le cocuage avec philosophie. Arnolphe refuse et place Alain et Georgette en embuscade avec des bâtons.",
+  "Acte V. À l’aube, Arnolphe croit Horace mort sous les coups. Le jeune homme reparaît : il est seulement tombé et a fait le mort. Agnès, accourue, s’est enfuie avec lui. Pour la protéger, Horace la confie à Arnolphe, qui cache son visage dans son manteau. Une fois seuls, il se découvre. Agnès lui tient tête : elle aime Horace, elle le dit, et elle reproche à son tuteur de l’avoir laissée dans l’ignorance. Arnolphe menace, puis supplie, prêt à tout accepter. Rien ne la touche, et il décide de l’enfermer au couvent.",
+  "Oronte arrive avec Enrique, revenu riche d’Amérique après quatorze ans, pour marier Horace à la fille de ce dernier. Horace supplie Arnolphe d’empêcher ce mariage ; Arnolphe, au contraire, presse le père de l’imposer, et le jeune homme découvre enfin que son confident est monsieur de la Souche. Au moment où le tuteur emmène Agnès, Oronte et Chrysalde révèlent la vérité : elle est née du mariage secret d’Enrique et d’Angélique, la sœur de Chrysalde. La fiancée imposée est donc Agnès elle-même. Arnolphe s’en va sans pouvoir prononcer autre chose qu’un cri, et tous rentrent dans la maison pour démêler l’affaire."
+ ],
+ "chapitres": [
+  {
+   "titre": "Acte I, scène 1 — Arnolphe expose son système à Chrysalde",
+   "resume": "Arnolphe annonce à Chrysalde qu’il se marie le lendemain. Son ami le met en garde : à force de railler les maris trompés, il deviendra la risée de la ville au moindre faux pas. Arnolphe répond qu’il épouse une fille ignorante, choisie à quatre ans, élevée au couvent selon ses ordres et logée à l’écart. Chrysalde objecte qu’une sotte peut trahir son devoir sans même le savoir. Arnolphe rapporte en riant qu’Agnès lui a demandé si les enfants se faisaient par l’oreille. Il exige enfin d’être appelé monsieur de la Souche. Chacun quitte l’autre en le jugeant un peu fou.",
+   "citation": "Épouser une sotte est pour n’être point sot."
+  },
+  {
+   "titre": "Acte I, scène 2 — Arnolphe à la porte de sa maison",
+   "resume": "Après dix jours d’absence, Arnolphe frappe chez lui. Alain et Georgette se renvoient la corvée d’ouvrir : elle souffle le feu, il protège son moineau du chat. Quand leur maître menace de priver de nourriture pendant quatre jours celui qui n’ouvrira pas, tous deux se précipitent et se bousculent. Arnolphe reçoit un coup destiné à Georgette. Il ôte ensuite trois fois le chapeau de la tête d’Alain, qui lui parle sans se découvrir. Cette scène de farce montre déjà un maître mal servi par la bêtise qu’il a voulue autour de lui.",
+   "citation": "J’empêche, peur du chat, que mon moineau ne sorte."
+  },
+  {
+   "titre": "Acte I, scène 3 — Les nouvelles données par Georgette",
+   "resume": "En attendant Agnès, Arnolphe demande à Georgette si la jeune fille a été triste de son départ. La servante répond d’abord que non, puis se reprend en voyant qu’elle déplaît. Elle assure qu’Agnès croyait le voir revenir à toute heure et prenait pour lui chaque cheval, âne ou mulet qui passait devant la maison. Le compliment est maladroit, puisqu’il rapproche le maître d’une bête de somme. En quelques vers, Molière fait comprendre qu’Arnolphe entend ce qu’il veut entendre et que la réponse sincère était la première.",
+   "citation": "Elle vous croyoit voir de retour à toute heure"
+  },
+  {
+   "titre": "Acte I, scène 4 — La première apparition d’Agnès",
+   "resume": "Agnès descend, son ouvrage à la main, ce qu’Arnolphe prend pour une preuve de vertu. Elle répond poliment à ses questions : elle est contente de le revoir et n’a souffert que des puces, la nuit. Arnolphe sous-entend qu’elle aura bientôt un mari pour les chasser ; elle répond sans saisir l’allusion. Elle coud des cornettes, après avoir fini les chemises de nuit et les coiffes de son tuteur. Il la renvoie en promettant de lui parler bientôt d’affaires importantes. Elle n’a rien dit d’Horace, mais personne ne lui a rien demandé.",
+   "citation": "Hors les puces, qui m’ont la nuit inquiétée."
+  },
+  {
+   "titre": "Acte I, scène 5 — Arnolphe défie les femmes savantes",
+   "resume": "Seul, Arnolphe triomphe. Il s’adresse aux femmes cultivées de son temps, à leurs vers, à leurs romans et à leurs billets doux, et affirme que toute leur science ne vaut pas la pudique ignorance d’Agnès. La fortune ne compte pas pour lui, pourvu que l’honneur soit sauf. Il n’achève pas sa phrase : il aperçoit quelqu’un. L’ironie est immédiate, car le visiteur qui s’avance est justement le jeune homme qui a mis cet honneur en danger. Dans beaucoup d’éditions, ces quelques vers terminent la scène 3.",
+   "citation": "De valoir cette honnête et pudique ignorance."
+  },
+  {
+   "titre": "Acte I, scène 6 — Horace se confie à Arnolphe",
+   "resume": "L’édition suivie imprime encore « Scène V » en tête de cette rencontre, qui porte souvent le numéro 4 ailleurs. Arnolphe retrouve Horace, fils de son ami Oronte, et lui prête cent pistoles. Il l’invite à raconter ses conquêtes, espérant une histoire de mari trompé de plus. Horace lui désigne alors la maison aux murs rougis où vit Agnès et se moque du jaloux qui la cache, un certain de la Zousse ou Souche. L’argent emprunté servira à la lui enlever. Arnolphe étouffe sa douleur, puis décide de faire parler encore le jeune homme.",
+   "citation": "Et l’on cherche souvent plus qu’on ne veut trouver."
+  },
+  {
+   "titre": "Acte II, scène 1 — Le tuteur prépare son enquête",
+   "resume": "Arnolphe n’a pas rattrapé Horace et finit par s’en réjouir : son trouble l’aurait trahi, et il ne veut pas que le jeune homme apprenne qui il est. Il refuse cependant de laisser le champ libre au galant et veut savoir jusqu’où l’affaire est allée. Il considère déjà Agnès comme sa femme, si bien que toute faute de la jeune fille retomberait sur lui. Le monologue le montre moins inquiet pour elle que pour sa propre réputation. Il maudit son voyage et frappe à la porte.",
+   "citation": "Elle n’a pu faillir sans me couvrir de honte"
+  },
+  {
+   "titre": "Acte II, scène 2 — La colère contre les valets",
+   "resume": "Arnolphe convoque Alain et Georgette, les traite de canaille et exige de savoir comment un homme est entré chez lui. Sa fureur est telle qu’il ne termine plus ses phrases, suffoque et menace d’assommer le premier qui bougera. Les deux valets, terrorisés, tombent à genoux ; Alain croit son maître mordu par un chien enragé. À bout de souffle, Arnolphe comprend qu’il n’apprendra rien ainsi. Il préfère interroger Agnès avec douceur et décide d’aller la chercher lui-même pour qu’elle ne soit pas prévenue.",
+   "citation": "Quelque chien enragé l’a mordu, je m’assure."
+  },
+  {
+   "titre": "Acte II, scène 3 — La jalousie expliquée par un potage",
+   "resume": "Remis de leur peur, Alain et Georgette se demandent pourquoi leur maître cache ainsi Agnès. Alain explique la jalousie par une comparaison : si un affamé venait manger dans le potage de Georgette, elle se mettrait en colère ; la femme est de même le potage de l’homme. Georgette objecte que certains maris paraissent contents de voir leur femme entourée de beaux messieurs. Alain répond que tous n’ont pas cette amitié gloutonne. Sous la bouffonnerie, la comparaison dit crûment ce qu’est Agnès pour Arnolphe : un bien à consommer seul.",
+   "citation": "La femme est en effet le potage de l’homme"
+  },
+  {
+   "titre": "Acte II, scène 4 — Réciter l’alphabet pour se calmer",
+   "resume": "Arnolphe revient avec Agnès. Dans un court aparté, il rappelle le conseil donné par un Grec à l’empereur Auguste : quand la colère monte, il faut réciter son alphabet avant d’agir. Il dit avoir appliqué la leçon et avoir proposé une promenade pour amener adroitement la conversation sur ses soupçons. Il renvoie les valets. La référence savante et le remède enfantin forment un contraste comique, et le spectateur attend de voir combien de temps durera ce calme de commande.",
+   "citation": "Et lui sondant le cœur, s’éclaircir doucement."
+  },
+  {
+   "titre": "Acte II, scène 5 — « Le petit chat est mort »",
+   "resume": "Après quelques banalités, dont la mort du petit chat, Arnolphe évoque la visite d’un inconnu. Agnès confirme aussitôt et raconte les révérences au balcon, le message de la vieille, la guérison du jeune homme, ses caresses. Elle hésite à dire ce qu’il lui a pris : Arnolphe imagine le pire, il ne s’agit que d’un ruban. Il lui apprend que ces plaisirs sont un péché hors du mariage. Elle veut donc se marier tout de suite, mais avec Horace. Arnolphe lui impose un autre mari et lui ordonne de recevoir le galant à coups de pierre.",
+   "citation": "Le petit chat est mort."
+  },
+  {
+   "titre": "Acte III, scène 1 — La victoire apparente d’Arnolphe",
+   "resume": "Arnolphe félicite Agnès, qui a jeté la pierre et fermé la porte à Horace. Il se présente comme un sage directeur de conscience et compare les jeunes élégants, avec leurs rubans et leurs plumes, à des démons aux griffes cachées. Il annonce que les noces ne doivent plus attendre et qu’un petit discours s’impose auparavant. Georgette et Alain promettent de ne plus laisser entrer Horace ; Alain lui en veut surtout d’avoir donné deux écus trop légers. Arnolphe les envoie chercher le notaire.",
+   "citation": "Mais comme je vous dis la griffe est là-dessous."
+  },
+  {
+   "titre": "Acte III, scène 2 — Le sermon et les Maximes du mariage",
+   "resume": "Assis, Arnolphe fait tenir Agnès debout devant lui. Il lui rappelle la bassesse dont il la tire, puis expose sa doctrine : l’homme commande, la femme obéit et baisse les yeux. Il la menace des chaudières de l’enfer si elle écoute les galants. Il lui remet ensuite un livret, les Maximes du mariage, et lui fait lire à voix haute dix règles qui interdisent parure, visites, cadeaux, papier, encre, jeu et promenades. Il l’arrête à la onzième. Agnès, d’un bout à l’autre, ne prononce que les mots du livre.",
+   "citation": "Du côté de la barbe est la toute-puissance."
+  },
+  {
+   "titre": "Acte III, scène 3 — Un morceau de cire",
+   "resume": "Arnolphe est convaincu d’avoir fait le bon choix. Une fille simple se corrige en deux mots, pense-t-il, et il façonnera son âme à son gré. Une femme d’esprit, au contraire, se moque des leçons et trouve toujours un détour pour tromper son mari. Il se réjouit aussi de la mésaventure d’Horace, victime de son bavardage, défaut qu’il attribue à tous les Français. Apercevant le jeune homme, il se promet de savourer son chagrin. La scène suivante démentira chacune de ces certitudes.",
+   "citation": "Comme un morceau de cire entre mes mains elle est"
+  },
+  {
+   "titre": "Acte III, scène 4 — La lettre attachée à la pierre",
+   "resume": "Horace raconte que les valets l’ont chassé et qu’Agnès lui a jeté un grès. Arnolphe fait semblant de le plaindre. Mais la pierre était accompagnée d’une lettre : l’amour, dit Horace, donne de l’esprit à la plus innocente. Il rit du jaloux joué par sa propre ruse et force Arnolphe à rire avec lui. Il lit ensuite la lettre d’Agnès, seul passage en prose de la comédie, où elle avoue sa tendresse et la conscience de son ignorance. La vieille entremetteuse étant morte, il demande de l’aide à Arnolphe, qui refuse.",
+   "citation": "Il le faut avouer, l’amour est un grand maître"
+  },
+  {
+   "titre": "Acte III, scène 5 — Arnolphe découvre qu’il aime",
+   "resume": "Resté seul, Arnolphe laisse éclater sa souffrance. Il ne comprend pas qu’une innocente ait eu tant de présence d’esprit et la soupçonne d’avoir joué la comédie. La blessure n’est plus seulement celle de l’honneur : il reconnaît qu’il souffre dans son cœur et qu’il ne peut se passer d’Agnès malgré ce qu’il appelle sa trahison. Il se traite de sot, voudrait se gifler, puis prie le Ciel de lui épargner la disgrâce des maris ou de lui donner la patience de certains. Le personnage devient plus complexe.",
+   "citation": "Et cependant je l’aime, après ce lâche tour"
+  },
+  {
+   "titre": "Acte IV, scène 1 — Une colère amoureuse",
+   "resume": "Arnolphe sort de chez Agnès, qu’il est allé observer. Elle est restée parfaitement tranquille, et ce calme l’a mis hors de lui. Il avoue pourtant qu’il ne l’a jamais trouvée si belle et que sa colère redouble son désir. Il rappelle les treize années passées à la préparer pour lui et ne supporte pas l’idée qu’un jeune fou la lui prenne alors qu’elle est à demi mariée. Il se jure de faire échouer les espérances d’Horace.",
+   "citation": "Et cependant jamais je ne la vis si belle"
+  },
+  {
+   "titre": "Acte IV, scène 2 — Le quiproquo du notaire",
+   "resume": "Le notaire arrive pour le contrat. Arnolphe, qui ne le voit pas, continue de penser tout haut à ses ennuis ; le notaire prend chaque phrase pour une question et y répond en termes de douaire, de dot et de préciput. Quand Arnolphe l’aperçoit enfin, l’homme de loi lui récite toute sa science et se vexe de le voir hausser les épaules. Arnolphe le renvoie en remettant l’affaire. Le mariage prévu pour le soir même est donc suspendu, au milieu d’un dialogue de sourds.",
+   "citation": "Je l’aime, et cet amour est mon grand embarras."
+  },
+  {
+   "titre": "Acte IV, scène 3 — Le message du notaire",
+   "resume": "Cette scène de quelques vers prolonge la précédente. Le notaire, vexé d’avoir été dérangé pour rien, demande à Alain si c’est bien lui qui est venu le chercher. Il charge alors les deux valets de dire à leur maître, de sa part, qu’il est un fou fieffé. Georgette promet de ne pas y manquer. Après Chrysalde au premier acte et Horace dans ses confidences, c’est un troisième personnage qui juge Arnolphe fou, et les domestiques acceptent volontiers de le lui répéter.",
+   "citation": "Que c’est un fou fieffé."
+  },
+  {
+   "titre": "Acte IV, scène 4 — La répétition avec les valets",
+   "resume": "Arnolphe flatte soudain Alain et Georgette, qu’il appelle ses vrais amis, et les prépare à repousser Horace. Il joue lui-même le rôle du galant, supplie, complimente, offre de l’argent. Les valets, ravis de l’exercice, le traitent de sot, de nigaud, de fripon et de benêt, et le poussent dehors. Ils ont seulement oublié de refuser l’argent. Ce petit théâtre dans le théâtre permet aux domestiques d’insulter leur maître sur son ordre, et la leçon échoue sur le point le plus important.",
+   "citation": "Oui, fort bien, hors l’argent, qu’il ne fallait pas prendre."
+  },
+  {
+   "titre": "Acte IV, scène 5 — Un espion au coin de la rue",
+   "resume": "Dans ce court monologue, Arnolphe renforce la surveillance. Il compte engager comme espion le savetier du coin et interdire la maison à toutes les marchandes qui pourraient porter des messages : vendeuses de rubans, perruquières, coiffeuses, gantières, revendeuses. Fier de son expérience du monde, il pense qu’aucun billet ne passera. Le spectateur vient d’apprendre au troisième acte qu’Agnès n’a eu besoin de personne pour en envoyer un, et Horace entre au même instant pour annoncer un nouvel exploit.",
+   "citation": "Enfin j’ai vu le monde et j’en sais les finesses."
+  },
+  {
+   "titre": "Acte IV, scène 6 — Horace dans l’armoire",
+   "resume": "Horace raconte qu’Agnès, depuis son balcon, lui a fait signe et lui a ouvert la porte du jardin. À peine étaient-ils dans la chambre que le jaloux montait : elle a enfermé Horace dans une grande armoire. De là, il a entendu Arnolphe marcher, soupirer, frapper un petit chien et casser des vases. Il ajoute qu’il doit revenir la nuit même : il toussera trois fois, Agnès ouvrira la fenêtre et il montera par une échelle. Il remercie Arnolphe de partager sa joie, et part se préparer.",
+   "citation": "Mon jaloux inquiet, sans dire son ennui, / Est sorti de la chambre, et moi de mon étui."
+  },
+  {
+   "titre": "Acte IV, scène 7 — Vingt ans de précautions inutiles",
+   "resume": "Arnolphe s’en prend au destin. Pendant vingt ans, il a étudié en philosophe les malheurs des maris afin d’y échapper, et une innocente aidée d’un étourdi ruine tous ses calculs. Il refuse pourtant de céder : si le cœur d’Agnès lui est volé, il empêchera qu’on prenne le reste. Il lui demeure un avantage, puisque son rival lui livre lui-même ses plans. Le ton solennel, proche de celui d’un héros de tragédie, contraste avec la nature très commune du malheur redouté.",
+   "citation": "Fasse son confident de son propre rival."
+  },
+  {
+   "titre": "Acte IV, scène 8 — Chrysalde fait l’éloge du juste milieu",
+   "resume": "Chrysalde vient pour le souper promis et trouve Arnolphe de mauvaise humeur. Il lui reproche de placer tout l’honneur d’un homme dans la fidélité de sa femme, comme si être avare, fourbe ou lâche comptait moins. Il ne loue pas les maris complaisants, mais blâme aussi ceux qui font du bruit : le mal dépend de la façon de le recevoir. Il préfère même ce sort à la compagnie d’une épouse vertueuse et acariâtre. Arnolphe se moque, puis jure qu’il ne sera jamais trompé.",
+   "citation": "Le cocuage n’est que ce que l’on le fait"
+  },
+  {
+   "titre": "Acte IV, scène 9 — L’embuscade",
+   "resume": "Arnolphe demande l’aide d’Alain et de Georgette. Un homme doit monter cette nuit par une échelle dans la chambre d’Agnès : ils l’attendront avec de bons bâtons et le frapperont quand il touchera au dernier échelon, sans prononcer le nom de leur maître. Les valets acceptent avec entrain, et Georgette assure que sa main n’est pas en reste. Arnolphe conclut que si tous les maris de la ville recevaient ainsi les galants, il y aurait moins de cocus. L’acte s’achève sur ce projet violent.",
+   "citation": "Le nombre des cocus ne serait pas si grand."
+  },
+  {
+   "titre": "Acte V, scène 1 — Arnolphe croit Horace mort",
+   "resume": "Le jour va se lever. Alain et Georgette ont obéi, mais avec trop d’énergie : Arnolphe est persuadé qu’Horace est mort sous les coups. Il leur reproche d’avoir frappé la tête alors qu’il avait demandé le dos, puis leur ordonne de rentrer et de se taire. Il se demande que faire et comment annoncer la nouvelle à Oronte, son vieil ami. La panique est réelle, mais son souci de distinguer entre battre et assommer reste comique.",
+   "citation": "L’ordre était de le battre, et non de l’assommer"
+  },
+  {
+   "titre": "Acte V, scène 2 — Horace confie Agnès à Arnolphe",
+   "resume": "Dans la pénombre, Arnolphe se heurte à Horace, bien vivant. Le jeune homme explique que sa chute lui a évité les coups et qu’il a fait le mort. Agnès, attirée par le bruit, l’a rejoint et n’a plus voulu rentrer. Il l’aime trop pour abuser de sa confiance et cherche un refuge pour elle, le temps d’apaiser son père. Il prie donc Arnolphe de la loger. Celui-ci accepte avec une joie qu’il ne cache pas et demande qu’on la lui amène dans un endroit sombre.",
+   "citation": "J’aimerais mieux mourir que l’avoir abusée"
+  },
+  {
+   "titre": "Acte V, scène 3 — Les adieux dans l’obscurité",
+   "resume": "Horace amène Agnès et lui demande de suivre cet ami sûr. Arnolphe, le nez dans son manteau, lui prend la main sans être reconnu. Les deux jeunes gens échangent des mots tendres et simples : Agnès affirme qu’elle aime plus qu’elle n’est aimée et s’inquiète de suivre un inconnu. Arnolphe, impatient, la tire. Horace part, persuadé que son bonheur est désormais en sécurité. Le spectateur, seul à tout savoir, voit la jeune fille remise à l’homme qu’elle vient de fuir.",
+   "citation": "Quand je ne vous vois point, je ne suis point joyeuse."
+  },
+  {
+   "titre": "Acte V, scène 4 — Agnès tient tête à Arnolphe",
+   "resume": "Arnolphe se découvre et accable Agnès de reproches. Elle répond avec calme : Horace veut l’épouser, elle a donc suivi la leçon reçue. Elle avoue l’aimer, dit qu’elle n’aime pas son tuteur et lui reproche une éducation dont elle a honte. Il lève presque la main, puis s’attendrit, soupire, propose de s’arracher les cheveux et promet de fermer les yeux sur sa conduite. Elle répond qu’Horace ferait plus avec deux mots. Humilié, il annonce qu’il l’enfermera au couvent.",
+   "citation": "Horace avec deux mots en ferait plus que vous."
+  },
+  {
+   "titre": "Acte V, scène 5 — Agnès sous bonne garde",
+   "resume": "Alain vient signaler une disparition étrange : Agnès et le prétendu mort sont partis ensemble. Arnolphe lui montre la jeune fille et ordonne de l’enfermer dans sa chambre, où Horace n’ira pas la chercher. Il lui faut seulement une demi-heure pour trouver une voiture et la conduire ailleurs. Il recommande aux valets de ne pas la quitter des yeux et veut croire que l’éloignement la guérira de son amour. La réplique d’Alain sur le corps mort relance un instant la farce.",
+   "citation": "Qu’Agnès et le corps mort s’en sont allés ensemble."
+  },
+  {
+   "titre": "Acte V, scène 6 — Le mariage annoncé d’Horace",
+   "resume": "Horace accourt, désespéré. Son père vient d’arriver avec Enrique et l’a marié sans le prévenir à la fille unique de cet homme. Il a failli s’évanouir et s’est enfui pour devancer la visite. Il supplie Arnolphe de ne rien révéler de son amour et d’user de son influence pour retarder cette union. Arnolphe promet tout en réponses très brèves. Horace va jusqu’à l’appeler son véritable père, au moment où celui-ci tient enfin le moyen de se débarrasser de lui.",
+   "citation": "Et je vous tiens mon véritable père."
+  },
+  {
+   "titre": "Acte V, scène 7 — La trahison du confident",
+   "resume": "Enrique salue Chrysalde, frère de sa femme disparue, et lui demande d’approuver le mariage de sa fille avec Horace. Arnolphe, chargé de plaider pour le jeune homme, fait le contraire : il conseille à Oronte d’user de son autorité et de forcer son fils. Chrysalde s’étonne de cet empressement et trouve qu’il ne faut pas contraindre Horace. En corrigeant Oronte sur le nom de son ami, il lâche celui de monsieur de la Souche. Horace comprend tout à coup à qui il se confiait depuis le début.",
+   "citation": "C’est Monsieur de la Souche, on vous l’a déjà dit."
+  },
+  {
+   "titre": "Acte V, scène 8 — Agnès veut s’échapper",
+   "resume": "Georgette vient chercher du renfort : Agnès tente sans cesse de fuir et pourrait se jeter par la fenêtre. Arnolphe demande qu’on la lui amène, car il compte l’emmener sur-le-champ. Il se moque d’Horace en lui rappelant que chacun a son tour, comme dit le proverbe, et presse Oronte de fixer la date de la cérémonie, à laquelle il s’invite lui-même. Horace se croit perdu. Le triomphe d’Arnolphe semble complet, juste avant que tout se retourne.",
+   "citation": "Et chacun a son tour, comme dit le proverbe."
+  },
+  {
+   "titre": "Acte V, scène 9 — Le secret de la naissance d’Agnès",
+   "resume": "Arnolphe présente Agnès à Horace pour un adieu moqueur et veut partir avec elle. Oronte l’arrête : la fiancée destinée à Horace se trouve justement chez lui. En se relayant, Chrysalde et Oronte racontent qu’Agnès est née du mariage secret d’Enrique et d’Angélique, qu’elle a été confiée à une paysanne, puis remise à Arnolphe à quatre ans. Chrysalde lui conseille de ne pas se marier, seul moyen sûr de n’être point trompé. Arnolphe sort, incapable de parler.",
+   "citation": "Si n’être point cocu vous semble un si grand bien, / Ne vous point marier en est le vrai moyen."
+  },
+  {
+   "titre": "Acte V, scène 10 — Tout finit pour le mieux",
+   "resume": "Oronte s’étonne de la fuite d’Arnolphe. Horace lui explique que le hasard avait déjà réalisé le projet des pères : la jeune fille qu’il refusait sans la connaître est celle à qui il s’était engagé. Enrique, ému, embrasse sa fille. Chrysalde invite tout le monde à entrer pour éclaircir l’histoire, rembourser les soins du tuteur et remercier le Ciel. Agnès est présente mais ne dit rien. D’autres éditions rattachent ces derniers vers à la scène 9.",
+   "citation": "Et rendre grâce au Ciel qui fait tout pour le mieux."
+  }
+ ],
+ "personnages_intro": "La liste des personnages compte neuf rôles, auxquels s’ajoute une vieille entremetteuse dont on parle sans la voir. Tous gravitent autour d’Arnolphe, présent dans presque toutes les scènes.",
+ "personnages": [
+  {
+   "nom": "Arnolphe",
+   "role": "bourgeois de 42 ans, tuteur d’Agnès, dit monsieur de la Souche",
+   "description": "Arnolphe est riche, sociable, généreux avec ses amis : il prête cent pistoles à Horace sans hésiter. Mais une idée fixe le gouverne, la peur d’être trompé. Il collectionne les histoires de maris malheureux et croit avoir trouvé une méthode infaillible, épouser une ignorante. Il a donc choisi Agnès à quatre ans et l’a fait élever pour lui. Sa vanité se lit dans son changement de nom, qui causera sa perte en permettant à Horace de le prendre pour confident. D’abord sûr de lui, il devient colérique, puis malheureux : à partir de l’acte III, il découvre qu’il aime celle qu’il voulait seulement posséder. À l’acte V, scène 4, il supplie, prêt à renoncer à tous ses principes. Il reste ridicule jusqu’à sa sortie muette, mais sa souffrance est réelle. D’après une note de l’édition, Molière jouait lui-même ce rôle.",
+   "citation": "Je suis maître, je parle : allez, obéissez.",
+   "citation_source": "acte II, scène 5"
+  },
+  {
+   "nom": "Agnès",
+   "role": "jeune fille élevée par Arnolphe, fille d’Enrique",
+   "description": "Agnès a quatre ans quand Arnolphe la remarque, et treize autres années ont passé depuis. Elle sait coudre, prier et obéir ; on lui a caché tout le reste. Au début, elle répond à tout avec une franchise qui fait rire et qui inquiète son tuteur. Elle ne ment pas : elle ignore qu’il y aurait quelque chose à cacher. L’amour la transforme vite. À l’acte III, elle obéit à l’ordre de jeter la pierre, mais y joint une lettre où elle reconnaît qu’on l’a tenue dans l’ignorance. À l’acte IV, elle cache Horace dans une armoire. À l’acte V, elle s’enfuit et répond à Arnolphe avec une logique qui le désarme. Son nom est devenu, selon l’éditeur, synonyme d’ingénuité ; la pièce raconte pourtant comment elle en sort. Au dénouement, elle est réclamée par son père et promise à celui qu’elle aime, sans avoir la parole.",
+   "citation": "Je ne veux plus passer pour sotte, si je puis.",
+   "citation_source": "acte V, scène 4"
+  },
+  {
+   "nom": "Horace",
+   "role": "jeune amoureux d’Agnès, fils d’Oronte",
+   "description": "Horace est arrivé en ville depuis neuf jours quand Arnolphe le rencontre. Séduisant, dépensier et bavard, il raconte ses amours au premier ami de son père venu, qui se trouve être son rival. Il recommence à chaque acte, si bien qu’Arnolphe connaît tous ses plans et ne parvient jamais à les empêcher. Au début, il parle d’Agnès comme d’une conquête, un joli bijou à enlever. La lettre le touche, et la fuite de la jeune fille révèle un amoureux honnête : il pourrait profiter d’elle, il préfère la mettre à l’abri. Il compte beaucoup sur la chance et peu sur la réflexion, au point de rendre Agnès à celui qu’elle fuyait. C’est la révélation de l’acte V, et non son habileté, qui lui donne raison.",
+   "citation": "L’allégresse du cœur s’augmente à la répandre",
+   "citation_source": "acte IV, scène 6"
+  },
+  {
+   "nom": "Chrysalde",
+   "role": "ami d’Arnolphe, oncle d’Agnès",
+   "description": "Chrysalde ouvre la pièce avec Arnolphe et lui donne la réplique dans les deux grandes discussions sur le mariage, à l’acte I, scène 1 et à l’acte IV, scène 8. Il avertit son ami que celui qui se moque des autres sera moqué, et lui fait remarquer qu’une sotte peut mal agir sans le vouloir. Il prêche la mesure : ni complaisance ni scandale. Son éloge du cocuage bien supporté contient aussi de la provocation, car il s’amuse à pousser Arnolphe à bout. Il n’est donc pas un simple porte-parole de Molière. Au dernier acte, il défend Horace contre un mariage forcé, prononce par hasard le nom de monsieur de la Souche et se révèle être l’oncle d’Agnès, frère d’Angélique. La dernière réplique de la pièce lui revient.",
+   "citation": "Mais il faut, pour le moins, qu’elle ose le vouloir",
+   "citation_source": "acte I, scène 1"
+  },
+  {
+   "nom": "Alain",
+   "role": "paysan, valet d’Arnolphe",
+   "description": "Alain garde la maison où vit Agnès. Arnolphe l’a choisi pour sa simplicité, et il en paie le prix : porte fermée, coup reçu, chapeau gardé sur la tête. Alain raisonne pourtant à sa manière. Sa comparaison de la femme avec un potage résume sans détour la jalousie de son maître. Il est intéressé : il a accepté l’argent d’Horace et se plaint seulement que les écus étaient trop légers. À l’acte IV, il prend plaisir à insulter Arnolphe pendant la répétition, puis à frapper Horace. Sa remarque sur le corps mort parti avec Agnès, à l’acte V, est l’une des dernières notes de farce de la pièce.",
+   "citation": "C’est que la jalousie… entends-tu bien",
+   "citation_source": "acte II, scène 3"
+  },
+  {
+   "nom": "Georgette",
+   "role": "paysanne, servante d’Arnolphe",
+   "description": "Georgette forme avec Alain un couple comique : ils se disputent, parlent en écho et réagissent en même temps. Elle corrige ses réponses selon l’humeur du maître, comme lorsqu’elle affirme d’abord qu’Agnès n’a pas été triste, puis le contraire. Plus curieuse qu’Alain, elle demande pourquoi certains maris laissent leur femme avec de beaux messieurs, et sa question touche au sujet même de la pièce. Elle se laisse acheter par Horace, puis promet de le chasser. À l’acte V, scène 8, c’est elle qui vient annoncer qu’Agnès cherche à s’échapper et pourrait sauter par la fenêtre : elle est alors le témoin de la révolte de la jeune fille.",
+   "citation": "Eh ! ne me mangez pas, Monsieur, je vous conjure.",
+   "citation_source": "acte II, scène 2"
+  },
+  {
+   "nom": "Enrique",
+   "role": "père d’Agnès, beau-frère de Chrysalde",
+   "description": "Enrique est nommé dès l’acte I par Horace, sans que personne comprenne son importance : un homme de la ville revient d’Amérique, où il a fait fortune en quatorze ans. Il n’entre en scène qu’à l’acte V. Il a épousé en secret Angélique, la sœur de Chrysalde, puis a dû quitter le pays et laisser leur fille à une paysanne. Veuf, il revient la chercher et la destine au fils d’Oronte. Il parle peu, avec gravité et émotion. Son rôle est celui du père retrouvé, figure traditionnelle du dénouement de comédie : son retour rend à Agnès un nom, une famille et une fortune.",
+   "citation": "Ah ! ma fille, je cède à des transports si doux.",
+   "citation_source": "acte V, scène 10"
+  },
+  {
+   "nom": "Oronte",
+   "role": "père d’Horace et ami d’Arnolphe",
+   "description": "Oronte est un vieil ami d’Arnolphe, qu’il n’a pas vu depuis quatre ans. Son nom apparaît à l’acte I, quand Horace remet une lettre de sa part, et son arrivée est redoutée par son fils à l’acte V. Il a conclu le mariage d’Horace sans lui demander son avis et se laisse convaincre par Arnolphe de faire respecter sa parole. Il incarne l’autorité paternelle ordinaire, moins cruelle qu’aveugle. C’est lui qui, à la scène 9, arrête Arnolphe et révèle que la fiancée promise à Horace vit chez son tuteur. Il partage ensuite avec Chrysalde le récit de la naissance d’Agnès.",
+   "citation": "C’est moi qui vous réponds de son obéissance.",
+   "citation_source": "acte V, scène 7"
+  },
+  {
+   "nom": "Le Notaire",
+   "role": "homme de loi appelé pour le contrat de mariage",
+   "description": "Le Notaire n’apparaît qu’à l’acte IV, dans deux scènes. Convoqué pour dresser le contrat d’Arnolphe et d’Agnès, il répond consciencieusement aux réflexions que le tuteur se fait à lui-même. Sa langue technique, pleine de douaires et de préciputs, produit un comique de mots et de quiproquo. Vexé, il étale son savoir et repart en déclarant son client fou. Comme les autres hommes de métier du théâtre de Molière, il ne voit le monde qu’à travers son jargon. Son départ signifie aussi que le mariage prévu pour le soir n’aura pas lieu.",
+   "citation": "Vous, qui me prétendez faire passer pour sot",
+   "citation_source": "acte IV, scène 2"
+  },
+  {
+   "nom": "La Vieille",
+   "role": "entremetteuse au service d’Horace, jamais en scène",
+   "description": "Cette vieille femme n’a pas de nom et ne paraît pas sur le théâtre. On la connaît par le récit d’Agnès, à l’acte II, scène 5 : elle aborde la jeune fille sur le pas de la porte, la bénit au nom de Dieu, puis lui annonce que ses yeux ont blessé un jeune homme qui va mourir. Agnès prend la métaphore galante au pied de la lettre et accepte de le guérir. Horace vante ensuite le génie de cette intermédiaire et apprend à Arnolphe qu’elle est morte depuis quatre jours. Dès lors, Agnès agit seule.",
+   "citation": "Mes yeux ont-ils du mal, pour en donner au monde ?",
+   "citation_source": "acte II, scène 5, réponse d’Agnès à la vieille"
+  }
+ ],
+ "analyse_intro": "La pièce part d’une idée simple, rendre une femme fidèle en la gardant ignorante, et montre acte après acte pourquoi elle échoue. Les questions suivantes sont celles que posent le plus souvent les élèves.",
+ "themes": [
+  {
+   "titre": "Quels sont les thèmes principaux de L’École des femmes ?",
+   "texte": [
+    "Le premier thème est le mariage, conçu par Arnolphe comme une prise de possession. Il ne demande jamais à Agnès si elle veut l’épouser, il le lui annonce : « Je vous épouse, Agnès » (III, 2). Le deuxième est l’éducation des filles, réduite à la couture et à la prière. Le troisième est la peur du cocuage, qui occupe les deux longues discussions avec Chrysalde (I, 1 et IV, 8) et règle toute la conduite du héros.",
+    "L’amour s’oppose à ces trois forces. Il naît de quelques révérences au balcon et suffit à rendre inventive une jeune fille sans instruction. Horace en tire une loi générale : « l’amour est un grand maître » (III, 4). À cela s’ajoutent le pouvoir de l’argent, puisqu’Arnolphe rappelle qu’il a nourri Agnès à ses frais, et la religion, dont il se sert pour faire peur.",
+    "Enfin, la pièce parle du hasard. Arnolphe a tout prévu, mais une rencontre, une chute et le retour d’un père ruinent son plan. Chrysalde le lui avait dit : on ne maîtrise pas le sort, on choisit seulement la manière de le recevoir."
+   ],
+   "citations": [
+    "Le mariage, Agnès, n’est pas un badinage",
+    "Si le sort l’a réglé, vos soins sont superflus"
+   ]
+  },
+  {
+   "titre": "Pourquoi la pièce s’appelle-t-elle L’École des femmes ?",
+   "texte": [
+    "Le titre fait écho à une comédie précédente de Molière, L’École des maris, jouée en 1661, où un tuteur autoritaire perdait déjà la jeune fille qu’il voulait épouser. Il annonce une leçon, mais il faut chercher qui enseigne et qui apprend.",
+    "La première école est celle d’Arnolphe. Au couvent, il a fait donner à Agnès une instruction calculée « Pour la rendre idiote autant qu’il se pourroit » (I, 1). À l’acte III, scène 2, il se change en professeur : il s’assoit, exige l’attention, fait lire un manuel et promet d’expliquer le texte plus tard. Cette école veut empêcher de penser.",
+    "La seconde est celle de l’amour. Horace emploie lui-même le vocabulaire de la leçon et du maître pour décrire le changement d’Agnès. À l’acte V, elle le confirme en parlant du jeune homme : « C’est de lui que je sais ce que je puis savoir ». Arnolphe avait deviné juste sans le vouloir en s’écriant : « Il faut qu’on vous ait mise à quelque bonne école. » Le titre est donc ironique. La vraie élève est Agnès, mais Arnolphe reçoit lui aussi une leçon, qu’il ne comprend pas : on ne commande pas les sentiments."
+   ],
+   "citations": [
+    "C’est-à-dire ordonnant quels soins on emploieroit / Pour la rendre idiote autant qu’il se pourroit.",
+    "Il faut qu’on vous ait mise à quelque bonne école."
+   ]
+  },
+  {
+   "titre": "Que critique Molière dans l’éducation donnée à Agnès ?",
+   "texte": [
+    "Arnolphe résume son programme en un vers : une femme en sait assez si elle sait « prier Dieu, m’aimer, coudre et filer » (I, 1). Il redoute la femme qui écrit et qui reçoit chez elle, car il associe l’esprit à la ruse. Les Maximes du mariage prolongent cette méfiance : la septième retire à l’épouse « écritoire, encre, papier, ni plumes ».",
+    "L’intrigue réfute ce système. Chrysalde donne l’argument dès la première scène : pour trahir son devoir, une femme d’esprit doit le vouloir, une ignorante peut le faire sans y penser. C’est exactement ce qui se produit. Agnès reçoit Horace parce que personne ne lui a expliqué ce qu’est une visite galante. Elle prend au sens propre la blessure dont parle la vieille et ouvre sa porte par charité.",
+    "La critique la plus forte vient de la victime. Agnès ne remercie pas son tuteur, elle se moque de lui : « Vous avez là dedans bien opéré vraiment, / Et m’avez fait en tout instruire joliment ! » (V, 4). Elle a honte de son ignorance et veut en sortir. Molière ne réclame pas pour autant des femmes savantes, dont il se moquera dix ans plus tard dans une autre pièce. Il montre qu’une ignorance imposée ne protège personne et qu’elle humilie celle qui la subit."
+   ],
+   "citations": [
+    "De savoir prier Dieu, m’aimer, coudre et filer.",
+    "Et la stupide au sien peut manquer d’ordinaire, / Sans en avoir l’envie et sans penser le faire."
+   ]
+  },
+  {
+   "titre": "Agnès est-elle vraiment naïve ?",
+   "texte": [
+    "Au début, oui, au sens où elle ignore les usages et le double sens des mots. Elle parle des puces à celui qui pense à la nuit de noces (I, 4), croit qu’un regard peut blesser réellement (II, 5) et remercie Arnolphe de la marier avant d’avoir demandé à qui. Son ignorance n’est pourtant pas de la bêtise. Quand son tuteur affirme que les caresses sont un péché, elle demande aussitôt : « Et la raison, de grâce ? » Il n’a pas de réponse solide.",
+    "La lettre de l’acte III, scène 4 marque un tournant. Agnès exécute l’ordre reçu, puisqu’elle jette la pierre, et désobéit dans le même geste. Elle écrit : « Comme je commence à connaître qu’on m’a toujours tenue dans l’ignorance ». Elle se méfie des mots, craint d’être trompée, et pèse ce qu’on lui a dit des jeunes hommes. Arnolphe la croit alors hypocrite ; le texte de la lettre suggère plutôt une conscience qui s’éveille.",
+    "À l’acte V, elle garde la même franchise, mais celle-ci est devenue une force. Elle ne cherche pas à insulter Arnolphe quand elle lui dit qu’elle ne l’aime pas : elle demande « Voulez-vous que je mente ? » Sa sincérité, comique à l’acte II, devient alors la preuve de sa liberté."
+   ],
+   "citations": [
+    "En vérité, je ne sais ce que vous m’avez fait",
+    "J’ai suivi vos leçons, et vous m’avez prêché / Qu’il se faut marier pour ôter le péché."
+   ]
+  },
+  {
+   "titre": "Arnolphe est-il seulement ridicule ?",
+   "texte": [
+    "Il l’est d’abord. Molière le punit par où il a péché. Il voulait des valets simples, ils le laissent à la porte. Il voulait une femme sans malice, elle lui raconte tout ce qui le torture. Il a changé de nom par vanité, et c’est ce nom qui permet à Horace de se confier à lui. Il jure à Chrysalde qu’il ne sera jamais trompé au moment où le jeune homme prépare son échelle.",
+    "Il est aussi inquiétant. Il dispose d’une enfant obtenue d’une paysanne pauvre, la compare à « un morceau de cire » (III, 3), la menace de l’enfer, fait bâtonner un rival et parle de coups de poing. Son pouvoir est bien réel, et Agnès n’y échappe que par la fuite, puis par un hasard.",
+    "Mais la jalousie le rend malheureux. À l’acte III, scène 5, il distingue deux blessures, celle de l’honneur et celle du cœur. À l’acte V, scène 4, il abandonne ses principes et offre à Agnès une liberté totale : « Tout comme tu voudras, tu pourras te conduire ». Son langage reste grotesque, avec ses baisers et ses « mangerai », et sa douleur n’est pas feinte. Le comédien peut donc tirer le rôle vers la farce ou vers le drame ; le texte autorise les deux."
+   ],
+   "citations": [
+    "Je souffre doublement dans le vol de son cœur, / Et l’amour y pâtit aussi bien que l’honneur.",
+    "Mais il est bien fâcheux de perdre ce qu’on aime."
+   ]
+  },
+  {
+   "titre": "Comment Molière fait-il rire dans L’École des femmes ?",
+   "texte": [
+    "Le ressort principal est le quiproquo. Horace raconte ses succès à Arnolphe sans savoir qu’il parle au jaloux. La situation revient à l’acte I, à l’acte III, à l’acte IV et à l’acte V, et le rire naît du décalage entre l’enthousiasme de l’un et les grimaces de l’autre, réduit à des apartés comme « La fâcheuse pilule ! » ou à un rire forcé. Le spectateur, qui sait tout, attend chaque nouvelle confidence.",
+    "La farce fournit des gestes : la porte que personne n’ouvre, le chapeau ôté trois fois, les bourrades des valets, l’armoire, l’échelle, les bâtons. Les jeux de langage prennent le relais, avec le jargon du notaire, la comparaison du potage ou le suspense du ruban, où Agnès s’arrête sur un article, « Le… », et laisse Arnolphe imaginer le reste.",
+    "La nouveauté est d’avoir coulé ces effets dans une grande comédie en cinq actes et en alexandrins, et de les avoir liés à un caractère. On rit moins des coups que de l’obstination d’un homme qui voit venir le malheur et le provoque. Les récits comptent autant que l’action : la rencontre au balcon, l’armoire et la chute de l’échelle sont racontées, et l’intérêt se porte sur le visage de celui qui écoute."
+   ],
+   "citations": [
+    "Vous me semblez chagrin",
+    "Pardonnez-moi, j’en ris tout autant que je puis."
+   ]
+  },
+  {
+   "titre": "Quelle est la morale de L’École des femmes ?",
+   "texte": [
+    "La pièce ne se termine pas par une maxime sérieuse. Chrysalde lance seulement une pointe : si Arnolphe craint tant d’être trompé, qu’il ne se marie pas. La leçon se déduit de l’action. On ne s’attache pas quelqu’un par la contrainte, et l’ignorance n’est pas la vertu. Agnès formule la chose simplement : « Que ne vous êtes-vous, comme lui, fait aimer ? » (V, 4).",
+    "Une seconde leçon concerne la moquerie. Arnolphe rit depuis vingt ans des malheurs conjugaux. Chrysalde l’avertit dès le début : « qui rit d’autrui / Doit craindre qu’en revanche on rie aussi de lui ». Le dénouement applique cette règle avec exactitude.",
+    "Il faut pourtant se garder de faire de la pièce un manifeste. Le dénouement repose sur une reconnaissance, procédé traditionnel, et c’est un père qui donne Agnès à Horace. Elle obtient ce qu’elle désire, mais sans l’avoir décidé officiellement : son choix coïncide par chance avec celui des pères. La morale est donc celle d’une comédie : l’ordre familial est rétabli, le tyran est exclu, et le public garde en mémoire les réponses de la jeune fille."
+   ],
+   "citations": [
+    "Oui ; mais qui rit d’autrui / Doit craindre qu’en revanche on rie aussi de lui",
+    "Que ne vous êtes-vous, comme lui, fait aimer ?"
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "texte": "Épouser une sotte est pour n’être point sot.",
+   "chapitre": "Acte I, scène 1, Arnolphe",
+   "contexte": "Arnolphe répond à Chrysalde, qui s’étonne de son choix. Le vers joue sur deux sens : la sotte est une femme ignorante, le sot est, dans la langue du temps, un mari trompé. La formule résume tout le système que la pièce va démolir."
+  },
+  {
+   "texte": "Et femme qui compose en sait plus qu’il ne faut.",
+   "chapitre": "Acte I, scène 1, Arnolphe",
+   "contexte": "Arnolphe rejette les femmes qui écrivent et reçoivent des beaux esprits. Pour lui, le savoir féminin mène à la tromperie. L’ironie viendra de l’acte III : Agnès, presque sans instruction, composera la lettre la plus touchante de la pièce."
+  },
+  {
+   "texte": "Une femme d’esprit peut trahir son devoir ; / Mais il faut, pour le moins, qu’elle ose le vouloir",
+   "chapitre": "Acte I, scène 1, Chrysalde",
+   "contexte": "Chrysalde défend l’intelligence par un argument moral : on n’est vraiment vertueux que si l’on sait ce que l’on fait. Une ignorante peut commettre une faute sans le vouloir. Arnolphe se moque du raisonnement, que la suite confirmera point par point."
+  },
+  {
+   "texte": "Une femme stupide est donc votre marotte ?",
+   "chapitre": "Acte I, scène 1, Chrysalde",
+   "contexte": "Chrysalde reformule brutalement la doctrine d’Arnolphe. Le mot marotte désigne une idée fixe et évoque aussi le sceptre du bouffon. Dès la première scène, le personnage principal est ainsi présenté comme un homme possédé par une manie."
+  },
+  {
+   "texte": "La femme est en effet le potage de l’homme",
+   "chapitre": "Acte II, scène 3, Alain",
+   "contexte": "Alain explique la jalousie à Georgette avec les moyens du bord. L’image est bouffonne, mais elle traduit fidèlement la pensée d’Arnolphe, qui considère Agnès comme un bien préparé pour lui seul. Le valet dit tout haut ce que le maître enveloppe de grands mots."
+  },
+  {
+   "texte": "Le petit chat est mort.",
+   "chapitre": "Acte II, scène 5, Agnès",
+   "contexte": "Arnolphe demande des nouvelles en espérant un aveu. Agnès lui donne la seule qui lui paraisse importante. La platitude de la réponse fait rire et révèle une jeune fille qui ne calcule rien. C’est la réplique la plus connue de la pièce."
+  },
+  {
+   "texte": "Moi, j’ai blessé quelqu’un ! fis-je toute étonnée.",
+   "chapitre": "Acte II, scène 5, Agnès",
+   "contexte": "Agnès rapporte son dialogue avec la vieille entremetteuse. Celle-ci parle le langage galant, où les yeux blessent les cœurs ; la jeune fille comprend une vraie blessure. Molière se moque au passage des clichés amoureux et montre comment l’ignorance expose au danger."
+  },
+  {
+   "texte": "Il m’a pris le ruban que vous m’aviez donné.",
+   "chapitre": "Acte II, scène 5, Agnès",
+   "contexte": "Agnès a hésité si longtemps qu’Arnolphe et le public ont imaginé bien pire. Le ruban fait retomber la tension. Ce passage à double entente fut l’un des plus attaqués à la création, et l’éditeur rappelle que le prince de Conti jugeait la scène scandaleuse."
+  },
+  {
+   "texte": "Je suis maître, je parle : allez, obéissez.",
+   "chapitre": "Acte II, scène 5, Arnolphe",
+   "contexte": "Arnolphe met fin à la discussion quand Agnès plaide pour Horace. Quatre verbes, aucune raison donnée : à court d’arguments, il s’appuie sur la seule autorité. L’ordre sera exécuté, mais la lettre jointe à la pierre en détournera le sens."
+  },
+  {
+   "texte": "Votre sexe n’est là que pour la dépendance : / Du côté de la barbe est la toute-puissance.",
+   "chapitre": "Acte III, scène 2, Arnolphe",
+   "contexte": "Dans son discours sur le mariage, Arnolphe fonde le pouvoir du mari sur un attribut physique, la barbe. L’argument est si faible qu’il devient comique. Le ton solennel du vers rend le ridicule plus visible, sans effacer la violence de l’idée."
+  },
+  {
+   "texte": "Comme un morceau de cire entre mes mains elle est, / Et je lui puis donner la forme qui me plaît.",
+   "chapitre": "Acte III, scène 3, Arnolphe",
+   "contexte": "Seul après la lecture des Maximes, Arnolphe se voit en sculpteur d’une âme. La comparaison réduit Agnès à une matière. Elle arrive juste avant la scène où Horace lui apprend l’existence de la lettre, si bien que l’illusion dure à peine quelques minutes."
+  },
+  {
+   "texte": "Il le faut avouer, l’amour est un grand maître : / Ce qu’on ne fut jamais il nous enseigne à l’être",
+   "chapitre": "Acte III, scène 4, Horace",
+   "contexte": "Horace admire la ruse d’Agnès, qui a joint une lettre à la pierre. Il fait de l’amour un professeur capable de changer un avare en homme généreux et une innocente en femme d’esprit. Le vers éclaire le titre de la pièce."
+  },
+  {
+   "texte": "Comme je commence à connaître qu’on m’a toujours tenue dans l’ignorance, j’ai peur de mettre quelque chose qui ne soit pas bien",
+   "chapitre": "Acte III, scène 4, lettre d’Agnès lue par Horace",
+   "contexte": "Agnès écrit pour la première fois à Horace. Elle comprend ce qu’on lui a fait et s’excuse de ne pas connaître les règles. La prose, au milieu des alexandrins, donne à cette voix un naturel qui touche Horace et accable Arnolphe."
+  },
+  {
+   "texte": "Le cocuage n’est que ce que l’on le fait",
+   "chapitre": "Acte IV, scène 8, Chrysalde",
+   "contexte": "Chrysalde cherche à guérir Arnolphe de sa peur : le mal dépend du regard qu’on porte sur lui. La formule est provocante, et Arnolphe y répond par des sarcasmes. Elle oppose une sagesse de la mesure à une obsession qui prépare elle-même sa catastrophe."
+  },
+  {
+   "texte": "Le moyen de chasser ce qui fait du plaisir ?",
+   "chapitre": "Acte V, scène 4, Agnès",
+   "contexte": "Arnolphe reproche à Agnès de n’avoir pas repoussé son amour. Elle répond par une question simple, à laquelle il n’a rien à opposer. La jeune fille ne plaide pas, elle constate, et ce naturel met en échec toute la morale du sermon."
+  },
+  {
+   "texte": "Vraiment, il en sait donc là-dessus plus que vous ; / Car à se faire aimer il n’a point eu de peine.",
+   "chapitre": "Acte V, scène 4, Agnès",
+   "contexte": "Arnolphe vient d’avouer qu’il a fait tous ses efforts pour être aimé. Agnès en tire la conclusion sans méchanceté apparente. L’homme qui se croyait le maître apprend qu’il lui manque l’essentiel, et que son jeune rival est plus savant que lui."
+  },
+  {
+   "texte": "Chose étrange d’aimer, et que pour ces traîtresses / Les hommes soient sujets à de telles faiblesses !",
+   "chapitre": "Acte V, scène 4, Arnolphe",
+   "contexte": "Un mot et un regard d’Agnès viennent d’arrêter le geste violent d’Arnolphe. Il généralise aussitôt et accuse toutes les femmes pour ne pas reconnaître sa propre défaite. Le vers montre un homme gouverné par la passion qu’il prétendait diriger."
+  },
+  {
+   "texte": "Si n’être point cocu vous semble un si grand bien, / Ne vous point marier en est le vrai moyen.",
+   "chapitre": "Acte V, scène 9, Chrysalde",
+   "contexte": "Chrysalde s’adresse à Arnolphe, qui vient de perdre Agnès. Sa consolation est moqueuse : le célibat est la seule précaution efficace. Le railleur du premier acte est raillé à son tour, et ne trouve plus un mot à répondre."
+  }
+ ],
+ "explications": [
+  {
+   "slug": "acte-1-scene-1",
+   "titre": "Acte I, scène 1 : l’exposition, « Épouser une sotte »",
+   "extrait": "Arnolphe.\nÉpouser une sotte est pour n’être point sot.\nJe crois, en bon chrétien, votre moitié fort sage ;\nMais une femme habile est un mauvais présage ;\nEt je sais ce qu’il coûte à de certaines gens\nPour avoir pris les leurs avec trop de talents.\nMoi, j’irois me charger d’une spirituelle\nQui ne parleroit rien que cercle et que ruelle ;\nQui de prose et de vers feroit de doux écrits,\nEt que visiteroient marquis et beaux esprits,\nTandis que, sous le nom du mari de Madame,\nJe serois comme un saint que pas un ne réclame ?\nNon, non, je ne veux point d’un esprit qui soit haut ;\nEt femme qui compose en sait plus qu’il ne faut.\nJe prétends que la mienne en clartés peu sublime,\nMême ne sache pas ce que c’est qu’une rime ;\nEt s’il faut qu’avec elle on joue au corbillon\nEt qu’on vienne à lui dire à son tour : Qu’y met-on ?\nJe veux qu’elle réponde, Une tarte à la crème ;\nEn un mot, qu’elle soit d’une ignorance extrême :\nEt c’est assez pour elle, à vous en bien parler,\nDe savoir prier Dieu, m’aimer, coudre et filer.\nChrysalde.\nUne femme stupide est donc votre marotte ?\nArnolphe.\nTant que j’aimerois mieux une laide bien sotte\nQu’une femme fort belle avec beaucoup d’esprit.\nChrysalde.\nL’esprit et la beauté…\nArnolphe.\nL’honnêteté suffit.\nChrysalde.\nMais comment voulez-vous, après tout, qu’une bête\nPuisse jamais savoir ce que c’est qu’être honnête ?\nOutre qu’il est assez ennuyeux, que je croi,\nD’avoir toute sa vie une bête avec soi,\nPensez-vous le bien prendre, et que sur votre idée\nLa sûreté d’un front puisse être bien fondée ?\nUne femme d’esprit peut trahir son devoir ;\nMais il faut, pour le moins, qu’elle ose le vouloir ;\nEt la stupide au sien peut manquer d’ordinaire,\nSans en avoir l’envie et sans penser le faire.",
+   "situation": "Arnolphe vient d’annoncer son mariage à Chrysalde, qui le met en garde : il s’est trop moqué des maris trompés pour qu’on l’épargne. L’extrait commence quand Arnolphe explique pourquoi il choisit une femme ignorante. Il décrit celle qu’il refuse, puis celle qu’il veut, et Chrysalde lui oppose un raisonnement. Le nom d’Agnès n’a pas encore été prononcé.",
+   "problematique": "Comment ce débat sur le mariage présente-t-il Arnolphe comme un homme à système, dont le spectateur devine déjà l’échec ?",
+   "mouvements": [
+    {
+     "titre": "Le refus de la femme d’esprit",
+     "lignes": "l. 1 à 13",
+     "analyse": [
+      "Arnolphe commence par une maxime : « Épouser une sotte est pour n’être point sot. » Le vers est construit sur la répétition du même mot au féminin et au masculin, avec un changement de sens. La sotte est une ignorante ; le sot, dans la langue de l’époque, est aussi le mari trompé. La formule a la netteté d’un proverbe, et le présent lui donne l’allure d’une vérité générale. Dès le début, Arnolphe parle en théoricien.",
+      "Il se montre ensuite faussement courtois. La concession « Je crois, en bon chrétien, votre moitié fort sage » contient une insinuation : il faut de la charité pour croire à la vertu de madame Chrysalde. Le « Mais » qui suit annule la politesse. Au vers suivant, « une femme habile est un mauvais présage » transforme l’intelligence en signe de malheur, comme dans une superstition.",
+      "Vient alors une caricature. Le conditionnel, « j’irois me charger d’une spirituelle », exprime l’indignation devant une hypothèse absurde, et le verbe se charger fait de l’épouse un fardeau. Les relatives s’accumulent, « Qui ne parleroit rien que cercle et que ruelle », « Qui de prose et de vers feroit de doux écrits », et miment l’abondance de paroles reprochée aux dames des salons précieux. Le mari, lui, devient « un saint que pas un ne réclame », c’est-à-dire une statue que nul ne vient prier. L’image fait sourire et trahit la vraie crainte d’Arnolphe : être effacé.",
+      "La double négation « Non, non, je ne veux point d’un esprit qui soit haut » ferme la discussion avant qu’elle ait eu lieu. Le dernier vers du mouvement, « femme qui compose en sait plus qu’il ne faut », ressemble encore à un dicton. L’absence d’article devant le nom vise toutes les femmes à la fois. Arnolphe ne parle pas d’une personne, il classe une espèce."
+     ]
+    },
+    {
+     "titre": "Le portrait de l’épouse idéale",
+     "lignes": "l. 14 à 21",
+     "analyse": [
+      "Le portrait positif est composé de manques. Le verbe « Je prétends » a ici le sens fort d’exiger, et il sera suivi de « Je veux ». Arnolphe commande une épouse comme on commande un objet. Il la souhaite « en clartés peu sublime », autrement dit peu instruite, et surtout ignorante de « ce que c’est qu’une rime ». L’exigence est savoureuse dans une pièce en vers : le personnage qui méprise la rime ne s’exprime que par rimes.",
+      "L’exemple du corbillon rend la théorie comique. À ce jeu de société, il faut répondre par un mot qui rime avec le nom du jeu. La femme parfaite se tromperait et dirait « Une tarte à la crème ». Le mot, familier et gourmand, tombe au milieu d’un discours sérieux et le dégonfle. Molière laisse son héros se discréditer par le choix de ses exemples. Cette tarte à la crème choqua une partie du public, et il s’en amusa ensuite dans La Critique de l’École des femmes.",
+      "« En un mot, qu’elle soit d’une ignorance extrême » résume l’idéal à l’aide d’un superlatif qui le rend déraisonnable. Puis Arnolphe dresse la liste de ce qui est permis : « prier Dieu, m’aimer, coudre et filer ». L’énumération met sur le même plan la religion, le sentiment et les travaux d’aiguille. Le verbe aimer est glissé au milieu, comme une tâche domestique parmi d’autres, et le pronom de la première personne place le mari juste après Dieu. En un vers, la tyrannie apparaît sous la bonhomie."
+     ]
+    },
+    {
+     "titre": "La réponse de Chrysalde",
+     "lignes": "l. 22 à 36",
+     "analyse": [
+      "Chrysalde traduit crûment ce qu’il vient d’entendre : « Une femme stupide est donc votre marotte ? » Le connecteur donc fait semblant de tirer une conclusion logique, et marotte désigne une manie. Arnolphe, loin de se défendre, renchérit : il préférerait « une laide bien sotte » à une belle spirituelle. L’échange s’accélère, et un vers se partage entre les deux hommes. Chrysalde ne peut finir : « L’esprit et la beauté… » est coupé par « L’honnêteté suffit. » Celui qui se dit raisonnable ne laisse pas parler son contradicteur.",
+      "Chrysalde retourne alors l’argument. Comment « une bête » pourrait-elle « jamais savoir ce que c’est qu’être honnête » ? L’interrogation oratoire vise le mot même qu’Arnolphe vient d’employer. L’honnêteté suppose une connaissance ; sans elle, il n’y a que du hasard. En passant, il ajoute une raison plus légère, l’ennui « D’avoir toute sa vie une bête avec soi », qui rappelle que le mariage est aussi une conversation.",
+      "Le raisonnement s’achève sur une antithèse en quatre vers. D’un côté, la « femme d’esprit » qui « peut trahir son devoir », mais qui doit pour cela oser « le vouloir ». De l’autre, « la stupide », qui peut y manquer « Sans en avoir l’envie et sans penser le faire ». La reprise de sans souligne l’absence d’intention. Ces vers annoncent toute l’intrigue : Agnès recevra Horace sans y voir de mal. Le spectateur dispose donc, dès l’exposition, de la clé de l’échec. Arnolphe l’a entendue aussi, et il n’en tiendra aucun compte."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez les propositions dans « Je veux qu’elle réponde, Une tarte à la crème » (l. 18) et justifiez le mode du verbe.",
+    "Réponse : la phrase est complexe. La principale est « Je veux ». La subordonnée « qu’elle réponde, Une tarte à la crème » est introduite par la conjonction que ; c’est une conjonctive complétive, complément d’objet direct du verbe vouloir. On peut la remplacer par un pronom : je le veux. Son verbe est au subjonctif présent, mode obligatoire après un verbe de volonté, car l’action est souhaitée et non constatée. Les mots Une tarte à la crème sont des paroles rapportées directement, sans guillemets dans l’édition ; ils forment le complément d’objet de répondre. La construction montre la prétention d’Arnolphe : il règle jusqu’aux réponses de sa future femme."
+   ],
+   "conclusion": [
+    "L’extrait remplit deux fonctions. Il informe le public du projet d’Arnolphe et de ses motifs, et il installe un débat d’idées où chacun parle selon son caractère. Les maximes, les listes et les ordres dessinent un homme qui prend ses craintes pour des principes.",
+    "Chrysalde a raison trop tôt. Son argument reste sans effet sur Arnolphe, mais il donne au spectateur un avantage : l’attente porte moins sur ce qui va arriver que sur la manière dont le système va se retourner contre son inventeur."
+   ],
+   "ouverture": [
+    "On peut comparer cette scène à celle de l’acte IV, scène 8, où les deux amis reprennent la discussion alors qu’Arnolphe est déjà en échec. Dix ans plus tard, Les Femmes savantes (1672) aborderont la question par l’autre bout : Molière y raille des femmes qui étalent leur savoir, et un mari, Chrysale, qui voudrait les ramener aux soins du ménage."
+   ]
+  },
+  {
+   "slug": "acte-2-scene-5",
+   "titre": "Acte II, scène 5 : « Le petit chat est mort »",
+   "extrait": "Arnolphe.\nLa promenade est belle.\nAgnès.\nFort belle.\nArnolphe.\nLe beau jour !\nAgnès.\nFort beau.\nArnolphe.\nQuelle nouvelle ?\nAgnès.\nLe petit chat est mort.\nArnolphe.\nC’est dommage ; mais quoi ?\nNous sommes tous mortels, et chacun est pour soi.\nLorsque j’étais aux champs, n’a-t-il point fait de pluie ?\nAgnès.\nNon.\nArnolphe.\nVous ennuyait-il ?\nAgnès.\nJamais je ne m’ennuie.\nArnolphe.\nQu’avez-vous fait encor ces neuf ou dix jours-ci ?\nAgnès.\nSix chemises, je pense, et six coiffes aussi.\nArnolphe, ayant un peu rêvé.\nLe monde, chère Agnès, est une étrange chose.\nVoyez la médisance, et comme chacun cause :\nQuelques voisins m’ont dit qu’un jeune homme inconnu\nÉtait en mon absence à la maison venu,\nQue vous aviez souffert sa vue et ses harangues ; […]\nEt j’ai voulu gager que c’était faussement…\nAgnès.\nMon Dieu, ne gagez pas : vous perdriez vraiment.\nArnolphe.\nQuoi ? c’est la vérité qu’un homme… ?\nAgnès.\nChose sûre.\nIl n’a presque bougé de chez nous, je vous jure.\nArnolphe, à part.\nCet aveu qu’elle fait avec sincérité\nMe marque pour le moins son ingénuité.\nMais il me semble, Agnès, si ma mémoire est bonne,\nQue j’avais défendu que vous vissiez personne.\nAgnès.\nOui ; mais quand je l’ai vu, vous ignorez pourquoi ;\nEt vous en auriez fait, sans doute, autant que moi.\nArnolphe.\nPeut-être. Mais enfin contez-moi cette histoire.\nAgnès.\nElle est fort étonnante, et difficile à croire.\nJ’étais sur le balcon à travailler au frais,\nLorsque je vis passer sous les arbres d’auprès\nUn jeune homme bien fait, qui rencontrant ma vue,\nD’une humble révérence aussitôt me salue :\nMoi, pour ne point manquer à la civilité,\nJe fis la révérence aussi de mon côté.\nSoudain il me refait une autre révérence :\nMoi, j’en refais de même une autre en diligence ;\nEt lui d’une troisième aussitôt repartant,\nD’une troisième aussi j’y repars à l’instant.\nIl passe, vient, repasse, et toujours de plus belle\nMe fait à chaque fois révérence nouvelle ;\nEt moi, qui tous ces tours fixement regardois,\nNouvelle révérence aussi je lui rendois :\nTant que, si sur ce point la nuit ne fût venue,\nToujours comme cela je me serais tenue,\nNe voulant point céder, et recevoir l’ennui\nQu’il me pût estimer moins civile que lui.",
+   "situation": "Arnolphe sait par Horace qu’un jeune homme a rendu visite à Agnès. Après avoir contenu sa colère, il emmène la jeune fille en promenade pour la faire parler. L’extrait va du début de la scène à la fin du récit des révérences. Les vers partagés entre deux personnages occupent plusieurs lignes, et un vers d’Arnolphe est coupé, signalé par des crochets.",
+   "problematique": "Comment la franchise d’Agnès retourne-t-elle l’interrogatoire contre celui qui le mène ?",
+   "mouvements": [
+    {
+     "titre": "Une conversation banale qui cache une enquête",
+     "lignes": "l. 1 à 14",
+     "analyse": [
+      "La scène s’ouvre sur des propos vides. Arnolphe vante la promenade, puis le temps ; Agnès répète l’adjectif en l’adaptant : « Fort belle », « Fort beau ». L’écho est comique et montre une élève docile, qui approuve ce qu’on lui dit. Les répliques très brèves découpent l’alexandrin en morceaux. Ce rythme haché laisse deviner l’impatience d’Arnolphe, qui cherche une entrée en matière.",
+      "« Quelle nouvelle ? » est la première vraie question. Le public, au courant de tout, attend le nom d’Horace. La réponse surprend : « Le petit chat est mort. » L’effet vient du décalage entre l’attente et l’événement, entre la jalousie d’un homme et le petit chagrin d’une jeune fille. La phrase est simple, sans commentaire. Agnès n’évite pas le sujet, elle dit ce qui a compté pour elle.",
+      "Arnolphe se débarrasse du chat par une consolation passe-partout : « Nous sommes tous mortels, et chacun est pour soi. » La grande vérité sur la mort, appliquée à un animal, devient burlesque, et la seconde moitié du vers révèle son égoïsme. Il continue par des détours, la pluie, l’ennui, l’emploi des journées. « Jamais je ne m’ennuie » devrait l’alerter, car une recluse a peu de raisons de se distraire. « Six chemises, je pense, et six coiffes aussi » donne au contraire l’image rassurante de la couturière sage. L’adverbe d’approximation, « je pense », ajoute au naturel. En quatorze lignes, l’enquêteur n’a rien appris."
+     ]
+    },
+    {
+     "titre": "L’aveu immédiat",
+     "lignes": "l. 15 à 31",
+     "analyse": [
+      "La didascalie signale un temps de réflexion, puis le ton change. Arnolphe passe au discours général : « Le monde, chère Agnès, est une étrange chose. » L’apostrophe affectueuse et la réflexion morale préparent un piège. Il attribue l’information à « Quelques voisins », ce qui est faux, et feint de ne pas y croire. Il espère un démenti ou un trouble.",
+      "Agnès détruit la manœuvre en un vers : « Mon Dieu, ne gagez pas : vous perdriez vraiment. » Elle prend le verbe gager au sens propre et veut éviter une perte à son tuteur. Son impératif est bienveillant, et le conditionnel énonce une conséquence évidente. À la stupeur d’Arnolphe, dont la question reste inachevée, elle répond « Chose sûre », puis ajoute de quoi l’accabler : « Il n’a presque bougé de chez nous, je vous jure. » Le serment, qui sert d’ordinaire à se disculper, renforce ici l’aveu.",
+      "L’aparté montre Arnolphe en train de se rassurer. Il relève la « sincérité » et l’« ingénuité » d’Agnès : le défaut qu’il a cultivé garantit au moins qu’elle ne ment pas. Il tente alors un reproche, « j’avais défendu que vous vissiez personne ». Agnès ne se sent pas coupable. Elle oppose un « Oui ; mais » tranquille et l’assure qu’il aurait agi de même. Imaginer Arnolphe recevant Horace avec plaisir est absurde, mais elle le dit de bonne foi. Le tuteur cède, « contez-moi cette histoire », et passe de l’interrogatoire à l’écoute."
+     ]
+    },
+    {
+     "titre": "Le récit des révérences",
+     "lignes": "l. 32 à 50",
+     "analyse": [
+      "Agnès annonce une aventure « fort étonnante, et difficile à croire ». L’expression conviendrait à un conte merveilleux ; il s’agira de saluts échangés dans la rue. Elle pose le décor avec précision : « J’étais sur le balcon à travailler au frais ». L’imparfait installe la scène, le passé simple « je vis passer » introduit la rencontre. Le jeune homme est aussitôt qualifié, « bien fait », et ce détail en dit plus qu’elle ne croit à Arnolphe.",
+      "Vient une mécanique comique. Le mot révérence revient cinq fois en une dizaine de vers, et les adjectifs comptent les saluts : « une autre », « troisième », « nouvelle ». Les pronoms se répondent, « Moi » et « lui », comme les deux partenaires d’un ballet. Le présent de narration remplace le passé et donne au récit l’allure d’une scène vue. L’accumulation « Il passe, vient, repasse » imite le va-et-vient du galant sous le balcon. Tout le vers bouge, alors que la jeune fille, elle, regarde « fixement ».",
+      "L’explication est la partie la plus savoureuse. Agnès n’a pas été séduite, croit-elle : elle a été polie, « pour ne point manquer à la civilité ». Seule la nuit a interrompu l’échange, sans quoi « Toujours comme cela je me serais tenue ». L’irréel du passé pousse la situation jusqu’à l’absurde. Elle craint seulement d’être jugée « moins civile que lui ». Elle rivalise de politesse là où Horace fait la cour. Le spectateur comprend le sens de la scène, Arnolphe aussi ; la narratrice est la seule à l’ignorer. L’ignorance voulue par le tuteur a donc rendu la rencontre possible : personne n’avait expliqué à Agnès pourquoi il fallait rentrer."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : étudiez la négation dans « Il n’a presque bougé de chez nous, je vous jure. » (l. 24) et dans « Jamais je ne m’ennuie. » (l. 12).",
+    "Réponse : dans « Jamais je ne m’ennuie », la négation est partielle. Elle est formée de l’adverbe ne et de l’adverbe de temps jamais, placé en tête de phrase pour l’insistance ; elle porte sur le temps et signifie à aucun moment. Dans « Il n’a presque bougé », ne apparaît sans pas. La langue classique admet cette construction, où l’adverbe presque atténue la négation. On dirait aujourd’hui : il n’a presque pas bougé. La phrase indique donc qu’Horace est resté là presque sans interruption. La première négation aurait dû inquiéter Arnolphe, la seconde lui en donne la cause : Agnès ne s’est pas ennuyée, parce qu’elle avait de la visite."
+   ],
+   "conclusion": [
+    "L’extrait fait rire en inversant les rôles. Arnolphe a préparé des ruses inutiles, Agnès dit tout dès qu’on lui pose la question. La naïveté de la jeune fille blesse plus sûrement qu’un mensonge, parce qu’elle ne laisse aucune prise à la colère.",
+    "Le récit des révérences montre aussi le talent de conteuse d’Agnès. Elle observe, ordonne les faits et fait vivre la scène. La jeune fille élevée pour être sotte a déjà une voix, ce que la lettre de l’acte III confirmera."
+   ],
+   "ouverture": [
+    "La suite de la scène va plus loin : lorsque Agnès hésite sur ce qu’Horace lui a pris, avant de nommer un ruban, l’équivoque devient franchement audacieuse. Molière répondit aux spectateurs choqués dans La Critique de l’École des femmes (1663). On peut aussi rapprocher Agnès de la Cécile de Volanges des Liaisons dangereuses de Laclos, sortie du couvent sans avoir été avertie de rien."
+   ]
+  },
+  {
+   "slug": "acte-3-scene-2",
+   "titre": "Acte III, scène 2 : le sermon d’Arnolphe sur le mariage",
+   "extrait": "Arnolphe.\n[…] Le mariage, Agnès, n’est pas un badinage :\nÀ d’austères devoirs le rang de femme engage ;\nEt vous n’y montez pas, à ce que je prétends,\nPour être libertine et prendre du bon temps.\nVotre sexe n’est là que pour la dépendance :\nDu côté de la barbe est la toute-puissance.\nBien qu’on soit deux moitiés de la société,\nCes deux moitiés pourtant n’ont point d’égalité :\nL’une est moitié suprême et l’autre subalterne ;\nL’une en tout est soumise à l’autre qui gouverne ;\nEt ce que le soldat, dans son devoir instruit,\nMontre d’obéissance au chef qui le conduit,\nLe valet à son maître, un enfant à son père,\nÀ son supérieur le moindre petit Frère,\nN’approche point encor de la docilité,\nEt de l’obéissance, et de l’humilité,\nEt du profond respect où la femme doit être\nPour son mari, son chef, son seigneur et son maître.\nLorsqu’il jette sur elle un regard sérieux,\nSon devoir aussitôt est de baisser les yeux,\nEt de n’oser jamais le regarder en face\nQue quand d’un doux regard il lui veut faire grâce.\nC’est ce qu’entendent mal les femmes d’aujourd’hui ;\nMais ne vous gâtez pas sur l’exemple d’autrui.\nGardez-vous d’imiter ces coquettes vilaines\nDont par toute la ville on chante les fredaines,\nEt de vous laisser prendre aux assauts du malin,\nC’est-à-dire d’ouïr aucun jeune blondin.\nSongez qu’en vous faisant moitié de ma personne,\nC’est mon honneur, Agnès, que je vous abandonne ;\nQue cet honneur est tendre et se blesse de peu ;\nQue sur un tel sujet il ne faut point de jeu ;\nEt qu’il est aux enfers des chaudières bouillantes\nOù l’on plonge à jamais les femmes mal vivantes.\nCe que je vous dis là ne sont pas des chansons ;\nEt vous devez du cœur dévorer ces leçons.\nSi votre âme les suit, et fuit d’être coquette,\nElle sera toujours, comme un lis, blanche et nette ;\nMais s’il faut qu’à l’honneur elle fasse un faux bond,\nElle deviendra lors noire comme un charbon ;\nVous paraîtrez à tous un objet effroyable,\nEt vous irez un jour, vrai partage du diable,\nBouillir dans les enfers à toute éternité :\nDont vous veuille garder la céleste bonté !",
+   "situation": "Agnès a chassé Horace, comme on le lui avait ordonné. Arnolphe, sûr de sa victoire, s’est assis et lui a rappelé la pauvreté dont il la tire. L’extrait contient la partie centrale de son discours, de la définition du mariage aux menaces de l’enfer. Agnès écoute sans répondre. La lecture des Maximes du mariage, qui suit, n’est pas reproduite.",
+   "problematique": "Comment Molière rend-il ridicule un discours d’autorité tout en laissant voir sa violence ?",
+   "mouvements": [
+    {
+     "titre": "Une théorie de l’inégalité",
+     "lignes": "l. 1 à 10",
+     "analyse": [
+      "Arnolphe ouvre son propos comme un prédicateur annonce son sujet : « Le mariage, Agnès, n’est pas un badinage ». La négation rejette d’emblée le plaisir, et l’apostrophe au milieu du vers rappelle qu’il y a une seule élève, tenue d’écouter. Le mot rang, dans « le rang de femme », laisse croire à une promotion, mais ce rang « engage » à « d’austères devoirs ». L’incise « à ce que je prétends » dit que la règle vient de lui.",
+      "Le cœur de la thèse tient en deux vers. « Votre sexe n’est là que pour la dépendance » : la tournure restrictive réduit la moitié de l’humanité à une seule fonction. « Du côté de la barbe est la toute-puissance » : l’inversion place l’attribut masculin en tête et repousse le sujet à la rime. Le mot toute-puissance appartient au vocabulaire religieux et se dit de Dieu. Le fonder sur la barbe crée une disproportion comique. L’orateur croit énoncer un principe et ne donne qu’une image.",
+      "Arnolphe prévoit une objection : homme et femme sont « deux moitiés de la société ». Il l’accepte dans une concession, puis la détruit : « Ces deux moitiés pourtant n’ont point d’égalité ». Le raisonnement contredit le sens des mots, puisque deux moitiés sont égales par définition. Il enchaîne avec deux vers parallèles construits sur l’une et l’autre, où « suprême » s’oppose à « subalterne » et « soumise » à « gouverne ». La symétrie de la phrase imite une démonstration. Elle ne démontre rien, elle répète."
+     ]
+    },
+    {
+     "titre": "Un modèle d’obéissance",
+     "lignes": "l. 11 à 28",
+     "analyse": [
+      "Une longue phrase de huit vers accumule les comparaisons : le soldat et son chef, le valet et son maître, l’enfant et son père, le « moindre petit Frère » et son supérieur. L’armée, la maison, la famille et le couvent sont convoqués l’un après l’autre. L’ordre des mots retarde la conclusion, et le verbe principal arrive enfin : tout cela « N’approche point encor » de ce que doit l’épouse. L’hyperbole est énorme, car la femme doit obéir mieux qu’un soldat.",
+      "L’insistance passe par la répétition de la conjonction : « Et de l’obéissance, et de l’humilité, / Et du profond respect ». Puis le mari reçoit quatre titres en un vers : « Pour son mari, son chef, son seigneur et son maître ». La gradation fait gonfler le personnage à vue d’œil. Le spectateur, qui a vu Arnolphe laissé dehors par ses valets, mesure l’écart entre ce portrait et la réalité.",
+      "Après la théorie, les gestes. La femme doit « baisser les yeux » dès que le mari la regarde et attendre qu’un « doux regard » lui « veut faire grâce ». Le mot grâce, qui convient à un roi ou à Dieu, prolonge la confusion entre l’époux et la divinité. Arnolphe règle jusqu’au mouvement des paupières.",
+      "Il oppose enfin Agnès aux « femmes d’aujourd’hui », plainte habituelle des moralistes. Les impératifs se succèdent, « ne vous gâtez pas », « Gardez-vous ». Les « assauts du malin » désignent le diable, et le vers suivant donne la traduction : « C’est-à-dire d’ouïr aucun jeune blondin ». Le démon a des cheveux blonds et s’appelle Horace. La chute fait rire, car elle ramène le grand combat contre le mal à la jalousie d’un homme de quarante-deux ans."
+     ]
+    },
+    {
+     "titre": "L’honneur et la peur de l’enfer",
+     "lignes": "l. 29 à 44",
+     "analyse": [
+      "Le vrai motif apparaît alors. « C’est mon honneur, Agnès, que je vous abandonne » : la mise en relief insiste sur le possessif. L’épouse devient la gardienne d’un bien qui appartient au mari. Cet honneur est « tendre et se blesse de peu », comme une peau délicate. La personnification rend Arnolphe vulnérable au moment où il se dit tout-puissant : son repos dépend entièrement de celle qu’il commande.",
+      "Pour se protéger, il recourt à la terreur. Il évoque les « chaudières bouillantes » où l’on jette « à jamais » les femmes infidèles. L’image vient des peintures populaires de l’enfer et s’adresse à une enfant plus qu’à une adulte. Il exige d’ailleurs qu’elle apprenne avec avidité, « du cœur dévorer ces leçons », et précise que ce « ne sont pas des chansons ».",
+      "L’alternative finale est présentée en deux couleurs. Si elle obéit, son âme sera « comme un lis, blanche et nette » ; sinon, elle deviendra « noire comme un charbon ». Les comparaisons sont usées et symétriques. Le futur, « Elle sera », « Elle deviendra », « vous irez », donne aux menaces la certitude d’une prophétie. Le verbe « Bouillir », en tête de vers, prolonge la torture culinaire.",
+      "Le dernier vers imite la bénédiction qui termine un sermon : « Dont vous veuille garder la céleste bonté ! » D’après la notice de l’édition, c’est cette ressemblance qui offensa les dévots, car Arnolphe emploie les mots de la religion pour servir son intérêt. Molière vise l’usage qu’un jaloux fait de la foi. Le silence d’Agnès laisse entendre toute la question : a-t-elle été convaincue ? La lettre jointe à la pierre, déjà lancée, a répondu avant même le début du discours."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez la subordonnée dans « Bien qu’on soit deux moitiés de la société, / Ces deux moitiés pourtant n’ont point d’égalité » (l. 7-8).",
+    "Réponse : la proposition « Bien qu’on soit deux moitiés de la société » est une subordonnée conjonctive circonstancielle. Elle est introduite par la locution conjonctive bien que et exprime la concession : le fait énoncé devrait entraîner une conséquence, l’égalité, qui est niée dans la principale. Son verbe, soit, est au subjonctif présent, mode exigé par bien que. Elle est complément circonstanciel de la principale, « Ces deux moitiés pourtant n’ont point d’égalité ». L’adverbe pourtant reprend l’opposition et la souligne. Arnolphe reconnaît un argument pour mieux l’écarter, mais la concession le trahit : il vient de prononcer lui-même le mot qui contredit sa thèse."
+   ],
+   "conclusion": [
+    "Ce discours a la forme d’un sermon : annonce du sujet, exemples, exhortation, menaces, bénédiction. Arnolphe y perd pourtant sa crédibilité, parce que ses images sont trop grosses et que l’intérêt personnel perce sous chaque précepte.",
+    "Le rire n’efface pas le malaise. Une jeune fille sans défense entend qu’elle n’existe que pour obéir. La force de la scène tient à cette double lecture, et le spectateur attend la réponse d’Agnès, qui viendra à l’acte V."
+   ],
+   "ouverture": [
+    "Le passage annonce Tartuffe (1664), où Molière met en scène un homme qui utilise le langage de la dévotion pour dominer une famille. On peut aussi le mettre en regard de la Déclaration des droits de la femme et de la citoyenne d’Olympe de Gouges (1791), qui affirme l’égalité que le tuteur refuse aux deux moitiés de la société."
+   ]
+  },
+  {
+   "slug": "acte-5-scene-4",
+   "titre": "Acte V, scène 4 : Agnès tient tête à Arnolphe",
+   "extrait": "Arnolphe.\nAh ! c’est que vous l’aimez, traîtresse !\nAgnès.\nOui, je l’aime.\nArnolphe.\nEt vous avez le front de le dire à moi-même !\nAgnès.\nEt pourquoi, s’il est vrai, ne le dirais-je pas ?\nArnolphe.\nLe deviez-vous aimer, impertinente ?\nAgnès.\nHélas !\nEst-ce que j’en puis mais ? Lui seul en est la cause ;\nEt je n’y songeais pas lorsque se fit la chose.\nArnolphe.\nMais il fallait chasser cet amoureux désir.\nAgnès.\nLe moyen de chasser ce qui fait du plaisir ?\nArnolphe.\nEt ne saviez-vous pas que c’était me déplaire ?\nAgnès.\nMoi ? point du tout. Quel mal cela vous peut-il faire ?\nArnolphe.\nIl est vrai, j’ai sujet d’en être réjoui.\nVous ne m’aimez donc pas, à ce compte ?\nAgnès.\nVous ?\nArnolphe.\nOui.\nAgnès.\nHélas ! non.\nArnolphe.\nComment, non !\nAgnès.\nVoulez-vous que je mente ?\nArnolphe.\nPourquoi ne m’aimer pas, Madame l’impudente ?\nAgnès.\nMon Dieu, ce n’est pas moi que vous devez blâmer :\nQue ne vous êtes-vous, comme lui, fait aimer ?\nJe ne vous en ai pas empêché, que je pense.\nArnolphe.\nJe m’y suis efforcé de toute ma puissance ;\nMais les soins que j’ai pris, je les ai perdus tous.\nAgnès.\nVraiment, il en sait donc là-dessus plus que vous ;\nCar à se faire aimer il n’a point eu de peine.\nArnolphe.\nVoyez comme raisonne et répond la vilaine !\nPeste ! une précieuse en dirait-elle plus ?\nAh ! je l’ai mal connue ; ou, ma foi ! là-dessus\nUne sotte en sait plus que le plus habile homme.\nPuisque en raisonnement votre esprit se consomme,\nLa belle raisonneuse, est-ce qu’un si long temps\nJe vous aurai pour lui nourrie à mes dépens ?\nAgnès.\nNon. Il vous rendra tout jusques au dernier double.\nArnolphe.\nElle a de certains mots où mon dépit redouble.\nMe rendra-t-il, coquine, avec tout son pouvoir,\nLes obligations que vous pouvez m’avoir ?\nAgnès.\nJe ne vous en ai pas d’aussi grandes qu’on pense.\nArnolphe.\nN’est-ce rien que les soins d’élever votre enfance ?\nAgnès.\nVous avez là dedans bien opéré vraiment,\nEt m’avez fait en tout instruire joliment !\nCroit-on que je me flatte, et qu’enfin, dans ma tête,\nJe ne juge pas bien que je suis une bête ?\nMoi-même, j’en ai honte ; et, dans l’âge où je suis,\nJe ne veux plus passer pour sotte, si je puis.\nArnolphe.\nVous fuyez l’ignorance, et voulez, quoi qu’il coûte,\nApprendre du blondin quelque chose ?\nAgnès.\nSans doute.\nC’est de lui que je sais ce que je puis savoir :\nEt beaucoup plus qu’à vous je pense lui devoir.",
+   "situation": "Agnès s’est enfuie avec Horace, qui l’a confiée sans le savoir à Arnolphe. Le tuteur vient de se faire reconnaître et de l’accuser de perfidie. Elle a répondu qu’Horace voulait l’épouser. L’extrait commence quand Arnolphe nomme l’amour et s’achève lorsqu’elle déclare devoir plus au jeune homme qu’à lui. Un vers partagé entre plusieurs répliques occupe ici plusieurs lignes.",
+   "problematique": "Comment Agnès, élevée pour se taire, prend-elle l’avantage sur son maître par la seule force de ses réponses ?",
+   "mouvements": [
+    {
+     "titre": "L’aveu d’un amour sans remords",
+     "lignes": "l. 1 à 12",
+     "analyse": [
+      "Arnolphe lance une accusation : « Ah ! c’est que vous l’aimez, traîtresse ! » Agnès la transforme en simple constat : « Oui, je l’aime. » Le verbe est repris, l’insulte est ignorée. La phrase, qui complète le vers commencé par Arnolphe, a la netteté d’une évidence. À l’indignation du tuteur, « vous avez le front de le dire à moi-même », elle oppose une question : « Et pourquoi, s’il est vrai, ne le dirais-je pas ? » Elle a été élevée sans apprendre à mentir, et cette éducation se retourne contre celui qui l’a voulue.",
+      "Arnolphe se place sur le terrain du devoir : « Le deviez-vous aimer, impertinente ? » Agnès répond sur celui du fait. « Est-ce que j’en puis mais ? » signifie qu’elle n’y peut rien. L’amour s’est produit sans qu’elle y songe, et « Lui seul en est la cause ». Elle ne plaide pas non coupable, elle décrit un événement naturel. Les deux personnages ne parlent plus la même langue.",
+      "Le tuteur recommande de « chasser cet amoureux désir », comme il lui avait fait chasser Horace. La réplique est restée célèbre : « Le moyen de chasser ce qui fait du plaisir ? » La reprise du verbe chasser montre qu’elle écoute bien et renvoie les mots avec précision. La question oratoire oppose à la morale du sermon une expérience heureuse. Enfin, quand il invoque son propre déplaisir, elle s’étonne sincèrement : « Quel mal cela vous peut-il faire ? » Arnolphe ne lui a jamais dit qu’il l’aimait. Elle n’a donc pas pu le deviner, et sa surprise est un reproche involontaire."
+     ]
+    },
+    {
+     "titre": "Arnolphe mis en échec",
+     "lignes": "l. 13 à 31",
+     "analyse": [
+      "Arnolphe répond d’abord par l’ironie, « j’ai sujet d’en être réjoui », puis pose la question qui le tourmente : « Vous ne m’aimez donc pas, à ce compte ? » Le vers se brise en répliques d’un ou deux mots : « Vous ? », « Oui. », « Hélas ! non. », « Comment, non ! » Chaque syllabe porte. Le pronom étonné d’Agnès est cruel, car il montre que l’idée ne lui était pas venue. L’interjection hélas exprime un regret poli. Elle voudrait lui faire plaisir, mais « Voulez-vous que je mente ? »",
+      "Il exige encore, « Pourquoi ne m’aimer pas, Madame l’impudente ? », comme si l’affection se réclamait. Agnès lui renvoie la responsabilité : « Que ne vous êtes-vous, comme lui, fait aimer ? » La tournure que ne, qui signifie pourquoi ne pas, exprime le regret et le reproche. L’amour se gagne, il ne se décrète pas. Elle précise avec une logique imperturbable : « Je ne vous en ai pas empêché, que je pense. »",
+      "L’aveu change alors de camp. « Je m’y suis efforcé de toute ma puissance », dit Arnolphe, qui reconnaît la perte de ses soins. Le mot puissance rappelle la toute-puissance de la barbe, à l’acte III ; elle vient de rencontrer sa limite. Agnès conclut, avec un connecteur de raisonnement : « il en sait donc là-dessus plus que vous ». Le maître est classé derrière le blondin.",
+      "L’aparté des vers suivants enregistre la défaite. Arnolphe admire malgré lui : « Voyez comme raisonne et répond la vilaine ! » Il la compare à une précieuse, c’est-à-dire à la femme cultivée qu’il voulait éviter. Il avoue « je l’ai mal connue » et formule une loi contraire à celle de l’acte I : « Une sotte en sait plus que le plus habile homme. » Le système est réfuté par son auteur."
+     ]
+    },
+    {
+     "titre": "Le procès de l’éducation reçue",
+     "lignes": "l. 32 à 51",
+     "analyse": [
+      "À court d’arguments, Arnolphe parle d’argent. Il l’appelle « La belle raisonneuse » et demande s’il l’aura « nourrie à mes dépens » pour un autre. Agnès répond sur le même plan : Horace « vous rendra tout jusques au dernier double », un double étant une petite monnaie. La générosité du tuteur est ramenée à une dette que l’on peut solder. Il invoque alors les « obligations » morales. Elle ne se laisse pas impressionner : elles ne sont pas « d’aussi grandes qu’on pense ».",
+      "La question « N’est-ce rien que les soins d’élever votre enfance ? » amène la réplique la plus forte. Pour la première fois, Agnès manie l’ironie : « Vous avez là dedans bien opéré vraiment, / Et m’avez fait en tout instruire joliment ! » Les adverbes bien, vraiment et joliment disent le contraire de ce qu’elle pense. Une jeune fille qui prenait tout au pied de la lettre sait désormais utiliser un double sens. La forme de la phrase prouve le changement autant que son contenu.",
+      "Elle se juge ensuite avec lucidité. « Je ne juge pas bien que je suis une bête ? » reprend, sans qu’elle le sache, le mot de Chrysalde au premier acte. Mais savoir qu’on ignore, c’est commencer à ne plus ignorer. « Moi-même, j’en ai honte » : le pronom renforcé place le sentiment dans sa conscience, et non dans le regard des autres. « Je ne veux plus passer pour sotte, si je puis » marque une décision. Le verbe vouloir, dont Arnolphe se servait pour commander, passe dans la bouche d’Agnès.",
+      "Le tuteur essaie de railler ce désir d’apprendre auprès « du blondin ». Elle acquiesce, « Sans doute », c’est-à-dire assurément, et compare les deux maîtres : « C’est de lui que je sais ce que je puis savoir ». La tournure c’est de lui que met Horace en valeur et exclut Arnolphe. Treize années de surveillance pèsent moins que quelques visites. La dette de reconnaissance a changé de créancier."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Question : analysez l’interrogation dans « Et pourquoi, s’il est vrai, ne le dirais-je pas ? » (l. 4).",
+    "Réponse : il s’agit d’une interrogation directe, marquée par le point d’interrogation. Elle est partielle, car elle porte sur la cause, demandée par l’adverbe pourquoi ; on ne peut pas y répondre par oui ou par non. Le sujet je est inversé et relié au verbe par un trait d’union, ce qui correspond au registre soutenu. La phrase est aussi négative, avec ne… pas encadrant le verbe au conditionnel présent. La subordonnée « s’il est vrai » est une circonstancielle de condition, glissée au milieu de la question. L’ensemble a une valeur rhétorique : Agnès n’attend pas de réponse, elle affirme qu’aucune raison n’interdit de dire la vérité."
+   ],
+   "conclusion": [
+    "Dans cet affrontement, Arnolphe a l’âge, l’argent et l’autorité ; Agnès n’a que des réponses exactes. Elle avance de l’aveu au raisonnement, puis du raisonnement à l’accusation. Lui recule, de l’insulte au calcul des dépenses.",
+    "Le passage est comique par le renversement des rôles et grave par ce qu’il dénonce. L’élève sait maintenant ce qu’on lui a retiré et elle le dit à celui qui en est responsable."
+   ],
+   "ouverture": [
+    "Agnès annonce d’autres pupilles qui résistent à leur tuteur, comme la Rosine du Barbier de Séville de Beaumarchais (1775), enfermée par Bartholo et aimée du comte Almaviva. Rosine ruse et connaît sa valeur dès le début ; Agnès découvre la sienne sous nos yeux. La suite de la scène mérite aussi la comparaison : Arnolphe y supplie celle qu’il commandait."
+   ]
+  }
+ ],
+ "fiche_bac": {
+  "intro": "L’École des femmes se prête aux sujets sur la comédie, l’éducation des femmes, l’autorité et le langage au théâtre. Voici des pistes appuyées sur des scènes précises.",
+  "problematiques": [
+   "Comment Molière fait-il d’une intrigue de farce une réflexion sur la liberté des femmes ?",
+   "En quoi les précautions d’Arnolphe causent-elles sa propre défaite ?",
+   "Peut-on rire d’Arnolphe sans le plaindre ?",
+   "Comment la parole d’Agnès évolue-t-elle de l’acte II à l’acte V ?"
+  ],
+  "axes": [
+   {
+    "titre": "Axe 1 : un système qui se retourne contre son inventeur",
+    "arguments": [
+     "Arnolphe choisit des serviteurs simples pour garder Agnès : ils le laissent à la porte (I, 2), acceptent l’argent d’Horace (II, 5) et l’argent de la répétition (IV, 4).",
+     "Il change de nom par vanité (I, 1), et Horace, qui ne connaît que monsieur de la Souche, lui confie tout (I, 6 ; III, 4 ; IV, 6 ; V, 2). Savoir ne lui sert à rien.",
+     "Il voulait une ignorante : Agnès reçoit Horace sans se cacher parce qu’elle ne voit pas le mal, comme Chrysalde l’avait prédit dès la première scène."
+    ]
+   },
+   {
+    "titre": "Axe 2 : l’émancipation d’Agnès par l’amour et le langage",
+    "arguments": [
+     "À l’acte II, scène 5, elle raconte tout, mais demande déjà la raison des interdits que son tuteur lui oppose.",
+     "À l’acte III, scène 4, sa lettre en prose dit à la fois son amour, sa méfiance et la conscience d’avoir été maintenue dans l’ignorance.",
+     "À l’acte V, scène 4, elle manie l’ironie, retourne les arguments d’Arnolphe et déclare : « Je ne veux plus passer pour sotte, si je puis. »"
+    ]
+   },
+   {
+    "titre": "Axe 3 : une grande comédie entre farce et gravité",
+    "arguments": [
+     "Molière garde les procédés de la farce : chapeau ôté, coups, bâtons, amant dans l’armoire, dialogue de sourds avec le notaire (IV, 2).",
+     "Il leur donne le cadre de la grande comédie : cinq actes, alexandrins, débat d’idées entre Arnolphe et Chrysalde (I, 1 et IV, 8).",
+     "Les monologues du tuteur (III, 5 ; IV, 1 ; IV, 7) empruntent le ton de la tragédie, et l’enfermement promis à Agnès, à la fin de V, 4, n’a rien de drôle."
+    ]
+   }
+  ],
+  "sujets": [
+   "Dans L’École des femmes, le rire sert-il à dénoncer ou seulement à divertir ?",
+   "Agnès doit-elle sa liberté à elle-même, à l’amour ou au hasard ?",
+   "Un critique cité dans la notice de l’édition écrit que, chez Arnolphe, « tout est déception, ruse, adresse », et chez Agnès « simplicité, innocence, naïveté ». Cette opposition vous paraît-elle rendre compte de la pièce ?",
+   "La comédie peut-elle faire réfléchir à la condition des femmes ?"
+  ],
+  "oeuvres_en_echo": [
+   "L’École des maris de Molière (1661) : Sganarelle y enferme Isabelle, qui se sert de lui pour communiquer avec son amant. Même type de tuteur, même échec.",
+   "Les Femmes savantes de Molière (1672) : le débat sur l’instruction des femmes, vu cette fois du côté des excès du savoir.",
+   "Le Barbier de Séville de Beaumarchais (1775) : Bartholo, Rosine et le comte reprennent le trio du tuteur, de la pupille et du jeune amant.",
+   "On ne badine pas avec l’amour de Musset (1834) : une autre jeune fille élevée au couvent, armée de méfiance et non d’ignorance."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Pourquoi Arnolphe veut-il épouser Agnès ?",
+   "choix": [
+    "Pour sa fortune",
+    "Pour obéir à Oronte",
+    "Parce que son ignorance lui paraît une garantie de fidélité",
+    "Pour rendre service à Chrysalde"
+   ],
+   "bonne": 2,
+   "explication": "À l’acte I, scène 1, il explique qu’une épouse sotte le protégera du sort des maris trompés."
+  },
+  {
+   "q": "Sous quel nom Horace connaît-il le jaloux qui garde Agnès ?",
+   "choix": [
+    "Monsieur de la Souche",
+    "Monsieur de l’Isle",
+    "Gros-Pierre",
+    "Seigneur Enrique"
+   ],
+   "bonne": 0,
+   "explication": "Horace parle de la Zousse ou Souche (I, 6). Monsieur de l’Isle et Gros-Pierre sont les noms du paysan cité par Chrysalde pour se moquer."
+  },
+  {
+   "q": "Quel âge avait Agnès quand Arnolphe l’a remarquée ?",
+   "choix": [
+    "Deux ans",
+    "Quatre ans",
+    "Dix ans",
+    "Treize ans"
+   ],
+   "bonne": 1,
+   "explication": "Il dit que son air doux l’a frappé dès quatre ans (I, 1). Les treize ans sont la durée de son éducation (IV, 1)."
+  },
+  {
+   "q": "Quelle somme Arnolphe prête-t-il à Horace ?",
+   "choix": [
+    "Vingt pistoles",
+    "Deux écus d’or",
+    "Mille écus",
+    "Cent pistoles"
+   ],
+   "bonne": 3,
+   "explication": "Horace demande cent pistoles à l’acte I. Il avoue ensuite qu’elles serviront à conquérir Agnès : Arnolphe finance son rival."
+  },
+  {
+   "q": "À quoi Alain compare-t-il la femme pour expliquer la jalousie ?",
+   "choix": [
+    "À un moineau",
+    "À un potage",
+    "À un trésor",
+    "À une place forte"
+   ],
+   "bonne": 1,
+   "explication": "À l’acte II, scène 3, il dit que la femme est le potage de l’homme, et qu’on n’aime pas voir d’autres y tremper les doigts."
+  },
+  {
+   "q": "Quelle nouvelle Agnès donne-t-elle à Arnolphe pendant leur promenade ?",
+   "choix": [
+    "Le petit chat est mort",
+    "La vieille est morte",
+    "Le moineau d’Alain s’est enfui",
+    "Son père est revenu"
+   ],
+   "bonne": 0,
+   "explication": "C’est sa réponse à la première question d’Arnolphe (II, 5). La mort de la vieille est annoncée par Horace à l’acte III."
+  },
+  {
+   "q": "Qu’est-ce qu’Horace a pris à Agnès ?",
+   "choix": [
+    "Une bague",
+    "Une cassette",
+    "Un ruban",
+    "Une lettre"
+   ],
+   "bonne": 2,
+   "explication": "Agnès hésite longtemps avant de nommer le ruban donné par Arnolphe (II, 5). La cassette est au contraire un cadeau d’Horace."
+  },
+  {
+   "q": "Que fait lire Arnolphe à Agnès à l’acte III ?",
+   "choix": [
+    "Un roman précieux",
+    "Les Maximes du mariage",
+    "Le contrat du notaire",
+    "La lettre d’Oronte"
+   ],
+   "bonne": 1,
+   "explication": "Dans la scène 2, elle lit dix maximes sur les devoirs de la femme mariée ; il l’interrompt à la onzième."
+  },
+  {
+   "q": "Comment la lettre d’Agnès parvient-elle à Horace ?",
+   "choix": [
+    "Par Georgette",
+    "Par la vieille",
+    "Dans la cassette",
+    "Avec la pierre qu’elle lui jette"
+   ],
+   "bonne": 3,
+   "explication": "Horace le raconte à l’acte III, scène 4 : Agnès a obéi à l’ordre de jeter un grès, mais y a joint un mot."
+  },
+  {
+   "q": "Où Agnès cache-t-elle Horace à l’acte IV ?",
+   "choix": [
+    "Dans une armoire",
+    "Sous une table",
+    "Derrière un rideau",
+    "Dans le jardin"
+   ],
+   "bonne": 0,
+   "explication": "Horace le raconte à Arnolphe à la scène 6 : enfermé, il a entendu le jaloux casser des vases."
+  },
+  {
+   "q": "Que croit Arnolphe au début de l’acte V ?",
+   "choix": [
+    "Qu’Agnès est morte",
+    "Qu’Horace a quitté la ville",
+    "Qu’Horace est mort sous les coups",
+    "Que ses valets l’ont trahi pour de l’argent"
+   ],
+   "bonne": 2,
+   "explication": "Alain et Georgette ont frappé dans l’obscurité. Horace, tombé de l’échelle, a fait le mort (V, 1 et 2)."
+  },
+  {
+   "q": "Qui est le père d’Agnès ?",
+   "choix": [
+    "Chrysalde",
+    "Enrique",
+    "Oronte",
+    "Le Notaire"
+   ],
+   "bonne": 1,
+   "explication": "Enrique l’a eue d’un mariage secret avec Angélique, sœur de Chrysalde. La révélation a lieu à l’acte V, scène 9."
+  },
+  {
+   "q": "Comment Arnolphe quitte-t-il la scène ?",
+   "choix": [
+    "En pardonnant aux amants",
+    "En provoquant Horace",
+    "En demandant Agnès en mariage",
+    "Sans pouvoir parler, sur un simple cri"
+   ],
+   "bonne": 3,
+   "explication": "La didascalie le dit tout transporté et ne pouvant parler. Dans cette édition, il ne prononce que « Ouf ! »"
+  }
+ ],
+ "contexte": {
+  "intro": "L’École des femmes est créée au théâtre du Palais-Royal le 26 décembre 1662 et déclenche aussitôt une longue querelle.",
+  "auteur": [
+   "Molière, de son vrai nom Jean-Baptiste Poquelin, naît à Paris en 1622 et meurt en 1673. Auteur, comédien et chef de troupe, il a longtemps joué en province avant de revenir à Paris en 1658. Les Précieuses ridicules, en 1659, l’ont fait connaître.",
+   "En 1662, il épouse Armande Béjart, comédienne nettement plus jeune que lui. Ses adversaires ont voulu lire la pièce à la lumière de ce mariage ; rien dans le texte n’oblige à le faire. L’édition rappelle en note qu’il jouait lui-même Arnolphe. Il dédie la pièce à Madame, Henriette d’Angleterre, belle-sœur de Louis XIV."
+  ],
+  "epoque": [
+   "Au début du règne personnel de Louis XIV, les jeunes filles de bonne famille reçoivent souvent une instruction limitée, au couvent ou à la maison, et leur mariage dépend de l’autorité des parents. Dans les salons, des femmes cultivées discutent pourtant de littérature et de l’amour : ce sont elles qu’Arnolphe attaque quand il parle de cercle et de ruelle.",
+   "La grande comédie en cinq actes et en vers est alors un genre plus relevé que la farce. Molière y fait entrer des sujets et des gestes venus de cette dernière. D’après la notice de l’édition, il s’est servi de La Précaution inutile de Scarron, où un homme cherche aussi une épouse ignorante, ainsi que d’un conte de Straparole."
+  ],
+  "reception": [
+   "Le succès est très grand, et les attaques le sont aussi. La notice de l’édition énumère les reproches : atteinte au goût, à la morale, à la grammaire et à la religion. Le sermon d’Arnolphe parut parodier la chaire, et le prince de Conti jugea scandaleuse la scène 5 de l’acte II. Boileau, au contraire, adressa au poète des stances élogieuses dès le 1er janvier 1663.",
+   "Dans sa préface, Molière constate que « les rieurs ont été pour elle » et annonce un dialogue pour répondre aux censeurs. Ce sera La Critique de l’École des femmes, jouée le 1er juin 1663, suivie la même année de L’Impromptu de Versailles. Le roi soutint l’auteur. La pièce a depuis été constamment reprise, avec des Arnolphe tantôt bouffons, tantôt douloureux."
+  ]
+ },
+ "faq_pages": {
+  "resume": [
+   {
+    "q": "Quelle est la fin de L’École des femmes ?",
+    "r": "À l’acte V, Arnolphe croit pouvoir emmener Agnès au loin. Oronte et Chrysalde révèlent alors qu’elle est la fille d’Enrique, revenu d’Amérique, et que c’est elle qu’on destine à Horace. Les deux jeunes gens peuvent se marier. Arnolphe s’enfuit sans parler, et Chrysalde invite tout le monde à rendre grâce au Ciel."
+   },
+   {
+    "q": "Que se passe-t-il dans l’acte 4 de L’École des femmes ?",
+    "r": "Arnolphe organise la défense de sa maison. Il renvoie le notaire après un quiproquo, entraîne ses valets, puis apprend d’Horace qu’Agnès l’a caché dans une armoire et l’attend la nuit suivante. Chrysalde tente en vain de le raisonner. L’acte se ferme sur la préparation d’une embuscade à coups de bâton."
+   },
+   {
+    "q": "Que se passe-t-il dans l’acte 5 de L’École des femmes ?",
+    "r": "Horace, que l’on croyait mort, confie Agnès à Arnolphe sans savoir qu’il est son rival. La jeune fille affronte son tuteur et refuse de l’aimer. L’arrivée d’Oronte et d’Enrique semble condamner les amants, puis révèle la naissance d’Agnès et permet leur union."
+   },
+   {
+    "q": "Combien y a-t-il d’actes et de scènes dans L’École des femmes ?",
+    "r": "La pièce compte cinq actes. Dans l’édition suivie ici, on trouve six scènes à l’acte I, cinq à l’acte II, cinq à l’acte III, neuf à l’acte IV et dix à l’acte V. Le découpage varie un peu ailleurs : la rencontre d’Arnolphe et d’Horace, à l’acte I, porte souvent le numéro 4."
+   }
+  ],
+  "personnages": [
+   {
+    "q": "Quels sont les personnages principaux de L’École des femmes ?",
+    "r": "Arnolphe, le tuteur jaloux, Agnès, la jeune fille qu’il veut épouser, et Horace, celui qu’elle aime, forment le trio central. Chrysalde, l’ami raisonneur, discute les idées d’Arnolphe. Alain et Georgette, les deux valets, apportent la farce. Enrique et Oronte, les pères, n’arrivent qu’au dernier acte pour le dénouement."
+   },
+   {
+    "q": "Quel âge ont Arnolphe et Agnès ?",
+    "r": "Chrysalde donne l’âge d’Arnolphe à l’acte I : quarante-deux ans. Celui d’Agnès n’est pas indiqué directement. Arnolphe l’a remarquée quand elle avait quatre ans et dit l’avoir préparée pour lui pendant treize ans, ce qui lui donne environ dix-sept ans."
+   },
+   {
+    "q": "Pourquoi Arnolphe se fait-il appeler monsieur de la Souche ?",
+    "r": "Il veut un nom d’apparence noble, tiré d’une de ses terres, et dit y trouver des appas. L’éditeur ajoute une raison : saint Arnolphe passait pour le patron des maris trompés. Ce second nom entretient toute l’intrigue, car Horace ignore que son confident et le jaloux sont la même personne."
+   },
+   {
+    "q": "Quels sont les personnages de La Critique de L’École des femmes ?",
+    "r": "La Critique est une autre pièce, en un acte et en prose, jouée le 1er juin 1663. Elle ne reprend ni Arnolphe ni Agnès. Molière y réunit dans un salon des spectateurs qui discutent de la comédie, parmi lesquels Uranie, Élise, Climène, un marquis, Dorante et le poète Lysidas."
+   }
+  ],
+  "themes-et-analyse": [
+   {
+    "q": "Pourquoi L’École des femmes a-t-elle fait scandale ?",
+    "r": "Des spectateurs ont jugé indécente la scène du ruban (II, 5), où Agnès laisse une phrase en suspens. D’autres ont vu dans le discours d’Arnolphe et les Maximes du mariage une parodie des sermons. Molière avait aussi des rivaux jaloux de son succès. Il leur répondit en 1663 par La Critique de l’École des femmes."
+   },
+   {
+    "q": "Quel est le style de L’École des femmes ?",
+    "r": "La pièce est écrite en alexandrins à rimes plates. Deux passages s’en écartent : les Maximes du mariage, en vers de longueurs variées, et la lettre d’Agnès, en prose. Chaque personnage a sa langue : naïve pour Agnès, sentencieuse pour Arnolphe, juridique pour le notaire, populaire pour les valets."
+   },
+   {
+    "q": "Que signifie « Le petit chat est mort » ?",
+    "r": "Agnès répond ainsi à Arnolphe, qui lui demande des nouvelles en espérant apprendre ce qu’elle a fait avec Horace (II, 5). La phrase n’a pas de sens caché dans le texte. Elle fait rire par son décalage et montre une jeune fille qui dit simplement ce qui l’a frappée."
+   }
+  ],
+  "citations": [
+   {
+    "q": "Quelle est la réplique la plus célèbre de L’École des femmes ?",
+    "r": "C’est « Le petit chat est mort. », dite par Agnès à l’acte II, scène 5. On cite aussi très souvent le vers d’Arnolphe sur le pouvoir du mari, « Du côté de la barbe est la toute-puissance » (III, 2), et la question d’Agnès : « Le moyen de chasser ce qui fait du plaisir ? » (V, 4)."
+   }
+  ]
+ }
+}

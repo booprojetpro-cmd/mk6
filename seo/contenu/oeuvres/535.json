@@ -1,0 +1,855 @@
+{
+ "id": 535,
+ "titre_court": "Le Colonel Chabert",
+ "genre": "roman court (ou longue nouvelle) réaliste",
+ "date": "1832",
+ "reponse_directe": "Le Colonel Chabert, roman court de Balzac paru en 1832, raconte le retour d’un officier de Napoléon laissé pour mort à la bataille d’Eylau. À Paris, sous la Restauration, sa femme s’est remariée et garde sa fortune. Aidé par l’avoué Derville, il tente de retrouver son nom, puis y renonce par dégoût et finit à l’hospice.",
+ "resume_court": "Un vieillard en carrick usé se présente chez un avoué et déclare être un colonel que tout le monde croit enterré. Derville le croit, réunit les preuves et propose un accord à l’épouse remariée. Celle-ci préfère la ruse : elle emmène son premier mari à la campagne, l’attendrit avec ses enfants et veut lui faire signer qu’il est un imposteur. Il surprend le complot, la méprise, disparaît, et devient un pensionnaire sans nom à Bicêtre.",
+ "resume": [
+  "L’histoire commence un matin de février, rue Vivienne, à Paris, dans l’étude de l’avoué Derville. Les clercs se moquent d’un vieil homme vêtu d’un carrick, un long manteau démodé. Il vient pour la cinquième fois et refuse d’exposer son affaire à un autre que l’avoué. On lui donne rendez-vous à une heure du matin. Quand on lui demande son nom, il répond Chabert, et confirme qu’il est bien le colonel mort à Eylau. Les clercs éclatent de rire.",
+  "La nuit venue, Derville reçoit cet étrange client au crâne fendu par une cicatrice. Chabert raconte. À Eylau, en 1807, il commandait un régiment de cavalerie. Blessé d’un coup de sabre à la tête, passé pour mort, il a été jeté dans une fosse commune. Il en est sorti en se frayant un chemin entre les cadavres. Recueilli par une femme et son mari, soigné à l’hôpital d’Heilsberg, il a erré ensuite en Allemagne, mendiant, enfermé deux ans comme fou à Stuttgart parce qu’il disait son nom. Rentré à Paris en même temps que les Cosaques, il a trouvé son hôtel démoli, sa succession liquidée et sa femme remariée au comte Ferraud, dont elle a deux enfants. Elle a reçu ses lettres et lui a fermé sa porte.",
+  "Derville, ému, lui avance de l’argent et fait venir d’Allemagne les actes qui prouvent son identité. Trois mois plus tard, un notaire de Berlin annonce que les pièces sont en règle. L’avoué va voir son client dans le faubourg Saint-Marceau. Chabert y dort sur la paille chez Louis Vergniaud, un ancien soldat devenu nourrisseur, c’est-à-dire éleveur de vaches laitières. Derville lui explique qu’un procès serait long, coûteux et incertain, et lui conseille de transiger. Découragé, le colonel s’en remet à lui.",
+  "L’avoué se rend ensuite chez la comtesse Ferraud, dont il est aussi l’avoué. Ancienne épouse Chabert, elle s’est enrichie avec la succession et craint que le comte ne regrette leur mariage, qui le gêne dans sa carrière. Derville lui tend un piège et lui fait avouer qu’elle a reçu la première lettre du colonel. Il l’effraie en lui montrant que son second mari pourrait profiter d’une annulation pour épouser la fille d’un pair de France. Elle accepte de négocier.",
+  "Huit jours après, en juin, les deux époux viennent à l’étude, chacun dans une pièce. La comtesse juge la rente de vingt-quatre mille francs trop chère. Chabert, qui entend tout, surgit et lui rappelle qu’il l’a prise au Palais-Royal. Elle s’enfuit. Mais dans l’escalier elle l’attend, l’appelle doucement et l’emmène en voiture dans sa maison de Groslay. Là, pendant plusieurs jours, elle se montre tendre, lui fait rencontrer ses enfants et pleure. Touché, Chabert décide de rester mort pour ne pas briser cette famille.",
+  "Delbecq, l’intendant de la comtesse, le conduit chez un notaire de Saint-Leu-Taverny. L’acte préparé ferait de lui un faussaire : il refuse et s’en va. Caché par hasard sous un kiosque du parc, il entend sa femme dire à Delbecq qu’il faudra l’enfermer à Charenton, l’asile de fous. Il gifle l’intendant, puis dit à la comtesse qu’il la méprise, qu’il ne réclamera jamais son nom et ne veut rien d’elle. Il disparaît.",
+  "Six mois plus tard, Delbecq écrit à Derville que son client était un imposteur. L’avoué se croit dupé, jusqu’au jour où il reconnaît Chabert au tribunal, condamné pour vagabondage sous le nom d’Hyacinthe. Le vieux soldat lui signe un billet qui oblige la comtesse à payer ses frais, mais il ne demande rien pour lui-même : il a pris le dégoût de l’humanité.",
+  "En juin 1832, Derville, qui a vendu sa charge, retrouve le colonel à l’hospice de Bicêtre. L’homme refuse le nom de Chabert et se désigne par un numéro. Derville résume cette destinée, dresse la liste des crimes qu’il a vus dans son métier et annonce qu’il quitte Paris pour la campagne."
+ ],
+ "chapitres": [
+  {
+   "titre": "Partie 1 — L’étude de Derville",
+   "resume": "Le texte de Balzac est continu, sans chapitres dans l’édition utilisée ici : le découpage en douze parties est le nôtre, il suit les grandes étapes du récit. Un matin de février, vers huit ou neuf heures, les clercs de maître Derville déjeunent en copiant une requête. Simonnin, le plus jeune, lance une boulette de pain sur un passant en vieux carrick. L’homme monte, demande l’avoué et refuse de dire son affaire. Le premier clerc, Boucard, lui conseille de revenir à une heure du matin. Rappelé, il donne son nom : Chabert, le colonel mort à Eylau. Les clercs, qui avaient parié un spectacle sur son identité, hurlent de rire.",
+   "citation": "— Est-ce le colonel mort à Eylau ?"
+  },
+  {
+   "titre": "Partie 2 — La consultation de nuit",
+   "resume": "Vers une heure du matin, le vieil homme revient et trouve Boucard en train de classer les dossiers : Derville travaille réellement la nuit. L’avoué rentre en costume de bal et découvre un client immobile comme une figure de cire, maigre, livide, le front caché sous une perruque. En saluant, Chabert perd cette perruque, restée collée au chapeau, et montre son crâne ouvert par une longue cicatrice. Il se présente comme celui qui est mort à Eylau. Derville et Boucard le prennent pour un fou. L’avoué lui demande pourtant de parler, tout en feuilletant ses dossiers.",
+   "citation": "— Celui qui est mort à Eylau, répondit le vieillard."
+  },
+  {
+   "titre": "Partie 3 — La fosse d’Eylau",
+   "resume": "Chabert raconte la charge de Murat, à laquelle il a pris une grande part, le coup de sabre qui lui a ouvert le crâne et les deux chirurgiens qui l’ont déclaré mort. Il s’est réveillé dans la fosse aux soldats, sans air ni lumière, sous un amas de corps. Il a trouvé un bras arraché et s’en est servi comme d’un levier pour monter vers la neige. Une femme l’a dégagé et l’a soigné avec son mari. Six mois plus tard, à l’hôpital d’Heilsberg, il s’est souvenu de son nom. Le chirurgien Sparchmann a fait constater son histoire par écrit, mais il n’a pas pu emporter ces pièces.",
+   "citation": "Enfin je vis le jour, mais à travers la neige, monsieur !"
+  },
+  {
+   "titre": "Partie 4 — L’errance et le retour à Paris",
+   "resume": "Chassé par la guerre, Chabert mendie de ville en ville et passe deux ans enfermé à Stuttgart, jusqu’à ce qu’il cesse de se dire colonel. Il retrouve Boutin, un ancien soldat, qui part prévenir sa femme et meurt à Waterloo. À Paris, son hôtel a été démoli et la rue a changé de nom. Il apprend le mariage de sa femme, se présente chez elle, n’est pas reçu, et passe des nuits entières contre la borne de sa porte. Derville, convaincu par ses larmes, lui promet d’enquêter et lui avance de l’argent. Le colonel repart avec deux pièces d’or et pense d’abord à fumer des cigares.",
+   "citation": "J’ai été enterré sous des morts, mais maintenant je suis enterré sous des vivants, sous des actes, sous des faits, sous la société tout entière, qui veut me faire rentrer sous terre !"
+  },
+  {
+   "titre": "Partie 5 — Les preuves arrivent d’Allemagne",
+   "resume": "Trois mois plus tard, le notaire Alexandre Crottat vient réclamer à Derville les six cents francs versés au vieux militaire. Au même moment arrive une lettre en allemand. Un notaire de Berlin annonce que les actes sont en règle et que la femme qui a sauvé Chabert vit encore. L’affaire devient sérieuse. Crottat, qui a copié la liquidation de la succession, en donne les chiffres : un actif de six cent mille francs, un quart légué aux hospices, la part du fisc rendue à la veuve par un décret de Napoléon. Le colonel ne pourrait donc prétendre qu’à trois cent mille francs.",
+   "citation": "— Ceci devient sérieux, s’écria Derville"
+  },
+  {
+   "titre": "Partie 6 — Chez Vergniaud, faubourg Saint-Marceau",
+   "resume": "Derville visite son client dans une masure entourée de fumier, chez un nourrisseur qui a servi sous ses ordres. Chabert dort sur la paille et apprend à lire aux enfants de son hôte. L’avoué lui expose les obstacles : une dizaine de questions préliminaires, plusieurs tribunaux, le second mariage à faire annuler, quinze mille francs de frais. Le colonel, qui trouvait son cas très simple, pleure et perd courage. Il accepte une transaction. En sortant, Derville apprend de Vergniaud que Chabert a dépensé tout l’argent reçu pour payer en secret la dette de ses hôtes.",
+   "citation": "L’on m’a cru mort, me voilà ! rendez-moi ma femme et ma fortune"
+  },
+  {
+   "titre": "Partie 7 — Le piège tendu à la comtesse Ferraud",
+   "resume": "Le narrateur retrace la vie du couple Ferraud. Le comte, noble ruiné par la Révolution, fait carrière auprès de Louis XVIII. La comtesse a triplé ses capitaux avec l’intendant Delbecq, pour retenir par l’argent un mari qui regrette leur union. Derville la trouve à table, dans le luxe, jouant avec un singe. Elle nie avoir reçu des lettres de Chabert. L’avoué prétend que la première contenait des valeurs ; elle réplique que non, et se trahit. Il évoque alors le risque que le comte la quitte pour l’héritière d’un pair de France. Elle pâlit et accepte de discuter.",
+   "citation": "Vous êtes déjà prise dans le premier piége que vous tend un avoué, et vous croyez pouvoir lutter avec la justice…"
+  },
+  {
+   "titre": "Partie 8 — La transaction manquée",
+   "resume": "Par une matinée de juin, les époux arrivent séparément à l’étude. Chabert, bien habillé, porte le cordon rouge de la Légion d’honneur et tire l’oreille de Simonnin. Derville installe le colonel dans une chambre et lit le projet d’accord à la comtesse : elle reconnaîtrait son premier mari en secret et lui verserait vingt-quatre mille francs de rente ; il accepterait l’annulation de leur mariage. Elle refuse le prix. Chabert ouvre la porte, réclame sa femme et sa fortune, puis rappelle qu’il l’a prise au Palais-Royal. Elle s’enfuit. Derville reproche au colonel d’avoir gâché son affaire.",
+   "citation": "Je vous ai donné près d’un million, et vous marchandez mon malheur."
+  },
+  {
+   "titre": "Partie 9 — Groslay, la comédie de la tendresse",
+   "resume": "Dans l’escalier, la comtesse prend le bras de Chabert et l’emmène en coupé vers sa maison de campagne. Elle dit l’avoir reconnu, avoue qu’elle aime le comte Ferraud et s’en remet à sa bonté. Pendant trois jours, elle l’entoure de soins. Un soir, ses deux enfants accourent, et elle s’écrie qu’elle ne pourra pas les quitter. Le vieux soldat, bouleversé, déclare qu’il doit rentrer sous terre. Il propose de vivre là comme un parent, avec un peu de tabac et un journal. Il finit par demander quel acte il faut signer pour assurer le bonheur de cette famille.",
+   "citation": "— Les morts ont donc bien tort de revenir ?"
+  },
+  {
+   "titre": "Partie 10 — Le complot découvert et le renoncement",
+   "resume": "Delbecq conduit le colonel chez un notaire de Saint-Leu-Taverny. L’acte est rédigé en termes si crus que Chabert refuse de le signer. Rentré par une brèche du parc, il s’assied sous un kiosque et entend sa femme demander si c’est fait, puis parler de Charenton. Il saute le fossé et soufflette l’intendant. Accablé, il songe au suicide, puis monte vers la comtesse. Il lui dit son mépris, renonce à la vengeance, à l’argent et à son nom, et la repousse quand elle se jette à ses pieds. Il disparaît. Vergniaud, de son côté, fait faillite et devient cocher.",
+   "citation": "madame, je ne vous maudis pas, je vous méprise."
+  },
+  {
+   "titre": "Partie 11 — Le vagabond Hyacinthe au Palais",
+   "resume": "Six mois après, Derville réclame ses frais à la comtesse. Delbecq, devenu président de tribunal, répond que le prétendu Chabert a avoué son imposture. Plus tard, au Palais de justice, l’avoué entend condamner un vagabond nommé Hyacinthe à deux mois de prison, puis au dépôt de mendicité : c’est le colonel. Il le rejoint dans l’antichambre du greffe, une pièce sombre où se croisent toutes les misères. Chabert, indigné d’apprendre que son avoué n’a pas été payé, écrit un billet que la comtesse acquitte aussitôt. Il n’a rien stipulé pour lui et ne veut plus rien demander aux hommes.",
+   "citation": "J’ai subitement été pris d’une maladie, le dégoût de l’humanité."
+  },
+  {
+   "titre": "Partie 12 — Bicêtre, 1832",
+   "resume": "À la fin du mois de juin 1832, Derville voyage avec le jeune avoué qui lui a succédé. Près de l’hospice de Bicêtre, il reconnaît le colonel dans un vieillard qui fait sécher son tabac au soleil. Deux jours plus tard, ils lui parlent. Il refuse le nom de Chabert, se présente comme le numéro 164, septième salle, prend leurs pièces et mime un tir en criant vive Napoléon. Un autre pensionnaire assure qu’il n’est pas fou et rapporte une réplique cinglante faite à un officier prussien. Derville médite sur cette destinée, énumère les crimes qu’il a connus et annonce son départ de Paris.",
+   "citation": "Je ne suis plus un homme, je suis le numéro 164, septième salle"
+  }
+ ],
+ "personnages_intro": "Un revenant, sa femme et un avoué : l’intrigue tient à ce trio. Autour d’eux, Balzac place des clercs moqueurs, d’anciens soldats fidèles et un intendant corrompu, qui montrent comment chaque milieu traite un homme sans argent et sans papiers.",
+ "personnages": [
+  {
+   "nom": "Le colonel Chabert (Hyacinthe, dit Chabert)",
+   "role": "colonel de l’Empire, premier mari de la comtesse",
+   "description": "Enfant trouvé, élevé à l’hospice, il a fait la campagne d’Égypte, est devenu colonel, comte de l’Empire et grand officier de la Légion d’honneur. Laissé pour mort à Eylau, il reparaît une dizaine d’années plus tard sans visage reconnaissable, sans argent et sans papiers. Il est naïf en affaires : il croit qu’il lui suffit de dire son nom. Il est aussi d’une droiture totale : il paie la dette de Vergniaud, refuse de signer un mensonge et fait rembourser Derville. Son parcours est une suite de dépouillements. Il réclame d’abord sa femme, sa fortune et son grade, puis accepte de se taire, enfin abandonne jusqu’à son nom. À Bicêtre, il n’est plus qu’un prénom et un numéro. Balzac laisse planer un doute sur sa raison : Derville le croit retombé en enfance, un autre pensionnaire le dit plein de malice.",
+   "citation": "Je voudrais n’être pas moi.",
+   "citation_source": "partie 4, à Derville"
+  },
+  {
+   "nom": "La comtesse Ferraud (Rose Chapotel)",
+   "role": "ancienne épouse de Chabert, remariée au comte Ferraud",
+   "description": "Chabert l’a prise au Palais-Royal, quartier connu pour la prostitution : ce passé est son secret le plus dangereux. Veuve, elle a tiré parti de la succession et épousé un jeune noble dont elle est éprise et qui lui ouvre les salons du faubourg Saint-Germain. Elle sait que Chabert vit, puisqu’elle a reçu ses lettres. Intelligente et bonne comédienne, elle passe du rire à la colère, puis à la douceur, selon ce qui sert ses intérêts. À Groslay, elle utilise les souvenirs, les larmes et même ses enfants. Le narrateur n’en fait pourtant pas un simple monstre : elle vit dans la peur d’être quittée par un mari qui regrette leur union. Elle gagne la partie, et passe à la fin pour une femme d’esprit un peu trop dévote.",
+   "citation": "Il faudra donc finir par le mettre à Charenton",
+   "citation_source": "partie 10, à Delbecq"
+  },
+  {
+   "nom": "Derville",
+   "role": "avoué du colonel et de la comtesse",
+   "description": "Jeune avoué parisien réputé, il va dans le monde le soir et travaille la nuit. Il est le premier à écouter Chabert jusqu’au bout et lui donne une partie de ce qu’il vient de gagner au jeu, sans être certain de ne pas avoir affaire à un comédien. Habile, il fait avouer la comtesse par une ruse et bâtit une transaction raisonnable. Son échec vient de ce que ni le colonel ni la comtesse ne se conduisent comme il l’a prévu. Sa bonté a des limites : quand Delbecq lui écrit que Chabert est un imposteur, il le croit et s’emporte contre lui-même. Témoin de toute l’histoire, il en tire à la fin une leçon très sombre sur la société et quitte Paris. Il apparaît dans d’autres récits de Balzac, dont Gobseck et Le Père Goriot.",
+   "citation": "Votre cause sera ma cause.",
+   "citation_source": "partie 4, à Chabert"
+  },
+  {
+   "nom": "Le comte Ferraud",
+   "role": "second mari de la comtesse, conseiller d’État",
+   "description": "Fils d’un ancien conseiller au Parlement de Paris ruiné par l’émigration, il a résisté aux avances de Napoléon et reste fidèle à Louis XVIII. Jeune et sans fortune, il épouse la riche veuve Chabert. Sous la Restauration, son ambition grandit et il commence à regretter une femme qui ne l’a allié à personne. Il ne paraît jamais en scène : quand Derville se présente chez lui, il est absent. Cette absence compte, car toute la conduite de la comtesse s’explique par la crainte qu’il apprenne la vérité et saisisse l’occasion de rompre. Il incarne la noblesse revenue au pouvoir.",
+   "citation": "il ne considérait sa position que comme le début de sa fortune politique",
+   "citation_source": "partie 7, le narrateur"
+  },
+  {
+   "nom": "Delbecq",
+   "role": "secrétaire et intendant du comte Ferraud",
+   "description": "Ancien avoué ruiné, il gère les affaires privées du comte et sert surtout les intérêts de la comtesse, qui lui a promis une place de président de tribunal. Il a triplé les capitaux de sa protectrice grâce à la Bourse et à l’immobilier. À Groslay, il gagne la confiance de Chabert, le mène chez le notaire et lui conseille de se faire payer plus cher avant de signer. Le colonel le gifle. Sa récompense arrive pourtant : c’est en magistrat qu’il écrit à Derville la lettre qui accuse Chabert d’imposture. Balzac fait de lui l’envers de Derville, un homme de loi qui se vend.",
+   "citation": "Le vieux cheval s’est cabré.",
+   "citation_source": "partie 10, à la comtesse"
+  },
+  {
+   "nom": "Louis Vergniaud",
+   "role": "nourrisseur, ancien soldat d’Égypte",
+   "description": "Il a servi dans le régiment de Chabert en Égypte et tient une vacherie misérable dans le faubourg Saint-Marceau. Il loge et nourrit le colonel gratuitement depuis un an. Quand il découvre que son hôte a payé son billet en secret, il s’en dit vexé et veut emprunter pour lui acheter des habits. Son langage populaire, ses répétitions et son enseigne mal orthographiée font sourire, mais il donne à Derville l’exemple d’une générosité sans calcul. Il finit par faire faillite et devient cocher de cabriolet : dans ce récit, la bonté ne rapporte rien.",
+   "citation": "J’ai partagé avec lui ce que j’avais.",
+   "citation_source": "partie 6, à Derville"
+  },
+  {
+   "nom": "Boutin",
+   "role": "ancien maréchal des logis, ami de Chabert",
+   "description": "Chabert le rencontre à Stuttgart, le jour où il sort de prison. Boutin rit d’abord quand le mendiant se nomme, puis le reconnaît grâce à un souvenir d’Italie qu’ils sont seuls à partager. Lui-même revient de loin : il s’est échappé de Sibérie et a voulu entrer en Chine. Il vit en montrant deux ours blancs dressés. Il part pour Paris avec une lettre destinée à madame Chabert et trouve la mort à Waterloo. Il est le seul, dans tout le récit du colonel, à avoir admis son identité par amitié, et sa disparition le prive de son meilleur témoin.",
+   "citation": "il finit par retrouver son colonel dans le mendiant",
+   "citation_source": "partie 4, récit de Chabert"
+  },
+  {
+   "nom": "Boucard",
+   "role": "premier clerc de Derville",
+   "description": "Appelé aussi Maître clerc ou Principal, il dirige l’étude en l’absence du patron, rédige les comptes et fait taire les plus jeunes. Il juge d’un coup d’œil qu’on ne tirera rien du vieil homme et l’écarte en lui donnant rendez-vous à une heure du matin, ce qui se trouve être vrai. Il devine pourtant, dans la conversation, un ancien colonel. Il assiste à l’arrivée nocturne de Chabert et voit son crâne mutilé. Plus tard, il fait traduire la lettre venue de Berlin. Sérieux et sec, il représente la routine du métier.",
+   "citation": "C’est quelque colonel qui réclame un arriéré",
+   "citation_source": "partie 1"
+  },
+  {
+   "nom": "Godeschal",
+   "role": "troisième clerc, puis second clerc",
+   "description": "Il improvise à voix haute une requête pompeuse sur Louis XVIII, tout en cherchant quel tour jouer au visiteur. Il parie que Chabert a été portier et qu’il n’a jamais été soldat, puis chicane sur le sens du mot spectacle pour ne pas payer son pari. C’est déjà de la plaidoirie. On le retrouve second clerc quand Derville l’envoie porter le billet du colonel à la comtesse. Dans l’univers de Balzac, il succède à Derville ; le dernier épisode met en scène ce successeur sans le nommer.",
+   "citation": "Je parie qu’il a été portier",
+   "citation_source": "partie 1"
+  },
+  {
+   "nom": "Simonnin",
+   "role": "saute-ruisseau, le plus jeune clerc",
+   "description": "Garçon de treize ou quatorze ans, il fait les courses de l’étude. C’est lui qui ouvre le récit en lançant une boulette de pain sur le chapeau de Chabert, puis en faisant semblant d’être sourd quand le vieil homme l’interroge. Balzac en profite pour décrire tout un type social : l’enfant de Paris moqueur et sans pitié, mais pauvre, qui partage son maigre salaire avec sa mère. Quand Chabert revient bien habillé et décoré, Simonnin l’appelle monsieur le comte, ce qui ne lui évite pas de se faire tirer l’oreille. Le même homme, mieux vêtu, est enfin salué.",
+   "citation": "Allons ! encore notre vieux carrick !",
+   "citation_source": "partie 1"
+  },
+  {
+   "nom": "Huré et Desroches",
+   "role": "clercs de l’étude",
+   "description": "Huré, quatrième clerc, vient de Mortagne, en Normandie, et se fait gronder à cause d’un juron copié dans une requête. C’est lui qui demande à Chabert s’il est le colonel mort à Eylau, par pure raillerie, et qui remarque ensuite qu’un vrai colonel aurait corrigé Simonnin. Desroches, présenté comme un nouveau venu, profite du pari sur le spectacle. Ensemble, ils complètent le chœur moqueur du début, que l’on retrouve intact lors de la visite de la comtesse : pour eux, le drame des clients est une distraction.",
+   "citation": "Est-ce le colonel mort à Eylau ?",
+   "citation_source": "partie 1, Huré"
+  },
+  {
+   "nom": "Alexandre Crottat",
+   "role": "notaire, ami de Derville",
+   "description": "Jeune notaire, il vient d’acheter l’étude de Roguin, qui a pris la fuite en ruinant ses clients. Il verse au colonel les secours avancés par Derville et vient en réclamer le remboursement en riant. Troisième clerc à l’époque, il a copié la liquidation de la succession Chabert, et en récite les chiffres de mémoire. Grâce à lui, le lecteur comprend que la fortune du colonel a été partagée légalement et qu’il n’en récupérerait que la moitié. Il apporte aussi une note de comédie, par son ton de camarade avec Derville.",
+   "citation": "Tu t’amuses donc à entretenir l’ancienne armée ?",
+   "citation_source": "partie 5, à Derville"
+  },
+  {
+   "nom": "Sparchmann et la femme d’Heilsberg",
+   "role": "sauveurs de Chabert en Allemagne",
+   "description": "Une femme voit sortir de la neige la tête du blessé, alors que d’autres passants s’enfuient. Elle va chercher son mari, et tous deux l’abritent dans leur baraque. À l’hôpital d’Heilsberg, le chirurgien Sparchmann s’intéresse à lui et fait établir dans les formes le récit de sa sortie de la fosse, avec la description de ses blessures. Ces étrangers, issus du pays où l’on se bat, agissent mieux envers Chabert que sa propre femme. Leurs témoignages écrits deviendront la seule preuve de son identité.",
+   "citation": "une femme assez hardie ou assez curieuse pour s’approcher de ma tête",
+   "citation_source": "partie 3, récit de Chabert"
+  },
+  {
+   "nom": "Jules et sa sœur",
+   "role": "enfants du comte et de la comtesse Ferraud",
+   "description": "Ils jouent dans le parc de Groslay et accourent en se disputant vers leur mère. Jules prend sa défense et accuse le vieil inconnu de la faire pleurer. Les enfants ne mentent pas, mais leur arrivée sert les plans de la comtesse, qui s’écrie aussitôt qu’elle les perdra si un jugement la sépare du comte. Leur présence décide Chabert, enfant trouvé qui n’a jamais eu de famille, à se sacrifier. Ils sont aussi l’argument de droit le plus fort contre lui, puisqu’il n’a pas eu d’enfant de son mariage.",
+   "citation": "Est-ce vous qui faites pleurer maman !",
+   "citation_source": "partie 9, Jules à Chabert"
+  },
+  {
+   "nom": "Napoléon",
+   "role": "empereur, figure absente et vénérée",
+   "description": "Il n’apparaît que dans les paroles des autres. Pour Chabert, enfant sans parents, il est un père, et sa chute a refroidi le monde. C’est lui qui envoie deux chirurgiens vérifier la mort du colonel, et c’est encore lui qui, par un décret, rend à la veuve la part de fortune revenant à l’État. Il a donc aidé sans le savoir à dépouiller son officier. L’annonce de son exil à Sainte-Hélène achève de détacher Chabert de la vie, et le dernier cri du vieillard à Bicêtre est encore pour lui.",
+   "citation": "j’avais un père, l’Empereur !",
+   "citation_source": "partie 4, Chabert"
+  },
+  {
+   "nom": "Le vieux pensionnaire de Bicêtre",
+   "role": "compagnon d’hospice de Chabert",
+   "description": "Ce vieil homme sans nom intervient à la dernière page, quand Derville pense que le colonel est tombé en enfance. Il le contredit : selon lui, Hyacinthe est lucide, il a seulement trop bu ce lundi-là. Il raconte comment, en 1820, Chabert a répondu à un officier prussien qui se moquait de son âge en lui rappelant la victoire française d’Iéna. Son témoignage oblige à relire la scène précédente : la folie du colonel est peut-être un masque, ou un refus de répondre au monde.",
+   "citation": "C’est un vieux malin plein de philosophie et d’imagination.",
+   "citation_source": "partie 12"
+  }
+ ],
+ "analyse_intro": "Derrière l’aventure d’un revenant, Balzac observe les mécanismes d’une société : les papiers, l’argent, les alliances. Les questions suivantes partent de scènes précises du récit.",
+ "themes": [
+  {
+   "titre": "Que dénonce Balzac dans Le Colonel Chabert ?",
+   "texte": [
+    "Balzac montre une société où le droit protège mieux ceux qui possèdent que ceux qui ont raison. Chabert est vivant, il a des témoins et des actes. Pourtant, Derville lui annonce une dizaine de questions préliminaires, des recours jusqu’à la cour suprême et douze ou quinze mille francs de frais. La vérité existe, mais il faut pouvoir la payer. Le colonel résume cette découverte par une réplique amère : « Et vous appelez cela la justice ? »",
+    "La critique ne vise pas un juge méchant. Elle porte sur un système où l’homme devient un dossier. Au tribunal, le narrateur note que, pour la justice, l’accusé « n’est plus qu’un être moral, une question de Droit ou de Fait ». Le magistrat qui condamne Hyacinthe ne voit pas la fierté du vieux soldat. Les responsabilités sont aussi partagées par les familles : la comtesse ment, Delbecq se vend et obtient en échange un poste de président de tribunal.",
+    "La dernière tirade de Derville élargit l’accusation. L’avoué a vu des testaments brûlés, des enfants dépouillés, des époux assassinés, et il parle de « crimes contre lesquels la justice est impuissante ». Le cas de Chabert n’est donc pas une exception curieuse, mais un exemple parmi d’autres."
+   ],
+   "citations": [
+    "Et vous appelez cela la justice ?",
+    "nos Études sont des égouts qu’on ne peut pas curer",
+    "il n’est plus qu’un être moral, une question de Droit ou de Fait"
+   ]
+  },
+  {
+   "titre": "Pourquoi Chabert est-il à la fois mort et vivant ?",
+   "texte": [
+    "Le paradoxe est posé dès sa première réponse à l’avoué : il est « Celui qui est mort à Eylau ». Son corps a survécu, mais un acte de décès, un acte de mariage et des actes de naissance disent le contraire. Balzac prend cette contradiction au mot. Le narrateur l’appelle tour à tour le défunt, le feu colonel, le prétendu colonel, et ces désignations font hésiter le lecteur autant que les personnages.",
+    "Le portrait de la partie 2 fait de lui un cadavre assis : visage livide, yeux couverts d’une taie, immobilité de figure de cire. La fosse d’Eylau revient ensuite comme une image de sa vie sociale. Il est sorti de terre une première fois, et la société veut l’y renvoyer. Quand Derville l’écoute avec bonté, le texte dit qu’il sort de la tombe une seconde fois ; quand la comtesse l’attendrit, il répond : « je dois rentrer sous terre ».",
+    "L’identité apparaît alors comme une chose fragile. Elle ne tient ni au corps, devenu méconnaissable, ni à la mémoire, que l’on prend pour un délire. Elle dépend du regard des autres et des papiers. Chabert finit par en tirer la conséquence : il refuse son nom et se donne un numéro. Sa vraie mort a lieu à ce moment, loin du champ de bataille."
+   ],
+   "citations": [
+    "Suis-je mort ou suis-je vivant ?",
+    "Celui qui est mort à Eylau",
+    "Pas Chabert ! pas Chabert ! Je me nomme Hyacinthe"
+   ]
+  },
+  {
+   "titre": "Quel est le rôle de l’argent dans l’histoire ?",
+   "texte": [
+    "Presque chaque scène contient une somme. Les clercs parient un spectacle, Derville donne la moitié de trois cents francs gagnés au jeu, Crottat récite l’inventaire de six cent mille francs, la comtesse marchande une rente de vingt-quatre mille. Balzac donne ces chiffres avec une précision de notaire, parce qu’ils décident du sort des personnages.",
+    "Pour la comtesse, l’argent est une protection. Elle amasse afin d’attacher son mari « par la chaîne d’or » et de rendre son second mariage impossible à défaire. Sa cupidité a donc une cause sentimentale, la peur de perdre l’homme qu’elle aime. Pour Delbecq, c’est un moyen de monter. Même devant un acte malhonnête, il conseille au colonel d’en exiger au moins trente mille livres de rente.",
+    "Chabert, lui, dépense tout de suite et pour les autres. Il paie le billet de Vergniaud, se prive de tabac, puis refuse la rente au moment où il pourrait l’obtenir. Derville en tire une formule ironique : « un des caractères de la vertu est de ne pas être propriétaire ». Le récit lui donne raison. Les deux hommes généreux, le colonel et le nourrisseur, finissent ruinés, tandis que l’intendant est nommé magistrat."
+   ],
+   "citations": [
+    "Trop cher ! reprit le vieux soldat.",
+    "je crois qu’un des caractères de la vertu est de ne pas être propriétaire",
+    "voulut être si riche que sa fortune rendît son second mariage indissoluble"
+   ]
+  },
+  {
+   "titre": "Que représente Chabert face à la Restauration ?",
+   "texte": [
+    "Chabert appartient à un monde disparu. Il a gagné ses titres sur les champs de bataille, d’Égypte à Eylau, et il revient dans un Paris où règne Louis XVIII. La ville elle-même a effacé ses traces : sa rue a changé de nom, son hôtel a été vendu et démoli, des spéculateurs ont bâti dans ses jardins. Derville le prévient que les bureaux du ministère « voudraient pouvoir anéantir les gens de l’Empire ».",
+    "La comtesse fait le chemin inverse. Fille prise au Palais-Royal, comtesse sous Napoléon, elle devient une femme à la mode du faubourg Saint-Germain. Une phrase du voyage vers Groslay résume l’écart : « Le colonel avait connu la comtesse de l’Empire, il revoyait une comtesse de la Restauration. » Leur couple est coupé en deux par l’histoire de France.",
+    "Balzac n’idéalise pas tout le passé. Napoléon a signé le décret qui enrichit la veuve, et la guerre a jeté Chabert vivant dans une fosse. Mais il oppose deux types de valeurs : le courage, la parole donnée et la camaraderie des anciens soldats, d’un côté ; le calcul, les alliances et les places, de l’autre. Quand Chabert dit que « notre soleil s’est couché », il parle au nom de toute une génération de vétérans sans emploi."
+   ],
+   "citations": [
+    "notre soleil s’est couché, nous avons tous froid maintenant",
+    "Les bureaux voudraient pouvoir anéantir les gens de l’Empire.",
+    "Je ne puis plus être soldat, voilà tout mon malheur."
+   ]
+  },
+  {
+   "titre": "La comtesse Ferraud est-elle un personnage entièrement mauvais ?",
+   "texte": [
+    "Le lecteur a de quoi la condamner. Elle a reçu les lettres de son premier mari et n’a pas répondu, elle nie devant Derville, elle songe à l’asile de Charenton. Le narrateur parle de « haute scélératesse » et compare sa conduite à celle d’une actrice : à Groslay, elle dépose un instant son masque dans sa chambre, « comme une actrice qui, rentrant fatiguée dans sa loge après un cinquième acte pénible, tombe demi-morte ».",
+    "Le retour en arrière de la partie 7 nuance ce jugement. La comtesse aime vraiment le comte Ferraud. Elle a compris, par un mot sur le mariage de Talleyrand, qu’il ne l’épouserait plus si c’était à refaire. Elle n’a pas de naissance, pas de famille puissante, et le secret de son origine peut la perdre. Le texte évoque son angoisse avec une image médicale, celle d’un « cancer moral ».",
+    "Balzac explique donc sans excuser. La comtesse agit comme une personne menacée, qui défend sa place par les armes dont elle dispose : le charme, les larmes, la maternité. Sa faute la plus grave est de traiter la générosité du colonel en faiblesse à exploiter. Elle ne comprend qu’une chose au moment des adieux : qu’elle pourra vivre en paix sur la promesse d’un homme qu’elle a trahi."
+   ],
+   "citations": [
+    "Il fallait être comédienne pour jeter tant d’éloquence, tant de sentiments dans un mot.",
+    "elle fut atteinte d’un cancer moral",
+    "certes elle voulait l’anéantir socialement"
+   ]
+  },
+  {
+   "titre": "Pourquoi le colonel renonce-t-il à son nom et à sa fortune ?",
+   "texte": [
+    "Le renoncement se fait en deux temps, et ses motifs changent. À Groslay, Chabert cède d’abord par bonté. La vue des enfants le touche, il croit sauver une famille et accepte de rester mort. Une seule chose l’arrête : l’acte écrit. Il veut bien se taire, mais non signer qu’il est un imposteur, car ce serait mentir. « Mais je passerais pour un faussaire », dit-il chez le notaire.",
+    "Après avoir entendu parler de Charenton, il renonce par mépris. Se battre supposerait des années de procès contre une femme qu’il n’estime plus. Il choisit une victoire morale : il donne sa parole et affirme qu’elle « vaut mieux que les griffonnages de tous les notaires de Paris ». Dans un récit rempli d’actes et de signatures, cette phrase oppose l’honneur au papier.",
+    "Ce geste a aussi une part sombre. Le narrateur a prévenu, dès la partie 6, que la volonté du soldat était atteinte et qu’un seul obstacle suffirait à le briser. Au Palais, Chabert nomme lui-même son mal, « le dégoût de l’humanité ». On peut donc lire sa fin comme une grandeur ou comme un effondrement ; Balzac maintient les deux lectures jusqu’à Bicêtre."
+   ],
+   "citations": [
+    "Je ne réclamerai jamais le nom que j’ai peut-être illustré.",
+    "il vaut mieux avoir du luxe dans ses sentiments que sur ses habits",
+    "je ne vous maudis pas, je vous méprise"
+   ]
+  },
+  {
+   "titre": "En quoi Le Colonel Chabert est-il un roman réaliste ?",
+   "texte": [
+    "Balzac décrit les lieux avant de juger les gens. L’étude de Derville est peinte par ses odeurs, ses restes de repas, ses cartons jaunis et ses vitres sales. La cour de Vergniaud l’est par son fumier, ses pots à lait et son enseigne fautive. Ces détails ne servent pas de décor : ils disent un métier, un revenu, un rang. Quand Derville passe du faubourg Saint-Marceau à la rue de Varenne, où la comtesse déjeune dans l’argent et la nacre, l’écart social saute aux yeux.",
+    "Le récit imite aussi les langages. On y entend le jargon des clercs, la syntaxe populaire de Vergniaud, le style juridique de la transaction et la voix de soldat de Chabert. Les sommes, les rues, les dates et les procédures donnent l’impression d’une affaire réelle.",
+    "Ce réalisme accueille pourtant le fantastique et le symbole. Le visage du colonel, éclairé par des bougies, est comparé à « un portrait de Rembrandt, sans cadre », et son histoire ressemble à celle d’un spectre. Balzac s’intéresse au vrai quand il paraît impossible. Derville le dit pour lui à la dernière page : les horreurs des romanciers « sont toujours au-dessous de la vérité »."
+   ],
+   "citations": [
+    "Cette Étude obscure, grasse de poussière",
+    "mais à Paris la misère ne se grandit que par son horreur",
+    "toutes les horreurs que les romanciers croient inventer sont toujours au-dessous de la vérité"
+   ]
+  }
+ ],
+ "citations": [
+  {
+   "texte": "Allons ! encore notre vieux carrick !",
+   "chapitre": "Partie 1, Simonnin",
+   "contexte": "Première phrase du récit, lancée par le plus jeune des clercs qui voit Chabert traverser la cour. L’homme est réduit à son manteau démodé. Avant même d’avoir un nom, il est un objet de moquerie, et le mot encore apprend qu’il est déjà venu."
+  },
+  {
+   "texte": "Quelque pauvre que soit un client, c’est toujours un homme, que diable !",
+   "chapitre": "Partie 1, Boucard",
+   "contexte": "Le premier clerc gronde Simonnin après le jet de la boulette. La maxime semble généreuse, mais Boucard éconduira bientôt le visiteur parce qu’il le juge sans argent. À la fin, Chabert répondra comme en écho qu’il n’est plus un homme."
+  },
+  {
+   "texte": "Celui qui est mort à Eylau, répondit le vieillard.",
+   "chapitre": "Partie 2, le colonel Chabert",
+   "contexte": "Derville vient de demander de quel Chabert il s’agit. La réponse, donnée sans emphase, est absurde et exacte : officiellement, le colonel est mort. L’avoué et son clerc pensent aussitôt avoir affaire à un fou."
+  },
+  {
+   "texte": "Mais il y a eu quelque chose de plus horrible que les cris, un silence que je n’ai jamais retrouvé nulle part, le vrai silence du tombeau.",
+   "chapitre": "Partie 3, le colonel Chabert",
+   "contexte": "Chabert décrit à Derville son réveil dans la fosse commune. L’horreur ne vient pas d’un spectacle, puisqu’il ne voit rien, mais de l’absence de tout bruit humain. Le narrateur de sa propre mort trouve ici les mots les plus simples."
+  },
+  {
+   "texte": "J’ai été enterré sous des morts, mais maintenant je suis enterré sous des vivants, sous des actes, sous des faits, sous la société tout entière, qui veut me faire rentrer sous terre !",
+   "chapitre": "Partie 4, le colonel Chabert",
+   "contexte": "La phrase donne la clé du récit. La fosse d’Eylau devient l’image de la société qui étouffe l’ancien soldat. La répétition de sous reproduit l’entassement des obstacles, des personnes aux papiers."
+  },
+  {
+   "texte": "Je voudrais n’être pas moi. Le sentiment de mes droits me tue.",
+   "chapitre": "Partie 4, le colonel Chabert",
+   "contexte": "Après ses deux ans d’enfermement à Stuttgart, Chabert confie que son nom lui est devenu pénible. Il aurait été plus heureux sans mémoire. L’aveu prépare de loin son renoncement final."
+  },
+  {
+   "texte": "Que voulez-vous ! notre soleil s’est couché, nous avons tous froid maintenant.",
+   "chapitre": "Partie 4, le colonel Chabert",
+   "contexte": "Le colonel vient d’appeler l’Empereur son père. La métaphore du soleil désigne Napoléon déchu, et le nous réunit tous ses anciens soldats. Le froid rappelle aussi la neige d’Eylau."
+  },
+  {
+   "texte": "Transiger, répéta le colonel Chabert. Suis-je mort ou suis-je vivant ?",
+   "chapitre": "Partie 4, le colonel Chabert",
+   "contexte": "Derville suggère qu’il faudra peut-être un accord. Le soldat répond par une alternative simple : pour lui, on ne négocie pas une existence. Tout l’écart entre la logique du droit et celle de l’honneur tient dans cette question."
+  },
+  {
+   "texte": "Vous êtes un brave.",
+   "chapitre": "Partie 4, le colonel Chabert",
+   "contexte": "C’est l’adieu de Chabert à Derville, après la première consultation. Il emploie le plus haut compliment du vocabulaire militaire pour un homme de loi, qu’il place juste après l’Empereur dans sa reconnaissance."
+  },
+  {
+   "texte": "L’on m’a cru mort, me voilà ! rendez-moi ma femme et ma fortune",
+   "chapitre": "Partie 6, le colonel Chabert",
+   "contexte": "Chez Vergniaud, Derville annonce une affaire très compliquée. Le colonel la juge au contraire parfaitement simple. Les phrases brèves et l’impératif ont la netteté d’un ordre, que la réponse de l’avoué va aussitôt démentir."
+  },
+  {
+   "texte": "Par ma foi, je crois qu’un des caractères de la vertu est de ne pas être propriétaire",
+   "chapitre": "Partie 6, Derville",
+   "contexte": "Derville vient d’apprendre que Chabert a payé la dette de ses hôtes et que Vergniaud veut emprunter pour l’habiller. Devant cette masure, il se fait cette remarque à lui-même, mi-plaisante, mi-sérieuse, sur le lien entre pauvreté et générosité."
+  },
+  {
+   "texte": "Je vous ai donné près d’un million, et vous marchandez mon malheur.",
+   "chapitre": "Partie 8, le colonel Chabert",
+   "contexte": "Le colonel surgit dans le cabinet de Derville au moment où sa femme trouve la rente trop chère. Le verbe marchander oppose le commerce à la souffrance. Cette colère légitime va pourtant faire échouer la négociation."
+  },
+  {
+   "texte": "Les morts ont donc bien tort de revenir ?",
+   "chapitre": "Partie 9, le colonel Chabert",
+   "contexte": "Dans la voiture qui les conduit à Groslay, la comtesse vient d’expliquer qu’elle aime un autre homme et qu’elle est mère. Après un long silence, Chabert pose cette question mélancolique. Il commence à penser qu’il est de trop."
+  },
+  {
+   "texte": "Il fallait être comédienne pour jeter tant d’éloquence, tant de sentiments dans un mot.",
+   "chapitre": "Partie 9, le narrateur",
+   "contexte": "La comtesse n’a prononcé que le mot Monsieur. Le narrateur admire sa technique et prévient le lecteur : une émotion aussi parfaite est jouée. Chabert, lui, ne perçoit que la tendresse."
+  },
+  {
+   "texte": "Il faudra donc finir par le mettre à Charenton, dit-elle, puisque nous le tenons.",
+   "chapitre": "Partie 10, la comtesse Ferraud",
+   "contexte": "Assise dans le pavillon, elle parle à Delbecq sans savoir que son mari l’écoute au-dessous. Charenton est l’asile d’aliénés. La phrase détruit d’un coup les jours de tendresse passés à Groslay."
+  },
+  {
+   "texte": "Madame, dit-il après l’avoir regardée fixement pendant un moment et l’avoir forcée à rougir, madame, je ne vous maudis pas, je vous méprise.",
+   "chapitre": "Partie 10, le colonel Chabert",
+   "contexte": "Chabert rejoint sa femme après avoir découvert le complot. Maudire serait encore de la passion ; mépriser marque la fin de tout lien. Il renonce ensuite à la vengeance, à l’argent et à son nom."
+  },
+  {
+   "texte": "Ils aiment, voilà tout.",
+   "chapitre": "Partie 11, le colonel Chabert",
+   "contexte": "Au greffe, Chabert s’excuse auprès de Derville de n’avoir pu lui témoigner sa reconnaissance. Il vient de demander ce que peuvent les malheureux. La réponse, très courte, affirme la seule richesse qui lui reste."
+  },
+  {
+   "texte": "Enfin, ajouta-t-il en faisant un geste plein d’enfantillage, il vaut mieux avoir du luxe dans ses sentiments que sur ses habits.",
+   "chapitre": "Partie 11, le colonel Chabert",
+   "contexte": "Condamné comme vagabond, le colonel refuse de regretter la rente perdue. Le mot luxe, transporté des vêtements aux sentiments, renverse les valeurs de la comtesse. Le carrick usé du début trouve ici sa réponse."
+  },
+  {
+   "texte": "Pas Chabert ! pas Chabert ! Je me nomme Hyacinthe, répondit le vieillard. Je ne suis plus un homme, je suis le numéro 164, septième salle",
+   "chapitre": "Partie 12, le colonel Chabert",
+   "contexte": "À Bicêtre, Derville le salue par son ancien titre. Le vieillard refuse avec peur le nom qu’il avait tant réclamé. L’hospice a terminé ce que l’acte de décès avait commencé : il ne reste qu’un matricule."
+  },
+  {
+   "texte": "toutes les horreurs que les romanciers croient inventer sont toujours au-dessous de la vérité",
+   "chapitre": "Partie 12, Derville",
+   "contexte": "L’avoué termine la liste des crimes de famille qu’il a connus. Par sa bouche, Balzac défend son propre projet : le roman n’exagère pas, il reste en retard sur la réalité."
+  }
+ ],
+ "explications": [
+  {
+   "slug": "incipit-etude-de-derville",
+   "titre": "L’incipit : le vieux carrick et les clercs (début du récit)",
+   "extrait": "— Allons ! encore notre vieux carrick !\nCette exclamation échappait à un clerc appartenant au genre de ceux qu’on appelle dans les Études des saute-ruisseaux, et qui mordait en ce moment de fort bon appétit dans un morceau de pain ; il arracha un peu de mie pour faire une boulette qu’il lança railleusement par le vasistas d’une fenêtre sur laquelle il s’appuyait.\nBien dirigée, la boulette rebondit presque à la hauteur de la croisée, après avoir frappé le chapeau d’un inconnu qui traversait la cour d’une maison située rue Vivienne, où demeurait maître Derville, avoué.\n— Allons, Simonnin, ne faites donc pas de sottises aux gens, ou je vous mets à la porte.\nQuelque pauvre que soit un client, c’est toujours un homme, que diable ! dit le premier clerc en interrompant l’addition d’un mémoire de frais.\nLe saute-ruisseau est généralement, comme était Simonnin, un garçon de treize à quatorze ans, qui dans toutes les Études se trouve sous la domination spéciale du principal clerc dont les commissions et les billets doux l’occupent tout en allant porter des exploits chez les huissiers et des placets au Palais.\nIl tient au gamin de Paris par ses mœurs, et à la Chicane par sa destinée.\nCet enfant est presque toujours sans pitié, sans frein, indisciplinable, faiseur de couplets, goguenard, avide et paresseux.\nNéanmoins presque tous les petits clercs ont une vieille mère logée à un cinquième étage avec laquelle ils partagent les trente ou quarante francs qui leur sont alloués par mois.\n— Si c’est un homme, pourquoi l’appelez-vous vieux carrick ? dit Simonnin de l’air de l’écolier qui prend son maître en faute.\nEt il se remit à manger son pain et son fromage en accotant son épaule sur le montant de la fenêtre, car il se reposait debout, ainsi que les chevaux de coucou, l’une de ses jambes relevée et appuyée contre l’autre, sur le bout du soulier.\n— Quel tour pourrions-nous jouer à ce chinois-là ? dit à voix basse le troisième clerc nommé Godeschal en s’arrêtant au milieu d’un raisonnement qu’il engendrait dans une requête grossoyée par le quatrième clerc, et dont les copies étaient faites par deux néophytes venus de province.",
+   "situation": "Ce sont les premières lignes du récit. Un matin, dans l’étude de l’avoué Derville, un très jeune clerc aperçoit un inconnu dans la cour et lui lance une boulette de pain. Le premier clerc le reprend, le narrateur décrit l’enfant, puis un autre clerc propose un nouveau tour. Le visiteur n’est pas encore entré et personne ne connaît son nom.",
+   "problematique": "Comment cette ouverture comique annonce-t-elle déjà le sort d’un homme que la société refuse de voir ?",
+   "mouvements": [
+    {
+     "titre": "Une entrée en scène par la moquerie",
+     "lignes": "l. 1 à 3",
+     "analyse": [
+      "Le récit commence sans préparation, par une réplique : « Allons ! encore notre vieux carrick ! » Ce début en pleine action, ou in medias res, place le lecteur dans une conversation dont il ignore tout. Après l’interjection, la phrase est exclamative et nominale. L’adverbe « encore » suppose des visites antérieures, et le déterminant possessif « notre » transforme l’inconnu en habitué dont on se moque. Surtout, le mot « carrick » est une métonymie : le vêtement remplace la personne. Celui qui va passer tout le récit à réclamer son nom est d’abord désigné par un manteau usé.",
+      "La deuxième phrase identifie celui qui parle, mais par sa catégorie : il appartient « au genre de ceux qu’on appelle dans les Études des saute-ruisseaux ». Balzac emploie le mot genre à la manière d’un naturaliste qui classe les espèces. Le détail concret suit aussitôt, avec le « morceau de pain » et la « boulette ». Le geste est puéril, et l’adverbe « railleusement » en donne le sens : la cruauté est un jeu.",
+      "La troisième phrase adopte le point de vue du projectile. La boulette, sujet du verbe « rebondit », occupe le premier plan, tandis que la victime n’apparaît que dans un complément, « le chapeau d’un inconnu ». La construction même relègue l’homme au second rang. L’article indéfini « un inconnu » crée une attente, renforcée par les précisions réalistes : « rue Vivienne », « maître Derville, avoué ». Le lecteur connaît l’adresse et le métier du maître de maison avant de savoir quoi que ce soit du visiteur, qui vient de recevoir son premier affront."
+     ]
+    },
+    {
+     "titre": "Une leçon d’humanité et le portrait d’un type parisien",
+     "lignes": "l. 4 à 9",
+     "analyse": [
+      "Le premier clerc intervient par un impératif et une menace : « ne faites donc pas de sottises aux gens, ou je vous mets à la porte ». Il ajoute une maxime au présent de vérité générale : « Quelque pauvre que soit un client, c’est toujours un homme ». La proposition concessive, avec quelque suivi de que et du subjonctif, reconnaît la pauvreté pour mieux affirmer la dignité. Le juron familier « que diable ! » empêche la phrase de devenir un sermon. Mais Balzac glisse une ironie : Boucard parle « en interrompant l’addition d’un mémoire de frais ». L’humanité tient dans une pause entre deux comptes.",
+      "Le narrateur suspend alors l’action pour décrire le saute-ruisseau. Le présent, l’article défini et l’adverbe « généralement » font passer de Simonnin à tous les garçons de son emploi. La phrase 7 est bâtie sur un parallélisme : « au gamin de Paris par ses mœurs, et à la Chicane par sa destinée ». L’enfant tient à deux mondes, la rue et la procédure, et le mot destinée laisse entendre que son avenir est déjà fixé.",
+      "La ligne 8 accumule les défauts : « sans pitié, sans frein, indisciplinable, faiseur de couplets, goguenard, avide et paresseux ». L’énumération amuse, mais son premier terme est grave, car l’absence de pitié est précisément ce que Chabert va subir partout. La ligne 9 corrige le portrait grâce au connecteur « Néanmoins ». Le petit moqueur a « une vieille mère logée à un cinquième étage » et partage avec elle « trente ou quarante francs ». Le chiffre donne du poids au détail. Les railleurs sont eux-mêmes des pauvres : la dureté vient moins d’une nature mauvaise que d’un milieu."
+     ]
+    },
+    {
+     "titre": "La réplique insolente et l’annonce d’un nouveau tour",
+     "lignes": "l. 10 à 12",
+     "analyse": [
+      "Simonnin répond par une question faussement naïve : « Si c’est un homme, pourquoi l’appelez-vous vieux carrick ? » Il retourne la maxime contre son auteur, dans un raisonnement de petit avocat. La comparaison avec « l’écolier qui prend son maître en faute » souligne le comique de la situation. Sous la plaisanterie se cache pourtant la vraie question du récit : comment appeler cet homme, et à quoi reconnaît-on un homme ? Personne dans l’étude n’y répond.",
+      "La ligne 11 fixe l’enfant dans une pose très visuelle, le corps appuyé, « l’une de ses jambes relevée ». La comparaison avec « les chevaux de coucou », ces voitures qui desservaient les environs de Paris, le rapproche d’une bête de somme au repos. Elle est drôle, mais rappelle que ce garçon passe ses journées à courir pour les autres. Balzac regarde le monde du travail jusque dans les postures.",
+      "La dernière phrase relance l’action par une interrogation : « Quel tour pourrions-nous jouer à ce chinois-là ? » Le nom péjoratif, qui signifie ici un personnage bizarre, et la particule « là » mettent encore le visiteur à distance. Le pronom « nous » montre que la moquerie devient collective. Godeschal parle « au milieu d’un raisonnement qu’il engendrait dans une requête » : le verbe engendrer, trop noble pour cette tâche, raille le style des gens de loi. Dans cette pièce, on fabrique du droit à la chaîne en préparant une farce, sans voir le drame qui monte l’escalier."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Analysez la phrase « Si c’est un homme, pourquoi l’appelez-vous vieux carrick ? ». C’est une interrogation directe partielle : elle porte sur la cause, au moyen de l’adverbe interrogatif « pourquoi », et l’on ne peut pas y répondre par oui ou par non. Elle est marquée par le point d’interrogation et par l’inversion du sujet « vous », propre au registre soutenu ou courant. La proposition « Si c’est un homme » est une subordonnée circonstancielle introduite par si. Suivie du présent, elle n’exprime pas une hypothèse incertaine : elle reprend une affirmation de Boucard, et l’on pourrait la remplacer par puisque c’est un homme. Dans la principale, le pronom « l’ » est complément d’objet direct, et « vieux carrick » est attribut de ce complément. La syntaxe dit donc l’équivalence scandaleuse entre l’homme et l’habit."
+   ],
+   "conclusion": [
+    "L’incipit remplit son rôle d’information : un lieu, un métier, des personnages, un ton. Il installe surtout un déséquilibre, puisque tout le monde parle et que le principal intéressé reste muet et anonyme. Le comique des clercs prépare le tragique : réduit à un vêtement, visé comme une cible, le vieil homme subit en petit ce que la société lui infligera en grand."
+   ],
+   "ouverture": [
+    "On peut comparer ce début avec la scène où Chabert revient à l’étude bien habillé, décoré du cordon rouge (partie 8). Le décor et les clercs n’ont pas changé, Simonnin déjeune à la même fenêtre, mais il dit cette fois monsieur le comte. Seul le costume a modifié leur regard, ce qui confirme la leçon des premières lignes."
+   ]
+  },
+  {
+   "slug": "la-fosse-d-eylau",
+   "titre": "Le récit de la fosse d’Eylau (récit de Chabert à Derville)",
+   "extrait": "Lorsque je revins à moi, monsieur, j’étais dans une position et dans une atmosphère dont je ne vous donnerais pas une idée en vous en entretenant jusqu’à demain.\nLe peu d’air que je respirais était méphitique.\nJe voulus me mouvoir, et ne trouvai point d’espace.\nEn ouvrant les yeux, je ne vis rien.\nLa rareté de l’air fut l’accident le plus menaçant, et qui m’éclaira le plus vivement sur ma position.\nJe compris que là où j’étais l’air ne se renouvelait point, et que j’allais mourir.\nCette pensée m’ôta le sentiment de la douleur inexprimable par laquelle j’avais été réveillé.\nMes oreilles tintèrent violemment.\nJ’entendis, ou crus entendre, je ne veux rien affirmer, des gémissements poussés par le monde de cadavres au milieu duquel je gisais.\nQuoique la mémoire de ces moments soit bien ténébreuse, quoique mes souvenirs soient bien confus, malgré les impressions de souffrances encore plus profondes que je devais éprouver et qui ont brouillé mes idées, il y a des nuits où je crois encore entendre ces soupirs étouffés !\nMais il y a eu quelque chose de plus horrible que les cris, un silence que je n’ai jamais retrouvé nulle part, le vrai silence du tombeau.\nEnfin, en levant les mains, en tâtant les morts, je reconnus un vide entre ma tête et le fumier humain supérieur.\nJe pus donc mesurer l’espace qui m’avait été laissé par un hasard dont la cause m’était inconnue.\nIl paraît, grâce à l’insouciance ou à la précipitation avec laquelle on nous avait jetés pêle-mêle, que deux morts s’étaient croisés au-dessus de moi de manière à décrire un angle semblable à celui de deux cartes mises l’une contre l’autre par un enfant qui pose les fondements d’un château.\nEn furetant avec promptitude, car il ne fallait pas flâner, je rencontrai fort heureusement un bras qui ne tenait à rien, le bras d’un Hercule ! un bon os auquel je dus mon salut.\nSans ce secours inespéré, je périssais !\nMais, avec une rage que vous devez concevoir, je me mis à travailler les cadavres qui me séparaient de la couche de terre sans doute jetée sur nous, je dis nous, comme s’il y eût eu des vivants !\nJ’y allais ferme, monsieur, car me voici !\nMais je ne sais pas aujourd’hui comment j’ai pu parvenir à percer la couverture de chair qui mettait une barrière entre la vie et moi.\nVous me direz que j’avais trois bras !\nCe levier, dont je me servais avec habileté, me procurait toujours un peu de l’air qui se trouvait entre les cadavres que je déplaçais, et je ménageais mes aspirations.\nEnfin je vis le jour, mais à travers la neige, monsieur !\nEn ce moment, je m’aperçus que j’avais la tête ouverte.",
+   "situation": "Il est plus d’une heure du matin, chez Derville. Chabert a raconté la charge, le coup de sabre et l’erreur des chirurgiens, puis expliqué comment son cheval l’a protégé. Il en vient au moment où il a repris conscience parmi les morts. L’extrait va de ce réveil à l’instant où il aperçoit le jour. L’aide d’une femme du pays vient après.",
+   "problematique": "Comment le récit de Chabert fait-il d’une scène d’horreur une lutte pour renaître, sans perdre la voix simple d’un soldat ?",
+   "mouvements": [
+    {
+     "titre": "Le réveil au milieu des morts : l’air, la nuit, le silence",
+     "lignes": "l. 1 à 11",
+     "analyse": [
+      "Chabert commence par avouer que les mots manquent : il ne donnerait « pas une idée » de sa position, même en parlant « jusqu’à demain ». Cette précaution oratoire éveille la curiosité, et l’apostrophe « monsieur » rappelle la présence de Derville. Viennent ensuite des phrases très courtes, qui suivent l’ordre des sensations : « Le peu d’air que je respirais était méphitique. » L’odorat vient d’abord, puis le mouvement, « ne trouvai point d’espace », puis la vue, « je ne vis rien ». Les négations s’enchaînent. Chaque sens rencontre une absence, et le lecteur découvre le lieu à tâtons, comme le blessé.",
+      "Le vocabulaire de la réflexion surprend dans un tel moment : « m’éclaira », « Je compris », « Cette pensée ». Le verbe éclairer, dans une fosse noire, forme un paradoxe : la seule lumière est celle de l’intelligence. Elle conduit à une certitude terrible, « j’allais mourir ». La conscience du danger fait même oublier la souffrance, puisqu’elle lui « ôta le sentiment de la douleur ». Le personnage pris pour un fou se montre donc parfaitement lucide.",
+      "L’ouïe vient ensuite. Chabert corrige aussitôt son témoignage : « J’entendis, ou crus entendre, je ne veux rien affirmer ». Ce scrupule le rend crédible, comme un témoin honnête devant un homme de loi. L’expression « monde de cadavres » associe deux mots contraires et prépare l’idée d’une société des morts. La ligne 10, longue et retardée par deux concessions en « quoique », passe au présent : « il y a des nuits où je crois encore entendre ces soupirs étouffés ». Le traumatisme dure. Le sommet est une gradation inattendue, car il existe « quelque chose de plus horrible que les cris » : le silence. La répétition du mot, enrichie par l’adjectif « vrai », ferme le mouvement sur le « tombeau »."
+     ]
+    },
+    {
+     "titre": "Un vide, deux cartes et le bras d’un Hercule",
+     "lignes": "l. 12 à 16",
+     "analyse": [
+      "L’adverbe « Enfin » marque un tournant. Chabert passe de ce qu’il subit à ce qu’il fait : « en levant les mains, en tâtant les morts, je reconnus un vide ». Les deux gérondifs montrent une recherche méthodique. L’expression « fumier humain » est d’une violence extrême : elle ravale les soldats au rang de déchets et accuse, sans discours, la guerre qui les a produits. Elle est pourtant prononcée comme un constat, avec le terme technique « supérieur », qui situe seulement une couche dans l’espace.",
+      "La ligne 14 explique la survie par la négligence des fossoyeurs. Les morts ont été jetés « pêle-mêle », avec « insouciance » ou « précipitation ». Ce manque de respect a sauvé Chabert, ce qui est une ironie du sort. Pour décrire l’angle formé par deux corps, il choisit la comparaison des « deux cartes mises l’une contre l’autre par un enfant ». Le contraste entre le château de cartes et la pile de cadavres produit un humour noir, mais l’image est aussi précise. Elle rend visible une scène impossible à voir et rappelle à quel point ce refuge est fragile.",
+      "À la ligne 15, le ton militaire reparaît dans une litote familière : « il ne fallait pas flâner ». Puis vient la trouvaille, « un bras qui ne tenait à rien, le bras d’un Hercule ! ». La reprise du nom, l’exclamation et la référence au héros mythologique donnent une dimension épique à un débris de corps. L’expression « un bon os » ramène aussitôt au concret. Le mot « salut » a un double sens : il désigne la vie sauve, mais garde une couleur religieuse, celle d’une résurrection. La ligne 16, « je périssais ! », emploie l’imparfait là où l’on attendrait j’aurais péri : la mort paraît avoir déjà commencé."
+     ]
+    },
+    {
+     "titre": "La remontée vers le jour : une seconde naissance",
+     "lignes": "l. 17 à 23",
+     "analyse": [
+      "La volonté domine ce dernier mouvement. Le narrateur agit « avec une rage » que Derville doit « concevoir » ; il fait appel à l’imagination de son auditeur. Le verbe « travailler », appliqué aux cadavres, transforme l’horreur en tâche manuelle. Une correction bouleversante interrompt la phrase : « je dis nous, comme s’il y eût eu des vivants ! » Par ce pronom, Chabert s’est compté parmi les morts. L’homme qui parle chez Derville n’est pas tout à fait sorti de leur groupe.",
+      "La ligne 18 est une preuve par la présence : « J’y allais ferme, monsieur, car me voici ! » Le connecteur « car » relie le passé au présent, et le présentatif montre un corps que l’on refuse partout de reconnaître. L’expression « la couverture de chair » mêle le confort du lit et l’horreur de la fosse. La « barrière entre la vie et moi » fait de la sortie un passage de frontière. L’humour revient avec l’objection prévue, « Vous me direz que j’avais trois bras ! », puis avec le mot « levier », emprunté à la mécanique. La plaisanterie protège celui qui raconte et détend celui qui écoute.",
+      "« Enfin je vis le jour » : l’expression est à prendre au sens propre, mais elle signifie aussi naître. Un peu plus loin, Chabert dira qu’il était sorti nu du ventre de la fosse comme de celui de sa mère. La restriction « mais à travers la neige » retarde la délivrance et ajoute le froid à l’étouffement. La dernière phrase, au passé simple, tombe avec une simplicité brutale : « je m’aperçus que j’avais la tête ouverte ». La blessure mortelle est mentionnée en dernier, presque comme un détail. L’énergie de vivre l’avait fait oublier, et ce décalage résume le courage du colonel."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Étudiez la négation dans « Je voulus me mouvoir, et ne trouvai point d’espace. En ouvrant les yeux, je ne vis rien. » Les deux négations sont à deux éléments. Dans la première, l’adverbe « ne » est associé à « point », forme plus soutenue que pas : c’est une négation totale, qui porte sur l’ensemble de la proposition. Le complément d’objet est alors introduit par « d’ » au lieu de l’article partitif de l’espace. Dans la seconde, « ne » se combine avec le pronom indéfini « rien », complément d’objet direct du verbe voir : la négation est partielle, car elle ne porte que sur ce constituant. Plus loin, « un silence que je n’ai jamais retrouvé nulle part » cumule deux mots négatifs, l’un de temps, l’autre de lieu. Cette série traduit une privation complète."
+   ],
+   "conclusion": [
+    "Ce passage donne à Chabert une autorité que son apparence lui refusait. Précis, scrupuleux, parfois drôle, il raconte l’insoutenable sans chercher l’effet, et convainc peu à peu Derville. Le récit de guerre, sans drapeau ni gloire, montre l’envers de l’épopée napoléonienne. Il fournit aussi l’image centrale de l’œuvre : un homme enseveli qui cherche une issue."
+   ],
+   "ouverture": [
+    "Un peu plus loin, Chabert reprend cette image pour décrire sa vie à Paris : « maintenant je suis enterré sous des vivants, sous des actes ». On peut aussi rapprocher la page du Waterloo de Stendhal, dans La Chartreuse de Parme, où la bataille est vue par un homme perdu qui n’en saisit que des morceaux, loin des grands récits de victoire."
+   ]
+  },
+  {
+   "slug": "confrontation-chabert-comtesse-ferraud",
+   "titre": "La confrontation entre Chabert et la comtesse Ferraud (chez Derville)",
+   "extrait": "— Mais c’est beaucoup trop cher, dit la comtesse.\n— Pouvez-vous transiger à meilleur marché ?\n— Peut-être.\n— Que voulez-vous donc, madame ?\n— Je veux, je ne veux pas de procès, je veux…\n— Qu’il reste mort, dit vivement Derville en l’interrompant.\n— Monsieur, dit la comtesse, s’il faut vingt-quatre mille livres de rente, nous plaiderons…\n— Oui, nous plaiderons, s’écria d’une voix sourde le colonel qui ouvrit la porte et apparut tout à coup devant sa femme, en tenant une main dans son gilet et l’autre étendue vers le parquet, geste auquel le souvenir de son aventure donnait une horrible énergie.\n— C’est lui, se dit en elle-même la comtesse.\n— Trop cher ! reprit le vieux soldat.\nJe vous ai donné près d’un million, et vous marchandez mon malheur.\nHé ! bien, je vous veux maintenant vous et votre fortune.\nNous sommes communs en biens, notre mariage n’a pas cessé…\n— Mais monsieur n’est pas le colonel Chabert, s’écria la comtesse en feignant la surprise.\n— Ah ! dit le vieillard d’un ton profondément ironique, voulez-vous des preuves ?\nJe vous ai prise au Palais-Royal…\nLa comtesse pâlit.\nEn la voyant pâlir sous son rouge, le vieux soldat, touché de la vive souffrance qu’il imposait à une femme jadis aimée avec ardeur, s’arrêta ; mais il en reçut un regard si venimeux qu’il reprit tout à coup : — Vous étiez chez la…\n— De grâce, monsieur, dit la comtesse à l’avoué, trouvez bon que je quitte la place.\nJe ne suis pas venue ici pour entendre de semblables horreurs.\nElle se leva et sortit.\nDerville s’élança dans l’Étude.\nLa comtesse avait trouvé des ailes et s’était comme envolée.\nEn revenant dans son cabinet, l’avoué trouva le colonel dans un violent accès de rage, et se promenant à grands pas.\n— Dans ce temps-là chacun prenait sa femme où il voulait, disait-il ; mais j’ai eu tort de la mal choisir, de me fier à des apparences.\nElle n’a pas de cœur.",
+   "situation": "Par une matinée de juin, Derville a réuni les deux époux dans son étude, sans les mettre face à face. Il vient de lire à la comtesse le projet de transaction, qui prévoit une rente de vingt-quatre mille francs pour Chabert, caché dans la pièce voisine. L’extrait commence par sa réaction au prix demandé et s’achève après sa fuite.",
+   "problematique": "Comment cette scène, construite comme au théâtre, fait-elle triompher la vérité tout en causant la perte de Chabert ?",
+   "mouvements": [
+    {
+     "titre": "Un marchandage : le prix d’un mort",
+     "lignes": "l. 1 à 7",
+     "analyse": [
+      "La scène s’ouvre sur une objection commerciale : « Mais c’est beaucoup trop cher ». La comtesse ne conteste ni les faits ni l’identité de Chabert, elle discute une somme. Le pronom « c’ » désigne la rente, mais le lecteur entend aussi l’homme qu’elle paierait. Derville répond dans le même registre : « Pouvez-vous transiger à meilleur marché ? » L’expression, tirée du langage des boutiques, est ironique. L’avoué lui tend un miroir. Le « Peut-être » qui suit est inquiétant, car il laisse deviner que la comtesse a déjà une autre idée.",
+      "Les répliques sont brèves, sans commentaire du narrateur, comme les répliques rapides d’une comédie. Pressée de s’expliquer, la comtesse bredouille : « Je veux, je ne veux pas de procès, je veux… » Le verbe vouloir revient trois fois sans trouver son complément. Les points de suspension marquent un désir qu’elle n’ose pas formuler. Derville achève la phrase à sa place : « Qu’il reste mort ». L’adverbe « vivement » et le verbe « interrompant » soulignent la vitesse de l’attaque. La formule est terrible parce qu’elle est exacte : on peut souhaiter qu’un vivant reste mort, puisqu’il l’est déjà sur le papier.",
+      "La comtesse n’est pas démontée. Elle reprend une politesse froide, « Monsieur », et répond par un chiffre et une menace : « s’il faut vingt-quatre mille livres de rente, nous plaiderons… ». Quelques lignes plus tôt, elle ne voulait pas de procès. Sa contradiction montre que la peur du scandale cède devant l’avarice, ou qu’elle bluffe. Le mot « plaiderons » va servir de signal à celui qui écoute derrière la porte. Balzac a ainsi construit une situation de théâtre classique : un témoin caché entend ce qui ne lui était pas destiné."
+     ]
+    },
+    {
+     "titre": "L’apparition du revenant",
+     "lignes": "l. 8 à 16",
+     "analyse": [
+      "Chabert reprend le mot de sa femme et le lui renvoie : « Oui, nous plaiderons ». La longue phrase de la ligne 8 imite un coup de théâtre, avec l’ouverture de la porte et le verbe « apparut », souvent employé pour les fantômes. Sa « voix sourde » semble venir de sous terre. La pose, une main « dans son gilet » et l’autre « étendue vers le parquet », rappelle les portraits de Napoléon et désigne en même temps le sol, donc la fosse. Le narrateur le confirme en parlant du « souvenir de son aventure » et d’une « horrible énergie ».",
+      "La réaction de la comtesse tient en trois mots : « C’est lui ». L’incise « se dit en elle-même » nous donne accès à sa pensée. Le lecteur sait désormais qu’elle le reconnaît ; aucun doute ne subsiste. Aussitôt après, elle affirme le contraire à voix haute : « Mais monsieur n’est pas le colonel Chabert ». Le gérondif « en feignant la surprise » dénonce le mensonge. Entre la pensée et la parole, Balzac montre l’hypocrisie en train de se faire. La troisième personne, « monsieur », refuse même au colonel le statut d’interlocuteur.",
+      "Chabert reprend « Trop cher ! » avec indignation, puis oppose deux comptes : « Je vous ai donné près d’un million, et vous marchandez mon malheur. » Le verbe marchander reçoit pour complément un nom abstrait, et l’alliance des deux mots condamne la comtesse. Il passe au vocabulaire du droit, « communs en biens », puis à celui de la possession, « je vous veux maintenant vous et votre fortune ». La colère le fait parler en propriétaire. Enfin l’attaque devient intime : « Je vous ai prise au Palais-Royal… » Le verbe est brutal, le lieu évoque la prostitution. La preuve qu’il apporte est la seule qu’aucun faussaire ne connaîtrait, mais c’est aussi une humiliation publique."
+     ]
+    },
+    {
+     "titre": "La fuite et l’aveu d’une erreur",
+     "lignes": "l. 17 à 26",
+     "analyse": [
+      "Une phrase de trois mots, « La comtesse pâlit », sert d’aveu. Le corps dit ce que la bouche nie, et la pâleur est d’autant plus nette qu’elle se voit « sous son rouge », sous le fard. Le maquillage devient le signe du mensonge social, percé par la vérité. Chabert montre alors sa bonté : il est « touché de la vive souffrance qu’il imposait ». Le rappel d’une femme « jadis aimée avec ardeur » révèle que l’amour n’est pas mort. Il s’arrête, et ce mouvement de pitié annonce la faiblesse dont elle abusera à Groslay.",
+      "Le « regard si venimeux » de la comtesse relance l’attaque. L’adjectif l’assimile à un serpent. La phrase « Vous étiez chez la… » s’interrompt sur un article. Cette réticence est habile : le nom manquant, sans doute celui d’une maison de débauche, est plus accablant que s’il était dit. La comtesse retrouve aussitôt un langage de grande dame, « De grâce », « semblables horreurs ». Elle s’adresse à l’avoué, jamais à son mari. Puis trois actions rapides et l’image des « ailes » donnent à sa fuite une légèreté presque comique.",
+      "La scène se ferme sur Chabert seul avec Derville, « dans un violent accès de rage ». L’imparfait « disait-il » suggère qu’il répète ses griefs en marchant. Il tire une leçon amère : « j’ai eu tort de la mal choisir, de me fier à des apparences ». Le mot apparences vaut pour toute l’œuvre, où le costume et le rang trompent chacun. Le jugement final, « Elle n’a pas de cœur », est bref et définitif. Pourtant le colonel oubliera cette lucidité dans l’escalier, quelques instants plus tard. Il a dit la vérité et compromis son procès : la comtesse sait maintenant qu’il est vivant, impulsif et sensible."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Analysez « Qu’il reste mort » (ligne 6). Isolée, cette proposition pourrait passer pour une phrase indépendante au subjonctif exprimant un souhait. En réalité, elle complète la phrase laissée en suspens par la comtesse, « je veux… ». C’est donc une proposition subordonnée conjonctive complétive, introduite par la conjonction « que », complément d’objet direct du verbe vouloir. Le verbe est au subjonctif présent, mode exigé par l’expression de la volonté ; la forme « reste » étant identique à l’indicatif, on le vérifie en remplaçant par qu’il soit mort. L’adjectif « mort » est attribut du sujet « il ». Le partage de la phrase entre deux locuteurs montre que Derville lit dans la pensée de sa cliente et l’oblige à l’entendre."
+   ],
+   "conclusion": [
+    "Le face-à-face prouve l’identité de Chabert : la comtesse le reconnaît, pâlit et s’enfuit. Mais cette vérité ne lui sert à rien, car elle éclate hors de tout tribunal. Balzac emploie les moyens du théâtre, porte qui s’ouvre, aparté, réplique coupée, pour opposer un homme sans masque à une femme qui n’en quitte jamais un. La franchise du soldat est sa grandeur et sa faute."
+   ],
+   "ouverture": [
+    "La dernière rencontre des époux, à Groslay, répond à celle-ci. Chabert n’y crie plus : « je ne vous maudis pas, je vous méprise ». Il ne réclame ni femme ni fortune et refuse qu’elle le touche. Entre les deux scènes, la colère est devenue du mépris, et l’homme qui voulait tout reprendre choisit de tout abandonner."
+   ]
+  },
+  {
+   "slug": "excipit-derville-paris-me-fait-horreur",
+   "titre": "L’excipit : la tirade de Derville sur les trois robes noires",
+   "extrait": "— Quelle destinée ! s’écria Derville.\nSorti de l’hospice des Enfants trouvés, il revient mourir à l’hospice de la Vieillesse, après avoir, dans l’intervalle, aidé Napoléon à conquérir l’Égypte et l’Europe.\n— Savez-vous, mon cher, reprit Derville après une pause, qu’il existe dans notre société trois hommes, le Prêtre, le Médecin et l’Homme de justice, qui ne peuvent pas estimer le monde ?\nIls ont des robes noires, peut-être parce qu’ils portent le deuil de toutes les vertus, de toutes les illusions.\nLe plus malheureux des trois est l’avoué.\nQuand l’homme vient trouver le prêtre, il arrive poussé par le repentir, par le remords, par des croyances qui le rendent intéressant, qui le grandissent, et consolent l’âme du médiateur, dont la tâche ne va pas sans une sorte de jouissance : il purifie, il répare, et réconcilie.\nMais, nous autres avoués, nous voyons se répéter les mêmes sentiments mauvais, rien ne les corrige, nos Études sont des égouts qu’on ne peut pas curer.\nCombien de choses n’ai-je pas apprises en exerçant ma charge !\nJ’ai vu mourir un père dans un grenier, sans sou ni maille, abandonné par deux filles auxquelles il avait donné quarante mille livres de rente !\nJ’ai vu brûler des testaments ; j’ai vu des mères dépouillant leurs enfants, des maris volant leurs femmes, des femmes tuant leurs maris en se servant de l’amour qu’elles leur inspiraient pour les rendre fous ou imbéciles, afin de vivre en paix avec un amant.\nJ’ai vu des femmes donnant à l’enfant d’un premier lit des goûts qui devaient amener sa mort, afin d’enrichir l’enfant de l’amour.\nJe ne puis vous dire tout ce que j’ai vu, car j’ai vu des crimes contre lesquels la justice est impuissante.\nEnfin, toutes les horreurs que les romanciers croient inventer sont toujours au-dessous de la vérité.\nVous allez connaître ces jolies choses-là, vous ; moi, je vais vivre à la campagne avec ma femme, Paris me fait horreur.",
+   "situation": "Ce sont les dernières lignes du récit. En juin 1832, Derville et le jeune avoué qui a repris sa charge viennent de parler au vieux Chabert, devenu pensionnaire de Bicêtre. Un autre vieillard leur a vanté son esprit. Derville commente cette destinée, puis parle de son propre métier. Le texte ne nomme pas son compagnon, que l’on identifie d’ordinaire à Godeschal, son ancien clerc.",
+   "problematique": "Comment Derville transforme-t-il le cas de Chabert en procès de toute la société ?",
+   "mouvements": [
+    {
+     "titre": "L’épitaphe d’un soldat",
+     "lignes": "l. 1 à 2",
+     "analyse": [
+      "L’exclamation « Quelle destinée ! » ouvre le bilan. La phrase est nominale, sans explication : l’avoué, homme de raisonnement, commence par l’émotion. Le mot destinée appartient à la tragédie. Il donne à la vie d’un pauvre pensionnaire la dimension d’un sort exemplaire, et rappelle ce que Derville disait peu avant du vieillard, tout un poème ou tout un drame.",
+      "La ligne 2 résume une existence entière en une seule phrase. Elle est construite comme un cercle. Le point de départ, « l’hospice des Enfants trouvés », et le point d’arrivée, « l’hospice de la Vieillesse », portent le même nom, hospice. L’homme a commencé et il finit à la charge de l’assistance publique, sans famille ni bien. Le participe « Sorti » et le verbe « revient » soulignent ce retour à zéro : toute l’ascension sociale a été effacée.",
+      "Entre les deux bornes se glisse un complément étonnant : « après avoir, dans l’intervalle, aidé Napoléon à conquérir l’Égypte et l’Europe ». Le mot « intervalle » est ironique, car il réduit la gloire militaire à une parenthèse. Le contraste entre l’immensité des conquêtes et l’étroitesse des hospices dénonce l’ingratitude du pays. Le verbe « aidé » rend aussi sa part au simple officier : l’épopée a été faite par des hommes comme lui. L’expression « revient mourir » annonce une fin que le récit ne montrera pas. Balzac laisse son héros vivant, mais Derville prononce déjà son éloge funèbre, comme si Chabert devait toujours être enterré avant l’heure."
+     ]
+    },
+    {
+     "titre": "Trois robes noires et le plus malheureux des trois",
+     "lignes": "l. 3 à 7",
+     "analyse": [
+      "« Savez-vous, mon cher » : la question lance une réflexion générale, après « une pause » qui en marque l’importance. Derville passe du cas particulier à une loi, au présent de vérité générale. Il réunit « le Prêtre, le Médecin et l’Homme de justice » : les majuscules et les articles définis en font des types. Leur point commun est négatif, ils « ne peuvent pas estimer le monde », parce qu’ils voient les âmes, les corps et les intérêts sans masque.",
+      "La ligne 4 s’appuie sur un détail concret, les « robes noires » de ces professions, et l’interprète comme un symbole : ils « portent le deuil de toutes les vertus, de toutes les illusions ». La répétition de « toutes » étend la perte. L’adverbe « peut-être » garde un ton de conversation, mais l’image fait de la société un cadavre que ses témoins accompagnent. Le thème de la mort, attaché jusqu’ici à Chabert, touche maintenant les valeurs elles-mêmes.",
+      "Derville établit ensuite un classement : « Le plus malheureux des trois est l’avoué. » La ligne 6 prépare la démonstration par contraste. Le prêtre reçoit des hommes poussés « par le repentir, par le remords, par des croyances » : le rythme ternaire a de l’ampleur, et trois verbes à l’effet réparateur le suivent, « il purifie, il répare, et réconcilie ». La phrase s’élargit comme une consolation. La ligne 7 la brise avec « Mais, nous autres avoués ». Le vocabulaire devient celui de la répétition et de l’impuissance : « les mêmes sentiments mauvais, rien ne les corrige ». La métaphore finale est violente : « nos Études sont des égouts qu’on ne peut pas curer ». Elle rejoint la description de l’étude sale au début du récit. La crasse des murs prend rétrospectivement un sens moral."
+     ]
+    },
+    {
+     "titre": "La liste des crimes et le départ",
+     "lignes": "l. 8 à 14",
+     "analyse": [
+      "L’exclamation de la ligne 8 ouvre un réquisitoire. Il est rythmé par l’anaphore de « j’ai vu », qui donne à Derville la force d’un témoin sous serment. Le premier exemple est développé : « un père dans un grenier, sans sou ni maille, abandonné par deux filles ». Le lecteur de Balzac reconnaît l’histoire du Père Goriot. La Comédie humaine se cite elle-même, et le cas de Chabert entre dans une série.",
+      "Les lignes 10 et 11 accélèrent. Les participes présents s’accumulent, « dépouillant », « volant », « tuant », avec des pluriels qui généralisent : des mères, des maris, des femmes. Aucun lien de famille n’est épargné, et les victimes sont ceux que l’on devrait protéger. Le plus troublant est que l’amour sert d’arme : des femmes tuent « en se servant de l’amour qu’elles leur inspiraient ». La phrase vise aussi, sans la nommer, la comtesse Ferraud, qui a utilisé la tendresse du colonel et voulait le faire passer pour fou. La ligne 12 avoue une limite : il existe « des crimes contre lesquels la justice est impuissante ». L’homme de loi reconnaît l’échec de la loi.",
+      "La ligne 13 est une réflexion de Balzac sur son art. « Toutes les horreurs que les romanciers croient inventer » restent « au-dessous de la vérité ». Le verbe croire se moque de l’imagination et défend le roman réaliste : ce que le lecteur trouve excessif a été atténué. La dernière phrase oppose deux destins par les pronoms « vous » et « moi ». L’antiphrase « ces jolies choses-là » transmet la charge au successeur comme un héritage empoisonné. Derville choisit la fuite, « à la campagne avec ma femme », petite image d’un couple uni qui contraste avec toute l’histoire. Les derniers mots, « Paris me fait horreur », tombent sèchement. Comme Chabert, l’avoué se retire du monde."
+     ]
+    }
+   ],
+   "grammaire": [
+    "Analysez la proposition relative dans « j’ai vu des crimes contre lesquels la justice est impuissante ». La subordonnée « contre lesquels la justice est impuissante » est introduite par le pronom relatif composé « lesquels », précédé de la préposition « contre ». Son antécédent est le nom « crimes », avec lequel le pronom s’accorde au masculin pluriel. La relative complète ce nom : elle est donc complément de l’antécédent. Elle est déterminative, car on ne peut la supprimer sans perdre l’information essentielle, à savoir que Derville parle de crimes impunis. À l’intérieur de la relative, le groupe « contre lesquels » est complément de l’adjectif « impuissante », lui-même attribut du sujet « la justice ». On retrouve cette analyse en rétablissant la phrase simple : la justice est impuissante contre ces crimes."
+   ],
+   "conclusion": [
+    "L’excipit élargit l’histoire d’un homme à celle d’une société. Chabert n’est plus une curiosité judiciaire, mais un exemple parmi des drames que personne ne raconte. Derville, seul personnage à les avoir tous entendus, sert de porte-parole au romancier. Le livre se ferme sans réparation ni châtiment : le témoin lucide n’a d’autre choix que de partir."
+   ],
+   "ouverture": [
+    "On peut relire en parallèle la fin du Père Goriot. Rastignac, après l’enterrement d’un père abandonné, regarde Paris et décide de l’affronter. Derville, devant une misère comparable, choisit de le quitter. Un jeune ambitieux et un homme d’expérience tirent ainsi du même constat deux conduites opposées."
+   ]
+  }
+ ],
+ "fiche_bac": {
+  "intro": "Court et construit comme un drame, Le Colonel Chabert permet de travailler le réalisme, la critique sociale et la figure du héros déchu. Voici des pistes appuyées sur des scènes précises.",
+  "problematiques": [
+   "Comment Balzac fait-il d’un revenant le révélateur d’une société ?",
+   "Le colonel Chabert est-il un héros ou une victime ?",
+   "En quoi la justice est-elle à la fois le cadre et l’accusée du récit ?",
+   "Le renoncement final de Chabert est-il une défaite ?"
+  ],
+  "axes": [
+   {
+    "titre": "Axe 1 : un homme privé de son identité",
+    "arguments": [
+     "Le corps ne prouve plus rien : Boutin lui-même éclate de rire avant de reconnaître son colonel (partie 4), et la comtesse profite de ce visage détruit pour nier devant Derville (partie 8).",
+     "Les papiers l’emportent sur la personne : Chabert se plaint d’être « enterré sous des vivants, sous des actes » alors qu’il est assis devant l’avoué (partie 4).",
+     "Le nom se défait par étapes : colonel, puis « le nommé Hyacinthe » au tribunal (partie 11), enfin le numéro 164 à Bicêtre (partie 12)."
+    ]
+   },
+   {
+    "titre": "Axe 2 : une satire de la société de la Restauration",
+    "arguments": [
+     "L’argent commande les liens : la comtesse veut tenir son mari « par la chaîne d’or » (partie 7) et discute le prix du silence de Chabert (partie 8).",
+     "Les récompenses vont aux complices : Delbecq, ancien avoué ruiné, devient président d’un tribunal de première instance (partie 11), alors que Vergniaud fait faillite (partie 10).",
+     "La justice juge sans regarder : le tribunal condamne à deux mois de prison un grand officier de la Légion d’honneur que personne ne reconnaît (partie 11)."
+    ]
+   },
+   {
+    "titre": "Axe 3 : la grandeur morale du vaincu",
+    "arguments": [
+     "Chabert donne ce qu’il n’a pas : il se prive de tabac pour payer la dette du nourrisseur (partie 6).",
+     "Il refuse le mensonge écrit, mais tient sa parole : « Je ne réclamerai jamais le nom que j’ai peut-être illustré » (partie 10).",
+     "Il garde l’esprit et la fierté d’un soldat : à un officier prussien qui raille son âge, il rappelle Iéna (partie 12)."
+    ]
+   }
+  ],
+  "sujets": [
+   "Dans Le Colonel Chabert, la société est-elle plus meurtrière que la guerre ?",
+   "Un critique pourrait dire que Chabert perd tout, sauf son honneur. Partagez-vous cette lecture ?",
+   "Le roman a-t-il pour rôle de montrer ce que la justice ne voit pas ? Appuyez-vous sur Le Colonel Chabert et sur vos lectures."
+  ],
+  "oeuvres_en_echo": [
+   "Le Père Goriot, de Balzac : un père ruiné et abandonné par ses filles, dans le même Paris de la Restauration ; Derville y paraît aussi.",
+   "Gobseck, de Balzac : le même avoué y raconte une affaire de famille, d’usure et d’héritage.",
+   "Le Rouge et le Noir, de Stendhal : un jeune admirateur de Napoléon tente de s’élever dans la société qui a rejeté l’Empire.",
+   "L’Odyssée, d’Homère : Ulysse revient aussi méconnaissable après une longue guerre, mais sa femme l’a attendu et il retrouve sa place."
+  ]
+ },
+ "quiz": [
+  {
+   "q": "Quel vêtement sert à désigner Chabert dans la première phrase ?",
+   "choix": [
+    "Un uniforme",
+    "Un carrick",
+    "Une robe de drap rouge",
+    "Un habit bleu"
+   ],
+   "bonne": 1,
+   "explication": "Simonnin s’écrie : « encore notre vieux carrick ! ». Le carrick est un ample manteau, ici usé et démodé."
+  },
+  {
+   "q": "Où se trouve l’étude de Derville ?",
+   "choix": [
+    "Rue de Varenne",
+    "Rue du Petit-Banquier",
+    "Rue Vivienne",
+    "Rue du Mont-Blanc"
+   ],
+   "bonne": 2,
+   "explication": "Le premier paragraphe situe la maison rue Vivienne. La rue de Varenne est celle de l’hôtel Ferraud, la rue du Petit-Banquier celle de Vergniaud."
+  },
+  {
+   "q": "À quelle heure Chabert est-il reçu par l’avoué ?",
+   "choix": [
+    "Vers une heure du matin",
+    "À huit heures du matin",
+    "À midi",
+    "À six heures du soir"
+   ],
+   "bonne": 0,
+   "explication": "Les clercs semblent plaisanter, mais Derville travaille vraiment la nuit, après ses soirées dans le monde."
+  },
+  {
+   "q": "À quelle bataille Chabert a-t-il été déclaré mort ?",
+   "choix": [
+    "Waterloo",
+    "Iéna",
+    "Austerlitz",
+    "Eylau"
+   ],
+   "bonne": 3,
+   "explication": "Il a pris part à la charge de Murat à Eylau. Waterloo est la bataille où meurt son ami Boutin."
+  },
+  {
+   "q": "De quoi Chabert se sert-il pour sortir de la fosse ?",
+   "choix": [
+    "D’un sabre",
+    "D’un bras arraché à un cadavre",
+    "D’une planche",
+    "D’un fusil"
+   ],
+   "bonne": 1,
+   "explication": "Il trouve « un bras qui ne tenait à rien » et l’utilise comme levier pour écarter les corps."
+  },
+  {
+   "q": "Pourquoi a-t-il été enfermé à Stuttgart ?",
+   "choix": [
+    "Pour vol",
+    "Pour désertion",
+    "Parce qu’on le croyait fou",
+    "Pour dettes"
+   ],
+   "bonne": 2,
+   "explication": "Il affirmait être le colonel Chabert. On le libère lorsqu’il cesse de le dire."
+  },
+  {
+   "q": "Qui est Boutin ?",
+   "choix": [
+    "Un ancien soldat qui reconnaît Chabert",
+    "Le notaire de Berlin",
+    "Le cocher de la comtesse",
+    "Un clerc de Derville"
+   ],
+   "bonne": 0,
+   "explication": "Ancien maréchal des logis, il identifie son colonel grâce à un souvenir commun de Ravenne, puis part porter sa lettre à Paris."
+  },
+  {
+   "q": "Chez qui loge Chabert à Paris ?",
+   "choix": [
+    "Chez Crottat",
+    "Chez Delbecq",
+    "Chez Boucard",
+    "Chez Louis Vergniaud"
+   ],
+   "bonne": 3,
+   "explication": "Vergniaud, ancien soldat d’Égypte devenu nourrisseur, l’héberge gratuitement depuis un an."
+  },
+  {
+   "q": "Qu’a fait Chabert de l’argent avancé par Derville ?",
+   "choix": [
+    "Il l’a joué",
+    "Il a payé la dette de ses hôtes",
+    "Il a acheté un uniforme",
+    "Il l’a envoyé en Allemagne"
+   ],
+   "bonne": 1,
+   "explication": "Vergniaud révèle à l’avoué que le colonel a acquitté en secret le billet de sa vacherie."
+  },
+  {
+   "q": "Comment Derville prouve-t-il que la comtesse ment ?",
+   "choix": [
+    "Il produit un témoin",
+    "Il fouille son secrétaire",
+    "Il prétend que la première lettre contenait des valeurs",
+    "Il interroge le comte"
+   ],
+   "bonne": 2,
+   "explication": "Elle réplique que la lettre n’en contenait pas, et reconnaît ainsi l’avoir reçue."
+  },
+  {
+   "q": "Quelle rente la transaction prévoit-elle pour Chabert ?",
+   "choix": [
+    "Vingt-quatre mille francs",
+    "Six cents francs",
+    "Trois cent mille francs",
+    "Dix mille francs"
+   ],
+   "bonne": 0,
+   "explication": "L’article trois du projet fixe une rente viagère de vingt-quatre mille francs, que la comtesse trouve trop chère."
+  },
+  {
+   "q": "Où la comtesse emmène-t-elle Chabert après la dispute ?",
+   "choix": [
+    "À Bicêtre",
+    "À Ris",
+    "À Strasbourg",
+    "À Groslay"
+   ],
+   "bonne": 3,
+   "explication": "Elle possède une maison à Groslay, près de la vallée de Montmorency, où elle veut l’attendrir."
+  },
+  {
+   "q": "Comment Chabert découvre-t-il le complot ?",
+   "choix": [
+    "Il lit une lettre",
+    "Il entend la comtesse parler à Delbecq",
+    "Jules le lui révèle",
+    "Derville le prévient"
+   ],
+   "bonne": 1,
+   "explication": "Assis sous un kiosque du parc, il entend sa femme dire qu’il faudra le mettre à Charenton."
+  },
+  {
+   "q": "Sous quel nom Chabert est-il condamné pour vagabondage ?",
+   "choix": [
+    "Boutin",
+    "Vergniaud",
+    "Hyacinthe",
+    "Ferraud"
+   ],
+   "bonne": 2,
+   "explication": "Il a promis de ne plus porter son nom et n’utilise que son prénom, Hyacinthe."
+  },
+  {
+   "q": "Que décide Derville à la fin du récit ?",
+   "choix": [
+    "De rouvrir le procès",
+    "De devenir juge",
+    "D’écrire un roman",
+    "De vivre à la campagne"
+   ],
+   "bonne": 3,
+   "explication": "Il a vendu sa charge et conclut : « Paris me fait horreur »."
+  }
+ ],
+ "contexte": {
+  "intro": "Le récit est écrit au début de la monarchie de Juillet et se déroule surtout sous la Restauration, avec des souvenirs de l’Empire.",
+  "auteur": [
+   "Honoré de Balzac naît à Tours en 1799 et meurt à Paris en 1850. Avant d’écrire, il étudie le droit et travaille comme clerc chez un avoué, puis chez un notaire. Il connaît donc de l’intérieur les études, leurs plaisanteries et leurs dossiers, ce qui se sent dès la première scène.",
+   "Il rassemble ses romans sous le titre La Comédie humaine, à partir de 1842, avec l’ambition de peindre toute la société de son temps. Des personnages y reviennent d’un livre à l’autre. Derville apparaît aussi dans Gobseck et dans Le Père Goriot, Crottat et Roguin dans César Birotteau.",
+   "L’édition utilisée ici s’ouvre sur une dédicace à la comtesse Ida de Bocarmé et se termine par l’indication Paris, février-mars 1832."
+  ],
+  "epoque": [
+   "La bataille d’Eylau oppose en février 1807 l’armée de Napoléon aux Russes et aux Prussiens, dans la neige. Elle est très meurtrière, et la charge de cavalerie de Murat y reste célèbre.",
+   "Après la chute de l’Empire en 1814, puis en 1815, les Bourbons reviennent au pouvoir avec Louis XVIII : c’est la Restauration. L’ancienne noblesse retrouve de l’influence, tandis que beaucoup d’officiers de Napoléon sont écartés du service. Chabert appartient à ces vétérans devenus gênants.",
+   "Le divorce, autorisé pendant la Révolution, est supprimé en 1816. Les époux du récit n’ont donc pas cette issue : il faut passer par l’annulation d’un acte de décès et d’un mariage. L’avoué, chargé de représenter les clients et de conduire la procédure, devient un personnage central."
+  ],
+  "reception": [
+   "Le texte paraît d’abord en 1832 dans la revue L’Artiste, sous le titre La Transaction. Balzac le remanie et le publie en 1835 sous celui de La Comtesse à deux maris. Le titre Le Colonel Chabert s’impose en 1844, dans La Comédie humaine. Ces changements déplacent l’attention du procès vers la femme, puis vers le soldat.",
+   "L’œuvre est aujourd’hui l’un des récits de Balzac les plus lus en classe, en raison de sa brièveté et de la force de son personnage. Le cinéma l’a adaptée plusieurs fois, notamment en 1943 avec Raimu, dans un film de René Le Hénaff, et en 1994 avec Gérard Depardieu, dans un film d’Yves Angelo."
+  ]
+ },
+ "faq_pages": {
+  "resume": [
+   {
+    "q": "Quel est le résumé du Colonel Chabert de Balzac ?",
+    "r": "Un officier de Napoléon, enterré vivant à Eylau, revient à Paris et découvre que sa femme s’est remariée avec sa fortune. L’avoué Derville négocie pour lui. La comtesse le séduit par une fausse tendresse, puis il découvre qu’elle veut le faire enfermer. Il renonce à tout et finit à l’hospice de Bicêtre."
+   },
+   {
+    "q": "Comment se termine Le Colonel Chabert ?",
+    "r": "En 1832, Derville retrouve Chabert à l’hospice de Bicêtre. Le vieil homme ne veut plus être appelé par son nom et se présente comme le numéro 164. L’avoué raconte son histoire à son successeur, énumère les crimes qu’il a connus dans son métier et annonce qu’il part vivre à la campagne."
+   },
+   {
+    "q": "Combien de pages fait Le Colonel Chabert ?",
+    "r": "C’est un texte court : environ 24 000 mots dans l’édition utilisée ici. Il occupe en général une centaine de pages en format de poche, davantage quand le livre contient un dossier. Le nombre exact dépend donc de l’édition. À un rythme moyen, il se lit en deux heures environ."
+   }
+  ],
+  "resume-par-chapitre": [
+   {
+    "q": "Le Colonel Chabert est-il divisé en chapitres ?",
+    "r": "Non, pas dans l’édition utilisée ici : le récit se lit d’un seul tenant. Pour le résumer, on peut suivre ses étapes : l’étude, la consultation de nuit, la visite chez Vergniaud, le piège tendu à la comtesse, la transaction, Groslay, le tribunal et Bicêtre. Certaines éditions ajoutent leur propre découpage."
+   },
+   {
+    "q": "Que se passe-t-il au début du Colonel Chabert ?",
+    "r": "Des clercs qui déjeunent se moquent d’un vieil homme en carrick. Il demande à voir Derville, refuse d’expliquer son affaire et accepte de revenir à une heure du matin. Quand il donne son nom, on lui demande s’il est le colonel mort à Eylau. Il répond que oui, et toute l’étude éclate de rire."
+   }
+  ],
+  "personnages": [
+   {
+    "q": "Qui sont les personnages principaux du Colonel Chabert ?",
+    "r": "Le colonel Chabert, officier de l’Empire que l’on croit mort ; la comtesse Ferraud, son ancienne épouse, née Rose Chapotel ; et Derville, l’avoué qui les représente tous les deux. Autour d’eux, Delbecq sert la comtesse, tandis que Boutin et Vergniaud, anciens soldats, restent fidèles au colonel."
+   },
+   {
+    "q": "Le colonel Chabert a-t-il existé ?",
+    "r": "Le récit présente Chabert comme un personnage de fiction, inséré dans des faits réels. La bataille d’Eylau et la charge de Murat ont bien eu lieu en 1807. Balzac renforce l’illusion en citant un ouvrage militaire où sa mort serait rapportée, et en donnant des noms de rues, des sommes et des actes précis."
+   }
+  ],
+  "themes-et-analyse": [
+   {
+    "q": "Quels sont les thèmes principaux du Colonel Chabert ?",
+    "r": "L’identité perdue, la justice impuissante, le pouvoir de l’argent, l’opposition entre l’Empire et la Restauration, le mensonge conjugal et l’honneur. Ils se rejoignent dans une seule question : que vaut un homme quand la société refuse de reconnaître son nom ?"
+   },
+   {
+    "q": "Quelle est la morale du Colonel Chabert ?",
+    "r": "Balzac ne donne pas de leçon simple. Derville constate que les gens de justice voient revenir sans cesse les mêmes sentiments mauvais et que rien ne les corrige. En face, Chabert garde sa parole et sa reconnaissance. Le récit suggère que la dignité existe, mais qu’elle ne protège personne."
+   }
+  ],
+  "citations": [
+   {
+    "q": "Quelle est la citation la plus connue du Colonel Chabert ?",
+    "r": "On retient surtout la plainte du colonel à Derville : « J’ai été enterré sous des morts, mais maintenant je suis enterré sous des vivants ». Elle relie la fosse d’Eylau à la vie sociale. La réplique « je ne vous maudis pas, je vous méprise », adressée à la comtesse, est aussi très souvent étudiée."
+   }
+  ]
+ }
+}
