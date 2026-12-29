@@ -21,7 +21,7 @@ Plan, objectifs et calcul à rebours : [PLAN.md](PLAN.md). Règles des agents : 
 | 2c | 2857f143 | Madame Bovary, La Peau de chagrin, Une vie, L'Art de la guerre ; « lire en ligne » de Tartuffe et d'Une vie corrigés |
 | 3a | 9ed89e76 | Titres, descriptions et premières réponses de toutes les pages livres refaits ; liens « livres proches » ; 24 fiches, 22 auteurs et 4 guides vérifiés en ligne, erreurs corrigées, sources citées ; L'Art de la guerre réécrit sur la traduction Amiot de 1772 ; durées audio mesurées sur les fichiers ; espace presse |
 | 3b | a8d0c349 | Cinq guides « quoi lire » (lectures cursives du bac 2027, temps de lecture avec calculateur, livres pour la seconde, classiques faciles, ordre des Zola) ; Germinal, Les Liaisons dangereuses ; 29 longueurs et 47 extraits corrigés |
-| 3c | commit « troisième envoi » du 29/12 | 7 fiches complètes : Le Rouge et le Noir (224), Au Bonheur des Dames (307), Frankenstein (238), Les Hauts de Hurlevent (103), Apologie de Socrate (367), Dorian Gray (239), Le Tour du monde (166) ; 5 explications linéaires (Barbier, Figaro, Britannicus) ; listes « une soirée » et « moins de 100 pages » refaites ; vrai nombre de chapitres sur les pages livre ; faux noms (« Vous ») retirés des noms les plus cités |
+| 3c | f34de1e2 | 7 fiches complètes : Le Rouge et le Noir (224), Au Bonheur des Dames (307), Frankenstein (238), Les Hauts de Hurlevent (103), Apologie de Socrate (367), Dorian Gray (239), Le Tour du monde (166) ; 5 explications linéaires (Barbier, Figaro, Britannicus) ; listes « une soirée » et « moins de 100 pages » refaites ; vrai nombre de chapitres sur les pages livre ; faux noms (« Vous ») retirés des noms les plus cités |
 
 Après la vague 3c : 2 213 pages générées, 2 233 URL dans les sitemaps, 51 œuvres avec fiche, 448 fichiers de contenu validés, 0 erreur, 1 avertissement (doublon Richesse des nations).
 
@@ -84,11 +84,13 @@ Clone de travail : `~/Desktop/Promet/App/mk6-seo` (sparse, sans audio/ ; faire `
 - Septembre : rentrée, ressources pour les profs et les CDI.
 
 ## Décisions en attente d'Oscar (ne pas faire sans son accord)
-- Stocker ebook/ et audio/ sur Cloudflare R2 : le site fait environ 4,2 Go pour une limite GitHub Pages de 1 Go ; cela touche au DNS.
+- Stocker ebook/ et audio/ sur Cloudflare R2 : le site fait 5,0 Go (mesuré le 29/12/2026) pour une limite GitHub Pages de 1 Go ; cela touche au DNS. Plan prêt, remis à Oscar.
 - Ajouter un champ `seo` dans firestore.rules pour compter les visites `?src=seo`.
 - Capture d'e-mails (rien n'existe aujourd'hui).
 - Ajouter au catalogue les œuvres du bac qui manquent : Cahier de Douai, Le Menteur, Lettres d'une Péruvienne, Le Chevalier de la charrette, Poèmes saturniens.
 - Remplacer les PDF scannés ou tronqués (liste dans `donnees-anomalies.json`) et le doublon 36/37 (La Richesse des nations).
+- Sept pages livres très faibles à sortir de l'index (liste remise à Oscar).
+- Envoi des messages de demande de liens (textes prêts, remis à Oscar).
 - URL des réseaux sociaux de la marque (pour sameAs et VideoObject).
 
 ## Points de vigilance
