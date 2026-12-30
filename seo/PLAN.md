@@ -12,10 +12,10 @@ Document de référence ; l'avancement est suivi dans `seo/SEO-ETAT.md`.
 | Livre à l'unité | 2,99 € | paiement unique |
 | PLUS 1 mois | 7,99 € | 5 tickets |
 | PLUS 1 an | 55,99 € (au lieu de 69,99 €) | 5 tickets/mois |
-| PLUS 5 ans / 10 ans | 299 € / 479 € | |
+| PLUS à vie | 299 € | 5 tickets/mois |
 | PRO 1 mois | 14,99 € | illimité + 10 tickets |
 | PRO 1 an | 129 € | |
-| PRO 5 ans / 10 ans | 549 € / 899 € | |
+| PRO à vie | 549 € | illimité + 10 tickets/mois |
 
 Tous les paiements sont **uniques** (pas d'abonnement) : chaque mois, il faut de nouveaux acheteurs.
 
