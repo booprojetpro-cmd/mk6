@@ -15,6 +15,10 @@ def table_livres(p, rows, cols):
         h += f"<tr><td>{k+1}</td>" + "".join(f"<td>{fn(b, d)}</td>" for _, fn in cols) + "</tr>"
     return h + "</table></div>\n"
 
+def court(*candidats, n=60):
+    """Premier titre qui tient en n caractères (les nombres sont calculés : la longueur varie) ; sinon le dernier."""
+    return next((c for c in candidats if len(c) <= n), candidats[-1])
+
 def lien(p, b): return f'<a href="{p.rel("livres/" + b["slug"] + ".html")}">{E(b["title"])}</a>'
 
 def simple_page(path, title, desc, h1, body, reg, crumb_mid=None, lds=(), sticky=None):
@@ -45,51 +49,97 @@ BAC_2027 = [
         ("Alfred de Musset", "On ne badine pas avec l’amour", "Les jeux du cœur et de la parole", 455, None),
         ("Nathalie Sarraute", "Pour un oui ou pour un non", "Théâtre et dispute", None, "protégée")]),
 ]
-BAC_2028_POESIE = [("Paul Verlaine", "Poèmes saturniens", "Des chants bizarres / Nostalgiques et révoltés"),
-                   ("Louis Aragon", "Le Roman inachevé", "Écrire l’Histoire, écrire son histoire"),
-                   ("Andrée Chedid", "Textes pour la terre aimée et Terre regardée", "Visages de la terre, voix de la poésie")]
+# Année scolaire 2027-2028 (épreuves de juin 2028) : seul l’objet d’étude « poésie » est renouvelé, les neuf autres œuvres restent.
+# Liste relue le 30/12/2026 sur la page de l’académie de Lille, qui reproduit la note de service du BO n° 41 du 29 octobre 2026.
+BAC_2028 = [
+    ("Poésie du XIXe au XXIe siècle", [
+        ("Paul Verlaine", "Poèmes saturniens", "Des chants bizarres / Nostalgiques et révoltés", None, None),
+        ("Louis Aragon", "Le Roman inachevé", "Écrire l’Histoire, écrire son histoire", None, "protégée"),
+        ("Andrée Chedid", "Textes pour la terre aimée et Terre regardée", "Visages de la terre, voix de la poésie", None, "protégée")]),
+] + BAC_2027[1:]
+BAC_2028_POESIE = [(a, t, pc) for a, t, pc, *_ in BAC_2028[0][1]]
+BO_2027 = ("BO n° 30 du 24 juillet 2025", "https://www.education.gouv.fr/bo/2025/Hebdo30/MENE2518792N")
+BO_2028 = ("BO n° 41 du 29 octobre 2026", "https://www.education.gouv.fr/bo/2026/Hebdo41/MENE2626341N")
+LILLE_2028 = "https://pedagogie.ac-lille.fr/lettres/nouveau-programme-limitatif-des-classes-de-premiere-pour-lannee-27-28/"
+
+def nb_oeuvres(prog):
+    """Nombre d’œuvres pour un élève : la ligne propre à la voie technologique remplace une ligne de la voie générale."""
+    return sum(1 for _, l in prog for a, t, *_ in l if "(voie technologique)" not in t)
 
 def generate(books, data, pct, contenus, textes, cats, auths, cat_slug, auth_slug, reg):
     byid = {b["id"]: b for b in books}
     PC.generate_textes(books, textes, reg)
     fr = [(b, data[b["id"]]) for b in books if b["id"] in data and b["lang"] == "fr"]
 
-    # ---- Bac de français 2027 ----
-    def bac_body(p):
-        h = ('<p class="reponse">Pour l’épreuve anticipée de français de juin 2027, le programme national compte 12 œuvres réparties en 4 objets d’étude '
-             '(note de service du 4 juillet 2025, Bulletin officiel n° 30 du 24 juillet 2025). Voici chaque œuvre, son parcours, sa longueur et nos fiches.</p>\n')
-        tot = 0
-        for obj, lst in BAC_2027:
+    # ---- Bac de français 2027 et 2028 ----
+    def au_catalogue(a, t):
+        """Livre du catalogue qui porte ce titre et cet auteur, s’il existe (une œuvre ajoutée plus tard est reliée d’elle-même)."""
+        st, sa = slugify(re.sub(r"\s*\(.*?\)", "", t)), slugify(nom_court(a))
+        return next((b for b in books if b["lang"] == "fr" and slugify(b["title"]) == st and sa in slugify(b["author"])), None)
+    def tables_bac(p, prog):
+        h = ""
+        for obj, lst in prog:
             h += f'<section><h2>{E(obj)}</h2><div class="defile"><table class="faits"><tr><th scope="col">Œuvre</th><th scope="col">Parcours</th><th scope="col">Longueur et temps de lecture</th><th scope="col">Sur Promet</th></tr>'
             for a, t, parcours, ref, note in lst:
+                if ref is None and note != "protégée":
+                    b = au_catalogue(a, t)
+                    if b: ref = b["id"]
                 if isinstance(ref, int) and ref in byid:
                     b, d = byid[ref], data.get(ref, {})
                     cell = f'{nb(d["mots"])} mots · {duree(d["lecture_min"])}' if d else "—"
-                    tot += d.get("lecture_min", 0)
                     sur = f'<a href="{p.rel("livres/" + b["slug"] + ".html")}">Fiche gratuite, texte dans l’application' + (" et livre audio" if b["audio"] else "") + "</a>"
                 elif isinstance(ref, str):
                     cell, sur = "—", (f'<a href="{p.rel(ref)}">Fiches et texte (Wikisource)</a>' if os.path.exists(os.path.join(ROOT, ref)) else "fiches en préparation")
                 else:
-                    cell, sur = "—", ("œuvre encore protégée par le droit d’auteur : non disponible" if note == "protégée" else "en préparation")
+                    cell, sur = "—", ("œuvre encore protégée par le droit d’auteur : pas au catalogue" if note == "protégée" else "pas encore au catalogue")
                 h += f"<tr><td><strong>{E(t)}</strong><br>{E(a)}</td><td>{E(parcours)}</td><td>{cell}</td><td>{sur}</td></tr>"
             h += "</table></div></section>\n"
+        return h
+    def methodes_bac(p, cursives):
+        return ('<section><h2>Les méthodes pour l’écrit et l’oral</h2><ul class="puces">'
+                f'<li><a href="{p.rel("methode/oral-bac-francais.html")}">L’oral du bac de français</a> : déroulé, barème et questions d’entretien.</li>'
+                f'<li><a href="{p.rel("methode/explication-lineaire.html")}">L’explication linéaire</a>, et nos <a href="{p.rel("explications-lineaires.html")}">explications rédigées</a>.</li>'
+                f'<li><a href="{p.rel("methode/commentaire-de-texte.html")}">Le commentaire de texte</a> et <a href="{p.rel("methode/dissertation-francais.html")}">la dissertation</a>.</li>'
+                f'<li><a href="{p.rel("methode/question-de-grammaire.html")}">La question de grammaire</a> et <a href="{p.rel("methode/figures-de-style.html")}">les figures de style</a>.</li>'
+                f'<li><a href="{p.rel("quiz-litterature.html")}">Les quiz</a> pour vérifier sa lecture.</li><li><a href="{p.rel("listes/lectures-cursives-bac-francais-2027.html")}">Les lectures cursives</a> : {cursives}</li></ul></section>\n')
+    n27, n28 = nb_oeuvres(BAC_2027), nb_oeuvres(BAC_2028)
+    def bac_body(p):
+        h = (f'<p class="reponse">Pour l’épreuve anticipée de français de juin 2027, le programme national compte {n27} œuvres réparties en {len(BAC_2027)} objets d’étude '
+             '(note de service du 4 juillet 2025, Bulletin officiel n° 30 du 24 juillet 2025). Voici chaque œuvre, son parcours, sa longueur et nos fiches.</p>\n')
+        h += tables_bac(p, BAC_2027)
         h += ('<section><h2>Ce qui change pour le bac 2028</h2><p>Pour l’année 2027-2028 (épreuves de juin 2028), l’objet d’étude « poésie » est renouvelé '
               '(note de service publiée au Bulletin officiel n° 41 du 29 octobre 2026) :</p><ul class="puces">'
-              + "".join(f"<li><strong>{E(t)}</strong>, {E(a)} — parcours : {E(pc)}</li>" for a, t, pc in BAC_2028_POESIE) + "</ul></section>\n")
-        h += ('<section><h2>Les méthodes pour l’écrit et l’oral</h2><ul class="puces">'
-              f'<li><a href="{p.rel("methode/oral-bac-francais.html")}">L’oral du bac de français</a> : déroulé, barème et questions d’entretien.</li>'
-              f'<li><a href="{p.rel("methode/explication-lineaire.html")}">L’explication linéaire</a>, et nos <a href="{p.rel("explications-lineaires.html")}">explications rédigées</a>.</li>'
-              f'<li><a href="{p.rel("methode/commentaire-de-texte.html")}">Le commentaire de texte</a> et <a href="{p.rel("methode/dissertation-francais.html")}">la dissertation</a>.</li>'
-              f'<li><a href="{p.rel("methode/question-de-grammaire.html")}">La question de grammaire</a> et <a href="{p.rel("methode/figures-de-style.html")}">les figures de style</a>.</li>'
-              f'<li><a href="{p.rel("quiz-litterature.html")}">Les quiz</a> pour vérifier sa lecture.</li><li><a href="{p.rel("listes/lectures-cursives-bac-francais-2027.html")}">Les lectures cursives</a> : que lire avec chaque œuvre, d’un autre siècle.</li></ul></section>\n')
+              + "".join(f"<li><strong>{E(t)}</strong>, {E(a)}. Parcours : {E(pc)}.</li>" for a, t, pc in BAC_2028_POESIE) + "</ul>"
+              f'<p>Les {n28 - len(BAC_2028_POESIE)} autres œuvres restent au programme. La liste complète est sur la page <a href="{p.rel("bac-francais-2028.html")}">bac de français 2028</a>.</p></section>\n')
+        h += methodes_bac(p, "que lire avec chaque œuvre, d’un autre siècle.")
         h += ('<section><h2>Sources</h2><p>Listes établies d’après les notes de service publiées au Bulletin officiel de l’Éducation nationale '
-              '(<a href="https://www.education.gouv.fr/bo/2025/Hebdo30/MENE2518792N">BO n° 30 du 24 juillet 2025</a>, '
-              '<a href="https://www.education.gouv.fr/bo/2026/Hebdo41/MENE2626341N">BO n° 41 du 29 octobre 2026</a>). '
+              f'(<a href="{BO_2027[1]}">{BO_2027[0]}</a>, <a href="{BO_2028[1]}">{BO_2028[0]}</a>). '
               'Vérifiez toujours la liste de votre classe auprès de votre professeur : la voie technologique a des limites d’extraits différentes.</p></section>\n')
         return h
-    simple_page("bac-francais-2027.html", "Bac de français 2027 : les 12 œuvres au programme",
-                "Les 12 œuvres du bac de français 2027 (BO du 24 juillet 2025) par objet d’étude, avec les parcours, la longueur de chaque œuvre et des fiches vérifiées sur le texte.",
+    simple_page("bac-francais-2027.html", f"Bac de français 2027 : les {n27} œuvres au programme",
+                f"Les {n27} œuvres du bac de français 2027 par objet d’étude, avec leurs parcours, le temps de lecture mesuré et nos fiches vérifiées sur le texte.",
                 "Bac de français 2027 : les œuvres au programme", bac_body, reg)
+    sortent = [(a, t) for a, t, *_ in BAC_2027[0][1]]
+    def bac28_body(p):
+        h = (f'<p class="reponse">Pour l’épreuve anticipée de français de juin 2028, le programme national compte {n28} œuvres réparties en {len(BAC_2028)} objets d’étude '
+             '(note de service publiée au Bulletin officiel n° 41 du 29 octobre 2026). Seule la poésie change par rapport à 2027. Voici chaque œuvre, son parcours, sa longueur et nos fiches.</p>\n')
+        h += tables_bac(p, BAC_2028)
+        h += ('<section><h2>Ce qui change par rapport au bac 2027</h2><p>Un seul objet d’étude est renouvelé : la poésie. '
+              f'Trois recueils sortent du programme : {", ".join(f"{E(t)} ({E(nom_court(a))})" for a, t in sortent)}. Trois recueils les remplacent :</p><ul class="puces">'
+              + "".join(f"<li><strong>{E(t)}</strong>, {E(a)}. Parcours : {E(pc)}.</li>" for a, t, pc in BAC_2028_POESIE) + "</ul>"
+              f'<p>En littérature d’idées, en roman et au théâtre, les œuvres et les parcours sont ceux de 2027 : nos fiches restent donc valables. '
+              f'La liste de l’année précédente est sur la page <a href="{p.rel("bac-francais-2027.html")}">bac de français 2027</a>.</p></section>\n')
+        h += ('<section><h2>En voie technologique</h2><p>La liste est la même, avec quatre différences. Le roman de Zola est Thérèse Raquin, et non Pot-Bouille. '
+              'Le parcours du Chevalier de la charrette s’intitule « Héroïsme et amour ». Le Roman inachevé se limite à la partie « 3 ». '
+              'Les Entretiens sur la pluralité des mondes se limitent aux trois premiers soirs.</p></section>\n')
+        h += methodes_bac(p, "la liste 2027 vaut pour toutes les œuvres, sauf les trois recueils de poésie.")
+        h += ('<section><h2>Sources</h2><p>Liste établie d’après la note de service publiée au Bulletin officiel de l’Éducation nationale '
+              f'(<a href="{BO_2028[1]}">{BO_2028[0]}</a>), relue le 30 décembre 2026 sur la <a href="{LILLE_2028}" rel="noopener">page de l’académie de Lille</a> qui la reproduit. '
+              'Vérifiez toujours la liste de votre classe auprès de votre professeur.</p></section>\n')
+        return h
+    simple_page("bac-francais-2028.html", f"Bac de français 2028 : les {n28} œuvres et leurs parcours",
+                f"Les {n28} œuvres du bac de français 2028 par objet d’étude. La poésie change : Verlaine, Aragon, Chedid. Les {n28 - len(BAC_2028_POESIE)} autres œuvres restent, avec leurs parcours.",
+                "Bac de français 2028 : les œuvres au programme", bac28_body, reg)
 
     # ---- Listes ----
     listes = []
@@ -117,7 +167,7 @@ def generate(books, data, pct, contenus, textes, cats, auths, cat_slug, auth_slu
     tranches = [("Moins de 45 minutes", 0, 45), ("De 45 minutes à 1 heure", 45, 60), ("De 1 heure à 1 h 30", 60, 90), ("De 1 h 30 à 2 heures", 90, 121)]
     gr = [(t, sorted([x for x in courts if a <= x[1]["lecture_min"] < z], key=connu)) for t, a, z in tranches]
     gr = [(t, f"{len(r)} titres, du plus connu au moins connu.", r) for t, r in gr if r]
-    liste("livres-courts-a-lire-en-une-soiree", "Livres courts à lire en une soirée : " + str(len(courts)) + " classiques de moins de 2 h",
+    liste("livres-courts-a-lire-en-une-soiree", court(f"{len(courts)} livres courts à lire en une soirée, classés par durée", f"{len(courts)} livres courts à lire en une soirée"),
           "Livres courts à lire en une soirée", f"{len(courts)} classiques qui se lisent en 2 heures ou moins, rangés par durée : moins de 45 minutes, 1 heure, 1 h 30 ou 2 heures. Temps mesurés sur le texte.",
           f"Combien de temps avez-vous ce soir ? Ces {len(courts)} classiques se lisent en deux heures ou moins à vitesse moyenne. Ils sont rangés par durée, avec les titres les plus connus en tête de chaque tableau : Antigone de Sophocle demande {duree(data[187]['lecture_min'])}, Boule de suif {duree(data[521]['lecture_min'])}, La Mare au diable {duree(data[449]['lecture_min'])}.",
           [x for _, _, r in gr for x in r], [col_tg, col_a, col_temps], M_MOTS + " Dans chaque tableau, l’ordre suit le nombre de consultations de l’article Wikipédia de l’œuvre sur douze mois, relevé en décembre 2026.", gr)
@@ -128,38 +178,38 @@ def generate(books, data, pct, contenus, textes, cats, auths, cat_slug, auth_slu
     g3 = [("Romans, contes, nouvelles et poésie", "Les récits et les recueils, du plus court au plus long.", [x for x in moins100 if not est_piece(x[0]) and not est_idees(x[0])]),
           ("Pièces de théâtre", "Le compte inclut les noms des personnages et les didascalies : la lecture va donc un peu plus vite.", [x for x in moins100 if est_piece(x[0])]),
           ("Essais, philosophie et histoire", "Des textes brefs, mais souvent plus denses qu’un récit de même longueur.", [x for x in moins100 if not est_piece(x[0]) and est_idees(x[0])])]
-    liste("classiques-de-moins-de-100-pages", f"Classiques de moins de 100 pages : {len(moins100)} livres courts à lire",
+    liste("classiques-de-moins-de-100-pages", court(f"{len(moins100)} classiques de moins de 100 pages, classés par genre", f"{len(moins100)} classiques de moins de 100 pages"),
           "Classiques de moins de 100 pages", f"{len(moins100)} classiques de moins de 100 pages (250 mots par page), classés par genre : récits, théâtre, essais. Nombre de pages et temps de lecture mesurés.",
           f"{len(moins100)} œuvres du catalogue tiennent en moins de 100 pages de 250 mots : {len(g3[0][2])} récits et recueils, {len(g3[1][2])} pièces de théâtre et {len(g3[2][2])} essais. Une édition de poche avec préface et notes peut dépasser ce nombre ; ici, seul le texte compte.",
           [x for _, _, r in g3 for x in r], [col_t, col_a, ("Pages", lambda b, d: str(d["pages"])), col_temps], M_MOTS, g3)
     stoi_ids = [5, 10, 31, 478, 479, 606, 607, 783, 498]
     stoi = [(byid[i], data[i]) for i in stoi_ids if i in byid and i in data]
     stoi.sort(key=lambda x: x[1]["mots"])
-    liste("livres-sur-le-stoicisme", "Livres sur le stoïcisme : Sénèque, Épictète, Marc Aurèle",
-          "Livres sur le stoïcisme (et leurs voisins antiques)", "Les textes stoïciens fondateurs à lire en ligne : Sénèque, Épictète, Marc Aurèle, avec longueur et temps de lecture.",
+    liste("livres-sur-le-stoicisme", court(f"Livres sur le stoïcisme : {len(stoi)} textes antiques par durée", f"Stoïcisme : {len(stoi)} textes antiques par durée"),
+          "Livres sur le stoïcisme (et leurs voisins antiques)", f"{len(stoi)} textes antiques pour lire les stoïciens : Sénèque, Épictète, Marc Aurèle, puis Cicéron et Lucrèce pour comparer. Longueur et temps de lecture mesurés.",
           "Les textes fondateurs du stoïcisme sont courts : la plupart se lisent en moins de deux heures. Classés du plus court au plus long, avec Cicéron et Lucrèce (épicurien) pour comparer.",
           stoi, [col_t, col_a, col_mots, col_temps, ("Audio", lambda b, d: "oui" if b["audio"] else "—")],
           M_MOTS + " Sélection : œuvres de Sénèque, Épictète et Marc Aurèle présentes au catalogue, plus Cicéron (De la vieillesse) et Lucrèce (De la nature) pour l’éclairage antique.")
     philo = sorted([x for x in fr if x[0]["category"] == "Philosophie"], key=lambda x: (-x[1]["lisibilite"]))[:20]
-    liste("livres-de-philosophie-pour-debuter", "Philosophie pour débuter : les 20 classiques les plus lisibles",
-          "Livres de philosophie pour débuter", "Les 20 classiques de philosophie les plus faciles à lire selon l’indice de lisibilité Kandel-Moles, calculé sur le texte intégral.",
+    liste("livres-de-philosophie-pour-debuter", court(f"Philosophie pour débuter : les {len(philo)} classiques les plus lisibles", f"Philosophie pour débuter : {len(philo)} classiques par lisibilité", n=62),
+          "Livres de philosophie pour débuter", f"Par où commencer la philosophie ? Les {len(philo)} classiques les plus lisibles du catalogue, classés d’après la longueur de leurs phrases et de leurs mots.",
           "Par où commencer la philosophie ? Nous avons mesuré la lisibilité de chaque classique de philosophie du catalogue (longueur des phrases et des mots). Voici les 20 plus accessibles.",
           philo, [col_t, col_a, ("Lisibilité", lambda b, d: f'{d["lisibilite"]}/100'), ("Mots/phrase", lambda b, d: nb(d["mots_par_phrase"])), col_temps],
           "Indice de Kandel-Moles (adaptation française de l’indice de Flesch) : 207 − 1,015 × (mots par phrase) − 73,6 × (syllabes par mot). Plus il est élevé, plus le texte est facile. " + M_MOTS)
     argent = sorted([x for x in fr if x[0]["category"] in ("Business", "Économie")], key=lambda x: x[1]["mots"])[:25]
-    liste("livres-pour-comprendre-l-argent-et-l-economie", "Livres pour comprendre l’argent et l’économie : 25 classiques courts",
-          "Livres pour comprendre l’argent et l’économie", "25 classiques d’économie et d’argent à lire en ligne, du plus court au plus long : Bastiat, Smith, Zola…",
+    liste("livres-pour-comprendre-l-argent-et-l-economie", f"Comprendre l’argent et l’économie : {len(argent)} classiques à lire",
+          "Livres pour comprendre l’argent et l’économie", f"{len(argent)} classiques d’économie, de commerce et d’argent, du plus court au plus long. Le premier se lit en {duree(argent[0][1]['lecture_min'])}. Nombre de mots et temps de lecture mesurés.",
           "Ces classiques d’économie, de commerce et d’argent sont classés du plus court au plus long, pour commencer par ceux qui se lisent en une heure.",
           argent, [col_t, col_a, col_mots, col_temps], M_MOTS + " Sélection : catégories « Business » et « Économie » du catalogue.")
     aud1 = sorted([(b, data[b["id"]]) for b in books if b["audio"] and data.get(b["id"], {}).get("ecoute_reelle") and data[b["id"]]["ecoute_min"] <= 65], key=lambda x: x[1]["ecoute_min"])
-    liste("livres-audio-courts-gratuits", f"Livres audio courts et gratuits : {len(aud1)} classiques d’environ 1 h", "Livres audio courts et gratuits",
-          f"{len(aud1)} livres audio gratuits d’environ une heure ou moins, à écouter en ligne en version intégrale : Maupassant, Rimbaud, Sénèque, Voltaire, Verne.".replace("Maupassant, ", ""),
+    liste("livres-audio-courts-gratuits", court(f"{len(aud1)} livres audio gratuits et courts, de {duree(aud1[0][1]['ecoute_min'])} à {duree(aud1[-1][1]['ecoute_min'])}", f"{len(aud1)} livres audio gratuits et courts"), "Livres audio courts et gratuits",
+          f"{len(aud1)} livres audio courts, de {duree(aud1[0][1]['ecoute_min'])} à {duree(aud1[-1][1]['ecoute_min'])}, à écouter en entier, gratuitement et sans inscription. Durées mesurées sur le fichier.",
           f"Ces {len(aud1)} classiques s’écoutent en une heure environ, le temps d’un trajet ou d’une promenade. Tous sont en version intégrale et en écoute libre, du plus court au plus long.",
           aud1, [("Livre audio", lambda b, d: f'<a href="{p_dummy.rel("livres/" + b["slug"] + "/livre-audio.html")}">{E(b["title"])}</a>'), col_a, ("Durée", lambda b, d: duree(d["ecoute_min"])), ("Genre", lambda b, d: E(b["category"]))],
           "Durées réelles des enregistrements des Éditions Promet. Voix de synthèse, contrôlée avant publication.")
     th = sorted([x for x in fr if x[0]["category"] in ("Comédie", "Drame") and x[0]["author"] in ("Molière", "Jean Racine", "Pierre Corneille", "Marivaux", "Beaumarchais", "Alfred de Musset", "Victor Hugo", "Edmond Rostand", "William Shakespeare", "Sophocle", "Euripide", "Aristophane") and 3000 <= x[1]["mots"]], key=lambda x: x[1]["mots"])
     if len(th) >= 10:
-        liste("pieces-de-theatre-classiques", f"Pièces de théâtre classiques à lire : {len(th)} œuvres par longueur", "Pièces de théâtre classiques à lire",
+        liste("pieces-de-theatre-classiques", f"{len(th)} pièces de théâtre classiques classées par longueur", "Pièces de théâtre classiques à lire",
               f"{len(th)} pièces de théâtre classiques de Molière, Racine, Corneille, Marivaux ou Shakespeare, classées par longueur, avec le temps de lecture.",
               f"{len(th)} pièces de Molière, Racine, Corneille, Shakespeare et d’autres auteurs étudiés en classe, de la plus courte à la plus longue. La plus brève se lit en {duree(th[0][1]['lecture_min'])}.",
               th, [("Pièce", lambda b, d: lien(p_dummy, b)), col_a, col_mots, col_temps], M_MOTS + " Le compte inclut les noms des personnages et les didascalies.")
@@ -167,16 +217,17 @@ def generate(books, data, pct, contenus, textes, cats, auths, cat_slug, auth_slu
     pop = sorted([(b, data[b["id"]]) for b in books if vues.get(b["id"], 0) > 40000 and b["id"] in data and b["category"] in ("Roman", "Classiques", "Drame", "Aventure", "Historique", "Comédie", "Fantastique", "Policier", "Romance", "Contes", "Science-fiction", "Jeunesse", "Poésie", "Thriller", "Philosophie", "Politique")
                   and not re.match(r"(Honoré de|Victor Hugo|Vie de|Histoire de)", b["title"])], key=lambda x: -vues[x[0]["id"]])[:50]
     if len(pop) >= 30:
-        liste("classiques-les-plus-recherches", "Les 50 classiques les plus recherchés : que lire en premier ?", "Les 50 classiques les plus recherchés",
-              "Quels classiques lire en premier ? Les 50 œuvres les plus consultées sur Wikipédia en français parmi notre catalogue, avec leur temps de lecture.",
+        liste("classiques-les-plus-recherches", f"Les {len(pop)} classiques les plus recherchés et leur durée", f"Les {len(pop)} classiques les plus recherchés",
+              f"Quels classiques lire en premier ? Les {len(pop)} œuvres de notre catalogue les plus consultées sur Wikipédia en français, avec leur temps de lecture.",
               f"Pour choisir par quel classique commencer, voici les {len(pop)} œuvres de notre catalogue dont l’article Wikipédia en français a été le plus consulté en un an, avec le temps qu’il faut pour les lire.",
               pop, [col_t, col_a, ("Vues Wikipédia", lambda b, d: nb(vues[b["id"]])), col_temps],
               "Nombre de consultations de l’article Wikipédia en français de chaque œuvre sur douze mois, relevé en décembre 2026. Une adaptation au cinéma peut faire monter une œuvre. " + M_MOTS)
     def idx_listes(p):
         return '<p class="reponse">Des listes de lecture construites à partir de nos mesures sur le texte intégral : longueur, temps de lecture, lisibilité.</p><h2>Quoi lire ? Nos conseils</h2><ul class="puces">' + "".join(f'<li><a href="{s}.html">{E(h)}</a></li>' for s, h, n in QUOI_LIRE) + '</ul><h2>Classements par longueur et par sujet</h2><ul class="puces">' + "".join(
             f'<li><a href="{s}.html">{E(h)}</a> ({n} livres)</li>' for s, h, n in listes) + '<li><a href="morales-des-fables-de-la-fontaine.html">Morales des Fables de La Fontaine</a></li><li><a href="poemes-courts-a-apprendre.html">Poèmes courts à apprendre par cœur</a></li></ul>\n'
-    simple_page("listes/index.html", "Quoi lire ? Listes de classiques avec durée et difficulté",
-                "Quoi lire parmi les classiques : lectures cursives du bac, livres pour la seconde, classiques faciles, ordre des Zola, livres courts. Durées mesurées.", "Quoi lire ? Nos listes de lecture", idx_listes, reg)
+    n_listes = len(QUOI_LIRE) + len(listes) + 2   # + morales des Fables et poèmes courts (pages_methode.py)
+    simple_page("listes/index.html", court(f"Quoi lire ? {n_listes} listes de classiques avec durée et niveau", f"Quoi lire ? {n_listes} listes de classiques"),
+                f"{n_listes} listes pour choisir un classique : lectures cursives du bac, livres pour la seconde, classiques faciles, ordre des Zola, livres courts. Durées mesurées.", "Quoi lire ? Nos listes de lecture", idx_listes, reg)
 
     # ---- Études de données ----
     etudes = []
@@ -192,16 +243,17 @@ def generate(books, data, pct, contenus, textes, cats, auths, cat_slug, auth_slu
                 + f'Les 50 plus courts se lisent tous en moins de {duree(plus_courts[-1][1]["lecture_min"])}.</p>\n'
                 + table_livres(p, plus_courts, [("Livre", lambda b, d: lien(p, b)), ("Auteur", lambda b, d: E(b["author"])), ("Mots", lambda b, d: f'{nb(d["mots"])}'), ("Lecture", lambda b, d: duree(d["lecture_min"]))])
                 + f'<section><h2>Méthode</h2><p>{M_MOTS} Corpus : {len(fr)} œuvres en français du catalogue Promet ; textes de moins de 2 000 mots exclus. Données libres de réutilisation (CC BY 4.0) avec un lien vers cette page.</p></section>\n')
-    etude("les-50-classiques-les-plus-courts", "Les 50 classiques les plus courts (mesurés mot par mot)",
-          "Les 50 classiques les plus courts", "Classement des 50 classiques les plus courts, mesurés sur le texte intégral : nombre de mots et temps de lecture de chacun.", b_courts)
+    etude("les-50-classiques-les-plus-courts", f"Les {len(plus_courts)} classiques les plus courts, mesurés mot par mot",
+          "Les 50 classiques les plus courts", f"Les {len(plus_courts)} classiques les plus courts du catalogue, comptés mot par mot. Le premier se lit en {duree(plus_courts[0][1]['lecture_min'])}, le dernier en {duree(plus_courts[-1][1]['lecture_min'])}.", b_courts)
     plus_longs = sorted(fr, key=lambda x: -x[1]["mots"])[:30]
     def b_longs(p):
         b0, d0 = plus_longs[0]
         return (f'<p class="reponse">{E(b0["title"])} de {E(b0["author"])} est le plus long classique du catalogue Promet : {nb(d0["mots"])} mots, soit environ {duree(d0["lecture_min"])} de lecture, ou {round(d0["lecture_min"] / 30)} séances de 30 minutes.</p>\n'
                 + table_livres(p, plus_longs, [("Livre", lambda b, d: lien(p, b)), ("Auteur", lambda b, d: E(b["author"])), ("Mots", lambda b, d: f'{nb(d["mots"])}'), ("Lecture", lambda b, d: duree(d["lecture_min"])), ("Pages (équiv.)", lambda b, d: str(d["pages"]))])
                 + f'<section><h2>Méthode</h2><p>{M_MOTS}</p></section>\n')
-    etude("les-30-classiques-les-plus-longs", "Les 30 classiques les plus longs : combien d’heures pour les lire ?",
-          "Les 30 classiques les plus longs", "Les 30 plus longs classiques, mesurés mot par mot : Les Misérables, Germinal… et le temps qu’il faut pour les lire.", b_longs)
+    etude("les-30-classiques-les-plus-longs", f"Les {len(plus_longs)} classiques les plus longs : combien d’heures ?",
+          "Les 30 classiques les plus longs", court(f"Les {len(plus_longs)} plus longs classiques du catalogue, comptés mot par mot. Le premier, {plus_longs[0][0]['title']}, demande {duree(plus_longs[0][1]['lecture_min'])} de lecture.",
+                                                    f"Les {len(plus_longs)} plus longs classiques du catalogue, comptés mot par mot, avec le temps qu’il faut pour lire chacun.", n=155), b_longs)
     bac_ids = [316, 351, 630, 108, 455]
     bac_rows = [(byid[i], data[i]) for i in bac_ids if i in data]
     def b_bac(p):
@@ -212,8 +264,8 @@ def generate(books, data, pct, contenus, textes, cats, auths, cat_slug, auth_slu
                 + '<p class="note">Discours de la servitude volontaire : le volume Promet contient aussi une introduction, le Mémoire sur l’édit de janvier 1562 et une lettre de Montaigne ; le Discours seul compte environ 12 700 mots (≈ 55 min).</p>'
                 + f'<section><h2>Planning conseillé</h2><p>À raison de 30 minutes par jour, ces œuvres se lisent en {round(tot / 30)} jours. Commencées en janvier, elles sont terminées avant les vacances de printemps, ce qui laisse avril et mai pour les explications linéaires.</p></section>'
                 + f'<section><h2>Méthode</h2><p>{M_MOTS} Liste officielle : <a href="{p.rel("bac-francais-2027.html")}">œuvres du bac de français 2027</a>.</p></section>\n')
-    etude("temps-de-lecture-oeuvres-bac-francais-2027", "Combien de temps pour lire les œuvres du bac de français 2027 ?",
-          "Combien de temps pour lire les œuvres du bac 2027 ?", "Temps de lecture mesuré de chaque œuvre du bac de français 2027 disponible dans le domaine public, et planning de lecture.", b_bac)
+    etude("temps-de-lecture-oeuvres-bac-francais-2027", "Œuvres du bac de français 2027 : temps de lecture mesuré",
+          "Combien de temps pour lire les œuvres du bac 2027 ?", f"Le temps de lecture de {len(bac_rows)} œuvres du bac de français 2027, mesuré sur le texte, et un planning à 30 minutes par jour pour tout finir à temps.", b_bac)
     lisibles = sorted([x for x in fr if x[1]["mots"] > 5000 and x[0]["category"] not in ("Drame", "Comédie") and x[0]["id"] not in PIECES], key=lambda x: -x[1]["lisibilite"])
     def b_lisib(p):
         top, bas = lisibles[:20], lisibles[-20:][::-1]
@@ -222,13 +274,13 @@ def generate(books, data, pct, contenus, textes, cats, auths, cat_slug, auth_slu
                 + '<h2>Les 20 classiques les plus faciles à lire</h2>' + table_livres(p, top, cols)
                 + '<h2>Les 20 classiques les plus difficiles à lire</h2>' + table_livres(p, bas, cols)
                 + f'<section><h2>Méthode</h2><p>Indice de Kandel-Moles = 207 − 1,015 × (mots par phrase) − 73,6 × (syllabes par mot), borné entre 0 et 100. Syllabes estimées par groupes de voyelles avec e muet final. Corpus : {len(lisibles)} œuvres en français (traductions comprises) de plus de 5 000 mots, théâtre exclu (les répliques courtes faussent l’indice). L’indice mesure la difficulté de surface (phrases et mots longs), pas la difficulté des idées.</p></section>\n')
-    etude("classiques-les-plus-faciles-et-difficiles-a-lire", "Classiques les plus faciles et difficiles à lire (données)",
-          "Les classiques les plus faciles et les plus difficiles à lire", "Classement de lisibilité des classiques lus en français (indice Kandel-Moles calculé sur le texte intégral, théâtre exclu).", b_lisib)
+    etude("classiques-les-plus-faciles-et-difficiles-a-lire", "Les 20 classiques les plus faciles et les 20 plus difficiles",
+          "Les classiques les plus faciles et les plus difficiles à lire", f"Lisibilité de {len(lisibles)} classiques en français, mesurée sur le texte intégral : les 20 plus faciles, les 20 plus difficiles, et la méthode de calcul.", b_lisib)
     def idx_etudes(p):
         return '<p class="reponse">Nos études s’appuient sur le texte intégral des œuvres du catalogue, mesuré par nos scripts. Les chiffres sont libres de réutilisation (CC BY 4.0) avec un lien vers la page source.</p><ul class="puces">' + "".join(
             f'<li><a href="{s}.html">{E(h)}</a></li>' for s, h in etudes) + "</ul>\n"
-    simple_page("etudes/index.html", "Études de données sur les classiques | Éditions Promet",
-                "Chiffres inédits sur les classiques : longueur, temps de lecture, lisibilité, œuvres du bac.", "Études de données", idx_etudes, reg)
+    simple_page("etudes/index.html", f"Classiques en chiffres : {len(etudes)} études à réutiliser librement",
+                f"{len(etudes)} études sur les classiques, mesurées sur le texte intégral : longueur, temps de lecture, lisibilité, œuvres du bac. Chiffres réutilisables avec un lien.", "Études de données", idx_etudes, reg)
 
     # ---- Confiance ----
     def apropos(p):
@@ -241,7 +293,7 @@ def generate(books, data, pct, contenus, textes, cats, auths, cat_slug, auth_slu
                 f'Notre méthode de rédaction est détaillée dans la <a href="{p.rel("charte-editoriale.html")}">charte éditoriale</a>.</p></section>\n'
                 f'<section><h2>Nous contacter</h2><p>Par e-mail : editionspromet@protonmail.com, ou via le <a href="{p.rel("nous-contacter.html")}">formulaire de contact</a>. '
                 f'Informations légales : <a href="{p.rel("mentions-legales.html")}">mentions légales</a>.</p></section>\n')
-    simple_page("a-propos.html", "À propos des Éditions Promet : classiques numériques et livres audio",
+    simple_page("a-propos.html", f"À propos des Éditions Promet : {len(books)} classiques numériques",
                 "Qui sont les Éditions Promet : éditeur numérique de classiques du domaine public et de livres audio, basé à Auxerre.", "À propos des Éditions Promet", apropos, reg,
                 lds=[{"@context": "https://schema.org", "@type": "AboutPage", "url": SITE + "/a-propos.html", "mainEntity": {"@id": ORG_ID}}])
     def charte(p):
@@ -306,16 +358,19 @@ def ressources(books, reg):
               f'<li><a href="{p.rel("defi-lecture-2027.html")}">Le Défi lecture 2027</a>.</li></ul>'
               f'<p>Une question, un besoin pour votre classe ? Écrivez-nous via le <a href="{p.rel("nous-contacter.html")}">formulaire de contact</a>.</p></section>\n')
         return h
-    simple_page("ressources-enseignants.html", "Livres audio gratuits à intégrer : ressources pour profs et CDI",
-                f"{len(al)} livres audio de classiques, gratuits et sans publicité, à intégrer dans un ENT, un blog de classe ou le portail du CDI : copiez le code du lecteur.",
+    simple_page("ressources-enseignants.html", f"{len(al)} livres audio gratuits à intégrer : profs et CDI",
+                f"{len(al)} livres audio de classiques à écouter gratuitement et à intégrer dans un ENT, un blog de classe ou le portail du CDI : copiez le code du lecteur.",
                 "Ressources pour les enseignants et les CDI", body, reg)
 
 # ---------- sitemaps, robots, llms ----------
 GROUPES = [("livres", r"^livres/[^/]+\.html$"), ("fiches", r"^(livres|oeuvres)/[^/]+/.+\.html$"), ("oeuvres", r"^oeuvres/[^/]+\.html$"),
            ("methode", r"^(methode|citations)/"), ("listes-etudes", r"^(listes|etudes)/"), ("pages", r".*")]
-STATIC = ["index.html", "catalogue.html", "app.html", "defi-lecture-2027.html", "tarif.html", "faq.html", "mode-de-lecture.html", "obtenir-gratuitement.html",
+# Pages écrites à la main, publiques et indexables. Jamais ici : app.html (noindex) ni les pages utilitaires
+# (compte, cookies, desinscription, resilier, retractation, test-vitesse, utiliser-carte-cadeau).
+STATIC = ["index.html", "catalogue.html", "defi-lecture-2027.html", "tarif.html", "faq.html", "mode-de-lecture.html", "obtenir-gratuitement.html",
           "seulement-chez-nous.html", "relations.html", "presse.html", "telechargement.html", "devenir-auteur.html", "devenir-partenaire.html", "affiliation.html",
-          "mentions-legales.html", "conditions-utilisation.html", "confidentialite.html", "nous-contacter.html", "acheter-carte-cadeau.html"]
+          "mentions-legales.html", "conditions-utilisation.html", "confidentialite.html", "nous-contacter.html", "acheter-carte-cadeau.html",
+          "investir.html", "faire-un-don.html"]
 AI_BOTS = ["OAI-SearchBot", "ChatGPT-User", "GPTBot", "PerplexityBot", "Perplexity-User", "ClaudeBot", "Claude-User", "Claude-SearchBot",
            "Google-Extended", "Applebot", "Applebot-Extended", "Bingbot", "MistralAI-User", "DuckAssistBot", "Amazonbot", "meta-externalagent", "CCBot"]
 
@@ -326,21 +381,34 @@ def git_date(path):
         return d or TODAY
     except Exception: return TODAY
 
+def indexable(path):
+    """Faux si la page manque ou porte une balise robots noindex : elle n’a rien à faire dans un sitemap."""
+    full = os.path.join(ROOT, path)
+    if not os.path.exists(full): return False
+    tete = open(full, encoding="utf-8", errors="replace").read().split("</head>")[0]
+    return not any(re.search(r'name=["\'](robots|googlebot)["\']', m, re.I) and re.search(r"noindex", m, re.I) for m in re.findall(r"<meta\b[^>]*>", tete, re.I))
+
 def sitemaps_robots_llms(books, reg, lastmod):
+    from urllib.parse import quote
     entries = {g: [] for g, _ in GROUPES}
+    # couverture de chaque livre, pour Google Images : seulement si le fichier existe
+    couv = {f"livres/{b['slug']}.html": b["cover"] for b in books if b.get("cover") and os.path.exists(os.path.join(ROOT, "couverture", b["cover"]))}
     for path in reg:
         for g, rx in GROUPES:
             if re.search(rx, path): entries[g].append((path, lastmod.get(path, [None, TODAY])[1])); break
     for s in STATIC:
-        if os.path.exists(os.path.join(ROOT, s)): entries["pages"].append((s, git_date(s)))
+        if s not in reg and indexable(s): entries["pages"].append((s, git_date(s)))
     os.makedirs(os.path.join(ROOT, "sitemaps"), exist_ok=True)
     idx = ['<?xml version="1.0" encoding="UTF-8"?>', '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for g, lst in entries.items():
         if not lst: continue
-        x = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+        images = g == "livres" and any(path in couv for path, _ in lst)
+        x = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"'
+             + (' xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"' if images else "") + ">"]
         for path, d in sorted(lst):
             loc = SITE + "/" + ("" if path == "index.html" else path)
-            x.append(f"  <url><loc>{loc}</loc><lastmod>{d}</lastmod></url>")
+            img = f"<image:image><image:loc>{E(SITE + '/couverture/' + quote(couv[path]))}</image:loc></image:image>" if images and path in couv else ""
+            x.append(f"  <url><loc>{loc}</loc><lastmod>{d}</lastmod>{img}</url>")
         x.append("</urlset>")
         open(os.path.join(ROOT, "sitemaps", f"{g}.xml"), "w", encoding="utf-8").write("\n".join(x) + "\n")
         idx.append(f"  <sitemap><loc>{SITE}/sitemaps/{g}.xml</loc><lastmod>{max(d for _, d in lst)}</lastmod></sitemap>")
@@ -360,6 +428,7 @@ def sitemaps_robots_llms(books, reg, lastmod):
          "Méthode : fiches rédigées avec assistance IA à partir du texte original, citations contrôlées automatiquement. Voir la charte éditoriale.", "",
          "## Pages clés",
          f"- [Bac de français 2027 : les œuvres au programme]({SITE}/bac-francais-2027.html)",
+         *([f"- [Bac de français 2028 : les œuvres au programme]({SITE}/bac-francais-2028.html)"] if "bac-francais-2028.html" in reg else []),
          f"- [Tous les livres]({SITE}/livres/index.html)",
          f"- [Fiches de lecture]({SITE}/fiches-de-lecture.html)",
          f"- [Explications linéaires rédigées]({SITE}/explications-lineaires.html)",

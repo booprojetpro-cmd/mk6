@@ -6,7 +6,7 @@ Plan, objectifs et calcul à rebours : [PLAN.md](PLAN.md). Règles des agents : 
 ## Objectif
 1 000 €/mois venant de Google et des IA en juin 2027. Il faut environ 25 000 visites SEO par mois, soit environ 30 pages « tête » et 400 pages de longue traîne en top 5 (voir le calcul dans PLAN.md).
 
-## Où en est-on (dernière mise à jour : 29/12/2026)
+## Où en est-on (dernière mise à jour : 30/12/2026)
 
 | Vague | Commit | Contenu |
 |---|---|---|
@@ -23,10 +23,13 @@ Plan, objectifs et calcul à rebours : [PLAN.md](PLAN.md). Règles des agents : 
 | 3b | a8d0c349 | Cinq guides « quoi lire » (lectures cursives du bac 2027, temps de lecture avec calculateur, livres pour la seconde, classiques faciles, ordre des Zola) ; Germinal, Les Liaisons dangereuses ; 29 longueurs et 47 extraits corrigés |
 | 3c | f34de1e2 | 7 fiches complètes : Le Rouge et le Noir (224), Au Bonheur des Dames (307), Frankenstein (238), Les Hauts de Hurlevent (103), Apologie de Socrate (367), Dorian Gray (239), Le Tour du monde (166) ; 5 explications linéaires (Barbier, Figaro, Britannicus) ; listes « une soirée » et « moins de 100 pages » refaites ; vrai nombre de chapitres sur les pages livre ; faux noms (« Vous ») retirés des noms les plus cités |
 | Catalogue | 29/12/2026 | Livre 830 ajouté (Mein Kampf, document historique, édition en anglais avec avertissement) : 830 livres. Jamais suggéré sur les autres pages (`JAMAIS_PROPOSES` dans `outils/seo.py`) |
+| 4 | 50875a42 puis envoi suivant | Titres et descriptions de toutes les pages refaits pour le clic (pages livres : « lire en ligne, PDF, résumé » ou « fiche de lecture » ; sous-pages : œuvre, auteur, double intention) ; offre exacte partout (« premier livre offert » avec le compte gratuit, 2,99 € ensuite) ; réponse à « PDF » sur chaque page livre ; boutons vers la fiche du livre dans l'application (#livre-ID, plus d'écran de connexion) ; écoute gratuite mise en avant ; liens auteur, catégorie et livres proches sur les sous-pages ; page « livres gratuits » ; page bac 2028 ; 18 présentations d'auteurs ; 27 pages racine (canonical, robots, titres), page 404 ; couvertures dans le sitemap ; favicon-192.png et nom de site « Éditions Promet » ; fiches Le Banquet (366), Discours de la méthode (363), Les Précieuses ridicules (553) |
 
-Après la vague 3c : 2 213 pages générées, 2 233 URL dans les sitemaps, 51 œuvres avec fiche, 448 fichiers de contenu validés, 0 erreur, 1 avertissement (doublon Richesse des nations).
+Après la vague 4 : 2 252 pages générées, 54 œuvres avec fiche, 0 erreur, 0 avertissement.
+Avant la vague 4 (vague 3c) : 2 213 pages générées, 2 233 URL dans les sitemaps, 51 œuvres avec fiche, 448 fichiers de contenu validés, 0 erreur, 1 avertissement (doublon Richesse des nations).
 
 ### À faire ensuite (œuvres)
+Six fiches écrites le 30/12/2026 attendent leur contrôle indépendant avant publication (Lorenzaccio 182, Carmen 101, La Mare au diable 449, Les Droits de la femme 318, Micromégas 359, Le Chef-d'œuvre inconnu 418) : fichiers et carnets dans le cache, dossier `fiches-a-controler/`. Les remettre dans `seo/contenu/oeuvres/`, lancer `verifier_contenu.py`, faire relire par un agent contre le texte, puis générer. Une saison en enfer (646) reste à écrire.
 Dans l'ordre : Les Misérables (222, par tranches), puis le niveau A de `seo/mots-cles.csv`. Manon Lescaut (96) : source OCR inutilisable, reprendre le texte sur Wikisource avant d'écrire.
 Ne pas écrire de fiche sur un livre de la liste `SANS_CHIFFRES` (`outils/donnees.py`) avant d'avoir contrôlé son fichier.
 
@@ -49,6 +52,11 @@ Clone de travail : `~/Desktop/Promet/App/mk6-seo` (sparse, sans audio/ ; faire `
 6. Niveaux B puis C.
 
 ## Leçons apprises (à respecter)
+- Les sous-pages et les pages livres sont regénérées par des gabarits : ne jamais écrire une promesse commerciale qui n'est pas dans l'application. Offre exacte au 30/12/2026 : compte gratuit = 1 ticket par mois (un livre au choix, gardé pour toujours, PDF compris) ; 2,99 € le livre ; 40 livres audio en écoute libre sur leur page ; 5 livres gratuits.
+- Le type Product (prix lisible par Google) n'est posé que sur les pages livres de niveau A (`PRODUITS` dans `outils/seo.py`) : regarder le rapport « Extraits de produits » de la Search Console avant de l'étendre.
+- Pages hors index : livre 37 et pages auteur de deux livres sans présentation (`SANS_INDEX`, `MAIGRES`). Une présentation dans `auteurs.json` les remet dans l'index.
+- Les nombres de livres cités dans les pages racine écrites à la main suivent le catalogue (`maj_compteurs`, `seo/compteurs.json`).
+- Page bac 2028 : liste relue sur le site de l'académie de Lille, le Bulletin officiel n° 41 du 29/10/2026 n'a pas pu être ouvert. À confronter au BO.
 - Toujours relire les numéros de vers : la page numérote comme les éditions (dédicaces, sous-titres en capitales et chiffres romains exclus ; au théâtre, les noms des personnages exclus).
 - Les textes Wikisource contiennent des scories (renvois vers d'autres fables, clés de tri, numéros collés au titre) : `recueil_wikisource.py --nettoyer <recueil>`.
 - Les poèmes dont le titre est le premier vers (« … ») : le vers doit rester dans le texte.
@@ -85,6 +93,9 @@ Clone de travail : `~/Desktop/Promet/App/mk6-seo` (sparse, sans audio/ ; faire `
 - Septembre : rentrée, ressources pour les profs et les CDI.
 
 ## Décisions en attente d'Oscar (ne pas faire sans son accord)
+- Search Console : demander l'indexation de l'accueil (logo), ouvrir Bing Webmaster Tools.
+- Écran d'inscription de l'application pour un visiteur venu de Google (mode création de compte, livre nommé).
+- Synopsis du livre 428 dans app.html : « Cent quinze règles » alors que l'édition contient 78 maximes.
 - Stocker ebook/ et audio/ sur Cloudflare R2 : le site fait 5,0 Go (mesuré le 29/12/2026) pour une limite GitHub Pages de 1 Go ; cela touche au DNS. Plan prêt, remis à Oscar.
 - Ajouter un champ `seo` dans firestore.rules pour compter les visites `?src=seo`.
 - Capture d'e-mails (rien n'existe aujourd'hui).

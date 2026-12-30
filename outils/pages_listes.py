@@ -118,8 +118,8 @@ def cursives(byid, data, reg):
               'nous préférons ne rien conseiller au hasard. La liste complète est sur la page <a href="' + p.rel("bac-francais-2027.html") + '">bac de français 2027</a>.</p></section>\n')
         h += fh + f'<section><h2>Comment nous avons choisi</h2><p>« Éduscol le propose » : la ressource officielle indique ce livre, ou son auteur, en lecture cursive. « Cité par Éduscol » : la ressource parle du livre, sans le proposer comme lecture cursive. « Idée de Promet » : c’est notre proposition. {MESURE}</p></section>\n'
         return h + sources([EDU[x] for x in ("prog", "pot", "raquin", "badine", "ment", "boet", "font", "rimb")])
-    page("lectures-cursives-bac-francais-2027", "Lecture cursive bac français 2027 : que lire avec chaque œuvre",
-         "Pour chaque œuvre du bac de français 2027 : des lectures cursives avec leur durée, leur difficulté, leur siècle et le lien avec le parcours.",
+    page("lectures-cursives-bac-francais-2027", PS.court(f"Lectures cursives bac 2027 : {len(livres)} livres classés par œuvre", f"Lectures cursives bac 2027 : {len(livres)} livres par œuvre"),
+         f"Pour {len(CURSIVES)} œuvres du bac de français 2027, {len(livres)} lectures cursives avec leur durée, leur difficulté, leur siècle et le lien avec le parcours.",
          "Lectures cursives pour le bac de français 2027", corps, reg, [byid[i] for i in livres], [
         ("C’est quoi, une lecture cursive ?", "C’est un livre que vous lisez seul, en entier, à votre rythme, en plus des œuvres expliquées en classe. Il prolonge l’œuvre au programme : même thème, même genre ou même question, mais un autre regard."),
         ("Combien de lectures cursives faut-il en première ?", "Au moins quatre dans l’année, une par objet d’étude : poésie, littérature d’idées, roman et récit, théâtre. Ce nombre est fixé par le programme national. Votre professeur peut en demander davantage."),
@@ -202,7 +202,7 @@ def seconde(byid, data, reg):
               '<p>Ces listes contiennent aussi des livres récents, que nous n’avons pas parce qu’ils sont protégés par le droit d’auteur. Ouvrez-les : elles sont plus variées que ce tableau.</p></section>\n')
         return h + fh + f"<section><h2>Nos mesures</h2><p>{MESURE}</p></section>\n" + sources(list(LYCEES.values()) + [
             ("Programme de français de seconde (Bulletin officiel), texte repris par le SNES", "https://www.snes.edu/IMG/pdf/francais_annexe-1_2e_bo-annote.pdf")])
-    page("livres-a-lire-en-seconde", "Livres à lire en seconde : romans et théâtre, durée, niveau",
+    page("livres-a-lire-en-seconde", PS.court(f"{len(L)} livres à lire en seconde, avec durée et difficulté", f"{len(L)} livres à lire en seconde"),
          f"{len(L)} classiques à lire en seconde, relevés dans six listes ouvertes et citées, avec leur temps de lecture mesuré et leur difficulté.",
          "Livres à lire en seconde", corps, reg, [byid[x[0]] for x in L], [
         ("Y a-t-il des livres obligatoires en seconde ?", "Aucun titre n’est imposé au niveau national. Le programme fixe des genres et des périodes, et le professeur choisit les œuvres. En première, au contraire, les œuvres étudiées viennent d’une liste nationale."),
@@ -245,7 +245,7 @@ def faciles(byid, data, reg):
         h += fh + (f'<section><h2>Comment nous avons choisi</h2><p>Nous sommes partis de nos mesures : récits en prose, moins de 80 000 mots, 18 mots par phrase au plus, lisibilité d’au moins 77 sur 100. Puis nous avons retiré les textes que la formule juge faciles à tort, comme les poèmes en prose de Rimbaud. {MESURE}</p>'
                    f'<p>Le classement complet, du plus facile au plus difficile, est dans <a href="{p.rel("etudes/classiques-les-plus-faciles-et-difficiles-a-lire.html")}">notre étude sur la difficulté des classiques</a>.</p></section>\n')
         return h
-    page("classiques-faciles-a-lire", f"{len(L)} classiques faciles à lire, avec durée et premières lignes",
+    page("classiques-faciles-a-lire", PS.court(f"{len(L)} classiques faciles à lire, avec durée et premières lignes", f"{len(L)} classiques faciles à lire, avec leur durée"),
          f"{len(L)} romans et récits classiques faciles à lire, choisis sur des mesures : durée, longueur des phrases, lisibilité. Avec un avis franc sur chacun.",
          "Classiques faciles à lire", corps, reg, [byid[x[0]] for x in L], [
         ("Quel classique lire quand on n’aime pas lire ?", f"Un livre court, avec une question qui vous tient. Pierre et Jean pose la sienne dès les premières pages et se lit en {duree(data[305]['lecture_min'])}. Poil de Carotte se lit par petites scènes, sans obligation de tout suivre."),
@@ -302,8 +302,8 @@ def zola(byid, data, reg):
             ("Ernest Vizetelly, Émile Zola, Novelist and Reformer (1904), Projet Gutenberg : liste des romans dans l’ordre de lecture", "https://www.gutenberg.org/ebooks/57546"),
             ("Wikipédia, Les Rougon-Macquart : dates, ordre de parution, ordre de lecture, romans qui se suivent", "https://fr.wikipedia.org/wiki/Les_Rougon-Macquart")])
     ids = [108] + [i for *_, i, _ in ZOLA if i]
-    page("quel-zola-lire-en-premier", "Quel Zola lire en premier ? L’ordre des Rougon-Macquart",
-         "Trois romans pour commencer Zola selon votre temps, puis l’ordre de lecture et l’ordre de parution des 20 Rougon-Macquart, avec durée et sujet.",
+    page("quel-zola-lire-en-premier", f"Quel Zola lire en premier ? L’ordre des {len(ZOLA)} Rougon-Macquart",
+         f"Trois romans pour commencer Zola selon votre temps, puis l’ordre de lecture et l’ordre de parution des {len(ZOLA)} Rougon-Macquart, avec durée et sujet.",
          "Quel Zola lire en premier ?", corps, reg, [byid[i] for i in ids], [
         ("Faut-il lire les Rougon-Macquart dans l’ordre ?", "Non. Chaque roman raconte une histoire complète. L’ordre aide surtout à suivre la famille d’un livre à l’autre. Si vous n’en lisez qu’un ou deux, choisissez le sujet qui vous attire."),
         ("Quel est le livre le plus court de Zola ?", f"Parmi les romans que nous avons mesurés, Le Rêve ({pd(632)}) et Thérèse Raquin ({pd(108)}). Zola a aussi écrit des nouvelles et des contes, plus courts encore."),

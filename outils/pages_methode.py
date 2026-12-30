@@ -45,6 +45,33 @@ def nav_methode(p, G, courant=None):
 
 def carte_titre(b): return E(b["title"])
 
+# Descriptions des guides ramenées à 155 caractères au plus, en phrases entières (celles de guides.json étaient coupées par Google).
+DESC_GUIDES = {
+    "point-de-vue-narrateur": "Point de vue interne, externe ou omniscient : définitions, tableau, exemples de Balzac et de Flaubert, et une méthode pour reconnaître la focalisation.",
+    "types-de-discours": "Discours direct, indirect et indirect libre : définitions, tableau des différences, règles de transformation, exemples de La Fontaine et de Flaubert.",
+    "vocabulaire-du-theatre": "Le vocabulaire du théâtre pour le bac : didascalie, aparté, tirade, monologue, stichomythie, quiproquo. Avec des exemples de Molière et de Corneille.",
+    "schema-narratif": "Le schéma narratif en 5 étapes, de la situation initiale à la situation finale, avec un exemple sur Cendrillon. Et le schéma actantiel, pour comparer.",
+}
+
+def desc_figure(f):
+    """Définition en phrases entières, 155 caractères au plus, suivie du nombre d’exemples quand il reste de la place."""
+    d, n = re.sub(r"\s+", " ", f["definition"]).strip(), len(f["exemples"])
+    fin = f" {n} exemples expliqués." if n > 1 else " Un exemple expliqué."
+    if len(d) > 155:
+        m = re.match(r".+?[.!?](?=\s)", d)
+        if m and len(m[0]) <= 155: d = m[0]
+        else:   # aucune phrase entière ne tient : on annonce le contenu de la page plutôt que de couper la définition
+            sing = f["nom"][0].lower() + f["nom"][1:]
+            tete = f"{f['nom']} : définition" if " et " in sing or "," in sing else f"Qu’est-ce qu’{f['article']} {sing} ? Définition"
+            return f"{tete}, {n} exemples expliqués, effet produit et confusions à éviter." if n > 1 else f"{tete}, exemple expliqué, effet produit et confusions à éviter."
+    if not d.endswith(("…", ".", "!", "?")): d += "."
+    return d + fin if len(d) + len(fin) <= 155 and not d.endswith("…") else d
+
+def titre_figure(f):
+    nom, n = f["nom"], len(f["exemples"])
+    ex = f"{n} exemples expliqués" if n > 1 else "un exemple expliqué"
+    return PS.court(f"{nom} : définition et {ex}", f"{nom} : définition et {n} exemples" if n > 1 else f"{nom} : définition et exemple", f"{nom} : définition et exemples", f"{nom} : définition")
+
 def generate(books, data, contenus, textes, reg):
     G, F = charge("guides.json"), charge("figures.json")
     byid = {b["id"]: b for b in books}
@@ -59,7 +86,8 @@ def generate(books, data, contenus, textes, reg):
             corps = re.sub(r"<section>", lambda m: f'<section id="s{next(k)}">', corps)
             return h + toc + corps + fh + PC.sources_html(g.get("sources"), "Règles d’examen, dates et définitions vérifiées dans :") + nav_methode(p, G, f"methode/{g['slug']}.html")
         u = f"{SITE}/methode/{g['slug']}.html"
-        PS.simple_page(f"methode/{g['slug']}.html", g["title"], g["description"], g["h1"], body, reg, MID, [cours_ld(g["h1"], g["description"], u), fl])
+        gd = DESC_GUIDES.get(g["slug"], g["description"])
+        PS.simple_page(f"methode/{g['slug']}.html", g["title"], gd, g["h1"], body, reg, MID, [cours_ld(g["h1"], gd, u), fl])
     # ---------- figures de style ----------
     titres = {(str(k), x["slug"]): x["titre"] for k, v in textes.items() for x in v}
     def ref(p, x):
@@ -81,10 +109,10 @@ def generate(books, data, contenus, textes, reg):
     for k, f in enumerate(F):
         nom, sing = f["nom"], f["nom"][0].lower() + f["nom"][1:]
         plur = " et " in sing or "," in sing
-        t1 = f"{nom} : définition et exemples" if len(nom) > 28 else f"{nom} : définition, exemples et effet"
+        t1 = titre_figure(f)
         art = "" if plur else ("L’" if slugify(sing)[0] in "aeiouy" else ("La " if f["article"] == "une" else "Le "))
         h2def = f"Définition : {sing}" if plur else f"Qu’est-ce qu’{f['article']} {sing} ?"
-        desc = trunc(f["definition"], 105).rstrip("…. ") + f". {len(f['exemples'])} exemples expliqués." if len(f["definition"]) <= 105 else trunc(f["definition"], 155)
+        desc = desc_figure(f)
         fh, fl = faq_html(f["faq"])
         dt = {"@context": "https://schema.org", "@type": "DefinedTerm", "name": nom, "description": f["definition"], "inDefinedTermSet": SITE + "/methode/figures-de-style.html"}
         def body(p, f=f, k=k, sing=sing, art=art, plur=plur, h2def=h2def, fh=fh):
@@ -121,8 +149,8 @@ def generate(books, data, contenus, textes, reg):
             h += ('<section><h2>Comment les utiliser dans une copie ?</h2><p>Nommer une figure ne suffit pas. Citez les mots exacts, donnez le nom du procédé, puis expliquez ce qu’il change pour le lecteur. '
                   'Si vous oubliez le nom, décrivez le procédé : une bonne interprétation sans étiquette vaut mieux qu’une étiquette sans interprétation.</p></section>\n')
             return h + fh + nav_methode(p, G, "methode/figures-de-style.html")
-        d = f"{len(F)} figures de style à connaître pour le bac : définition, exemple tiré d’un vrai texte et effet. Classées par famille, avec une page détaillée pour chacune."
-        PS.simple_page("methode/figures-de-style.html", "Figures de style : liste, définitions et exemples", d, "Figures de style : la liste avec exemples", body, reg, MID,
+        d = f"{len(F)} figures de style à connaître pour le bac, classées par famille : définition, exemple tiré d’un vrai texte, effet produit. Une page détaillée par figure."
+        PS.simple_page("methode/figures-de-style.html", f"Figures de style : {len(F)} définitions avec exemples expliqués", d, "Figures de style : la liste avec exemples", body, reg, MID,
                        [cours_ld("Figures de style : la liste avec exemples", d, SITE + "/methode/figures-de-style.html"), fl,
                         {"@context": "https://schema.org", "@type": "DefinedTermSet", "name": "Figures de style", "url": SITE + "/methode/figures-de-style.html", "hasDefinedTerm": [
                             {"@type": "DefinedTerm", "name": f["nom"], "description": f["definition"], "url": f"{SITE}/methode/figures-de-style/{f['slug']}.html"} for f in F]}])
@@ -130,9 +158,9 @@ def generate(books, data, contenus, textes, reg):
             h = '<p class="reponse">Les méthodes du bac de français, expliquées avec des exemples rédigés : explication linéaire, commentaire, dissertation, oral, grammaire. Et les outils d’analyse : figures de style, versification, registres, mouvements.</p>\n<div class="defile"><table class="faits mots"><tr><th scope="col">Guide</th><th scope="col">Ce que vous y trouvez</th></tr>'
             h += f'<tr><td><a href="figures-de-style.html"><strong>Figures de style</strong></a></td><td>{len(F)} figures avec définition, exemples expliqués et confusions à éviter.</td></tr>'
             h += "".join(f'<tr><td><a href="{g["slug"]}.html"><strong>{E(g["court"])}</strong></a></td><td>{E(g["description"])}</td></tr>' for g in G) + "</table></div>\n"
-            h += f'<p class="liens"><a href="{p.rel("explications-lineaires.html")}">Explications linéaires rédigées</a> <a href="{p.rel("fiches-de-lecture.html")}">Fiches de lecture</a> <a href="{p.rel("quiz-litterature.html")}">Quiz de littérature</a> <a href="{p.rel("bac-francais-2027.html")}">Bac de français 2027</a></p>\n'
+            h += f'<p class="liens"><a href="{p.rel("explications-lineaires.html")}">Explications linéaires rédigées</a> <a href="{p.rel("fiches-de-lecture.html")}">Fiches de lecture</a> <a href="{p.rel("quiz-litterature.html")}">Quiz de littérature</a> <a href="{p.rel("bac-francais-2027.html")}">Bac de français 2027</a>' + (f' <a href="{p.rel("bac-francais-2028.html")}">Bac de français 2028</a>' if "bac-francais-2028.html" in reg else "") + '</p>\n'
             return h
-        PS.simple_page("methode/index.html", "Méthode du bac de français : tous les guides", "Explication linéaire, commentaire, dissertation, oral, grammaire, figures de style, versification : les méthodes du bac de français avec des exemples rédigés.",
+        PS.simple_page("methode/index.html", f"Méthode du bac de français : {len(G) + 1} guides avec exemples", f"{len(G) + 1} guides pour le bac de français : explication linéaire, commentaire, dissertation, oral, grammaire, figures de style. Avec des exemples rédigés.",
                        "Méthode : réussir le bac de français", body, reg)
     # ---------- carrefours ----------
     HC = []
@@ -153,7 +181,7 @@ def generate(books, data, contenus, textes, reg):
         h += f'<section><h2>Poèmes et fables expliqués</h2><p>{nb(nt)} textes courts ont aussi leur fiche, avec le texte intégral, l’explication et les procédés : <a href="{p.rel("livres/" + byid[203]["slug"] + ".html")}">Fables de La Fontaine</a>, <a href="{p.rel("livres/" + byid[226]["slug"] + ".html")}">Les Fleurs du mal</a>, <a href="{p.rel("oeuvres/cahier-de-douai-rimbaud.html")}">Cahier de Douai</a>.</p></section>\n'
         h += f'<section><h2>Faire sa propre fiche</h2><p>Notre <a href="{p.rel("methode/fiche-de-lecture.html")}">méthode de la fiche de lecture</a> donne un modèle en sept rubriques, à recopier.</p></section>\n'
         return h
-    PS.simple_page("fiches-de-lecture.html", f"Fiches de lecture gratuites : {len(O)} œuvres résumées", f"{len(O)} fiches de lecture gratuites : résumé, personnages, analyse, citations et quiz sur Candide, Le Cid, Phèdre, Thérèse Raquin et d’autres classiques.",
+    PS.simple_page("fiches-de-lecture.html", f"{len(O)} fiches de lecture gratuites : résumé, analyse, quiz", f"{len(O)} fiches de lecture gratuites : résumé, personnages, analyse, citations et quiz sur Candide, Le Cid, Phèdre, Thérèse Raquin et d’autres classiques.",
                    "Fiches de lecture gratuites", body, reg)
     EX = [(b, c, base) for b, c, base in O if c.get("explications")]
     nex = sum(len(c["explications"]) for _, c, _ in EX)
@@ -162,7 +190,7 @@ def generate(books, data, contenus, textes, reg):
         for b, c, base in EX:
             h += f'<section><h2>{E(b["title"])}</h2><p class="note">{E(b["author"])}</p><ul class="puces">' + "".join(f'<li><a href="{p.rel(f"{base}/{b["slug"]}/explication-lineaire-{x["slug"]}.html")}">{E(x["titre"])}</a></li>' for x in c["explications"]) + "</ul></section>\n"
         return h
-    PS.simple_page("explications-lineaires.html", f"{nex} explications linéaires rédigées pour le bac", f"{nex} explications linéaires gratuites pour l’oral du bac de français, avec texte numéroté, mouvements, grammaire et ouverture : Phèdre, Candide, Le Cid…",
+    PS.simple_page("explications-lineaires.html", f"{nex} explications linéaires rédigées pour l’oral du bac", f"{nex} explications linéaires gratuites pour l’oral du bac : texte numéroté, mouvements, question de grammaire corrigée et ouverture. Classées par œuvre.",
                    "Explications linéaires pour le bac", body, reg)
     QZ = [(b, c, base) for b, c, base in O if c.get("quiz")]
     nq = sum(len(c["quiz"]) for _, c, _ in QZ)
@@ -174,7 +202,7 @@ def generate(books, data, contenus, textes, reg):
             x = c["quiz"][0]
             h += f'<details class="integrer"><summary>{E(b["title"])} : {E(x["q"])}</summary><p><strong>{E(x["choix"][x["bonne"]])}</strong>. {PC.inline(x["explication"])}</p></details>'
         return h + "</section>\n"
-    PS.simple_page("quiz-litterature.html", f"Quiz littérature : {nq} questions sur les classiques", f"{len(QZ)} quiz gratuits sur les classiques de la littérature française, {nq} questions corrigées et expliquées : Molière, Racine, Voltaire, Zola, Maupassant…",
+    PS.simple_page("quiz-litterature.html", PS.court(f"Quiz littérature : {nb(nq)} questions corrigées, {len(QZ)} classiques", f"Quiz littérature : {nb(nq)} questions corrigées"), f"{len(QZ)} quiz gratuits sur les classiques, soit {nb(nq)} questions corrigées et expliquées à partir du texte : Molière, Racine, Voltaire, Zola, Maupassant.",
                    "Quiz de littérature", body, reg)
     # ---------- morales des fables ----------
     fab, bf = [x for x in textes.get(203, []) if x.get("morale")], byid[203]
@@ -192,7 +220,7 @@ def generate(books, data, contenus, textes, reg):
             h += f'<section id="celebres"><h2>Les morales les plus célèbres</h2>{tab([ps[s] for s in CEL if s in ps])}</section>\n'
             for s, l in liv.items(): h += f'<section id="{slugify(s)}"><h2>{E(s)}</h2>{tab(l)}</section>\n'
             return h
-        PS.simple_page("listes/morales-des-fables-de-la-fontaine.html", f"Morales des Fables de La Fontaine : la liste ({len(fab)})", f"La morale de {len(fab)} fables de La Fontaine, livre par livre : Le Corbeau et le Renard, La Cigale et la Fourmi, Le Lièvre et la Tortue… Avec texte et explication.",
+        PS.simple_page("listes/morales-des-fables-de-la-fontaine.html", f"{len(fab)} morales des Fables de La Fontaine, livre par livre", f"La morale de {len(fab)} fables de La Fontaine, livre par livre : Le Corbeau et le Renard, La Cigale et la Fourmi… Avec le texte et l’explication de chaque fable.",
                        "Morales des Fables de La Fontaine", body, reg, ML)
     # ---------- poèmes courts ----------
     P = []
@@ -203,16 +231,19 @@ def generate(books, data, contenus, textes, reg):
             n = sum(1 for l in x["texte"].split("\n") if l.strip() and not re.fullmatch(r"\s*([IVXL]+\.?|[.…\s]+|\*+|.{0,12}\d{4}\.?)\s*", l))
             P.append((n, x, b, base))
     if P:
+        SEL = [(t, sorted([z for z in P if (z[2]["id"] or z[2]["slug"]) == k and z[0] >= 6 and z[1].get("ordre", 0) > 0 and not re.search(r"épilogue|avertissement|préface", z[1]["titre"], re.I)], key=lambda z: z[0])[:m])
+               for t, k, m in (("Les fables les plus courtes de La Fontaine", 203, 25), ("Les poèmes les plus courts de Baudelaire", 226, 25), ("Les poèmes les plus courts de Rimbaud", "cahier-de-douai-rimbaud", 12))]
+        npo = sum(len(l) for _, l in SEL)
         def body(p):
             h = '<p class="reponse">Pour apprendre un poème facilement, choisissez un texte de 8 à 16 vers. Voici les poèmes et fables les plus courts de La Fontaine, Baudelaire et Rimbaud, classés par nombre de vers, avec le texte intégral et une explication pour chacun.</p>\n'
-            for t, k, m in (("Les fables les plus courtes de La Fontaine", 203, 25), ("Les poèmes les plus courts de Baudelaire", 226, 25), ("Les poèmes les plus courts de Rimbaud", "cahier-de-douai-rimbaud", 12)):
-                l = sorted([z for z in P if (z[2]["id"] or z[2]["slug"]) == k and z[0] >= 6 and z[1].get("ordre", 0) > 0 and not re.search(r"épilogue|avertissement|préface", z[1]["titre"], re.I)], key=lambda z: z[0])[:m]
+            for t, l in SEL:
                 h += f'<section><h2>{E(t)}</h2><div class="defile"><table class="faits mots"><tr><th scope="col">Titre</th><th scope="col">Vers</th><th scope="col">De quoi parle le texte ?</th></tr>' + "".join(
                     f'<tr><td><a href="{p.rel(f"{base}/{b["slug"]}/{x["slug"]}.html")}">{E(x["titre"])}</a></td><td>{n}</td><td>{PC.inline(trunc(x["reponse_directe"], 170)) if "«" not in trunc(x["reponse_directe"], 170) else E(trunc(x["reponse_directe"], 170))}</td></tr>' for n, x, b, base in l) + "</table></div></section>\n"
             h += ('<section><h2>Comment apprendre un poème par cœur ?</h2><ol><li>Lisez-le trois fois à voix haute et cherchez les mots inconnus.</li><li>Apprenez deux vers, puis les deux suivants, puis les quatre ensemble.</li>'
                   '<li>Accrochez une image à chaque strophe : elle servira de repère.</li><li>Récitez le soir, puis le lendemain matin sans relire.</li><li>Copiez-le de mémoire : les trous montrent ce qu’il reste à revoir.</li></ol></section>\n')
             return h
-        PS.simple_page("listes/poemes-courts-a-apprendre.html", "Poèmes courts à apprendre par cœur : texte et explication", "Les poèmes et fables les plus courts de La Fontaine, Baudelaire et Rimbaud, classés par nombre de vers, avec texte intégral, explication et méthode pour apprendre.",
+        PS.simple_page("listes/poemes-courts-a-apprendre.html", PS.court(f"{npo} poèmes courts à apprendre par cœur, avec explication", f"{npo} poèmes courts à apprendre par cœur"),
+                       f"{npo} poèmes et fables courts de La Fontaine, Baudelaire et Rimbaud, classés par nombre de vers. Texte intégral, explication et méthode pour apprendre.",
                        "Poèmes courts à apprendre par cœur", body, reg, ML)
 
     # ---------- citations par thème ----------
@@ -257,7 +288,8 @@ def generate(books, data, contenus, textes, reg):
             h += '<nav class="sous" aria-label="Autres thèmes"><h2>Citations par thème</h2><ul>' + "".join(f'<li><a href="{y["slug"]}.html"' + (' aria-current="page"' if y is t else "") + f'>{E(maj(y["nom"]))}</a></li>' for y, _ in tous) + "</ul></nav>\n"
             return h
         path = f"citations/{t['slug']}.html"
-        PS.simple_page(path, re.sub(r"\b\d+ phrases", f"{n} phrases", t["titre"]), t["description"], f"Citations sur {t['nom']}", body, reg, MC, [cours_ld(f"Citations sur {t['nom']}", t["description"], f"{SITE}/{path}"), fl])
+        tt = PS.court(f"Citations sur {t['nom']} : {n} phrases vérifiées et expliquées", f"Citations sur {t['nom']} : {n} phrases vérifiées", f"{n} citations sur {t['nom']}, vérifiées", f"{n} citations sur {t['nom']}")
+        PS.simple_page(path, tt, t["description"], f"Citations sur {t['nom']}", body, reg, MC, [cours_ld(f"Citations sur {t['nom']}", t["description"], f"{SITE}/{path}"), fl])
     if TH:
         def body(p):
             h = '<p class="reponse">Des citations classées par thème, recopiées depuis le texte des œuvres et jamais de seconde main. Chacune est donnée avec son auteur, son passage et son sens.</p>\n<div class="defile"><table class="faits mots"><tr><th scope="col">Thème</th><th scope="col">Citations</th><th scope="col">Exemple</th></tr>'
@@ -266,4 +298,5 @@ def generate(books, data, contenus, textes, reg):
                 h += f'<tr><td><a href="{t["slug"]}.html"><strong>{E(maj(t["nom"]))}</strong></a></td><td>{compte(t, r)}</td><td>« {E(q_["texte"])} » ({E(b["author"])})</td></tr>'
             h += '</table></div>\n<section><h2>Citations par œuvre</h2><ul class="puces">' + "".join(f'<li><a href="{p.rel(f"{base}/{b["slug"]}/citations.html")}">{E(b["title"])}</a>, {E(b["author"])} ({len(c["citations"])} citations)</li>' for b, c, base in O if c.get("citations")) + "</ul></section>\n"
             return h
-        PS.simple_page("citations/index.html", "Citations littéraires par thème et par œuvre", "Citations sur l’amour, la liberté, la mort, l’argent, le courage… tirées des classiques, vérifiées dans le texte et expliquées, par thème et par œuvre.", "Citations littéraires", body, reg)
+        noc = sum(1 for b, c, base in O if c.get("citations"))
+        PS.simple_page("citations/index.html", f"Citations littéraires vérifiées : {len(tous)} thèmes, {noc} œuvres", f"Citations sur l’amour, la liberté, la mort, l’argent, le courage : {len(tous)} thèmes et {noc} œuvres. Chaque phrase est vérifiée dans le texte, puis expliquée.", "Citations littéraires", body, reg)
