@@ -55,6 +55,9 @@ main.fin{max-width:820px}
 .bande{display:flex;align-items:center;gap:28px;padding:24px 30px;background:var(--p);color:var(--pt)}
 .bande>div{flex:1;min-width:0}.bande strong{display:block;font-size:19px;font-weight:700;line-height:1.25;letter-spacing:-.015em}
 .bande span{display:block;margin-top:4px;color:var(--pm);font-size:15px;line-height:1.45}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}.duo+*{margin-top:14px}.duo .bande{margin-top:0;gap:18px}.duo .bande .bt{min-width:112px}
+@media(max-width:1000px){.duo .bande{flex-wrap:wrap}.duo .bande>div{flex-basis:60%}.duo .bande .bt{width:100%}}
+@media(max-width:700px){.duo{grid-template-columns:1fr;gap:10px;margin-top:10px}.duo+*{margin-top:10px}}
 .bande>b{font-size:30px;font-weight:680;letter-spacing:-.04em;white-space:nowrap}.bande .bt{min-width:180px;flex:none}
 
 /* Questions : un bloc par question, la réponse s'ouvre dessous. */
