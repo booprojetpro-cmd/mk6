@@ -283,19 +283,7 @@ def generate(books, data, pct, contenus, textes, cats, auths, cat_slug, auth_slu
                 f"{len(etudes)} études sur les classiques, mesurées sur le texte intégral : longueur, temps de lecture, lisibilité, œuvres du bac. Chiffres réutilisables avec un lien.", "Études de données", idx_etudes, reg)
 
     # ---- Confiance ----
-    def apropos(p):
-        return ('<p class="reponse">Éditions Promet publie des classiques du domaine public en édition numérique et en livre audio, '
-                f'à lire et écouter dans l’application PROMET. Le catalogue compte {len(books)} œuvres.</p>\n'
-                '<section><h2>Qui sommes-nous ?</h2><p>Éditions Promet est un service édité par Oscar Sander, entrepreneur individuel (AERIX), installé à Auxerre (Yonne). '
-                'Nous mettons en page des textes du domaine public, souvent à partir des transcriptions relues de Wikisource, réalisons les couvertures et produisons des livres audio.</p></section>\n'
-                '<section><h2>Ce que nous publions sur ce site</h2><p>Pour chaque œuvre, une fiche gratuite : données mesurées sur le texte intégral (nombre de mots, temps de lecture, lisibilité), '
-                'et pour les œuvres les plus étudiées, des résumés, analyses, citations vérifiées et fiches pour le bac. '
-                f'Notre méthode de rédaction est détaillée dans la <a href="{p.rel("charte-editoriale.html")}">charte éditoriale</a>.</p></section>\n'
-                f'<section><h2>Nous contacter</h2><p>Par e-mail : editionspromet@protonmail.com, ou via le <a href="{p.rel("nous-contacter.html")}">formulaire de contact</a>. '
-                f'Informations légales : <a href="{p.rel("mentions-legales.html")}">mentions légales</a>.</p></section>\n')
-    simple_page("a-propos.html", f"À propos des Éditions Promet : {len(books)} classiques numériques",
-                "Qui sont les Éditions Promet : éditeur numérique de classiques du domaine public et de livres audio, basé à Auxerre.", "À propos des Éditions Promet", apropos, reg,
-                lds=[{"@context": "https://schema.org", "@type": "AboutPage", "url": SITE + "/a-propos.html", "mainEntity": {"@id": ORG_ID}}])
+    # a-propos.html n’est plus fabriquée ici : elle a le style « tableau en fond » des pages secondaires.
     def charte(p):
         return ('<p class="reponse">Nos fiches sont rédigées avec l’aide d’outils d’intelligence artificielle, à partir du texte original de chaque œuvre, '
                 'puis contrôlées automatiquement et relues. Aucune citation n’est publiée si elle ne figure pas mot pour mot dans le texte.</p>\n'
@@ -367,7 +355,7 @@ GROUPES = [("livres", r"^livres/[^/]+\.html$"), ("fiches", r"^(livres|oeuvres)/[
            ("methode", r"^(methode|citations)/"), ("listes-etudes", r"^(listes|etudes)/"), ("pages", r".*")]
 # Pages écrites à la main, publiques et indexables. Jamais ici : app.html (noindex) ni les pages utilitaires
 # (compte, cookies, desinscription, resilier, retractation, test-vitesse, utiliser-carte-cadeau).
-STATIC = ["index.html", "catalogue.html", "defi-lecture-2027.html", "tarif.html", "faq.html", "mode-de-lecture.html", "obtenir-gratuitement.html",
+STATIC = ["index.html", "a-propos.html", "catalogue.html", "defi-lecture-2027.html", "tarif.html", "faq.html", "mode-de-lecture.html", "obtenir-gratuitement.html",
           "seulement-chez-nous.html", "relations.html", "presse.html", "telechargement.html", "devenir-auteur.html", "devenir-partenaire.html", "affiliation.html",
           "mentions-legales.html", "conditions-utilisation.html", "confidentialite.html", "nous-contacter.html", "acheter-carte-cadeau.html",
           "investir.html", "faire-un-don.html"]

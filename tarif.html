@@ -1,319 +1,55 @@
 <!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#050505">
-  <title>Tarifs : compte gratuit, livre à 2,99 €, sans abonnement</title>
-  <meta name="description" content="Compte gratuit : 1 livre à choisir chaque mois. Livre à l’unité : 2,99 €. Pass PLUS dès 7,99 €, PRO dès 14,99 €. Paiement unique, sans abonnement.">
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
-  <link rel="canonical" href="https://editionspromet.fr/tarif.html">
-  <meta property="og:locale" content="fr_FR">
-  <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Éditions Promet">
-  <meta property="og:title" content="Tarifs : compte gratuit, livre à 2,99 €, sans abonnement">
-  <meta property="og:description" content="Compte gratuit : 1 livre à choisir chaque mois. Livre à l’unité : 2,99 €. Pass PLUS dès 7,99 €, PRO dès 14,99 €. Paiement unique, sans abonnement.">
-  <meta property="og:url" content="https://editionspromet.fr/tarif.html">
-  <meta property="og:image" content="https://editionspromet.fr/assets/accueil/partage.jpg">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <style>
-    :root{
-      --black:#050505;--ink:#111;--paper:#f5f2ec;--gold:#b18a52;--gold2:#d7b77c;
-      --muted:#6f6a63;--line:rgba(17,17,17,.13);--max:1180px;
-    }
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth;background:#050505}
-    body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Arial,sans-serif;background:#f6f3ee;color:var(--ink);-webkit-font-smoothing:antialiased}
-    a{color:inherit}img{display:block;max-width:100%}button,input,textarea,select{font:inherit}
-    .wrap{width:min(var(--max),calc(100% - 48px));margin:auto}
-
-    /* HEADER — conservé */
-    .site-header{position:sticky;top:0;z-index:100;background:rgba(5,5,5,.94);border-bottom:1px solid rgba(255,255,255,.09);backdrop-filter:blur(16px)}
-    .header-in{min-height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-    .logo{width:136px}
-    .main-nav{display:flex;align-items:center;gap:22px}
-    .main-nav a{color:#dedad3;text-decoration:none;font-size:14px;font-weight:720}
-    .main-nav a:hover,.main-nav a.active{color:#fff}
-    .account-btn{border:1px solid rgba(255,255,255,.2);padding:10px 14px;border-radius:7px;background:#f0ede6!important;color:#0a0a0a!important}
-
-    /* PAGE */
-    main{overflow:hidden;background:#fff}
-    .hero{position:relative;background:#050505;color:#fff;padding:94px 0 92px;border-bottom:1px solid rgba(255,255,255,.08)}
-    .hero::after{content:"";position:absolute;inset:auto 0 0;height:1px;background:linear-gradient(90deg,transparent,rgba(215,183,124,.55),transparent)}
-    .hero-grid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(300px,.7fr);gap:72px;align-items:end}
-    .hero h1{margin:0;max-width:850px;font-size:clamp(50px,7vw,94px);line-height:.91;letter-spacing:-.062em;font-weight:850}
-    .hero h1 em{font-family:Georgia,"Times New Roman",serif;font-weight:500;font-style:italic;color:#d8d4cc}
-    .hero-copy{max-width:500px;margin:0;color:#b9b6b0;font-size:18px;line-height:1.58}
-    .hero-note{margin-top:24px;padding-top:20px;border-top:1px solid rgba(255,255,255,.12);display:flex;gap:14px;align-items:flex-start;color:#f1eee8;font-size:14px;line-height:1.45}
-    .hero-note svg{width:20px;height:20px;flex:0 0 auto;stroke:#d7b77c;fill:none;stroke-width:1.7;margin-top:1px}
-
-    .price-index{background:#fff;color:#111;border-bottom:1px solid rgba(17,17,17,.09)}
-    .price-index-inner{display:grid;grid-template-columns:repeat(4,1fr)}
-    .price-index-item{padding:25px 24px 23px;border-right:1px solid rgba(17,17,17,.09)}
-    .price-index-item:first-child{border-left:1px solid rgba(17,17,17,.09)}
-    .price-index-name{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#77716a;font-weight:820;margin-bottom:8px}
-    .price-index-price{font-size:27px;letter-spacing:-.035em;font-weight:820}
-    .price-index-price small{font-size:.52em;letter-spacing:0;font-weight:700;color:#5f5952}
-    .price-index-sub{font-size:12px;color:#8c867e;margin-top:3px}
-
-    .plan-section{position:relative;display:grid;grid-template-columns:1fr 1fr;min-height:660px;background:#f6f3ee;border-bottom:1px solid rgba(17,17,17,.10)}
-    .plan-section.reverse .plan-media{order:2}.plan-section.reverse .plan-copy{order:1}
-    .plan-media{position:relative;min-height:660px;background:#080808;overflow:hidden}
-    .plan-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;border:0;border-radius:0;background:#080808}
-    .plan-media::after{content:"";position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(0,0,0,.05)}
-    .plan-copy{display:flex;align-items:center;background:#f8f6f2}
-    .plan-copy-inner{width:min(590px,calc(100% - 76px));margin:0 auto;padding:72px 0}
-    .plan-label{font-size:12px;font-weight:840;letter-spacing:.18em;text-transform:uppercase;color:#8b693b;margin-bottom:18px}
-    .plan-title{font-family:Georgia,"Times New Roman",serif;font-size:clamp(48px,5vw,72px);line-height:.95;letter-spacing:-.048em;margin:0 0 22px;font-weight:500}
-    .plan-intro{font-size:17px;line-height:1.62;color:#625c55;margin:0 0 34px;max-width:540px}
-    .plan-features{display:grid;gap:12px;margin:0 0 38px;padding:0;list-style:none}
-    .plan-features li{display:grid;grid-template-columns:22px 1fr;gap:11px;align-items:start;color:#292724;font-size:14px;line-height:1.45}
-    .check{width:20px;height:20px;border:1px solid rgba(17,17,17,.19);border-radius:50%;display:grid;place-items:center;margin-top:1px}
-    .check svg{width:11px;height:11px;stroke:#111;fill:none;stroke-width:2.1}
-
-    .packs{border-top:1px solid rgba(17,17,17,.12)}
-    .pack-row{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1.15fr) minmax(0,.9fr);align-items:center;border-bottom:1px solid rgba(17,17,17,.10);min-height:58px}
-    .pack-row>div{padding:12px 12px;min-width:0}
-    .pack-row>div:first-child{padding-left:0}
-    .pack-row>div+div{text-align:right}
-    .pack-row.head{min-height:40px;font-size:10px;text-transform:uppercase;letter-spacing:.13em;font-weight:820;color:#7f786f}
-    .pack-period{font-size:15px;font-weight:780;color:#1b1916}
-    .pack-period small{display:block;font-size:12px;font-weight:500;color:#8a837a;margin-top:3px}
-    .pack-tag{display:inline-block;margin-left:7px;padding:2px 6px;background:#111;color:#fff;font-size:9px;letter-spacing:.1em;text-transform:uppercase;vertical-align:2px}
-    .pack-price{font-size:21px;font-weight:820;letter-spacing:-.035em;color:#111}
-    .pack-month{font-size:13px;color:#5f5952}
-    .pack-price s{font-size:.72em;font-weight:600;color:#8a837a;margin-right:4px}
-    .pack-row.best{background:rgba(177,138,82,.075)}
-    .pack-row.best>div:first-child{padding-left:12px}
-    .pack-row.best .pack-month{color:#111;font-weight:780}
-    .packs-note{font-size:12px;color:#8a837a;line-height:1.5;margin:16px 0 0}
-    .choice-btn{width:100%;min-height:48px;margin-top:19px;border:0;border-radius:6px;background:#111;color:#fff;text-decoration:none;display:flex;align-items:center;justify-content:center;gap:9px;font-size:13px;font-weight:820;transition:transform .18s ease,background .18s ease}
-    .choice-btn:hover{transform:translateY(-1px);background:#292929}
-    .choice-btn svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:1.8}
-    .choice.annual{background:rgba(177,138,82,.055)}
-
-    .compare{padding:98px 0 102px;background:#fff;color:#111}
-    .section-head{display:grid;grid-template-columns:1fr .8fr;gap:52px;align-items:end;margin-bottom:46px}
-    .section-head h2{margin:0;font-family:Georgia,"Times New Roman",serif;font-size:clamp(40px,4.6vw,64px);line-height:.98;letter-spacing:-.043em;font-weight:500}
-    .section-head p{margin:0;color:#6b655e;font-size:16px;line-height:1.6;max-width:520px}
-    .compare-table{border-top:1px solid rgba(17,17,17,.14)}
-    .compare-row{display:grid;grid-template-columns:minmax(200px,1.25fr) 1fr 1fr 1fr;border-bottom:1px solid rgba(17,17,17,.10);min-height:68px;align-items:stretch}
-    .compare-row>div{padding:19px 20px;display:flex;align-items:center}
-    .compare-row>div+div{border-left:1px solid rgba(17,17,17,.08);justify-content:center;text-align:center}
-    .compare-row.head{min-height:58px;font-size:12px;font-weight:840;letter-spacing:.1em;text-transform:uppercase;color:#746d65;background:#faf9f7}
-    .compare-label{font-size:14px;font-weight:700}.compare-value{font-size:14px;color:#3f3b36}
-    .yes{font-weight:850;color:#111}.muted-value{color:#9b958d}
-
-    .tickets{padding:92px 0 96px;background:#fff;color:#111;border-bottom:1px solid rgba(17,17,17,.09)}
-    .tickets .section-head p strong{color:#111}
-    .tickets-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(17,17,17,.14)}
-    .ticket-step{padding:30px 30px 6px 0;min-width:0}
-    .ticket-step+.ticket-step{padding-left:30px;border-left:1px solid rgba(17,17,17,.10)}
-    .ticket-num{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#8b693b;font-weight:840;margin-bottom:14px}
-    .ticket-step h3{margin:0 0 12px;font-family:Georgia,"Times New Roman",serif;font-size:27px;line-height:1.06;letter-spacing:-.03em;font-weight:500}
-    .ticket-step p{margin:0;color:#6b655e;font-size:15px;line-height:1.6}
-
-    .free-strip{background:#0a0a0a;color:#fff;padding:82px 0}
-    .free-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:80px;align-items:center}
-    .free-title{font-family:Georgia,"Times New Roman",serif;font-size:clamp(38px,4.7vw,62px);line-height:1;letter-spacing:-.04em;margin:0 0 18px;font-weight:500}
-    .free-copy{margin:0;color:#aaa7a1;font-size:16px;line-height:1.6;max-width:590px}
-    .free-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:27px}
-    .btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:0 21px;border-radius:7px;border:1px solid rgba(255,255,255,.22);background:#f0ede6;color:#111;text-decoration:none;font-weight:820;font-size:13px}
-    .btn.ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.24)}
-    .free-points{display:grid;gap:0;border-top:1px solid rgba(255,255,255,.12)}
-    .free-point{padding:18px 0;border-bottom:1px solid rgba(255,255,255,.10);display:flex;justify-content:space-between;gap:20px;font-size:14px;color:#dad6cf}
-    .free-point strong{color:#fff}.free-point span:last-child{text-align:right;color:#99958f}
-
-    .bottom-note{padding:66px 0 72px;background:#f4f1ec;color:#111;text-align:center}
-    .bottom-note strong{display:block;font-family:Georgia,"Times New Roman",serif;font-size:clamp(30px,4vw,48px);font-weight:500;letter-spacing:-.035em;margin-bottom:13px}
-    .bottom-note p{margin:0 auto;color:#686159;max-width:760px;font-size:16px;line-height:1.6}
-
-    /* FOOTER — conservé */
-    .site-footer{background:#050505;color:#9f9b96;padding:48px 0 70px;border-top:1px solid rgba(255,255,255,.08)}
-    .footer-top{font-size:16px;margin-bottom:30px}.footer-top a{color:#d0cbc4}
-    .footer-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px 40px}
-    .footer-grid a{display:block;color:#aaa6a0;font-size:14px;line-height:1.3;text-decoration:underline;text-underline-offset:2px;margin-bottom:14px}
-    .footer-grid a:hover{color:white}.footer-note{font-size:13px;color:#74706b;margin-top:25px}
-
-    @media(max-width:980px){
-      .hero-grid,.section-head,.free-grid{grid-template-columns:1fr;gap:32px}
-      .price-index-inner{grid-template-columns:repeat(2,1fr)}
-      .price-index-item:nth-child(3){border-left:1px solid rgba(17,17,17,.09);border-top:1px solid rgba(17,17,17,.09)}
-      .price-index-item:nth-child(4){border-top:1px solid rgba(17,17,17,.09)}
-      .tickets-grid{grid-template-columns:1fr}.ticket-step,.ticket-step+.ticket-step{padding:26px 0 24px;border-left:0}.ticket-step+.ticket-step{border-top:1px solid rgba(17,17,17,.10)}
-      .plan-section{grid-template-columns:1fr;min-height:0}
-      .plan-section.reverse .plan-media,.plan-section.reverse .plan-copy{order:initial}
-      .plan-media{min-height:54vw;max-height:620px}
-      .plan-copy-inner{width:min(680px,calc(100% - 48px));padding:62px 0}
-      .footer-grid{grid-template-columns:repeat(2,1fr)}
-    }
-    @media(max-width:680px){
-      .wrap{width:min(100% - 30px,var(--max))}
-      .header-in{min-height:68px}.logo{width:116px}.main-nav{gap:10px}.main-nav a{font-size:12px}.main-nav a:nth-child(1),.main-nav a:nth-child(3){display:none}
-      .hero{padding:65px 0 62px}.hero h1{font-size:clamp(42px,14vw,66px)}.hero-copy{font-size:16px}
-      .price-index-inner{grid-template-columns:1fr 1fr}.price-index-item{padding:19px 16px}.price-index-price{font-size:22px}
-      .plan-media{min-height:72vw}.plan-copy-inner{width:min(100% - 30px,620px);padding:48px 0}
-      .plan-title{font-size:46px}.plan-intro{font-size:16px;margin-bottom:28px}
-      .pack-row>div{padding:11px 6px}.pack-row.head{font-size:9px;letter-spacing:.05em}.pack-row>div:last-child{padding-right:0}.pack-row.best>div:first-child{padding-left:8px}.pack-price{font-size:18px}.pack-period{font-size:14px}.pack-month{font-size:12px}.pack-tag{display:block;width:max-content;margin:4px 0 0}
-      .compare{padding:70px 0}.section-head{margin-bottom:30px}
-      .compare-row{grid-template-columns:1.1fr .8fr .8fr .8fr}.compare-row>div{padding:16px 9px;font-size:12px}
-      .free-strip{padding:64px 0}.free-point{font-size:13px;align-items:flex-start}.footer-grid{grid-template-columns:1fr}
-      .bottom-note{padding:54px 0 58px}.tickets{padding:66px 0 60px}.ticket-step h3{font-size:24px}
-    }
-    @media(max-width:430px){
-      .price-index-inner{grid-template-columns:1fr}.price-index-item{border-left:1px solid rgba(17,17,17,.09);border-top:1px solid rgba(17,17,17,.09)}.price-index-item:first-child{border-top:0}
-      .compare{overflow-x:auto}.compare-table{min-width:560px}
-    }
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.choice-btn{transition:none}}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tarifs : compte gratuit, livre à 2,99 €, sans abonnement</title>
+<meta name="description" content="Compte gratuit : 1 livre à choisir chaque mois. Livre à l’unité : 2,99 €. Pass PLUS dès 7,99 €, PRO dès 14,99 €. Paiement unique, sans abonnement.">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<link rel="canonical" href="https://editionspromet.fr/tarif.html">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Éditions Promet">
+<meta property="og:title" content="Tarifs : compte gratuit, livre à 2,99 €, sans abonnement">
+<meta property="og:description" content="Compte gratuit : 1 livre à choisir chaque mois. Livre à l’unité : 2,99 €. Pass PLUS dès 7,99 €, PRO dès 14,99 €. Paiement unique, sans abonnement.">
+<meta property="og:url" content="https://editionspromet.fr/tarif.html">
+<meta property="og:image" content="https://editionspromet.fr/assets/accueil/partage.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#060b26">
+<link rel="preload" as="image" href="assets/app/nuit-large.webp" media="(min-width:601px) and (min-aspect-ratio:3/4)">
+<link rel="preload" as="image" href="assets/app/nuit-haut.webp" media="(max-width:600px),(max-aspect-ratio:3/4)">
+<link rel="stylesheet" href="assets/pages/pages.css?v=36c6b756">
+<style>:root{--nuit:6,11,38;--ac:#2342b0;--ac2:#182f85;--large:url(/assets/app/nuit-large.webp);--haut:url(/assets/app/nuit-haut.webp);--ou:center;--ouh:center}</style>
 </head>
 <body>
-<header class="site-header"><div class="wrap header-in"><a href="index.html" aria-label="Promet — accueil"><img class="logo" src="assets/promet.png" alt="PROMET"></a><nav class="main-nav" aria-label="Navigation principale"><a href="catalogue.html">Catalogue</a><a href="tarif.html">Tarif</a><a href="faire-un-don.html">Faire un don</a><a class="account-btn" href="compte.html">S'identifier</a></nav></div></header>
-
+<header class="barre"><a class="marque" href="index.html" aria-label="PROMET, accueil"><img src="assets/promet-316.webp" alt="PROMET" width="158" height="53"></a><a class="fermer" href="index.html" aria-label="Fermer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></a></header>
 <main>
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <h1>Un prix simple.<br><em>Votre rythme.</em></h1>
-      </div>
-      <div>
-        <p class="hero-copy">Trois formules. FREE pour commencer, PLUS pour construire votre bibliothèque, PRO pour ouvrir tout le catalogue sans limite. Les pass PLUS et PRO se prennent en packs de 1 mois, 1 an ou à vie. En ce moment, PLUS 1 an est à 55,99 € au lieu de 69,99 €.</p>
-        <div class="hero-note">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v18M5 8l7-5 7 5M5 16l7 5 7-5"/></svg>
-          <span><strong>Pas d’abonnement, aucun prélèvement automatique.</strong><br>Vous payez une seule fois par carte, directement dans l’application, et votre accès est immédiat. À la fin du mois ou de l’année, le pass s’arrête de lui-même : vous décidez si vous continuez. À vie, il ne s’arrête pas.</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="price-index" aria-label="Résumé des pass PLUS et PRO">
-    <div class="wrap price-index-inner">
-      <div class="price-index-item"><div class="price-index-name">PLUS · pack 1 mois</div><div class="price-index-price">7,99 €</div><div class="price-index-sub">paiement unique</div></div>
-      <div class="price-index-item"><div class="price-index-name">PLUS · pack 1 an</div><div class="price-index-price">55,99 €</div><div class="price-index-sub"><s>69,99 €</s> · soit 4,67 € par mois</div></div>
-      <div class="price-index-item"><div class="price-index-name">PRO · pack 1 mois</div><div class="price-index-price">14,99 €</div><div class="price-index-sub">paiement unique</div></div>
-      <div class="price-index-item"><div class="price-index-name">PRO · pack 1 an</div><div class="price-index-price">129 €</div><div class="price-index-sub">soit 10,75 € par mois</div></div>
-    </div>
-  </section>
-
-  <section class="tickets" id="tickets" aria-labelledby="ticketsTitle">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="ticketsTitle">Un ticket.<br>Un livre à vous.</h2>
-        <p>Chaque formule vous donne des tickets tous les mois : 1 en FREE, 5 en PLUS, 10 en PRO. Un ticket ne s’use pas en lisant : il vous fait <strong>posséder</strong> un livre.</p>
-      </div>
-      <div class="tickets-grid">
-        <article class="ticket-step"><div class="ticket-num">01 · Choisir</div><h3>Le livre de votre choix.</h3><p>Sur la fiche d’un livre, utilisez un ticket pour le débloquer. N’importe quel titre du catalogue, sans restriction.</p></article>
-        <article class="ticket-step"><div class="ticket-num">02 · Posséder</div><h3>Dans votre Bibliothèque, pour toujours.</h3><p>Le livre vous appartient : vous le lisez, l’écoutez lorsque l’audio existe et téléchargez son PDF, même après la fin de votre pass.</p></article>
-        <article class="ticket-step"><div class="ticket-num">03 · Renouveler</div><h3>De nouveaux tickets chaque mois.</h3><p>Vos tickets se renouvellent tous les mois pendant toute la durée de votre pack : 12 mois de tickets avec un pack 1 an. Les tickets non utilisés ne sont pas reportés : choisissez vos livres avant la fin du mois.</p></article>
-      </div>
-    </div>
-  </section>
-
-  <section class="plan-section" id="plus">
-    <div class="plan-media" aria-label="Présentation vidéo PLUS">
-      <video src="essentiel.mp4" autoplay muted loop playsinline preload="metadata"></video>
-    </div>
-    <div class="plan-copy">
-      <div class="plan-copy-inner">
-        <div class="plan-label">PROMET PLUS</div>
-        <h2 class="plan-title">Cinq livres.<br>À vous, chaque mois.</h2>
-        <p class="plan-intro">La formule pensée pour celles et ceux qui veulent construire une vraie bibliothèque, livre après livre, sans payer pour de l’illimité dont ils n’ont pas besoin.</p>
-        <ul class="plan-features">
-          <li><span class="check"><svg viewBox="0 0 16 16"><path d="m3 8 3 3 7-7"/></svg></span><span><strong>5 tickets chaque mois</strong> : cinq livres de votre choix, à vous pour toujours.</span></li>
-          <li><span class="check"><svg viewBox="0 0 16 16"><path d="m3 8 3 3 7-7"/></svg></span><span>Lecture et livre audio de tous les livres que vous possédez, lorsqu’un audio est disponible.</span></li>
-          <li><span class="check"><svg viewBox="0 0 16 16"><path d="m3 8 3 3 7-7"/></svg></span><span>Sans publicité, avec progression de lecture et profil synchronisés.</span></li>
-        </ul>
-        <div class="packs" role="table" aria-label="Packs PLUS">
-          <div class="pack-row head" role="row"><div role="columnheader">Pack</div><div role="columnheader">Prix</div><div role="columnheader">Soit par mois</div></div>
-          <div class="pack-row" role="row"><div class="pack-period" role="cell">1 mois<small>5 tickets</small></div><div class="pack-price" role="cell">7,99 €</div><div class="pack-month" role="cell">7,99 €</div></div>
-          <div class="pack-row best" role="row"><div class="pack-period" role="cell">1 an <span class="pack-tag">Recommandé</span><small>5 tickets par mois · 12 mois</small></div><div class="pack-price" role="cell"><s>69,99 €</s> 55,99 €</div><div class="pack-month" role="cell">4,67 €</div></div>
-          <div class="pack-row" role="row"><div class="pack-period" role="cell">À vie<small>5 tickets par mois, pour toujours</small></div><div class="pack-price" role="cell">299 €</div><div class="pack-month" role="cell">une seule fois</div></div>
-        </div>
-        <p class="packs-note">Paiement unique par carte dans l’application, sans renouvellement automatique. Les 5 tickets sont crédités chaque mois pendant toute la durée du pack. Un nouveau pack PLUS prolonge votre accès. À vie, vous n’avez plus rien à payer.</p>
-        <a class="choice-btn" href="app.html#offres">Choisir mon pack PLUS <svg viewBox="0 0 24 24"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
-      </div>
-    </div>
-  </section>
-
-  <section class="plan-section reverse" id="pro">
-    <div class="plan-media" aria-label="Présentation vidéo PRO">
-      <video src="cercle.mp4" autoplay muted loop playsinline preload="metadata"></video>
-    </div>
-    <div class="plan-copy">
-      <div class="plan-copy-inner">
-        <div class="plan-label">PROMET PRO</div>
-        <h2 class="plan-title">Tout ouvrir.<br>Et garder.</h2>
-        <p class="plan-intro">Pour les lecteurs qui veulent parcourir PROMET librement : tout le catalogue en lecture et en audio, sans limite, et dix livres à garder pour toujours chaque mois.</p>
-        <ul class="plan-features">
-          <li><span class="check"><svg viewBox="0 0 16 16"><path d="m3 8 3 3 7-7"/></svg></span><span><strong>Lecture et audio illimités de tout le catalogue</strong> pendant toute la durée de votre pass.</span></li>
-          <li><span class="check"><svg viewBox="0 0 16 16"><path d="m3 8 3 3 7-7"/></svg></span><span><strong>10 tickets chaque mois</strong> pour garder vos livres préférés pour toujours, PDF compris.</span></li>
-          <li><span class="check"><svg viewBox="0 0 16 16"><path d="m3 8 3 3 7-7"/></svg></span><span>Sans publicité. Le téléchargement PDF reste réservé aux livres que vous possédez.</span></li>
-        </ul>
-        <div class="packs" role="table" aria-label="Packs PRO">
-          <div class="pack-row head" role="row"><div role="columnheader">Pack</div><div role="columnheader">Prix</div><div role="columnheader">Soit par mois</div></div>
-          <div class="pack-row" role="row"><div class="pack-period" role="cell">1 mois<small>Illimité + 10 tickets</small></div><div class="pack-price" role="cell">14,99 €</div><div class="pack-month" role="cell">14,99 €</div></div>
-          <div class="pack-row" role="row"><div class="pack-period" role="cell">1 an<small>10 tickets par mois · 12 mois</small></div><div class="pack-price" role="cell">129 €</div><div class="pack-month" role="cell">10,75 €</div></div>
-          <div class="pack-row" role="row"><div class="pack-period" role="cell">À vie<small>10 tickets par mois, pour toujours</small></div><div class="pack-price" role="cell">549 €</div><div class="pack-month" role="cell">une seule fois</div></div>
-        </div>
-        <p class="packs-note">Paiement unique par carte dans l’application, sans renouvellement automatique. Les 10 tickets sont crédités chaque mois pendant toute la durée du pack. Un nouveau pack PRO prolonge votre accès. À vie, vous n’avez plus rien à payer.</p>
-        <a class="choice-btn" href="app.html#offres">Choisir mon pack PRO <svg viewBox="0 0 24 24"><path d="M5 12h14m-5-5 5 5-5 5"/></svg></a>
-      </div>
-    </div>
-  </section>
-
-  <section class="compare">
-    <div class="wrap">
-      <div class="section-head">
-        <h2>FREE, PLUS ou PRO&nbsp;?</h2>
-        <p>Le choix tient surtout à votre rythme de lecture. PLUS vous fait posséder cinq livres par mois. PRO ouvre tout le catalogue et vous en fait garder dix.</p>
-      </div>
-      <div class="compare-table" role="table" aria-label="Comparaison FREE, PLUS et PRO">
-        <div class="compare-row head" role="row"><div role="columnheader">Fonction</div><div role="columnheader">FREE</div><div role="columnheader">PLUS</div><div role="columnheader">PRO</div></div>
-        <div class="compare-row" role="row"><div class="compare-label" role="cell">Prix</div><div class="compare-value" role="cell">0 €</div><div class="compare-value" role="cell">7,99 € · 1 mois<br><s>69,99 €</s> 55,99 € · 1 an<br>299 € · à vie</div><div class="compare-value" role="cell">14,99 € · 1 mois<br>129 € · 1 an<br>549 € · à vie</div></div>
-        <div class="compare-row" role="row"><div class="compare-label" role="cell">Lecture et audio</div><div class="compare-value" role="cell">Livres FREE + livres possédés</div><div class="compare-value" role="cell">Livres FREE + livres possédés</div><div class="compare-value yes" role="cell">Tout le catalogue, illimité</div></div>
-        <div class="compare-row" role="row"><div class="compare-label" role="cell">Tickets chaque mois</div><div class="compare-value" role="cell">1</div><div class="compare-value yes" role="cell">5</div><div class="compare-value yes" role="cell">10</div></div>
-        <div class="compare-row" role="row"><div class="compare-label" role="cell">Livres débloqués avec un ticket</div><div class="compare-value yes" role="cell">À vous pour toujours</div><div class="compare-value yes" role="cell">À vous pour toujours</div><div class="compare-value yes" role="cell">À vous pour toujours</div></div>
-        <div class="compare-row" role="row"><div class="compare-label" role="cell">Téléchargement PDF</div><div class="compare-value" role="cell">Livres FREE + livres possédés</div><div class="compare-value" role="cell">Livres FREE + livres possédés</div><div class="compare-value" role="cell">Livres FREE + livres possédés</div></div>
-        <div class="compare-row" role="row"><div class="compare-label" role="cell">Publicité</div><div class="compare-value muted-value" role="cell">Oui</div><div class="compare-value yes" role="cell">Aucune</div><div class="compare-value yes" role="cell">Aucune</div></div>
-        <div class="compare-row" role="row"><div class="compare-label" role="cell">Packs disponibles</div><div class="compare-value muted-value" role="cell">—</div><div class="compare-value" role="cell">1 mois, 1 an, à vie</div><div class="compare-value" role="cell">1 mois, 1 an, à vie</div></div>
-        <div class="compare-row" role="row"><div class="compare-label" role="cell">Renouvellement automatique</div><div class="compare-value muted-value" role="cell">—</div><div class="compare-value muted-value" role="cell">Non</div><div class="compare-value muted-value" role="cell">Non</div></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="free-strip">
-    <div class="wrap free-grid">
-      <div>
-        <h2 class="free-title">Vous pouvez aussi commencer gratuitement.</h2>
-        <p class="free-copy">Le compte FREE reste à 0,00 €. Il donne accès aux livres marqués FREE, à leur lecture et à leur audio lorsqu’il est disponible, et vous offre 1 ticket par mois pour débloquer pour toujours le livre de votre choix. Les étudiants et demandeurs d’emploi peuvent également demander 6 mois de PLUS offerts sur justificatifs.</p>
-        <div class="free-actions">
-          <a class="btn" href="app.html#offres">Ouvrir PROMET</a>
-          <a class="btn ghost" href="obtenir-gratuitement.html">Voir l’accès gratuit 6 mois</a>
-        </div>
-      </div>
-      <div class="free-points">
-        <div class="free-point"><strong>FREE</strong><span>0,00 €</span></div>
-        <div class="free-point"><strong>Livres FREE</strong><span>lecture + audio disponible</span></div>
-        <div class="free-point"><strong>Tickets</strong><span>1 par mois, livre à vous pour toujours</span></div>
-        <div class="free-point"><strong>Publicité</strong><span>oui</span></div>
-        <div class="free-point"><strong>Étudiant / demandeur d’emploi</strong><span>6 mois de PLUS offerts sur justificatifs</span></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="bottom-note">
-    <div class="wrap">
-      <strong>Vous préférez acheter à l’unité&nbsp;?</strong>
-      <p>Chaque livre s’achète aussi séparément dans PROMET pour <b>2,99 €</b>. Il est à vous pour toujours : lecture, livre audio lorsqu’il est disponible et téléchargement du PDF. Paiement par carte bancaire dans l’application, accès immédiat. Vous n’êtes donc jamais obligé de prendre un pass pour commencer.</p>
-    </div>
-  </section>
+<header class="tete"><h1>Une formule pour lire plus.</h1><p>Vous payez une seule fois. Pas d’abonnement.</p><div class="duree" role="group" aria-label="Durée"><button type="button" data-d="mois" aria-pressed="false">1 mois</button><button type="button" data-d="an" class="active" aria-pressed="true">1 an</button><button type="button" data-d="vie" aria-pressed="false">À vie</button></div></header>
+<div class="grille" style="--n:3">
+<section class="bloc"><div class="haut"><h2>FREE</h2></div><p style="margin-top:4px">Pour découvrir PROMET</p><div class="prix" id="prixFREE">0 €</div><p class="sous" id="sousFREE">Gratuit, sans limite de durée</p><div><ul class="liste"><li>1 livre par mois, à vous pour toujours</li><li>Les livres FREE, lecture et audio</li><li class=moins>Avec publicité</li></ul></div><a class="bt trait" href="app.html">Commencer en FREE</a></section>
+<section class="bloc etoile"><div class="haut"><h2>PLUS</h2><span>Recommandé</span></div><p style="margin-top:4px">Pour lire chaque semaine</p><div class="prix" id="prixPLUS">55,99 € <s>69,99 €</s><em>−20 %</em></div><p class="sous" id="sousPLUS">Pour 1 an, soit 4,67 € par mois</p><div><ul class="liste"><li>5 livres par mois, à vous pour toujours</li><li>Les livres FREE, lecture et audio</li><li>Lecture, audio et PDF de vos livres</li><li>Sans publicité</li><li>Votre carte de membre</li></ul></div><a class="bt" href="app.html#offres">Choisir PLUS</a></section>
+<section class="bloc"><div class="haut"><h2>PRO</h2></div><p style="margin-top:4px">Pour lire sans limite</p><div class="prix" id="prixPRO">129 €</div><p class="sous" id="sousPRO">Pour 1 an, soit 10,75 € par mois</p><div><ul class="liste"><li>Tout le catalogue, à lire et à écouter</li><li>10 livres par mois, à vous pour toujours</li><li>Lecture, audio et PDF de vos livres</li><li>Sans publicité</li><li>Votre carte de membre</li></ul></div><a class="bt trait" href="app.html#offres">Choisir PRO</a></section>
+</div>
+<div class="bande"><div><strong>Un seul livre</strong><span>Lecture, audio et PDF. À vous pour toujours.</span></div><b>2,99 €</b><a class="bt trait" href="app.html">Choisir un livre</a></div>
+<section class="film"><div><h2>Votre carte de membre.</h2><p>Elle vous est envoyée automatiquement avec PLUS et PRO. Approchez votre téléphone, l’app s’ouvre.</p><p>Vous arrêtez ? Vous la gardez.</p></div><video id="film" muted loop playsinline preload="none" poster="assets/accueil/carte.webp" width="1000" height="1000" aria-hidden="true"><source src="assets/accueil/carte.mp4" type="video/mp4"></video></section>
+<section class="bloc"><h2>Tous les prix</h2><table class="tab"><thead><tr><th>Durée</th><th>PLUS</th><th>PRO</th></tr></thead><tbody><tr><th>1 mois</th><td>7,99 €</td><td>14,99 €</td></tr><tr><th>1 an</th><td>55,99 € au lieu de 69,99 €</td><td>129 €</td></tr><tr><th>À vie</th><td>299 €</td><td>549 €</td></tr></tbody></table>
+<p>Vous payez par carte dans l’application et l’accès est immédiat. Après 1 mois ou 1 an, le pass s’arrête de lui-même, sans prélèvement. À vie, il ne s’arrête pas.</p></section>
+<details class="q" id="tickets"><summary>À quoi sert un ticket ?</summary><p>Un ticket débloque le livre de votre choix, pour toujours : lecture, audio lorsqu’il existe, et PDF. FREE en donne 1 par mois, PLUS 5, PRO 10. Un ticket non utilisé n’est pas reporté au mois suivant.</p></details>
+<details class="q"><summary>Que deviennent mes livres à la fin ?</summary><p>Les livres débloqués avec vos tickets ou achetés à l’unité restent dans votre Bibliothèque. Seule la lecture illimitée du catalogue, propre à PRO, s’arrête avec le pass.</p></details>
+<div class="grille deux" style="--n:2">
+<section class="bloc"><h2>6 mois de PLUS offerts</h2><p>Pour les étudiants et les demandeurs d’emploi, sur justificatifs.</p><a class="bt trait" href="obtenir-gratuitement.html">Voir l’offre</a></section>
+<section class="bloc"><h2>Offrir PROMET</h2><p>Une carte cadeau d’un an, prête dès le paiement.</p><a class="bt trait" href="acheter-carte-cadeau.html">Offrir</a></section>
+</div>
 </main>
-
-<footer class="site-footer"><div class="wrap"><div class="footer-top">Des questions ? <a href="nous-contacter.html">Nous contacter</a></div><div class="footer-grid"><div><a href="obtenir-gratuitement.html">Obtenir gratuitement</a><a href="faq.html">FAQ</a><a href="confidentialite.html">Confidentialité</a><a href="cookies.html">Préférences de cookies</a><a href="test-vitesse.html">Test de vitesse</a><a href="presse.html">Presse</a></div><div><a href="devenir-partenaire.html">Devenir partenaire</a><a href="affiliation.html">Affiliation</a><a href="devenir-auteur.html">Devenir auteur</a><a href="investir.html">Investir dans Promet</a><a href="relations.html">Notre projet &amp; développement</a><a href="seulement-chez-nous.html">Seulement chez nous</a></div><div><a href="tarif.html">Tarif</a><a href="mode-de-lecture.html">Modes de lecture</a><a href="telechargement.html">Téléchargement</a><a href="catalogue.html">Catalogue &amp; acheter des livres</a><a href="acheter-carte-cadeau.html">Acheter une carte cadeau</a><a href="utiliser-carte-cadeau.html">Utiliser une carte cadeau</a></div><div><a href="compte.html">Compte</a><a href="resilier.html">Résilier</a><a href="retractation.html">Rétractation</a><a href="mentions-legales.html">Mentions légales</a><a href="nous-contacter.html">Nous contacter</a><a href="conditions-utilisation.html">Conditions d&#x27;utilisation</a></div></div><div class="footer-note">Promet France · © 2026 Promet.</div></div></footer>
+<footer class="pied"><div><nav aria-label="Pied de page"><div><a href="tarif.html">Tarif</a><a href="acheter-carte-cadeau.html">Offrir PROMET</a><a href="utiliser-carte-cadeau.html">Utiliser une carte cadeau</a><a href="obtenir-gratuitement.html">6 mois de PLUS offerts</a><a href="compte.html">Compte</a><a href="resilier.html">Résilier</a><a href="retractation.html">Rétractation</a></div><div><a href="catalogue.html">Catalogue</a><a href="livres/livres-audio.html">Livres audio gratuits</a><a href="fiches-de-lecture.html">Fiches de lecture</a><a href="mode-de-lecture.html">Modes de lecture</a><a href="telechargement.html">Téléchargement</a><a href="seulement-chez-nous.html">Seulement chez nous</a><a href="test-vitesse.html">Test de vitesse</a></div><div><a href="a-propos.html">À propos</a><a href="relations.html">Notre projet</a><a href="devenir-auteur.html">Devenir auteur</a><a href="devenir-partenaire.html">Devenir partenaire</a><a href="affiliation.html">Affiliation</a><a href="investir.html">Investir dans PROMET</a><a href="presse.html">Presse</a><a href="faire-un-don.html">Faire un don</a></div><div><a href="faq.html">FAQ</a><a href="nous-contacter.html">Nous contacter</a><a href="mentions-legales.html">Mentions légales</a><a href="conditions-utilisation.html">Conditions d’utilisation</a><a href="confidentialite.html">Confidentialité</a><a href="cookies.html">Préférences de cookies</a><a href="desinscription.html">Se désinscrire</a></div></nav><p>© 2026 Éditions Promet. Tableau : La Nuit étoilée, Vincent van Gogh, 1889.</p></div></footer>
+<script src="assets/pages/pages.js?v=a34b99bc" defer></script>
+<script>(()=>{const P={mois:["7,99 €","Pour 1 mois","14,99 €","Pour 1 mois"],an:["55,99 € <s>69,99 €</s><em>−20 %</em>","Pour 1 an, soit 4,67 € par mois","129 €","Pour 1 an, soit 10,75 € par mois"],vie:["299 €","Une seule fois, pour toujours","549 €","Une seule fois, pour toujours"]},b=[...document.querySelectorAll("[data-d]")],e=i=>document.getElementById(i);
+b.forEach(x=>x.addEventListener("click",()=>{b.forEach(y=>{y.classList.toggle("active",y===x);y.setAttribute("aria-pressed",y===x)});const p=P[x.dataset.d];e("prixPLUS").innerHTML=p[0];e("sousPLUS").textContent=p[1];e("prixPRO").innerHTML=p[2];e("sousPRO").textContent=p[3]}));
+const f=e("film");if(!matchMedia("(prefers-reduced-motion:reduce)").matches)new IntersectionObserver(([x])=>x.isIntersecting?f.play().catch(()=>{}):f.pause(),{threshold:.2}).observe(f)})();</script>
 <script src="visites.js" defer></script>
 </body>
 </html>

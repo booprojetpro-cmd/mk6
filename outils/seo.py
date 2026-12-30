@@ -4,7 +4,7 @@
   livres/<slug>/<type>.html       sous-pages rédigées (si seo/contenu/oeuvres/<id>.json existe et a passé les contrôles)
   livres/<slug-recueil>/<texte>.html  poèmes, fables, contes (seo/contenu/textes/<id>/*.json)
   livres/categorie-*, auteur-*, index, livres-audio   listes
-  listes/, etudes/, bac-francais-2027.html, a-propos.html, charte-editoriale.html
+  listes/, etudes/, bac-francais-2027.html, charte-editoriale.html
   sitemap.xml (index) + sitemaps/*.xml, robots.txt, llms.txt
 Usage : python3 outils/seo.py"""
 import json, os, re, glob, sys

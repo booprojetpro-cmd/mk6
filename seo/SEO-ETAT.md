@@ -27,6 +27,8 @@ Plan, objectifs et calcul à rebours : [PLAN.md](PLAN.md). Règles des agents : 
 
 Accueil refait le 30/12/2026 : `index.html` n'a plus de formulaire e-mail ni de fenêtre cadeau, tout mène à `app.html`. Titre, description et canonique inchangés ; tous les liens de l'ancien pied de page sont gardés dans le volet « Toutes les pages du site » ; FAQPage et ItemList réécrits pour correspondre au texte visible.
 
+Pages secondaires refaites le 30/12/2026 (26 pages du pied de page, dont tarif, faq, a-propos, nous-contacter, devenir-auteur) : un tableau fixe en fond, des blocs qui défilent, style commun dans `assets/pages/`. Adresses et balises d'en-tête gardées. `a-propos.html` n'est plus fabriquée par `outils/pages_site.py` : la modifier à la main. `charte-editoriale.html` et les pages livres gardent leur gabarit.
+
 Après la vague 4 : 2 252 pages générées, 54 œuvres avec fiche, 0 erreur, 0 avertissement.
 Avant la vague 4 (vague 3c) : 2 213 pages générées, 2 233 URL dans les sitemaps, 51 œuvres avec fiche, 448 fichiers de contenu validés, 0 erreur, 1 avertissement (doublon Richesse des nations).
 
