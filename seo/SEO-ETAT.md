@@ -89,7 +89,7 @@ Clone de travail : `~/Desktop/Promet/App/mk6-seo` (sparse, sans audio/ ; faire `
 - Ajouter un champ `seo` dans firestore.rules pour compter les visites `?src=seo`.
 - Capture d'e-mails (rien n'existe aujourd'hui).
 - Ajouter au catalogue les œuvres du bac qui manquent : Cahier de Douai, Le Menteur, Lettres d'une Péruvienne, Le Chevalier de la charrette, Poèmes saturniens.
-- Remplacer les PDF scannés ou tronqués (liste dans `donnees-anomalies.json`) et le doublon 36/37 (La Richesse des nations).
+- Doublon 36/37 (La Richesse des nations).
 - Sept pages livres très faibles à sortir de l'index (liste remise à Oscar).
 - Envoi des messages de demande de liens (textes prêts, remis à Oscar).
 - URL des réseaux sociaux de la marque (pour sameAs et VideoObject).
@@ -99,5 +99,5 @@ Clone de travail : `~/Desktop/Promet/App/mk6-seo` (sparse, sans audio/ ; faire `
 - Carmen (101) et De la Terre à la Lune (145) : le volume contient d'autres textes ; les longueurs sont mesurées sur la seule œuvre (`FIN_OEUVRE` dans `outils/donnees.py`).
 - `locuteur()` (pages_contenu.py) prend un vers comme « Narcisse, c'en est fait, … » pour un nom de personnage : contourné dans Britannicus par une espace insécable, à garder.
 - Lettres d'une Péruvienne : Wikisource n'a que l'édition de 1747 (38 lettres), alors que les classes utilisent celle de 1752 (41 lettres). Les pages le précisent.
-- Thérèse Raquin : le PDF de l'app est un OCR de mauvaise qualité ; la source de référence est `seo/sources/oeuvres/108.txt` (Wikisource).
+- PDF de l'application (30/12/2026) : tous les livres ont la même présentation Éditions Promet, et chaque œuvre tient en un seul fichier, sauf 110, 117 et 142. Environ 130 livres ont un nouveau texte : relancer `outils/extraire_textes.py` avant toute nouvelle mesure de longueur. Quand un livre change de pagination, app.html replace le lecteur d'après le pourcentage déjà lu.
 - Aucune redirection n'est possible sur GitHub Pages : ne jamais changer une URL publiée.
