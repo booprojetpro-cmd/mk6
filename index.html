@@ -107,16 +107,16 @@ h1 span{display:block}
 .faits b{display:block;color:var(--encre);font:400 27px/1.2 var(--titre);text-transform:uppercase}
 
 /* l'app */
-.app{position:relative;overflow:hidden;background:#f9eac6;padding:clamp(80px,9vw,140px) max(var(--bord),calc(50% - 750px + var(--bord)));display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,110px);align-items:center}
+.app{position:relative;overflow:hidden;background:#fff;padding:clamp(120px,13vw,210px) max(var(--bord),calc(50% - 750px + var(--bord))) clamp(80px,9vw,140px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,110px);align-items:center}
 .app>:not(.tache){position:relative}.app .chapo{color:var(--encre)}
 .pose{position:relative;display:grid;place-items:center;perspective:1400px;min-height:640px}
-.app .tache{position:absolute;inset:0;overflow:hidden}
-.app .tache img{position:absolute;top:0;right:0;width:118%;max-width:none;height:117%;object-fit:cover;object-position:right center;will-change:transform}
+.app .tache{position:absolute;inset:clamp(40px,5vw,90px) 0 0;overflow:hidden}
+.app .tache img{position:absolute;top:0;right:0;width:118%;max-width:none;height:117%;object-fit:cover;object-position:right top;will-change:transform}
 .tel{position:relative;width:min(290px,70vw);aspect-ratio:390/844;border-radius:46px;background:#0b0a0c;padding:10px;transform-style:preserve-3d;transform:rotateY(-20deg) rotateX(9deg) rotateZ(3deg);box-shadow:-2px 2px 0 #3a383e,-5px 5px 0 #2a282d,-8px 8px 0 #1c1b1f,-40px 60px 70px rgba(11,10,12,.42);will-change:transform}
 .tel div{width:100%;height:100%;border-radius:37px;overflow:hidden;background:#fff}
 .tel img{width:100%;height:auto;will-change:transform}
 .ecoute{margin-top:34px;display:grid;gap:12px;max-width:520px}
-.piste{display:grid;grid-template-columns:64px minmax(0,1fr) auto;align-items:center;gap:18px;width:100%;padding:12px 18px 12px 12px;border:2px solid #fff;background:#fff;text-align:left;transition:border-color .2s}
+.piste{display:grid;grid-template-columns:64px minmax(0,1fr) auto;align-items:center;gap:18px;width:100%;padding:12px 18px 12px 12px;border:2px solid var(--trait);background:#fff;text-align:left;transition:border-color .2s}
 .piste:hover,.piste.joue{border-color:var(--encre)}
 .piste img{width:64px;height:96px;object-fit:cover}
 .piste b{display:block;text-wrap:balance;font:400 25px/1.2 var(--titre);text-transform:uppercase}.piste small{font-size:15px;color:var(--gris)}
@@ -168,7 +168,7 @@ h1{font-size:min(12.4vw,8.2svh,76px);white-space:nowrap}h2{font-size:min(10.3vw,
 .o{display:none}.toile{inset:7% 0}.heros .film::after{content:'';position:absolute;inset:42% 0 0;background:linear-gradient(transparent,rgba(5,4,5,.93) 74%)}.heros .vivant{height:auto;min-height:max(118svh,820px);display:flex}.vivant .mots{height:auto;width:100%;padding:90px 16px 80px;gap:300px}
 .faits{align-self:stretch;max-width:none;gap:10px}
 .app,.carte .dedans{grid-template-columns:minmax(0,1fr)}
-.app{padding-block:76px 90px;background:#f9eac6 url(assets/accueil/vague-ciel.webp) 50% 0/100% auto}.app .tache img{top:auto;bottom:-110px;width:100%;height:860px;object-position:30% 50%;-webkit-mask:linear-gradient(transparent,#000 26%);mask:linear-gradient(transparent,#000 26%)}.app .pose{order:2;min-height:600px}
+.app{padding-block:96px 90px}.app .tache img{top:auto;bottom:-110px;width:100%;height:860px;object-position:30% 50%}.app .pose{order:2;min-height:600px}.note{padding:4px 0}
 .carte .dedans{gap:0;padding-block:30px 84px}.carte .film-carte{margin:-20px -46px -10px;order:-1}
 .fin{min-height:640px}.fin .mots{justify-content:space-between;align-items:stretch;padding:70px 16px 76px}#t-app{font-size:min(10.3vw,66px)}
 .pied{grid-template-columns:1fr 1fr}.pied>div:first-child{grid-column:1/-1}
@@ -234,7 +234,7 @@ h1{font-size:min(12.4vw,8.2svh,76px);white-space:nowrap}h2{font-size:min(10.3vw,
 </section>
 
 <section class="app" id="audio" aria-labelledby="t-app">
-  <div class="tache"><picture><source media="(max-width:820px)" srcset="assets/accueil/vague-haut.webp" width="1400" height="1400"><img id="tache" src="assets/accueil/vague-large.webp" alt="" width="2400" height="1603" loading="lazy"></picture></div>
+  <div class="tache"><picture><source media="(max-width:820px)" srcset="assets/accueil/vague-blanc-haut.webp" width="1400" height="1400"><img id="tache" src="assets/accueil/vague-blanc-large.webp" alt="" width="2400" height="1603" loading="lazy"></picture></div>
   <div class="pose" id="pose"><div class="tel" id="tel"><div><img id="ecran" src="assets/accueil/app-ecran.webp" alt="L’app PROMET sur téléphone" width="585" height="2700" loading="lazy"></div></div></div>
   <div>
     <h2 id="t-app" class="monte">Lisez.<br>Ou fermez les yeux.</h2>
