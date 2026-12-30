@@ -35,7 +35,7 @@ Ne pas écrire de fiche sur un livre de la liste `SANS_CHIFFRES` (`outils/donnee
 2. Agents de rédaction → `seo/contenu/...json` → `python3 outils/verifier_contenu.py <fichier>` doit afficher ✓ (sinon la page n'est pas publiée)
 3. `seo-venv/bin/python outils/seo.py` (génère tout, y compris les sitemaps, robots.txt et llms.txt)
 4. `seo-venv/bin/python outils/verifier_seo.py` doit donner 0 erreur
-5. `git add` des chemins précis (jamais `ebook/Éthique-à-Nicomaque.pdf`), un commit par vague, push sur main
+5. `git add` des chemins précis, un commit par vague, push sur main
 6. Après le déploiement (10 à 15 min ; attendre la fin d'un déploiement avant de pousser le suivant) : contrôle HTTP 200 sur un échantillon, puis `python3 outils/indexnow.py --depuis <date>`
 
 Clone de travail : `~/Desktop/Promet/App/mk6-seo` (sparse, sans audio/ ; faire `git pull` avant de travailler). Cache hors repo : `~/Desktop/Promet/Moteur et outils/seo-cache/`.
