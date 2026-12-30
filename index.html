@@ -334,6 +334,28 @@ const etat=()=>$$('.piste').forEach(p=>{const j=p===piste&&!son.paused;p.classLi
 $$('.piste').forEach(p=>{p.querySelector('.onde').innerHTML=JSON.parse(p.dataset.onde).map(h=>`<i style="--h:${h}"></i>`).join('');p.addEventListener('click',()=>{if(piste===p&&!son.paused){son.pause();return}if(piste!==p){piste=p;son.src=p.dataset.son}son.play().catch(()=>{})})});
 ['play','pause','ended'].forEach(e=>son.addEventListener(e,etat));
 son.addEventListener('timeupdate',()=>{if(!piste||!son.duration)return;const b=piste.querySelectorAll('.onde i'),k=son.currentTime/son.duration*b.length;b.forEach((x,i)=>x.classList.toggle('lu',i<k))});
+
+// Adresse laissée : message Telegram + liste e-mail de l'administration (collection « contacts » de Firestore).
+      const TELEGRAM = 'https://api.telegram.org/bot8982168587:AAGeKceRLtpBb-dsc2basDjhew5Zk08mPM4/sendMessage';
+      const FIRESTORE = 'https://firestore.googleapis.com/v1/projects/editions-promet/databases/(default)/documents';
+      const FIREBASE_KEY = 'AIzaSyAKXxCP21rCYlYASjREf9_XmNkeRUrht4o';
+      const prevenir = (email, origine) => fetch(TELEGRAM, {
+        method:'POST', headers:{'Content-Type':'application/json'}, keepalive:true,
+        body:JSON.stringify({chat_id:'8253411443', text:`Nouveau prospect PROMET${origine}\nE-mail : ${email}`})
+      }).catch(err => console.error('Telegram :', err));
+      const enregistrer = async email => {
+        const hash = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(email));
+        const id = [...new Uint8Array(hash)].map(b => b.toString(16).padStart(2, '0')).join('');
+        // Une adresse déjà enregistrée est refusée par la base (409) : rien à faire de plus.
+        await fetch(`${FIRESTORE}/contacts?documentId=${id}&key=${FIREBASE_KEY}`, {
+          method:'POST', headers:{'Content-Type':'application/json'}, keepalive:true,
+          body:JSON.stringify({fields:{email:{stringValue:email}, source:{stringValue:'accueil'}, createdAt:{integerValue:String(Date.now())}}})
+        });
+      };
+      const adresse = champ => {
+        const email = champ.value.trim().toLowerCase();
+        return champ.checkValidity() && /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) ? email : '';
+      };
 })();
 </script>
 <script src="visites.js" defer></script>
