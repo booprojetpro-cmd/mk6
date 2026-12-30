@@ -48,7 +48,7 @@ h2{font-size:clamp(44px,6.4vw,96px)}
 
 .bt{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:60px;padding:0 34px;background:var(--encre);color:#fff;font-size:19px;font-weight:750;letter-spacing:-.015em;text-decoration:none;white-space:nowrap;transition:background .2s,color .2s}
 .bt svg{width:18px;height:18px;transition:transform .25s cubic-bezier(.2,.8,.3,1)}
-.bt:hover{background:#3a383d}.bt.clair{background:#fff;color:var(--encre)}.bt.clair:hover{background:#dedbd5}.bt:hover svg{transform:translateX(5px)}
+.bt:hover{background:#3a383d}.bt.clair{background:#fff;color:var(--encre)}.bt.clair:hover{background:#dedbd5}.bt:hover svg{transform:translateX(5px)}.bt.vide{background:rgba(6,8,4,.5);box-shadow:inset 0 0 0 2px #fff}.bt.vide:hover{background:#fff;color:var(--encre)}.deux{display:flex;flex-wrap:wrap;gap:14px}
 
 /* barre */
 .barre{position:fixed;z-index:20;inset:0 0 auto;display:flex;align-items:center;gap:28px;padding:16px var(--bord);transition:background .3s,padding .3s}
@@ -170,7 +170,7 @@ h1{font-size:min(12.4vw,8.2svh,76px);white-space:nowrap}h2{font-size:min(10.3vw,
 .app,.carte .dedans{grid-template-columns:minmax(0,1fr)}
 .app{padding-block:96px 90px}.app .tache img{top:auto;bottom:-110px;width:100%;height:860px;object-position:30% 50%}.app .pose{order:2;min-height:600px}.note{padding:4px 0}
 .carte .dedans{gap:0;padding-block:30px 84px}.carte .film-carte{margin:-20px -46px -10px;order:-1}
-.fin{min-height:640px}.fin .mots{justify-content:space-between;align-items:stretch;padding:70px 16px 76px}#t-app{font-size:min(10.3vw,66px)}
+.fin{min-height:640px}.fin .mots{justify-content:space-between;align-items:stretch;padding:70px 16px 76px}.deux{display:grid;gap:12px}#t-app{font-size:min(10.3vw,66px)}
 .pied{grid-template-columns:1fr 1fr}.pied>div:first-child{grid-column:1/-1}
 }
 @media(max-width:480px){.piste{grid-template-columns:58px minmax(0,1fr) 48px;gap:14px;padding-right:12px}.piste img{width:58px;height:87px}.piste .rond{width:48px;height:48px}.piste b{font-size:21px}.piste small{font-size:14px}}
@@ -264,7 +264,7 @@ h1{font-size:min(12.4vw,8.2svh,76px);white-space:nowrap}h2{font-size:min(10.3vw,
   
   <div class="mots">
     <h2 id="t-fin" class="papier monte"><span>Votre</span> <span>bibliothèque</span> <span>est ouverte.</span></h2>
-    <a class="bt clair monte" style="--d:.1s" href="app.html">Ouvrir l’app <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a>
+    <div class="deux monte" style="--d:.1s"><a class="bt clair" href="app.html">Ouvrir l’app <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a><a class="bt vide" href="app.html#offres">Voir les tarifs</a></div>
   </div>
   
 </section>
