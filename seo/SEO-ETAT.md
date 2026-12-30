@@ -25,6 +25,8 @@ Plan, objectifs et calcul à rebours : [PLAN.md](PLAN.md). Règles des agents : 
 | Catalogue | 29/12/2026 | Livre 830 ajouté (Mein Kampf, document historique, édition en anglais avec avertissement) : 830 livres. Jamais suggéré sur les autres pages (`JAMAIS_PROPOSES` dans `outils/seo.py`) |
 | 4 | 50875a42 puis envoi suivant | Titres et descriptions de toutes les pages refaits pour le clic (pages livres : « lire en ligne, PDF, résumé » ou « fiche de lecture » ; sous-pages : œuvre, auteur, double intention) ; offre exacte partout (« premier livre offert » avec le compte gratuit, 2,99 € ensuite) ; réponse à « PDF » sur chaque page livre ; boutons vers la fiche du livre dans l'application (#livre-ID, plus d'écran de connexion) ; écoute gratuite mise en avant ; liens auteur, catégorie et livres proches sur les sous-pages ; page « livres gratuits » ; page bac 2028 ; 18 présentations d'auteurs ; 27 pages racine (canonical, robots, titres), page 404 ; couvertures dans le sitemap ; favicon-192.png et nom de site « Éditions Promet » ; fiches Le Banquet (366), Discours de la méthode (363), Les Précieuses ridicules (553) |
 
+Accueil refait le 30/12/2026 : `index.html` n'a plus de formulaire e-mail ni de fenêtre cadeau, tout mène à `app.html`. Titre, description et canonique inchangés ; tous les liens de l'ancien pied de page sont gardés dans le volet « Toutes les pages du site » ; FAQPage et ItemList réécrits pour correspondre au texte visible.
+
 Après la vague 4 : 2 252 pages générées, 54 œuvres avec fiche, 0 erreur, 0 avertissement.
 Avant la vague 4 (vague 3c) : 2 213 pages générées, 2 233 URL dans les sitemaps, 51 œuvres avec fiche, 448 fichiers de contenu validés, 0 erreur, 1 avertissement (doublon Richesse des nations).
 
