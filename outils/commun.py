@@ -8,7 +8,9 @@ SITE = "https://editionspromet.fr"
 AUDIO_LANG = {46: "fr"}   # livres audio dont la langue n'est pas celle de l'édition écrite (46 : Franklin, lu en français)
 TODAY = date.today().isoformat()
 E = lambda s: html.escape(str(s), quote=True)
-ORG_ID = SITE + "/#organisation"
+ORG_ID = SITE + "/#organization"   # même identifiant que sur la page d'accueil
+COMPTES = {"livres": 830, "audio": 40}   # mis à jour par seo.py avant la génération
+PARTAGE = SITE + "/assets/accueil/partage.jpg"   # image de partage par défaut (1200 x 630)
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
 
 def date_fr(iso):
@@ -82,13 +84,16 @@ def crumbs_html(items, rel):
 def org_ld():
     c = config()
     o = {"@context": "https://schema.org", "@type": "Organization", "@id": ORG_ID, "name": "Éditions Promet",
-         "alternateName": "PROMET", "url": SITE + "/", "logo": SITE + "/assets/logo-promet.png",
+         "alternateName": "PROMET", "url": SITE + "/",
+         "logo": {"@type": "ImageObject", "url": SITE + "/assets/logo-promet.png", "width": 600, "height": 600},
          "email": "editionspromet@protonmail.com"}
     if c.get("sameAs"): o["sameAs"] = c["sameAs"]
     return o
 
 def app_link(book_id, slug, kind="livre"):
-    return f"{SITE}/app.html?src=seo&p={slug}#{kind}-{book_id}"
+    """Toujours la fiche du livre dans l'application (#livre-ID) : elle s'affiche sans compte.
+    #lecture-ID et #audio-ID ouvraient directement l'écran de connexion (visiteur perdu)."""
+    return f"{SITE}/app.html?src=seo&p={slug}#livre-{book_id}"
 
 class Page:
     """Une page HTML du site. path = chemin relatif à la racine (ex. 'livres/x/resume.html')."""
@@ -104,9 +109,11 @@ class Page:
         if target == "": target = "index.html"
         return "../" * self.depth + target
 
-    def head(self, title, desc, image=None, lds=(), og_type="website", extra=""):
+    def head(self, title, desc, image=None, lds=(), og_type="website", extra="", robots=None):
         r = self.rel
-        img = (f'<meta property="og:image" content="{E(image)}"><meta name="twitter:image" content="{E(image)}">') if image else ""
+        if image: img = f'<meta property="og:image" content="{E(image)}"><meta name="twitter:image" content="{E(image)}">'
+        else: img = (f'<meta property="og:image" content="{PARTAGE}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">'
+                     f'<meta name="twitter:image" content="{PARTAGE}">')
         scripts = "".join(ld(x) for x in lds)
         return f'''<!doctype html>
 <html lang="fr-FR">
@@ -116,7 +123,7 @@ class Page:
 <meta name="theme-color" content="#050505">
 <title>{E(title)}</title>
 <meta name="description" content="{E(desc)}">
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
+<meta name="robots" content="{robots or 'index, follow, max-image-preview:large, max-snippet:-1'}">
 <link rel="canonical" href="{self.url}">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:type" content="{og_type}">
@@ -126,7 +133,8 @@ class Page:
 <meta property="og:url" content="{self.url}">
 <meta name="twitter:card" content="summary_large_image">
 {img}
-<link rel="icon" type="image/png" href="{r('icon.png?v=2')}">
+<link rel="icon" type="image/png" sizes="192x192" href="{r('favicon-192.png')}">
+<link rel="apple-touch-icon" sizes="180x180" href="{r('apple-touch-icon.png')}">
 <link rel="preload" as="font" type="font/woff2" href="{r('assets/anton.woff2')}" crossorigin>
 <link rel="stylesheet" href="{r('livres/seo.css')}">
 {extra}{scripts}
@@ -138,15 +146,19 @@ class Page:
 <main class="cadre">
 '''
 
-    def foot(self, sticky=None):
+    def foot(self, sticky=None, appel=True):
         r = self.rel
         bar = ""
         if sticky:
             label, href = sticky
             bar = f'<div class="barre-mobile"><a class="bt" href="{E(href)}">{E(label)}</a></div>\n'
+        elif appel:   # pages sans bouton propre (listes, guides, citations, études) : un appel discret, hors de <main> pour ne pas changer la date de mise à jour
+            bar = (f'<aside class="cta-bas"><div class="cadre"><p><strong>{COMPTES["livres"]} classiques à lire, {COMPTES["audio"]} livres audio à écouter.</strong> '
+                   'Le compte est gratuit : un livre offert chaque mois, à vous pour toujours. Sans abonnement.</p>'
+                   f'<a class="bt" href="{r("app.html")}?src=seo">Choisir mon premier livre</a></div></aside>\n')
         return f'''</main>
 {bar}<footer class="pied"><div class="cadre">
-<nav aria-label="Pied de page"><a href="{r('index.html')}">Accueil</a><a href="{r('livres/index.html')}">Tous les livres</a><a href="{r('bac-francais-2027.html')}">Bac de français 2027</a><a href="{r('fiches-de-lecture.html')}">Fiches de lecture</a><a href="{r('explications-lineaires.html')}">Explications linéaires</a><a href="{r('methode/index.html')}">Méthode</a><a href="{r('methode/figures-de-style.html')}">Figures de style</a><a href="{r('citations/index.html')}">Citations</a><a href="{r('quiz-litterature.html')}">Quiz</a><a href="{r('livres/livres-audio.html')}">Livres audio</a><a href="{r('listes/index.html')}">Listes de lecture</a><a href="{r('etudes/index.html')}">Études</a><a href="{r('defi-lecture-2027.html')}">Défi lecture 2027</a><a href="{r('ressources-enseignants.html')}">Profs et CDI</a><a href="{r('tarif.html')}">Tarif</a><a href="{r('a-propos.html')}">À propos</a><a href="{r('charte-editoriale.html')}">Charte éditoriale</a><a href="{r('nous-contacter.html')}">Contact</a><a href="{r('mentions-legales.html')}">Mentions légales</a></nav>
+<nav aria-label="Pied de page"><a href="{r('index.html')}">Accueil</a><a href="{r('livres/index.html')}">Tous les livres</a><a href="{r('bac-francais-2027.html')}">Bac de français 2027</a><a href="{r('fiches-de-lecture.html')}">Fiches de lecture</a><a href="{r('explications-lineaires.html')}">Explications linéaires</a><a href="{r('methode/index.html')}">Méthode</a><a href="{r('methode/figures-de-style.html')}">Figures de style</a><a href="{r('citations/index.html')}">Citations</a><a href="{r('quiz-litterature.html')}">Quiz</a><a href="{r('livres/livres-audio.html')}">Livres audio gratuits</a><a href="{r('listes/livres-gratuits-a-lire-en-ligne.html')}">Livres gratuits</a><a href="{r('listes/index.html')}">Listes de lecture</a><a href="{r('etudes/index.html')}">Études</a><a href="{r('defi-lecture-2027.html')}">Défi lecture 2027</a><a href="{r('ressources-enseignants.html')}">Profs et CDI</a><a href="{r('tarif.html')}">Tarif</a><a href="{r('a-propos.html')}">À propos</a><a href="{r('charte-editoriale.html')}">Charte éditoriale</a><a href="{r('nous-contacter.html')}">Contact</a><a href="{r('mentions-legales.html')}">Mentions légales</a></nav>
 <p>Éditions Promet · textes du domaine public, éditions numériques et livres audio · © 2026 Promet.</p></div></footer>
 </body>
 </html>
@@ -200,6 +212,7 @@ H_MUET = ("Honoré", "Henri", "Henry", "Hector", "Homère", "Horace", "Hérodote
 def de(a):
     """« de Voltaire », « d’Étienne de La Boétie »."""
     if a.startswith(("Comtesse ", "Marquise ", "Baronne ")): return "de la " + a[0].lower() + a[1:]
+    if a.startswith("Banque "): return "de la " + a
     if a.startswith(("Marquis ", "Comte ", "Duc ", "Baron ", "Général ", "Cardinal ")): return "du " + a[0].lower() + a[1:]
     return ("d’" if a[:1] in VOYELLES[:-2] or a.startswith(H_MUET) else "de ") + a
 
@@ -211,7 +224,13 @@ def de_titre(t):
 
 def nom_court(auteur):
     """Nom pour les titres : « Jean de La Fontaine » -> « La Fontaine », « Alfred de Musset » -> « Musset »."""
-    if auteur in ("Anatole France", "Comtesse de Ségur", "Alexandre Dumas", "Alexandre Dumas fils", "Saint Augustin", "Jules César", "Marc Aurèle", "Marco Polo"): return auteur
+    if auteur in ("Anatole France", "Comtesse de Ségur", "Alexandre Dumas", "Alexandre Dumas fils", "Saint Augustin", "Jules César", "Marc Aurèle", "Marco Polo", "Sun Tzu", "Lao Tseu"): return auteur
+    if re.search(r" (Ier|II|III|IV|V|VI)$", auteur): return auteur   # « Napoléon Ier »
+    if " et " in auteur:
+        g, d_ = auteur.rsplit(" et ", 1)
+        if "," in g or (len(g.split()) == 1 and len(d_.split()) == 1): return auteur   # trois auteurs, « Colette et Willy »
+        if len(g.split()) == 1: return nom_court(d_)                                   # « Jacob et Wilhelm Grimm » -> « Grimm »
+        return nom_court(g) + " et " + nom_court(d_)                                   # « Karl Marx et Friedrich Engels » -> « Marx et Engels »
     if auteur.endswith((" aîné", " fils", " père", " jeune")): return " ".join(auteur.split()[-2:])
     m = re.search(r"\b((?:La|Le|Du|Des|De) [A-ZÉ][\w’'-]+)$", auteur)
     return m.group(1) if m else auteur.split()[-1]

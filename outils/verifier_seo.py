@@ -12,6 +12,7 @@ pages = sorted(set(glob.glob(R + "/livres/**/*.html", recursive=True) + glob.glo
                    + [R + "/" + p for p in ("a-propos.html", "charte-editoriale.html", "bac-francais-2027.html", "ressources-enseignants.html", "fiches-de-lecture.html", "explications-lineaires.html", "quiz-litterature.html") if os.path.exists(R + "/" + p)]))
 bad, warn = 0, 0
 titles, descs, inbound = defaultdict(list), defaultdict(list), defaultdict(int)
+noindex = set()   # pages volontairement hors de l'index : ni doublon à signaler, ni présence attendue dans un sitemap
 def err(*a):
     global bad; bad += 1; print("ERREUR", *a)
 def avert(*a):
@@ -35,11 +36,13 @@ for f in pages:
     m = re.search(r"<title>(.*?)</title>", s)
     t = html.unescape(m.group(1)) if m else ""
     if not 10 <= len(t) <= 70: avert("TITRE longueur", len(t), rel)
-    titles[t].append(rel)
+    hors = '<meta name="robots" content="noindex' in s
+    if hors: noindex.add(rel)
+    else: titles[t].append(rel)
     m = re.search(r'<meta name="description" content="([^"]*)"', s)
     d = html.unescape(m.group(1)) if m else ""
     if not 50 <= len(d) <= 170: avert("DESCRIPTION longueur", len(d), rel)
-    descs[d].append(rel)
+    if not hors: descs[d].append(rel)
     if s.count("<h1") != 1: err("H1", s.count("<h1"), rel)
     if f'<link rel="canonical" href="{SITE}/{rel}">' not in s: err("CANONICAL", rel)
     if "%%MAJ" in s: err("DATE NON REMPLACÉE", rel)
@@ -56,7 +59,9 @@ sm = open(R + "/sitemap.xml", encoding="utf-8").read()
 locs = []
 for x in re.findall(r"<loc>([^<]+)</loc>", sm):
     locs += re.findall(r"<loc>([^<]+)</loc>", open(R + "/" + x[len(SITE) + 1:], encoding="utf-8").read())
-missing = [os.path.relpath(f, R) for f in pages if f"{SITE}/{os.path.relpath(f, R)}" not in locs]
+missing = [os.path.relpath(f, R) for f in pages if f"{SITE}/{os.path.relpath(f, R)}" not in locs and os.path.relpath(f, R) not in noindex]
+for x in sorted(noindex):
+    if f"{SITE}/{x}" in locs: err("PAGE NOINDEX DANS UN SITEMAP", x)
 for m in missing: err("ABSENTE DU SITEMAP", m)
 for u in locs:
     p = u[len(SITE) + 1:] or "index.html"

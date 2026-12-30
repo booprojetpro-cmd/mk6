@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="theme-color" content="#050505" />
-  <meta name="description" content="PROMET réunit 830 grands livres à lire, et des livres audio à écouter. Accès FREE gratuit, livre à l’unité dès 2,99 €, formules PLUS et PRO sans abonnement." />
+  <meta name="description" content="830 livres classiques à lire en ligne et des livres audio gratuits à écouter. Compte gratuit : un livre offert chaque mois. Sinon 2,99 € le livre, sans abonnement." />
   <title>Éditions Promet : livres classiques à lire et à écouter</title>
 
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
@@ -12,7 +12,7 @@
 
   <meta property="og:locale" content="fr_FR" />
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="PROMET" />
+  <meta property="og:site_name" content="Éditions Promet" />
   <meta property="og:title" content="Éditions Promet : livres classiques à lire et à écouter" />
   <meta property="og:description" content="830 grands livres à lire, des livres audio à écouter. Sans abonnement." />
   <meta property="og:url" content="https://editionspromet.fr/" />
@@ -28,7 +28,8 @@
   <link rel="preload" as="image" href="assets/accueil/mur.webp" media="(min-width:721px)" fetchpriority="high" />
   <link rel="preload" as="image" href="assets/accueil/mur-mobile.webp" media="(max-width:720px)" fetchpriority="high" />
   <link rel="preload" as="font" type="font/woff2" href="assets/anton.woff2" crossorigin />
-  <link rel="icon" type="image/png" href="icon.png?v=2" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
   <style>
     @font-face{font-family:"Anton";src:url("assets/anton.woff2") format("woff2");font-weight:400;font-display:swap}
     :root{
@@ -183,6 +184,8 @@
     .pied a{display:block;padding:6px 0;color:#c2c2c2;text-decoration:none}
     .pied a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
     .pied-bas{margin-top:38px;color:var(--gris)}
+    .pied-livres{margin-top:34px;padding-top:28px;border-top:1px solid #2a2a2a}
+    .pied-titre{display:block;padding:6px 0;color:#fff;font-weight:700}
 
     /* Cadeau */
     .languette{position:fixed;right:20px;bottom:20px;z-index:20;display:flex;align-items:center;gap:10px;min-height:50px;padding:0 20px 0 16px;border:0;clip-path:var(--taille);background:var(--rouge);color:#fff;font-size:16px;font-weight:760}
@@ -272,8 +275,8 @@
     }
     @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition-duration:.01ms!important;transition-delay:0s!important;animation-duration:.01ms!important}}
   </style>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://editionspromet.fr/#organization", "name": "PROMET", "url": "https://editionspromet.fr/", "logo": {"@type": "ImageObject", "url": "https://editionspromet.fr/assets/logo-promet.png"}}</script>
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://editionspromet.fr/#website", "url": "https://editionspromet.fr/", "name": "PROMET", "alternateName": "Éditions PROMET", "inLanguage": "fr-FR", "publisher": {"@id": "https://editionspromet.fr/#organization"}}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Organization", "@id": "https://editionspromet.fr/#organization", "name": "Éditions Promet", "alternateName": "PROMET", "url": "https://editionspromet.fr/", "logo": {"@type": "ImageObject", "url": "https://editionspromet.fr/assets/logo-promet.png", "width": 600, "height": 600}, "email": "editionspromet@protonmail.com"}</script>
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "@id": "https://editionspromet.fr/#website", "url": "https://editionspromet.fr/", "name": "Éditions Promet", "alternateName": ["PROMET", "Promet", "editionspromet.fr"], "inLanguage": "fr-FR", "publisher": {"@id": "https://editionspromet.fr/#organization"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ItemList", "@id": "https://editionspromet.fr/#top10", "name": "Le top 10 PROMET", "numberOfItems": 10, "itemListElement": [{"@type": "ListItem", "position": 1, "item": {"@type": "Book", "name": "Le Comte de Monte-Cristo", "author": {"@type": "Person", "name": "Alexandre Dumas"}, "image": "https://editionspromet.fr/couverture/mail/montecristo.jpg"}}, {"@type": "ListItem", "position": 2, "item": {"@type": "Book", "name": "L’Art de la guerre", "author": {"@type": "Person", "name": "Sun Tzu"}, "image": "https://editionspromet.fr/couverture/mail/artdelaguerre.jpg"}}, {"@type": "ListItem", "position": 3, "item": {"@type": "Book", "name": "Pensées pour moi-même", "author": {"@type": "Person", "name": "Marc Aurèle"}, "image": "https://editionspromet.fr/couverture/mail/penseemoimeme.jpg"}}, {"@type": "ListItem", "position": 4, "item": {"@type": "Book", "name": "La Richesse des nations", "author": {"@type": "Person", "name": "Adam Smith"}, "image": "https://editionspromet.fr/couverture/mail/richessedesnations.jpg"}}, {"@type": "ListItem", "position": 5, "item": {"@type": "Book", "name": "Le Prince", "author": {"@type": "Person", "name": "Nicolas Machiavel"}, "image": "https://editionspromet.fr/couverture/mail/leprince.jpg"}}, {"@type": "ListItem", "position": 6, "item": {"@type": "Book", "name": "Le Médecin des pauvres", "author": {"@type": "Person", "name": "Dr Henri Albéric Beauvillard"}, "image": "https://editionspromet.fr/couverture/mail/medecindesbroke.jpg"}}, {"@type": "ListItem", "position": 7, "item": {"@type": "Book", "name": "L’Odyssée", "author": {"@type": "Person", "name": "Homère"}, "image": "https://editionspromet.fr/couverture/mail/odyssee.jpg"}}, {"@type": "ListItem", "position": 8, "item": {"@type": "Book", "name": "La République", "author": {"@type": "Person", "name": "Platon"}, "image": "https://editionspromet.fr/couverture/mail/larepublique.jpg"}}, {"@type": "ListItem", "position": 9, "item": {"@type": "Book", "name": "Comment se faire des amis", "author": {"@type": "Person", "name": "Dale Carnegie"}, "image": "https://editionspromet.fr/couverture/mail/sefairedesamis.jpg"}}, {"@type": "ListItem", "position": 10, "item": {"@type": "Book", "name": "Introduction aux phénomènes", "author": {"@type": "Person", "name": "Géminos"}, "image": "https://editionspromet.fr/couverture/mail/phenomenegeminos.jpg"}}]}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "@id": "https://editionspromet.fr/#questions", "inLanguage": "fr-FR", "mainEntity": [{"@type": "Question", "name": "PROMET, qu’est-ce que c’est ?", "acceptedAnswer": {"@type": "Answer", "text": "Une bibliothèque numérique de grands livres, à lire et à écouter. Vous commencez gratuitement avec FREE, vous achetez un titre à l’unité, ou vous choisissez PLUS ou PRO selon votre rythme."}}, {"@type": "Question", "name": "Combien ça coûte ?", "acceptedAnswer": {"@type": "Answer", "text": "FREE est gratuit. Un livre s’achète 2,99 € et vous appartient pour toujours. PLUS coûte 7,99 € pour 1 mois et 55,99 € pour 1 an au lieu de 69,99 €. PRO coûte 14,99 € pour 1 mois et 129 € pour 1 an. Des durées de 5 et 10 ans existent aussi."}}, {"@type": "Question", "name": "Quelle différence entre PLUS et PRO ?", "acceptedAnswer": {"@type": "Answer", "text": "PLUS donne 5 tickets par mois : chaque ticket débloque pour toujours le livre de votre choix, à lire, écouter et télécharger. PRO ouvre tout le catalogue en lecture et audio illimités, avec 10 tickets par mois."}}, {"@type": "Question", "name": "Y a-t-il un prélèvement automatique ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Vous payez une seule fois, par carte, et la formule s’arrête d’elle-même à l’échéance. Votre carte n’est jamais débitée ensuite."}}, {"@type": "Question", "name": "Où puis-je lire ?", "acceptedAnswer": {"@type": "Answer", "text": "Sur ordinateur, téléphone et tablette. Votre progression et vos marque-pages restent liés à votre compte."}}, {"@type": "Question", "name": "Existe-t-il un accès gratuit ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. FREE donne accès aux livres marqués FREE, en lecture et en audio, avec publicité, et 1 ticket par mois. Les étudiants et demandeurs d’emploi peuvent aussi obtenir 6 mois de PLUS offerts sur justificatif."}}]}</script>
 </head>
@@ -520,6 +523,7 @@
           <a href="citations/index.html">Citations</a>
           <a href="quiz-litterature.html">Quiz de littérature</a>
           <a href="livres/livres-audio.html">Livres audio gratuits</a>
+          <a href="listes/livres-gratuits-a-lire-en-ligne.html">Livres gratuits à lire en ligne</a>
           <a href="listes/index.html">Listes de lecture</a>
           <a href="etudes/index.html">Études</a>
           <a href="a-propos.html">À propos</a>
@@ -532,6 +536,60 @@
           <a href="confidentialite.html">Confidentialité</a>
           <a href="cookies.html">Préférences de cookies</a>
           <a href="mentions-legales.html">Mentions légales</a>
+        </div>
+      </nav>
+      <nav class="pied pied-livres" aria-label="Livres, livres audio et fiches les plus consultés">
+        <div>
+          <span class="pied-titre">Les plus lus</span>
+          <a href="livres/le-comte-de-monte-cristo-alexandre-dumas.html">Le Comte de Monte-Cristo</a>
+          <a href="livres/lart-de-la-guerre-sun-tzu.html">L’Art de la guerre</a>
+          <a href="livres/pensees-pour-moi-meme-marc-aurele.html">Pensées pour moi-même</a>
+          <a href="livres/la-richesse-des-nations-adam-smith.html">La Richesse des nations</a>
+          <a href="livres/le-prince-nicolas-machiavel.html">Le Prince</a>
+          <a href="livres/le-medecin-des-pauvres-dr-henri-alberic-beauvillard.html">Le Médecin des pauvres</a>
+          <a href="livres/lodyssee-homere.html">L’Odyssée</a>
+          <a href="livres/la-republique-platon.html">La République</a>
+          <a href="livres/les-miserables-victor-hugo.html">Les Misérables</a>
+          <a href="livres/introduction-aux-phenomenes-geminos.html">Introduction aux phénomènes</a>
+        </div>
+        <div>
+          <span class="pied-titre">Livres audio gratuits</span>
+          <a href="livres/pensees-pour-moi-meme-marc-aurele/livre-audio.html">Pensées pour moi-même (audio)</a>
+          <a href="livres/le-horla-guy-de-maupassant/livre-audio.html">Le Horla (audio)</a>
+          <a href="livres/candide-ou-loptimisme-voltaire/livre-audio.html">Candide ou l’Optimisme (audio)</a>
+          <a href="livres/le-prince-nicolas-machiavel/livre-audio.html">Le Prince (audio)</a>
+          <a href="livres/lart-de-la-guerre-sun-tzu/livre-audio.html">L’Art de la guerre (audio)</a>
+          <a href="livres/le-colonel-chabert-honore-de-balzac/livre-audio.html">Le Colonel Chabert (audio)</a>
+          <a href="livres/discours-de-la-servitude-volontaire-etienne-de-la-boetie/livre-audio.html">Discours de la servitude volontaire (audio)</a>
+          <a href="livres/apologie-de-socrate-platon/livre-audio.html">Apologie de Socrate (audio)</a>
+          <a href="livres/de-la-brievete-de-la-vie-seneque/livre-audio.html">De la brièveté de la vie (audio)</a>
+          <a href="livres/micromegas-voltaire/livre-audio.html">Micromégas (audio)</a>
+        </div>
+        <div>
+          <span class="pied-titre">Fiches de lecture</span>
+          <a href="livres/discours-de-la-servitude-volontaire-etienne-de-la-boetie.html">Discours de la servitude volontaire</a>
+          <a href="livres/on-ne-badine-pas-avec-lamour-alfred-de-musset.html">On ne badine pas avec l’amour</a>
+          <a href="livres/therese-raquin-emile-zola.html">Thérèse Raquin</a>
+          <a href="livres/pot-bouille-emile-zola.html">Pot-Bouille</a>
+          <a href="livres/entretiens-sur-la-pluralite-des-mondes-fontenelle.html">Entretiens sur la pluralité des mondes</a>
+          <a href="livres/candide-ou-loptimisme-voltaire.html">Candide ou l’Optimisme</a>
+          <a href="livres/le-horla-guy-de-maupassant.html">Le Horla</a>
+          <a href="livres/cyrano-de-bergerac-edmond-rostand.html">Cyrano de Bergerac</a>
+          <a href="livres/le-cid-pierre-corneille.html">Le Cid</a>
+          <a href="livres/le-dernier-jour-dun-condamne-victor-hugo.html">Le Dernier Jour d’un condamné</a>
+        </div>
+        <div>
+          <span class="pied-titre">Genres et auteurs</span>
+          <a href="livres/categorie-philosophie.html">Livres de philosophie</a>
+          <a href="livres/categorie-roman.html">Romans classiques</a>
+          <a href="livres/categorie-policier.html">Romans policiers</a>
+          <a href="livres/categorie-science-fiction.html">Science-fiction</a>
+          <a href="livres/categorie-aventure.html">Romans d’aventure</a>
+          <a href="livres/auteur-victor-hugo.html">Victor Hugo</a>
+          <a href="livres/auteur-emile-zola.html">Émile Zola</a>
+          <a href="livres/auteur-honore-de-balzac.html">Honoré de Balzac</a>
+          <a href="livres/auteur-guy-de-maupassant.html">Guy de Maupassant</a>
+          <a href="livres/auteur-jules-verne.html">Jules Verne</a>
         </div>
       </nav>
       <p class="pied-bas">© 2026 Éditions PROMET</p>

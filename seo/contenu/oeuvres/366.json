@@ -1,0 +1,642 @@
+{
+  "id": 366,
+  "titre_court": "Le Banquet",
+  "genre": "dialogue philosophique",
+  "date": "vers 380 av. J.-C.",
+  "reponse_directe": "Le Banquet est un dialogue de Platon écrit vers 380 av. J.-C. Chez le poète Agathon, à Athènes, six convives font tour à tour l’éloge de l’Amour. Socrate rapporte la leçon de Diotime : aimer, c’est désirer ce qui nous manque et monter des beaux corps jusqu’à la beauté éternelle. Alcibiade, ivre, arrive le dernier et fait l’éloge de Socrate.",
+  "resume_court": "Apollodore raconte un souper donné autrefois par le poète tragique Agathon. Les invités décident de boire peu et de louer l’Amour chacun à son tour. Phèdre, Pausanias, le médecin Éryximaque, le comique Aristophane et Agathon parlent d’abord. Socrate réfute Agathon, puis rapporte l’enseignement de Diotime sur le désir, l’immortalité et la beauté. Alcibiade surgit, couronné et ivre, et raconte comment Socrate a résisté à sa beauté. Au matin, Socrate, toujours éveillé, s’en va avec Aristodème.",
+  "resume": [
+    "Le texte lu ici est une traduction française du XIXe siècle, celle de Victor Cousin. Elle donne aux dieux leurs noms latins : Jupiter, Vénus, Vulcain, Bacchus, et l’Amour pour Éros. Les repères entre crochets, de 172a à 223d, sont la pagination traditionnelle de Platon.",
+    "Le récit est emboîté. Apollodore, disciple récent de Socrate, raconte à un ami un souper auquel il n’a pas assisté. Il en tient le détail d’Aristodème, « ce petit homme qui va toujours nu-pieds », et il l’a déjà raconté quelques jours plus tôt à Glaucon, sur la route de Phalère à Athènes. La scène est ancienne : elle a lieu le lendemain de la fête donnée par Agathon pour le prix de sa première tragédie.",
+    "Ce soir-là, Aristodème croise Socrate, baigné et chaussé de sandales, qui l’emmène chez Agathon sans invitation. En route, Socrate s’arrête pour réfléchir sur la porte d’une maison voisine et n’arrive qu’au milieu du repas. Après le souper, les convives, fatigués par les excès de la veille, décident de boire modérément. Le médecin Éryximaque renvoie la joueuse de flûte et propose un sujet inspiré par Phèdre : chacun prononcera « un discours à la louange de l’Amour ».",
+    "Phèdre ouvre la série. L’Amour est pour lui le plus ancien des dieux et celui qui rend courageux : une armée d’amants serait invincible. Alceste et Achille en sont la preuve, Orphée le contre-exemple. Pausanias corrige : il existe deux Amours, comme il existe deux Vénus. L’amour populaire s’attache au corps, l’amour céleste à l’âme et à la vertu. Aristophane a le hoquet et cède son tour à Éryximaque. Le médecin étend l’amour à toute la nature : la médecine, la musique, les saisons et la divination consistent à accorder des contraires.",
+    "Guéri par un éternuement, Aristophane raconte un mythe. Les premiers humains étaient doubles et ronds, avec quatre bras et quatre jambes. Ils voulurent monter au ciel. Jupiter les coupa en deux pour les affaiblir. Depuis, chaque moitié cherche la sienne, et l’amour est le désir de retrouver l’unité perdue. Agathon, l’hôte, prononce ensuite un éloge brillant : l’Amour est le plus jeune, le plus délicat, le plus beau des dieux, et il possède toutes les vertus.",
+    "Socrate feint l’admiration, puis interroge Agathon. On ne désire que ce qu’on n’a pas. Si l’Amour désire le beau, c’est qu’il en manque : il n’est donc ni beau ni bon. Socrate rapporte alors les leçons d’une femme de Mantinée, Diotime. L’Amour n’est pas un dieu mais un démon, intermédiaire entre les mortels et les immortels. Fils de Poros et de Penia, conçu le jour de la naissance de Vénus, il est pauvre et inventif, ni savant ni ignorant : il est philosophe.",
+    "Diotime définit ensuite son but. Aimer, c’est vouloir posséder toujours le bon, donc désirer l’immortalité. Les mortels y parviennent par la génération : les uns font des enfants, les autres enfantent des poèmes, des lois et des vertus. Elle décrit enfin les degrés d’une initiation. On aime un beau corps, puis tous les beaux corps, puis les belles âmes, les belles actions, les sciences, jusqu’à voir soudain une beauté éternelle, qui ne naît ni ne périt.",
+    "Les applaudissements sont interrompus par un grand bruit. Alcibiade entre, ivre, couronné de violettes et de lierre, pour couronner Agathon. Il découvre Socrate à côté de lui et le couronne aussi. Invité à parler, il refuse de louer l’Amour et fait l’éloge de Socrate. Il le compare aux Silènes des sculpteurs, laids dehors et pleins de statues divines dedans. Il raconte la nuit où il s’est offert à lui sans rien obtenir, puis l’endurance de Socrate à Potidée et son calme dans la déroute de Delium.",
+    "Socrate répond que ce discours visait à le brouiller avec Agathon. Une bande de fêtards envahit la salle et tout le monde doit boire. Aristodème s’endort. Au chant du coq, il voit Socrate discuter encore avec Agathon et Aristophane : le même homme, soutient-il, doit savoir composer la comédie et la tragédie. Les deux poètes s’endorment. Socrate se lève, va au lycée, se baigne et passe la journée comme d’habitude."
+  ],
+  "these_plan": [
+    "Thèse. L’amour n’est pas un dieu comblé mais un désir : il naît d’un manque et cherche à posséder toujours le bon. Bien conduit, il mène des beaux corps aux belles âmes, puis à la contemplation d’une beauté éternelle, source de la vraie vertu.",
+    "Prologue (172a-178a). Apollodore rapporte le récit d’Aristodème. Arrivée de Socrate chez Agathon, choix de boire peu et de louer l’Amour.",
+    "Cinq éloges préparatoires (178a-197e). Phèdre : l’Amour, dieu ancien, donne le courage. Pausanias : deux Amours, l’un populaire, l’autre céleste. Éryximaque : l’amour est une harmonie présente dans toute la nature. Aristophane : l’amour répare une unité perdue. Agathon : l’Amour est jeune, beau et vertueux.",
+    "Le discours de Socrate (198a-212c). Réfutation d’Agathon : l’Amour manque de ce qu’il désire. Leçon de Diotime : l’Amour est un démon intermédiaire, fils de Poros et de Penia ; son objet est la génération dans la beauté, donc l’immortalité ; son terme est la vue de la beauté en soi.",
+    "L’éloge de Socrate par Alcibiade (212c-222b). Le portrait du maître montre la doctrine en acte : Socrate ressemble à l’Amour décrit par Diotime, et sa beauté est intérieure.",
+    "Épilogue (222c-223d). Jeu de places entre Socrate, Agathon et Alcibiade, irruption des buveurs, dernière discussion sur la comédie et la tragédie, départ de Socrate au matin."
+  ],
+  "chapitres": [
+    {
+      "titre": "Prologue : le récit d’Apollodore et l’arrivée chez Agathon (172a-178a)",
+      "resume": "Apollodore accepte de raconter à un ami le souper donné jadis par Agathon. Il n’y était pas : il répète ce que lui a dit Aristodème, et il vient de faire le même récit à Glaucon. Aristodème avait rencontré Socrate sortant du bain, en sandales, et l’avait suivi sans être invité. Socrate reste en arrière pour méditer et entre quand le repas est à moitié fini. Agathon le fait asseoir près de lui. Pausanias et Aristophane, encore fatigués de la veille, demandent qu’on boive peu. Éryximaque renvoie la joueuse de flûte et propose que chacun loue l’Amour, en commençant par Phèdre, qui a eu l’idée. Socrate approuve.",
+      "citation": "Je me suis fait beau pour aller chez un beau garçon."
+    },
+    {
+      "titre": "Discours de Phèdre : l’Amour, le plus ancien des dieux (178a-180b)",
+      "resume": "Phèdre s’appuie sur Hésiode et Parménide : l’Amour n’a ni père ni mère, il est donc le plus ancien des dieux. Il est aussi le plus utile, car il inspire « la honte du mal et l’émulation du bien ». Personne ne veut être vu lâche par celui qu’il aime ; une armée d’amants et d’aimés pourrait vaincre le monde. Trois exemples suivent. Alceste meurt pour son époux et les dieux lui rendent la vie. Orphée, qui n’a pas osé mourir, ne reçoit que le fantôme de sa femme. Achille venge Patrocle en sachant qu’il en mourra : il est envoyé dans les îles des bienheureux. Aristodème a oublié les discours suivants et passe à Pausanias.",
+      "citation": "celui qui aime est quelque chose de plus divin que celui qui est aimé ; car il est possédé d’un dieu"
+    },
+    {
+      "titre": "Discours de Pausanias : l’Amour populaire et l’Amour céleste (180c-185c)",
+      "resume": "Pausanias refuse de louer l’Amour en bloc. Il y a deux Vénus, l’Uranie et la Populaire, donc deux Amours. Aucune action n’est bonne ou mauvaise en soi : tout dépend de la manière. L’amour populaire vise le corps et s’envole quand la beauté passe. L’amour céleste s’attache à des jeunes gens dont l’intelligence s’éveille et dure toute la vie. Pausanias compare les coutumes : en Élide et en Béotie on cède sans façon, sous les tyrans on interdit l’amour, à Athènes la règle est subtile. Il n’est honorable de céder que pour devenir meilleur. Aristophane, pris de hoquet, laisse alors son tour à Éryximaque, qui lui conseille de retenir son souffle ou d’éternuer.",
+      "citation": "La conclusion est donc qu’il est beau d’aimer pour la vertu."
+    },
+    {
+      "titre": "Discours d’Éryximaque : l’amour dans toute la nature (185e-188e)",
+      "resume": "Le médecin reprend la distinction de Pausanias et l’élargit. L’amour ne loge pas seulement dans les âmes : il agit dans les corps, les animaux, les plantes. La médecine consiste à favoriser le bon amour du corps et à combattre le mauvais, en réconciliant le froid et le chaud, le sec et l’humide. La musique fait de même avec le grave et l’aigu ; Éryximaque corrige au passage une formule d’Héraclite. Les saisons sont fertiles quand les éléments s’aiment avec mesure, ravagées par la peste et la grêle dans le cas contraire. La divination règle enfin l’amitié des dieux et des hommes. Le hoquet d’Aristophane a cessé grâce à l’éternuement, et les deux hommes se taquinent.",
+      "citation": "la médecine est la science de l’amour dans les corps relativement à la réplétion et à l’évacuation"
+    },
+    {
+      "titre": "Discours d’Aristophane : le mythe des moitiés séparées (189a-193e)",
+      "resume": "Aristophane annonce un discours d’un autre genre. Autrefois, dit-il, il y avait trois sortes d’humains : le mâle, la femelle et l’androgyne. Tous étaient ronds, avec quatre bras, quatre jambes et deux visages. Ils attaquèrent les dieux. Jupiter les coupa en deux, et Apollon referma la peau sur le nombril. Les moitiés s’enlaçaient jusqu’à mourir de faim ; Jupiter déplaça donc leurs organes pour permettre l’union. Chacun cherche depuis sa moitié, homme ou femme selon l’être d’origine. Si Vulcain proposait aux amants de les fondre en un seul, aucun ne refuserait. L’amour est le nom de cette poursuite. Il faut honorer les dieux pour ne pas être coupé une seconde fois.",
+      "citation": "Chacun de nous n’est donc qu’une moitié d’homme"
+    },
+    {
+      "titre": "Discours d’Agathon : l’Amour jeune, beau et vertueux (194e-197e)",
+      "resume": "Avant de parler, Agathon échange quelques répliques avec Socrate sur la peur du public ; Phèdre les arrête. Le poète fixe sa méthode : dire ce qu’est l’Amour, puis ses bienfaits. Contre Phèdre, il le déclare le plus jeune des dieux. Il est délicat, puisqu’il habite les âmes tendres, subtil, et vit parmi les fleurs. Il réunit quatre vertus : la justice, la tempérance, la force, car il domine Mars, et l’habileté, car il rend poète. Les dieux lui doivent leurs arts. Le discours s’achève sur une cascade de formules rythmées. On applaudit. Socrate compare cette éloquence à celle de Gorgias et dit ne savoir louer qu’en disant vrai.",
+      "citation": "l’Amour est un poète si habile qu’il rend poète qui il veut"
+    },
+    {
+      "titre": "Discours de Socrate : la réfutation d’Agathon et la leçon de Diotime (199c-212c)",
+      "resume": "Socrate questionne Agathon : l’amour est amour de quelque chose, et de ce qui lui manque. Désirant le beau, l’Amour n’est donc pas beau. Socrate raconte ensuite ce que Diotime, femme de Mantinée, lui a appris. L’Amour n’est ni beau ni laid, ni dieu ni mortel : c’est un démon, né de Poros et de Penia, toujours en quête, philosophe. Ce que veulent les hommes, c’est posséder toujours le bon. L’acte propre de l’amour est d’engendrer dans la beauté, par le corps ou par l’esprit, pour atteindre l’immortalité. Diotime décrit enfin la montée par degrés : d’un beau corps à tous, puis aux âmes, aux lois, aux sciences, jusqu’à la beauté éternelle elle-même.",
+      "citation": "Je tiens d’elle tout ce que je sais sur l’amour."
+    },
+    {
+      "titre": "Discours d’Alcibiade : l’éloge de Socrate et la fin du banquet (212c-223d)",
+      "resume": "Alcibiade fait irruption, ivre, pour couronner Agathon. Il aperçoit Socrate, s’en étonne, le couronne à son tour et exige que l’on boive. Prié de parler, il loue Socrate. Il le compare aux Silènes qui s’ouvrent et au satyre Marsyas : ses paroles bouleversent et font honte. Il avoue avoir voulu échanger sa beauté contre la sagesse de Socrate, et avoir dormi une nuit contre lui sans résultat. Il rappelle son endurance à Potidée, où Socrate lui sauva la vie, et son sang-froid à Delium. Socrate répond que cet éloge visait à le séparer d’Agathon. Des fêtards entrent, on boit. Au matin, Socrate discute encore avec Agathon et Aristophane, les endort et s’en va.",
+      "citation": "nul homme au monde, n’a jamais vu Socrate ivre"
+    }
+  ],
+  "personnages_intro": "Le Banquet réunit des Athéniens connus : deux poètes, un médecin, un amateur de discours, un homme politique et un philosophe. Deux narrateurs transmettent la scène, et une femme absente, Diotime, donne à Socrate sa doctrine.",
+  "personnages": [
+    {
+      "nom": "Socrate",
+      "role": "philosophe, sixième orateur, héros du dialogue",
+      "description": "Il arrive baigné et chaussé, ce qui ne lui est pas ordinaire, puis s’arrête en chemin pour méditer. Il dit ne rien savoir, sauf en matière d’amour. Devant l’éloge d’Agathon, il feint d’être écrasé, puis démonte ce discours en quelques questions. Il ne parle pas en son nom : il rapporte la leçon de Diotime et se donne le rôle de l’élève. Le portrait d’Alcibiade le montre sous un autre jour : laid comme un Silène, moqueur, insensible au froid, à la faim, au vin, à l’argent et à la beauté d’Alcibiade. Pauvre, pieds nus, toujours en quête, il ressemble à l’Amour décrit par Diotime. Au matin, il veille encore quand les deux poètes s’endorment.",
+      "citation": "moi qui fais profession de ne savoir que l’amour",
+      "citation_source": "prologue (177d)"
+    },
+    {
+      "nom": "Diotime",
+      "role": "femme de Mantinée, qui a instruit Socrate sur l’amour",
+      "description": "Elle n’assiste pas au souper : Socrate rapporte leurs entretiens passés. Il la dit savante en amour et en bien d’autres choses ; elle aurait prescrit aux Athéniens des sacrifices qui retardèrent une peste de dix ans. Elle interroge Socrate comme il vient d’interroger Agathon et le corrige avec autorité, parfois avec un sourire. C’est elle qui raconte la naissance de l’Amour, définit son objet et décrit les degrés qui mènent à la beauté éternelle. Elle parle le langage des mystères et doute que Socrate puisse la suivre jusqu’au bout. Socrate l’appelle aussi l’étrangère de Mantinée.",
+      "citation": "C’est un grand démon, Socrate",
+      "citation_source": "discours de Socrate (202d)"
+    },
+    {
+      "nom": "Alcibiade",
+      "role": "jeune homme politique, dernier orateur, épris de Socrate",
+      "description": "Il arrive tard, à moitié ivre, soutenu par une joueuse de flûte, la tête chargée de violettes, de lierre et de bandelettes. Il se nomme lui-même président de la boisson. Beau, riche, sûr de son charme, il raconte pourtant un échec : il a cru séduire Socrate pour obtenir sa science, et Socrate n’a pas bougé. Depuis, il oscille entre la honte et la fuite. Il sait qu’il néglige ses propres affaires pour celles des Athéniens et cède à la popularité dès qu’il quitte son maître. Son éloge mêle admiration et reproche ; il parle de Socrate comme un amant éconduit.",
+      "citation": "il est en effet le seul devant qui je rougisse",
+      "citation_source": "discours d’Alcibiade (216b)"
+    },
+    {
+      "nom": "Agathon",
+      "role": "poète tragique, hôte du souper, cinquième orateur",
+      "description": "Il vient de remporter le prix avec sa première tragédie, devant plus de trente mille Grecs selon Socrate. Jeune et beau, il reçoit avec élégance et laisse ses esclaves servir à leur guise. Son éloge de l’Amour est le plus orné : antithèses, rythme, citations d’Homère. Il a le mérite de poser une méthode que Socrate reprendra, dire d’abord ce qu’est l’Amour. Interrogé, il reconnaît vite son erreur : « je n’avais pas bien compris ce que je disais ». À la fin, Socrate et Alcibiade se disputent la place à côté de lui.",
+      "citation": "Tu te moques, Socrate",
+      "citation_source": "prologue (175e)"
+    },
+    {
+      "nom": "Aristophane",
+      "role": "poète comique, quatrième orateur",
+      "description": "Dévoué à Bacchus et à Vénus selon Socrate, il a beaucoup bu la veille. Un hoquet lui fait perdre son tour, puis il se moque du remède d’Éryximaque. Il craint non de faire rire, ce qui est son métier, mais de dire des choses ridicules. Son mythe des humains coupés en deux est drôle par ses images, l’œuf tranché, la sole, la bourse refermée, et grave par son sujet : chacun souffre d’être incomplet. Il veut répondre quand Diotime, par la bouche de Socrate, critique l’idée de moitié, mais Alcibiade entre. Il s’endort le premier à l’aube.",
+      "citation": "Ces moitiés cherchent toujours leurs moitiés.",
+      "citation_source": "discours d’Aristophane (191d)"
+    },
+    {
+      "nom": "Phèdre",
+      "role": "premier orateur, à l’origine du sujet",
+      "description": "Phèdre de Myrrhinos se plaint depuis longtemps qu’aucun poète n’ait loué l’Amour, alors qu’on a écrit un éloge du sel. Éryximaque l’appelle « le père de l’idée ». Petit buveur, il suit volontiers les avis du médecin. Son discours est celui d’un lecteur de poètes : il cite Hésiode, Parménide, Homère, et raisonne par exemples héroïques. Pendant la soirée, il veille au respect de la règle : il interrompt Socrate et Agathon qui commençaient à dialoguer. Pausanias, Agathon et Socrate s’adressent à lui en parlant. Il rentre chez lui quand la fête dégénère.",
+      "citation": "Il n’y a que parmi les amans que l’on sait mourir l’un pour l’autre.",
+      "citation_source": "discours de Phèdre (179b)"
+    },
+    {
+      "nom": "Pausanias",
+      "role": "deuxième orateur, proche d’Agathon",
+      "description": "Il ouvre la discussion sur la boisson, car il est encore fatigué de la veille. Son discours ressemble à un plaidoyer : il distingue, compare les lois des cités, lève une contradiction apparente dans les mœurs d’Athènes. Il défend un amour durable entre un homme mûr et un jeune homme qui veut devenir meilleur, et voudrait une loi contre ceux qui s’attachent à de trop jeunes garçons. Aristophane laisse entendre que Pausanias et Agathon forment un couple, peut-être deux moitiés réunies.",
+      "citation": "Toute action est de soi indifférente",
+      "citation_source": "discours de Pausanias (180e)"
+    },
+    {
+      "nom": "Éryximaque",
+      "role": "médecin, fils d’Acumènos, troisième orateur",
+      "description": "Il règle la soirée comme une ordonnance : pas d’ivresse, pas de joueuse de flûte, un sujet de conversation. Il soigne le hoquet d’Aristophane et parle à sa place. Son discours part de son métier, qu’il veut honorer, et voit partout l’accord des contraires. Il est un peu solennel et supporte mal les plaisanteries d’Aristophane. Quand Alcibiade arrive, c’est encore lui qui rappelle la règle et lui demande un discours. Il quitte la maison avec Phèdre lorsque les buveurs envahissent la salle.",
+      "citation": "Mon expérience de médecin m’a parfaitement prouvé que rien n’est plus pernicieux à l’homme que l’excès du vin",
+      "citation_source": "prologue (176d)"
+    },
+    {
+      "nom": "Apollodore",
+      "role": "narrateur, disciple récent de Socrate",
+      "description": "Il raconte tout le dialogue à un ami. Il fréquente Socrate depuis moins de trois ans et juge sa vie d’avant misérable. Il méprise les conversations des riches et des gens d’affaires. On lui a donné le surnom de furieux ; son ami dit ne pas savoir pourquoi, mais retrouve ce trait dans ses discours. Il n’était pas au souper : il était encore très jeune à l’époque. Il a vérifié auprès de Socrate plusieurs points du récit d’Aristodème, et prévient qu’il ne peut pas tout rendre mot pour mot.",
+      "citation": "il n’y a rien au monde où je prenne tant de plaisir",
+      "citation_source": "prologue (173c)"
+    },
+    {
+      "nom": "Aristodème",
+      "role": "témoin du souper, source du récit",
+      "description": "Aristodème, de Cydathène, est un petit homme qui marche toujours pieds nus, très attaché à Socrate à l’époque du souper. Il arrive chez Agathon sans invitation et seul, puisque Socrate s’est arrêté en route. Placé près d’Éryximaque, il écoute : le récit ne rapporte aucun discours de lui. Il a oublié certains éloges et s’endort à la fin : le lecteur ne connaît donc pas tout. À l’aube, il repart avec Socrate, qu’il accompagne selon sa coutume.",
+      "citation": "J’ai bien peur, dis-je à Socrate, de n’être pas l’homme que tu voudrais",
+      "citation_source": "prologue (174c)"
+    },
+    {
+      "nom": "L’Amour",
+      "role": "objet de tous les éloges, dieu pour les uns, démon pour Diotime",
+      "description": "Chaque orateur lui donne un visage. Phèdre en fait le plus ancien des dieux, Agathon le plus jeune. Pausanias le dédouble. Éryximaque en fait une force qui règle les corps et les saisons. Pour Aristophane, il est un médecin qui recoud notre nature. Diotime le prive de sa divinité : fils de Poros et de Penia, il est pauvre, sans chaussure, sans domicile, mais chasseur habile et toujours à la poursuite du beau. Il n’est pas l’être aimé : il est celui qui aime.",
+      "citation": "l’Amour est amoureux de la sagesse",
+      "citation_source": "discours de Socrate, paroles de Diotime (204b)"
+    },
+    {
+      "nom": "Poros et Penia",
+      "role": "parents de l’Amour dans le récit de Diotime",
+      "description": "Poros, fils de Métis, s’enivre de nectar au festin donné pour la naissance de Vénus et s’endort dans le jardin de Jupiter. Penia, venue mendier à la porte, se couche auprès de lui pour avoir un enfant. Les notes du traducteur donnent le sens de leurs noms : Abondance pour Poros, Pauvreté pour Penia. Leur fils hérite des deux : le dénuement de sa mère, les ressources de son père."
+    },
+    {
+      "nom": "Glaucon et l’ami d’Apollodore",
+      "role": "auditeurs du récit",
+      "description": "Glaucon a rattrapé Apollodore sur la route de Phalère pour lui demander ce qui s’était dit chez Agathon ; il croyait la réunion récente. L’ami, qui n’est pas nommé, reçoit le même récit quelques jours plus tard et reproche à Apollodore de dire toujours du mal de lui-même et des autres. Ces deux curieux montrent que le souper est devenu célèbre à Athènes et qu’on se le raconte de bouche en bouche."
+    }
+  ],
+  "analyse_intro": "Le Banquet n’expose pas une thèse d’un seul bloc. Sept voix se succèdent, chacune corrige la précédente, et la dernière parle d’un homme au lieu de parler d’un dieu. Lire l’œuvre, c’est suivre cette progression et voir ce que Socrate garde ou rejette de chaque discours.",
+  "themes": [
+    {
+      "titre": "Qu’est-ce que l’amour selon Platon dans Le Banquet ?",
+      "texte": [
+        "La définition se construit en deux temps. Socrate obtient d’abord d’Agathon un aveu simple : on ne désire pas ce qu’on possède. Même l’homme riche qui souhaite la richesse désire en réalité la garder demain. Le bilan tient en une phrase : « Premièrement l’Amour est amour de quelque chose, en second lieu, d’une chose qui lui manque. » Si l’Amour désire le beau, il n’est pas beau. Tous les éloges précédents tombent d’un coup, puisqu’ils décrivaient un dieu parfait.",
+        "Diotime évite ensuite l’excès inverse. Ne pas être beau ne veut pas dire être laid, comme l’opinion vraie n’est ni science ni ignorance. L’Amour occupe un entre-deux : c’est un démon, « l’interprète et l’entremetteur entre les dieux et les hommes ». Elle reproche à Socrate d’avoir confondu « l’objet aimé, non le sujet aimant ». L’amour n’est pas ce qu’on admire, c’est l’élan de celui qui cherche.",
+        "Elle élargit enfin le mot. Tout désir de bonheur est amour, comme toute invention est poésie. La formule générale est celle-ci : « l’amour consiste à vouloir posséder toujours le bon ». Le mot toujours compte : il fait du désir d’immortalité le fond de tout amour, du couple qui a des enfants jusqu’au législateur qui laisse des lois."
+      ],
+      "citations": [
+        "Donc l’Amour manque de beauté.",
+        "l’amour consiste à vouloir posséder toujours le bon"
+      ]
+    },
+    {
+      "titre": "Que signifie le mythe de l’androgyne raconté par Aristophane ?",
+      "texte": [
+        "Le mythe explique un sentiment que les amants ne savent pas formuler. Les humains d’origine étaient doubles et de trois sortes : mâle, femelle, et androgyne, qui réunissait les deux sexes. Leur force les rendit insolents. Jupiter les coupa « de la même manière que l’on sépare une sole ». Chacun de nous est donc la moitié d’un être et porte une blessure, dont le nombril est la cicatrice.",
+        "L’amour est alors une nostalgie : « la poursuite de cette unité s’appelle amour ». Le récit rend compte de toutes les attirances, selon l’être dont on provient : les moitiés d’androgyne aiment l’autre sexe, les autres leur propre sexe. La scène de Vulcain en donne le sens. Si le dieu forgeron offrait aux amants de les fondre en un seul être, tous accepteraient. Ce qu’ils cherchent n’est pas le plaisir, mais quelque chose que l’âme « devine » sans pouvoir le dire.",
+        "Le mythe est comique par ses détails et inquiet par sa morale : une seconde coupure menace les impies. Platon ne s’y arrête pas. Diotime répond qu’on n’aime ni sa moitié ni son tout s’ils ne sont pas bons : on se fait bien couper un bras malade. L’amour ne regarde pas en arrière vers une unité perdue, il tend vers un bien."
+      ],
+      "citations": [
+        "Chacun de nous n’est donc qu’une moitié d’homme",
+        "Ces moitiés cherchent toujours leurs moitiés."
+      ]
+    },
+    {
+      "titre": "Quelles sont les étapes de l’ascension vers le Beau décrite par Diotime ?",
+      "texte": [
+        "Diotime présente cette montée comme le dernier degré d’une initiation. Elle part du corps. Il faut d’abord aimer un seul beau corps et y faire naître de beaux discours. Puis comprendre que la beauté d’un corps « est sœur de la beauté qui réside dans les autres », et aimer tous les beaux corps sans passion exclusive. Troisième marche : préférer la beauté de l’âme, même dans un corps sans grâce. Viennent ensuite la beauté des actions et des lois, puis celle des sciences. L’amant est alors « lancé sur l’océan de la beauté ».",
+        "Le terme arrive d’un coup : il « verra tout-à-coup apparaître à ses regards une beauté merveilleuse ». Elle est décrite surtout par des négations. Elle ne naît ni ne meurt, n’augmente ni ne diminue, n’est pas belle ici et laide là. Elle n’a ni visage ni mains et n’est pas non plus une pensée particulière. Toutes les belles choses participent d’elle sans la modifier.",
+        "Deux remarques. Le corps n’est pas condamné : il est la première marche, et l’on ne peut pas la sauter. L’idée courante d’un amour platonique qui se passerait du corps simplifie donc le texte. Ensuite, le but n’est pas de rester en extase. Celui qui voit la beauté elle-même enfante « des vertus réelles et vraies », et non plus des images de vertu."
+      ],
+      "citations": [
+        "ce qui peut donner du prix à cette vie, c’est le spectacle de la beauté éternelle",
+        "beauté éternelle, non engendrée et non périssable"
+      ]
+    },
+    {
+      "titre": "Pourquoi l’Amour est-il fils de Poros et de Penia ?",
+      "texte": [
+        "Le récit de sa naissance traduit en images la définition obtenue par le raisonnement. Sa mère, Penia, est la pauvreté : elle mendie à la porte du festin des dieux. Son père, Poros, est riche de ressources. L’enfant tient des deux. Par sa mère, il est « toujours pauvre », dort dehors, n’a ni chaussure ni maison. Par son père, il est « toujours à la piste de ce qui est beau et bon », rusé, courageux, inventif.",
+        "Le portrait renverse celui d’Agathon, qui imaginait un dieu délicat posé sur les fleurs. Diotime le dit sans détour : l’Amour n’est pas « délicat et beau comme la plupart des gens se l’imaginent ». Il meurt et renaît plusieurs fois par jour, parce que tout ce qu’il gagne lui échappe.",
+        "Cette condition est celle du philosophe. Les dieux ne cherchent pas la sagesse, ils l’ont. Les ignorants ne la cherchent pas non plus, car ils se croient comblés. Seul celui qui sait qu’il lui manque quelque chose se met en route. L’Amour est donc philosophe par naissance. Le lecteur reconnaît dans ce va-nu-pieds obstiné un autre personnage : Socrate, que l’on voit pieds nus à Athènes comme sur la glace de Potidée."
+      ],
+      "citations": [
+        "aucun dieu ne philosophe",
+        "passant toute sa vie à philosopher, enchanteur, magicien, sophiste"
+      ]
+    },
+    {
+      "titre": "Pourquoi Alcibiade compare-t-il Socrate à un Silène ?",
+      "texte": [
+        "Alcibiade ne loue pas l’Amour, il loue un homme, et il a besoin d’images. Les Silènes des ateliers sont des figurines grotesques qui s’ouvrent en deux et cachent des statues de dieux. Socrate leur ressemble : dehors, un visage de satyre, un air d’ignorant toujours pendu aux beaux garçons ; dedans, des « trésors de sagesse ». Ses discours sont faits de même. Il parle de forgerons et de cordonniers, et l’on rit. Ouverts, ces propos contiennent « les plus nobles images de la vertu ».",
+        "Le récit qui suit prouve la comparaison. Alcibiade a voulu troquer sa beauté contre la science de Socrate. Socrate lui répond qu’il offre « du cuivre contre de l’or », et la nuit passée sous le même manteau reste chaste. Les souvenirs de guerre complètent le portrait : endurance au froid et à la faim, méditation d’un jour et d’une nuit, courage à Potidée et à Delium.",
+        "Ce discours d’homme ivre confirme la leçon de Diotime sans le savoir. Socrate a monté les marches : la beauté d’un corps, même celle d’Alcibiade, ne le retient plus. Les rôles sont inversés. Le jeune homme courtisé devient l’amant, et le vieux maître laid devient celui qu’on désire."
+      ],
+      "citations": [
+        "il passe sa vie à se moquer de tout le monde et dans une ironie perpétuelle",
+        "nul homme au monde, n’a jamais vu Socrate ivre"
+      ]
+    },
+    {
+      "titre": "Pourquoi le dialogue enchaîne-t-il sept discours au lieu d’un seul ?",
+      "texte": [
+        "Chaque éloge porte la marque d’un métier ou d’un savoir. Phèdre parle en lecteur de poètes, Pausanias en connaisseur des lois, Éryximaque en médecin, Aristophane en auteur de comédies, Agathon en poète tragique, dont l’éloquence rappelle Gorgias à Socrate. Platon imite leurs styles, jusqu’aux cadences d’Agathon. Le lecteur compare et juge.",
+        "Les discours se répondent. Pausanias reproche à Phèdre de louer l’Amour sans distinguer. Éryximaque veut achever Pausanias. Agathon contredit Phèdre sur l’âge du dieu. Socrate garde quelque chose de chacun : la méthode d’Agathon, le lien entre amour et vertu de Phèdre et de Pausanias, le rôle de l’intermédiaire qu’Éryximaque donnait à la divination, le manque décrit par Aristophane.",
+        "Socrate change surtout la règle du jeu. Les autres attribuaient au dieu toutes les perfections, vraies ou fausses. Lui annonce un éloge qui ne dira que des choses vraies, dans un style simple. La question passe de la beauté du discours à sa vérité. L’arrivée d’Alcibiade ajoute un dernier éclairage : il promet lui aussi la vérité, et il la dit ivre, sur un cas réel."
+      ],
+      "citations": [
+        "C’est donc ma langue et non mon cœur qui a pris cet engagement",
+        "c’est à la vérité qu’il est impossible de résister ; car pour Socrate, c’est bien facile"
+      ]
+    }
+  ],
+  "citations": [
+    {
+      "texte": "Plût à Dieu, dit-il, que la sagesse, Agathon, fût quelque chose qui pût passer d’un esprit dans un autre, quand on s’approche",
+      "chapitre": "Prologue, Socrate",
+      "contexte": "Agathon fait asseoir Socrate près de lui pour profiter de ce qu’il vient de méditer. Socrate répond que le savoir ne se transvase pas comme l’eau d’une coupe pleine dans une coupe vide. La remarque annonce l’échec d’Alcibiade, qui croira obtenir la sagesse par contact."
+    },
+    {
+      "texte": "moi qui fais profession de ne savoir que l’amour",
+      "chapitre": "Prologue, Socrate",
+      "contexte": "Socrate approuve le sujet proposé par Éryximaque. Lui qui dit d’habitude ne rien savoir se reconnaît ici une seule compétence. Le lecteur comprendra plus tard qu’il la doit à Diotime, et que savoir aimer revient pour lui à philosopher."
+    },
+    {
+      "texte": "celui qui aime est quelque chose de plus divin que celui qui est aimé ; car il est possédé d’un dieu",
+      "chapitre": "Discours de Phèdre",
+      "contexte": "Phèdre explique pourquoi les dieux ont mieux récompensé Achille qu’Alceste : Achille était l’aimé, et son dévouement pour Patrocle est d’autant plus admirable. L’idée que l’amant est habité par un dieu sera reprise et transformée par Diotime."
+    },
+    {
+      "texte": "il est beau d’aimer pour la vertu",
+      "chapitre": "Discours de Pausanias",
+      "contexte": "C’est la conclusion de Pausanias. Céder à un amant n’est honorable que si l’on cherche à devenir meilleur auprès de lui. Tout autre motif, l’argent ou le pouvoir, relève de l’amour populaire."
+    },
+    {
+      "texte": "Chacun de nous n’est donc qu’une moitié d’homme, moitié qui a été séparée de son tout, de la même manière que l’on sépare une sole.",
+      "chapitre": "Discours d’Aristophane",
+      "contexte": "Aristophane tire la leçon de son mythe. Depuis que Jupiter a coupé en deux les premiers humains, chacun est incomplet et cherche sa moitié. La comparaison avec un poisson plat garde le ton de la comédie au milieu d’une idée grave."
+    },
+    {
+      "texte": "l’Amour est un poète si habile qu’il rend poète qui il veut",
+      "chapitre": "Discours d’Agathon",
+      "contexte": "Agathon, poète tragique, veut honorer son art comme Éryximaque a honoré la médecine. Il attribue à l’Amour le talent de faire naître la poésie chez celui qui aime, même s’il était jusque-là étranger aux Muses."
+    },
+    {
+      "texte": "c’est à la vérité qu’il est impossible de résister ; car pour Socrate, c’est bien facile",
+      "chapitre": "Discours de Socrate, Socrate à Agathon",
+      "contexte": "Agathon vient d’admettre qu’il ne peut pas résister à Socrate. Celui-ci refuse le compliment : ce n’est pas lui qui a gagné, c’est le raisonnement. La phrase résume la différence entre un concours d’éloquence et une recherche menée à deux."
+    },
+    {
+      "texte": "C’est un grand démon, Socrate, et tout démon tient le milieu",
+      "chapitre": "Discours de Socrate, paroles de Diotime",
+      "contexte": "Socrate demandait si l’Amour, n’étant pas un dieu, était mortel. Diotime répond qu’il est un intermédiaire. Le mot démon n’a ici rien de mauvais : il désigne un être qui relie les hommes aux dieux, porte les prières et rapporte les réponses."
+    },
+    {
+      "texte": "aucun dieu ne philosophe et ne songe à devenir sage, attendu qu’il l’est déjà",
+      "chapitre": "Discours de Socrate, paroles de Diotime",
+      "contexte": "Diotime explique pourquoi l’Amour est philosophe. La philosophie suppose un manque dont on a conscience. Les dieux possèdent la sagesse, les ignorants croient la posséder : seuls ceux qui se tiennent entre les deux la recherchent."
+    },
+    {
+      "texte": "C’est la génération, et la production dans la beauté.",
+      "chapitre": "Discours de Socrate, paroles de Diotime",
+      "contexte": "Socrate croyait que l’amour avait la beauté pour objet. Diotime rectifie : la beauté est le milieu où l’on engendre. Ce que veut l’amour, c’est produire, des enfants ou des œuvres, parce que produire est la seule immortalité accessible à un mortel."
+    },
+    {
+      "texte": "ce qui peut donner du prix à cette vie, c’est le spectacle de la beauté éternelle",
+      "chapitre": "Discours de Socrate, paroles de Diotime",
+      "contexte": "Diotime vient de décrire tous les degrés de la montée. Elle s’adresse à Socrate, que la vue des beaux jeunes gens trouble encore, et lui dit que l’or, la parure et les beaux corps ne sont rien auprès de cette vision."
+    },
+    {
+      "texte": "moi mordu et piqué par la philosophie",
+      "chapitre": "Discours d’Alcibiade",
+      "contexte": "Avant de raconter la nuit passée près de Socrate, Alcibiade se compare aux gens mordus par une vipère, qui ne se confient qu’à ceux qui ont souffert du même mal. Tous les convives ont été atteints comme lui par la passion de philosopher."
+    },
+    {
+      "texte": "à vivre comme je fais ce n’est pas la peine de vivre",
+      "chapitre": "Discours d’Alcibiade",
+      "contexte": "Alcibiade décrit l’effet des paroles de Socrate. Aucun orateur, pas même Périclès, ne l’a ainsi obligé à juger sa propre vie. Il sait qu’il néglige ses propres affaires pour celles des Athéniens, et il fuit Socrate pour ne plus l’entendre."
+    },
+    {
+      "texte": "il appartient au même homme de savoir traiter la comédie et la tragédie",
+      "chapitre": "Fin du dialogue, propos de Socrate rapportés par Aristodème",
+      "contexte": "À l’aube, Socrate tient cette thèse devant Agathon, auteur tragique, et Aristophane, auteur comique, qui s’endorment. Aristodème n’a retenu que la conclusion. Le Banquet, qui mêle le rire du hoquet et la gravité de Diotime, en est l’illustration."
+    }
+  ],
+  "explications": [
+    {
+      "slug": "mythe-androgyne-aristophane",
+      "titre": "Le mythe de l’androgyne : les humains coupés en deux (discours d’Aristophane, 189d-190d)",
+      "extrait": "La nature humaine était primitivement bien différente de ce qu’elle est aujourd’hui.\nD’abord, il y avait trois sortes d’hommes, les deux sexes qui subsistent encore, [189e] et un troisième composé des deux premiers et qui les renfermait tous deux : il s’appelait androgyne ; il a été détruit, et la seule chose qui en reste, est le nom qui est en opprobre.\nPuis tous les hommes généralement étaient d’une figure ronde, avaient des épaules et des côtes attachées ensemble, quatre bras, quatre jambes, deux visages opposés l’un à l’autre et parfaitement semblables, [190a] sortant d’un seul cou et tenant à une seule tête, quatre oreilles, un double appareil des organes de la génération, et tout le reste dans la même proportion.\nLeur démarche était droite comme la nôtre, et ils n’avaient pas besoin de se tourner pour suivre tous les chemins qu’ils voulaient prendre ; quand ils voulaient aller plus vite, ils s’appuyaient de leurs huit membres, par un mouvement circulaire, comme ceux qui les pieds en l’air imitent la roue.\nLa différence qui se trouve [190b] entre ces trois espèces d’hommes vient de la différence de leurs principes : le sexe masculin est produit par le soleil, le féminin par la terre, et celui qui est composé de deux, par la lune, qui participe de la terre et du soleil.\nIls tenaient de leurs principes leur figure et leur manière de se mouvoir, qui est sphérique.\nLeurs corps étaient robustes et leurs courages élevés, ce qui leur inspira l’audace de monter jusqu’au ciel et de combattre contre les dieux, ainsi qu’Homère l’écrit d’Éphialtès et d’Otos.\n[190c] Jupiter examina avec les dieux ce qu’il y avait à faire dans cette circonstance.\nLa chose n’était pas sans difficulté : les dieux ne voulaient pas les détruire comme ils avaient fait des géans en les foudroyant, car alors le culte que les hommes leur rendaient et les temples qu’ils leur élevaient, auraient aussi disparu ; et, d’un autre côté, une telle insolence ne pouvait être soufferte.\nEnfin, après bien des embarras, il vint une idée à Jupiter : Je crois avoir trouvé, dit-il, un moyen de conserver les hommes et de les rendre plus retenus, [190d] c’est de diminuer leurs forces : je les séparerai en deux ; par là ils deviendront faibles ; et nous aurons encore un autre avantage, qui sera d’augmenter le nombre de ceux qui nous servent : ils marcheront droits, soutenus de deux jambes seulement ; et, si après cette punition leur audace subsiste, je les séparerai de nouveau, et ils seront réduits à marcher sur un seul pied, comme ceux qui dansent sur les outres à la fête de Bacchus.",
+      "situation": "Aristophane, poète comique, parle en quatrième. Il vient d’annoncer qu’il louera l’Amour autrement que Pausanias et Éryximaque, en commençant par la nature de l’homme et les changements qu’elle a subis. L’extrait décrit les premiers humains, leur révolte contre les dieux et la décision de Jupiter. Les repères entre crochets sont la pagination traditionnelle du texte.",
+      "problematique": "Comment Aristophane fait-il d’un conte burlesque sur le corps humain une explication sérieuse de notre condition ?",
+      "mouvements": [
+        {
+          "titre": "Un corps d’avant : la description des humains doubles",
+          "lignes": "l. 1 à 4",
+          "analyse": [
+            "La première phrase pose un écart entre deux temps : la nature humaine était « bien différente de ce qu’elle est aujourd’hui ». L’imparfait installe le récit dans un passé d’origine, celui des mythes. Aristophane procède ensuite avec la méthode d’un naturaliste. Les connecteurs « D’abord » et « Puis » ordonnent l’exposé : le nombre des sexes, puis la forme des corps.",
+            "Le troisième sexe est nommé, « androgyne », et aussitôt effacé : « il a été détruit ». Il n’en reste que « le nom qui est en opprobre ». Le conteur part ainsi d’un mot connu de ses auditeurs, une insulte, pour remonter à une réalité disparue. Le procédé donne au mythe un air de preuve.",
+            "La description du corps repose sur l’énumération et sur les chiffres : « quatre bras, quatre jambes », deux visages, quatre oreilles. Tout est doublé, et l’expression « tout le reste dans la même proportion » laisse l’auditeur compléter. L’effet est comique : on imagine un monstre. Mais l’adjectif « ronde » dit aussi une perfection, celle d’un être complet, fermé sur lui-même.",
+            "La ligne 4 met ce corps en mouvement. La comparaison « comme ceux qui les pieds en l’air imitent la roue » emprunte au spectacle des acrobates. Aristophane reste auteur de comédies : il fait voir une scène, presque un numéro. Ces êtres n’ont pas besoin de se retourner, rien ne leur échappe. Leur aisance prépare leur orgueil."
+          ]
+        },
+        {
+          "titre": "Une origine céleste et une faute",
+          "lignes": "l. 5 à 7",
+          "analyse": [
+            "Le récit prend le ton de l’explication savante. Le verbe « vient de » et le mot « principes » imitent le langage des physiciens, que le médecin Éryximaque vient d’employer. Chaque sexe reçoit un astre : « le sexe masculin est produit par le soleil, le féminin par la terre », et l’androgyne par la lune, astre mixte « qui participe de la terre et du soleil ». La symétrie est parfaite, trop parfaite pour être prise au pied de la lettre : Aristophane parodie les explications du monde tout en s’en servant.",
+            "La ligne 6 lie la forme au principe : leur allure « est sphérique » parce que leurs parents sont des astres. Le présent, au milieu des imparfaits, donne à cette phrase la valeur d’une loi.",
+            "La ligne 7 fait basculer le portrait. Deux qualités, « Leurs corps étaient robustes et leurs courages élevés », produisent une faute : « l’audace de monter jusqu’au ciel ». La relative introduite par « ce qui » marque la conséquence. La force sans manque engendre la démesure. La référence à Homère, à Éphialtès et à Otos, range ces humains parmi les rebelles célèbres et donne au conte une caution épique. Le lecteur comprend que la complétude n’était pas un bonheur paisible : elle menaçait l’ordre du monde."
+          ]
+        },
+        {
+          "titre": "Le conseil des dieux et la sentence de Jupiter",
+          "lignes": "l. 8 à 10",
+          "analyse": [
+            "La scène monte sur l’Olympe. Jupiter délibère « avec les dieux », comme un magistrat avec son conseil. La litote « La chose n’était pas sans difficulté » introduit un dilemme exposé en deux temps. Détruire les hommes, c’est perdre « le culte que les hommes leur rendaient » et leurs temples. Les laisser faire est impossible : « une telle insolence ne pouvait être soufferte ». L’ironie est nette : les dieux ont besoin des hommes et calculent leur intérêt.",
+            "La solution arrive au discours direct, après un long suspens : « Enfin, après bien des embarras ». Jupiter parle en inventeur content de lui, « Je crois avoir trouvé ». Sa phrase accumule les propositions séparées par des deux-points et des points-virgules, comme un décret dont on énumère les articles. Le futur domine : « je les séparerai en deux », « ils deviendront faibles », « ils marcheront droits ». La décision est déjà un fait.",
+            "Le dieu annonce un double profit : affaiblir les hommes et « augmenter le nombre de ceux qui nous servent ». Le châtiment est aussi une bonne affaire. La dernière proposition ajoute une menace : une seconde coupure les ferait aller « sur un seul pied ». La comparaison finale, « comme ceux qui dansent sur les outres à la fête de Bacchus », ramène le rire. Elle rappelle aussi que la fragilité humaine est désormais définitive : nous marchons sur deux jambes par punition, et sous condition."
+          ]
+        }
+      ],
+      "grammaire": [
+        "Question : analysez la subordonnée dans « si après cette punition leur audace subsiste, je les séparerai de nouveau ».",
+        "Réponse : la phrase comprend une proposition principale, « je les séparerai de nouveau », et une proposition subordonnée conjonctive introduite par la conjonction « si ». Cette subordonnée est circonstancielle de condition, ou hypothétique. Son verbe, « subsiste », est au présent de l’indicatif ; le verbe de la principale, « séparerai », est au futur simple. Ce système, si suivi du présent puis futur, exprime l’éventuel : la condition peut se réaliser dans l’avenir, et la conséquence est alors certaine. La subordonnée est placée en tête, ce qui met la condition en relief. Dans la bouche de Jupiter, la construction a la valeur d’une menace : la seconde coupure dépend de la conduite des hommes."
+      ],
+      "conclusion": [
+        "Le passage tient ensemble deux registres. Le corps à huit membres, la roue, la danse sur les outres relèvent de la comédie. La faute, le conseil des dieux et la sentence relèvent du récit d’origine. Aristophane explique ainsi, avant même de parler d’amour, pourquoi l’être humain se sent diminué : il a été coupé pour être tenu en respect. La suite du discours en tirera la définition de l’amour comme recherche de la moitié perdue."
+      ],
+      "ouverture": [
+        "Diotime répondra à ce mythe dans le discours de Socrate. On dit qu’aimer, c’est chercher la moitié de soi-même ; elle objecte que l’on n’aime ni sa moitié ni son tout s’ils ne sont pas bons, puisque certains se font couper un bras ou une jambe malades. Le manque décrit par Aristophane est conservé, mais il vise désormais le bien et non le passé."
+      ]
+    },
+    {
+      "slug": "naissance-amour-poros-penia",
+      "titre": "La naissance de l’Amour, fils de Poros et de Penia (discours de Socrate, 203b-204a)",
+      "extrait": "À la naissance de Vénus, il y eut chez les dieux un festin où se trouvait, entre autres, Poros, fils de Métis.\nAprès le repas, comme il y avait eu grande chère, Penia s’en vint demander quelque chose, et se tint auprès de la porte.\nEn ce moment, Poros, enivré de nectar (car il n’y avait pas encore de vin), se retira dans le jardin de Jupiter, et là, ayant la tête pesante, il s’endormit.\nAlors Penia, s’avisant qu’elle ferait bien dans sa détresse d’avoir un enfant de Poros, [203c] s’alla coucher auprès de lui, et devint mère de l’Amour.\nVoilà d’abord comment, ayant été conçu le jour même de la naissance de Vénus, l’Amour devint son compagnon et son serviteur, outre que de sa nature il aime la beauté, et que Vénus est belle.\nMaintenant, comme fils de Poros et de Penia, voici quel fut son partage.\nD’un côté, il est toujours pauvre, et non pas délicat et beau comme la plupart des gens se l’imaginent, mais maigre, [203d] défait, sans chaussure, sans domicile, point d’autre lit que la terre, point de couverture, couchant à la belle étoile auprès des portes et dans les rues, enfin, en digne fils de sa mère, toujours misérable.\nD’un autre côté, suivant le naturel de son père, il est toujours à la piste de ce qui est beau et bon ; il est mâle, entreprenant, robuste, chasseur habile, sans cesse combinant quelque artifice, jaloux de savoir et mettant tout en œuvre pour y parvenir, passant toute sa vie à philosopher, enchanteur, magicien, sophiste.\nSa nature n’est [203e] ni d’un immortel, ni d’un mortel : mais tour à tour dans la même journée il est florissant, plein de vie, tant que tout abonde chez lui ; puis il s’en va mourant, puis il revit encore, grâce à ce qu’il tient de son père.\nTout ce qu’il acquiert lui échappe sans cesse : de sorte que l’Amour n’est jamais ni absolument opulent ni absolument misérable ; de même qu’entre la sagesse et l’ignorance [204a] il reste sur la limite, et voici pourquoi : aucun dieu ne philosophe et ne songe à devenir sage, attendu qu’il l’est déjà ; et en général quiconque est sage n’a pas besoin de philosopher.\nAutant en dirons-nous des ignorants : ils ne sauraient philosopher ni vouloir devenir sages : l’ignorance a précisément l’inconvénient de rendre contents d’eux-mêmes des gens qui ne sont cependant ni beaux, ni bons, ni sages ; car enfin nul ne désire les choses dont il ne se croit point dépourvu.",
+      "situation": "Socrate rapporte un entretien avec Diotime. Elle vient de lui apprendre que l’Amour n’est pas un dieu mais un démon, intermédiaire entre les dieux et les hommes. Socrate a demandé de quels parents il est né. L’extrait contient la réponse : le récit de sa conception, son portrait, puis sa place entre la sagesse et l’ignorance. Les repères entre crochets sont la pagination traditionnelle du texte.",
+      "problematique": "Comment ce récit de naissance transforme-t-il le dieu des éloges précédents en figure du philosophe ?",
+      "mouvements": [
+        {
+          "titre": "Un petit conte : la conception de l’Amour",
+          "lignes": "l. 1 à 5",
+          "analyse": [
+            "Diotime raconte comme on raconte une fable. Le cadre est posé d’emblée : un festin des dieux, donné « À la naissance de Vénus ». Les indications de temps s’enchaînent, « Après le repas », « En ce moment », « Alors », et font avancer l’action en quatre phrases brèves pour ce texte. Le passé simple domine : « s’en vint », « se retira », « s’endormit », « devint ».",
+            "Les deux personnages s’opposent par leur place. Poros est à l’intérieur, invité, rassasié, « enivré de nectar ». Penia reste dehors : elle « se tint auprès de la porte », en mendiante. La parenthèse « car il n’y avait pas encore de vin » ajoute une précision plaisante et situe la scène dans un temps très ancien. Les notes du traducteur donnent le sens des noms, Abondance et Pauvreté : le conte est une allégorie.",
+            "L’initiative vient de Penia. Le participe « s’avisant » lui prête un calcul : c’est la pauvreté qui invente, pendant que l’abondance dort. L’Amour naît donc d’une ruse du manque, non d’un élan de la richesse. La formule qui clôt l’épisode est sèche : elle « devint mère de l’Amour ».",
+            "La ligne 5 tire une première leçon, annoncée par « Voilà d’abord comment ». La date de la conception explique le lien de l’Amour avec Vénus : il est « son compagnon et son serviteur », non son égal. Il aime la beauté, il ne la possède pas. La thèse établie contre Agathon reçoit ici son image."
+          ]
+        },
+        {
+          "titre": "Un double héritage : le portrait en deux volets",
+          "lignes": "l. 6 à 8",
+          "analyse": [
+            "La ligne 6 annonce le plan : « voici quel fut son partage ». Le mot désigne ce que l’enfant reçoit de chaque parent. Deux phrases parallèles suivent, ouvertes par « D’un côté » et « D’un autre côté ». Elles sont construites de la même façon : l’adverbe « toujours », puis une longue énumération.",
+            "Le premier volet est celui de la mère. Il commence par corriger une erreur : l’Amour n’est pas « délicat et beau comme la plupart des gens se l’imaginent ». La négation vise Agathon, qui venait d’employer ces mots. L’énumération aligne ensuite des privations, souvent sans verbe : « sans chaussure, sans domicile », pas de lit, pas de couverture. Le rythme haché imite le dénuement. L’Amour dort « auprès des portes », comme sa mère se tenait à la porte du festin. La boucle se ferme sur « en digne fils de sa mère ».",
+            "Le second volet inverse tout. Les adjectifs sont actifs : entreprenant, robuste. L’image centrale est celle de la chasse : il est « à la piste » du beau et du bon, « chasseur habile ». L’énumération finale surprend : « passant toute sa vie à philosopher, enchanteur, magicien, sophiste ». Philosopher voisine avec des activités douteuses. Diotime ne flatte pas son personnage : celui qui désire doit ruser, séduire, tendre des pièges. Le portrait évoque un homme autant qu’un démon, et les convives peuvent penser à Socrate, pieds nus et toujours en chasse de beaux interlocuteurs."
+          ]
+        },
+        {
+          "titre": "L’entre-deux : ni mortel ni immortel, ni sage ni ignorant",
+          "lignes": "l. 9 à 11",
+          "analyse": [
+            "Le portrait devient définition. La structure négative double domine : « ni d’un immortel, ni d’un mortel ». L’Amour ne se laisse pas ranger. Sa vie est un cycle rapide, rendu par la répétition de « puis » : « puis il s’en va mourant, puis il revit encore ». Le désir s’épuise quand il obtient, et renaît aussitôt. La cause est donnée à la ligne 10 : « Tout ce qu’il acquiert lui échappe sans cesse ».",
+            "La locution de même que fait passer du domaine de la richesse à celui du savoir. C’est le tournant du passage : la pauvreté et l’abondance étaient des images de l’ignorance et de la sagesse. L’Amour « reste sur la limite ».",
+            "Diotime justifie cette place par un raisonnement en deux cas. Premier cas, les dieux : « aucun dieu ne philosophe », parce que le sage possède ce que le philosophe cherche. Second cas, les ignorants : ils ne cherchent pas davantage, car ils sont « contents d’eux-mêmes ». La maxime finale a la forme d’une loi générale, au présent : « nul ne désire les choses dont il ne se croit point dépourvu ». Le verbe « se croit » est décisif. Ce qui compte n’est pas de manquer, c’est de le savoir. Philosopher demande donc une ignorance consciente d’elle-même, celle que Socrate revendique."
+          ]
+        }
+      ],
+      "grammaire": [
+        "Question : étudiez la négation dans « l’Amour n’est jamais ni absolument opulent ni absolument misérable ».",
+        "Réponse : la négation est exprimée par l’adverbe « ne », élidé devant le verbe « est », associé à deux éléments. Le premier est l’adverbe de temps « jamais », qui forme avec « ne » une négation partielle : elle porte sur une circonstance, le temps, et s’oppose à toujours. Le second est la conjonction de coordination « ni », répétée devant chacun des deux attributs du sujet, « absolument opulent » et « absolument misérable ». Elle coordonne deux termes niés l’un et l’autre. Les adverbes « absolument » limitent la portée de la négation : l’Amour peut être riche ou pauvre un moment, mais pas complètement. La phrase définit ainsi un état intermédiaire."
+      ],
+      "conclusion": [
+        "En onze phrases, Diotime passe du conte à la définition. Le festin, la porte et le jardin donnent des parents à l’Amour ; le portrait en deux volets lui donne un corps maigre et une énergie de chasseur ; la fin lui donne un métier, philosopher. Le dieu comblé des premiers discours a disparu. Il reste un être de désir, placé entre ce qu’il n’a pas et ce qu’il cherche."
+      ],
+      "ouverture": [
+        "Le portrait annonce celui qu’Alcibiade fera de Socrate à la fin du dialogue. Socrate marche pieds nus sur la glace à Potidée, supporte la faim, dort peu, poursuit les beaux jeunes gens de ses questions. Il ressemble trait pour trait au fils de Penia et de Poros : Platon donne à l’Amour le visage de son maître."
+      ]
+    },
+    {
+      "slug": "socrate-silene-eloge-alcibiade",
+      "titre": "Socrate comparé aux Silènes et à Marsyas (discours d’Alcibiade, 215a-216a)",
+      "extrait": "Or, mes chers amis, afin de louer Socrate, j’aurai besoin de comparaisons : lui croira peut-être que je veux plaisanter ; mais rien n’est plus sérieux, je vous assure.\nJe dis d’abord qu’il ressemble tout-à-fait à ces Silènes [215b] qu’on voit exposés dans les ateliers des sculpteurs et que les artistes représentent avec une flûte ou des pipeaux à la main, et dans l’intérieur desquels, quand on les ouvre, en séparant les deux pièces dont ils se composent, on trouve renfermées des statues de divinités.\nJe prétends ensuite qu’il ressemble particulièrement au satyre Marsyas.\nQuant à l’extérieur, Socrate, toi-même, tu ne contesteras pas que cela ne soit vrai ; pour les autres traits de ressemblance, écoute ce que j’ai à dire.\nN’est-il pas certain que tu es un effronté railleur ?\nSi tu n’en convenais pas, je produirais mes témoins.\nEt n’es-tu pas aussi joueur de flûte ?\n[215c] Oui, sans doute, et bien plus étonnant que Marsyas.\nCelui-ci charmait les hommes par les belles choses que sa bouche tirait de ses instruments, et autant en fait aujourd’hui quiconque répète ses airs ; en effet, ceux que jouait Olympos, je les attribue à Marsyas son maître.\nQu’un artiste habile ou une mauvaise joueuse de flûte les exécute, ils ont seuls la vertu de nous enlever à nous-mêmes, et de faire reconnaître ceux qui ont besoin des initiations et des dieux ; car leur caractère est tout-à-fait divin.\nLa seule différence, Socrate, qu’il y ait ici entre Marsyas et toi, c’est que sans instruments, [215d] avec de simples discours, tu fais la même chose.\nLorsque nous entendons tout autre discoureur, même des plus habiles, pas un de nous n’en garde la moindre impression.\nMais que l’on t’entende ou toi-même ou seulement quelqu’un qui répète tes discours, si pauvre orateur que soit celui qui les répète, tous les auditeurs, hommes, femmes ou adolescents, en sont saisis et transportés.\nPour moi, mes amis, n’était la crainte de vous paraître totalement ivre, je vous attesterais avec serment l’effet extraordinaire que ses discours [215e] m’ont fait et me font encore.\nEn l’écoutant, je sens palpiter mon cœur plus fortement que si j’étais agité de la manie dansante des corybantes, ses paroles font couler mes larmes, et j’en vois un grand nombre d’autres ressentir les mêmes émotions.\nPériclès et nos autres bons orateurs, quand je les ai entendus, m’ont paru sans doute éloquents, mais sans me faire éprouver rien de semblable ; toute mon âme n’était point bouleversée ; elle ne s’indignait point contre elle-même de se sentir dans un honteux esclavage, tandis qu’auprès du Marsyas que voilà, [216a] je me suis souvent trouvé ému au point de penser qu’à vivre comme je fais ce n’est pas la peine de vivre.",
+      "situation": "Alcibiade est entré ivre dans la salle après le discours de Socrate. Éryximaque lui a demandé de parler à son tour ; il a répondu qu’il ne louerait personne d’autre que Socrate, et qu’il ne dirait que la vérité. L’extrait est le début de cet éloge : deux comparaisons, puis l’effet des paroles de Socrate sur ceux qui l’écoutent. Les repères entre crochets sont la pagination traditionnelle du texte.",
+      "problematique": "Comment Alcibiade fait-il d’un portrait moqueur l’éloge le plus sincère du dialogue ?",
+      "mouvements": [
+        {
+          "titre": "Deux comparaisons pour un homme sans pareil",
+          "lignes": "l. 1 à 4",
+          "analyse": [
+            "Alcibiade commence par une précaution d’orateur. Il s’adresse aux convives, « mes chers amis », et annonce son outil : « j’aurai besoin de comparaisons ». Louer Socrate directement est impossible ; il faut passer par des images. Il prévoit l’objection de l’intéressé, qui croira à une plaisanterie, et la repousse : « rien n’est plus sérieux ». Le discours se place d’emblée entre le rire et le sérieux, comme celui d’Aristophane.",
+            "Les deux comparaisons sont introduites avec ordre : « Je dis d’abord », « Je prétends ensuite ». L’homme ivre parle en plaideur méthodique. La première image est un objet : les Silènes exposés « dans les ateliers des sculpteurs ». La longue relative en décrit le mécanisme, deux pièces que l’on sépare. Le verbe « on trouve » ménage la surprise : au cœur de la figurine grotesque, « des statues de divinités ». L’opposition entre l’extérieur et l’intérieur est posée ; elle gouvernera tout l’éloge.",
+            "La seconde image est un personnage, le « satyre Marsyas ». La ressemblance physique est expédiée en une ligne. Alcibiade passe alors de la troisième à la deuxième personne et prend Socrate à témoin : « tu ne contesteras pas ». La laideur de Socrate est un fait admis par lui-même. L’impératif « écoute » change les rôles : c’est au maître de se taire, et à l’élève de parler."
+          ]
+        },
+        {
+          "titre": "Un joueur de flûte sans flûte",
+          "lignes": "l. 5 à 13",
+          "analyse": [
+            "Alcibiade imite un procès. Il pose des questions à l’accusé, « N’est-il pas certain que tu es un effronté railleur ? », menace de citer des témoins, puis répond lui-même : « Oui, sans doute ». Il emprunte à Socrate sa méthode, l’interrogation, pour la retourner contre lui. Le mot railleur désigne l’ironie socratique, vue ici par celui qui en a souffert.",
+            "La comparaison avec Marsyas est ensuite développée. Les airs du satyre ont un pouvoir propre : même joués par « une mauvaise joueuse de flûte », ils ont la vertu « de nous enlever à nous-mêmes ». Le vocabulaire est religieux : initiations, dieux, caractère divin. La musique révèle ceux qui ont besoin du sacré.",
+            "La ligne 11 marque la supériorité de Socrate : il obtient le même effet « avec de simples discours ». L’adjectif compte. La parole de Socrate n’a ni instrument ni ornement, à la différence des éloges brillants qu’on vient d’entendre. Deux phrases opposées le prouvent. Les autres orateurs ne laissent pas « la moindre impression ». Les propos de Socrate, eux, agissent même répétés par un autre, « si pauvre orateur que soit celui qui les répète ». La concession fait écho au dialogue lui-même : Apollodore répète Aristodème, qui rapportait les paroles de Socrate. L’énumération « hommes, femmes ou adolescents » étend cet effet à tous, et les participes « saisis et transportés » décrivent une possession."
+          ]
+        },
+        {
+          "titre": "Le témoignage d’un homme bouleversé",
+          "lignes": "l. 14 à 16",
+          "analyse": [
+            "Alcibiade passe du constat général à son propre cas : « Pour moi ». Il sait qu’on doutera de lui, puisqu’il a bu, et le dit : « n’était la crainte de vous paraître totalement ivre ». Cette lucidité donne du poids à l’aveu. Le passé composé et le présent se suivent, « m’ont fait et me font encore » : l’effet dure.",
+            "La ligne 15 décrit des symptômes physiques. Le cœur bat, les larmes coulent. La comparaison avec « la manie dansante des corybantes » prolonge le registre religieux : écouter Socrate ressemble à une transe. Alcibiade ajoute qu’il n’est pas seul dans ce cas, pour écarter l’idée d’une faiblesse personnelle.",
+            "La dernière phrase oppose deux éloquences. « Périclès et nos autres bons orateurs » plaisent sans troubler. La concession « sans doute éloquents » leur accorde le talent et leur refuse l’essentiel. Socrate, lui, provoque une révolte de l’âme contre elle-même, qui se découvre dans « un honteux esclavage ». L’expression est forte chez un homme libre, riche et admiré. La phrase s’achève sur un jugement terrible : « à vivre comme je fais ce n’est pas la peine de vivre ». L’éloge est devenu confession. La périphrase « du Marsyas que voilà », accompagnée d’un geste vers Socrate, garde pourtant le ton de la plaisanterie."
+          ]
+        }
+      ],
+      "grammaire": [
+        "Question : analysez la forme de la phrase « N’est-il pas certain que tu es un effronté railleur ? » et la subordonnée qu’elle contient.",
+        "Réponse : c’est une phrase interrogative directe, marquée par l’inversion du pronom sujet « il » après le verbe et par le point d’interrogation. L’interrogation est totale : elle appelle une réponse par oui ou par non. Elle est aussi négative, avec « ne » et « pas ». Cette forme interro-négative oriente vers une réponse positive : c’est une question rhétorique, qui affirme en feignant de demander. Le pronom « il » est impersonnel. La proposition « que tu es un effronté railleur » est une subordonnée conjonctive complétive, introduite par la conjonction « que » ; elle dépend de la tournure impersonnelle formée par le verbe être et l’adjectif « certain », dont elle est le sujet réel. Son verbe est à l’indicatif, mode de la certitude."
+      ],
+      "conclusion": [
+        "Alcibiade loue Socrate en commençant par sa laideur et sa moquerie. Le portrait n’est pas flatteur, et c’est ce qui le rend crédible. Les deux images, la figurine qui s’ouvre et le satyre musicien, disent la même chose : la valeur de Socrate est cachée, et sa parole nue agit plus que toute éloquence. Après des éloges qui paraient un dieu de toutes les beautés, celui-ci montre un homme laid dont la beauté est intérieure."
+      ],
+      "ouverture": [
+        "Rabelais reprend cette image au début du prologue de Gargantua : il y rappelle qu’Alcibiade, dans Le Banquet, compare Socrate aux Silènes, et s’en sert pour inviter son lecteur à ouvrir le livre et à chercher le sens sous le rire. L’image vaut donc aussi pour les œuvres : une apparence comique peut contenir une leçon sérieuse."
+      ]
+    }
+  ],
+  "fiche_bac": {
+    "intro": "Le Banquet est une œuvre de philosophie, mais elle se lit comme une pièce : un décor, des caractères, des coups de théâtre. Pour une dissertation, un oral ou une fiche de lecture, retenez l’ordre des sept discours, la thèse de chacun en une phrase, et trois passages précis : le mythe d’Aristophane, la naissance de l’Amour, le portrait de Socrate en Silène.",
+    "problematiques": [
+      "L’amour est-il un manque ou une plénitude ?",
+      "Aimer quelqu’un, est-ce chercher sa moitié ?",
+      "Le désir peut-il conduire à la connaissance ?",
+      "Pourquoi Platon passe-t-il par des mythes pour parler de l’amour ?",
+      "Un beau discours est-il un discours vrai ?",
+      "Socrate est-il le véritable sujet du Banquet ?"
+    ],
+    "axes": [
+      {
+        "titre": "Axe 1 : du dieu comblé au désir qui manque",
+        "arguments": [
+          "Les cinq premiers orateurs louent un dieu parfait : ancien pour Phèdre, jeune et beau pour Agathon. Socrate renverse l’idée par une question : désire-t-on ce que l’on a ? Agathon doit admettre que l’Amour manque de beauté.",
+          "Diotime donne à ce manque une forme positive. Fils de Penia, l’Amour est pauvre ; fils de Poros, il a des ressources. Il est l’intermédiaire, le démon, le philosophe.",
+          "Le désir vise la durée : posséder le bon toujours. De là vient le besoin d’engendrer, des enfants pour les uns, des œuvres et des lois pour les autres, comme Homère, Lycurgue et Solon."
+        ]
+      },
+      {
+        "titre": "Axe 2 : une éducation du regard, du corps à la beauté en soi",
+        "arguments": [
+          "Pausanias distingue déjà l’amour qui s’attache au corps et celui qui s’attache à l’âme, seul durable.",
+          "Diotime ordonne ces objets en degrés : un beau corps, tous les beaux corps, les belles âmes, les actions et les lois, les sciences, puis la beauté éternelle, vue soudainement.",
+          "Socrate a parcouru ce chemin. La nuit où Alcibiade s’offre à lui, il compare la beauté du jeune homme à du cuivre proposé contre de l’or."
+        ]
+      },
+      {
+        "titre": "Axe 3 : un dialogue qui met la parole à l’épreuve",
+        "arguments": [
+          "Platon fait entendre sept styles : érudit, juridique, médical, comique, poétique, dialectique, et la confidence d’un homme ivre. Le lecteur compare les manières de parler.",
+          "Socrate oppose l’éloge qui embellit à l’éloge qui dit vrai. Son propre discours est un dialogue rapporté, où il tient le rôle de l’élève.",
+          "Le récit est transmis par deux intermédiaires, Aristodème puis Apollodore, qui ont oublié des passages. La parole de Socrate garde pourtant son effet, comme le dit Alcibiade, même répétée par un pauvre orateur."
+        ]
+      }
+    ],
+    "sujets": [
+      "Dans Le Banquet, l’amour est-il un obstacle ou un chemin vers la sagesse ?",
+      "Le mythe d’Aristophane dit-il la vérité sur l’amour ?",
+      "Peut-on dire que l’éloge de Socrate par Alcibiade est la conclusion du dialogue ?",
+      "Faut-il opposer l’amour des corps et l’amour des âmes ?"
+    ],
+    "oeuvres_en_echo": [
+      "Phèdre de Platon : l’autre dialogue où Platon traite du désir et de la beauté, avec le même personnage de Phèdre.",
+      "Le Banquet de Xénophon : un autre souper où Socrate prend la parole. Les joueuses de flûte y sont admises, alors qu’Éryximaque renvoie ici la sienne.",
+      "Gargantua de Rabelais, prologue : l’image des Silènes d’Alcibiade y sert de mode d’emploi pour lire sous le comique.",
+      "Commentaire sur le Banquet de Platon de Marsile Ficin (1469) : le commentaire qu’un philosophe de la Renaissance a consacré au dialogue."
+    ]
+  },
+  "quiz": [
+    {
+      "q": "Qui raconte le souper d’Agathon au lecteur ?",
+      "choix": ["Socrate", "Apollodore", "Platon en son nom", "Alcibiade"],
+      "bonne": 1,
+      "explication": "Apollodore fait le récit à un ami. Il n’était pas présent et répète ce qu’Aristodème, témoin de la soirée, lui a raconté."
+    },
+    {
+      "q": "À quelle occasion Agathon reçoit-il ses amis ?",
+      "choix": ["Son mariage", "Le retour d’Alcibiade", "Le prix remporté par sa première tragédie", "La fête de Vénus"],
+      "bonne": 2,
+      "explication": "Le souper a lieu le lendemain du sacrifice d’actions de grâces qu’Agathon a offert avec ses choristes après sa victoire au concours tragique."
+    },
+    {
+      "q": "Qui propose de faire l’éloge de l’Amour ?",
+      "choix": ["Éryximaque, d’après une idée de Phèdre", "Socrate", "Agathon", "Aristophane"],
+      "bonne": 0,
+      "explication": "Éryximaque rapporte la plainte de Phèdre : aucun poète n’a loué l’Amour. Phèdre parle donc le premier, comme père de l’idée."
+    },
+    {
+      "q": "Pourquoi Aristophane ne parle-t-il pas à son tour ?",
+      "choix": ["Il est ivre", "Il s’est endormi", "Il boude Éryximaque", "Il a le hoquet"],
+      "bonne": 3,
+      "explication": "Un hoquet l’empêche de parler après Pausanias. Éryximaque prend sa place et lui conseille de retenir son souffle, de se gargariser ou d’éternuer."
+    },
+    {
+      "q": "Selon Pausanias, combien y a-t-il d’Amours ?",
+      "choix": ["Un seul", "Deux, le populaire et le céleste", "Trois, comme les sexes d’origine", "Autant que de dieux"],
+      "bonne": 1,
+      "explication": "Puisqu’il y a deux Vénus, l’Uranie et la Populaire, il y a deux Amours. Seul l’amour céleste, qui vise l’âme et la vertu, mérite l’éloge."
+    },
+    {
+      "q": "Dans le mythe d’Aristophane, qui coupe les premiers humains en deux ?",
+      "choix": ["Apollon", "Vulcain", "Jupiter", "L’Amour"],
+      "bonne": 2,
+      "explication": "Jupiter les sépare pour diminuer leurs forces. Apollon ne fait que soigner les plaies et tourner les visages. Vulcain apparaît plus loin, pour proposer aux amants de les fondre."
+    },
+    {
+      "q": "Que démontre Socrate en interrogeant Agathon ?",
+      "choix": ["Que l’Amour est le plus ancien des dieux", "Que l’Amour manque de la beauté qu’il désire", "Que l’Amour est laid et mauvais", "Que l’Amour n’existe pas"],
+      "bonne": 1,
+      "explication": "On ne désire que ce qu’on n’a pas. Si l’Amour désire le beau, il n’est pas beau. Diotime précisera qu’il n’est pas laid pour autant : il est entre les deux."
+    },
+    {
+      "q": "Qui sont les parents de l’Amour selon Diotime ?",
+      "choix": ["Vénus et Mars", "Jupiter et Dionée", "Le Chaos et la Terre", "Poros et Penia"],
+      "bonne": 3,
+      "explication": "Penia, la pauvreté, se couche près de Poros endormi dans le jardin de Jupiter, le jour de la naissance de Vénus. L’Amour tient de l’un et de l’autre."
+    },
+    {
+      "q": "Pour Diotime, qu’est-ce que l’Amour ?",
+      "choix": ["Un grand démon, intermédiaire entre les dieux et les hommes", "Le plus jeune des dieux", "Un simple mortel", "Une maladie de l’âme"],
+      "bonne": 0,
+      "explication": "Privé du beau et du bon, l’Amour ne peut pas être un dieu. Il n’est pas mortel non plus : il tient le milieu et relie les hommes aux dieux."
+    },
+    {
+      "q": "Par quoi commence la montée vers la beauté éternelle ?",
+      "choix": ["Par l’étude des sciences", "Par l’amour d’un seul beau corps", "Par le mépris du corps", "Par l’obéissance aux lois"],
+      "bonne": 1,
+      "explication": "Diotime fait partir l’initiation d’un seul beau corps, puis de tous, avant les âmes, les actions, les lois et les sciences. Le corps est la première marche."
+    },
+    {
+      "q": "À quoi Alcibiade compare-t-il Socrate ?",
+      "choix": ["À Achille", "À Périclès", "Aux Silènes des sculpteurs et au satyre Marsyas", "À Orphée"],
+      "bonne": 2,
+      "explication": "Les Silènes s’ouvrent et contiennent des statues de dieux ; Marsyas charme par sa flûte. Alcibiade précise que Socrate ne ressemble à aucun homme, ancien ou contemporain."
+    },
+    {
+      "q": "Que fait Socrate à Potidée, selon Alcibiade ?",
+      "choix": ["Il déserte", "Il reste debout à méditer d’un matin jusqu’au lever du soleil suivant", "Il reçoit le prix de la bravoure", "Il s’enivre avec les soldats"],
+      "bonne": 1,
+      "explication": "Alcibiade raconte cette méditation immobile, observée par des soldats ioniens. Socrate lui sauve aussi la vie au combat, mais c’est Alcibiade qui reçoit le prix."
+    },
+    {
+      "q": "Comment se termine le dialogue ?",
+      "choix": ["Socrate s’endort le premier", "Alcibiade quitte la salle en colère", "Diotime rejoint les convives", "Socrate, encore éveillé au matin, part au lycée"],
+      "bonne": 3,
+      "explication": "Aristophane puis Agathon s’endorment pendant que Socrate leur parle de comédie et de tragédie. Il se lève, sort avec Aristodème et passe sa journée comme d’habitude."
+    }
+  ],
+  "contexte": {
+    "intro": "Le Banquet met en scène Socrate, mort depuis une vingtaine d’années quand Platon écrit, au milieu d’Athéniens qui ont réellement existé.",
+    "auteur": [
+      "Platon naît à Athènes vers 427 av. J.-C. et y meurt vers 348 ou 347 av. J.-C. Il rencontre Socrate vers 407 et le fréquente jusqu’à la mort de celui-ci, en 399 av. J.-C. Il fonde ensuite à Athènes une école, l’Académie.",
+      "Son œuvre est presque entièrement composée de dialogues, où Socrate tient le plus souvent le premier rôle. Le Banquet appartient aux dialogues dits de la maturité, comme la République. On situe sa rédaction vers 380 av. J.-C."
+    ],
+    "epoque": [
+      "La soirée racontée est bien antérieure à l’écriture : la victoire d’Agathon au concours tragique est datée de 416 av. J.-C. environ. Platon multiplie les intermédiaires, Aristodème puis Apollodore, pour marquer cette distance.",
+      "Le cadre est celui d’un souper entre hommes libres, suivi d’un moment où l’on boit et où l’on converse, allongés sur des lits. Le texte en montre les usages : libations, hymne, joueuse de flûte, coupe qui circule, concours de discours.",
+      "Xénophon a lui aussi écrit un Banquet, où Socrate figure parmi les convives."
+    ],
+    "reception": [
+      "À la Renaissance, le philosophe florentin Marsile Ficin compose un Commentaire sur le Banquet de Platon, De l’amour (1469). L’image des Silènes est reprise par les humanistes, Érasme puis Rabelais dans le prologue de Gargantua.",
+      "La traduction suivie ici est celle de Victor Cousin (1792-1867), auteur de la première traduction française intégrale de Platon ; Le Banquet figure au tome sixième de ses Œuvres de Platon.",
+      "La scène a inspiré les peintres : Anselm Feuerbach a représenté l’arrivée d’Alcibiade dans Le Banquet de Platon (1869)."
+    ],
+    "sources": [
+      {"titre": "Larousse, encyclopédie : Platon (dates, rencontre de Socrate, Académie, classement des dialogues)", "url": "https://www.larousse.fr/encyclopedie/personnage/Platon/138416"},
+      {"titre": "Wikisource : Œuvres de Platon, traduites par Victor Cousin, tome sixième, Le Banquet (texte de la traduction)", "url": "https://fr.wikisource.org/wiki/Le_Banquet_(trad._Cousin)"},
+      {"titre": "Wikipédia : Le Banquet (Platon) (date de rédaction, victoire d’Agathon, tableau de Feuerbach, Banquet de Xénophon)", "url": "https://fr.wikipedia.org/wiki/Le_Banquet_(Platon)"},
+      {"titre": "Wikipédia : Victor Cousin (dates, première traduction intégrale de Platon en France)", "url": "https://fr.wikipedia.org/wiki/Victor_Cousin"},
+      {"titre": "Wikipédia : Marsile Ficin (Commentaire sur le Banquet de Platon, 1469)", "url": "https://fr.wikipedia.org/wiki/Marsile_Ficin"},
+      {"titre": "Wikipédia : Gargantua (les silènes d’Alcibiade dans le prologue, Érasme)", "url": "https://fr.wikipedia.org/wiki/Gargantua"}
+    ]
+  },
+  "faq_pages": {
+    "resume": [
+      {
+        "q": "Quel est le résumé court du Banquet de Platon ?",
+        "r": "Chez le poète Agathon, des convives décident de louer l’Amour à tour de rôle. Phèdre, Pausanias, Éryximaque, Aristophane et Agathon parlent. Socrate rapporte ensuite la leçon de Diotime : l’amour est un désir né d’un manque, qui mène des beaux corps à la beauté éternelle. Alcibiade, ivre, termine par un éloge de Socrate."
+      },
+      {
+        "q": "Le Banquet de Platon est-il divisé en chapitres ?",
+        "r": "Non. Le texte est continu. On le découpe d’après les prises de parole : un prologue, puis les discours de Phèdre, Pausanias, Éryximaque, Aristophane, Agathon, Socrate avec Diotime, et Alcibiade. Les références se donnent avec la pagination traditionnelle, de 172a à 223d."
+      },
+      {
+        "q": "Combien de pages compte Le Banquet de Platon ?",
+        "r": "Le nombre de pages dépend de l’édition et des notes. Le texte lui-même est court : environ 23 000 mots dans la traduction de Victor Cousin, soit un peu moins de deux heures de lecture. Dans la pagination de référence, il va de 172a à 223d."
+      }
+    ],
+    "personnages": [
+      {
+        "q": "Qui sont les personnages du Banquet de Platon ?",
+        "r": "Sept orateurs : Phèdre, Pausanias, le médecin Éryximaque, le poète comique Aristophane, le poète tragique Agathon, qui reçoit, Socrate et Alcibiade. S’y ajoutent Diotime, dont Socrate rapporte les paroles, Aristodème, témoin de la soirée, et Apollodore, qui la raconte."
+      },
+      {
+        "q": "Qui est Diotime dans Le Banquet ?",
+        "r": "Diotime est une femme de Mantinée que Socrate présente comme savante en amour. Elle n’est pas au souper. Socrate dit tenir d’elle tout ce qu’il sait sur le sujet et répète leur entretien : la naissance de l’Amour, le désir d’immortalité et les degrés qui mènent à la beauté éternelle."
+      }
+    ],
+    "themes-et-analyse": [
+      {
+        "q": "Quelle est l’idée principale du Banquet ?",
+        "r": "L’amour n’est pas un dieu parfait mais un désir. Il vient d’un manque et pousse à chercher ce qui est beau et bon. Selon Diotime, il peut s’élever par degrés, du corps à l’âme, puis jusqu’à une beauté éternelle. Aimer et philosopher sont alors une même démarche."
+      },
+      {
+        "q": "Quelle citation du Banquet de Platon faut-il retenir ?",
+        "r": "Trois phrases résument l’œuvre. Aristophane : « Chacun de nous n’est donc qu’une moitié d’homme ». Diotime : « l’amour consiste à vouloir posséder toujours le bon ». Alcibiade, sur Socrate : « il passe sa vie à se moquer de tout le monde et dans une ironie perpétuelle »."
+      },
+      {
+        "q": "Comment faire une fiche de lecture du Banquet ?",
+        "r": "Présentez le cadre, un souper chez Agathon raconté par Apollodore. Résumez chaque discours en une phrase, dans l’ordre. Développez celui de Socrate et de Diotime, qui porte la thèse. Terminez par le portrait de Socrate fait par Alcibiade et par votre avis sur le discours qui vous a le plus convaincu."
+      }
+    ]
+  }
+}

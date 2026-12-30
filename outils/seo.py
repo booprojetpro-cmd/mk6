@@ -84,6 +84,8 @@ def facts(b, d, pct, contenu):
     if contenu.get("date"): rows.append(("Date", E(contenu["date"])))
     if contenu.get("genre"): rows.append(("Genre", E(contenu["genre"])))
     rows.append(("Langue de l’édition", "anglais" if b["lang"] == "en" else "français"))
+    rows.append(("Formats", "Lecture en ligne, PDF à télécharger" + (", livre audio" if b["audio"] else "")))
+    rows.append(("Prix", "Gratuit" if b["free"] else "Premier livre offert avec le compte gratuit, sinon 2,99 €"))
     if d:
         rows += [("Longueur", f'{nb(d["mots"])} mots' + f' (≈ {d["pages"]} pages de 250 mots)'),
                  ("Temps de lecture", f'{duree(d["lecture_min"])} à 230 mots/min')]
@@ -120,15 +122,118 @@ def reponse_directe(b, d, contenu):
     if not d: return s
     return f"{s} {b['title']}, {de(b['author'])} : {longueur(b, d)}."
 
-def best_title(t, a, subs, extrait=False):
-    if subs: cands = [f"{t} ({a}) : résumé, personnages, analyse", f"{t} : résumé, personnages, analyse", f"{t} : résumé et analyse"]
-    else:
-        suite = "résumé court, extrait et temps de lecture" if extrait else "résumé court et temps de lecture"
-        cands = [f"{t} ({a}) : {suite}", f"{t} ({nom_court(a)}) : {suite}", f"{t} ({a}) : résumé court et temps de lecture", f"{t} ({nom_court(a)}) : résumé court et temps de lecture",
-                 f"{t} ({a}) : résumé court", f"{t} ({nom_court(a)}) : résumé court", f"{t} : résumé court"]
-    for c in cands:
-        if len(c) <= 64: return c
-    return trunc(t, 62)
+def best_title(b, fiche, n=62):
+    """Titre de la page livre : l'œuvre et l'auteur, puis ce que la page donne vraiment (fiche, lecture en ligne, PDF, livre audio).
+    Le premier candidat qui tient en n caractères gagne ; si rien ne tient, on raccourcit le titre de l'œuvre, jamais le mot-clé."""
+    t, a = b["title"], b["author"]
+    if fiche and b["audio"]: suites = ["fiche de lecture, livre audio et PDF", "fiche de lecture et livre audio", "fiche de lecture"]
+    elif fiche: suites = ["fiche de lecture, texte en ligne et PDF", "fiche de lecture et texte en ligne", "fiche de lecture et PDF", "fiche de lecture"]
+    elif b["audio"]: suites = ["livre audio, PDF et résumé court", "livre audio, PDF, résumé", "livre audio et PDF"]
+    elif b["lang"] == "en": suites = ["texte anglais en ligne, PDF, résumé", "texte anglais en ligne et PDF", "texte en anglais et PDF"]
+    else: suites = ["lire en ligne, PDF et résumé court", "lire en ligne, PDF, résumé", "lire en ligne et PDF"]
+    noms = [f"{t} ({a})", f"{t} ({nom_court(a)})"] if "(" not in t else []
+    for x in suites:
+        for q in noms:
+            if len(f"{q} : {x}") <= n: return f"{q} : {x}"
+    for x in suites:
+        if len(f"{t} : {x}") <= n: return f"{t} : {x}"
+    x = suites[-1]
+    return f"{trunc(t, n - len(x) - 3)} : {x}"
+
+def phrases_entieres(src, n):
+    """Les premières phrases entières qui tiennent en n caractères (chaîne vide si la première est déjà trop longue)."""
+    out = ""
+    for x in re.findall(r".+?[.!?…](?:\s*»)?(?:\s+|$)", re.sub(r"\s+", " ", src).strip() + " "):
+        if len((out + x).strip()) > n: break
+        out += x
+    return out.strip()
+
+def accroche(src, n):
+    """Phrases entières si possible ; sinon le début coupé à une virgule, jamais au milieu d'un groupe de mots."""
+    src = re.sub(r"\s+", " ", src).strip()
+    out = phrases_entieres(src, n)
+    if len(out) >= 60 or out == src: return out
+    debut = src[:n - 1]
+    k = max(debut.rfind(","), debut.rfind(";"), debut.rfind(" :"))
+    if k >= 40: return debut[:k].rstrip(" ,;:") + "…"
+    return trunc(src, n)
+
+def description(b, d, c):
+    """Meta description : ce que raconte le livre, en phrases entières, puis ce que le visiteur obtient. Rien qui ne soit pas vrai sur la page.
+    Plusieurs fins possibles, de la plus complète à la plus courte : on garde la première qui laisse la place à une phrase entière."""
+    if b["free"]: fins = [" Livre gratuit : lecture en ligne et PDF avec un simple compte.", " Livre gratuit, en ligne et en PDF."]
+    elif c:
+        parts = [lab for k, lab in (("resume", "résumé"), ("themes", "analyse"), ("personnages", "personnages"), ("citations", "citations"), ("quiz", "quiz")) if c.get(k)]
+        suite = ". Livre audio gratuit." if b["audio"] else ". Texte à lire en ligne."
+        fins = [" Fiche gratuite : " + ", ".join(parts) + suite, " Fiche gratuite : " + ", ".join(parts[:3]) + ".", " Fiche de lecture gratuite."]
+    elif b["audio"]:
+        fins = ([f" Livre audio gratuit ({duree(d['ecoute_min'])}), texte en ligne et PDF.", f" Livre audio gratuit ({duree(d['ecoute_min'])})."] if d.get("ecoute_reelle")
+                else [" Livre audio gratuit, texte en ligne et PDF.", " Livre audio gratuit."])
+    elif d:
+        fins = [f" {d['pages']} pages, {duree(d['lecture_min'])} de lecture. En ligne ou en PDF : premier livre offert.",
+                f" {d['pages']} pages, {duree(d['lecture_min'])} de lecture. Premier livre offert.", " En ligne ou en PDF : premier livre offert."]
+    else: fins = [" À lire en ligne ou en PDF : premier livre offert avec le compte gratuit.", " En ligne ou en PDF : premier livre offert."]
+    src = c.get("reponse_directe") or b["synopsis"]
+    for fin in fins:
+        x = phrases_entieres(src, 157 - len(fin))
+        if len(x) >= 60: return x + fin
+    return accroche(src, 157 - len(fins[1])) + fins[1]
+
+def desc_liste(debut, titres, fin, n=156):
+    """Description d'une page de liste : le début, autant de titres entiers que possible, puis la fin."""
+    out = []
+    for t in titres:
+        if len(debut + ", ".join(out + [t]) + "…" + fin) > n: break
+        out.append(t)
+    if not out: return trunc(debut.rstrip(" :") + "." + fin, n)
+    return debut + ", ".join(out) + ("…" if len(out) < len(titres) else ".") + fin
+
+def offre_html(b, p):
+    """Sous le bouton : la vraie promesse (1 ticket par mois avec le compte gratuit = un livre au choix, gardé pour toujours, PDF compris)."""
+    if b["free"]:
+        return '<p class="offre"><strong>Ce livre est gratuit.</strong> Lecture en ligne et PDF avec un simple compte, sans carte bancaire.</p>\n'
+    return ('<p class="offre"><strong>Votre premier livre est offert.</strong> Créez un compte gratuit et choisissez ce livre : il est à vous pour toujours, en ligne et en PDF.</p>\n'
+            f'<p class="offre fin">Sans carte bancaire · sans abonnement · ensuite 2,99 € le livre, ou un livre offert chaque mois · <a href="{p.rel("tarif.html")}">tous les tarifs</a></p>\n')
+
+def comment_lire(b, lire):
+    t = b["title"]
+    e2 = ("<strong>Ouvrez ce livre.</strong> Il fait partie des éditions gratuites : aucun ticket à utiliser." if b["free"]
+          else "<strong>Choisissez ce livre.</strong> Le compte gratuit donne un ticket par mois : il débloque le livre de votre choix, pour toujours.")
+    fin = "" if b["free"] else '<p class="note">Ticket du mois déjà utilisé ? Le livre coûte 2,99 €, payé une fois. Aucun abonnement, aucun prélèvement automatique.</p>'
+    return (f'<section class="comment"><h2>Comment lire {E(t)} sur PROMET ?</h2>\n<ol class="etapes">'
+            '<li><strong>Créez un compte gratuit.</strong> Une adresse e-mail ou un compte Google suffit, sans carte bancaire.</li>'
+            f'<li>{e2}</li>'
+            '<li><strong>Lisez où vous voulez.</strong> Téléphone, tablette ou ordinateur : votre page est gardée et le PDF se télécharge.</li></ol>\n'
+            f'<p class="cta"><a class="bt" href="{E(lire)}">Lire {E(trunc(t, 34))} dans PROMET</a></p>{fin}</section>\n')
+
+def reperes(lst, data):
+    """Repères calculés sur les textes d'un auteur (au moins trois livres mesurés) : le plus court, le plus long, le plus facile, les livres audio."""
+    m = [x for x in lst if x["id"] in data]
+    if len(m) < 3: return ""
+    court, long_ = min(m, key=lambda x: data[x["id"]]["mots"]), max(m, key=lambda x: data[x["id"]]["mots"])
+    f = lambda x: f'<a href="{x["slug"]}.html">{E(x["title"])}</a> ({data[x["id"]]["pages"]} pages, {duree(data[x["id"]]["lecture_min"])} de lecture)'
+    out = [f"Le plus court : {f(court)}.", f"Le plus long : {f(long_)}."]
+    fr = [x for x in m if data[x["id"]].get("indice") == "Kandel-Moles" and x["category"] not in ("Drame", "Comédie", "Poésie")]
+    if len(fr) >= 3:
+        facile = max(fr, key=lambda x: data[x["id"]]["lisibilite"])
+        out.append(f'Le plus facile à lire, d’après la longueur des phrases et des mots : <a href="{facile["slug"]}.html">{E(facile["title"])}</a> (lisibilité {data[facile["id"]]["lisibilite"]}/100).')
+    au = [x for x in lst if x["audio"]]
+    if au: out.append("En livre audio gratuit : " + ", ".join(f'<a href="{x["slug"]}/livre-audio.html">{E(x["title"])}</a>' for x in au) + ".")
+    return '<ul class="reperes">' + "".join(f"<li>{x}</li>" for x in out) + "</ul>\n"
+
+CAT_TITRE = {"Ados": "Classiques pour adolescents", "Anticipation": "Littérature d’anticipation", "Art": "Livres sur l’art", "Aventure": "Romans d’aventure",
+             "Biographie": "Biographies et mémoires", "Business": "Livres de business", "Classiques": "Grands classiques de la littérature",
+             "Comédie": "Comédies du théâtre classique", "Contemporain": "Littérature moderne", "Contes": "Contes classiques", "Cuisine": "Livres de cuisine anciens",
+             "Développement": "Réussite et développement", "Développement personnel": "Développement personnel", "Drame": "Drames et tragédies",
+             "Dystopie": "Dystopies", "Économie": "Livres d’économie", "Erotique": "Littérature érotique classique", "Essai": "Essais",
+             "Fantastique": "Littérature fantastique", "Fantasy": "Fantasy et merveilleux", "Histoire": "Livres d’histoire", "Historique": "Romans historiques",
+             "Horreur": "Récits d’horreur", "Humour": "Livres d’humour", "Jeunesse": "Livres jeunesse", "Philosophie": "Livres de philosophie",
+             "Policier": "Romans policiers classiques", "Politique": "Livres politiques", "Psychologie": "Livres de psychologie", "Roman": "Romans classiques",
+             "Romance": "Romans d’amour", "Santé": "Livres de santé anciens", "Science": "Livres de science", "Science-fiction": "Science-fiction classique",
+             "Spiritualité": "Livres de spiritualité", "Stratégie": "Livres de stratégie", "Thriller": "Thrillers classiques", "Voyage": "Récits de voyage"}
+PRODUITS = set()      # livres dont la page porte aussi le type Product (prix dans Google) : les plus demandés d'abord, à étendre après contrôle dans la Search Console
+SANS_INDEX = {37}     # même ouvrage que le 36 (La Richesse des nations) : page gardée à son URL, mais hors de l'index et des sitemaps
+MAIGRES = set()       # pages auteur de deux livres sans présentation rédigée : hors de l'index tant qu'elles n'ont pas de texte (seo/contenu/methode/auteurs.json)
 
 def difficulte(b, d, pct):
     """Réponse chiffrée, sans jugement sur les idées ; rien pour le théâtre et la poésie (les répliques et les vers faussent l'indice)."""
@@ -202,11 +307,17 @@ def faq_hub(b, d, subs, pct=None, contenu=None):
         elif n_ch > 1:
             qa.append((f"Combien de chapitres compte {t} ?", f"Notre édition {de_titre(t)} est découpée en {d['chapitres']} sections (chapitres, parties, actes ou textes selon l’œuvre)."))
     qa.append((f"Où lire {t} en ligne ?",
-               f"Sur PROMET, dans le navigateur, sur mobile comme sur ordinateur. "
-               + ("Ce livre fait partie des éditions gratuites." if b["free"] else "Le compte FREE est gratuit et donne un livre à garder chaque mois ; le livre s’achète aussi à l’unité pour 2,99 €.")))
-    qa.append((f"Existe-t-il un livre audio {de_titre(t)} ?",
-               f"Oui : {t} est disponible en livre audio" + (" en français" if b["audio_lang"] != b["lang"] else "") + " sur PROMET" + (", avec le texte à suivre en parallèle." if d and b["audio_lang"] == b["lang"] else ".") if b["audio"]
-               else f"Pas encore sur PROMET. Le texte intégral se lit en ligne, et le catalogue audio s’agrandit chaque semaine."))
+               "Sur PROMET, dans le navigateur, sur téléphone comme sur ordinateur. "
+               + ("Ce livre fait partie des éditions gratuites : un simple compte suffit." if b["free"]
+                  else f"Le compte gratuit donne un livre au choix chaque mois, à garder pour toujours : {t} peut être celui-là. Sinon, le livre coûte 2,99 €, payé une fois, sans abonnement.")))
+    qa.append((f"Peut-on télécharger {t} en PDF ?",
+               "Oui, gratuitement : ce livre fait partie des éditions gratuites de PROMET. Créez un compte, ouvrez le livre, puis téléchargez son PDF." if b["free"]
+               else f"Oui. Sur PROMET, un livre que vous possédez se télécharge en PDF. Le compte gratuit donne un livre au choix chaque mois, à garder pour toujours : il suffit de choisir {t}. Sinon, le livre coûte 2,99 €, payé une fois."))
+    if b["audio"]:
+        oui = f"Oui : {t} est disponible en livre audio" + (" en français" if b["audio_lang"] != b["lang"] else "") + " sur PROMET" + (", avec le texte à suivre en parallèle." if d and b["audio_lang"] == b["lang"] else ".")
+        qa.append((f"Existe-t-il un livre audio {de_titre(t)} ?", oui + " Il s’écoute en entier, gratuitement et sans inscription, sur la page du livre audio."))
+    else:
+        qa.append((f"Existe-t-il un livre audio {de_titre(t)} ?", "Pas encore sur PROMET. Le texte intégral se lit en ligne, et le catalogue audio s’agrandit chaque semaine."))
     return qa
 
 VOISINS = {}
@@ -231,16 +342,20 @@ def hub(b, data, pct, cats, auths, cat_slug, auth_slug, contenus, textes, reg):
     subs = PC.subpages(b, c) if c else PC.LEGERES.get(b["id"], [])
     img = f"{SITE}/couverture/{b['cover']}"
     inc = PC.incipit(b["id"])
-    title = b.get("seo_title") or best_title(t, a, subs if c else [], bool(inc))
-    if c.get("reponse_directe") or not d: desc = trunc(reponse_directe(b, d, c), 155)
-    else:
-        fin = f" {d['pages']} pages, {duree(d['lecture_min'])} de lecture."
-        desc = trunc(b["synopsis"], 155 - len(fin)) + fin
+    title = b.get("seo_title") or best_title(b, bool(c))
+    desc = description(b, d, c)
+    auteur_ld = {"@type": "Person", "name": a}
+    if a in auth_slug: auteur_ld["url"] = f"{SITE}/livres/{auth_slug[a]}.html"
     book = {"@context": "https://schema.org", "@type": "Book", "@id": p.url + "#livre", "name": t, "url": p.url,
-            "author": {"@type": "Person", "name": a}, "inLanguage": b["lang"], "genre": b["category"], "image": img,
+            "author": auteur_ld, "inLanguage": b["lang"], "genre": b["category"], "image": img, "bookFormat": "https://schema.org/EBook",
             "description": trunc(b["synopsis"], 500), "publisher": {"@id": ORG_ID}, "isAccessibleForFree": b["free"],
             "offers": {"@type": "Offer", "priceCurrency": "EUR", "price": "0" if b["free"] else "2.99",
                        "availability": "https://schema.org/InStock", "url": app_link(b["id"], slug)}}
+    if b["id"] in PRODUITS and not b["free"]:   # le prix affiché sur la page (2,99 €) devient lisible par Google
+        book["@type"] = ["Book", "Product"]
+        book["brand"] = {"@type": "Brand", "name": "Éditions Promet"}
+        book["sku"] = f"promet-{b['id']}"
+        book["offers"].update(itemCondition="https://schema.org/NewCondition", seller={"@id": ORG_ID})
     if d:
         book["numberOfPages"] = d["pages"]; book["timeRequired"] = iso_duree(d["lecture_min"])
     if b["audio"]:
@@ -253,13 +368,22 @@ def hub(b, data, pct, cats, auths, cat_slug, auth_slug, contenus, textes, reg):
         {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": x}} for q, x in qa]}
     cr = [("Accueil", SITE + "/"), ("Tous les livres", SITE + "/livres/index.html"),
           (b["category"], f"{SITE}/livres/{cat_slug[b['category']]}.html"), (t, p.url)]
-    h = p.head(title, desc, img, [org_ld(), book, crumbs_ld(cr), faq], "book")
+    h = p.head(title, desc, img, [org_ld(), book, crumbs_ld(cr), faq], "book", robots="noindex, follow" if b["id"] in SANS_INDEX else None)
     h += crumbs_html(cr, p.rel)
-    cta = app_link(b["id"], slug, "audio" if b["audio"] else "livre")
-    cta_label = f"Écouter {trunc(t, 28)} dans PROMET" if b["audio"] else f"Lire {trunc(t, 30)} dans PROMET"
+    lire = app_link(b["id"], slug)
+    page_audio = b["audio"] and any(x[0] == "livre-audio" for x in subs)
+    if page_audio:   # l'écoute intégrale est gratuite et sans compte sur la page du livre audio : c'est la meilleure preuve du site
+        cta = f"{slug}/livre-audio.html"
+        cta_label = "Écouter gratuitement" + (f" · {duree(d['ecoute_min'])}" if d.get("ecoute_reelle") else "")
+    else:
+        cta = lire
+        cta_label = f"Lire {trunc(t, 26)} gratuitement" if b["free"] else f"Lire {trunc(t, 26)} · 1er livre offert"
     h += '<article class="fiche">\n'
     h += f'<img class="couv" src="{p.rel(thumb(b))}" alt="Couverture de {E(t)}, {E(a)}" width="300" height="450" fetchpriority="high">\n<div class="texte">\n'
-    h += f'<h1>{E(t)}</h1>\n<p class="auteur">de ' + (f'<a href="{auth_slug[a]}.html">{E(a)}</a>' if a in auth_slug else E(a)) + '</p>\n'
+    da = de(a)   # « d’Émile Zola », « de la comtesse de Ségur »
+    nom = (f'<a href="{auth_slug[a]}.html">{E(a)}</a>' if a in auth_slug else E(a))
+    qui = E(da[:-len(a)]) + nom if da.endswith(a) else (f'<a href="{auth_slug[a]}.html">{E(da)}</a>' if a in auth_slug else E(da))
+    h += f'<h1>{E(t)}</h1>\n<p class="auteur">{qui}</p>\n'
     if c.get("reponse_directe"): h += f'<p class="reponse">{E(c["reponse_directe"])}</p>\n'
     else:   # le résumé court d'abord, sans le répéter plus bas
         h += f'<h2 class="quoi">De quoi parle {E(t)} ?</h2>\n<p class="reponse">{E(b["synopsis"])}</p>\n'
@@ -270,7 +394,9 @@ def hub(b, data, pct, cats, auths, cat_slug, auth_slug, contenus, textes, reg):
     if b["free"]: h += ' <span class="etiq">Édition gratuite</span>'
     if b["lang"] == "en": h += ' <span class="etiq">Édition en anglais</span>'
     h += '</p>\n'
-    h += f'<p class="cta"><a class="bt gros" href="{E(cta)}">{E(cta_label)}</a></p>\n<p class="offre">Compte FREE gratuit · livre à l’unité 2,99 € · pass sans abonnement</p>\n'
+    h += f'<p class="cta"><a class="bt gros" href="{E(cta)}">{E(cta_label)}</a>'
+    if page_audio: h += f' <a class="bt-ligne" href="{E(lire)}">' + ("Lire le texte gratuitement" if b["free"] else "Lire le texte · 1er livre offert") + '</a>'
+    h += '</p>\n' + offre_html(b, p)
     h += '</div></article>\n'
     if subs:
         h += '<nav class="sous" aria-label="Fiches sur ' + E(t) + '"><h2>Fiches sur ' + E(t) + '</h2><ul>' + "".join(
@@ -289,16 +415,17 @@ def hub(b, data, pct, cats, auths, cat_slug, auth_slug, contenus, textes, reg):
     if inc:
         h += f'<section><h2>Comment commence {E(t)} ?</h2><blockquote class="incipit"><p>{E(inc)}</p></blockquote>'
         h += f'<p class="note">Premières lignes du texte, tirées de l’édition Promet. La suite se lit <a href="{E(app_link(b["id"], slug, "lecture"))}">dans PROMET</a>.</p></section>\n'
+    h += comment_lire(b, lire)
     h += '<section class="faq"><h2>Questions fréquentes</h2>\n' + "".join(
         f'<details><summary>{E(q)}</summary><p>{E(x)}</p></details>\n' for q, x in qa) + '</section>\n'
     same_a = [x for x in auths[a] if x["id"] != b["id"]][:6]
     if same_a:
-        h += f'<section><h2>Autres livres de {E(a)}</h2><ul class="liste">' + "\n".join(card(p, x, data) for x in same_a) + '</ul></section>\n'
+        h += f'<section><h2>Autres livres {E(de(a))}</h2><ul class="liste">' + "\n".join(card(p, x, data) for x in same_a) + '</ul></section>\n'
     h += f'<section><h2>Que lire après {E(t)} ?</h2><p class="note">Des livres d’autres auteurs, proches par le sujet, le genre et la longueur.</p><ul class="liste">' + "\n".join(card(p, x, data) for x in VOISINS[b["id"]]) + '</ul>\n'
     if LISTES.get(slug):
         h += f'<p class="liens listes-de"><span>Ce livre est dans nos listes :</span> ' + " ".join(f'<a href="{p.rel(u)}">{n}</a>' for u, n in LISTES[slug][:5]) + '</p>\n'
     h += f'<p class="liens"><a href="{cat_slug[b["category"]]}.html">Tous les livres « {E(b["category"])} »</a>'
-    if a in auth_slug: h += f' · <a href="{auth_slug[a]}.html">Tous les livres de {E(a)}</a>'
+    if a in auth_slug: h += f' · <a href="{auth_slug[a]}.html">Tous les livres {E(de(a))}</a>'
     h += '</p></section>\n'
     h += f'<p class="maj">Fiche rédigée par la Rédaction Éditions Promet · mise à jour le <time datetime="%%MAJISO%%">%%MAJ%%</time> · <a href="../charte-editoriale.html">notre méthode</a></p>\n'
     write_page(p.path, h + p.foot((cta_label, cta)), reg)
@@ -309,7 +436,7 @@ def sources_ligne(src):
     if not src: return ""
     return '<p class="note">Sources : ' + ", ".join(f'<a href="{E(x["url"])}" rel="noopener">{E(x["titre"])}</a>' for x in src) + ".</p>"
 
-def listing(path, title, h1, intro, items, data, reg, extra="", desc=None, crumb=None, audio=False):
+def listing(path, title, h1, intro, items, data, reg, extra="", desc=None, crumb=None, audio=False, apres="", robots=None):
     p = Page(path)
     cr = crumb or [("Accueil", SITE + "/"), ("Tous les livres", SITE + "/livres/index.html"), (h1, p.url)]
     if path == "livres/index.html": cr = [("Accueil", SITE + "/"), ("Tous les livres", p.url)]
@@ -317,14 +444,79 @@ def listing(path, title, h1, intro, items, data, reg, extra="", desc=None, crumb
           "isPartOf": {"@type": "WebSite", "name": "Éditions Promet", "url": SITE + "/"},
           "mainEntity": {"@type": "ItemList", "numberOfItems": len(items), "itemListElement": [
               {"@type": "ListItem", "position": k + 1, "url": f"{SITE}/livres/{x['slug']}.html", "name": x["title"]} for k, x in enumerate(items[:100])]}}
-    h = p.head(title, desc or trunc(re.sub(r"<[^>]+>", "", intro), 155), None, [org_ld(), crumbs_ld(cr), il])
+    h = p.head(title, desc or trunc(re.sub(r"<[^>]+>", "", intro), 155), None, [org_ld(), crumbs_ld(cr), il], robots=robots)
     h += crumbs_html(cr, p.rel)
     h += f'<h1 class="titre-liste">{E(h1)}</h1>\n<p class="chapo">{intro}</p>\n{extra}<ul class="liste">\n'
-    h += "\n".join(card(p, x, data, audio) for x in items) + "\n</ul>\n"
+    h += "\n".join(card(p, x, data, audio) for x in items) + "\n</ul>\n" + apres
     write_page(p.path, h + p.foot(), reg)
+
+def page_gratuits(books, data, textes, reg):
+    """listes/livres-gratuits-a-lire-en-ligne.html : tout ce qui se lit ou s'écoute sans payer, et ce qui est payant. Rien que des faits vérifiables sur le site."""
+    path = "listes/livres-gratuits-a-lire-en-ligne.html"
+    libres = [b for b in books if b["free"]]
+    al = sorted((b for b in books if b["audio"] and os.path.exists(os.path.join(OUT, b["slug"], "livre-audio.html"))), key=lambda b: durees_audio().get(b["id"], 9999))
+    debuts = sorted((b for b in books if os.path.exists(os.path.join(OUT, b["slug"], "lire-en-ligne.html"))), key=lambda b: slugify(b["title"]))
+    byid = {b["id"]: b for b in books}
+    recueils = [(byid[i], len(items)) for i, items in textes.items() if i in byid]
+    n_textes = sum(n for _, n in recueils)
+    du = [durees_audio()[b["id"]] for b in al if b["id"] in durees_audio()]
+    def body(p):
+        r = p.rel
+        h = (f'<p class="reponse">Sur PROMET, {len(libres)} livres se lisent en entier sans payer, {len(al)} livres audio s’écoutent en version intégrale sans inscription, '
+             f'et {nb(n_textes)} textes courts (fables, poèmes) se lisent directement sur le site. Avec un compte gratuit s’ajoute un livre de votre choix chaque mois, à garder pour toujours.</p>\n')
+        h += '<nav class="sommaire-page" aria-label="Sommaire"><ul><li><a href="#livres">Les livres gratuits en entier</a></li><li><a href="#audio">Les livres audio gratuits</a></li><li><a href="#offert">Un livre offert chaque mois</a></li><li><a href="#textes">Les textes à lire sur le site</a></li><li><a href="#debuts">Le début des classiques</a></li><li><a href="#payant">Ce qui est payant</a></li></ul></nav>\n'
+        h += f'<h2 id="livres">{len(libres)} livres gratuits en entier</h2>\n<p>Ces éditions sont gratuites : un simple compte suffit pour les lire en ligne et télécharger leur PDF. Aucun ticket, aucun paiement.' + (" Deux sont en anglais." if sum(b["lang"] == "en" for b in libres) == 2 else "") + '</p>\n'
+        h += '<ul class="liste">\n' + "\n".join(card(p, b, data) for b in libres) + '\n</ul>\n'
+        h += f'<h2 id="audio">{len(al)} livres audio gratuits, sans inscription</h2>\n<p>Chaque livre audio s’écoute en entier dans le navigateur, sans compte' + (f" : {duree(sum(du))} d’écoute au total, de {duree(min(du))} à {duree(max(du))}" if du else "") + '. Voici les plus courts ; la liste complète est sur la page <a href="' + r("livres/livres-audio.html") + '">livres audio gratuits</a>.</p>\n'
+        h += '<ul class="liste">\n' + "\n".join(card(p, b, data, True) for b in [x for x in al if x["id"] not in PS.DROITS_A_VERIFIER][:9]) + '\n</ul>\n'
+        h += ('<h2 id="offert">Un livre offert chaque mois avec le compte gratuit</h2>\n'
+              f'<p>Le compte gratuit donne un ticket par mois. Un ticket débloque le livre de votre choix parmi les {len(books)} du catalogue : il reste dans votre bibliothèque pour toujours, en lecture en ligne, en PDF, et en livre audio quand il existe. '
+              'Le ticket du mois ne se reporte pas : il faut l’utiliser avant la fin du mois. Le compte gratuit affiche de la publicité.</p>\n'
+              '<ol class="etapes"><li><strong>Créez un compte gratuit.</strong> Une adresse e-mail ou un compte Google suffit, sans carte bancaire.</li>'
+              '<li><strong>Choisissez un livre.</strong> Le ticket du mois le débloque pour toujours.</li>'
+              '<li><strong>Revenez le mois suivant.</strong> Un nouveau ticket vous attend : douze livres par an, sans rien payer.</li></ol>\n'
+              f'<p class="cta"><a class="bt" href="{r("app.html")}?src=seo&amp;p=livres-gratuits">Choisir mon premier livre</a> <a class="lien-fort" href="{r("livres/index.html")}">Voir les {len(books)} livres</a></p>\n')
+        if recueils:
+            h += f'<h2 id="textes">{nb(n_textes)} textes entiers à lire sur le site</h2>\n<p>Ces textes courts sont publiés en entier sur nos pages, avec leur analyse. Aucun compte n’est demandé.</p>\n<ul>'
+            for b, n in recueils: h += f'<li><a href="{r("livres/" + b["slug"] + ".html")}">{E(b["title"])}</a> {E(de(b["author"]))} : {n} textes.</li>'
+            if os.path.exists(os.path.join(ROOT, "oeuvres", "cahier-de-douai-rimbaud.html")): h += f'<li><a href="{r("oeuvres/cahier-de-douai-rimbaud.html")}">Cahier de Douai</a> d’Arthur Rimbaud : les 22 poèmes.</li>'
+            h += '</ul>\n'
+        if debuts:
+            h += f'<h2 id="debuts">Le début de {len(debuts)} classiques, sans compte</h2>\n<p>Pour ces œuvres, le début du texte se lit directement sur le site. La suite se lit dans PROMET.</p>\n<p class="liens cats">'
+            h += " ".join(f'<a href="{r("livres/" + b["slug"] + "/lire-en-ligne.html")}">{E(b["title"])}</a>' for b in debuts) + '</p>\n'
+        h += ('<h2 id="payant">Ce qui est payant</h2>\n'
+              '<p>Tout le reste du catalogue. Un livre coûte 2,99 €, payé une fois : il est à vous pour toujours. Les formules PLUS (5 livres par mois, sans publicité) et PRO (tout le catalogue en lecture et en audio) se paient une fois, pour un mois ou un an. '
+              f'Il n’y a jamais d’abonnement ni de prélèvement automatique. Le détail est sur la page <a href="{r("tarif.html")}">tarif</a>. '
+              f'Les étudiants et les demandeurs d’emploi peuvent demander <a href="{r("obtenir-gratuitement.html")}">six mois de PLUS offerts</a> sur justificatif.</p>\n')
+        qa = [("Faut-il un compte pour lire gratuitement ?", "Pour lire un livre en entier, oui : le compte est gratuit et ne demande pas de carte bancaire. Pour écouter un livre audio, lire une fable, un poème ou le début d’un classique sur le site, non."),
+              ("Les livres gratuits sont-ils complets ?", "Oui. Les livres gratuits et le livre offert chaque mois sont des textes intégraux, avec leur PDF à télécharger."),
+              ("Pourquoi tous les livres ne sont-ils pas gratuits ?", "Les textes sont dans le domaine public, mais chaque édition est mise en page, corrigée et, pour certains titres, enregistrée en livre audio. Le prix de 2,99 € finance ce travail.")]
+        h += '<section class="faq"><h2>Questions fréquentes</h2>\n' + "".join(f'<details><summary>{E(q)}</summary><p>{E(x)}</p></details>\n' for q, x in qa) + '</section>\n'
+        return h
+    titre = PC.fit([f"Livres gratuits à lire en ligne : {len(libres)} livres, {len(al)} livres audio", "Livres gratuits à lire et à écouter en ligne"], "Livres gratuits à lire en ligne", 62)
+    desc = f"{len(libres)} livres gratuits en entier, {len(al)} livres audio sans inscription, {nb(n_textes)} fables et poèmes, et un livre offert chaque mois avec le compte gratuit."
+    PS.simple_page(path, titre, trunc(desc, 158), "Livres gratuits à lire et à écouter en ligne", body, reg, crumb_mid=[("Listes de lecture", SITE + "/listes/index.html")])
+
+def maj_compteurs(books):
+    """Les pages écrites à la main (catalogue, tarif, 404…) citent le nombre de livres et de livres audio : on les garde à jour
+    à chaque génération, d'après le dernier compte enregistré dans seo/compteurs.json. L'accueil et l'application ne sont pas touchés."""
+    f = os.path.join(ROOT, "seo", "compteurs.json")
+    nouv = {"livres": len(books), "audio": sum(b["audio"] for b in books)}
+    anc = json.load(open(f, encoding="utf-8")) if os.path.exists(f) else nouv
+    if anc != nouv:
+        for page in glob.glob(os.path.join(ROOT, "*.html")):
+            nom = os.path.basename(page)
+            if nom in ("app.html", "index.html") or nom in LASTMOD: continue
+            src = open(page, encoding="utf-8").read()
+            k = len(src) if nom == "404.html" else max(src.find("</head>"), 0)
+            tete = re.sub(rf"\b{anc['audio']}(?=[ \u00a0]livres audio)", str(nouv["audio"]), src[:k])
+            tete = re.sub(rf"\b{anc['livres']}(?=[ \u00a0](?:livres(?! audio)|classiques|grands livres))", str(nouv["livres"]), tete)
+            if tete != src[:k]: open(page, "w", encoding="utf-8").write(tete + src[k:])
+    json.dump(nouv, open(f, "w", encoding="utf-8"), indent=0)
 
 def main():
     books = load_app()
+    maj_compteurs(books)
     data = load_data()
     fr = sorted((data[b["id"]]["lisibilite"], b["id"]) for b in books if b["id"] in data and data[b["id"]]["indice"] == "Kandel-Moles")
     pct = {i: round(100 * k / max(1, len(fr) - 1)) for k, (_, i) in enumerate(fr)}
@@ -338,6 +530,10 @@ def main():
     VOISINS.update(voisins(books, data)); lire_listes()
     PC.AUDIOS[:] = [b for b in books if b["audio"]]
     demandees = niveau_a()
+    PRODUITS.update(demandees)
+    if hasattr(PC, "LIENS"): PC.LIENS.update(auth_slug=auth_slug, cat_slug=cat_slug, voisins=VOISINS)   # liens auteur, catégorie et livres proches sur les sous-pages
+    if hasattr(PC, "NB_LIVRES"): PC.NB_LIVRES = len(books)
+    COMPTES.update(livres=len(books), audio=sum(b["audio"] for b in books))
     for b in books:
         if b["id"] not in contenus:
             l = PC.subpages_legeres(b, b["id"] in demandees and b["lang"] == "fr" and data.get(b["id"], {}).get("mots", 0) > 3000)
@@ -351,22 +547,27 @@ def main():
         hub(b, data, pct, cats, auths, cat_slug, auth_slug, contenus, textes, reg)
     key = lambda b: slugify(b["title"])
     cat_nav = '<p class="liens cats">' + " ".join(f'<a href="{cat_slug[c]}.html">{E(c)} ({len(cats[c])})</a>' for c in sorted(cats, key=slugify)) + '</p>\n'
+    aut_nav = ('<h2 class="petit-titre">Par auteur</h2>\n<p class="liens cats">' + " ".join(f'<a href="{auth_slug[x]}.html">{E(x)} ({len(auths[x])})</a>' for x in sorted(auth_slug, key=lambda x: slugify(nom_court(x) + " " + x)))
+               + '</p>\n<h2 class="petit-titre">Tous les livres, de A à Z</h2>\n')
     al = [b for b in books if b["audio"]]
     listing("livres/index.html", f"{len(books)} livres classiques à lire en ligne | Éditions Promet", "Tous les livres",
             f"{len(books)} livres classiques à lire en ligne sur PROMET, avec pour chacun le nombre de mots, le temps de lecture et la lisibilité. {len(al)} existent aussi en livre audio.",
-            sorted(books, key=key), data, reg, cat_nav)
+            sorted(books, key=key), data, reg, cat_nav + aut_nav)
     for c, lst in cats.items():
         tot = sum(data.get(x["id"], {}).get("lecture_min", 0) for x in lst)
         short = min((x for x in lst if x["id"] in data), key=lambda x: data[x["id"]]["mots"], default=None)
-        intro = f"Les {len(lst)} livres « {E(c)} » de PROMET, à lire en ligne."
+        lab = CAT_TITRE.get(c, c)
+        intro = f"Les {len(lst)} livres « {E(c)} » de PROMET, à lire en ligne ou en PDF."
         if short: intro += f" Le plus court, <a href=\"{short['slug']}.html\">{E(short['title'])}</a>, se lit en {duree(data[short['id']]['lecture_min'])}."
         intro += f" Lire toute la catégorie demanderait environ {duree(tot)}. <a href=\"index.html\">Toutes les catégories</a>."
-        listing(f"livres/{cat_slug[c]}.html", trunc(f"Livres {c} à lire en ligne : {len(lst)} classiques | Promet", 65),
-                f"Livres : {c}", intro, sorted(lst, key=key), data, reg)
+        mot = "livres" if "classique" in lab.lower() else "classiques"
+        listing(f"livres/{cat_slug[c]}.html", PC.fit([f"{lab} : {len(lst)} {mot} à lire en ligne | Promet", f"{lab} : {len(lst)} {mot} à lire en ligne"], f"{lab} : {len(lst)} {mot}", 62),
+                f"Livres : {c}", intro, sorted(lst, key=key), data, reg,
+                desc=desc_liste(f"{lab} : {len(lst)} {mot} à lire en ligne ou en PDF, dont ", [x["title"] for x in sorted(lst, key=lambda x: -(x["id"] in demandees))][:6], " Premier livre offert."))
     for a, s in auth_slug.items():
         lst = sorted(auths[a], key=lambda x: data.get(x["id"], {}).get("mots", 0))
         tot = sum(data.get(x["id"], {}).get("mots", 0) for x in lst)
-        intro = f"Les {len(lst)} livres de {E(a)} sur PROMET, du plus court au plus long"
+        intro = f"Les {len(lst)} livres {E(de(a))} sur PROMET, du plus court au plus long"
         intro += f" : {nb(tot)} mots au total, soit environ {duree(tot / 230)} de lecture." if tot else "."
         x = PM.auteurs().get(a)
         extra = ""
@@ -374,16 +575,33 @@ def main():
             byid_ = {y["id"]: y for y in books}
             lien_ = lambda m: f'<a href="{byid_[int(m[1])]["slug"]}.html">{E(byid_[int(m[1])]["title"])}</a>'
             extra = f'<div class="redac"><section><h2>Qui est {E(a)} ?</h2><p>{E(x["bio"])}</p></section>\n<section><h2>Par quel livre commencer ?</h2><p>{re.sub(r"{(\d+)}", lien_, E(x["commencer"]))}</p>{sources_ligne(x.get("sources"))}</section></div>\n<h2>Tous ses livres sur PROMET</h2>\n'
-        listing(f"livres/{s}.html", trunc(f"{a} : ses livres et par où commencer" if x else f"{a} : {len(lst)} livres à lire en ligne | Éditions Promet", 65),
-                f"{a} : ses livres", intro, lst, data, reg, extra)
-    listing("livres/livres-audio.html", f"{len(al)} livres audio gratuits à écouter en ligne | Éditions Promet", "Livres audio",
-            f"{len(al)} livres à écouter gratuitement, sans inscription, lus par des voix de synthèse. Du plus court au plus long, avec la durée mesurée sur le fichier.",
-            sorted(al, key=lambda x: durees_audio().get(x["id"], 9999)), data, reg, audio=True)
+        rp = reperes(lst, data)
+        if rp:   # les repères chiffrés viennent avant la liste des livres
+            fin_ = '<h2>Tous ses livres sur PROMET</h2>\n'
+            extra = (extra[:-len(fin_)] if extra.endswith(fin_) else extra) + f'<h2>{E(a)} en chiffres</h2>\n{rp}' + fin_
+        cands = ([f"{a} : ses {len(lst)} livres à lire en ligne, par où commencer", f"{a} : ses livres et par où commencer"] if x
+                 else [f"{a} : ses {len(lst)} livres à lire en ligne et en PDF | Promet", f"{a} : ses {len(lst)} livres à lire en ligne et en PDF", f"{a} : ses {len(lst)} livres à lire en ligne"])
+        if not x and len(lst) < 3: MAIGRES.add(f"livres/{s}.html")
+        listing(f"livres/{s}.html", PC.fit(cands, f"{a} : ses livres", 62),
+                f"{a} : ses livres", intro, lst, data, reg, extra, robots="noindex, follow" if not x and len(lst) < 3 else None,
+                desc=desc_liste(f"Les {len(lst)} livres {de(a)} à lire en ligne ou en PDF : ", [y["title"] for y in sorted(lst, key=lambda y: -(y["id"] in demandees))], " Premier livre offert."))
+    du = sorted(m for i, m in durees_audio().items() if any(x["id"] == i for x in al))
+    faq_a = [("Ces livres audio sont-ils vraiment gratuits ?", "Oui. Chaque livre audio de cette page s’écoute en entier dans le navigateur, sans compte et sans paiement."),
+             ("Faut-il s’inscrire pour écouter ?", "Non. Un compte gratuit sert seulement, dans l’application PROMET, à reprendre l’écoute là où vous l’avez laissée et à lire le texte en même temps."),
+             ("Combien de temps durent ces livres audio ?", (f"De {duree(du[0])} à {duree(du[-1])}. {sum(m < 60 for m in du)} durent moins d’une heure, {sum(60 <= m < 180 for m in du)} entre une et trois heures, {sum(m >= 180 for m in du)} plus de trois heures. " if du else "") + "La durée affichée est mesurée sur le fichier."),
+             ("Qui lit ces livres audio ?", "Des voix de synthèse des Éditions Promet. Chaque enregistrement est contrôlé par transcription automatique avant publication.")]
+    listing("livres/livres-audio.html", f"Livres audio gratuits : {len(al)} classiques en version intégrale", "Livres audio gratuits",
+            f"{len(al)} livres audio à écouter en entier, gratuitement et sans inscription" + (f" : {duree(sum(du))} d’écoute au total" if du else "") + ". Lus par des voix de synthèse, classés du plus court au plus long, avec la durée mesurée sur le fichier.",
+            sorted(al, key=lambda x: durees_audio().get(x["id"], 9999)), data, reg, audio=True,
+            desc=f"{len(al)} livres audio gratuits à écouter en entier, sans inscription" + (f" : {duree(sum(du))} d’écoute, de {duree(du[0])} à {duree(du[-1])}" if du else "") + ". Des classiques lus par des voix de synthèse.",
+            apres='<section class="faq"><h2>Questions fréquentes</h2>\n' + "".join(f'<details><summary>{E(q)}</summary><p>{E(r_)}</p></details>\n' for q, r_ in faq_a) + '</section>\n')
     PS.QUOI_LIRE[:] = PL.generate(books, data, reg)
     PS.generate(books, data, pct, contenus, textes, cats, auths, cat_slug, auth_slug, reg)
     PC.generate_hors_catalogue(books, data, reg)
     PM.generate(books, data, contenus, textes, reg)
-    PS.sitemaps_robots_llms(books, reg, save_lastmod(reg))
+    page_gratuits(books, data, textes, reg)
+    hors = {f"livres/{b['slug']}.html" for b in books if b["id"] in SANS_INDEX} | MAIGRES
+    PS.sitemaps_robots_llms(books, [x for x in reg if x not in hors], save_lastmod(reg))
     print(len(reg), "pages générées")
 
 if __name__ == "__main__":
