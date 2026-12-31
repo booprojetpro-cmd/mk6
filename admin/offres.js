@@ -1,5 +1,6 @@
 // Offres : le calendrier des fêtes. Le site change ses prix tout seul, chaque année ; ici on regarde, on n'a rien à régler.
 import {fr,maj,ecart,mot} from "./outils.js";
+import {ADS,voirAds} from "./ads.js";
 const PREMIERE=2027; // première année où le site gère les offres tout seul
 const J=86400000,utc=(ms,o)=>new Intl.DateTimeFormat("fr-FR",{timeZone:"UTC",...o}).format(ms);
 const NOMS={month:"1 mois",year:"1 an",life:"à vie"};
@@ -26,7 +27,7 @@ export class Offres{
     R.querySelector("[data-quand]").textContent=this.vue==="annee"?this.a:maj(fr(new Date(this.a,this.m,1),{month:"long",year:"numeric"}));
     R.querySelector('[data-va="-1"]').disabled=this.a===PREMIERE&&(this.vue==="annee"||!this.m);const F=R.querySelector("[data-frise]");F.innerHTML=this.vue==="mois"?this.mois(E):R.clientWidth<760?this.colonne(E):this.frise(E,R.clientWidth-64);
     const l=this.vue==="annee"?E:E.filter(e=>e.jourDebut<Date.UTC(this.a,this.m+1,1)&&e.jourFin>=Date.UTC(this.a,this.m,1));
-    R.querySelector("[data-fetes]").innerHTML=l.map(e=>{const et=this.etat(e);return `<article class="ad-fete${et==="Passée"?" passee":""}" id="fete-${e.cle}" style="--c:${e.couleur}"><img src="assets/admin/affiche-${e.affiche}.webp" alt="" loading="lazy"><div><h3>${esc(e.nom)}${et?`<em>${et}</em>`:""}</h3><p>${esc(this.dates(e))}, ${mot(ecart(e.debut,e.fin-J/2)+1,"jour")}</p><ul>${this.prix(e).map(p=>`<li><span>${p.nom}</span><b>${p.old?`<s>${p.old}</s> `:""}${p.now}</b></li>`).join("")}</ul><p class="ad-code">Code <b>${esc(e.code)}</b> : −10 % en plus, une fois par compte</p><button class="ad-btn" type="button" data-apercu="${e.cle}">Voir la page Tarifs</button></div></article>`}).join("")||'<section class="ad-p ad-calme"><h2>Prix pleins tout le mois</h2><p>Aucune fête ici.</p></section>';
+    R.querySelector("[data-fetes]").innerHTML=l.map(e=>{const et=this.etat(e);return `<article class="ad-fete${et==="Passée"?" passee":""}" id="fete-${e.cle}" style="--c:${e.couleur}"><img src="assets/admin/affiche-${e.affiche}.webp" alt="" loading="lazy"><div><h3>${esc(e.nom)}${et?`<em>${et}</em>`:""}</h3><p>${esc(this.dates(e))}, ${mot(ecart(e.debut,e.fin-J/2)+1,"jour")}</p><ul>${this.prix(e).map(p=>`<li><span>${p.nom}</span><b>${p.old?`<s>${p.old}</s> `:""}${p.now}</b></li>`).join("")}</ul><p class="ad-code">Code <b>${esc(e.code)}</b> ou <b>${esc(e.code.slice(0,-2))}</b> : −10 % en plus, une fois par compte</p><div class="ad-fete-b"><button class="ad-btn" type="button" data-apercu="${e.cle}">Voir la page Tarifs</button>${ADS[e.id]?`<button class="ad-btn plein" type="button" data-ads="${e.cle}">Voir les ads</button>`:""}</div></div></article>`}).join("")||'<section class="ad-p ad-calme"><h2>Prix pleins tout le mois</h2><p>Aucune fête ici.</p></section>';
   }
   // L'année en une ligne. Les noms descendent d'un étage quand ils se gênent.
   frise(E,W){
@@ -52,5 +53,6 @@ export class Offres{
     if(x.vue){this.vue=x.vue;return this.maj()}
     if(x.va){const n=Number(x.va);if(this.vue==="annee")this.a=Math.max(PREMIERE,this.a+n);else if(!(n<0&&this.a===PREMIERE&&!this.m)){const d=new Date(this.a,this.m+n,1);this.a=d.getFullYear();this.m=d.getMonth()}return this.maj()}
     if(x.apercu)this.ctx.previewSeason(x.apercu);
+    if(x.ads)voirAds(this.ctx,this.ctx.saisons.parCle(x.ads),this.root);
   }
 }

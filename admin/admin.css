@@ -183,7 +183,7 @@ html[data-theme="dark"] .ad :is(.ad-frise .cadre,.ad-colonne button,.ad-mois but
 .ad-fete ul{margin:16px 0 0;display:grid;gap:7px}
 .ad-fete li{display:flex;justify-content:space-between;gap:12px;font-size:15px}.ad-fete li b{white-space:nowrap;font-variant-numeric:tabular-nums}.ad-fete s{font-weight:450;color:var(--pm)}
 .ad-fete .ad-code{margin:14px 0 18px;font-size:14px;line-height:1.45}.ad-fete .ad-code b{color:var(--pt)}
-.ad-fete .ad-btn{margin-top:auto}
+.ad-fete-b{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}.ad-fete-b .ad-btn{flex:1 1 150px;padding:0 12px;white-space:nowrap}
 .ad-fete.passee img{filter:grayscale(1);opacity:.6}
 .ad-fete.vise{animation:ad-vise 1.5s}
 @keyframes ad-vise{20%,60%{box-shadow:0 0 0 5px #fff}}
@@ -230,6 +230,24 @@ html[data-theme="dark"] .ad :is(.ad-frise .cadre,.ad-colonne button,.ad-mois but
 .ad-voir header span{display:block;font-size:14px;color:var(--pm)}
 .ad-voir iframe{flex:1;width:100%;border:0;background:#000}
 
+/* Les deux ads d'une offre */
+.ad-pubs{width:min(1180px,calc(100% - 24px));height:fit-content;max-height:calc(100% - 24px)}
+.ad-pubs header strong{display:block;font-size:20px;font-weight:700;letter-spacing:-.015em}.ad-pubs header span{margin-top:2px;font-size:15px}
+.ad-pubs-c{overflow:auto;padding:4px 24px 26px;overscroll-behavior:contain}
+.ad-pubs-non{margin-bottom:18px;padding:14px 18px;background:var(--rouge);color:#fff;line-height:1.45}
+.ad-pubs-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px}
+.ad-pubs-g section{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr);gap:20px;align-items:start}
+.ad-pub-v{aspect-ratio:9/16;background:#000}.ad-pub-v video{display:block;width:100%;height:100%;object-fit:cover}
+.ad-pub-t h3,.ad-pubs-r h3{font-size:19px;font-weight:700;line-height:1.25;letter-spacing:-.015em}
+.ad-pub-t>p{margin:6px 0 16px;font-size:15px;line-height:1.45;color:var(--pm);text-wrap:pretty}
+.ad-pub-t>.ad-btn{width:100%;padding:0 10px}
+.ad-pub-t dl{display:grid;gap:9px;margin:18px 0 0}.ad-pub-t dl div{display:grid;grid-template-columns:70px minmax(0,1fr);gap:10px;font-size:15px;line-height:1.4}
+.ad-pub-t dt{color:var(--pm)}.ad-pub-t dd{margin:0;font-weight:600}.ad-pub-t small{display:block;font-size:14px;font-weight:450;color:var(--pm)}
+.ad-pub-l{margin-top:18px;padding-top:16px;border-top:1px solid var(--pl)}.ad-pub-l p{margin-bottom:12px;font-size:15px;line-height:1.45}
+.ad-pubs-r{margin-top:26px;padding-top:22px;border-top:1px solid var(--pl)}
+.ad-pubs-r ol{display:grid;gap:8px;margin:12px 0 0;padding-left:20px;list-style:decimal;font-size:15px;line-height:1.5}
+.ad-pubs-r .ad-btn{min-height:36px;margin-left:8px;padding:0 14px}
+
 /* Clients */
 .ad-clients .ad-formule{flex:0 0 220px;min-width:0}.ad-clients .ad-formule b{display:block;font-weight:700}
 .ad-tickets{display:flex;align-items:center;flex:none}
@@ -271,12 +289,14 @@ select.st-input{padding-right:38px;background-image:url("data:image/svg+xml,%3Cs
 
 @media(max-width:1000px){
   .ad-fetes{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .ad-pubs-g{grid-template-columns:minmax(0,1fr)}
   .ad-tuiles.quatre{grid-template-columns:repeat(2,minmax(0,1fr))}
   .ad-trois{grid-template-columns:minmax(0,1fr)}
   .ad-clients>li{flex-wrap:wrap}.ad-clients>li>div:first-child{flex-basis:55%}
   .ad-saisie{grid-template-columns:1fr 1fr}
 }
 @media(max-width:760px){
+  .ad-pubs-c{padding:4px 16px 22px}.ad-pubs header{padding:12px 12px 12px 16px}.ad-pubs-g section{grid-template-columns:minmax(0,1fr);gap:16px}.ad-pub-v{width:min(230px,70%);margin:0 auto}.ad-pubs-r .ad-btn{display:flex;margin:8px 0 0}.ad-pubs-r li b{overflow-wrap:anywhere}
   .ad-nav button{min-height:52px;padding:0 13px}.ad-nav button::after{left:13px;right:13px}.ad-fermer{width:52px}
   .ad-corps{width:calc(100% - 24px);padding-top:28px;gap:10px}
   .ad-tete{margin-bottom:8px}.ad-tete p{font-size:16px}

@@ -66,9 +66,15 @@
     return cents<avant?{cents,listCents:avant,percentOff:Math.floor((1-cents/avant)*100+1e-9)}:{cents,listCents:0,percentOff:0};
   }
   // Code de la fête : −10 % en plus du prix en cours, une fois par compte, valable seulement pendant l'offre.
+  // Sans l'année (HIVER), le code vaut celui de l'offre la plus proche (HIVER27) : c'est ce que disent les publicités, réutilisées tous les ans.
+  function nomComplet(texte,ms=Date.now()){
+    if(!FETES.some(f=>f.code===texte))return texte;
+    const a=an(ms),loin=x=>ms<x.debut?x.debut-ms:ms<x.fin?0:ms-x.fin,nu=texte.length;
+    return [...annee(a-1),...annee(a),...annee(a+1)].filter(x=>x.code.slice(0,-2)===texte&&x.code.length===nu+2).sort((x,y)=>loin(x)-loin(y))[0]?.code||texte;
+  }
   function code(texte,ms=Date.now()){
     const a=an(ms),e=[...annee(a-1),...annee(a),...annee(a+1)].filter(x=>x.code===texte).sort((x,y)=>Math.abs(x.debut-ms)-Math.abs(y.debut-ms))[0];
     return e?{code:texte,label:e.nom,reward:"percent",percent:10,scope:"all",active:ms>=e.debut,validUntil:e.fin,saison:e.cle}:null;
   }
-  window.PROMET_SAISONS={JOUR,paris,instant,annee,active,prochaine,prix,code,paques,parCle:c=>{const [id,a]=String(c).split("-");return annee(Number(a)).find(e=>e.id===id)||null}};
+  window.PROMET_SAISONS={JOUR,paris,instant,annee,active,prochaine,prix,code,nomComplet,paques,parCle:c=>{const [id,a]=String(c).split("-");return annee(Number(a)).find(e=>e.id===id)||null}};
 })();

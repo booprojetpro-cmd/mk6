@@ -31,7 +31,7 @@
       document.documentElement.dataset.theme=s?.settings?.theme==="dark"?"dark":"light";
     }catch{document.documentElement.dataset.theme="light"}
   </script>
-  <script src="assets/saisons.js?v=1"></script>
+  <script src="assets/saisons.js?v=2"></script>
   <script>
   // ---------- Langue de l'interface (FR / EN) ----------
   // Le français reste la langue source : en anglais, chaque texte affiché est traduit à la volée
@@ -5969,7 +5969,8 @@
   async function lookupPromoCode(raw){
     if(!firebaseUser)throw new Error("CONNEXION");
     if(!firebaseServices?.db)throw new Error("SERVICE");
-    const code=normalizePromoCode(raw);if(!code)throw new Error("VIDE");
+    const saisi=normalizePromoCode(raw);if(!saisi)throw new Error("VIDE");
+    const code=SAISONS?.nomComplet?.(saisi)||saisi; // HIVER → HIVER27
     const {promoRef,redemptionRef,userRef}=promoRefs(code),builtin=builtinPromo(code);
     let snap=null;try{snap=await firebaseServices.getDoc(promoRef)}catch(err){if(!builtin)throw err}
     if(!snap?.exists()){
@@ -7070,7 +7071,7 @@
   function forgetLinkCode(){try{sessionStorage.removeItem(LINK_CODE_KEY)}catch{}}
 
   // Liens d'entrée : app.html#offres, app.html#six-mois, app.html?offrir=plus|pro (offrir) et app.html?cadeau=CODE (carte reçue ou code offert),
-  // app.html?code=CODE (réduction), app.html#boutique.
+  // app.html?code=CODE (réduction, avec ou sans ?offrir=), app.html#boutique.
   function handleEntryIntent(){
     if(entryIntentHandled)return;entryIntentHandled=true;
     const params=new URLSearchParams(location.search),gift=String(params.get("offrir")||"").toLowerCase();
@@ -7079,14 +7080,14 @@
       params.delete("cadeau");const q=params.toString();history.replaceState(history.state,"",`${location.pathname}${q?`?${q}`:""}${location.hash}`);
       void openRedeem(code);return;
     }
-    if(["plus","pro","max"].includes(gift)){
-      params.delete("offrir");const q=params.toString();history.replaceState(history.state,"",`${location.pathname}${q?`?${q}`:""}${location.hash}`);
-      openCheckout(OFFERS[gift==="plus"?"gift_plus":"gift_pro"]);return;
-    }
     if(params.has("code")){
       const code=normalizePromoCode(params.get("code"));
       params.delete("code");const q=params.toString();history.replaceState(history.state,"",`${location.pathname}${q?`?${q}`:""}${location.hash}`);
       if(code){try{sessionStorage.setItem(LINK_CODE_KEY,code)}catch{}toast(`Code ${code} prêt · il sera appliqué au moment de payer`)}
+    }
+    if(["plus","pro","max"].includes(gift)){
+      params.delete("offrir");const q=params.toString();history.replaceState(history.state,"",`${location.pathname}${q?`?${q}`:""}${location.hash}`);
+      openCheckout(OFFERS[gift==="plus"?"gift_plus":"gift_pro"]);return;
     }
     if(location.hash==="#boutique"){history.replaceState(history.state,"",`${location.pathname}${location.search}`);setLibraryView("forbidden");return}
     if(location.hash==="#offres"){history.replaceState(history.state,"",`${location.pathname}${location.search}`);openPricingView(null)}
@@ -8036,7 +8037,7 @@
   }
 
   // ---------- Tableau de bord (dossier admin/, chargé seulement ici) ----------
-  const ADMIN_VERSION="5";
+  const ADMIN_VERSION="6";
   let adminStudio=null,adminStudioLoading=null;
   async function saveAdminDoc(id,data){
     const doc={...(adminDocs.find(d=>d.id===id)||{}),...data,id,updatedAt:Date.now()};
