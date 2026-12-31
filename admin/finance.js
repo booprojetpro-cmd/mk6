@@ -1,5 +1,7 @@
 // Finance : ce qui est encaissé, ce qu'il faut mettre de côté, ce qui reste.
 import {saveBlob} from "./images.js";
+import {graphe} from "./graphe.js";
+import {nb,maj} from "./outils.js";
 const DAY=86400000;
 const PERIODS=[["today","Aujourd’hui"],["7d","7 jours"],["month","Ce mois"],["last","Mois dernier"],["year","Cette année"],["all","Depuis le début"]];
 const KINDS=[["pass2","PLUS"],["pass3","PRO"],["book","Livres"],["bundle","Packs de livres"],["gift","Cartes cadeaux"],["reader","Liseuses"],["paper","Livres brochés"],["other","Autres"]];
@@ -8,6 +10,11 @@ const fr=(d,o)=>new Intl.DateTimeFormat("fr-FR",o).format(d);
 const pct=v=>`${v>0?"+":v<0?"−":""}${Math.abs(Math.round(v*100))} %`;
 
 export class FinanceTab{
+  id="releves";nom="Relevés";
+  // Une déclaration URSSAF à faire : la dernière période terminée, tant que la date limite n’est pas passée depuis longtemps.
+  aDeclarer(){const c=this.cfg(),p=this.declarations(c.declare).find(x=>!x.open);return p&&!c.declared[p.key]&&this.sum(this.within(p.a,p.z))>=0?p:null}
+  alertes(){return this.aDeclarer()?1:0}
+  resume(){const p=this.aDeclarer();return p?`${maj(p.name)} à déclarer à l’URSSAF`:""}
   constructor(studio){this.s=studio;this.ctx=studio.ctx;this.period="month";this.q="";this.kind="all";this.limit=20;this.allDecl=false}
   cfg(){return {feeRate:0,declare:"month",declared:{},...this.ctx.financeConfig()}}
   sales(){return this.ctx.payments().filter(this.ctx.validated)}
@@ -26,25 +33,22 @@ export class FinanceTab{
   within(a,b){return this.sales().filter(p=>{const d=this.ctx.payDate(p);return d>=a&&d<=b})}
   sum(l){return l.reduce((s,p)=>s+this.amount(p),0)}
   split(ca){const r=this.ctx.rate.total,fee=Math.max(0,Number(this.cfg().feeRate)||0)/100;return {ca,tax:ca*r,fee:ca*fee,net:ca*(1-r-fee)}}
-  mount(root){
+  monter(root){
     this.root=root;
-    root.innerHTML=`<div class="st">
-      <div class="st-bar"><div class="st-seg" role="group" aria-label="Période">${PERIODS.map(([k,l])=>`<button type="button" data-period="${k}">${l}</button>`).join("")}</div>
-      <div class="st-row end"><button class="st-btn" type="button" data-act="csv">Exporter en CSV</button><button class="st-btn" type="button" data-act="pdf">Relevé PDF</button></div></div>
-      <section class="st-hero st-money" data-hero></section>
-      <section class="st-block"><div class="st-head"><h3 data-chart-title></h3><span class="st-mute" data-chart-note></span></div><div class="st-chart" data-chart></div></section>
-      <div class="st-two"><section class="st-block"><div class="st-head"><h3>Ce qui rapporte</h3></div><div data-kinds></div></section><section class="st-block"><div class="st-head"><h3>Meilleures ventes</h3></div><div data-top></div></section></div>
-      <section class="st-block"><div class="st-head"><h3>À déclarer à l’URSSAF</h3><div class="st-seg small" role="group" aria-label="Rythme de déclaration"><button type="button" data-declare="month">Chaque mois</button><button type="button" data-declare="quarter">Chaque trimestre</button></div></div><div class="st-table" data-decl></div>
+    root.innerHTML=`<header class="ad-tete"><h1>Relevés</h1><div class="ad-reglages"><div class="ad-choix" role="group" aria-label="Période">${PERIODS.map(([k,l])=>`<button type="button" data-period="${k}">${l}</button>`).join("")}</div></div></header>
+      <section class="ad-p ad-argent" data-hero></section>
+      <section class="ad-p"><div class="st-head"><h2 data-chart-title></h2><span class="st-mute" data-chart-note></span></div><div class="ad-graphe" data-chart></div></section>
+      <section class="ad-p"><div class="st-head"><h2>À déclarer à l’URSSAF</h2><div class="ad-choix clair" role="group" aria-label="Rythme de déclaration"><button type="button" data-declare="month">Chaque mois</button><button type="button" data-declare="quarter">Chaque trimestre</button></div></div><div class="st-table" data-decl></div>
         <p class="st-note">Ventes PROMET uniquement : ajoute tes autres revenus s’il y en a. Taux appliqué : ${(this.ctx.rate.total*100).toFixed(1).replace(".",",")} % (micro-entreprise, prestations de services, sans ACRE). L’impôt sur le revenu n’est pas compté. <label>Frais SumUp <input class="st-input tiny" type="number" min="0" max="20" step="0.01" inputmode="decimal" data-fee> % par paiement</label></p></section>
-      <section class="st-block"><div class="st-head"><h3>Ventes <span class="st-mute" data-count></span></h3></div><div class="st-bar"><input class="st-input" type="search" data-q placeholder="Client, livre, référence" aria-label="Chercher une vente"><select class="st-input" data-kind aria-label="Type de vente"><option value="all">Toutes les ventes</option>${KINDS.map(([k,l])=>`<option value="${k}">${l}</option>`).join("")}</select></div><div class="st-table" data-sales></div></section>
-    </div>`;
-    const R=root.firstElementChild;R.addEventListener("click",e=>this.click(e));
+      <div class="ad-deux"><section class="ad-p"><h2>Ce qui rapporte</h2><div data-kinds></div></section><section class="ad-p"><h2>Meilleures ventes</h2><div data-top></div></section></div>
+      <section class="ad-p"><div class="st-head"><h2>Ventes <span class="st-mute" data-count></span></h2><div class="st-row"><button class="ad-btn" type="button" data-act="csv">Exporter en CSV</button><button class="ad-btn plein" type="button" data-act="pdf">Relevé PDF</button></div></div><div class="st-bar"><input class="st-input" type="search" data-q placeholder="Client, livre, référence" aria-label="Chercher une vente"><select class="st-input" data-kind aria-label="Type de vente"><option value="all">Toutes les ventes</option>${KINDS.map(([k,l])=>`<option value="${k}">${l}</option>`).join("")}</select></div><div class="st-table" data-sales></div></section>`;
+    const R=root;R.addEventListener("click",e=>this.click(e));
     R.querySelector("[data-q]").oninput=e=>{this.q=e.target.value;this.limit=20;this.drawSales()};
     R.querySelector("[data-kind]").onchange=e=>{this.kind=e.target.value;this.limit=20;this.drawSales()};
-    const fee=R.querySelector("[data-fee]");fee.value=this.cfg().feeRate||"";fee.onchange=()=>{this.ctx.saveFinanceConfig({feeRate:Math.max(0,Math.min(20,Number(fee.value)||0))});this.update()};
-    this.update();
+    const fee=R.querySelector("[data-fee]");fee.value=this.cfg().feeRate||"";fee.onchange=()=>{this.ctx.saveFinanceConfig({feeRate:Math.max(0,Math.min(20,Number(fee.value)||0))});this.maj()};
+    this.maj();
   }
-  update(){
+  maj(){
     if(!this.root)return;const R=this.root,{money,esc}=this.ctx,b=this.bounds(),list=this.within(b.from,b.to),s=this.split(this.sum(list)),prev=b.pt?this.sum(this.within(b.pf,b.pt)):0,cfg=this.cfg();
     R.querySelectorAll("[data-period]").forEach(x=>x.classList.toggle("on",x.dataset.period===this.period));
     const part=v=>s.ca?Math.max(0,v/s.ca*100):0,diff=Math.round((s.ca-prev)/(prev||1)*100),cmp=!b.pt?"":prev?`${diff?pct(diff/100):"Pareil"}, contre ${money(prev)} ${b.vs}`:s.ca?`Aucune vente ${b.vs}`:"";
@@ -62,25 +66,20 @@ export class FinanceTab{
     return out;
   }
   drawChart(b,list){
-    const {money,esc}=this.ctx,R=this.root,B=this.buckets(b).map(x=>{const l=list.filter(p=>{const d=this.ctx.payDate(p);return d>=x.a&&d<=x.z});return {...x,v:this.sum(l),n:l.length}});
+    const {money}=this.ctx,R=this.root,B=this.buckets(b).map(x=>{const l=list.filter(p=>{const d=this.ctx.payDate(p);return d>=x.a&&d<=x.z});return {...x,v:this.sum(l),n:l.length}});
     const max=Math.max(...B.map(x=>x.v),0),best=B.reduce((m,x)=>x.v>m.v?x:m,B[0]);
     const unit=(b.to-b.from)/DAY<=1?"heure par heure":B.length>1&&B[0].z-B[0].a>2*DAY?"mois par mois":"jour par jour";
     R.querySelector("[data-chart-title]").textContent=`Encaissé ${unit}`;R.querySelector("[data-chart-note]").textContent=max?`Le meilleur : ${best.name}, ${money(best.v)}`:"";
-    const box=R.querySelector("[data-chart]");if(!max){box.innerHTML=`<p class="st-empty">Aucune vente sur cette période.</p>`;return}
-    const step=[1,2,2.5,5,10].map(k=>k*10**Math.floor(Math.log10(max/3||1))).find(k=>max/k<=4)||max/4,top=Math.ceil(max/step)*step,W=Math.max(300,box.clientWidth||960),H=W<560?210:270,L=54,T=14,F=26,pw=W-L-4,ph=H-T-F,bw=pw/B.length,gap=Math.min(bw*.28,10),y=v=>T+ph*(1-v/top),now=Date.now(),skip=W<560&&B.length>8?(B.length>20?2:1):0;let g="",k=0;
-    for(let v=0;v<=top+1e-9;v+=step)g+=`<line x1="${L}" x2="${W}" y1="${y(v)}" y2="${y(v)}" class="${v?"grid":"axis"}"/><text x="${L-10}" y="${y(v)+4}" text-anchor="end">${esc(new Intl.NumberFormat("fr-FR",{maximumFractionDigits:step<1?2:step%1?1:0}).format(v))} €</text>`;
-    box.innerHTML=`<svg viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="Montant encaissé, ${unit}">${g}${B.map((x,i)=>{const h=x.v?Math.max(2,ph*x.v/top):0,X=L+i*bw,t=x.tick&&(k++%(skip+1)===0)?`<text x="${X+bw/2}" y="${H-6}" text-anchor="middle">${esc(x.tick)}</text>`:"";return `<g data-i="${i}" ${x.a>now?'class="later"':`tabindex="0" aria-label="${esc(x.name)} : ${esc(money(x.v))}"`}><rect class="hit" x="${X}" y="${T}" width="${bw}" height="${ph}"/><rect class="bar" x="${X+gap/2}" y="${T+ph-h}" width="${Math.max(2,Math.min(bw-gap,64))}" height="${h}" ${bw-gap>64?`transform="translate(${(bw-gap-64)/2} 0)"`:""}/>${t}</g>`}).join("")}</svg><div class="st-tip" hidden></div>`;
-    const tip=box.querySelector(".st-tip"),show=i=>{const x=B[i];if(!x||x.a>now){tip.hidden=true;return}tip.hidden=false;tip.innerHTML=`<strong>${esc(money(x.v))}</strong>${esc(x.name)}<br>${x.n} vente${x.n>1?"s":""}`;const c=L+(i+.5)*bw,w=tip.offsetWidth;tip.style.left=`${Math.max(0,Math.min(W-w,c-w/2))}px`;tip.style.top=`${Math.max(0,y(x.v)-tip.offsetHeight-8)}px`};
-    box.onpointermove=e=>{const i=Math.floor((e.clientX-box.getBoundingClientRect().left-L)/bw);i>=0?show(i):tip.hidden=true};box.onpointerleave=()=>tip.hidden=true;box.onfocusin=e=>{const t=e.target.closest("[data-i]");if(t)show(+t.dataset.i)};box.onfocusout=()=>tip.hidden=true;
+    graphe(R.querySelector("[data-chart]"),B.map(x=>({tick:x.tick,nom:maj(x.name),v:x.v,futur:x.a>Date.now(),detail:`${x.n} vente${x.n>1?"s":""}`})),{titre:"Encaissé",fmt:money,axe:v=>`${nb(v)} €`,vide:"Aucune vente sur cette période."});
   }
   drawKinds(list,ca){
     const {money}=this.ctx,r=KINDS.map(([k,l])=>{const x=list.filter(p=>this.kindOf(p)===k);return {l,n:x.length,v:this.sum(x)}}).filter(x=>x.n).sort((a,b)=>b.v-a.v),max=r[0]?.v||1;
-    this.root.querySelector("[data-kinds]").innerHTML=r.length?`<ul class="st-rank">${r.map(x=>`<li><div><strong>${x.l}</strong><span>${x.n} vente${x.n>1?"s":""}, ${Math.round(x.v/ca*100)} %</span></div><b>${money(x.v)}</b><i style="width:${x.v/max*100}%"></i></li>`).join("")}</ul>`:`<p class="st-empty">Rien à afficher.</p>`;
+    this.root.querySelector("[data-kinds]").innerHTML=r.length?`<ul class="ad-rang">${r.map(x=>`<li><span>${x.l}<small>${x.n} vente${x.n>1?"s":""}, ${Math.round(x.v/(ca||1)*100)} %</small></span><b>${money(x.v)}</b><i style="width:${x.v/max*100}%"></i></li>`).join("")}</ul>`:`<p class="ad-vide">Rien à afficher.</p>`;
   }
   drawTop(list){
     const {money,esc}=this.ctx,m=new Map();list.forEach(p=>{const l=this.ctx.saleName(p),x=m.get(l)||{l,n:0,v:0};x.n++;x.v+=this.amount(p);m.set(l,x)});
     const r=[...m.values()].sort((a,b)=>b.v-a.v).slice(0,7);
-    this.root.querySelector("[data-top]").innerHTML=r.length?`<ol class="st-top">${r.map(x=>`<li><strong>${esc(x.l)}</strong><span>${x.n} ×</span><b>${money(x.v)}</b></li>`).join("")}</ol>`:`<p class="st-empty">Rien à afficher.</p>`;
+    this.root.querySelector("[data-top]").innerHTML=r.length?`<ul class="ad-lignes simple">${r.map(x=>`<li><strong>${esc(x.l)}</strong><span>${x.n} ×, <b>${money(x.v)}</b></span></li>`).join("")}</ul>`:`<p class="ad-vide">Rien à afficher.</p>`;
   }
   declarations(mode){
     const [,m0,y0]=this.ctx.business.createdAt.split("/").map(Number),now=new Date(),out=[],q=mode==="quarter"?3:1;
@@ -94,18 +93,18 @@ export class FinanceTab{
     const {money,esc}=this.ctx,R=this.root,all=this.declarations(cfg.declare),rows=this.allDecl?all:all.slice(0,4),now=Date.now();
     R.querySelectorAll("[data-declare]").forEach(b=>b.classList.toggle("on",b.dataset.declare===cfg.declare));
     R.querySelector("[data-decl]").innerHTML=`<table><thead><tr><th>Période</th><th class="n">Chiffre d’affaires à déclarer</th><th class="n">À payer, environ</th><th>À faire</th><th></th></tr></thead><tbody>${rows.map(p=>{const ca=Math.round(this.sum(this.within(p.a,p.z))),done=!!cfg.declared[p.key],due=fr(new Date(p.due),{day:"numeric",month:"long",year:"numeric"});
-      return `<tr class="${done?"st-off":""}"><td><strong>${esc(p.name)}</strong></td><td class="n">${ca} €</td><td class="n">${money(ca*this.ctx.rate.total)}</td><td>${done?"Déclaré":p.open?"Période en cours":now>p.due?`La date limite était le ${due}`:`Avant le ${due}`}</td><td class="n">${p.open?"":`<button class="st-link" type="button" data-done="${p.key}" data-on="${done?0:1}">${done?"Annuler":"Marquer déclaré"}</button>`}</td></tr>`}).join("")}</tbody></table>${all.length>4?`<button class="st-btn wide" type="button" data-act="decl">${this.allDecl?"Voir moins":"Voir toutes les périodes"}</button>`:""}`;
+      return `<tr class="${done?"st-off":""}"><td><strong>${esc(p.name)}</strong></td><td class="n">${ca} €</td><td class="n">${money(ca*this.ctx.rate.total)}</td><td>${done?"Déclaré":p.open?"Période en cours":now>p.due?`La date limite était le ${due}`:`Avant le ${due}`}</td><td class="n">${p.open?"":`<button class="ad-lien" type="button" data-done="${p.key}" data-on="${done?0:1}">${done?"Annuler":"Marquer déclaré"}</button>`}</td></tr>`}).join("")}</tbody></table>${all.length>4?`<button class="ad-btn large" type="button" data-act="decl">${this.allDecl?"Voir moins":"Voir toutes les périodes"}</button>`:""}`;
   }
   salesRows(){const b=this.bounds(),n=this.ctx.norm,q=n(this.q);return this.within(b.from,b.to).filter(p=>(this.kind==="all"||this.kindOf(p)===this.kind)&&(!q||n(`${p.email} ${p.name} ${this.ctx.saleName(p)} ${(p.bookTitles||[]).join(" ")} ${p.transactionCode||""} ${p.ref||""}`).includes(q)))}
   drawSales(){
     const {money,esc,dateTime}=this.ctx,rows=this.salesRows(),shown=rows.slice(0,this.limit);
     this.root.querySelector("[data-count]").textContent=rows.length||"";
-    this.root.querySelector("[data-sales]").innerHTML=rows.length?`<table><thead><tr><th>Date</th><th>Achat</th><th>Client</th><th>Référence</th><th class="n">Montant</th></tr></thead><tbody>${shown.map(p=>`<tr><td>${esc(dateTime(this.ctx.payDate(p)))}</td><td><strong>${esc(this.ctx.saleName(p))}</strong></td><td>${esc(p.name||"")}${p.name?"<br>":""}<span>${esc(p.email||"")}</span></td><td>${esc(p.transactionCode||p.ref||"—")}</td><td class="n"><strong>${money(this.amount(p))}</strong></td></tr>`).join("")}</tbody></table>${rows.length>shown.length?`<button class="st-btn wide" type="button" data-act="more">Afficher ${Math.min(40,rows.length-shown.length)} ventes de plus</button>`:""}`:`<p class="st-empty">Aucune vente ici.</p>`;
+    this.root.querySelector("[data-sales]").innerHTML=rows.length?`<table><thead><tr><th>Date</th><th>Achat</th><th>Client</th><th>Référence</th><th class="n">Montant</th></tr></thead><tbody>${shown.map(p=>`<tr><td>${esc(dateTime(this.ctx.payDate(p)))}</td><td><strong>${esc(this.ctx.saleName(p))}</strong></td><td>${esc(p.name||"")}${p.name?"<br>":""}<span>${esc(p.email||"")}</span></td><td>${esc(p.transactionCode||p.ref||"—")}</td><td class="n"><strong>${money(this.amount(p))}</strong></td></tr>`).join("")}</tbody></table>${rows.length>shown.length?`<button class="ad-btn large" type="button" data-act="more">Voir plus de ventes</button>`:""}`:`<p class="ad-vide">Aucune vente ici.</p>`;
   }
   label(){const b=this.bounds();return this.period==="month"||this.period==="last"?fr(new Date(b.from),{month:"long",year:"numeric"}):this.period==="all"?"Toutes les ventes":`${this.ctx.date(b.from)} - ${this.ctx.date(b.to)}`}
   click(e){
     const b=e.target.closest("button");if(!b)return;const x=b.dataset,cfg=this.cfg(),day=new Date().toLocaleDateString("sv");
-    if(x.period){this.period=x.period;this.limit=20;return this.update()}
+    if(x.period){this.period=x.period;this.limit=20;return this.maj()}
     if(x.declare){this.ctx.saveFinanceConfig({declare:x.declare});return this.drawDecl(this.cfg())}
     if(x.done){const d={...cfg.declared};x.on==="1"?d[x.done]=Date.now():d[x.done]=0;this.ctx.saveFinanceConfig({declared:d});return this.drawDecl(this.cfg())}
     if(x.act==="more"){this.limit+=40;return this.drawSales()}

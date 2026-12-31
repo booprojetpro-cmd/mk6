@@ -76,9 +76,9 @@ export class Contacts{
     this.recus=(this.recus||0)+total;return total;
   }
   people(){
-    const c=this.ctx,map=new Map(),get=(m,src)=>{const k=cleanEmail(m);if(!k||!k.includes("@"))return null;if(!map.has(k))map.set(k,{email:k,name:"",sources:new Set(),account:false,plan:"",last:0,added:0,spent:0,buys:0,books:0,reading:false,end:0,ended:false,giftWaiting:false,unsub:this.unsub.has(k)});const p=map.get(k);p.sources.add(src);return p};
+    const c=this.ctx,map=new Map(),get=(m,src)=>{const k=cleanEmail(m);if(!k||!k.includes("@"))return null;if(!map.has(k))map.set(k,{email:k,name:"",sources:new Set(),account:false,plan:"",last:0,added:0,spent:0,buys:0,books:0,reading:false,end:0,ended:false,endedAt:0,created:0,giftWaiting:false,unsub:this.unsub.has(k)});const p=map.get(k);p.sources.add(src);return p};
     c.users().filter(u=>!u.archived&&!c.isFounderDoc(u)).forEach(u=>{const p=get(u.email,"compte");if(!p)return;const m=c.membership(u);
-      p.account=true;p.name=u.state?.profile?.name&&u.state.profile.name!=="Lecteur"?u.state.profile.name:u.name||"";p.plan=m.plan;p.last=Math.max(p.last,c.ms(u.updatedAt));p.end=m.expiresAt||0;p.ended=!!m.ended;p.books=c.ownedCount(u);
+      p.account=true;p.name=u.state?.profile?.name&&u.state.profile.name!=="Lecteur"?u.state.profile.name:u.name||"";p.plan=m.plan;p.last=Math.max(p.last,c.ms(u.updatedAt));p.end=m.expiresAt||0;p.ended=!!m.ended;p.endedAt=m.ended?.at||0;p.created=c.ms(u.createdAt);p.books=c.ownedCount(u);
       p.reading=Object.entries(u.state?.progress||{}).some(([id,x])=>{const q=c.percent(id,x);return q>0&&q<99.9})});
     this.docs.forEach(d=>{const p=get(d.email,SOURCES[d.source]?d.source:"manuel");if(p){p.doc=d.id;p.added=p.added||c.ms(d.createdAt);if(!p.name&&d.name)p.name=d.name}});
     c.promos().filter(p=>p.recipientEmail||p.giftEmail).forEach(g=>{const p=get(g.recipientEmail||g.giftEmail,"cadeau");if(p&&g.recipientEmail){const real=c.promos().find(x=>(x.code||x.id)===g.linkCode);if(real&&real.active!==false&&!(Number(real.usedCount)>0))p.giftWaiting=true}});
@@ -99,71 +99,72 @@ export class Contacts{
 }
 
 export class ContactsTab{
+  id="emails";nom="E-mails";
   constructor(studio){this.s=studio;this.ctx=studio.ctx;this.c=studio.contacts;this.filter="all";this.q="";this.sel=new Set();this.limit=60}
-  mount(root){
+  monter(root){
     this.root=root;const {esc}=this.ctx;
-    root.innerHTML=`<div class="st">
-      <div class="st-alert" data-denied hidden></div>
-      <section class="st-hero st-hero-mail"><div><strong class="st-big" data-total>0</strong><span data-total-label></span></div><dl class="st-facts" data-facts></dl></section>
-      <section class="st-tg"><div><h3>Prospects</h3><p>Chaque adresse laissée sur la page d’accueil s’enregistre ici toute seule.</p></div><div><strong>Récupérer les anciennes reçues sur Telegram</strong><p>Ouvre la conversation du bot PROMET, sélectionne les messages « Nouveau prospect » et transfère-les au même bot, <b>@mailprometbot</b>. Garde cette page ouverte, elles s’ajoutent toutes seules.</p><p class="st-tg-etat" data-tg role="status"></p></div></section>
-      <section class="st-add"><label class="st-label" for="stAdd">Ajouter des adresses</label>
-        <textarea id="stAdd" class="st-input" rows="3" placeholder="Colle ici une ou plusieurs adresses, même au milieu d’un texte" spellcheck="false"></textarea>
-        <div class="st-row"><button class="st-btn st-main" type="button" data-act="add">Ajouter</button><label class="st-btn">Importer un fichier<input type="file" accept=".csv,.txt,.vcf,text/*" hidden data-file></label><span class="st-mute" data-add-info></span></div></section>
-      <section>
+    root.innerHTML=`<header class="ad-tete"><h1>E-mails</h1><p><b data-total>0</b> <span data-total-label></span></p><div class="ad-reglages"><button class="ad-btn blanc" type="button" data-act="copy-all">Copier toutes les adresses</button></div></header>
+      <section class="ad-p" data-denied hidden></section>
+      <div class="ad-tuiles quatre fixe" data-facts></div>
+      <section class="ad-p">
         <div class="st-bar"><select class="st-input" data-filter aria-label="Filtrer la liste">${AUDIENCES.map(a=>`<option value="${a[0]}">${esc(a[1])}</option>`).join("")}<option value="unsub">Désinscrits</option></select><input class="st-input" type="search" data-q placeholder="Chercher un nom ou une adresse" aria-label="Chercher">
-        <div class="st-row end"><button class="st-btn" type="button" data-act="copy">Copier</button><button class="st-btn" type="button" data-act="csv">Exporter en CSV</button><button class="st-btn" type="button" data-act="txt">Exporter en texte</button><button class="st-btn st-main" type="button" data-act="write">Leur écrire</button></div></div>
+        <div class="st-row end"><button class="ad-btn" type="button" data-act="csv">Exporter</button><button class="ad-btn plein" type="button" data-act="copy">Copier</button></div></div>
         <div class="st-table" data-list></div>
-      </section></div>`;
-    root.querySelector("[data-filter]").onchange=e=>{this.filter=e.target.value;this.sel.clear();this.limit=60;this.update()};
-    root.querySelector("[data-q]").oninput=e=>{this.q=e.target.value;this.limit=60;this.update()};
-    root.querySelector("#stAdd").oninput=()=>this.countAdd();
-    root.querySelector("[data-file]").onchange=async e=>{const f=e.target.files[0];if(!f)return;root.querySelector("#stAdd").value=findEmails(await f.text()).join("\n");e.target.value="";this.countAdd()};
-    root.firstElementChild.addEventListener("click",e=>this.click(e));
-    root.firstElementChild.addEventListener("change",e=>{const x=e.target.closest("[data-pick]");if(!x)return;if(x.dataset.pick==="*"){const r=this.rows();x.checked?r.forEach(p=>this.sel.add(p.email)):this.sel.clear()}else x.checked?this.sel.add(x.dataset.pick):this.sel.delete(x.dataset.pick);this.update()});
-    this.update();this.c.onchange=()=>{if(this.s.current==="mails")this.update()};
+      </section>
+      <div class="ad-deux"><section class="ad-p"><h2>Ajouter des adresses</h2>
+        <textarea class="st-input" rows="4" data-ajout placeholder="Colle une ou plusieurs adresses, même au milieu d’un texte" spellcheck="false" aria-label="Adresses à ajouter"></textarea>
+        <div class="st-row"><button class="ad-btn plein" type="button" data-act="add">Ajouter</button><label class="ad-btn">Importer un fichier<input type="file" accept=".csv,.txt,.vcf,text/*" hidden data-file></label><span class="st-mute" data-add-info></span></div></section>
+      <section class="ad-p"><h2>Page d’accueil</h2><p>Les adresses laissées sur la page d’accueil arrivent ici toutes seules.</p><details class="ad-plus"><summary>Récupérer d’anciennes adresses reçues sur Telegram</summary><p>Ouvre la conversation du bot PROMET, choisis les messages « Nouveau prospect » et transfère-les au même bot, <b>@mailprometbot</b>. Garde cette page ouverte : elles s’ajoutent toutes seules.</p></details><p class="st-mute" data-tg role="status"></p></section></div>`;
+    root.querySelector("[data-filter]").onchange=e=>{this.filter=e.target.value;this.sel.clear();this.limit=60;this.maj()};
+    root.querySelector("[data-q]").oninput=e=>{this.q=e.target.value;this.limit=60;this.maj()};
+    root.querySelector("[data-ajout]").oninput=()=>this.countAdd();
+    root.querySelector("[data-file]").onchange=async e=>{const f=e.target.files[0];if(!f)return;root.querySelector("[data-ajout]").value=findEmails(await f.text()).join("\n");e.target.value="";this.countAdd()};
+    root.addEventListener("click",e=>this.click(e));
+    root.addEventListener("change",e=>{const x=e.target.closest("[data-pick]");if(!x)return;if(x.dataset.pick==="*"){const r=this.rows();x.checked?r.forEach(p=>this.sel.add(p.email)):this.sel.clear()}else x.checked?this.sel.add(x.dataset.pick):this.sel.delete(x.dataset.pick);this.maj()});
+    this.maj();
+    // Seulement quand cet onglet est affiché : relit les messages transférés au bot.
     clearInterval(this.tempo);this.tempo=setInterval(async()=>{
-      if(this.s.current!=="mails"||!root.isConnected||!document.querySelector("#adminView.open"))return;
-      if(document.hidden)return;const n=await this.c.lireTelegram();if(n)this.ctx.toast(`${n} prospect${n>1?"s":""} ajouté${n>1?"s":""} depuis Telegram`);this.etatTelegram();if(n)this.update()},4000);
+      if(!this.s.ouvert||this.s.actif!=="emails"||document.hidden)return;
+      const n=await this.c.lireTelegram();this.etatTelegram();if(n){this.ctx.toast(`${n} adresse${n>1?"s":""} ajoutée${n>1?"s":""}`);this.maj()}},5000);
   }
   etatTelegram(){
     const e=this.root?.querySelector("[data-tg]");if(!e)return;const c=this.c,n=c.recus||0,d=c.dejaLa||0;
     e.textContent=c.tgErreur?"Les adresses n’ont pas pu être récupérées. Nouvel essai dans quelques secondes.":n||d?`${n} adresse${n>1?"s":""} ajoutée${n>1?"s":""} depuis Telegram${d?`, ${d} déjà dans la liste`:""}`:c.loaded&&!c.denied?"En attente de messages transférés":"";
   }
-  countAdd(){const n=findEmails(this.root.querySelector("#stAdd").value).length;this.root.querySelector("[data-add-info]").textContent=n?`${n} adresse${n>1?"s":""} trouvée${n>1?"s":""}`:""}
+  countAdd(){const n=findEmails(this.root.querySelector("[data-ajout]").value).length;this.root.querySelector("[data-add-info]").textContent=n?`${n} adresse${n>1?"s":""} trouvée${n>1?"s":""}`:""}
   rows(){
     const list=this.filter==="unsub"?this.c.people().filter(p=>p.unsub):this.filter==="all"?this.c.people():this.c.audience(this.filter),q=this.ctx.norm(this.q);
     return q?list.filter(p=>this.ctx.norm(p.email+" "+p.name).includes(q)):list;
   }
   chosen(){const r=this.rows().filter(p=>this.filter==="unsub"||!p.unsub);return this.sel.size?r.filter(p=>this.sel.has(p.email)):r}
-  update(){
+  maj(){
     if(!this.root)return;const {esc,money,date}=this.ctx,R=this.root,all=this.c.people(),rows=this.rows(),n=x=>all.filter(x).length;
-    const denied=R.querySelector("[data-denied]");denied.hidden=!this.c.denied;if(this.c.denied)denied.innerHTML="<strong>Il manque une étape.</strong> Publie le nouveau fichier firestore.rules dans Firebase (Firestore › Règles) pour enregistrer les adresses de la page d’accueil et celles que tu ajoutes ici. En attendant, tu vois seulement les comptes.";
+    const denied=R.querySelector("[data-denied]");denied.hidden=!this.c.denied;if(this.c.denied)denied.innerHTML="<h2>Il manque une étape</h2><p>Publie le nouveau fichier firestore.rules dans Firebase (Firestore › Règles) pour enregistrer les adresses de la page d’accueil et celles que tu ajoutes ici. En attendant, tu vois seulement les comptes.</p>";
     this.etatTelegram();const writable=this.c.audience("all").length;
     R.querySelector("[data-total]").textContent=all.length;R.querySelector("[data-total-label]").textContent=`adresse${all.length>1?"s":""}, dont ${writable} à qui tu peux écrire`;
-    R.querySelector("[data-facts]").innerHTML=[["Comptes",n(p=>p.account)],["Page d’accueil",n(p=>p.sources.has("accueil"))],["Ajoutées à la main",n(p=>p.sources.has("manuel"))],["Désinscrits",n(p=>p.unsub)]].map(([l,v])=>`<div><dt>${l}</dt><dd>${v}</dd></div>`).join("");
+    R.querySelector("[data-facts]").innerHTML=[["Comptes",n(p=>p.account)],["Page d’accueil",n(p=>p.sources.has("accueil"))],["Ajoutées à la main",n(p=>p.sources.has("manuel"))],["Désinscrits",n(p=>p.unsub)]].map(([l,v])=>`<div class="ad-tuile"><span>${l}</span><strong>${v}</strong></div>`).join("");
     const picked=this.sel.size?this.chosen().length:0;
-    R.querySelector('[data-act="write"]').textContent=picked?`Écrire à ${picked}`:"Leur écrire";R.querySelector('[data-act="copy"]').textContent=picked?`Copier ${picked}`:"Copier";
+    R.querySelector('[data-act="copy"]').textContent=`Copier ${picked||rows.filter(p=>this.filter==="unsub"||!p.unsub).length||""}`;
     const shown=rows.slice(0,this.limit),plan={free:"FREE",plus:"PLUS",pro:"PRO"};
-    R.querySelector("[data-list]").innerHTML=rows.length?`<table><thead><tr><th class="c"><input type="checkbox" data-pick="*" aria-label="Tout cocher" ${picked&&picked===rows.length?"checked":""}></th><th>Adresse</th><th>Origine</th><th>Formule</th><th class="n">Acheté</th><th>Vu le</th><th></th></tr></thead><tbody>${shown.map(p=>`<tr class="${p.unsub?"st-off":""}"><td class="c"><input type="checkbox" data-pick="${esc(p.email)}" aria-label="Choisir ${esc(p.email)}" ${this.sel.has(p.email)?"checked":""}></td><td><strong>${esc(p.email)}</strong>${p.name?`<span>${esc(p.name)}</span>`:""}</td><td>${[...p.sources].map(s=>SOURCES[s]).join(", ")}</td><td>${p.unsub?"Désinscrit":plan[p.plan]||"—"}</td><td class="n">${p.spent?money(p.spent):"—"}</td><td>${p.last||p.added?date(p.last||p.added):"—"}</td><td class="n"><button class="st-link" type="button" data-unsub="${esc(p.email)}" data-on="${p.unsub?0:1}">${p.unsub?"Réinscrire":"Désinscrire"}</button>${p.doc?`<button class="st-link" type="button" data-del="${esc(p.email)}">Retirer</button>`:""}</td></tr>`).join("")}</tbody></table>${rows.length>shown.length?`<button class="st-btn wide" type="button" data-act="more">Afficher ${Math.min(60,rows.length-shown.length)} adresses de plus</button>`:""}`:`<p class="st-empty">${this.c.loaded?"Aucune adresse ici pour l’instant.":"Chargement…"}</p>`;
+    R.querySelector("[data-list]").innerHTML=rows.length?`<table><thead><tr><th class="c"><input type="checkbox" data-pick="*" aria-label="Tout cocher" ${picked&&picked===rows.length?"checked":""}></th><th>Adresse</th><th>Origine</th><th>Formule</th><th class="n">Acheté</th><th>Vu le</th><th></th></tr></thead><tbody>${shown.map(p=>`<tr class="${p.unsub?"st-off":""}"><td class="c"><input type="checkbox" data-pick="${esc(p.email)}" aria-label="Choisir ${esc(p.email)}" ${this.sel.has(p.email)?"checked":""}></td><td><strong>${esc(p.email)}</strong>${p.name?`<span>${esc(p.name)}</span>`:""}</td><td>${[...p.sources].map(s=>SOURCES[s]).join(", ")}</td><td>${p.unsub?"Désinscrit":plan[p.plan]||"—"}</td><td class="n">${p.spent?money(p.spent):"—"}</td><td>${p.last||p.added?date(p.last||p.added):"—"}</td><td class="n"><button class="ad-lien" type="button" data-unsub="${esc(p.email)}" data-on="${p.unsub?0:1}">${p.unsub?"Réinscrire":"Désinscrire"}</button>${p.doc?`<button class="ad-lien" type="button" data-del="${esc(p.email)}">Retirer</button>`:""}</td></tr>`).join("")}</tbody></table>${rows.length>shown.length?`<button class="ad-btn large" type="button" data-act="more">Afficher ${Math.min(60,rows.length-shown.length)} adresses de plus</button>`:""}`:`<p class="ad-vide">${this.c.loaded?"Aucune adresse ici pour l’instant.":"Chargement…"}</p>`;
   }
   async click(e){
     const b=e.target.closest("button");if(!b)return;const {toast,copy,date,money}=this.ctx,a=b.dataset.act;
     try{
-      if(a==="add"){const box=this.root.querySelector("#stAdd"),list=findEmails(box.value);if(!list.length)return toast("Aucune adresse trouvée");b.disabled=true;const r=await this.c.add(list).finally(()=>b.disabled=false);box.value="";this.countAdd();toast(`${r.added} adresse${r.added>1?"s":""} ajoutée${r.added>1?"s":""}${r.known?`, ${r.known} déjà là`:""}`);return this.update()}
-      if(a==="more"){this.limit+=60;return this.update()}
-      if(a==="write")return this.s.writeTo(this.sel.size?{emails:this.chosen().map(p=>p.email)}:{audience:this.filter==="unsub"?"all":this.filter});
-      if(["copy","csv","txt"].includes(a)){
+      if(a==="add"){const box=this.root.querySelector("[data-ajout]"),list=findEmails(box.value);if(!list.length)return toast("Aucune adresse trouvée");b.disabled=true;const r=await this.c.add(list).finally(()=>b.disabled=false);box.value="";this.countAdd();toast(`${r.added} adresse${r.added>1?"s":""} ajoutée${r.added>1?"s":""}${r.known?`, ${r.known} déjà là`:""}`);return this.maj()}
+      if(a==="more"){this.limit+=60;return this.maj()}
+      if(a==="copy-all"){const l=this.c.audience("all");if(!l.length)return toast("La liste est vide");await copy(l.map(p=>p.email).join(", "));return toast(`${l.length} adresse${l.length>1?"s copiées":" copiée"}`)}
+      if(["copy","csv"].includes(a)){
         const list=this.chosen();if(!list.length)return toast("La liste est vide");const day=new Date().toLocaleDateString("sv");
         if(a==="copy"){await copy(list.map(p=>p.email).join(", "));return toast(`${list.length} adresse${list.length>1?"s copiées":" copiée"}`)}
-        if(a==="txt")return saveBlob(new Blob([list.map(p=>p.email).join("\n")],{type:"text/plain"}),`PROMET-emails-${day}.txt`);
         // Une cellule qui commence par = + - @ serait lue comme une formule par Excel.
         const cell=v=>{const t=String(v??"");return `"${(/^[=+\-@]/.test(t)?"'"+t:t).replace(/"/g,'""')}"`};
         const head=["E-mail","Nom","Origine","Formule","Fin de formule","Acheté (€)","Livres","Dernière visite","Désinscrit"];
         const body=list.map(p=>[p.email,p.name,[...p.sources].map(s=>SOURCES[s]).join(", "),(p.plan||"").toUpperCase(),p.end?date(p.end):"",p.spent.toFixed(2).replace(".",","),p.books,p.last?date(p.last):"",p.unsub?"oui":"non"]);
         return saveBlob(new Blob(["﻿"+[head,...body].map(r=>r.map(cell).join(";")).join("\r\n")],{type:"text/csv"}),`PROMET-emails-${day}.csv`);
       }
-      if(b.dataset.unsub){const on=b.dataset.on==="1";await this.c.setUnsub(b.dataset.unsub,on);toast(on?"Adresse désinscrite":"Adresse réinscrite");return this.update()}
-      if(b.dataset.del){await this.c.remove(b.dataset.del);this.sel.delete(b.dataset.del);toast("Adresse retirée de la liste");return this.update()}
+      if(b.dataset.unsub){const on=b.dataset.on==="1";await this.c.setUnsub(b.dataset.unsub,on);toast(on?"Adresse désinscrite":"Adresse réinscrite");return this.maj()}
+      if(b.dataset.del){await this.c.remove(b.dataset.del);this.sel.delete(b.dataset.del);toast("Adresse retirée de la liste");return this.maj()}
     }catch(err){console.error(err);toast(String(err?.code||"").includes("permission")?"Refusé : publie d’abord les nouvelles règles Firestore":"Impossible pour le moment")}
   }
 }

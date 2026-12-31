@@ -31,6 +31,7 @@
       document.documentElement.dataset.theme=s?.settings?.theme==="dark"?"dark":"light";
     }catch{document.documentElement.dataset.theme="light"}
   </script>
+  <script src="assets/saisons.js?v=1"></script>
   <script>
   // ---------- Langue de l'interface (FR / EN) ----------
   // Le français reste la langue source : en anglais, chaque texte affiché est traduit à la volée
@@ -2397,6 +2398,7 @@
     html[data-theme="dark"] .pricing-view{--p:#0d0f15;--pt:#f4f5f8;--pm:#9a9fad;--pl:#262a35;--bleu:#3c5fdc}
     .pricing-view::before{display:block;z-index:-1;background:linear-gradient(rgba(6,11,38,.62),rgba(6,11,38,.12) 62%,rgba(6,11,38,.3)),url(data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAABwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JaACdMoHaAAMoWrzb5URSwrlhAAD+oS46guWuehETXlW9kHfIha9iUoZcQUp2tdvO34VNHlcfC/tXJyHMcGhgbM6N4vtsEuUeSmg8MN9SNr+qovewEFUwYiW2SEUyCd/czvXwpZoZVUradQdi7vEvmAkPniPbndMjvLuupvhLrj05vtb5fx3+IpmJyd9hQ23sAAAA) center/cover}
     .pricing-view.open::before{background-image:linear-gradient(rgba(6,11,38,.62),rgba(6,11,38,.12) 62%,rgba(6,11,38,.3)),url(assets/app/nuit-large.webp),url(data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAABwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JaACdMoHaAAMoWrzb5URSwrlhAAD+oS46guWuehETXlW9kHfIha9iUoZcQUp2tdvO34VNHlcfC/tXJyHMcGhgbM6N4vtsEuUeSmg8MN9SNr+qovewEFUwYiW2SEUyCd/czvXwpZoZVUradQdi7vEvmAkPniPbndMjvLuupvhLrj05vtb5fx3+IpmJyd9hQ23sAAAA)}
+    .pricing-view::before{background-size:cover!important;background-position:center!important}
     .pricing-view .pricing-back{top:20px;left:auto;right:22px;justify-content:center;width:44px;height:44px;padding:0;background:#0b1230;color:#fff}
     .pricing-view .pricing-back:hover{transform:none;background:#1b2a66;color:#fff}
     .pricing-view .pricing-back svg{width:20px;height:20px}
@@ -2473,6 +2475,52 @@
       .px-card>div{padding:4px 22px 30px}
       .px-more{grid-template-columns:minmax(0,1fr)}.px-more button{padding-left:22px}
     }
+
+    /* Fête en cours : ambiance derrière les panneaux, une ligne sous le titre. */
+    .px-ambiance{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+    .px-fete{display:inline-flex;align-items:stretch;margin-top:22px;background:rgba(6,11,38,.66);font-size:15px;line-height:1.35;text-shadow:none}
+    .px-fete[hidden]{display:none}
+    .px-fete b{display:flex;align-items:center;padding:9px 15px;background:#fff;color:#0b0d14;font-weight:700}
+    .px-fete>span{padding:9px 16px}
+    .px-fete button{padding:0;border:0;background:none;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+    .px-fete+.px-time{margin-top:14px}.px-fete:not([hidden])+.px-time{display:grid;width:max-content;max-width:100%;margin-inline:auto}
+    .px-fete[hidden]+.px-time{margin-top:28px}
+    .pricing-view.apercu{z-index:180}
+    .px-apercu{position:sticky;top:0;z-index:3;display:flex;align-items:center;justify-content:center;gap:8px 20px;flex-wrap:wrap;padding:11px 74px;background:#0b0d14;color:#fff;font-size:14.5px;text-align:center}
+    .px-apercu button{padding:6px 12px;border:1px solid rgba(255,255,255,.5);background:none;color:#fff;font:inherit;font-weight:640;cursor:pointer}
+    .px-apercu button:hover{background:#fff;color:#0b0d14}
+    .pricing-view.apercu .pricing-back{display:none}
+    @media(max-width:600px){.px-fete{display:grid;margin-top:18px}.px-fete:not([hidden])+.px-time{width:100%}.px-fete[hidden]{display:none}.px-fete b{justify-content:center}.px-apercu{padding-inline:14px}}
+
+    /* Suivi des commandes */
+    .pricing-view.toile-port{--nuit:12,40,52;--ac:#a63d22;--ac2:#7f2c17;--bleu:var(--ac);background:rgb(12,40,52)!important}
+    html[data-theme="dark"] .pricing-view.toile-port{--ac:#cf5b3b;--ac2:#a63d22;--bleu:var(--ac)}
+    .pricing-view.toile-port::before{background:rgb(12,40,52)}
+    .pricing-view.toile-port.open::before{background:linear-gradient(rgba(12,40,52,.62),rgba(12,40,52,.4) 26%,rgba(12,40,52,.06) 60%,rgba(12,40,52,.18)),url(assets/admin/commandes-large.webp) center 60%/cover,rgb(12,40,52)}
+    @media(max-width:600px),(max-aspect-ratio:3/4){.pricing-view.toile-port.open::before{background:linear-gradient(rgba(12,40,52,.62),rgba(12,40,52,.4) 26%,rgba(12,40,52,.06) 60%,rgba(12,40,52,.18)),url(assets/admin/commandes-haut.webp) center/cover,rgb(12,40,52)}}
+    .cmd{margin-top:14px;padding:28px 30px 30px;background:var(--p);color:var(--pt)}
+    .cmd-haut{display:flex;justify-content:space-between;align-items:baseline;gap:6px 24px;flex-wrap:wrap}
+    .cmd h2{margin:0;font-size:23px;font-weight:700;line-height:1.2;letter-spacing:-.02em}
+    .cmd-haut span,.cmd-pied p{color:var(--pm);font-size:15px;line-height:1.5}
+    .cmd-chemin{position:relative;display:grid;grid-template-columns:repeat(4,1fr);margin:30px 0 0;padding:0;list-style:none}
+    .cmd-chemin::before,.cmd-chemin::after{content:"";position:absolute;top:25px;left:12.5%;height:2px;width:75%;background:var(--pl)}
+    .cmd-chemin::after{width:calc(75%*var(--fait));background:var(--ac);transition:width 900ms var(--ease)}
+    .cmd-chemin li{position:relative;z-index:1;display:grid;justify-items:center;gap:3px;text-align:center;color:var(--pm);font-size:14px;line-height:1.35}
+    .cmd-chemin i{display:grid;place-items:center;width:52px;height:52px;margin-bottom:8px;background:var(--p);border:2px solid var(--pl)}
+    .cmd-chemin svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+    .cmd-chemin .ok{color:var(--pt)}.cmd-chemin .ok i{background:var(--ac);border-color:var(--ac);color:#fff}
+    .cmd-chemin .ici i{box-shadow:0 0 0 5px color-mix(in srgb,var(--ac) 24%,transparent)}
+    .cmd-chemin strong{font-size:15.5px;font-weight:660}
+    .cmd-pied{display:flex;align-items:center;justify-content:space-between;gap:16px 24px;flex-wrap:wrap;margin-top:28px;padding-top:20px;border-top:1px solid var(--pl)}
+    .cmd-pied p{margin:0;max-width:52ch}.cmd-pied p b{color:var(--pt);font-weight:660}
+    .cmd-pied div{display:flex;gap:10px;flex-wrap:wrap}.cmd-pied .px-btn{text-decoration:none}
+    .cmd-vide{margin-top:14px;padding:34px 30px;background:var(--p);color:var(--pt);font-size:17px;line-height:1.5}
+    .cmd-vide .px-btn{margin-top:20px}
+    .orders-btn{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;margin-top:14px;padding:15px 16px;border:1px solid var(--line);background:none;color:var(--text);font:inherit;font-size:14px;font-weight:660;text-align:left;cursor:pointer}
+    .orders-btn:hover{border-color:var(--text)}
+    .orders-btn small{display:block;margin-top:2px;color:var(--muted);font-size:12.5px;font-weight:500}
+    .orders-btn em{min-width:21px;height:21px;padding:0 6px;display:grid;place-items:center;background:#c8321f;color:#fff;font-size:12px;font-style:normal;font-weight:750}
+    @media(max-width:600px){.cmd{padding:22px 16px 24px}.cmd-chemin li{font-size:12.5px}.cmd-chemin strong{font-size:13.5px}.cmd-chemin i{width:46px;height:46px}.cmd-chemin::before,.cmd-chemin::after{top:22px}.cmd-pied .px-btn{width:100%}.cmd-pied div{width:100%}}
 
     /* Autres pages plein écran : un tableau par page, même principe que les tarifs. */
     .pricing-view.toile-amandier{--nuit:9,48,54;--ac:#0c6470;--ac2:#084a53;--bleu:var(--ac);background:rgb(9,48,54)!important}
@@ -3099,10 +3147,13 @@
     <button class="back-btn pricing-back" id="pricingBack" type="button" aria-label="Fermer">
       <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"></path></svg>
     </button>
+    <canvas class="px-ambiance" id="pricingAmbiance" aria-hidden="true" hidden></canvas>
+    <div class="px-apercu" id="pricingApercu" data-no-i18n hidden><span id="pricingApercuTexte"></span><button type="button" id="pricingApercuFermer">Fermer l’aperçu</button></div>
     <div class="px">
       <header class="px-head">
         <h1>Une formule pour lire plus.</h1>
         <p>Vous payez une seule fois. Pas d’abonnement.</p>
+        <div class="px-fete" id="pricingFete" data-no-i18n hidden></div>
         <div class="px-time" role="group" aria-label="Durée">
           <button type="button" data-pack="month">1 mois</button>
           <button type="button" data-pack="year" class="active">1 an</button>
@@ -3185,6 +3236,11 @@
   </section>
 
 
+  <section id="ordersView" class="pricing-view toile-port" aria-hidden="true" aria-label="Mes commandes">
+    <button class="back-btn pricing-back" id="ordersBack" type="button" aria-label="Fermer"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"></path></svg></button>
+    <div class="px px-court" id="ordersBody" data-no-i18n></div>
+  </section>
+
   <section id="giftView" class="pricing-view toile-amandier" aria-hidden="true" aria-label="Offrir PROMET">
     <button class="back-btn pricing-back" id="giftBack" type="button" aria-label="Fermer"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"></path></svg></button>
     <div class="px px-court">
@@ -3239,35 +3295,8 @@
     </div>
   </section>
 
-  <section id="adminView" class="admin-view" aria-hidden="true">
-    <header class="admin-top">
-      <button class="back-btn admin-back" id="adminBackBtn">
-        <svg viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>
-        Retour
-      </button>
-      <div class="admin-wordmark">PROMET ADMIN</div>
-      <button class="admin-refresh" id="adminRefreshBtn" type="button">Actualiser</button>
-    </header>
-    <main class="admin-shell">
-      <nav class="admin-tabs" aria-label="Sections de l’administration">
-        <button class="admin-tab active" type="button" data-admin-tab="clients">Clients</button>
-        <button class="admin-tab" type="button" data-admin-tab="sales">Ventes <span class="admin-tab-badge" id="adminShipBadge" hidden></span></button>
-        <button class="admin-tab" type="button" data-admin-tab="finance">Finance</button>
-        <button class="admin-tab" type="button" data-admin-tab="tunnel">Tunnel de vente <span class="admin-tab-badge" id="adminTunnelBadge" hidden></span></button>
-        <button class="admin-tab" type="button" data-admin-tab="mails">E-mails</button>
-        <button class="admin-tab" type="button" data-admin-tab="lecteurs">Lecteurs</button>
-        <button class="admin-tab" type="button" data-admin-tab="marketing">Marketing</button>
-        <button class="admin-tab" type="button" data-admin-tab="promos">Codes promo</button>
-        <button class="admin-tab" type="button" data-admin-tab="eligibility">Dossiers <span class="admin-tab-badge" id="adminEligibilityBadge" hidden></span></button>
-        <button class="admin-tab" type="button" data-admin-tab="drive">Drive</button>
-        <button class="admin-tab" type="button" data-admin-tab="archives">Archives</button>
-      </nav>
-      <div class="admin-stats" id="adminStats"></div>
-      <div class="admin-controls">
-        <input class="admin-search" id="adminSearchInput" type="search" placeholder="Rechercher un compte">
-      </div>
-      <div id="adminContent" class="admin-list"></div>
-    </main>
+  <section id="adminView" class="admin-view" aria-hidden="true" aria-label="Administration PROMET">
+    <div id="adminContent"><div class="admin-empty">Chargement…</div></div>
   </section>
 
   <div id="adminAccessOverlay" class="admin-access-overlay" aria-hidden="true">
@@ -3761,19 +3790,28 @@
     plus:{month:799,year:6999,life:29900},
     pro:{month:1499,year:12900,life:54900}
   };
-  // Offre en cours : réduction en % sur une formule. Pour l'arrêter, vider l'objet : {}.
-  const PASS_PROMOS = {plus_year:20};
+  // Offres de l'année : calculées par assets/saisons.js. Hors fête, tout est au prix plein. Rien à régler à la main.
+  const SAISONS=window.PROMET_SAISONS||null;
+  let seasonPreview=null,seasonKey="";
+  function seasonNow(){return seasonPreview||SAISONS?.active()||null}
   function formatEuro(cents){const n=Math.round(Number(cents)||0);return `${n%100===0?String(n/100):(n/100).toFixed(2).replace(".",",")} €`}
-  function passPrice(plan,packId){
-    const list=PACK_PRICES[plan][packId],off=PASS_PROMOS[`${plan}_${packId}`]||0,cents=off?Math.round(list*(100-off)/100):list;
-    return {amount:formatEuro(cents),cents,listCents:off?list:0,percentOff:off};
+  function passPrice(plan,packId,gift=false){
+    const list=PACK_PRICES[plan][packId],p=SAISONS?SAISONS.prix(gift?`gift_${plan}`:`${plan}_${packId}`,list,seasonNow()):{cents:list,listCents:0,percentOff:0};
+    return {amount:formatEuro(p.cents),...p};
   }
   const OFFERS = {book:{sku:"book",kind:"book",label:"Livre numérique",amount:"2,99 €",cents:299}};
   ["plus","pro"].forEach(plan=>{
     const tier=plan==="pro"?3:2,name=plan.toUpperCase();
     PACKS.forEach(pack=>{OFFERS[`${plan}_${pack.id}`]={sku:`${plan}_${pack.id}`,kind:"pass",tier,plan,billing:pack.id,months:pack.months||0,life:!!pack.life,label:`${name} · ${pack.label}`,...passPrice(plan,pack.id)}});
-    OFFERS[`gift_${plan}`]={sku:`gift_${plan}`,kind:"gift",tier,plan,months:12,label:`Carte cadeau ${name} · 1 an`,...passPrice(plan,"year")};
+    OFFERS[`gift_${plan}`]={sku:`gift_${plan}`,kind:"gift",tier,plan,months:12,label:`Carte cadeau ${name} · 1 an`,...passPrice(plan,"year",true)};
   });
+  seasonKey=seasonNow()?.cle||"";
+  // Début ou fin d'une fête pendant que la page est ouverte : les prix suivent.
+  function refreshSeason(){
+    const key=seasonNow()?.cle||"";if(key===seasonKey)return false;seasonKey=key;
+    ["plus","pro"].forEach(plan=>{PACKS.forEach(p=>Object.assign(OFFERS[`${plan}_${p.id}`],passPrice(plan,p.id)));Object.assign(OFFERS[`gift_${plan}`],passPrice(plan,"year",true))});
+    return true;
+  }
   // Paiements commencés avant la dernière mise à jour des offres : anciens identifiants, anciens prix, pack d'une semaine.
   const OLD_PRICES={plus_year:6999,gift_plus:6999,plus_week:399,pro_week:599};
   function offerBySku(sku){
@@ -3989,7 +4027,7 @@
   let eligibilityType="student";
   let membership={tier:1,plan:"free",cycle:null,startedAt:null,expiresAt:null,source:"guest",ended:null};
   const ALL_PAGE_SIZE=25;
-  let userDocData=null,unlockContext=null,checkoutToken=0,checkoutStage="idle",sumupCard=null,sumupSdkPromise=null,sumupMerchantPromise=null,entryIntentHandled=false,adminUsersUnsubscribe=null,adminPromoDraft=null,adminPromoFilter="active",allVisibleCount=ALL_PAGE_SIZE;
+  let userDocData=null,unlockContext=null,checkoutToken=0,checkoutStage="idle",sumupCard=null,sumupSdkPromise=null,sumupMerchantPromise=null,entryIntentHandled=false,adminUsersUnsubscribe=null,allVisibleCount=ALL_PAGE_SIZE;
   let pendingPurchase=null;
   let pricingBilling="year";
   let pricingContextBook=null;
@@ -4002,7 +4040,7 @@
   let adminUsers=[];
   let adminPayments=[];
   let adminStatements=[];
-  let adminTunnelDocs=[];
+  let adminDocs=[];
   let adminPromoCodes=[];
   let adminEligibilityApps=[];
   let adminVisits=[];
@@ -4016,9 +4054,7 @@
   let analyticsGeoPromise=null;
   let analyticsCountriesPromise=null;
   let userDeliveredBooks=[];
-  let adminTab="clients";
-  let adminSearchTerm="";
-  let adminLoading=false;
+  let adminLoading=false,adminDenied=false;
   let adminFinanceConfig={...DEFAULT_FINANCE_CONFIG};
   let adminAccessContext=null;
   let adminRenderFrame=0;
@@ -4527,6 +4563,7 @@
     if(pending.type==="pricing")return openPricingView(book||null);
     if(pending.type==="eligibility"){openEligibilityView();setEligibilityStatus("Vous êtes connecté. Il ne reste qu’à envoyer.");return}
     if(pending.type==="redeem")return openRedeem(pending.code||"");
+    if(pending.type==="orders")return openOrdersView();
     if(pending.type==="checkout"){
       const offer=offerBySku(pending.sku);
       if(offer)return openCheckout(offer,book||null,{giftReady:!!pending.giftReady});
@@ -4655,6 +4692,7 @@
       saveLocalState();
       if(previousTier!==membership.tier)renderLibrary(true);
       if(activeDrawer==="profile")renderOpenDrawer();
+      if($("#ordersView").classList.contains("open"))renderOrders();
       if(currentBook && $("#detailView").classList.contains("visible"))showDetail(currentBook);
       if($("#unlockOverlay")?.classList.contains("open")&&unlockContext?.book)renderUnlockSheet();
     },err=>console.error("User document listener:",err));
@@ -4668,7 +4706,7 @@
   function bindAdminRealtime(){
     if(!isFounder()||!firebaseServices?.db||!firebaseServices?.onSnapshot)return;stopAdminRealtime();
     try{adminUsersUnsubscribe=firebaseServices.onSnapshot(firebaseServices.collection(firebaseServices.db,"users"),snap=>{adminUsers=snap.docs.map(d=>({uid:d.id,...(d.data()||{})})).sort(adminUserSort);rebuildAdminSales();if($("#adminView")?.classList.contains("open"))adminScheduleRender()},err=>console.warn("Comptes temps réel:",err))}catch(err){console.warn(err)}
-    try{adminEligibilityUnsubscribe=firebaseServices.onSnapshot(firebaseServices.collection(firebaseServices.db,"eligibilityApplications"),snap=>{adminEligibilityApps=snap.docs.map(d=>({id:d.id,...(d.data()||{})})).sort((a,b)=>timestampToMs(b.createdAt)-timestampToMs(a.createdAt));if(adminTab==="eligibility")adminScheduleRender()},err=>console.warn("Dossiers temps réel:",err))}catch(err){console.warn(err)}
+    try{adminEligibilityUnsubscribe=firebaseServices.onSnapshot(firebaseServices.collection(firebaseServices.db,"eligibilityApplications"),snap=>{adminEligibilityApps=snap.docs.map(d=>({id:d.id,...(d.data()||{})})).sort((a,b)=>timestampToMs(b.createdAt)-timestampToMs(a.createdAt));adminScheduleRender()},err=>console.warn("Dossiers temps réel:",err))}catch(err){console.warn(err)}
   }
 
   // Étapes du tunnel de vente, comptées par visites.js.
@@ -5110,12 +5148,64 @@
     });
   }
 
-  // Profil : commandes de la liseuse et cartes cadeaux offertes.
+  // ---------- Commandes à livrer : livre broché, liseuse, carte de membre ----------
+  // Étapes : to_ship (payée), prepared (préparée), shipped (envoyée), received (reçue). cancelled : annulée.
+  // Une carte de membre achetée avant ce suivi n'a pas de fiche dans shopOrders : elle est reprise depuis le paiement.
+  const ORDER_STATUS=["to_ship","prepared","shipped","received"];
+  function orderFromPass(p){return {id:p.id,product:"card",label:`Carte de membre ${planName(p.tier)}`,tier:p.tier||null,eta:p.eta||null,amount:p.amount||"",shipping:p.shipping,status:"to_ship",paidAt:timestampToMs(p.paidAt)}}
+  function ordersOf(data){
+    const shop=Array.isArray(data?.shopOrders)?data.shopOrders:[],known=new Set(shop.map(o=>String(o.id)));
+    const cards=(Array.isArray(data?.sumupPayments)?data.sumupPayments:[]).filter(p=>p.kind==="pass"&&p.shipping?.line1&&!known.has(String(p.id))).map(orderFromPass);
+    return [...shop,...cards].sort((a,b)=>timestampToMs(b.paidAt)-timestampToMs(a.paidAt));
+  }
+  function orderStep(o){return Math.max(0,ORDER_STATUS.indexOf(o.status))}
+  function myOrders(){return ordersOf(userDocData)}
+  function orderSeen(){try{return JSON.parse(localStorage.getItem("promet.orders.seen")||"{}")||{}}catch{return {}}}
+  function orderNews(){const seen=orderSeen();return firebaseUser?myOrders().filter(o=>["prepared","shipped"].includes(o.status)&&seen[o.id]!==o.status).length:0}
+  function parcelUrl(o){const n=String(o.tracking||"").trim();return /^https:\/\//i.test(n)?n:n?`https://www.laposte.fr/outils/suivre-vos-envois?code=${encodeURIComponent(n.replace(/\s/g,""))}`:""}
+  const ORDER_ICONS=[
+    '<path d="M3.5 6.5h17v11h-17zM3.5 10h17M7 14.5h4"/>',
+    '<path d="m4 8 8-4 8 4v8.5l-8 4-8-4zM4 8l8 4 8-4M12 12v8.5M8 6l8 4"/>',
+    '<path d="M2.5 6.5h11v10h-11zM13.5 10h4l3.5 3.5v3h-7.5z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/>',
+    '<path d="m3.5 11.5 8.5-7 8.5 7M6 10v9.5h12V10M10 19.5v-5h4v5"/>'];
+  function renderOrders(){
+    const en=uiLang()==="en",t=(f,e)=>en?e:f,list=myOrders(),day=ms=>ms?etaText(parisClock(timestampToMs(ms)),uiLang(),{weekday:undefined}):"";
+    const names=en?["Paid","Ready","On its way","At your door"]:["Payée","Préparée","En route","Chez vous"];
+    $("#ordersBody").innerHTML=`<header class="px-head"><h1>${t("Mes commandes","My orders")}</h1></header>${list.length?list.map(o=>{
+      const step=orderStep(o),off=o.status==="cancelled",link=parcelUrl(o),dates=[o.paidAt,o.preparedAt,o.shippedAt,o.receivedAt],card=o.product==="card";
+      const label=card?t(`Votre carte de membre ${planName(o.tier)}`,`Your ${planName(o.tier)} member card`):o.product==="reader"?t(o.label,"PROMET e-reader"):o.label;
+      const says=off?t("Cette commande est annulée.","This order has been cancelled."):step===3?t("Bien arrivée. Bonne lecture.","It has arrived. Enjoy your reading."):step===2?t("Votre colis est parti.","Your parcel has left."):step===1?t("Votre commande est prête, elle part bientôt.","Your order is ready and leaves soon."):t("Nous préparons votre commande.","We are preparing your order.");
+      return `<article class="cmd"><div class="cmd-haut"><h2>${esc(label)}</h2><span>${esc(card?day(o.paidAt):`${o.amount||""}, ${day(o.paidAt)}`)}</span></div>
+        ${off?"":`<ol class="cmd-chemin" style="--fait:${step/3}">${names.map((n,i)=>`<li class="${i<=step?"ok":""}${i===step?" ici":""}"${i===step?' aria-current="step"':""}><i><svg viewBox="0 0 24 24" aria-hidden="true">${ORDER_ICONS[i]}</svg></i><strong>${n}</strong><span>${i<=step?esc(day(dates[i])):i===3&&o.eta?`${t("vers le","around")} ${esc(etaText(o.eta,uiLang(),{weekday:undefined}))}`:""}</span></li>`).join("")}</ol>`}
+        <div class="cmd-pied"><p><b>${says}</b>${off||step===3||!o.eta?"":` ${t("Arrivée prévue le","Expected on")} ${esc(etaText(o.eta))}.`}<br>${esc(shippingText(o.shipping))}</p><div>${link&&!off?`<a class="px-btn" href="${esc(link)}" target="_blank" rel="noopener">${t("Suivre le colis","Track the parcel")}</a>`:""}${step===2?`<button class="px-btn plein" type="button" data-order-received="${esc(o.id)}">${t("J’ai bien reçu","I received it")}</button>`:""}</div></div></article>`}).join(""):`<div class="cmd-vide">${t("Aucune commande à livrer pour l’instant. Un livre broché ou une carte de membre apparaîtra ici dès le paiement.","No deliveries yet. A paperback or a member card will show up here as soon as you pay.")}<br><button class="px-btn plein" type="button" data-orders-browse>${t("Choisir un livre","Choose a book")}</button></div>`}`;
+    try{localStorage.setItem("promet.orders.seen",JSON.stringify(Object.fromEntries(list.map(o=>[o.id,o.status]))))}catch{}
+    updateDeliveryBadges();
+  }
+  function openOrdersView(){
+    if(!firebaseUser){openAuthView("login",{type:"orders"});return}
+    renderOrders();const v=$("#ordersView");v.scrollTop=0;v.classList.add("open");v.setAttribute("aria-hidden","false");document.body.style.overflow="hidden";
+  }
+  function closeOrdersView(){const v=$("#ordersView");v.classList.remove("open");v.setAttribute("aria-hidden","true");restorePageScroll();if(activeDrawer==="profile")renderOpenDrawer()}
+  // Modifie une commande sans écraser les autres : relue dans la base au moment d'écrire.
+  async function updateOrder(uid,id,patch){
+    const ref=firebaseServices.doc(firebaseServices.db,"users",uid);let next=null;
+    await firebaseServices.runTransaction(firebaseServices.db,async tx=>{
+      const snap=await tx.get(ref),list=ordersOf(snap.exists()?snap.data()||{}:{});
+      if(!list.some(o=>String(o.id)===String(id)))throw new Error("COMMANDE");
+      next=list.map(o=>String(o.id)===String(id)?{...o,...patch}:o);tx.update(ref,{shopOrders:next,updatedAt:Date.now()});
+    });
+    return next;
+  }
+  async function confirmReceived(id,btn){
+    btn.disabled=true;
+    try{const next=await updateOrder(firebaseUser.uid,id,{status:"received",receivedAt:Date.now()});userDocData={...(userDocData||{}),shopOrders:next};renderOrders()}
+    catch(err){console.error("Réception:",err);btn.disabled=false;toast(uiLang()==="en"?"Not saved. Please try again.":"Pas enregistré. Réessayez dans un instant.")}
+  }
+  // Profil : accès au suivi et cartes cadeaux offertes.
   function shopActivityMarkup(){
-    const orders=Array.isArray(userDocData?.shopOrders)?userDocData.shopOrders:[];
+    const orders=myOrders(),news=orderNews(),live=orders.filter(o=>orderStep(o)<3&&o.status!=="cancelled").length,en=uiLang()==="en";
     const gifts=(Array.isArray(userDocData?.sumupPayments)?userDocData.sumupPayments:[]).filter(p=>p.kind==="gift"&&p.giftCode);
-    if(!orders.length&&!gifts.length)return "";
-    return `<section class="shop-activity">${gifts.length?`<div class="shop-activity-title">Mes cadeaux offerts</div>${gifts.map(p=>`<div class="shop-activity-row"><span class="mini-gift" aria-hidden="true"></span><span><strong>${planName(p.tier)} pendant 1 an${p.gift?.to?` pour ${esc(p.gift.to)}`:""}</strong><small>${esc(p.giftCode)}</small></span><button type="button" class="gift-again" data-gift-pdf="${esc(p.giftCode)}">PDF</button></div>`).join("")}`:""}${orders.length?`<div class="shop-activity-title">Mes commandes</div>${orders.map(o=>`<div class="shop-activity-row"><span class="mini-reader" aria-hidden="true"></span><span><strong>${esc(o.label||"Commande")}</strong><small>${o.status==="shipped"?`Expédiée le ${esc(formatLongDate(timestampToMs(o.shippedAt)))}`:`Payée le ${esc(formatLongDate(timestampToMs(o.paidAt)))} · en préparation`}</small></span></div>`).join("")}`:""}</section>`;
+    return `${orders.length?`<button class="orders-btn" type="button" data-open-orders data-no-i18n><span>${en?"My orders":"Mes commandes"}<small>${live?(en?`${live} on the way to you`:`${live} en cours`):(en?"All delivered":"Toutes livrées")}</small></span>${news?`<em>${news}</em>`:""}</button>`:""}${gifts.length?`<section class="shop-activity"><div class="shop-activity-title">Mes cadeaux offerts</div>${gifts.map(p=>`<div class="shop-activity-row"><span class="mini-gift" aria-hidden="true"></span><span><strong>${planName(p.tier)} pendant 1 an${p.gift?.to?` pour ${esc(p.gift.to)}`:""}</strong><small>${esc(p.giftCode)}</small></span><button type="button" class="gift-again" data-gift-pdf="${esc(p.giftCode)}">PDF</button></div>`).join("")}</section>`:""}`;
   }
   function syncPublicProfile(){return Promise.resolve()}
 
@@ -5677,7 +5767,7 @@
     return deliveredBooksForUser().some(item=>Number(item.bookId)===Number(book.id));
   }
   function updateDeliveryBadges(){
-    const on=!!firebaseUser && unreadDeliveries().length>0;
+    const on=!!firebaseUser && (unreadDeliveries().length>0||orderNews()>0);
     $("#profileBtn")?.classList.toggle("has-delivery",on);
     $("#profileTopBtn")?.classList.toggle("has-delivery",on);
     $$('[data-mobile-action="profile"]').forEach(el=>el.classList.toggle("has-delivery",on));
@@ -5872,16 +5962,20 @@
   // Un code du même nom créé dans l'admin passe avant celui-ci : c'est le moyen de le modifier ou de le couper.
   const BUILTIN_PROMOS={PROMET10:{code:"PROMET10",label:"Cadeau de la page d’accueil",reward:"percent",percent:10,scope:"all",active:true}};
 
+  // Codes toujours prêts, sans fiche dans la base : celui de l'accueil et celui de la fête en cours (NOEL27, HIVER28…).
+  function builtinPromo(code){return BUILTIN_PROMOS[code]||SAISONS?.code(code)||null}
+
   // Vérifie un code sans le consommer.
   async function lookupPromoCode(raw){
     if(!firebaseUser)throw new Error("CONNEXION");
     if(!firebaseServices?.db)throw new Error("SERVICE");
     const code=normalizePromoCode(raw);if(!code)throw new Error("VIDE");
-    const {promoRef,redemptionRef,userRef}=promoRefs(code),builtin=BUILTIN_PROMOS[code]||null;
+    const {promoRef,redemptionRef,userRef}=promoRefs(code),builtin=builtinPromo(code);
     let snap=null;try{snap=await firebaseServices.getDoc(promoRef)}catch(err){if(!builtin)throw err}
     if(!snap?.exists()){
       if(!builtin)throw new Error("CODE_INCONNU");
       if((await firebaseServices.getDoc(userRef)).data()?.usedCodes?.[code])throw new Error("DEJA_UTILISE");
+      const closed=promoProblem(builtin);if(closed)throw new Error(closed);
       return {code,promo:{...builtin}};
     }
     const promo=snap.data()||{},problem=promoProblem(promo);
@@ -5898,7 +5992,7 @@
   async function consumeDiscountCode(code,checkoutId){
     try{
       const refs=promoRefs(code);
-      if(BUILTIN_PROMOS[code]){
+      if(builtinPromo(code)){
         const own=await firebaseServices.getDoc(refs.promoRef).catch(()=>null);
         if(!own?.exists()){await firebaseServices.setDoc(refs.userRef,{usedCodes:{[code]:{at:Date.now(),paymentId:checkoutId}}},{merge:true});return}
       }
@@ -6104,7 +6198,7 @@
     $("#eligibilityView").classList.remove("open");$("#eligibilityView").setAttribute("aria-hidden","true");restorePageScroll();
     if(reopenPricing&&eligibilityFromPricing)openPricingView(pricingContextBook);
   }
-  function restorePageScroll(){document.body.style.overflow=["#detailView","#readerView","#audioView"].some(id=>$(id).classList.contains("visible"))||["#pricingView","#giftView","#eligibilityView"].some(id=>$(id).classList.contains("open"))?"hidden":""}
+  function restorePageScroll(){document.body.style.overflow=["#detailView","#readerView","#audioView"].some(id=>$(id).classList.contains("visible"))||["#pricingView","#giftView","#eligibilityView","#ordersView"].some(id=>$(id).classList.contains("open"))?"hidden":""}
 
   // ---------- Offrir PROMET : la page, puis la fenêtre de paiement ----------
   let giftPlan="plus",giftFromPricing=false;
@@ -6113,6 +6207,8 @@
     $("#giftPricePlus").innerHTML=offerPriceMarkup(OFFERS.gift_plus);$("#giftPricePro").innerHTML=offerPriceMarkup(OFFERS.gift_pro);
   }
   function openGiftView(plan="plus",fromPricing=false){
+    if(seasonPreview){toast("C’est un aperçu : rien n’est en vente à ces prix");return}
+    refreshSeason();
     giftPlan=plan==="pro"?"pro":"plus";giftFromPricing=fromPricing;
     closeUnlockSheet(false);closePricingView();renderGiftView();
     if(!giftDraft.from){const n=String(state.profile.name||firebaseUser?.displayName||"").trim().split(/\s+/)[0]||"";giftDraft.from=n==="Lecteur"?"":n}
@@ -6203,16 +6299,39 @@
     $("#pricingPaperBuy").textContent=pricingContextBook?"Commander":"Choisir";
   }
 
+  // Fête en cours : une ligne sous le titre et une ambiance légère sur le ciel. Les prix, eux, viennent des offres.
+  const SEASON_EN={hiver:"Winter sale",valentin:"Valentine’s Day",paques:"Easter",livre:"World Book Day",meres:"Mother’s Day",peres:"Father’s Day",ete:"Summer sale",rentree:"Back to school",halloween:"Halloween",blackfriday:"Black Friday",noel:"Christmas"};
+  let ambianceLoading=null;
+  function renderSeason(){
+    const e=seasonNow(),line=$("#pricingFete"),en=uiLang()==="en",view=$("#pricingView");
+    line.hidden=!e;view.classList.toggle("apercu",!!seasonPreview);$("#pricingApercu").hidden=!seasonPreview;
+    if(!e){window.PROMET_AMBIANCE?.stop();$("#pricingAmbiance").hidden=true;return}
+    const on=en?{month:"1 month",year:"1 year",life:"lifetime access"}:{month:"1 mois",year:"1 an",life:"l’accès à vie"},pack=Object.keys(on).find(k=>e.remises[k]),gift=e.remises.gift,name=en?SEASON_EN[e.id]||e.nom:e.nom;
+    line.innerHTML=`<b>${esc(name)}</b><span>${en?"Lower prices on":"Prix réduits sur"} ${[pack?on[pack]:"",gift?`<button type="button" data-season-gift>${en?"gift cards":"les cartes cadeaux"}</button>`:""].filter(Boolean).join(en?" and ":" et ")}</span>`;
+    if(seasonPreview)$("#pricingApercuTexte").textContent=`Aperçu : ${e.nom}, du ${etaText(e.jourDebut,"fr",{weekday:undefined})} au ${etaText(e.jourFin,"fr",{weekday:undefined,year:"numeric"})}`;
+    const cv=$("#pricingAmbiance"),go=()=>{if(!view.classList.contains("open")||seasonNow()?.cle!==e.cle)return;cv.hidden=false;window.PROMET_AMBIANCE?.start(cv,e.ambiance,state.settings.motion&&!matchMedia("(prefers-reduced-motion: reduce)").matches)};
+    if(window.PROMET_AMBIANCE)return go();
+    ambianceLoading||=new Promise((ok,ko)=>{const s=document.createElement("script");s.src="assets/ambiance.js?v=1";s.onload=ok;s.onerror=ko;document.head.appendChild(s)});
+    ambianceLoading.then(go).catch(()=>{ambianceLoading=null});
+  }
+  // Aperçu depuis l'administration : la vraie page Tarifs, habillée comme elle le sera pendant l'offre. Rien n'est vendu à ces prix.
+  function openSeasonPreview(cle){
+    const e=SAISONS?.parCle(cle);if(!e||!isFounder())return;
+    seasonPreview=e;openPricingView(null);
+  }
+  setInterval(()=>{if(document.hidden||!refreshSeason())return;if($("#pricingView").classList.contains("open")){renderPricing();renderSeason()}if($("#giftView").classList.contains("open"))renderGiftView();if(currentLibraryView==="forbidden")renderLibrary(true)},30000);
+
   function openPricingView(book=null,reason=""){
     closeUnlockSheet(false);
+    refreshSeason();
     pricingContextBook=book||null;
-    pricingBilling="year";
+    pricingBilling=seasonNow()?.pack||"year";
     renderPricing();
     $("#pricingView").classList.add("open");
     $("#pricingView").setAttribute("aria-hidden","false");
     $("#pricingView").scrollTop=0;
     document.body.style.overflow="hidden";
-    watchPricingCard();
+    watchPricingCard();renderSeason();
   }
 
   // La carte de membre tourne seulement quand on la voit.
@@ -6228,7 +6347,9 @@
     pricingCardWatcher?.disconnect();pricingCardWatcher=null;$("#pricingCardFilm")?.pause();
     $("#pricingView").classList.remove("open");
     $("#pricingView").setAttribute("aria-hidden","true");
-    restorePageScroll();
+    window.PROMET_AMBIANCE?.stop();
+    if(seasonPreview){seasonPreview=null;refreshSeason();setTimeout(()=>$("#pricingView").classList.remove("apercu"),520)}
+    restorePageScroll();if($("#adminView").classList.contains("open"))document.body.style.overflow="hidden";
   }
 
   // ---------- Déblocage d'un livre (ticket ou achat) ----------
@@ -6401,7 +6522,7 @@
   // Liseuse : la commande payée arrive sur Telegram avec l'adresse d'expédition.
   function notifyTelegramOrder(record){
     const s=record.shipping||{};
-    const lines=["📦📦 PROMET — COMMANDE LISEUSE 📦📦","","✅ PAIEMENT VALIDÉ — commande à envoyer à cette adresse :","",`👤 ${s.name||"—"}`,`🏠 ${s.line1||"—"}`,s.line2?`      ${s.line2}`:null,`📮 ${s.postal||""} ${s.city||""}`,`🌍 ${s.country||"France"}`,`📞 ${s.phone||"—"}`,`📧 ${record.email||"—"}`,"",`🛒 ${record.label}`,`💶 ${record.amount}`,record.transactionCode?`🧾 Transaction SumUp : ${record.transactionCode}`:null,`🆔 Commande : ${record.id}`,"","➡️ À expédier, puis « Marquer expédiée » dans PROMET ADMIN › Ventes."].filter(l=>l!==null);
+    const lines=["📦📦 PROMET — COMMANDE LISEUSE 📦📦","","✅ PAIEMENT VALIDÉ — commande à envoyer à cette adresse :","",`👤 ${s.name||"—"}`,`🏠 ${s.line1||"—"}`,s.line2?`      ${s.line2}`:null,`📮 ${s.postal||""} ${s.city||""}`,`🌍 ${s.country||"France"}`,`📞 ${s.phone||"—"}`,`📧 ${record.email||"—"}`,"",`🛒 ${record.label}`,`💶 ${record.amount}`,record.transactionCode?`🧾 Transaction SumUp : ${record.transactionCode}`:null,`🆔 Commande : ${record.id}`,"","➡️ À préparer puis à envoyer : PROMET ADMIN, onglet Commandes."].filter(l=>l!==null);
     try{return telegramTextRequest(lines.join("\n")).catch(()=>{})}catch{return Promise.resolve()}
   }
   // PLUS et PRO : la commande validée arrive avec l'adresse où envoyer la carte de membre.
@@ -6466,8 +6587,8 @@
         }else if(life)nextPaidAccess.life=data.paidAccess.life;
         update.paidAccess=nextPaidAccess;outcome.expiresAt=expiresAt;
       }
-      if(["reader","paper"].includes(offer.kind)){
-        nextOrders=[{id:cid,product:offer.kind,label:record.label,bookId:record.bookId,eta:record.eta,amount:paidAmount,shipping:p.shipping,status:"to_ship",paidAt},...(Array.isArray(data.shopOrders)?data.shopOrders:[])].slice(0,50);
+      if(["reader","paper"].includes(offer.kind)||offer.kind==="pass"&&p.shipping?.line1){
+        nextOrders=[offer.kind==="pass"?orderFromPass(record):{id:cid,product:offer.kind,label:record.label,bookId:record.bookId,eta:record.eta,amount:paidAmount,shipping:p.shipping,status:"to_ship",paidAt},...(Array.isArray(data.shopOrders)?data.shopOrders:[])].slice(0,50);
         update.shopOrders=nextOrders;
       }
       tx.set(userRef,update,{merge:true});
@@ -6716,6 +6837,8 @@
   // Étape 1 : le récapitulatif (prix, code promo, bouton Payer). Le paiement par carte ne se charge qu'après le clic.
   function openCheckout(offer,book=null,extra={}){
     if(!offer)return;
+    if(seasonPreview){toast("C’est un aperçu : rien n’est en vente à ces prix");return}
+    refreshSeason();
     const base=OFFERS[offer.sku]||offer;
     // Un cadeau se prépare d'abord sur sa page ; la fenêtre ne sert plus qu'à payer.
     if(base.kind==="gift"&&(!extra.giftReady||giftFormError(giftDraft))){openGiftView(base.plan);return}
@@ -6875,8 +6998,8 @@
     const main=(action,label)=>`<button class="bt" type="button" data-success-action="${action}">${label}</button>`,second=(action,label)=>`<button class="bt-line" type="button" data-success-action="${action}">${label}</button>`;
     if(o.kind==="book")checkoutDone({ref,title:"C’est à vous.",copy:`« ${book?.title||"Votre livre"} » est dans votre bibliothèque pour toujours.`,actions:[main("read","Lire maintenant"),second("download","Télécharger le PDF")]});
     else if(o.kind==="bundle")checkoutDone({ref,title:"Le pack est à vous.",copy:`${books.length} livres viennent d’entrer dans votre bibliothèque : ${books.map(b=>b.title).join(", ")}.`,actions:[main("library","Voir ma bibliothèque")]});
-    else if(o.kind==="paper")checkoutDone({ref,title:"C’est commandé.",copy:`« ${book?.title||"Votre livre"} » part bientôt. Suivez votre commande dans votre profil.`,actions:[main("close","Continuer")]});
-    else if(o.kind==="reader")checkoutDone({ref,title:"Commande confirmée.",copy:`Votre liseuse part bientôt pour : ${shippingText(outcome.record?.shipping)}. Suivez-la dans votre profil.`,actions:[main("close","Continuer")]});
+    else if(o.kind==="paper")checkoutDone({ref,title:"C’est commandé.",copy:`« ${book?.title||"Votre livre"} » part bientôt.`,actions:[main("orders","Suivre ma commande"),second("close","Continuer")]});
+    else if(o.kind==="reader")checkoutDone({ref,title:"Commande confirmée.",copy:`Votre liseuse part bientôt pour : ${shippingText(outcome.record?.shipping)}.`,actions:[main("orders","Suivre ma commande"),second("close","Continuer")]});
     else if(o.kind==="gift"){
       const g=outcome.record?.gift||offer.gift||{},code=outcome.giftCode||"";
       lastGiftRecord=outcome.record;closeGiftView(false);giftDraft={to:"",from:giftDraft.from,email:"",message:""};
@@ -6886,7 +7009,7 @@
       if(g.email&&!outcome.giftMailed)$("#checkoutSuccessCopy").textContent=`L’activation automatique pour ${g.email} n’a pas pu être préparée. Offrez le PDF ou envoyez le code : il fonctionne dès maintenant.`;
     }else{
       const until=formatLongDate(outcome.expiresAt||timestampToMs(membership.expiresAt));
-      checkoutDone({ref,title:`${planName(o.tier)} est activé.`,copy:`${o.life?"Accès à vie. ":until?`Accès jusqu’au ${until}. `:""}${o.tier===3?"Tout le catalogue est ouvert, et vos 10 tickets du mois vous attendent.":"Vos 5 tickets du mois vous attendent : un ticket, un livre à vous."}`,actions:[main("browse","Choisir mes livres")]});
+      checkoutDone({ref,title:`${planName(o.tier)} est activé.`,copy:`${o.life?"Accès à vie. ":until?`Accès jusqu’au ${until}. `:""}${o.tier===3?"Tout le catalogue est ouvert, et vos 10 tickets du mois vous attendent.":"Vos 5 tickets du mois vous attendent : un ticket, un livre à vous."}`,actions:[main("browse","Choisir mes livres"),...(outcome.record?.shipping?.line1?[second("orders","Suivre ma carte")]:[])]});
     }
     $("#checkoutSuccessStep").dataset.bookId=(book||books[0])?.id||"";
     const eta=outcome.record?.eta,en=uiLang()==="en",line=$("#checkoutSuccessEta");line.hidden=!eta;
@@ -6900,6 +7023,7 @@
     closeCheckout();closePricingView();
     if(action==="read"&&book){if(!$("#detailView").classList.contains("visible")||currentBook?.id!==book.id)openDetail(book.id,true);setTimeout(()=>requestRead(book),state.settings.motion?480:0);return}
     if(action==="download"&&book){downloadBookFile(book);return}
+    if(action==="orders"){openOrdersView();return}
     if(action==="library"){openCollectionPage();return}
     if(action==="browse"){closeDetail?.(true);setLibraryView("all")}
   }
@@ -6967,6 +7091,7 @@
     if(location.hash==="#boutique"){history.replaceState(history.state,"",`${location.pathname}${location.search}`);setLibraryView("forbidden");return}
     if(location.hash==="#offres"){history.replaceState(history.state,"",`${location.pathname}${location.search}`);openPricingView(null)}
     if(location.hash==="#six-mois"){history.replaceState(history.state,"",`${location.pathname}${location.search}`);openEligibilityView()}
+    if(location.hash==="#commandes"){history.replaceState(history.state,"",`${location.pathname}${location.search}`);openOrdersView()}
   }
 
   function requestRead(book){
@@ -7688,7 +7813,7 @@
   function adminOwnedCount(u){return new Set((Array.isArray(u?.deliveredBooks)?u.deliveredBooks:[]).map(x=>Number(x.bookId))).size}
   // Ventes : chaque paiement SumUp est enregistré dans le compte du lecteur (sumupPayments).
   function rebuildAdminSales(){
-    adminPayments=adminUsers.flatMap(u=>(Array.isArray(u.sumupPayments)?u.sumupPayments:[]).map(p=>({...p,uid:u.uid,email:p.email||u.email||"",name:p.name||u.state?.profile?.name||"",createdAt:p.paidAt,processedAt:p.paidAt,status:p.status||"PAID",archived:false,order:(Array.isArray(u.shopOrders)?u.shopOrders:[]).find(o=>String(o.id)===String(p.id))||null})))
+    adminPayments=adminUsers.flatMap(u=>(Array.isArray(u.sumupPayments)?u.sumupPayments:[]).map(p=>({...p,uid:u.uid,email:p.email||u.email||"",name:p.name||u.state?.profile?.name||"",createdAt:p.paidAt,processedAt:p.paidAt,status:p.status||"PAID",archived:false,order:ordersOf(u).find(o=>String(o.id)===String(p.id))||null})))
       .sort((a,b)=>timestampToMs(b.paidAt)-timestampToMs(a.paidAt));
   }
   function adminPaymentStatus(payment){
@@ -7770,20 +7895,8 @@
     results.filter(x=>x.status==="rejected").forEach(x=>console.error("Finance statement:",x.reason));
     if(created.length){
       adminStatements=[...adminStatements,...created].sort((a,b)=>String(b.monthKey||b.id).localeCompare(String(a.monthKey||a.id)));
-      if(adminTab==="drive")adminScheduleRender();
+      adminScheduleRender();
     }
-  }
-  function renderDriveDashboard(){
-    const currentKey=financeMonthKey(Date.now()),currentRows=financeRowsForMonth(currentKey),current=buildStatementSnapshot(currentKey,currentRows);
-    const files=[...adminStatements].sort((a,b)=>String(b.monthKey||b.id).localeCompare(String(a.monthKey||a.id)));
-    return `<div class="drive-root">
-      <section class="drive-hero"><div><div class="drive-kicker">AERIX · Documents financiers</div><h2 class="drive-title">Drive.</h2><div class="drive-sub">Chaque mois clôturé est figé dans un relevé PROMET. Le premier jour du mois suivant, l’app crée automatiquement le relevé du mois terminé ; si l’admin n’était pas ouvert ce jour-là, les mois manquants sont générés au prochain accès.</div></div><div class="drive-live"><span>Mois en cours</span><strong>${money(current.totals.ca)}</strong></div></section>
-      <section class="drive-grid">
-        <article class="drive-file live"><div class="drive-file-month">${esc(financeMonthLabel(currentKey))}</div><div class="drive-file-name">Relevé en cours</div><div class="drive-file-meta">${current.count} paiement(s) validé(s)<br>URSSAF + CFP ${money(current.totals.urssaf)} · Net ${money(current.totals.net)}</div><div class="drive-file-bottom"><div class="drive-file-total">${money(current.totals.ca)}</div><button class="drive-download" type="button" data-drive-current="${currentKey}">PDF provisoire</button></div></article>
-        ${files.length?files.map(file=>`<article class="drive-file"><div class="drive-file-month">${esc(file.label||financeMonthLabel(file.monthKey||file.id))}</div><div class="drive-file-name">Relevé mensuel</div><div class="drive-file-meta">${Number(file.count)||0} paiement(s) validé(s)<br>Généré le ${esc(formatAdminDate(file.generatedAt,false))}<br>URSSAF + CFP ${money(file.totals?.urssaf||0)} · Net ${money(file.totals?.net||0)}</div><div class="drive-file-bottom"><div class="drive-file-total">${money(file.totals?.ca||0)}</div><button class="drive-download" type="button" data-drive-month="${esc(file.monthKey||file.id)}">Télécharger</button></div></article>`).join(""):`<div class="drive-empty">Les relevés mensuels apparaîtront ici automatiquement.</div>`}
-        ${adminTunnelDocs.filter(d=>d.validatedAt&&d.releve).sort((a,b)=>b.mois.localeCompare(a.mois)).map(d=>`<article class="drive-file"><div class="drive-file-month">${esc(financeMonthLabel(d.mois))}</div><div class="drive-file-name">Tunnel de vente</div><div class="drive-file-meta">Vues confirmées le ${esc(formatAdminDate(d.validatedAt,false))}<br>${new Intl.NumberFormat("fr-FR").format(d.releve.n.visiteurs)} visiteurs · ${d.releve.n.achat} acheteur(s)</div><div class="drive-file-bottom"><div class="drive-file-total">${new Intl.NumberFormat("fr-FR").format(d.releve.n.vues)} vues</div><button class="drive-download" type="button" data-drive-tunnel="${esc(d.mois)}">Télécharger</button></div></article>`).join("")}
-      </section>
-    </div>`;
   }
   function pdfClean(value){return String(value??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[’‘]/g,"'").replace(/[“”]/g,'"').replace(/[–—]/g,"-").replace(/[^\x20-\x7E]/g," ")}
   function pdfEsc(value){return pdfClean(value).replace(/\\/g,"\\\\").replace(/\(/g,"\\(").replace(/\)/g,"\\)")}
@@ -7879,15 +7992,13 @@
   }
   async function loadAdminData(){
     if(!isFounder() || !firebaseServices?.db || !firebaseServices?.getDocs)return;
-    adminLoading=true;adminScheduleRender();
+    adminLoading=true;adminDenied=false;adminScheduleRender();
     try{
       const usersSnap=await firebaseServices.getDocs(firebaseServices.collection(firebaseServices.db,"users"));
       adminUsers=usersSnap.docs.map(docSnap=>({uid:docSnap.id,...(docSnap.data()||{})})).sort(adminUserSort);
       rebuildAdminSales();
     }catch(err){
-      console.error("Admin load:",err);adminUsers=[];adminPayments=[];adminLoading=false;
-      const c=$("#adminContent");if(c)c.innerHTML=`<div class="admin-error"><strong>Accès administrateur refusé.</strong><br>Connecte-toi avec le compte Google ${esc(FOUNDER_EMAIL)} pour ouvrir l’administration.</div>`;
-      return;
+      console.error("Admin load:",err);adminUsers=[];adminPayments=[];adminLoading=false;adminDenied=true;adminScheduleRender();return;
     }
     const [statements,promos,elig]=await Promise.allSettled([
       firebaseServices.getDocs(firebaseServices.collection(firebaseServices.db,"financeStatements")),
@@ -7895,116 +8006,25 @@
       firebaseServices.getDocs(firebaseServices.collection(firebaseServices.db,"eligibilityApplications"))
     ]);
     const statementDocs=statements.status==="fulfilled"?statements.value.docs.map(d=>({id:d.id,...(d.data()||{})})):[];
-    adminTunnelDocs=statementDocs.filter(d=>d.id.startsWith("tunnel-"));
-    adminStatements=statements.status==="fulfilled"?statementDocs.filter(d=>!d.id.startsWith("tunnel-")).sort((a,b)=>String(b.monthKey||b.id).localeCompare(String(a.monthKey||a.id))):[];
+    // Un relevé mensuel s'appelle « 2026-12 ». Le reste (vues, missions, anciens réglages) sert aux autres onglets.
+    const isStatement=d=>/^\d{4}-\d{2}$/.test(d.id);
+    adminDocs=statementDocs.filter(d=>!isStatement(d));
+    adminStatements=statementDocs.filter(isStatement).sort((a,b)=>String(b.monthKey||b.id).localeCompare(String(a.monthKey||a.id)));
     adminPromoCodes=promos.status==="fulfilled"?promos.value.docs.map(d=>({id:d.id,...(d.data()||{})})).sort((a,b)=>timestampToMs(b.createdAt)-timestampToMs(a.createdAt)):[];
     adminEligibilityApps=elig.status==="fulfilled"?elig.value.docs.map(d=>({id:d.id,...(d.data()||{})})).sort((a,b)=>timestampToMs(b.createdAt)-timestampToMs(a.createdAt)):[];
     adminLoading=false;adminScheduleRender();
-    void ensureMonthlyStatements();
+    if(statements.status==="fulfilled")void ensureMonthlyStatements();
   }
 
   // ---------- Codes promo ----------
-  const PROMO_DURATIONS=[["7d","7 jours",7,"days"],["1m","1 mois",1,"months"],["3m","3 mois",3,"months"],["6m","6 mois",6,"months"],["1y","1 an",1,"years"]];
-  const PROMO_SHORTCUTS=[
-    {label:"PLUS 7 jours · pour tout le monde",draft:{reward:"plus",duration:"7d",audience:"all"}},
-    {label:"PLUS 1 mois · 1 personne",draft:{reward:"plus",duration:"1m",audience:"single"}},
-    {label:"PRO 1 mois · 1 personne",draft:{reward:"pro",duration:"1m",audience:"single"}},
-    {label:"−10 % · pour tout le monde",draft:{reward:"percent",percent:10,scope:"all",audience:"all"}},
-    {label:"3 tickets · 1 personne",draft:{reward:"tickets",tickets:3,audience:"single"}}
-  ];
-  function promoPrefix(reward){return {pro:"PRO",tickets:"TICKETS",percent:"PROMET"}[reward]||"PLUS"}
-  function freshPromoDraft(extra={}){
-    const d={reward:"plus",duration:"1m",tickets:3,percent:10,scope:"all",audience:"single",limit:10,code:"",validUntil:"",...extra};
-    if(!d.code)d.code=promoRandom(promoPrefix(d.reward));
-    return d;
-  }
-  function promoFromDraft(d){
-    const dur=PROMO_DURATIONS.find(x=>x[0]===d.duration)||PROMO_DURATIONS[1];
-    const maxUses=d.audience==="single"?1:d.audience==="limit"?Math.max(1,Math.floor(Number(d.limit)||1)):0;
-    const base={code:normalizePromoCode(d.code),maxUses,validUntil:d.validUntil?Date.parse(`${d.validUntil}T23:59:59`)||null:null};
-    if(d.reward==="tickets")return {...base,reward:"tickets",tickets:Math.max(1,Math.min(100,Math.floor(Number(d.tickets)||1))),plan:null,durationValue:0,durationUnit:"none"};
-    if(d.reward==="percent")return {...base,reward:"percent",percent:promoPercent(d),scope:d.scope||"all",plan:null,durationValue:0,durationUnit:"none"};
-    return {...base,reward:"subscription",plan:promoPlanKey(d.reward),durationValue:dur[2],durationUnit:dur[3]};
-  }
   function promoAudienceLabel(p){const max=Number(p?.maxUses)||0;return max===1?"1 seule personne":max>1?`${max} personnes max`:"tout le monde · 1 fois par compte"}
   function adminPromoStatus(p){const max=Number(p?.maxUses)||0,used=Number(p?.usedCount)||0;if(p?.archived||p?.active===false)return {label:"Désactivé",cls:"off"};if(timestampToMs(p?.validUntil)&&Date.now()>=timestampToMs(p.validUntil))return {label:"Expiré",cls:"off"};if(max>0&&used>=max)return {label:max===1?"Utilisé":"Épuisé",cls:"used"};return {label:"Actif",cls:"active"}}
-  function segButtons(name,current,options){return `<div class="adm-seg">${options.map(([v,l])=>`<button type="button" class="${String(current)===String(v)?"on":""}" data-promo-set="${name}" data-value="${esc(v)}">${esc(l)}</button>`).join("")}</div>`}
-  function renderPromoAdmin(){
-    const d=adminPromoDraft||(adminPromoDraft=freshPromoDraft());
-    const preview=promoFromDraft(d);
-    const visible=adminPromoCodes.filter(p=>!p.pendingPayment);
-    const groups={active:visible.filter(p=>adminPromoStatus(p).cls==="active"&&!p.gift),gifts:visible.filter(p=>p.gift),done:visible.filter(p=>adminPromoStatus(p).cls!=="active"&&!p.gift)};
-    const rows=groups[adminPromoFilter]||groups.active;
-    const row=p=>{const st=adminPromoStatus(p),code=p.code||p.id,max=Number(p.maxUses)||0,used=Number(p.usedCount)||0;
-      return `<article class="promo2-row ${st.cls}">
-        <button class="promo2-code" type="button" data-promo-copy="${esc(code)}" title="Copier">${esc(code)}<svg viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"></rect><path d="M16 8V5a1 1 0 0 0-1-1H5a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3"></path></svg></button>
-        <div class="promo2-what"><strong>${esc(promoRewardLabel(p))}</strong><span>${esc(promoAudienceLabel(p))}${timestampToMs(p.validUntil)?` · jusqu’au ${esc(formatAdminDate(p.validUntil,false))}`:""}${p.gift?` · acheté par ${esc(p.buyerEmail||"un client")}`:""}</span></div>
-        <div class="promo2-uses"><strong>${used}${max?` / ${max}`:""}</strong><span>utilisation${used>1?"s":""}</span></div>
-        <span class="adm-pill ${st.cls}">${esc(st.label)}</span>
-        <div class="promo2-actions">
-          <button type="button" class="adm-btn primary" data-promo-copy="${esc(code)}">Copier</button>
-          ${p.gift?"":`<button type="button" class="adm-btn" data-promo-duplicate="${esc(code)}">Dupliquer</button>`}
-          ${p.archived||p.active===false?`<button type="button" class="adm-btn" data-promo-toggle="${esc(code)}" data-promo-active="1">Réactiver</button>`:`<button type="button" class="adm-btn subtle" data-promo-toggle="${esc(code)}" data-promo-active="0">Désactiver</button>`}
-        </div>
-      </article>`};
-    return `<div class="promo2 admin-content-enter">
-      <section class="adm-panel promo2-create">
-        <div class="adm-panel-head"><h3>Créer un code</h3><div class="promo2-shortcuts">${PROMO_SHORTCUTS.map((s,i)=>`<button type="button" data-promo-shortcut="${i}">${esc(s.label)}</button>`).join("")}</div></div>
-        <div class="promo2-grid">
-          <div class="promo2-field"><label>Le code offre</label>${segButtons("reward",d.reward,[["percent","Une réduction"],["plus","PLUS"],["pro","PRO"],["tickets","Des tickets"]])}</div>
-          ${d.reward==="percent"
-            ?`<div class="promo2-field"><label>Réduction, en plus des offres en cours</label>${segButtons("percent",d.percent,[[10,"−10 %"],[15,"−15 %"],[20,"−20 %"],[30,"−30 %"],[50,"−50 %"]])}</div><div class="promo2-field"><label>Valable sur</label>${segButtons("scope",d.scope,PROMO_SCOPES)}</div>`
-            :d.reward==="tickets"
-            ?`<div class="promo2-field"><label>Nombre de tickets</label>${segButtons("tickets",d.tickets,[[1,"1"],[3,"3"],[5,"5"],[10,"10"]])}</div>`
-            :`<div class="promo2-field"><label>Durée</label>${segButtons("duration",d.duration,PROMO_DURATIONS.map(x=>[x[0],x[1]]))}</div>`}
-          <div class="promo2-field"><label>Qui peut l’utiliser</label>${segButtons("audience",d.audience,[["single","1 seule personne"],["all","Tout le monde"],["limit","Nombre limité"]])}${d.audience==="limit"?`<input class="adm-input small" id="promoDraftLimit" type="number" min="1" max="100000" value="${esc(d.limit)}" aria-label="Nombre d’utilisations">`:""}</div>
-          <div class="promo2-field"><label>Code</label><div class="promo2-codeline"><input class="adm-input mono" id="promoDraftCode" maxlength="32" value="${esc(d.code)}" spellcheck="false"><button type="button" class="adm-btn" data-promo-regenerate>Nouveau</button></div></div>
-          <div class="promo2-field"><label>Valable jusqu’au <em>facultatif</em></label><input class="adm-input" id="promoDraftUntil" type="date" value="${esc(d.validUntil||"")}"></div>
-        </div>
-        <div class="promo2-footer"><div class="promo2-summary" id="promoDraftSummary"><span>Résumé</span><strong>${esc(promoRewardLabel(preview))}</strong> · ${esc(promoAudienceLabel(preview))}${preview.validUntil?` · jusqu’au ${esc(formatAdminDate(preview.validUntil,false))}`:""}</div><button type="button" class="adm-btn primary big" data-promo-create>Créer et copier le code</button></div>
-      </section>
-      <section class="promo2-list">
-        <div class="adm-subtabs">${[["active","Actifs",groups.active.length],["gifts","Cartes cadeaux",groups.gifts.length],["done","Utilisés ou désactivés",groups.done.length]].map(([k,l,n])=>`<button type="button" class="${adminPromoFilter===k?"on":""}" data-promo-filter="${k}">${l}<span>${n}</span></button>`).join("")}</div>
-        ${rows.length?rows.map(row).join(""):`<div class="admin-empty">${adminPromoFilter==="gifts"?"Aucune carte cadeau vendue pour l’instant.":adminPromoFilter==="done"?"Rien ici.":"Aucun code actif. Crée ton premier code juste au-dessus."}</div>`}
-      </section>
-    </div>`;
-  }
-  // Sans argument : le formulaire de l'onglet Codes promo. Avec un brouillon : un code créé depuis Marketing.
-  async function adminCreatePromo(draft=null){
-    if(!isFounder()||!firebaseServices?.db)return;
-    const d=draft?freshPromoDraft({...draft,code:promoRandom(promoPrefix(draft.reward))}):adminPromoDraft||freshPromoDraft(),data=promoFromDraft(d),code=data.code;
-    if(!code||code.length<3)return toast("Code trop court");
-    if(adminPromoCodes.some(p=>normalizePromoCode(p.code||p.id)===code))return toast("Ce code existe déjà · clique sur « Nouveau »");
-    const promo={...data,label:promoRewardLabel(data),usedCount:0,gift:false,active:true,archived:false,createdAt:Date.now(),createdBy:FOUNDER_EMAIL};
-    try{
-      await firebaseServices.setDoc(firebaseServices.doc(firebaseServices.db,"promoCodes",code),promo);
-      adminPromoCodes.unshift({id:code,...promo});
-      if(draft){await copyPromoCode(code).catch(()=>{});return code}
-      adminPromoDraft=freshPromoDraft({reward:d.reward,duration:d.duration,tickets:d.tickets,audience:d.audience,limit:d.limit,percent:d.percent,scope:d.scope});
-      adminPromoFilter="active";adminScheduleRender();
-      await copyPromoCode(code);
-    }catch(err){console.error("Create promo:",err);toast("Création refusée par Firestore")}
-  }
-  function adminDuplicatePromo(code){
-    const p=adminPromoCodes.find(x=>normalizePromoCode(x.code||x.id)===normalizePromoCode(code));if(!p)return;
-    const reward=["tickets","percent"].includes(p.reward)?p.reward:planToTier(p.plan)===3?"pro":"plus";
-    const dur=PROMO_DURATIONS.find(x=>x[2]===Number(p.durationValue)&&x[3]===p.durationUnit)?.[0]||"1m";
-    const max=Number(p.maxUses)||0;
-    adminPromoDraft=freshPromoDraft({reward,duration:dur,tickets:Number(p.tickets)||3,percent:Number(p.percent)||10,scope:p.scope||"all",audience:max===1?"single":max>1?"limit":"all",limit:max||10});
-    adminScheduleRender();$("#adminView")?.scrollTo({top:0,behavior:state.settings.motion?"smooth":"auto"});
-    toast("Réglages copiés · nouveau code prêt à créer");
-  }
   async function adminTogglePromo(code,active){if(!isFounder())return;const key=normalizePromoCode(code),p=adminPromoCodes.find(x=>normalizePromoCode(x.code||x.id)===key);if(!p)return;try{await firebaseServices.updateDoc(firebaseServices.doc(firebaseServices.db,"promoCodes",key),{active:!!active,archived:!active,updatedAt:Date.now()});p.active=!!active;p.archived=!active;adminScheduleRender();toast(active?"Code réactivé":"Code désactivé")}catch(err){console.error(err);toast("Modification refusée")}}
   async function copyText(text){try{await navigator.clipboard.writeText(text)}catch{const ta=document.createElement("textarea");ta.value=text;document.body.appendChild(ta);ta.select();document.execCommand("copy");ta.remove()}}
   async function copyPromoCode(code){if(!code)return;await copyText(code);toast(`Code copié · ${code}`)}
 
   // ---------- Dossiers étudiants / demandeurs d'emploi ----------
   function eligibilityStatusMeta(app){const s=String(app?.status||"pending").toLowerCase();if(s==="approved")return {label:"Validé",cls:"done"};if(s==="rejected")return {label:"Refusé",cls:"rejected"};return {label:"À vérifier",cls:"pending"}}
-  function renderEligibilityAdmin(){
-    const rows=[...adminEligibilityApps].sort((a,b)=>timestampToMs(b.createdAt)-timestampToMs(a.createdAt));
-    if(!rows.length)return `<div class="admin-empty">Aucun dossier reçu.</div>`;
-    return `<div class="adm-list admin-content-enter">${rows.map(app=>{const st=eligibilityStatusMeta(app),student=app.type==="student",docs=Array.isArray(app.documents)?app.documents:[];return `<article class="adm-row adm-elig"><div class="adm-id"><div class="adm-avatar">${esc((app.name||"?").trim().charAt(0).toUpperCase())}</div><div><strong>${esc(app.name||"Candidat")}</strong><span>${esc(app.email||"—")}${app.phone?` · ${esc(app.phone)}`:""}</span><span>${esc(app.address||"")} ${esc(app.postalCode||"")} ${esc(app.city||"")}</span></div></div><div class="adm-cell"><strong>${student?"Étudiant":"Demandeur d’emploi"} · PLUS 6 mois</strong><span>${docs.length?docs.map(d=>esc(d.label||d.key||"Document")).join(" · "):"Justificatifs reçus sur Telegram"}${app.telegramError?" · ⚠️ envoi Telegram à vérifier":""}</span><span>Reçu le ${esc(formatAdminDate(app.createdAt))}</span></div><span class="adm-pill ${st.cls}">${esc(st.label)}</span><div class="adm-actions">${st.cls==="pending"?`<button class="adm-btn primary" type="button" data-eligibility-action="approve" data-eligibility-id="${esc(app.id)}">Valider · 6 mois PLUS</button><button class="adm-btn subtle" type="button" data-eligibility-action="reject" data-eligibility-id="${esc(app.id)}">Refuser</button>`:""}</div></article>`}).join("")}</div>`;
-  }
   async function adminProcessEligibility(id,action){
     if(!isFounder())return;const app=adminEligibilityApps.find(x=>x.id===id);if(!app||eligibilityStatusMeta(app).cls!=="pending")return;
     const approve=action==="approve",now=Date.now(),previous={...app};
@@ -8015,103 +8035,45 @@
     try{await Promise.all([firebaseServices.updateDoc(firebaseServices.doc(firebaseServices.db,"users",user.uid),{tier:2,adminManaged:true,membershipStartedAt:now,membershipExpiresAt:expiresAt,membershipCycle:"fixed",membershipReason:reason,membershipFreeOffer:true,"state.membershipUsage":{month:"",borrowedBooks:[],remainingOverride:null},updatedAt:now}),firebaseServices.updateDoc(firebaseServices.doc(firebaseServices.db,"eligibilityApplications",id),{status:"approved",processedAt:now,processedBy:FOUNDER_EMAIL,accessStartedAt:now,accessExpiresAt:expiresAt,grantedTier:2})]);toast("PLUS offert pendant 6 mois")}catch(err){Object.assign(app,previous);console.error(err);toast("Activation refusée par Firestore");adminScheduleRender()}
   }
 
-  // ---------- Tableau de bord ----------
-  // ---------- Finance, e-mails et marketing (dossier admin/, chargé seulement ici) ----------
-  const ADMIN_STUDIO_TABS=new Set(["finance","tunnel","mails","marketing","lecteurs"]),ADMIN_STUDIO_VERSION="4";
-  // Tunnel de vente : mois terminés dont les vues ne sont pas encore confirmées.
-  const TUNNEL_START="2026-12";
-  const tunnelDoc=key=>adminTunnelDocs.find(d=>d.id===`tunnel-${key}`)||null;
-  function tunnelMonths(){const out=[],[y,m]=TUNNEL_START.split("-").map(Number),now=new Date();for(let d=new Date(y,m-1,1);d<=now;d=new Date(d.getFullYear(),d.getMonth()+1,1))out.push(financeMonthKey(d.getTime()));return out.length?out:[financeMonthKey(Date.now())]}
-  function tunnelPending(){const now=financeMonthKey(Date.now());return tunnelMonths().filter(k=>k<now&&!tunnelDoc(k)?.validatedAt)}
-  function updateTunnelBadge(){const b=$("#adminTunnelBadge"),n=adminLoading?0:tunnelPending().length;if(b){b.textContent=n?String(n):"";b.hidden=!n}}
+  // ---------- Tableau de bord (dossier admin/, chargé seulement ici) ----------
+  const ADMIN_VERSION="5";
   let adminStudio=null,adminStudioLoading=null;
+  async function saveAdminDoc(id,data){
+    const doc={...(adminDocs.find(d=>d.id===id)||{}),...data,id,updatedAt:Date.now()};
+    await firebaseServices.setDoc(firebaseServices.doc(firebaseServices.db,"financeStatements",id),doc);
+    adminDocs=[...adminDocs.filter(d=>d.id!==id),doc];return doc;
+  }
+  async function deleteAdminDoc(id){await firebaseServices.deleteDoc(firebaseServices.doc(firebaseServices.db,"financeStatements",id));adminDocs=adminDocs.filter(d=>d.id!==id)}
+  function adminOrders(){return adminUsers.flatMap(u=>ordersOf(u).map(o=>({...o,uid:u.uid,email:u.email||"",client:o.shipping?.name||u.state?.profile?.name||u.name||u.email||""})))}
+  async function adminUpdateOrder(uid,id,patch){
+    if(!isFounder())return false;
+    try{const next=await updateOrder(uid,id,patch),user=adminUsers.find(u=>u.uid===uid);if(user)user.shopOrders=next;rebuildAdminSales();adminScheduleRender();return true}
+    catch(err){console.error("Commande:",err);toast("Pas enregistré. Vérifie ta connexion puis réessaie.");return false}
+  }
   function loadAdminStudio(){
     return adminStudioLoading||(adminStudioLoading=(async()=>{
-      const css=document.createElement("link");css.rel="stylesheet";css.href=`admin/admin.css?v=${ADMIN_STUDIO_VERSION}`;document.head.appendChild(css);
-      const [mod]=await Promise.all([import(`./admin/studio.js?v=${ADMIN_STUDIO_VERSION}`),new Promise(r=>{css.onload=css.onerror=r})]);
-      return adminStudio=mod.createStudio({
-        fb:()=>firebaseServices,users:()=>adminUsers,payments:()=>adminPayments,promos:()=>adminPromoCodes,
-        isFounderDoc:adminIsFounderDoc,membership:adminMembership,ownedCount:adminOwnedCount,percent:(id,p)=>progressPercent(p),ms:timestampToMs,
+      const css=document.createElement("link");css.rel="stylesheet";css.href=`admin/admin.css?v=${ADMIN_VERSION}`;document.head.appendChild(css);
+      const [mod]=await Promise.all([import(`./admin/cadre.js?v=${ADMIN_VERSION}`),new Promise(r=>{css.onload=css.onerror=r})]);
+      return adminStudio=mod.createAdmin({
+        fb:()=>firebaseServices,users:()=>adminUsers,payments:()=>adminPayments,promos:()=>adminPromoCodes,orders:adminOrders,updateOrder:adminUpdateOrder,
+        dossiers:()=>adminEligibilityApps,dossierPending:a=>eligibilityStatusMeta(a).cls==="pending",
+        statements:()=>adminStatements,currentStatement:()=>buildStatementSnapshot(financeMonthKey(Date.now())),monthLabel:financeMonthLabel,
+        doc:id=>adminDocs.find(d=>d.id===id)||null,docs:()=>adminDocs,saveDoc:saveAdminDoc,deleteDoc:deleteAdminDoc,
+        loading:()=>adminLoading,denied:()=>adminDenied,reload:loadAdminData,close:closeAdminView,
+        isFounderDoc:adminIsFounderDoc,membership:adminMembership,isLife,sourceLabel:adminSourceLabel,planName,tickets:adminTickets,ownedCount:adminOwnedCount,percent:(id,p)=>progressPercent(p),ms:timestampToMs,
         validated:financeValidated,payDate:financePaymentDate,saleName:financeTransactionType,parseMoney,buildPdf:buildFinancePdf,
         rate:FINANCE_FIXED_RATE,business:FOUNDER_BUSINESS,financeConfig:()=>adminFinanceConfig,
         saveFinanceConfig:patch=>{adminFinanceConfig={...adminFinanceConfig,...patch};void saveFinanceConfig()},
-        BOOKS,OFFERS,BUNDLES:SHOP_BUNDLES,AUDIO:AUDIO_BOOKS,best:BEST_SELLER_BOOK_IDS,isFree:isFreeBook,offerFor:promoOfferFor,weekly:weeklyPromos,
-        promoActive:p=>adminPromoStatus(p).cls==="active",promoLabel:promoRewardLabel,createPromo:adminCreatePromo,
+        BOOKS,OFFERS,PRICES:PACK_PRICES,BUNDLES:SHOP_BUNDLES,AUDIO:AUDIO_BOOKS,best:BEST_SELLER_BOOK_IDS,isFree:isFreeBook,offerFor:promoOfferFor,weekly:weeklyPromos,
+        promoActive:p=>adminPromoStatus(p).cls==="active",promoLabel:promoRewardLabel,promoAudience:promoAudienceLabel,togglePromo:adminTogglePromo,
+        saisons:SAISONS,previewSeason:openSeasonPreview,shippingText,parcelUrl,etaText,parisClock,nextWorkday,isWorkday,
         esc,money,euro:formatEuro,norm:normalizeSearch,toast,copy:copyText,
         date:ms=>formatAdminDate(ms,false),dateTime:ms=>formatAdminDate(ms,true),
-        telegram:{token:TELEGRAM_BOT_TOKEN,chat:TELEGRAM_CHAT_ID},
-        tunnelDoc,tunnelMonths,tunnelPending,saveTunnelDoc,
-        openTab:tab=>{adminTab=tab;adminScheduleRender();$("#adminView").scrollTo({top:0})}
-      });
+        telegram:{token:TELEGRAM_BOT_TOKEN,chat:TELEGRAM_CHAT_ID}
+      },$("#adminContent"));
     })().catch(err=>{adminStudioLoading=null;throw err}));
   }
-  async function saveTunnelDoc(id,data){
-    const i=adminTunnelDocs.findIndex(d=>d.id===id),doc={...(adminTunnelDocs[i]||{}),...data,id,updatedAt:Date.now()};
-    await firebaseServices.setDoc(firebaseServices.doc(firebaseServices.db,"financeStatements",id),doc);
-    const j=adminTunnelDocs.findIndex(d=>d.id===id);if(j<0)adminTunnelDocs.push(doc);else adminTunnelDocs[j]=doc;updateTunnelBadge();return doc;
-  }
-  async function downloadTunnelStatement(key){
-    try{await loadAdminStudio();adminStudio.tabs.tunnel.pdf(key)}catch(err){console.error(err);toast("Relevé indisponible pour le moment")}
-  }
-  function showAdminStudio(tab,content){
-    if(adminStudio)return adminStudio.show(tab,content);
-    content.innerHTML=`<div class="admin-empty">Chargement…</div>`;
-    loadAdminStudio().then(()=>{if(adminTab===tab)adminStudio.show(tab,content)}).catch(err=>{console.error("Administration:",err);if(adminTab===tab)content.innerHTML=`<div class="admin-empty">Cette page n’a pas pu se charger. Vérifie ta connexion, puis clique sur Actualiser.</div>`});
-  }
-
-  function adminStat(value,label){return `<div class="admin-stat"><strong>${value}</strong><span>${esc(label)}</span></div>`}
-  function renderAdminDashboard(){
-    const stats=$("#adminStats"),content=$("#adminContent");if(!stats||!content)return;
-    const activeUsers=adminUsers.filter(u=>!u.archived);
-    const monthStart=financePeriodBounds("month").start,monthSales=adminPayments.filter(p=>timestampToMs(p.paidAt)>=monthStart),monthCa=monthSales.reduce((s,p)=>s+(Number(p.amountCents)||0)/100,0),totalCa=adminPayments.reduce((s,p)=>s+(Number(p.amountCents)||0)/100,0);
-    const visiblePromos=adminPromoCodes.filter(p=>!p.pendingPayment);
-    stats.innerHTML=ADMIN_STUDIO_TABS.has(adminTab)?""
-      :adminTab==="drive"
-        ?adminStat(adminStatements.length,"Relevés archivés")+adminStat(money(adminStatements.reduce((s,x)=>s+Number(x.totals?.ca||0),0)),"CA clôturé")+adminStat(adminStatements[0]?money(adminStatements[0].totals?.ca||0):"—","Dernier mois")+adminStat("PDF","Téléchargement direct")
-      :adminTab==="promos"
-        ?adminStat(visiblePromos.filter(p=>adminPromoStatus(p).cls==="active").length,"Codes actifs")+adminStat(visiblePromos.reduce((s,p)=>s+(Number(p.usedCount)||0),0),"Utilisations")+adminStat(visiblePromos.filter(p=>p.gift).length,"Cartes cadeaux vendues")+adminStat(visiblePromos.length,"Codes créés")
-      :adminTab==="eligibility"
-        ?adminStat(adminEligibilityApps.filter(a=>eligibilityStatusMeta(a).cls==="pending").length,"À vérifier")+adminStat(adminEligibilityApps.filter(a=>a.status==="approved").length,"Validés")+adminStat(adminEligibilityApps.filter(a=>a.status==="rejected").length,"Refusés")+adminStat(adminEligibilityApps.length,"Dossiers reçus")
-      :adminTab==="sales"
-        ?adminStat(money(monthCa),"CA ce mois")+adminStat(monthSales.length,"Ventes ce mois")+adminStat(money(monthSales.length?monthCa/monthSales.length:0),"Panier moyen")+adminStat(money(totalCa),"CA depuis le début")
-      :adminStat(activeUsers.length,"Comptes")+adminStat(activeUsers.filter(u=>!adminIsFounderDoc(u)&&adminEffectiveTier(u)===2).length,"PLUS actifs")+adminStat(activeUsers.filter(u=>!adminIsFounderDoc(u)&&adminEffectiveTier(u)===3).length,"PRO actifs")+adminStat(money(monthCa),"Ventes ce mois");
-    $$('[data-admin-tab]').forEach(btn=>btn.classList.toggle("active",btn.dataset.adminTab===adminTab));
-    const pendingDossiers=adminEligibilityApps.filter(a=>eligibilityStatusMeta(a).cls==="pending").length;
-    const toShip=adminPayments.filter(p=>["reader","paper"].includes(p.kind)&&p.order?.status!=="shipped").length,shipBadge=$("#adminShipBadge");if(shipBadge){shipBadge.textContent=toShip?String(toShip):"";shipBadge.hidden=!toShip}
-    updateTunnelBadge();
-    const badge=$("#adminEligibilityBadge");if(badge){badge.textContent=pendingDossiers?String(pendingDossiers):"";badge.hidden=!pendingDossiers}
-    $("#adminSearchInput").style.display=["clients","sales"].includes(adminTab)?"block":"none";
-    $("#adminSearchInput").placeholder=adminTab==="sales"?"Rechercher une vente (client, livre, référence)":"Rechercher un compte (nom, e-mail, formule)";
-    stats.hidden=ADMIN_STUDIO_TABS.has(adminTab);
-    if(adminLoading&&!adminUsers.length){adminStudio?.leave();content.innerHTML=`<div class="admin-empty">Chargement…</div>`;return}
-    if(ADMIN_STUDIO_TABS.has(adminTab)){showAdminStudio(adminTab,content);return}
-    adminStudio?.leave();
-    const q=normalizeSearch(adminSearchTerm);
-    if(adminTab==="drive"){content.innerHTML=renderDriveDashboard();return}
-    if(adminTab==="promos"){content.innerHTML=renderPromoAdmin();return}
-    if(adminTab==="eligibility"){content.innerHTML=renderEligibilityAdmin();return}
-    if(adminTab==="archives"){
-      const users=adminUsers.filter(u=>u.archived);
-      content.innerHTML=`<div class="adm-list admin-content-enter">${users.length?users.map(u=>`<article class="adm-row adm-archive"><div class="adm-id"><div class="adm-avatar">${esc((u.state?.profile?.name||u.email||"?").trim().charAt(0).toUpperCase())}</div><div><strong>${esc(u.state?.profile?.name||u.email||"Compte")}</strong><span>${esc(u.email||"—")}</span></div></div><div class="adm-actions"><button class="adm-btn" type="button" data-admin-restore-user="${esc(u.uid)}">Restaurer</button></div></article>`).join(""):`<div class="admin-empty">Aucun compte archivé.</div>`}</div>`;return;
-    }
-    if(adminTab==="sales"){
-      const rows=adminPayments.filter(p=>!q||normalizeSearch(`${p.email||""} ${p.name||""} ${p.label||""} ${p.bookTitle||""} ${p.amount||""} ${p.transactionCode||""} ${p.giftCode||""}`).includes(q));
-      content.innerHTML=rows.length?`<div class="adm-list admin-content-enter">${rows.map(p=>{const st=adminPaymentStatus(p);return `<article class="adm-row adm-sale"><div class="adm-sale-date"><strong>${esc(formatAdminDate(p.paidAt,false))}</strong><span>${esc(new Intl.DateTimeFormat("fr-FR",{hour:"2-digit",minute:"2-digit"}).format(new Date(timestampToMs(p.paidAt)||Date.now())))}</span></div><div class="adm-cell"><strong>${esc(financeTransactionType(p))}</strong><span>${esc(p.name||"Lecteur")} · ${esc(p.email||"—")}</span>${p.giftCode?`<span>Code offert · <b class="mono">${esc(p.giftCode)}</b></span>`:""}${p.bookTitles?.length&&!["book","reader","paper"].includes(p.kind)?`<span>${esc(p.bookTitles.join(" · "))}</span>`:""}${["reader","paper"].includes(p.kind)?`<span class="adm-ship">📦 ${esc(shippingText(p.shipping||p.order?.shipping))}${(p.shipping||p.order?.shipping)?.phone?` · ${esc((p.shipping||p.order?.shipping).phone)}`:""}</span>`:""}${p.kind==="pass"&&p.shipping?`<span class="adm-ship">💳 ${esc(shippingText(p.shipping))}</span>`:p.kind==="pass"&&p.cardSkip?`<span>Sans carte de membre</span>`:""}</div><div class="adm-cell right"><strong class="adm-amount">${esc(p.amount||"—")}</strong><span class="mono">${esc(p.transactionCode||p.ref||"")}</span></div>${["reader","paper"].includes(p.kind)?(p.order?.status==="shipped"?`<span class="adm-pill done">Expédiée</span>`:`<button class="adm-btn primary" type="button" data-admin-ship="${esc(p.uid)}" data-order-id="${esc(p.id)}">Marquer expédiée</button>`):`<span class="adm-pill ${st.cls}">${esc(st.label)}</span>`}</article>`}).join("")}</div>`:`<div class="admin-empty">${q?"Aucune vente ne correspond à cette recherche.":"Aucune vente pour l’instant. Chaque paiement par carte apparaît ici automatiquement."}</div>`;
-      return;
-    }
-    const rows=activeUsers.filter(u=>!q||normalizeSearch(`${u.state?.profile?.name||u.name||""} ${u.email||""} ${adminPlanLabel(u)}`).includes(q));
-    content.innerHTML=rows.length?`<div class="adm-list admin-content-enter">${rows.map(u=>{
-      const founder=adminIsFounderDoc(u),name=u.state?.profile?.name||u.name||u.email?.split("@")[0]||"Compte",m=adminMembership(u),t=adminTickets(u),owned=adminOwnedCount(u),plan=founder?"admin":m.plan;
-      const planLine=founder?"Accès total":m.tier>1?`${isLife(m)?"à vie":m.expiresAt?`jusqu’au ${esc(formatAdminDate(m.expiresAt,false))}`:"sans échéance"} · ${esc(adminSourceLabel(m))}`:(m.ended?`${planName(m.ended.tier)} terminé le ${esc(formatAdminDate(m.ended.at,false))}`:"formule gratuite");
-      return `<article class="adm-row adm-client">
-        <div class="adm-id"><div class="adm-avatar">${esc(name.trim().charAt(0).toUpperCase()||"?")}</div><div><strong>${esc(name)}</strong><span>${esc(u.email||"E-mail non renseigné")}</span><span>Actif le ${esc(formatAdminDate(u.updatedAt,false))}</span></div></div>
-        <div class="adm-cell"><span class="adm-plan plan-${esc(plan)}">${esc(founder?"ADMIN":planName(m.tier))}</span><span>${planLine}</span></div>
-        <div class="adm-cell">${t?`<div class="adm-stepper"><button type="button" data-admin-ticket="-1" data-admin-uid="${esc(u.uid)}" aria-label="Retirer un ticket">−</button><strong>${t.total}</strong><button type="button" data-admin-ticket="1" data-admin-uid="${esc(u.uid)}" aria-label="Offrir un ticket">+</button></div><span>ticket${t.total>1?"s":""}${t.bonus?` · dont ${t.bonus} offert${t.bonus>1?"s":""}`:""}</span>`:`<strong>∞</strong><span>tickets</span>`}</div>
-        <div class="adm-cell"><strong>${founder?BOOKS.length:owned}</strong><span>livre${owned>1||founder?"s":""} possédé${owned>1||founder?"s":""}</span></div>
-        <div class="adm-actions">${founder?"":`<button class="adm-btn primary" type="button" data-admin-access="${esc(u.uid)}">Modifier l’accès</button><button class="adm-btn subtle" type="button" data-admin-archive-user="${esc(u.uid)}">Archiver</button>`}</div>
-      </article>`;
-    }).join("")}</div>`:`<div class="admin-empty">Aucun compte ne correspond à cette recherche.</div>`;
-  }
+  function renderAdminDashboard(){if($("#adminView").classList.contains("open"))adminStudio?.refresh()}
 
   function addMonthsExact(ms,months){const d=new Date(ms);const day=d.getDate();d.setDate(1);d.setMonth(d.getMonth()+months);const last=new Date(d.getFullYear(),d.getMonth()+1,0).getDate();d.setDate(Math.min(day,last));return d.getTime()}
 
@@ -8167,51 +8129,29 @@
     try{await firebaseServices.updateDoc(firebaseServices.doc(firebaseServices.db,"users",uid),update);toast(delta>0?"Ticket offert":"Ticket retiré")}
     catch(err){console.error(err);toast("Modification refusée par Firestore")}
   }
-  async function adminMarkShipped(uid,orderId){
-    if(!isFounder())return;const user=adminUsers.find(u=>u.uid===uid);if(!user)return;
-    if(!confirm("Confirmer que la liseuse a bien été expédiée ?"))return;
-    const now=Date.now(),orders=(Array.isArray(user.shopOrders)?user.shopOrders:[]).map(o=>String(o.id)===String(orderId)?{...o,status:"shipped",shippedAt:now}:o);
-    try{await firebaseServices.updateDoc(firebaseServices.doc(firebaseServices.db,"users",uid),{shopOrders:orders,updatedAt:now});user.shopOrders=orders;rebuildAdminSales();adminScheduleRender();toast("Commande marquée expédiée")}
-    catch(err){console.error(err);toast("Modification refusée par Firestore")}
-  }
   async function adminArchive(kind,id,archived){
     if(!isFounder()||kind!=="user")return;const item=adminUsers.find(x=>x.uid===id);if(!item)return;if(adminIsFounderDoc(item))return toast("Le compte administrateur ne peut pas être archivé");const prev=!!item.archived;item.archived=archived;adminScheduleRender();
     try{await firebaseServices.updateDoc(firebaseServices.doc(firebaseServices.db,"users",id),{archived,archivedAt:archived?Date.now():null,archivedBy:FOUNDER_EMAIL,updatedAt:Date.now()});toast(archived?"Compte archivé":"Compte restauré")}catch(err){item.archived=prev;console.error(err);toast("Archivage refusé par Firestore");adminScheduleRender()}
   }
-  function handleAdminContentInput(e){
-    const t=e.target;if(!adminPromoDraft)return;
-    if(t.id==="promoDraftCode"){const v=normalizePromoCode(t.value);if(v!==t.value)t.value=v;adminPromoDraft.code=v;return}
-    if(t.id==="promoDraftLimit"){adminPromoDraft.limit=Math.max(1,Math.floor(Number(t.value)||1));updatePromoSummary();return}
-    if(t.id==="promoDraftUntil"){adminPromoDraft.validUntil=t.value||"";updatePromoSummary()}
-  }
-  function updatePromoSummary(){const el=$("#promoDraftSummary");if(!el||!adminPromoDraft)return;const p=promoFromDraft(adminPromoDraft);el.innerHTML=`<span>Résumé</span><strong>${esc(promoRewardLabel(p))}</strong> · ${esc(promoAudienceLabel(p))}${p.validUntil?` · jusqu’au ${esc(formatAdminDate(p.validUntil,false))}`:""}`}
   async function handleAdminContentClick(e){
     const t=e.target.closest("button");if(!t)return;
     if(t.dataset.adminAccess)return openAdminAccessModal(t.dataset.adminAccess);
-    if(t.dataset.adminShip)return adminMarkShipped(t.dataset.adminShip,t.dataset.orderId);
     if(t.dataset.adminTicket)return adminAdjustTickets(t.dataset.adminUid,Number(t.dataset.adminTicket));
     if(t.dataset.eligibilityAction&&t.dataset.eligibilityId)return adminProcessEligibility(t.dataset.eligibilityId,t.dataset.eligibilityAction);
     if(t.dataset.adminArchiveUser)return adminArchive("user",t.dataset.adminArchiveUser,true);
     if(t.dataset.adminRestoreUser)return adminArchive("user",t.dataset.adminRestoreUser,false);
-    if(t.dataset.promoSet){
-      const d=adminPromoDraft||(adminPromoDraft=freshPromoDraft()),key=t.dataset.promoSet,v=t.dataset.value;
-      if(key==="tickets"||key==="percent")d[key]=Number(v);else d[key]=v;
-      if(key==="reward"){if(/^(PLUS|PRO|TICKETS|PROMET)-[A-Z0-9]{8}$/.test(d.code))d.code=promoRandom(promoPrefix(v))}
-      return adminScheduleRender();
-    }
-    if(t.dataset.promoShortcut!=null){const s=PROMO_SHORTCUTS[Number(t.dataset.promoShortcut)];if(s){adminPromoDraft=freshPromoDraft(s.draft);adminScheduleRender()}return}
-    if(t.hasAttribute("data-promo-regenerate")){const d=adminPromoDraft||(adminPromoDraft=freshPromoDraft());d.code=promoRandom(promoPrefix(d.reward));return adminScheduleRender()}
-    if(t.hasAttribute("data-promo-create"))return adminCreatePromo();
-    if(t.dataset.promoFilter){adminPromoFilter=t.dataset.promoFilter;return adminScheduleRender()}
-    if(t.dataset.promoDuplicate)return adminDuplicatePromo(t.dataset.promoDuplicate);
     if(t.dataset.promoCopy)return copyPromoCode(t.dataset.promoCopy);
     if(t.dataset.promoToggle)return adminTogglePromo(t.dataset.promoToggle,t.dataset.promoActive==="1");
     if(t.dataset.driveMonth)return downloadDriveStatement(t.dataset.driveMonth,false);
-    if(t.dataset.driveTunnel)return void downloadTunnelStatement(t.dataset.driveTunnel);
     if(t.dataset.driveCurrent)return downloadDriveStatement(t.dataset.driveCurrent,true);
   }
-  function openAdminView(){if(!isFounder()){toast("Accès administrateur refusé");return}adminTab="clients";adminSearchTerm="";$("#adminSearchInput").value="";$("#adminView").classList.add("open");$("#adminView").setAttribute("aria-hidden","false");document.body.style.overflow="hidden";loadAdminData();bindAdminRealtime()}
-  function closeAdminView(){const view=$("#adminView");if(!view)return;closeAdminAccessModal();stopAdminRealtime();view.classList.remove("open");view.setAttribute("aria-hidden","true");document.body.style.overflow=$("#detailView")?.classList.contains("visible")||$("#readerView")?.classList.contains("visible")||$("#audioView")?.classList.contains("visible")?"hidden":""}
+  function openAdminView(){
+    if(!isFounder()){toast("Accès administrateur refusé");return}
+    $("#adminView").classList.add("open");$("#adminView").setAttribute("aria-hidden","false");document.body.style.overflow="hidden";
+    void loadAdminData();bindAdminRealtime();
+    loadAdminStudio().then(()=>adminStudio.open()).catch(err=>{console.error("Administration:",err);$("#adminContent").innerHTML=`<div class="admin-empty">L’administration n’a pas pu se charger. Vérifie ta connexion, puis rouvre-la.</div>`});
+  }
+  function closeAdminView(){const view=$("#adminView");if(!view)return;closeAdminAccessModal();stopAdminRealtime();adminStudio?.leave();view.classList.remove("open");view.setAttribute("aria-hidden","true");document.body.style.overflow=$("#detailView")?.classList.contains("visible")||$("#readerView")?.classList.contains("visible")||$("#audioView")?.classList.contains("visible")?"hidden":""}
 
   function profileDrawer(){
     if(firebaseAuthReady && !firebaseUser){
@@ -8496,6 +8436,7 @@
       $("#memberCardBtn")?.addEventListener("click",()=>{closeDrawer();openMemberCardPopup()});
       $("#adminPanelBtn")?.addEventListener("click",()=>{closeDrawer();openAdminView()});
       $("#profileLibraryBtn")?.addEventListener("click",()=>openCollectionPage("library"));
+      $("[data-open-orders]")?.addEventListener("click",()=>{closeDrawer();openOrdersView()});
       $$("[data-delivery-book]").forEach(btn=>btn.addEventListener("click",()=>{const book=bookById(btn.dataset.deliveryBook);if(book)downloadBookFile(book)}));
       $$("[data-delivery-dismiss]").forEach(btn=>btn.addEventListener("click",()=>{const key=String(btn.dataset.deliveryDismiss||"");if(!key)return;const set=new Set((state.dismissedDeliveryIds||[]).map(String));set.add(key);state.dismissedDeliveryIds=[...set];saveState();renderOpenDrawer()}));
       if(profileEditing){
@@ -8653,11 +8594,11 @@
   $("#authGithubBtn").addEventListener("click",signInGithub);
   $("#authForm").addEventListener("submit",submitEmailAuth);
 
-  $("#adminBackBtn").addEventListener("click",closeAdminView);
-  $("#adminRefreshBtn").addEventListener("click",loadAdminData);
-  $$("[data-admin-tab]").forEach(btn=>btn.addEventListener("click",()=>{adminTab=btn.dataset.adminTab;adminSearchTerm="";$("#adminSearchInput").value="";adminScheduleRender()}));
-  $("#adminSearchInput").addEventListener("input",e=>{adminSearchTerm=e.target.value;adminScheduleRender()});
-  $("#adminContent").addEventListener("click",handleAdminContentClick);
+  $("#adminView").addEventListener("click",handleAdminContentClick);
+  $("#pricingApercuFermer").addEventListener("click",closePricingView);
+  $("#pricingFete").addEventListener("click",e=>{if(e.target.closest("[data-season-gift]"))openGiftView("plus",true)});
+  $("#ordersBack").addEventListener("click",closeOrdersView);
+  $("#ordersBody").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;if(b.dataset.orderReceived)void confirmReceived(b.dataset.orderReceived,b);else if(b.hasAttribute("data-orders-browse")){closeOrdersView();setLibraryView("all")}});
   $("#adminAccessClose").addEventListener("click",closeAdminAccessModal);
   $("#adminAccessCancel").addEventListener("click",closeAdminAccessModal);
   $("#adminAccessOverlay").addEventListener("click",e=>{if(e.target===$("#adminAccessOverlay"))closeAdminAccessModal()});
@@ -8665,8 +8606,6 @@
   $$("[data-access-duration]").forEach(btn=>btn.addEventListener("click",()=>{if(!adminAccessContext)return;adminAccessContext.duration=btn.dataset.accessDuration;adminAccessContext.customEnd=null;$("#adminAccessDate").value="";renderAdminAccessModal()}));
   $("#adminAccessDate").addEventListener("change",e=>{if(!adminAccessContext)return;const ms=Date.parse(`${e.target.value}T23:59:59`);if(!Number.isFinite(ms)||ms<=Date.now()){adminAccessContext.customEnd=null;if(e.target.value)toast("La date doit être dans le futur")}else adminAccessContext.customEnd=ms;renderAdminAccessModal()});
   $("#adminAccessFree").addEventListener("click",()=>adminAccessContext&&adminSetFree(adminAccessContext.uid));
-  $("#adminContent").addEventListener("input",handleAdminContentInput);
-  $("#adminContent").addEventListener("change",handleAdminContentInput);
   $("#adminAccessConfirm").addEventListener("click",confirmAdminAccess);
 
   $("#pricingBack").addEventListener("click",closePricingView);
@@ -8750,6 +8689,7 @@
       if($("#prometAdOverlay").classList.contains("open")){if(adCloseEnabled)closePrometAd(false);return}
       if(document.getElementById("installGuide"))return closeInstallGuide();
       if($("#adminAccessOverlay").classList.contains("open"))return closeAdminAccessModal();
+      if(seasonPreview)return closePricingView();
       if($("#adminView").classList.contains("open"))return closeAdminView();
       if($("#checkoutOverlay").classList.contains("open"))return closeCheckout();
       if($("#unlockOverlay").classList.contains("open"))return closeUnlockSheet();
@@ -8757,6 +8697,7 @@
       if($("#giftView").classList.contains("open"))return closeGiftView(true);
       if($("#eligibilityView").classList.contains("open"))return closeEligibilityView(true);
       if($("#pricingView").classList.contains("open"))return closePricingView();
+      if($("#ordersView").classList.contains("open"))return closeOrdersView();
       if($("#memberOverlay").classList.contains("open"))return closeMemberCardPopup();
       if($("#audioView").classList.contains("visible"))return closeAudioReader(true);
       if($("#authView").classList.contains("open"))return closeAuthView(true);
