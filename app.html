@@ -2548,7 +2548,7 @@
     /* Paiement d'une formule : même tableau, bords nets. */
     .ck .bt{clip-path:none}
     .ck-art .pa:not(.pa-gift){background:#13225c url("assets/app/nuit-haut.webp") 60% 20%/cover;color:#fff}
-    .ck-art .pa-pro:not(.pa-gift){background-image:url("assets/app/nuit-large.webp");background-position:88% 0}
+    .ck-art .pa-pro:not(.pa-gift){background:#16294f url("assets/app/paiement-pro-haut.webp") 50% 30%/cover}
     .ck-art .pa:not(.pa-gift)::before{background:linear-gradient(180deg,rgba(6,11,38,.3),rgba(6,11,38,.08) 40%,rgba(6,11,38,.78))}
     .ck-art .pa:not(.pa-gift) .pa-word{font-family:inherit;font-weight:720;font-size:min(27cqw,60cqh);line-height:1;letter-spacing:-.05em}
 
@@ -2568,6 +2568,9 @@
     .ck-art{position:relative;min-height:404px;overflow:hidden;background:#050505;color:#fff}
     .ck-cover{position:absolute;inset:0;display:grid;place-items:center;background:#0a0a0a}
     .ck-cover>img.ck-back{position:absolute;inset:-24px;width:calc(100% + 48px);height:calc(100% + 48px);object-fit:cover;opacity:.34;filter:blur(14px) grayscale(1)}
+    .ck-num{background:#4d7a68 url("assets/app/paiement-numerique-haut.webp") center/cover}
+    .ck-bro{background:#c98a2b url("assets/app/paiement-broche-haut.webp") center/cover}
+    .ck-num>img.ck-front,.ck-bro>img.ck-front{box-shadow:0 2px 8px rgba(0,0,0,.45),0 24px 54px rgba(0,0,0,.72)}
     .ck-cover>img.ck-front{position:relative;width:70%;aspect-ratio:2/3;object-fit:cover;box-shadow:0 22px 46px rgba(0,0,0,.6)}
     .ck-pile{position:relative;width:74%;aspect-ratio:.74}
     .ck-pile img{position:absolute;width:64%;aspect-ratio:2/3;object-fit:cover;box-shadow:0 14px 30px rgba(0,0,0,.6)}
@@ -2683,6 +2686,10 @@
       .ck-main{position:static;overflow:visible;padding:22px 20px max(24px,env(safe-area-inset-bottom))}
       .ck-x{right:0;top:0;width:46px;height:46px;background:#000;color:#fff}
       .ck-cover>img.ck-front{width:auto;height:112px}
+      .ck-art .pa-pro:not(.pa-gift){background-image:url("assets/app/paiement-pro-bande.webp")}
+      .ck-art .pa-pro:not(.pa-gift)::before{background:linear-gradient(90deg,rgba(6,11,38,.74),rgba(6,11,38,.5) 42%,rgba(6,11,38,0) 74%),linear-gradient(180deg,rgba(6,11,38,0) 50%,rgba(6,11,38,.6))}
+      .ck-num{background-image:url("assets/app/paiement-numerique-bande.webp")}
+      .ck-bro{background-image:url("assets/app/paiement-broche-bande.webp")}
       .ck-pile{width:128px;aspect-ratio:1.1}
       .ck-pile img{width:68px}
       .ck-pile img:nth-child(1){right:0;top:4px}.ck-pile img:nth-child(2){left:30px;top:8px}.ck-pile img:nth-child(3){left:0;top:12px}
@@ -6681,7 +6688,7 @@
       :o.kind==="redeem"?passArt(o.plan||"plus","",{to:o.giftTo||"",from:o.giftFrom||""})
       :o.kind==="reader"?`<span class="ck-cover">${readerDeviceMarkup("small")}</span>`
       :o.kind==="bundle"?`<span class="ck-cover"><img class="ck-back" src="${coverSrc(books[0])}" alt=""><span class="ck-pile">${books.slice(0,3).reverse().map(b=>`<img src="${coverSrc(b)}" alt="">`).join("")}</span></span>`
-      :o.book?`<span class="ck-cover"><img class="ck-back" src="${coverSrc(o.book)}" alt=""><img class="ck-front" src="${coverSrc(o.book)}" alt=""></span>`:"";
+      :o.book?`<span class="ck-cover ${o.kind==="paper"?"ck-bro":"ck-num"}"><img class="ck-front" src="${coverSrc(o.book)}" alt=""></span>`:"";
   }
 
   function fillCheckout(offer,book){
