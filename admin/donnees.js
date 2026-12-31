@@ -2,7 +2,7 @@
 import {JOUR,cle,depuis,plus,jour0,ecart} from "./outils.js";
 const DEBUT="2026-12"; // premier mois où les visites ont été comptées
 const VIDE={visites:0,visiteurs:0,app:0,compte:0,paiement:0};
-export const TYPES=[["pass2","PLUS"],["pass3","PRO"],["book","Livres numériques"],["paper","Livres brochés"],["bundle","Packs de livres"],["gift","Cartes cadeaux"],["reader","Liseuses"],["other","Autres"]];
+export const TYPES=[["pass2","PLUS"],["pass3","PRO"],["book","Livres numériques"],["paper","Livres brochés"],["bundle","Packs de livres"],["gift","Cartes cadeaux"],["bust","Bustes"],["box","Packs avec buste"],["other","Autres"]];
 export class Donnees{
   constructor(ctx){this.ctx=ctx;this.mois=new Map();this.cours=new Map();this.refuse=false}
   // ---------- Visites ----------

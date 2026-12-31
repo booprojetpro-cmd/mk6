@@ -4,7 +4,7 @@ import {graphe} from "./graphe.js";
 import {nb,maj} from "./outils.js";
 const DAY=86400000;
 const PERIODS=[["today","Aujourd’hui"],["7d","7 jours"],["month","Ce mois"],["last","Mois dernier"],["year","Cette année"],["all","Depuis le début"]];
-const KINDS=[["pass2","PLUS"],["pass3","PRO"],["book","Livres"],["bundle","Packs de livres"],["gift","Cartes cadeaux"],["reader","Liseuses"],["paper","Livres brochés"],["other","Autres"]];
+const KINDS=[["pass2","PLUS"],["pass3","PRO"],["book","Livres"],["bundle","Packs de livres"],["gift","Cartes cadeaux"],["bust","Bustes"],["box","Packs avec buste"],["paper","Livres brochés"],["other","Autres"]];
 const d0=ms=>{const d=new Date(ms);d.setHours(0,0,0,0);return d};
 const fr=(d,o)=>new Intl.DateTimeFormat("fr-FR",o).format(d);
 const pct=v=>`${v>0?"+":v<0?"−":""}${Math.abs(Math.round(v*100))} %`;
