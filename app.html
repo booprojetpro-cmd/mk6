@@ -2424,6 +2424,7 @@
     .feature-banner .feature-banner-video{z-index:0}
     .feature-banner.has-started .feature-banner-poster{z-index:0}
     .feature-banner.has-started .feature-banner-video{z-index:1}
+    @media (max-width:900px){.feature-banner-friends .feature-banner-video{object-fit:contain}}
 
     /* Carte d'une formule (boutique, paiement, cadeau) */
     .pa{position:relative;display:block;width:100%;height:100%;container-type:size;overflow:hidden;background:#050505 url("assets/carte-plus.jpg") center bottom/cover;color:#fff;text-align:left}
@@ -3768,7 +3769,7 @@
   const FEATURE_BANNERS = [
     {bookId:32,image:"assets/ba-geminos-v2.jpg",video:"anti.mp4",className:"feature-banner-geminos",audioGain:1.35,endMode:"quote",endQuote:"La technologie n’avance pas. Elle disparaît, puis revient.",sourceTitle:"BAM, BÂTISSEURS DE L’ANCIEN MONDE",sourceUrl:"https://youtu.be/EHs6Gj7Cxzg?si=Dyis-quvAwb5OYvU"},
     {bookId:2,image:"assets/ba-guerre-v2.jpg",video:"artdela.mp4",className:"feature-banner-art",endMode:"poster"},
-    {bookId:41,image:"assets/ba-amis-v2.jpg",video:"1.mp4",className:"feature-banner-friends",endMode:"poster"}
+    {bookId:41,image:"assets/ba-amis-v2.jpg",video:"amis-v2.mp4",className:"feature-banner-friends",endMode:"poster"}
   ];
   const TIMELINE_EVENTS = [
     {sort:-776,year:"776 av. J.-C.",label:"Premiers Jeux olympiques"},
@@ -5961,7 +5962,7 @@
 
   const PROMET_AD_CREATIVES=[
     {id:"geminos",video:"anti.mp4",bookId:32},
-    {id:"friends",video:"1.mp4",bookId:41}
+    {id:"friends",video:"amis-v2.mp4",bookId:41}
   ];
 
   function updatePrometAdUI(){
