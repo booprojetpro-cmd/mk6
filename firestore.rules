@@ -143,12 +143,105 @@ service cloud.firestore {
         || resource.data.recipientEmail == request.auth.token.get('email', '').lower();
     }
 
+    // ---------- Programme vendeurs ----------
+    // Une fiche par vendeur : vendeurs/{uid}. Ses codes sont dans promoCodes (champ vendeur), ses ventes dans ventesVendeurs.
+    function sellerPath(uid) {
+      return /databases/$(database)/documents/vendeurs/$(uid);
+    }
+    function sellerActive() {
+      return signedIn() && exists(sellerPath(request.auth.uid))
+        && get(sellerPath(request.auth.uid)).data.statut == 'actif';
+    }
+    function shortText(v, max) {
+      return v is string && v.size() <= max;
+    }
+    function sellerCard(d) {
+      return d.keys().hasOnly(['prenom', 'nom', 'naissance', 'email', 'siret', 'siretEtat', 'entreprise',
+                               'iban', 'titulaire', 'statut', 'tuto', 'demandeLe', 'accepteLe', 'createdAt', 'updatedAt'])
+        && sellerText(d);
+    }
+    function sellerText(d) {
+      return shortText(d.get('siret', ''), 14) && shortText(d.get('siretEtat', ''), 20)
+        && shortText(d.get('entreprise', ''), 160) && shortText(d.get('iban', ''), 34) && shortText(d.get('titulaire', ''), 120);
+    }
+
+    match /vendeurs/{uid} {
+      allow get: if isSelf(uid) || isFounder();
+      allow list, delete: if isFounder();
+      allow create: if isSelf(uid)
+        && sellerCard(request.resource.data)
+        && request.resource.data.statut == 'actif'
+        && request.resource.data.prenom.size() >= 1 && shortText(request.resource.data.prenom, 60)
+        && request.resource.data.nom.size() >= 1 && shortText(request.resource.data.nom, 60)
+        && request.resource.data.naissance.matches('^[0-9]{4}-[0-9]{2}-[0-9]{2}$')
+        && request.resource.data.email == request.auth.token.get('email', '')
+        && request.resource.data.accepteLe is number;
+      allow update: if isFounder()
+        || (isSelf(uid)
+            && changed().hasOnly(['siret', 'siretEtat', 'entreprise', 'iban', 'titulaire', 'tuto', 'demandeLe', 'updatedAt'])
+            && sellerText(request.resource.data));
+    }
+
+    // Code créé par un vendeur : une réduction de 5 à 70 %, sur un livre numérique, PLUS ou PRO. Rien d'autre.
+    // Les noms des codes PROMET (accueil, fêtes, cadeaux) sont réservés : même liste que assets/vendeurs.js.
+    function sellerCode(code) {
+      let d = request.resource.data;
+      return sellerActive()
+        && code.matches('^[A-Z0-9]{4,20}$')
+        && !code.matches('^(PROMET|CADEAU).*')
+        && !code.matches('^(HIVER|AMOUR|PAQUES|LIRE|MAMAN|PAPA|ETE|RENTREE|FRISSON|BLACK|NOEL)[0-9]*$')
+        && d.keys().hasOnly(['code', 'label', 'reward', 'scope', 'percent', 'cible', 'duree', 'bookId', 'bookTitle',
+                             'vendeur', 'active', 'archived', 'maxUses', 'usedCount', 'createdAt'])
+        && d.code == code && d.vendeur == request.auth.uid
+        && d.reward == 'percent' && d.scope == 'vendeur'
+        && d.percent is int && d.percent >= 5 && d.percent <= 70
+        && d.active == true && d.archived == false && d.maxUses == 0 && d.usedCount == 0
+        && shortText(d.label, 60) && shortText(d.bookTitle, 200)
+        && sellerTarget(d);
+    }
+    function sellerTarget(d) {
+      return (d.cible in ['plus', 'pro'] && d.duree in ['month', 'year', 'life', 'toutes'] && d.bookId == null)
+        || (d.cible == 'livres' && d.duree == '' && d.bookId == null)
+        || (d.cible == 'livre' && d.duree == '' && d.bookId is int && d.bookId != 830);
+    }
+    // Un vendeur peut seulement couper ou relancer ses propres codes.
+    function sellerToggle() {
+      return sellerActive()
+        && resource.data.get('vendeur', '') == request.auth.uid
+        && changed().hasOnly(['active'])
+        && request.resource.data.active is bool;
+    }
+
+    // Vente faite avec le code d'un vendeur. Écrite par l'acheteur juste après son paiement, sans son nom ni son adresse.
+    // Le fondateur la vérifie ensuite auprès de SumUp avant tout versement.
+    function sellerSale(id) {
+      let d = request.resource.data;
+      return signedIn()
+        && id.matches('^[A-Za-z0-9-]{8,80}$')
+        && d.keys().hasOnly(['vendeur', 'code', 'sku', 'label', 'cents', 'paidAt', 'createdAt'])
+        && d.vendeur is string && d.vendeur != request.auth.uid
+        && d.code is string && d.code.matches('^[A-Z0-9]{4,20}$')
+        && get(promoPath(d.code)).data.get('vendeur', '') == d.vendeur
+        && d.cents is int && d.cents > 0 && d.cents <= 54900
+        && shortText(d.sku, 40) && shortText(d.label, 200)
+        && d.paidAt is number && d.paidAt <= now() + 600000
+        && d.createdAt is number && d.createdAt <= now() + 600000;
+    }
+    match /ventesVendeurs/{id} {
+      allow get: if isFounder() || (signedIn() && resource != null && resource.data.vendeur == request.auth.uid);
+      allow list: if isFounder() || (signedIn() && resource.data.vendeur == request.auth.uid);
+      allow create: if isFounder() || sellerSale(id);
+      allow update, delete: if isFounder();
+    }
+
     match /promoCodes/{code} {
       allow get: if isFounder() || (signedIn() && promoReadable());
-      allow list, delete: if isFounder();
-      allow create: if isFounder() || giftReservation(code);
+      allow list: if isFounder() || (signedIn() && resource.data.vendeur == request.auth.uid);
+      allow delete: if isFounder();
+      allow create: if isFounder() || giftReservation(code) || sellerCode(code);
       allow update: if isFounder()
         || giftActivation()
+        || sellerToggle()
         || (signedIn()
             && changed().hasOnly(['usedCount', 'lastUsedAt', 'lastUsedBy', 'lastUsedEmail'])
             && request.resource.data.usedCount == resource.data.get('usedCount', 0) + 1

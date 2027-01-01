@@ -11,12 +11,13 @@ import {FinanceTab} from "./finance.js";
 import {Clients} from "./clients.js";
 import {LecteursTab} from "./lecteurs.js";
 import {Drive} from "./drive.js";
-const FONDS={apercu:"#7c9067",commandes:"#89a5ab",offres:"#5c6851",vues:"#b9ad98",missions:"#95775a",emails:"#979591",releves:"#5d3f3c",clients:"#777561",lecteurs:"#6f7a4c",drive:"#a09255"};
+import {Vendeurs} from "./vendeurs.js";
+const FONDS={apercu:"#7c9067",commandes:"#89a5ab",vendeurs:"#8d8a85",offres:"#5c6851",vues:"#b9ad98",missions:"#95775a",emails:"#979591",releves:"#5d3f3c",clients:"#777561",lecteurs:"#6f7a4c",drive:"#a09255"};
 const CROIX='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5 5 19"/></svg>';
 
 export function createAdmin(ctx,root){
   const s={ctx,contacts:new Contacts(ctx),donnees:new Donnees(ctx),actif:"",ouvert:false};
-  s.onglets=[new Apercu(s),new Commandes(s),new Offres(s),new Vues(s),new Missions(s),new ContactsTab(s),new FinanceTab(s),new Clients(s),new LecteursTab(s),new Drive(s)];
+  s.onglets=[new Apercu(s),new Commandes(s),new Vendeurs(s),new Offres(s),new Vues(s),new Missions(s),new ContactsTab(s),new FinanceTab(s),new Clients(s),new LecteursTab(s),new Drive(s)];
   s.onglet=id=>s.onglets.find(o=>o.id===id);
   root.innerHTML=`<div class="ad"><div class="ad-barre"><nav class="ad-nav" aria-label="Onglets de l’administration">${s.onglets.map(o=>`<button type="button" data-onglet="${o.id}"><span>${o.nom}</span><b hidden></b></button>`).join("")}</nav><button class="ad-fermer" type="button" aria-label="Fermer l’administration">${CROIX}</button></div>
     <div class="ad-galerie" tabindex="-1">${s.onglets.map(o=>`<section class="ad-page" data-page="${o.id}" aria-label="${o.nom}" style="background-color:${FONDS[o.id]}"><div class="ad-tableau"></div><div class="ad-defile"><div class="ad-corps"></div></div></section>`).join("")}</div></div>`;
