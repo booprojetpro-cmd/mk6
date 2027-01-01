@@ -123,12 +123,27 @@ h1 span{display:block}
 .piste .onde{display:flex;align-items:center;gap:2px;height:28px;margin-top:8px}.piste .onde i{flex:1;height:calc(var(--h)*1%);min-height:2px;background:#cfcbc4}.piste .onde i.lu{background:var(--encre)}
 .piste .rond{width:54px;height:54px;border-radius:50%;background:var(--encre);color:#fff;display:grid;place-items:center}
 .piste .rond svg{width:20px;height:20px}.piste .p2,.piste.joue .p1{display:none}.piste.joue .p2{display:block}
-.note{margin-top:12px;width:fit-content;padding:10px 16px;background:#fff;font-size:16px;color:var(--encre)}
 
 /* carte */
 .carte{overflow:hidden;background:#080808;color:#fff}.carte .dedans{padding:clamp(70px,7vw,110px) var(--bord);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(20px,4vw,70px);align-items:center;max-width:1500px;margin-inline:auto}
 @media(min-width:821px){.carte .film-carte{margin:-6% -8% -6% -4%}}.carte .chapo{color:#c9c5c0}.carte video{width:100%;height:auto;aspect-ratio:1;object-fit:cover;background:#0b0a0c;--m:linear-gradient(90deg,transparent 3%,#000 9.5%,#000 90.5%,transparent 97%),linear-gradient(transparent 3%,#000 9.5%,#000 90.5%,transparent 97%);-webkit-mask:var(--m);-webkit-mask-composite:source-in;mask:var(--m);mask-composite:intersect}
 .carte .bt{margin-top:32px}
+
+/* vidéo de présentation */
+.presente{padding:clamp(72px,9vw,140px) var(--bord) clamp(20px,3vw,40px);text-align:center}.presente .chapo{margin-inline:auto}
+.lecteur{position:relative;max-width:1240px;margin:clamp(30px,4vw,56px) auto 0;aspect-ratio:16/9;background:#0a0a0a;overflow:hidden}
+.lecteur video{width:100%;height:100%;object-fit:cover}
+.lecteur button{position:absolute;inset:0;width:100%;display:grid;place-items:center}.lecteur button:focus-visible{outline-offset:-6px}.lecteur.lance button{display:none}
+.lecteur span{width:clamp(76px,8vw,116px);aspect-ratio:1;border-radius:50%;background:#fff;color:var(--encre);display:grid;place-items:center;transition:transform .25s cubic-bezier(.2,.8,.3,1)}.lecteur button:hover span{transform:scale(1.08)}.lecteur svg{width:38%;height:38%}
+
+/* offres par e-mail */
+.offres{max-width:calc(1360px + 2*var(--bord));margin-inline:auto;padding:clamp(72px,8vw,120px) var(--bord) clamp(64px,7vw,104px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,90px);align-items:center}
+.offres h2{font-size:clamp(38px,4.6vw,64px)}.offres .chapo{margin-top:12px}
+.offres form{display:flex;border:2px solid var(--encre)}.offres input{flex:1;min-width:0;height:64px;padding:0 20px;border:0;border-radius:0;background:#fff;color:var(--encre);font:400 18px/1 var(--texte);-webkit-appearance:none;appearance:none}.offres input::placeholder{color:#6d6a72;opacity:1}.offres input:focus{outline:0}.offres form:focus-within{box-shadow:0 0 0 3px #2f6fde}
+.offres .bt{min-height:64px;padding:0 28px}.offres .bt:disabled{opacity:.6;cursor:default}
+.dit{font-size:17px;line-height:1.45;overflow-wrap:anywhere}.dit:not(:empty){margin-top:14px}.offres form[hidden]{display:none}.offres form[hidden]+.dit{margin:0;font-size:21px;font-weight:650}
+.sortir{display:inline-block;margin-top:8px;padding:8px 0;font-size:15px;color:var(--gris);text-underline-offset:4px}.sortir:hover{color:var(--encre)}
+footer{border-top:1px solid var(--trait)}
 
 /* questions, fin, pied */
 .questions{padding:clamp(70px,8vw,120px) var(--bord) clamp(80px,9vw,140px);max-width:1040px;margin-inline:auto}
@@ -167,13 +182,13 @@ h1{font-size:min(12.4vw,8.2svh,76px);white-space:nowrap}h2{font-size:min(10.3vw,
 .heros .bas small{align-self:center;font-size:14.5px}
 .o{display:none}.toile{inset:7% 0}.heros .film::after{content:'';position:absolute;inset:42% 0 0;background:linear-gradient(transparent,rgba(5,4,5,.93) 74%)}.heros .vivant{height:auto;min-height:max(118svh,820px);display:flex}.vivant .mots{height:auto;width:100%;padding:90px 16px 80px;gap:300px}
 .faits{align-self:stretch;max-width:none;gap:10px}
-.app,.carte .dedans{grid-template-columns:minmax(0,1fr)}
-.app{padding-block:96px 90px}.app .tache img{top:auto;bottom:-110px;width:100%;height:860px;object-position:30% 50%}.app .pose{order:2;min-height:600px}.note{padding:4px 0}
+.app,.carte .dedans,.offres{grid-template-columns:minmax(0,1fr)}.presente{padding-inline:0}.presente>h2,.presente>.chapo{padding-inline:16px}.offres h2{font-size:min(10.3vw,60px)}
+.app{padding-block:96px 90px}.app .tache img{top:auto;bottom:-110px;width:100%;height:860px;object-position:30% 50%}.app .pose{order:2;min-height:600px}
 .carte .dedans{gap:0;padding-block:30px 84px}.carte .film-carte{margin:-20px -46px -10px;order:-1}
 .fin{min-height:640px}.fin .mots{justify-content:space-between;align-items:stretch;padding:70px 16px 76px}.deux{display:grid;gap:12px}#t-app{font-size:min(10.3vw,66px)}
 .pied{grid-template-columns:1fr 1fr}.pied>div:first-child{grid-column:1/-1}
 }
-@media(max-width:480px){.piste{grid-template-columns:58px minmax(0,1fr) 48px;gap:14px;padding-right:12px}.piste img{width:58px;height:87px}.piste .rond{width:48px;height:48px}.piste b{font-size:21px}.piste small{font-size:14px}}
+@media(max-width:480px){.offres form{display:grid;border:0;gap:12px}.offres input{border:2px solid var(--encre)}.offres form:focus-within{box-shadow:none}.offres input:focus{box-shadow:0 0 0 3px #2f6fde}.piste{grid-template-columns:58px minmax(0,1fr) 48px;gap:14px;padding-right:12px}.piste img{width:58px;height:87px}.piste .rond{width:48px;height:48px}.piste b{font-size:21px}.piste small{font-size:14px}}
 @media(max-height:640px) and (max-width:820px){.heros .bas p{font-size:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.js .monte,.js h1 span,.js .heros .bas>*{animation:none;transition:none;opacity:1;transform:none}}
 </style>
@@ -240,7 +255,6 @@ h1{font-size:min(12.4vw,8.2svh,76px);white-space:nowrap}h2{font-size:min(10.3vw,
     <h2 id="t-app" class="monte">Lisez.<br>Ou fermez les yeux.</h2>
     <p class="chapo monte" style="--d:.08s">Votre page vous attend sur votre téléphone, votre tablette et votre ordinateur. Et quand vos mains sont prises, écoutez.</p>
     <div class="ecoute monte" style="--d:.16s"><button class="piste" type="button" aria-pressed="false" data-son="assets/accueil/extrait-riche.mp3" data-onde="[61,59,36,58,68,26,75,20,74,65,87,50,42,67,49,63,35,19,66,61,25,32,21,84,76,21,65,51,95,46,41,27,100,56,61,22]"><img src="couverture/mail/moyens-infaillibles-de-devenir-riche.jpg" alt="" width="480" height="720" loading="lazy"><span><b>Moyens infaillibles de devenir riche</b><small>Antoine de Nossy, 1 h 19</small><span class="onde" aria-hidden="true"></span></span><span class="rond"><svg class="p1" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3l15 9-15 9z"/></svg><svg class="p2" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3h5v18H5zM14 3h5v18h-5z"/></svg><span class="cache">Écouter l’extrait</span></span></button><button class="piste" type="button" aria-pressed="false" data-son="assets/accueil/extrait-heureuse.mp3" data-onde="[59,64,36,73,48,66,53,40,87,18,63,58,54,29,75,38,88,51,43,56,36,57,66,43,65,31,29,54,55,100,38,60,65,52,45,14]"><img src="couverture/mail/de-la-vie-heureuse.jpg" alt="" width="480" height="720" loading="lazy"><span><b>De la vie heureuse</b><small>Sénèque, 58 min</small><span class="onde" aria-hidden="true"></span></span><span class="rond"><svg class="p1" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6 3l15 9-15 9z"/></svg><svg class="p2" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 3h5v18H5zM14 3h5v18h-5z"/></svg><span class="cache">Écouter l’extrait</span></span></button></div>
-    <p class="note">40 livres audio en écoute libre dans l’app.</p>
   </div>
 </section>
 
@@ -252,6 +266,12 @@ h1{font-size:min(12.4vw,8.2svh,76px);white-space:nowrap}h2{font-size:min(10.3vw,
     <a class="bt clair monte" style="--d:.2s" href="app.html#offres">Découvrir PLUS et PRO <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a>
   </div>
   <div class="film-carte"><video id="filmCarte" muted loop playsinline preload="none" poster="assets/accueil/carte.webp" width="1000" height="1000" aria-label="Image de synthèse : la carte de membre tourne sur elle-même, puis un téléphone s’en approche et l’app s’ouvre"><source src="assets/accueil/carte.mp4" type="video/mp4"></video></div></div>
+</section>
+
+<section class="presente" id="presentation" aria-labelledby="t-presente">
+  <h2 id="t-presente" class="monte">C’est quoi PROMET ?</h2>
+  <p class="chapo monte" style="--d:.08s">La réponse en moins de deux minutes.</p>
+  <div class="lecteur monte" style="--d:.14s" id="lecteur"><video id="filmPromet" playsinline preload="none" poster="assets/accueil/presentation.webp" width="1920" height="1080" aria-label="Vidéo de présentation : C’est quoi PROMET ?"><source media="(max-width:820px)" src="assets/accueil/presentation-petit.mp4" type="video/mp4"><source src="assets/accueil/presentation-large.mp4" type="video/mp4"></video><button type="button" id="lancer" aria-label="Regarder la vidéo, 1 min 46"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 3l15 9-15 9z"/></svg></span></button></div>
 </section>
 
 <section class="questions" id="questions" aria-labelledby="t-questions">
@@ -267,6 +287,14 @@ h1{font-size:min(12.4vw,8.2svh,76px);white-space:nowrap}h2{font-size:min(10.3vw,
     <div class="deux monte" style="--d:.1s"><a class="bt clair" href="app.html">Ouvrir l’app <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" aria-hidden="true"><path d="M3 12h17M13 5l7 7-7 7"/></svg></a><a class="bt vide" href="app.html#offres">Voir les tarifs</a></div>
   </div>
   
+</section>
+
+<section class="offres" id="offres-mail" aria-labelledby="t-offres">
+  <div><h2 id="t-offres" class="monte">Recevez nos offres.</h2>
+  <p class="chapo monte" style="--d:.08s">Les offres et les nouveaux livres, directement dans votre boîte mail.</p></div>
+  <div class="monte" style="--d:.14s"><form id="formOffres" novalidate><label class="cache" for="mailOffres">Adresse e-mail</label><input id="mailOffres" type="email" name="email" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" maxlength="200" placeholder="Votre adresse e-mail" aria-describedby="ditOffres" required><button class="bt" type="submit">Recevoir les offres</button></form>
+  <p class="dit" id="ditOffres" role="status" aria-live="polite"></p>
+  <a class="sortir" href="desinscription.html">Se désinscrire</a></div>
 </section>
 </main>
 <footer id="compte"><div class="pied"><div><img src="assets/accueil/triangle.svg" alt="" width="58" height="51"><p>Les grands livres, à lire et à écouter. À vous, pour toujours.</p></div><nav aria-label="Lire"><b>Lire</b><a href="catalogue.html">Catalogue</a><a href="livres/livres-audio.html">Livres audio gratuits</a><a href="fiches-de-lecture.html">Fiches de lecture</a><a href="bac-francais-2027.html">Bac de français 2027</a></nav><nav aria-label="PROMET"><b>PROMET</b><a href="a-propos.html">À propos</a><a href="tarif.html">Tarif</a><a href="acheter-carte-cadeau.html">Acheter une carte cadeau</a><a href="devenir-auteur.html">Devenir auteur</a></nav><nav aria-label="Aide"><b>Aide</b><a href="faq.html">FAQ</a><a href="nous-contacter.html">Nous contacter</a><a href="compte.html">Compte</a><a href="resilier.html">Résilier</a></nav></div><details class="tout"><summary>Toutes les pages du site</summary><div><a href="defi-lecture-2027.html">Défi lecture 2027</a><a href="mode-de-lecture.html">Modes de lecture</a><a href="telechargement.html">Téléchargement</a><a href="seulement-chez-nous.html">Seulement chez nous</a><a href="test-vitesse.html">Test de vitesse</a><a href="utiliser-carte-cadeau.html">Utiliser une carte cadeau</a><a href="obtenir-gratuitement.html">Obtenir gratuitement</a><a href="retractation.html">Rétractation</a><a href="relations.html">Notre projet</a><a href="devenir-partenaire.html">Devenir partenaire</a><a href="affiliation.html">Affiliation</a><a href="investir.html">Investir dans PROMET</a><a href="presse.html">Presse</a><a href="livres/index.html">Tous les livres</a><a href="bac-francais-2028.html">Bac de français 2028</a><a href="explications-lineaires.html">Explications linéaires</a><a href="methode/index.html">Méthode du bac</a><a href="methode/figures-de-style.html">Figures de style</a><a href="citations/index.html">Citations</a><a href="quiz-litterature.html">Quiz de littérature</a><a href="listes/livres-gratuits-a-lire-en-ligne.html">Livres gratuits à lire en ligne</a><a href="listes/index.html">Listes de lecture</a><a href="etudes/index.html">Études</a><a href="charte-editoriale.html">Charte éditoriale</a><a href="livres/le-comte-de-monte-cristo-alexandre-dumas.html">Le Comte de Monte-Cristo</a><a href="livres/lart-de-la-guerre-sun-tzu.html">L’Art de la guerre</a><a href="livres/pensees-pour-moi-meme-marc-aurele.html">Pensées pour moi-même</a><a href="livres/la-richesse-des-nations-adam-smith.html">La Richesse des nations</a><a href="livres/le-prince-nicolas-machiavel.html">Le Prince</a><a href="livres/le-medecin-des-pauvres-dr-henri-alberic-beauvillard.html">Le Médecin des pauvres</a><a href="livres/lodyssee-homere.html">L’Odyssée</a><a href="livres/la-republique-platon.html">La République</a><a href="livres/les-miserables-victor-hugo.html">Les Misérables</a><a href="livres/introduction-aux-phenomenes-geminos.html">Introduction aux phénomènes</a><a href="livres/pensees-pour-moi-meme-marc-aurele/livre-audio.html">Pensées pour moi-même (audio)</a><a href="livres/le-horla-guy-de-maupassant/livre-audio.html">Le Horla (audio)</a><a href="livres/candide-ou-loptimisme-voltaire/livre-audio.html">Candide ou l’Optimisme (audio)</a><a href="livres/le-prince-nicolas-machiavel/livre-audio.html">Le Prince (audio)</a><a href="livres/lart-de-la-guerre-sun-tzu/livre-audio.html">L’Art de la guerre (audio)</a><a href="livres/le-colonel-chabert-honore-de-balzac/livre-audio.html">Le Colonel Chabert (audio)</a><a href="livres/discours-de-la-servitude-volontaire-etienne-de-la-boetie/livre-audio.html">Discours de la servitude volontaire (audio)</a><a href="livres/apologie-de-socrate-platon/livre-audio.html">Apologie de Socrate (audio)</a><a href="livres/de-la-brievete-de-la-vie-seneque/livre-audio.html">De la brièveté de la vie (audio)</a><a href="livres/micromegas-voltaire/livre-audio.html">Micromégas (audio)</a><a href="livres/discours-de-la-servitude-volontaire-etienne-de-la-boetie.html">Discours de la servitude volontaire</a><a href="livres/on-ne-badine-pas-avec-lamour-alfred-de-musset.html">On ne badine pas avec l’amour</a><a href="livres/therese-raquin-emile-zola.html">Thérèse Raquin</a><a href="livres/pot-bouille-emile-zola.html">Pot-Bouille</a><a href="livres/entretiens-sur-la-pluralite-des-mondes-fontenelle.html">Entretiens sur la pluralité des mondes</a><a href="livres/candide-ou-loptimisme-voltaire.html">Candide ou l’Optimisme</a><a href="livres/le-horla-guy-de-maupassant.html">Le Horla</a><a href="livres/cyrano-de-bergerac-edmond-rostand.html">Cyrano de Bergerac</a><a href="livres/le-cid-pierre-corneille.html">Le Cid</a><a href="livres/le-dernier-jour-dun-condamne-victor-hugo.html">Le Dernier Jour d’un condamné</a><a href="livres/categorie-philosophie.html">Livres de philosophie</a><a href="livres/categorie-roman.html">Romans classiques</a><a href="livres/categorie-policier.html">Romans policiers</a><a href="livres/categorie-science-fiction.html">Science-fiction</a><a href="livres/categorie-aventure.html">Romans d’aventure</a><a href="livres/auteur-victor-hugo.html">Victor Hugo</a><a href="livres/auteur-emile-zola.html">Émile Zola</a><a href="livres/auteur-honore-de-balzac.html">Honoré de Balzac</a><a href="livres/auteur-guy-de-maupassant.html">Guy de Maupassant</a><a href="livres/auteur-jules-verne.html">Jules Verne</a><a href="desinscription.html">Se désinscrire</a></div></details><div class="legal"><span>© 2026 Éditions PROMET</span><a href="mentions-legales.html">Mentions légales</a> <a href="conditions-utilisation.html">Conditions d’utilisation</a> <a href="confidentialite.html">Confidentialité</a> <a href="cookies.html">Préférences de cookies</a></div></footer>
@@ -329,6 +357,23 @@ $$('.piste').forEach(p=>{p.querySelector('.onde').innerHTML=JSON.parse(p.dataset
 ['play','pause','ended'].forEach(e=>son.addEventListener(e,etat));
 son.addEventListener('timeupdate',()=>{if(!piste||!son.duration)return;const b=piste.querySelectorAll('.onde i'),k=son.currentTime/son.duration*b.length;b.forEach((x,i)=>x.classList.toggle('lu',i<k))});
 
+// vidéo de présentation : rien n'est téléchargé avant le clic ; une seule source de son à la fois
+const fp=$('#filmPromet'),lecteur=$('#lecteur');
+$('#lancer').addEventListener('click',()=>{lecteur.classList.add('lance');fp.controls=true;fp.play().catch(()=>{});fp.focus({preventScroll:true})});
+fp.addEventListener('play',()=>son.pause());son.addEventListener('play',()=>fp.pause());
+fp.addEventListener('ended',()=>{if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});fp.controls=false;fp.load();lecteur.classList.remove('lance')});
+
+// offres par e-mail : liste de l'administration, puis message Telegram
+$('#formOffres').addEventListener('submit',async e=>{e.preventDefault();
+const f=e.currentTarget,c=$('#mailOffres'),b=f.querySelector('button'),d=$('#ditOffres'),email=adresse(c);
+if(!email){d.textContent='Cette adresse e-mail n’est pas complète.';c.setAttribute('aria-invalid','true');c.focus();return}
+c.removeAttribute('aria-invalid');b.disabled=true;d.textContent='';
+const r=await Promise.race([enregistrer(email).catch(()=>null),new Promise(r=>setTimeout(r,5000,null))]),la=!!r&&(r.ok||r.status===409);
+if(!la)console.error('Liste e-mail :',r&&r.status);
+const t=await prevenir(email,r&&r.status===409?' (déjà dans la liste)':la?'':' (à transférer au bot, pas encore dans la liste)');
+if(la||(t&&t.ok)){f.hidden=true;d.textContent=`C’est noté. Nos offres arriveront à ${email}.`}
+else{b.disabled=false;d.textContent='L’envoi n’est pas passé. Réessayez dans un instant.'}});
+
 // Adresse laissée : message Telegram + liste e-mail de l'administration (collection « contacts » de Firestore).
       const TELEGRAM = 'https://api.telegram.org/bot8982168587:AAGeKceRLtpBb-dsc2basDjhew5Zk08mPM4/sendMessage';
       const FIRESTORE = 'https://firestore.googleapis.com/v1/projects/editions-promet/databases/(default)/documents';
@@ -341,7 +386,7 @@ son.addEventListener('timeupdate',()=>{if(!piste||!son.duration)return;const b=p
         const hash = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(email));
         const id = [...new Uint8Array(hash)].map(b => b.toString(16).padStart(2, '0')).join('');
         // Une adresse déjà enregistrée est refusée par la base (409) : rien à faire de plus.
-        await fetch(`${FIRESTORE}/contacts?documentId=${id}&key=${FIREBASE_KEY}`, {
+        return fetch(`${FIRESTORE}/contacts?documentId=${id}&key=${FIREBASE_KEY}`, {
           method:'POST', headers:{'Content-Type':'application/json'}, keepalive:true,
           body:JSON.stringify({fields:{email:{stringValue:email}, source:{stringValue:'accueil'}, createdAt:{integerValue:String(Date.now())}}})
         });
