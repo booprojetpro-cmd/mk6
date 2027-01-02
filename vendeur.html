@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Espace vendeur | Promet</title>
+<title data-t>Espace vendeur | Promet</title>
 <meta name="description" content="Créez vos codes promo PROMET, suivez vos ventes et gardez 50 % de chacune.">
 <meta name="robots" content="noindex, follow">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
@@ -12,18 +12,19 @@
 <link rel="preload" as="image" href="assets/pages/terrasse-large.webp" media="(min-width:601px) and (min-aspect-ratio:3/4)">
 <link rel="preload" as="image" href="assets/pages/terrasse-haut.webp" media="(max-width:600px),(max-aspect-ratio:3/4)">
 <link rel="stylesheet" href="assets/pages/pages.css?v=363d4786">
-<link rel="stylesheet" href="vendeur/vendeur.css?v=1">
+<link rel="stylesheet" href="vendeur/vendeur.css?v=2">
 <style>:root{--nuit:16,38,74;--ac:#1d5a86;--ac2:#144366;--large:url(/assets/pages/terrasse-large.webp);--haut:url(/assets/pages/terrasse-haut.webp);--ou:center 40%;--ouh:center}</style>
+<script src="/vendeur/langues.js?v=1"></script>
 </head>
 <body>
-<header class="barre"><a class="marque" href="index.html" aria-label="PROMET, accueil"><img src="assets/promet-316.webp" alt="PROMET" width="158" height="53"></a><button class="sortir" type="button" hidden>Se déconnecter</button></header>
-<main data-vue="attente"><p class="attente">Ouverture…</p></main>
+<header class="barre"><a class="marque" href="index.html" aria-label="PROMET, accueil"><img src="assets/promet-316.webp" alt="PROMET" width="158" height="53"></a><button class="sortir" type="button" data-t hidden>Se déconnecter</button></header>
+<main data-vue="attente"><p class="attente" data-t>Ouverture…</p></main>
 <div class="dire" role="status" aria-live="polite"></div>
 <noscript><p class="attente">Activez JavaScript pour ouvrir l’espace vendeur.</p></noscript>
 <script>window.PROMET_TELEGRAM={chat:"8253411443",token:"8982168587:AAGeKceRLtpBb-dsc2basDjhew5Zk08mPM4"}</script>
 <script src="assets/saisons.js?v=2"></script>
-<script src="assets/vendeurs.js?v=bd060627"></script>
-<script type="module" src="vendeur/espace.js?v=1"></script>
+<script src="assets/vendeurs.js?v=2"></script>
+<script type="module" src="vendeur/espace.js?v=2"></script>
 <script src="visites.js" defer></script>
 </body>
 </html>

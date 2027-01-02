@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Miniatures de livres audio | Espace vendeur Promet</title>
+<title data-t>Miniatures de livres audio</title>
 <meta name="robots" content="noindex, follow">
 <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
 <meta name="theme-color" content="#10264a">
 <link rel="stylesheet" href="/assets/pages/pages.css?v=363d4786">
-<link rel="stylesheet" href="vendeur.css?v=1">
+<link rel="stylesheet" href="vendeur.css?v=2">
 <style>
 @font-face{font-family:PrometAnton;src:url(anton.woff2) format("woff2")}@font-face{font-family:PrometOswald;src:url(oswald-cyr.woff2) format("woff2")}
 :root{--nuit:16,38,74;--ac:#1d5a86;--ac2:#144366;--large:url(/assets/pages/terrasse-large.webp);--haut:url(/assets/pages/terrasse-haut.webp);--ou:center 40%;--ouh:center}
@@ -19,15 +19,16 @@ main{max-width:1240px}.atelier{display:grid;grid-template-columns:330px minmax(0
 .duo-c{display:grid;grid-template-columns:1.5fr 1fr;gap:0 14px;align-items:start}.champ textarea{width:100%;min-height:82px;padding:13px 16px;border:1px solid #c5c9d2;border-radius:0;font-size:17px;line-height:1.4;resize:vertical}.fin-c{display:flex;flex-wrap:wrap;align-items:center;gap:12px 22px;margin-top:20px}.fin-c .lien{position:relative}.fin-c input{position:absolute;inset:0;opacity:0;cursor:pointer}
 @media(max-width:900px){.atelier{grid-template-columns:minmax(0,1fr)}.choix-l{height:430px;order:2}.duo-c{grid-template-columns:minmax(0,1fr)}.fin-c .bt{width:100%}}
 </style>
+<script src="/vendeur/langues.js?v=1"></script>
 </head>
 <body>
-<header class="barre"><a class="marque" href="/vendeur.html" aria-label="Retour à l’espace vendeur"><img src="/assets/promet-316.webp" alt="PROMET" width="158" height="53"></a><a class="fermer" href="/vendeur.html" aria-label="Retour à l’espace vendeur"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></a></header>
-<main data-vue="bord"><header class="tete"><h1>Miniatures de livres audio</h1></header>
-<div class="atelier"><section class="bloc choix-l"><input class="grand" style="margin:0;min-height:50px;font-size:16px" id="q" type="search" placeholder="Titre ou auteur" aria-label="Chercher un livre" autocomplete="off"><div class="periode" id="filtres"><button type="button" class="on" data-f="audio">Livres audio</button><button type="button" data-f="tout">Tous</button></div><ul class="trouve" id="liste"></ul></section>
-<div><div class="scene"><canvas width="1920" height="1080"></canvas><p class="vide">Chargement…</p></div>
-<section class="bloc regl"><div class="langues" id="langues" role="group" aria-label="Langue de la miniature"></div><div class="duo-c"><label class="champ">Titre<textarea id="titre" rows="2"></textarea></label><label class="champ">Auteur<input id="auteur"></label></div><div class="avis" id="aide" hidden>Ce titre n’est pas encore traduit : écrivez-le dans la langue choisie.</div>
-<div class="fin-c"><button class="bt" type="button" id="go" disabled>Télécharger la miniature</button><label class="lien">Mettre une autre couverture<input type="file" id="couv" accept="image/*"></label><p class="etat" role="status" style="color:var(--pm)"></p></div></section></div></div>
+<header class="barre"><a class="marque" href="/vendeur.html" aria-label="Retour à l’espace vendeur" data-ta="aria-label"><img src="/assets/promet-316.webp" alt="PROMET" width="158" height="53"></a><a class="fermer" href="/vendeur.html" aria-label="Retour à l’espace vendeur" data-ta="aria-label"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></a></header>
+<main data-vue="bord"><header class="tete"><h1 data-t>Miniatures de livres audio</h1></header>
+<div class="atelier"><section class="bloc choix-l"><input class="grand" style="margin:0;min-height:50px;font-size:16px" id="q" type="search" placeholder="Titre ou auteur" aria-label="Chercher un livre" data-ta="placeholder,aria-label" autocomplete="off"><div class="periode" id="filtres"><button type="button" class="on" data-f="audio" data-t>Livres audio</button><button type="button" data-f="tout" data-t>Tous</button></div><ul class="trouve" id="liste"></ul></section>
+<div><div class="scene"><canvas width="1920" height="1080"></canvas><p class="vide" data-t>Chargement…</p></div>
+<section class="bloc regl"><div class="langues" id="langues" role="group" aria-label="Langue de la miniature" data-ta="aria-label"></div><div class="duo-c"><label class="champ"><span data-t>Titre</span><textarea id="titre" rows="2"></textarea></label><label class="champ"><span data-t>Auteur</span><input id="auteur"></label></div><div class="avis" id="aide" data-t hidden>Ce titre n’est pas encore traduit : écrivez-le dans la langue choisie.</div>
+<div class="fin-c"><button class="bt" type="button" id="go" data-t disabled>Télécharger la miniature</button><label class="lien"><span data-t>Mettre une autre couverture</span><input type="file" id="couv" accept="image/*"></label><p class="etat" role="status" style="color:var(--pm)"></p></div></section></div></div>
 </main>
-<script type="module" src="miniature.js?v=1"></script>
+<script type="module" src="miniature.js?v=2"></script>
 </body>
 </html>

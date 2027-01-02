@@ -33,7 +33,7 @@
   </script>
   <script src="assets/deblocage.js?v=f4f7e6e9"></script>
   <script src="assets/saisons.js?v=2"></script>
-  <script src="assets/vendeurs.js?v=bd060627"></script>
+  <script src="assets/vendeurs.js?v=2"></script>
   <script>
   // ---------- Langue de l'interface (FR / EN) ----------
   // Le français reste la langue source : en anglais, chaque texte affiché est traduit à la volée
@@ -6083,7 +6083,7 @@
     const max=Number(promo.maxUses)||0;return max>0&&(Number(promo.usedCount)||0)>=max?"CODE_EPUISE":"";
   }
   function promoRefs(code){const {db,doc}=firebaseServices;return {promoRef:doc(db,"promoCodes",code),redemptionRef:doc(db,"promoRedemptions",`${code}__${firebaseUser.uid}`),userRef:doc(db,"users",firebaseUser.uid)}}
-  function promoPercent(p){return Math.max(1,Math.min(90,Math.floor(Number(p?.percent)||0)))}
+  function promoPercent(p){return Math.max(p?.vendeur?0:1,Math.min(90,Math.floor(Number(p?.percent)||0)))}
   // Une réduction peut être limitée aux formules (pass) ou aux livres et packs (books).
   // Code d'un vendeur (scope « vendeur ») : un livre, tous les livres, PLUS ou PRO, selon assets/vendeurs.js.
   const VENDEURS=window.PROMET_VENDEURS||null;
@@ -6922,13 +6922,13 @@
   }
   function renderCheckoutPrice(animate=false){
     const o=checkoutOffer;if(!o)return;
-    const promo=o.promoCode||null,cents=checkoutCents(o),old=promo&&cents<o.cents?o.cents:o.listCents||0,redeem=o.kind==="redeem";
+    const promo=o.promoCode?.lien?null:o.promoCode||null,cents=checkoutCents(o),old=promo&&cents<o.cents?o.cents:o.listCents||0,redeem=o.kind==="redeem";
     $("#checkoutTotal").hidden=redeem;
     $("#checkoutOldPrice").hidden=!old;$("#checkoutOldPrice").textContent=old?formatEuro(old):"";
     $("#checkoutTotalPrice").textContent=formatEuro(cents);$("#checkoutRecapPrice").textContent=formatEuro(cents);
     const amounts=$("#checkoutAmounts");amounts.classList.remove("hit");if(animate){void amounts.offsetWidth;amounts.classList.add("hit")}
     const line=promo?.kind==="free"?promoRewardLabel(promo.promo):o.kind==="book"?"Livre numérique":o.kind==="gift"?`${planName(o.tier)} · 1 an`:o.kind==="bundle"?`${o.bookIds.length} livres numériques`:o.label;
-    const sub=isParcel(o)?`${formatEuro(o.cents)} + ${formatEuro(cents-o.cents)} de livraison`:promo?.kind==="percent"?(promo.vendeur&&cents>=o.cents?`Code ${promo.code} : l’offre en cours est déjà plus basse`:`Code ${promo.code} : −${promo.percent} %${promo.vendeur&&o.listCents?" sur le prix plein":""}`):promo?.kind==="free"?`Offert avec le code ${promo.code}`:o.listCents?`Offre en cours : −${o.percentOff} %`:o.life?"Une seule fois, pour toujours":o.kind==="pass"&&o.months>1?`Soit ${formatEuro(Math.round(o.cents/o.months))} par mois`:"";
+    const sub=isParcel(o)?`${formatEuro(o.cents)} + ${formatEuro(cents-o.cents)} de livraison`:promo?.kind==="percent"?(promo.vendeur&&!promo.percent?`Code ${promo.code} appliqué`:promo.vendeur&&cents>=o.cents?`Code ${promo.code} : l’offre en cours est déjà plus basse`:`Code ${promo.code} : −${promo.percent} %${promo.vendeur&&o.listCents?" sur le prix plein":""}`):promo?.kind==="free"?`Offert avec le code ${promo.code}`:o.listCents?`Offre en cours : −${o.percentOff} %`:o.life?"Une seule fois, pour toujours":o.kind==="pass"&&o.months>1?`Soit ${formatEuro(Math.round(o.cents/o.months))} par mois`:"";
     $("#checkoutLine").innerHTML=`${esc(line)}${sub?`<small>${esc(sub)}</small>`:""}`;
     const box=$("#checkoutPromoEntry"),input=$("#checkoutPromoInput"),on=!!promo;
     box.hidden=isParcel(o);box.classList.toggle("on",on);input.readOnly=on;if(on)input.value=promo.code;
@@ -6945,9 +6945,15 @@
     return o.kind==="pass"?"Paiement unique par carte. Aucun abonnement, rien n’est prélevé ensuite.":"Paiement unique par carte.";
   }
   function setPromoMessage(message,type=""){const el=$("#checkoutPromoMessage");el.textContent=message||"";el.className=`ck-msg${type?` ${type}`:""}`}
+  // Client venu par le lien d'un vendeur : la vente est notée pour lui au prix normal, sans rien afficher. Un code saisi passe avant.
+  async function attachSellerLink(offer){
+    const code=sellerLink();if(!code||!offer||offer.promoCode||isParcel(offer)||!["book","pass"].includes(offer.kind))return;
+    try{const {promo}=await lookupPromoCode(code);if(checkoutOffer===offer&&checkoutStage==="review"&&!offer.promoCode&&promo.vendeur&&promo.cible==="tout"&&promoFits(promo,offer))offer.promoCode={code,kind:"percent",percent:0,vendeur:promo.vendeur,lien:true}}
+    catch(err){if(["CODE_INCONNU","CODE_INACTIF","CODE_A_SOI"].includes(err?.message))try{sessionStorage.removeItem(SELLER_LINK_KEY)}catch{}else console.warn("Lien vendeur:",err)}
+  }
   async function applyCheckoutPromo(fromLink=false){
     const offer=checkoutOffer;if(!offer||checkoutStage!=="review"||offer.kind==="redeem"||isParcel(offer))return;
-    if(offer.promoCode){offer.promoCode=null;$("#checkoutPromoInput").value="";setPromoMessage("");renderCheckoutPrice(true);return}
+    if(offer.promoCode&&!offer.promoCode.lien){offer.promoCode=null;$("#checkoutPromoInput").value="";setPromoMessage("");renderCheckoutPrice(true);void attachSellerLink(offer);return}
     const btn=$("#checkoutPromoApply");btn.disabled=true;setPromoMessage("");
     try{
       const {code,promo}=await lookupPromoCode($("#checkoutPromoInput").value);
@@ -7033,7 +7039,7 @@
     fillCheckout(checkoutOffer,book);
     setCheckoutStage("review");showCheckoutOverlay();
     if(!isFounder())countStep("paiement");
-    const code=isParcel(base)?"":linkCode();if(code){$("#checkoutPromoInput").value=code;void applyCheckoutPromo(true)}
+    const code=isParcel(base)?"":linkCode();const achat=checkoutOffer;if(code){$("#checkoutPromoInput").value=code;void applyCheckoutPromo(true).then(()=>attachSellerLink(achat))}else void attachSellerLink(achat)
   }
   // Carte cadeau reçue : même fenêtre, sans paiement.
   async function openRedeem(code=""){
@@ -7251,6 +7257,9 @@
   // Lien d'un mail ou d'une story avec une réduction : le code attend l'achat, dans cet onglet.
   const LINK_CODE_KEY="promet.link.code";
   function linkCode(){try{return sessionStorage.getItem(LINK_CODE_KEY)||""}catch{return ""}}
+  // Lien simple d'un vendeur (app.html?vendeur=CODE) : gardé le temps de la visite, dans cet onglet seulement.
+  const SELLER_LINK_KEY="promet.link.vendeur";
+  function sellerLink(){try{return sessionStorage.getItem(SELLER_LINK_KEY)||""}catch{return ""}}
   function forgetLinkCode(){try{sessionStorage.removeItem(LINK_CODE_KEY)}catch{}}
 
   // Liens d'entrée : app.html#offres, app.html#six-mois, app.html?offrir=plus|pro (offrir) et app.html?cadeau=CODE (carte reçue ou code offert),
@@ -7262,6 +7271,11 @@
       const code=normalizePromoCode(params.get("cadeau"));
       params.delete("cadeau");const q=params.toString();history.replaceState(history.state,"",`${location.pathname}${q?`?${q}`:""}${location.hash}`);
       void openRedeem(code);return;
+    }
+    if(params.has("vendeur")){
+      const code=normalizePromoCode(params.get("vendeur"));
+      params.delete("vendeur");const q=params.toString();history.replaceState(history.state,"",`${location.pathname}${q?`?${q}`:""}${location.hash}`);
+      if(code){try{sessionStorage.setItem(SELLER_LINK_KEY,code)}catch{}}
     }
     if(params.has("code")){
       const code=normalizePromoCode(params.get("code"));
@@ -8222,7 +8236,7 @@
   }
 
   // ---------- Tableau de bord (dossier admin/, chargé seulement ici) ----------
-  const ADMIN_VERSION="8";
+  const ADMIN_VERSION="9";
   let adminStudio=null,adminStudioLoading=null;
   async function saveAdminDoc(id,data){
     const doc={...(adminDocs.find(d=>d.id===id)||{}),...data,id,updatedAt:Date.now()};
@@ -8853,7 +8867,7 @@
   $("#unlockPlansBtn").addEventListener("click",()=>{const book=unlockContext?.book||null;closeUnlockSheet();closeCollectionPage();openPricingView(book)});
   window.addEventListener("keydown",e=>{if(e.key==="Escape"&&document.getElementById("collectionOverlay"))closeCollectionPage()});
   $("#checkoutPromoApply").addEventListener("click",()=>void applyCheckoutPromo());
-  $("#checkoutPromoInput").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();if(checkoutOffer?.kind==="redeem")void payCheckout();else if(!checkoutOffer?.promoCode)void applyCheckoutPromo()}});
+  $("#checkoutPromoInput").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();if(checkoutOffer?.kind==="redeem")void payCheckout();else if(!checkoutOffer?.promoCode||checkoutOffer.promoCode.lien)void applyCheckoutPromo()}});
   $("#checkoutOverlay").addEventListener("click",e=>{if(e.target===$("#checkoutOverlay"))closeCheckout()});
 
   $("#profileTopBtn").addEventListener("click",()=>openDrawer("profile"));

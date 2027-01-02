@@ -2,7 +2,7 @@
 // Les prix pleins doivent rester ceux de PACK_PRICES et BOOK_PRICE_CENTS dans app.html.
 (()=>{
   const PRIX={book:299,plus_month:799,plus_year:6999,plus_life:29900,pro_month:1499,pro_year:12900,pro_life:54900};
-  const PART=.5,COTIS=.213,MIN=5,MAX=70,DELAI=14*86400000,SEUIL=2000;
+  const PART=.5,COTIS=.213,MIN=0,MAX=70,DELAI=14*86400000,SEUIL=2000;
   // Livre jamais proposé aux vendeurs (édition historique commentée).
   const HORS_VENDEURS=new Set([830]);
   const norm=v=>String(v||"").trim().toUpperCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^A-Z0-9]/g,"").slice(0,20);
@@ -12,6 +12,8 @@
   // Le code vise-t-il cet achat ? offer : {kind, sku, plan, billing, book}
   function vise(promo,offer){
     if(!promo||!offer)return false;
+    // Lien vendeur : aucun code à taper, prix normal, tous les achats numériques.
+    if(promo.cible==="tout")return offer.kind==="pass"||(offer.kind==="book"&&!HORS_VENDEURS.has(Number(offer.book?.id)));
     if(promo.cible==="livres")return offer.kind==="book"&&!HORS_VENDEURS.has(Number(offer.book?.id));
     if(promo.cible==="livre")return offer.kind==="book"&&Number(offer.book?.id)===Number(promo.bookId);
     return offer.kind==="pass"&&offer.plan===promo.cible&&(promo.duree==="toutes"||offer.billing===promo.duree);
@@ -73,8 +75,8 @@
   }
 
   const DUREES={month:"1 mois",year:"1 an",life:"à vie",toutes:"toutes les durées"};
-  const produit=p=>p.cible==="livre"?p.bookTitle||"Un livre":p.cible==="livres"?"Tous les livres numériques":`${String(p.cible||"").toUpperCase()}, ${DUREES[p.duree]||""}`;
+  const produit=p=>p.cible==="tout"?"Lien vendeur, prix normal":p.cible==="livre"?p.bookTitle||"Un livre":p.cible==="livres"?"Tous les livres numériques":`${String(p.cible||"").toUpperCase()}, ${DUREES[p.duree]||""}`;
   // Lien où le code est déjà prêt : pratique dans une bio.
-  const lien=p=>`https://editionspromet.fr/app.html?code=${encodeURIComponent(p.code)}${p.cible==="livre"?`#livre-${p.bookId}`:p.cible==="livres"?"":"#offres"}`;
+  const lien=p=>p.cible==="tout"?`https://editionspromet.fr/app.html?vendeur=${encodeURIComponent(p.code)}`:`https://editionspromet.fr/app.html?code=${encodeURIComponent(p.code)}${p.cible==="livre"?`#livre-${p.bookId}`:p.cible==="livres"?"":"#offres"}`;
   window.PROMET_VENDEURS={PRIX,PART,COTIS,MIN,MAX,DELAI,SEUIL,HORS_VENDEURS,RESERVES,DUREES,norm,pourcent,vise,prix,partage,bilan,estDisponible,refus,siretValide,ibanValide,age,produit,lien};
 })();

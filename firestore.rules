@@ -182,7 +182,7 @@ service cloud.firestore {
             && sellerText(request.resource.data));
     }
 
-    // Code créé par un vendeur : une réduction de 5 à 70 %, sur un livre numérique, PLUS ou PRO. Rien d'autre.
+    // Code créé par un vendeur : une réduction de 0 à 70 %, sur un livre numérique, PLUS ou PRO. Rien d'autre.
     // Les noms des codes PROMET (accueil, fêtes, cadeaux) sont réservés : même liste que assets/vendeurs.js.
     function sellerCode(code) {
       let d = request.resource.data;
@@ -194,7 +194,7 @@ service cloud.firestore {
                              'vendeur', 'active', 'archived', 'maxUses', 'usedCount', 'createdAt'])
         && d.code == code && d.vendeur == request.auth.uid
         && d.reward == 'percent' && d.scope == 'vendeur'
-        && d.percent is int && d.percent >= 5 && d.percent <= 70
+        && d.percent is int && d.percent >= 0 && d.percent <= 70
         && d.active == true && d.archived == false && d.maxUses == 0 && d.usedCount == 0
         && shortText(d.label, 60) && shortText(d.bookTitle, 200)
         && sellerTarget(d);
@@ -202,6 +202,7 @@ service cloud.firestore {
     function sellerTarget(d) {
       return (d.cible in ['plus', 'pro'] && d.duree in ['month', 'year', 'life', 'toutes'] && d.bookId == null)
         || (d.cible == 'livres' && d.duree == '' && d.bookId == null)
+        || (d.cible == 'tout' && d.percent == 0 && d.duree == '' && d.bookId == null)
         || (d.cible == 'livre' && d.duree == '' && d.bookId is int && d.bookId != 830);
     }
     // Un vendeur peut seulement couper ou relancer ses propres codes.

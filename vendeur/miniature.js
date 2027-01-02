@@ -1,6 +1,9 @@
 // Générateur de miniatures de livres audio (1920 x 1080), en neuf langues. Le dessin du livre vient du générateur d'Oscar.
 import {TITRES,AUTEURS,RUSSE} from "./titres.js?v=1";
-const LANGUES=[["fr","Français","LIVRE AUDIO"],["en","Anglais","AUDIOBOOK"],["es","Espagnol","AUDIOLIBRO"],["de","Allemand","HÖRBUCH"],["it","Italien","AUDIOLIBRO"],["pt","Portugais","AUDIOLIVRO"],["nl","Néerlandais","LUISTERBOEK"],["pl","Polonais","AUDIOBOOK"],["ru","Russe","АУДИОКНИГА"]];
+const LG=window.PROMET_LANGUE;await LG.pret;const {T}=LG;
+// Le nom de chaque langue vient du navigateur, dans la langue du vendeur.
+const noms=new Intl.DisplayNames([LG.format,"en"],{type:"language"}),nomme=k=>{const n=noms.of(k);return n.charAt(0).toLocaleUpperCase(LG.format)+n.slice(1)};
+const LANGUES=[["fr","LIVRE AUDIO"],["en","AUDIOBOOK"],["es","AUDIOLIBRO"],["de","HÖRBUCH"],["it","AUDIOLIBRO"],["pt","AUDIOLIVRO"],["nl","LUISTERBOEK"],["pl","AUDIOBOOK"],["ru","АУДИОКНИГА"]].map(([k,t])=>[k,nomme(k),t]);
 const W=1920,H=1080,MAX_BYTES=2*1024*1024-16*1024,$=s=>document.querySelector(s),cv=$("canvas"),ctx=cv.getContext("2d"),logo=new Image();
 let CATALOG=[],AUDIO=new Set(),ANGLAIS=new Set(),filtre="audio",current=null,original=null,perso=null,coverImg=null,jeton=0,langue="fr";
 const police=()=>langue==="ru"?"PrometOswald":"PrometAnton",index=()=>LANGUES.findIndex(l=>l[0]===langue);
@@ -19,13 +22,13 @@ async function charger(){
 }
 function liste(){
   const q=norm($("#q").value).split(/\s+/).filter(Boolean),l=CATALOG.filter(b=>filtre==="tout"||AUDIO.has(b.id)).filter(b=>{const h=norm(`${b.title} ${b.author}`);return q.every(w=>h.includes(w))}).sort((a,b)=>a.title.localeCompare(b.title,"fr")).slice(0,120);
-  $("#liste").innerHTML=l.map(b=>`<li><button type="button" data-l="${b.id}" class="${current?.id===b.id?"on":""}"><img src="${mini(b)}" alt="" loading="lazy"><span><strong>${esc(b.title)}</strong>${esc(b.author)}</span></button></li>`).join("")||"<li><p>Aucun livre trouvé.</p></li>";
+  $("#liste").innerHTML=l.map(b=>`<li><button type="button" data-l="${b.id}" class="${current?.id===b.id?"on":""}"><img src="${mini(b)}" alt="" loading="lazy"><span><strong>${esc(b.title)}</strong>${esc(b.author)}</span></button></li>`).join("")||`<li><p>${T("Aucun livre trouvé.")}</p></li>`;
 }
 const image=u=>new Promise((ok,ko)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=ko;i.src=u});
 async function choisir(b){
-  const t=++jeton;current=b;perso=null;$("#couv").value="";liste();dire("Chargement de la couverture…");$("#go").disabled=true;
+  const t=++jeton;current=b;perso=null;$("#couv").value="";liste();dire(T("Chargement de la couverture…"));$("#go").disabled=true;
   if(ANGLAIS.has(b.id)&&langue==="fr"){langue="en";peindreLangues()}
-  let img;try{img=await image(`/couverture/${encodeURIComponent(b.cover)}`)}catch{if(t===jeton)dire("La couverture ne s’est pas chargée. Vérifiez votre connexion.","non");return}
+  let img;try{img=await image(`/couverture/${encodeURIComponent(b.cover)}`)}catch{if(t===jeton)dire(T("La couverture ne s’est pas chargée. Vérifiez votre connexion."),"non");return}
   if(t!==jeton)return;original=img;textes();await rendre();$("#go").disabled=false;
 }
 function textes(){
@@ -287,19 +290,19 @@ async function rendre(){
   coverImg=couverture();if(!coverImg)return;draw(ctx,1);$(".vide").hidden=true;dire("");
 }
 async function generer(){
-  const b=$("#go");b.disabled=true;dire("Préparation de l’image…");
+  const b=$("#go");b.disabled=true;dire(T("Préparation de l’image…"));
   try{
     await rendre();let blob,w;
     for(w of [1920,1600,1280]){const c=document.createElement("canvas");c.width=w;c.height=Math.round(w*9/16);draw(c.getContext("2d"),w/W);blob=await new Promise(r=>c.toBlob(r,"image/png"));if(blob.size>MAX_BYTES&&window.CompressionStream)blob=await encodePNG(c);if(blob.size<=MAX_BYTES)break}
     const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download=`miniature-${norm(current.title).replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,60)}-${langue}.png`;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),4000);
-    dire(`Téléchargée : ${w} × ${Math.round(w*9/16)}, ${(blob.size/1048576).toFixed(1).replace(".",",")} Mo.`);
-  }catch(e){console.error(e);dire("L’image n’a pas pu être créée. Réessayez.","non")}b.disabled=false;
+    dire(T("Téléchargée : {0} × {1}, {2} Mo.",w,Math.round(w*9/16),new Intl.NumberFormat(LG.format,{minimumFractionDigits:1,maximumFractionDigits:1}).format(blob.size/1048576)));
+  }catch(e){console.error(e);dire(T("L’image n’a pas pu être créée. Réessayez."),"non")}b.disabled=false;
 }
 function peindreLangues(){$("#langues").innerHTML=LANGUES.map(([k,l])=>`<button type="button" data-k="${k}" class="${k===langue?"on":""}" aria-pressed="${k===langue}"><canvas width="60" height="40"></canvas>${l}</button>`).join("");const garde=langue;document.querySelectorAll("#langues [data-k]").forEach(b=>{langue=b.dataset.k;drapeau(b.querySelector("canvas").getContext("2d"),0,0,60,40)});langue=garde}
 $("#langues").onclick=e=>{const b=e.target.closest("[data-k]");if(!b)return;langue=b.dataset.k;peindreLangues();if(current){textes();void rendre()}};
 $("#liste").onclick=e=>{const b=e.target.closest("[data-l]");if(b){void choisir(CATALOG.find(x=>x.id===+b.dataset.l));if(innerWidth<900)$(".scene").scrollIntoView({behavior:"smooth",block:"center"})}};
 $("#filtres").onclick=e=>{const b=e.target.closest("button");if(!b)return;filtre=b.dataset.f;$("#filtres").querySelectorAll("button").forEach(x=>x.classList.toggle("on",x===b));liste()};
 let m;const bouge=()=>{clearTimeout(m);m=setTimeout(()=>{if(current)void rendre()},90)};$("#titre").oninput=bouge;$("#auteur").oninput=bouge;$("#q").oninput=liste;$("#go").onclick=generer;
-$("#couv").onchange=async e=>{const f=e.target.files[0];if(!f||!current)return;try{perso=await image(URL.createObjectURL(f));await rendre()}catch{dire("Cette image ne s’ouvre pas.","non")}};
+$("#couv").onchange=async e=>{const f=e.target.files[0];if(!f||!current)return;try{perso=await image(URL.createObjectURL(f));await rendre()}catch{dire(T("Cette image ne s’ouvre pas."),"non")}};
 logo.src="logo-miniature.png";peindreLangues();
-charger().then(()=>{liste();const b=CATALOG.find(x=>x.id===31);if(b)void choisir(b)}).catch(e=>{console.error(e);dire("Le catalogue ne s’est pas chargé. Rechargez la page.","non")});
+charger().then(()=>{liste();const b=CATALOG.find(x=>x.id===31);if(b)void choisir(b)}).catch(e=>{console.error(e);dire(T("Le catalogue ne s’est pas chargé. Rechargez la page."),"non")});
